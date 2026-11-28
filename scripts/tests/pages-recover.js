@@ -21,5 +21,10 @@ let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n
   i = await visit('compare', 'shared-nav.js', 1); ok('shared-nav.js fails once: the page comes back whole', i.nav && i.menu > 50 && i.loads === 2, i);
   i = await visit('quiz', 'shared-data.js', 2); ok('fails twice: the third load is whole', i.data && i.loads === 3 && i.left === null, i);
   i = await visit('race', 'shared-data.js', 99); ok('never arrives: two tries, then it stops', !i.data && i.loads === 3 && i.left === '2', i);
+  // generated pages (enc-page.js asks for shared-nav.js again itself, without a reload)
+  for (const page of ['encyclopedia/battle-of-hastings', 'centuries/14th-century', 'state/kingdom-of-kandy']) {
+    i = await visit(page, 'shared-nav.js', 1); ok('/' + page + ': shared-nav.js fails once, the menu is drawn without a reload', i.nav && i.menu > 50 && i.loads === 1, i);
+  }
+  i = await visit('encyclopedia/battle-of-hastings', 'shared-nav.js', 99); ok('a generated page whose shared-nav.js never arrives stops asking', !i.nav && i.loads === 1, i);
   await b.close(); srv.close(); console.log(fails ? fails + ' FAILED' : 'all passed'); process.exit(fails ? 1 : 0);
 })();

@@ -7,6 +7,12 @@
   var MW_V = 'f609889f', MWJS_V = 'b31422fb';
   var WT_V = '1547deed', WGLOBE_V = 'a9637d50b2';
   if (typeof initNav === 'function') initNav(document.body.getAttribute('data-nav') || '');
+  else (function again(n) {   // shared-nav.js did not arrive (the host drops a connection now and then): ask for it again, twice
+    var s = document.createElement('script'); s.src = '/shared-nav.js?again=' + n;
+    s.onload = function () { if (typeof initNav === 'function') initNav(document.body.getAttribute('data-nav') || ''); else if (n < 2) again(n + 1); };
+    s.onerror = function () { if (n < 2) setTimeout(function () { again(n + 1); }, 800 * n); };
+    document.head.appendChild(s);
+  })(1);
 
   // today's date in citations ("Accessed 23 October 2026")
   var today = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });

@@ -4003,6 +4003,10 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
   middle of its dots; a mouse drags it both ways, a finger sideways only (touch-action pan-y), arrow keys and the
   ‹ › buttons turn it; dots behind the globe are hidden (a link's whole <a>); a drag that ends on a link opens
   nothing; "Two hemispheres" puts the markup back byte for byte. scripts/tests/world-turn.js.
+- **Reliability (28 Nov 2026):** enc-page.js asks for shared-nav.js again (twice, "?again=N") when initNav is missing, so a
+  generated page draws its menu without a reload (tests/pages-recover.js). The deploy workflow has a `tests` job
+  (windows-latest, playwright-core 1.65.0 into scripts/, the runner's Edge, scripts/tests/run.js without mail): it only
+  reports, the deploy neither waits for it nor stops on it. Read its log when it is red.
 - **The three globe pages have no flat view:** atlas.js and journeys.js lost the flat map's code and SVG on 28 Nov (atlas.js
   60 to 48 KB, atlas.js?v=12; EE stays for window.epochAtlas) and maps/basemap.js is no longer written or deployed;
   faith-map.js keeps its flat code unreached (view always 'globe': its areas and marks are built once for both
