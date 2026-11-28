@@ -4017,6 +4017,29 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
 - **Posters** of countries and centuries copy the page's map, so they are globes too: re-draw them after a build.
 - scripts/tests/globes.js (the built pages: no flat picture, dots on their discs, every globe file there, no flat view).
 
+## Articles confirmed for the well-known entries (28 Nov 2026; the check's C2)
+- **The gap:** 755 entries of weight 4 and up had no row in entry-wikidata.tsv (general subjects such as Arabs, Christianity,
+  Cairo, the Silk Road: nothing but the name agreed, so entry-wikidata.js refused them), and so no sources, map point,
+  title label or longer text.
+- **How:** resolve-titles.js searched each; the editor read every candidate's description against the entry, then the
+  opening of every pick that was a redirect, a disambiguation page or a title of the editor's own. The work folder is
+  %LOCALAPPDATA%\epoch-tools\c2 (list.js, join.js, picks.tsv, verify.js, repick.js, confirm.js, rows.js, dupes.txt).
+  519 confirmed ("editor" rows). Then entry-sources.js --list, entry-wd-claims, entry-wddesc, entry-wd-places,
+  entry-wd-family, and wave w87 of the longer texts (505 in 26 batches, 492 gathered, 13 skips).
+- **Taken back after the writers' reports:** Timber (the article Lumber is the modern material and industry); Petén goes
+  to the Petén Basin, not the modern department. A writer's skip "the article is the modern concept" is the sign of a
+  wrong or too-broad match: read those skips after every wave.
+- **Map points taken away** (entry-coords-manual.tsv): seas, broad regions, a steppe realm, a campaign (13 rows); the
+  Gupta Empire's item gives a point in Bengal.
+- **The readers:** five batches whose writers cut over-long drafts were read in full by a second agent each, which mended
+  22 texts (a sentence left without its subject or antecedent). Fars: Wikipedia's "defeated in 333 BC" left without a year.
+- **Wrong links in the new texts:** 18 pairs in entry-more-nolink.tsv ("Argos" the city linked the ship Argo, "the Cortes"
+  the town of Corte, "Department" the French département, "Hazaras" the region Hazara).
+- **Found and not done:** 37 of the unconfirmed entries share their subject with an entry that holds the article (amir and
+  emir, legion and roman-legion, sind and sindh, pippin- and pepin-of-herstal, scilurus and skilurus …): c2\dupes.txt.
+  About 28 are true duplicates for fold-entry.js; crusade/crusades, persia/iran, phoenicians/phoenicia and the like are
+  meant apart. 235 entries have no article of their own (the "factor" entries, broader articles, namesakes).
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).

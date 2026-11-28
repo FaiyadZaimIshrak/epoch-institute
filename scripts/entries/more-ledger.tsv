@@ -213,6 +213,7 @@ julius-caesar	Julius Caesar	283	done	w02	360
 south-sudan	South Sudan	283	done	w02	445
 soviet-union	Soviet Union	283	done	w02	389
 belize	Belize	282	done	w86	425
+french-language	French language	282	done	w87	392
 guatemala	Guatemala	282	done	w02	367
 leo-tolstoy	Leo Tolstoy	282	done	w02	396
 lesotho	Lesotho	282	done	w86	370
@@ -238,6 +239,7 @@ mediterranean	Mediterranean Sea	276	done	w02	433
 santiago	Santiago	276	done	w02	407
 george-washington	George Washington	275	done	w02	429
 atlantic-ocean	Atlantic Ocean	274	done	w02	432
+christianity	Christianity	274	done	w87	387
 ludwig-van-beethoven	Ludwig van Beethoven	274	done	w02	457
 sao-tome-and-principe	São Tomé and Príncipe	274	done	w86	428
 wolfgang-amadeus-mozart	Wolfgang Amadeus Mozart	274	done	w02	455
@@ -256,6 +258,7 @@ lisbon	Lisbon	267	done	w02	291
 antigua-and-barbuda	Antigua and Barbuda	266	done	w86	358
 first-world-war	World War I	266	done	w02	326
 nauru	Nauru	266	done	w86	387
+new-york	New York City	266	done	w87	389
 pacific-ocean	Pacific Ocean	266	done	w02	316
 sydney	Sydney	266	done	w02	392
 greek-language	Greek language	265	done	w02	306
@@ -283,6 +286,7 @@ greenland	Greenland	258	done	w02	411
 palau	Palau	258	done	w02	397
 ho-chi-minh-city	Ho Chi Minh City	257	done	w02	393
 voltaire	Voltaire	257	done	w02	402
+bogota	Bogotá	256	done	w87	351
 friedrich-nietzsche	Friedrich Nietzsche	256	done	w86	416
 rene-descartes	René Descartes	256	done	w02	360
 sao-paulo	São Paulo	256	done	w02	368
@@ -311,6 +315,7 @@ rabindranath-tagore	Rabindranath Tagore	248	done	w02	275
 virgil	Virgil	248	done	w02	431
 archimedes	Archimedes	247	done	w02	266
 franklin-d-roosevelt	Franklin D. Roosevelt	247	done	w02	279
+jerusalem	Jerusalem	247	done	w87	410
 maize	Maize	247	done	w02	294
 barcelona	Barcelona	246	done	w02	254
 the-beatles	The Beatles	246	done	w02	266
@@ -335,6 +340,7 @@ saint-kitts-and-nevis	Saint Kitts and Nevis	239	done	w86	353
 san-francisco	San Francisco	239	done	w03	430
 valparaiso	Valparaíso	239	done	w03	377
 bucharest	Bucharest	238	done	w03	420
+cattle	Cattle	238	done	w87	361
 dublin	Dublin	238	done	w03	443
 illinois	Illinois	238	done	w03	418
 mount-everest	Mount Everest	238	done	w03	438
@@ -349,10 +355,12 @@ pennsylvania	Pennsylvania	235	done	w03	343
 mecca	Mecca	234	done	w03	350
 virginia	Virginia	234	done	w03	339
 mao-zedong	Mao Zedong	233	done	w03	414
+kyoto	Kyoto	232	done	w87	319
 minsk	Minsk	232	done	w03	384
 mumbai	Mumbai	232	done	w03	374
 ottawa	Ottawa	232	done	w03	388
 venice	Venice	232	done	w03	374
+cairo	Cairo	231	done	w87	384
 copper	Copper	231	done	w03	351
 nevada	Nevada	231	done	w04	455
 new-jersey	New Jersey	231	done	w04	390
@@ -364,6 +372,7 @@ maryland	Maryland	230	done	w04	399
 niccolo-machiavelli	Niccolò Machiavelli	230	done	w04	402
 periodic-table	Periodic table	230	done	w04	448
 vilnius	Vilnius	230	done	w04	384
+hinduism	Hinduism	229	done	w87	367
 augustine-of-hippo	Augustine of Hippo	228	done	w04	397
 concepcion-chile	Concepción, Chile	228	done	w04	333
 nobel-prize	Nobel Prize	228	done	w04	405
@@ -403,8 +412,11 @@ oklahoma	Oklahoma	222	done	w04	417
 gibraltar	Gibraltar	221	done	w04	419
 nikola-tesla	Nikola Tesla	221	done	w86	371
 sanskrit	Sanskrit	221	done	w04	361
+baku	Baku	220	done	w87	371
+black-sea	Black Sea	220	done	w87	315
 lima	Lima	220	done	w04	373
 otto-von-bismarck	Otto von Bismarck	220	done	w04	375
+tea	Tea	220	done	w87	392
 lord-byron	Lord Byron	219	done	w04	397
 urdu	Urdu	219	done	w04	341
 cape-town	Cape Town	218	done	w04	442
@@ -430,12 +442,14 @@ florence	Florence	214	done	w04	368
 kuala-lumpur	Kuala Lumpur	214	done	w04	385
 marco-polo	Marco Polo	214	done	w04	421
 nicolaus-copernicus	Nicolaus Copernicus	214	done	w04	369
+augustus-roman-emperor	Augustus	213	done	w87	419
 canberra	Canberra	213	done	w04	379
 faroe-islands	Faroe Islands	213	done	w04	406
 george-orwell	George Orwell	213	done	w04	373
 himalayas	Himalayas	213	done	w04	390
 louis-pasteur	Louis Pasteur	213	done	w04	420
 yerevan	Yerevan	213	done	w04	400
+coffee-economy	Coffee	212	done	w87	371
 frankfurt	Frankfurt	212	done	w04	391
 pythagoras	Pythagoras	212	done	w04	392
 ottoman-empire	Ottoman Empire	211	done	w04	440
@@ -468,6 +482,7 @@ baltic-sea	Baltic Sea	206	done	w04	392
 bavaria	Bavaria	206	done	w04	409
 bicycle	Bicycle	206	done	w04	459
 fidel-castro	Fidel Castro	206	done	w04	459
+gregorian-calendar	Gregorian calendar	206	done	w87	415
 ljubljana	Ljubljana	206	done	w04	427
 montevideo	Montevideo	206	done	w04	364
 richard-wagner	Richard Wagner	206	done	w04	450
@@ -481,6 +496,7 @@ holocaust	The Holocaust	204	done	w04	364
 jane-austen	Jane Austen	204	done	w04	373
 middle-ages	Middle Ages	204	done	w04	372
 nicosia	Nicosia	204	done	w04	449
+rice	Rice	204	done	w87	316
 cicero	Cicero	203	done	w04	409
 euclid	Euclid	203	done	w04	411
 hanoi	Hanoi	203	done	w04	456
@@ -500,6 +516,7 @@ capitalism	Capitalism	201	done	w04	347
 carl-friedrich-gauss	Carl Friedrich Gauss	201	done	w86	374
 papacy	Pope	201	done	w04	387
 slavery	Slavery	201	done	w04	351
+tomato	Tomato	201	done	w87	358
 western-sahara	Western Sahara	201	done	w04	424
 addis-ababa	Addis Ababa	200	done	w04	332
 danube	Danube	200	done	w04	348
@@ -593,6 +610,7 @@ sardinia	Sardinia	188	done	w06	426
 south-ossetia	South Ossetia	188	done	w06	396
 ashgabat	Ashgabat	187	done	w06	365
 bertrand-russell	Bertrand Russell	187	done	w06	419
+communism	Communism	187	done	w87	415
 george-bernard-shaw	George Bernard Shaw	187	done	w86	380
 hugo-chavez	Hugo Chávez	187	done	w06	364
 john-adams	John Adams	187	done	w06	382
@@ -621,6 +639,7 @@ southeast-asia	Southeast Asia	184	done	w06	330
 vasco-da-gama	Vasco da Gama	184	done	w06	395
 arthur-conan-doyle	Arthur Conan Doyle	183	done	w07	368
 baden-wurttemberg	Baden-Württemberg	183	done	w07	326
+beirut	Beirut	183	done	w87	365
 dresden	Dresden	183	done	w07	374
 friedrich-schiller	Friedrich Schiller	183	done	w07	391
 johannes-gutenberg	Johannes Gutenberg	183	done	w07	393
@@ -651,6 +670,7 @@ unesco-world-heritage-site	World Heritage Site	181	done	w07	321
 valletta	Valletta	181	done	w07	425
 world-heritage-site	World Heritage Site	181	done	w86	367
 ancient-greece	Ancient Greece	180	done	w86	378
+cyrillic-script	Cyrillic script	180	done	w87	388
 frank-lloyd-wright	Frank Lloyd Wright	180	done	w86	403
 michael-faraday	Michael Faraday	180	done	w07	377
 mississippi-river	Mississippi River	180	done	w07	331
@@ -667,6 +687,7 @@ old-testament	Old Testament	179	done	w86	398
 saxony	Saxony	179	done	w07	303
 ashoka	Ashoka	178	done	w07	384
 book-of-genesis	Book of Genesis	178	done	w07	394
+byzantine-empire	Byzantine Empire	178	done	w87	411
 church-building	Church (building)	178	done	w86	371
 honore-de-balzac	Honoré de Balzac	178	done	w86	357
 osama-bin-laden	Osama bin Laden	178	done	w07	388
@@ -741,6 +762,7 @@ aung-san-suu-kyi	Aung San Suu Kyi	171	thin	w07	living
 cotton	Cotton	171	done	w07	384
 guangzhou	Guangzhou	171	done	w07	356
 kharkiv	Kharkiv	171	done	w07	343
+lagos	Lagos	171	done	w87	394
 latin-america	Latin America	171	done	w07	426
 scandinavia	Scandinavia	171	done	w07	417
 sikhism	Sikhism	171	done	w07	413
@@ -806,6 +828,7 @@ ndjamena	N'Djamena	166	done	w07	413
 schleswig-holstein	Schleswig-Holstein	166	done	w07	361
 soap	Soap	166	done	w07	369
 sun-tzu	Sun Tzu	166	done	w07	372
+tripoli	Tripoli, Libya	166	done	w87	413
 yaounde	Yaoundé	166	done	w07	335
 andrew-jackson	Andrew Jackson	165	done	w07	383
 bob-marley	Bob Marley	165	done	w07	371
@@ -819,7 +842,9 @@ antananarivo	Antananarivo	164	done	w07	449
 antwerp	Antwerp	164	done	w07	354
 balearic-islands	Balearic Islands	164	done	w07	433
 banjul	Banjul	164	done	w07	432
+bordeaux	Bordeaux	164	done	w87	398
 bremen	Bremen	164	done	w07	415
+britain	Great Britain	164	done	w87	347
 easter-island	Easter Island	164	done	w07	434
 gaborone	Gaborone	164	done	w07	334
 hermann-hesse	Hermann Hesse	164	done	w07	360
@@ -894,6 +919,7 @@ porto-novo	Porto-Novo	160	done	w09	421
 rumi	Rumi	160	done	w09	415
 t-s-eliot	T. S. Eliot	160	done	w86	413
 timur	Timur	160	done	w09	405
+tunis	Tunis	160	done	w87	398
 claude-monet	Claude Monet	159	done	w09	390
 david-hume	David Hume	159	done	w09	379
 dili	Dili	159	done	w09	361
@@ -943,6 +969,7 @@ apartheid	Apartheid	157	done	w09	444
 commonwealth-of-nations	Commonwealth of Nations	157	done	w09	451
 guy-de-maupassant	Guy de Maupassant	157	done	w86	407
 hirohito	Hirohito	157	done	w09	373
+jews	Jews	157	done	w87	430
 lazio	Lazio	157	done	w09	398
 lewis-carroll	Lewis Carroll	157	done	w86	380
 manitoba	Manitoba	157	done	w09	459
@@ -955,6 +982,7 @@ bertolt-brecht	Bertolt Brecht	156	done	w09	456
 bujumbura	Bujumbura	156	done	w09	360
 confucianism	Confucianism	156	done	w09	413
 conservatism	Conservatism	156	done	w09	352
+dakar-senegal	Dakar	156	done	w87	454
 erasmus	Erasmus	156	done	w09	379
 freetown	Freetown	156	done	w09	336
 guatemala-city	Guatemala City	156	done	w09	371
@@ -1013,6 +1041,7 @@ maseru	Maseru	153	done	w09	380
 pencil	Pencil	153	done	w09	392
 santo-domingo	Santo Domingo	153	done	w09	358
 shinto	Shinto	153	done	w09	406
+steel	Steel	153	done	w87	388
 suleiman-the-magnificent	Suleiman the Magnificent	153	done	w09	449
 umar-ibn-al-khattab	Umar	153	done	w09	415
 veneto	Veneto	153	done	w09	418
@@ -1032,6 +1061,7 @@ arab-league	Arab League	151	done	w10	424
 bashar-al-assad	Bashar al-Assad	151	thin	w10	living
 central-africa	Central Africa	151	done	w10	392
 cyrus-the-great	Cyrus the Great	151	done	w10	457
+genoa	Genoa	151	done	w87	441
 giordano-bruno	Giordano Bruno	151	done	w86	415
 giovanni-boccaccio	Giovanni Boccaccio	151	done	w10	374
 granada	Granada	151	done	w10	355
@@ -1065,12 +1095,14 @@ saint-helena	Saint Helena	150	done	w10	347
 san-salvador	San Salvador	150	done	w10	299
 santiago-de-compostela	Santiago de Compostela	150	done	w10	354
 sappho	Sappho	150	done	w10	382
+shia-islam	Shia Islam	150	done	w87	445
 turku	Turku	150	done	w10	348
 aristophanes	Aristophanes	149	done	w10	320
 b-r-ambedkar	B. R. Ambedkar	149	done	w10	389
 bergen	Bergen	149	done	w10	330
 gospel-of-luke	Gospel of Luke	149	done	w10	376
 hyderabad	Hyderabad	149	done	w10	328
+monotheism	Monotheism	149	done	w87	403
 newfoundland	Newfoundland and Labrador	149	held	w10	
 nuuk	Nuuk	149	done	w10	290
 telescope	Telescope	149	done	w10	399
@@ -1104,6 +1136,7 @@ heraclitus	Heraclitus	147	done	w10	409
 honshu	Honshu	147	done	w10	334
 konrad-adenauer	Konrad Adenauer	147	done	w10	384
 madhya-pradesh	Madhya Pradesh	147	done	w10	380
+marxism	Marxism	147	done	w87	393
 nagasaki	Nagasaki	147	done	w10	377
 new-guinea	New Guinea	147	done	w10	453
 al-ghazali	Al-Ghazali	146	done	w86	420
@@ -1126,6 +1159,7 @@ arthur-rimbaud	Arthur Rimbaud	145	done	w86	425
 bridgetown	Bridgetown	145	done	w10	388
 bristol	Bristol	145	done	w10	399
 campania	Campania	145	done	w10	409
+gospels	Gospel	145	done	w87	433
 korean-war	Korean War	145	done	w10	418
 montgomery-alabama	Montgomery, Alabama	145	done	w10	355
 north-ossetia-alania	North Ossetia–Alania	145	done	w10	389
@@ -1149,8 +1183,11 @@ percy-bysshe-shelley	Percy Bysshe Shelley	144	done	w86	403
 romanticism	Romanticism	144	done	w10	392
 shiva	Shiva	144	done	w10	412
 sima-qian	Sima Qian	144	done	w10	408
+smallpox	Smallpox	144	done	w87	422
+western-europe	Western Europe	144	done	w87	431
 bhumibol-adulyadej	Bhumibol Adulyadej	143	done	w10	400
 corruption	Corruption	143	held	w10	
+dictatorship	Dictatorship	143	done	w87	385
 erfurt	Erfurt	143	done	w10	408
 federico-garcia-lorca	Federico García Lorca	143	done	w86	383
 liguria	Liguria	143	done	w10	399
@@ -1160,10 +1197,12 @@ pashto	Pashto	143	done	w10	407
 paul-cezanne	Paul Cézanne	143	done	w86	404
 republican-party-united-states	Republican Party (United States)	143	done	w10	403
 rostov	Rostov-on-Don	143	thin	w10	
+soybean	Soybean	143	done	w87	371
 tallahassee	Tallahassee, Florida	143	done	w10	325
 telugu-language	Telugu language	143	done	w10	439
 ten-commandments	Ten Commandments	143	done	w10	428
 the-communist-manifesto	The Communist Manifesto	143	done	w11	431
+aegean	Aegean Sea	142	done	w87	432
 apia	Apia	142	done	w11	385
 book-of-psalms	Psalms	142	done	w11	432
 boris-pasternak	Boris Pasternak	142	done	w11	442
@@ -1175,6 +1214,7 @@ mikhail-bakunin	Mikhail Bakunin	142	done	w11	428
 nanjing	Nanjing	142	done	w11	418
 poznan	Poznań	142	done	w11	374
 rennes	Rennes	142	done	w11	358
+sunni-islam	Sunni Islam	142	done	w87	440
 torah	Torah	142	done	w86	338
 william-mckinley	William McKinley	142	done	w11	362
 xian	Xi'an	142	done	w11	407
@@ -1202,6 +1242,7 @@ agra	Agra	140	done	w11	309
 aral-sea	Aral Sea	140	done	w11	383
 berlin-wall	Berlin Wall	140	done	w11	384
 burj-khalifa	Burj Khalifa	140	done	w11	359
+civil-war	Civil war	140	done	w87	397
 hainan	Hainan	140	done	w11	300
 haryana	Haryana	140	done	w11	334
 henryk-sienkiewicz	Henryk Sienkiewicz	140	done	w11	370
@@ -1214,6 +1255,7 @@ solomon	Solomon	140	done	w11	324
 sumer	Sumer	140	done	w11	315
 suva	Suva	140	done	w11	458
 william-henry-harrison	William Henry Harrison	140	done	w11	320
+arabs	Arabs	139	done	w87	457
 catania	Catania	139	done	w11	366
 du-fu	Du Fu	139	done	w86	405
 eastern-orthodox-church	Eastern Orthodox Church	139	done	w11	344
@@ -1261,6 +1303,7 @@ chhattisgarh	Chhattisgarh	137	done	w11	364
 dilma-rousseff	Dilma Rousseff	137	thin	w11	living
 epic-of-gilgamesh	Epic of Gilgamesh	137	done	w11	404
 hosni-mubarak	Hosni Mubarak	137	done	w11	427
+kurdistan	Kurdistan	137	done	w87	394
 nero	Nero	137	done	w11	436
 nicholas-ii	Nicholas II	137	done	w11	409
 st-johns-antigua-and-barbuda	St. John's, Antigua and Barbuda	137	done	w11	371
@@ -1294,6 +1337,7 @@ galen	Galen	135	done	w11	374
 great-depression	Great Depression	135	done	w11	416
 hector-berlioz	Hector Berlioz	135	done	w11	370
 hobart	Hobart	135	done	w11	436
+inca-empire	Inca Empire	135	done	w87	404
 kaaba	Kaaba	135	done	w11	346
 kannada	Kannada	135	done	w11	316
 knut-hamsun	Knut Hamsun	135	done	w86	373
@@ -1310,6 +1354,7 @@ varanasi	Varanasi	135	done	w11	327
 amharic	Amharic	134	done	w11	403
 baton-rouge	Baton Rouge, Louisiana	134	done	w12	373
 bhagavad-gita	Bhagavad Gita	134	done	w12	396
+chongqing	Chongqing	134	done	w87	431
 darwin-northern-territory	Darwin, Northern Territory	134	done	w12	346
 david-ben-gurion	David Ben-Gurion	134	done	w12	454
 devanagari	Devanagari	134	done	w12	447
@@ -1322,6 +1367,7 @@ gregor-mendel	Gregor Mendel	134	done	w12	368
 haifa	Haifa	134	done	w12	348
 harbin	Harbin	134	done	w12	350
 hubei	Hubei	134	done	w12	407
+imperialism	Imperialism	134	done	w87	435
 islamic-calendar	Islamic calendar	134	done	w12	398
 jharkhand	Jharkhand	134	done	w12	411
 kobe	Kobe	134	done	w12	377
@@ -1330,6 +1376,7 @@ marie-antoinette	Marie Antoinette	134	done	w12	392
 mary-shelley	Mary Shelley	134	done	w12	377
 padua	Padua	134	done	w12	395
 paul-gauguin	Paul Gauguin	134	done	w12	420
+pepper	Black pepper	134	done	w87	401
 pharaoh	Pharaoh	134	done	w12	428
 providence-rhode-island	Providence, Rhode Island	134	done	w12	351
 richmond-virginia	Richmond, Virginia	134	done	w12	426
@@ -1371,6 +1418,7 @@ nagaland	Nagaland	132	done	w12	320
 pierre-curie	Pierre Curie	132	done	w86	420
 pol-pot	Pol Pot	132	done	w12	373
 st-peters-basilica	St. Peter's Basilica	132	done	w12	361
+uttar-pradesh	Uttar Pradesh	132	done	w87	397
 valladolid	Valladolid	132	done	w12	367
 vishnu	Vishnu	132	done	w12	335
 adam-mickiewicz	Adam Mickiewicz	131	done	w86	387
@@ -1386,6 +1434,7 @@ inner-mongolia	Inner Mongolia	131	done	w12	457
 irkutsk	Irkutsk	131	done	w12	427
 mario-vargas-llosa	Mario Vargas Llosa	131	done	w12	447
 mary-wollstonecraft	Mary Wollstonecraft	131	done	w12	445
+palestine	Palestine (region)	131	done	w87	412
 recife	Recife	131	done	w12	377
 river-thames	River Thames	131	done	w12	414
 robert-schumann	Robert Schumann	131	done	w12	449
@@ -1433,6 +1482,7 @@ helmut-kohl	Helmut Kohl	129	done	w12	370
 henan	Henan	129	done	w12	449
 john-the-baptist	John the Baptist	129	done	w12	365
 livy	Livy	129	done	w12	382
+marathi	Marathi language	129	done	w87	393
 mikhail-lermontov	Mikhail Lermontov	129	done	w86	357
 neolithic	Neolithic	129	done	w12	387
 sea-of-japan	Sea of Japan	129	done	w12	436
@@ -1463,6 +1513,7 @@ northern-europe	Northern Europe	128	done	w13	326
 pierre-simon-laplace	Pierre-Simon Laplace	128	done	w86	404
 shandong	Shandong	128	done	w13	399
 spanish-civil-war	Spanish Civil War	128	done	w13	449
+sufism	Sufism	128	done	w87	421
 sukarno	Sukarno	128	done	w13	430
 tang-dynasty	Tang dynasty	128	done	w13	427
 telangana	Telangana	128	done	w13	398
@@ -1486,6 +1537,7 @@ pliny-the-elder	Pliny the Elder	127	done	w13	441
 quang-binh-province	Quảng Bình province	127	done	w13	443
 screw	Screw	127	done	w13	329
 sesame	Sesame	127	done	w13	351
+silk-road	Silk Road	127	done	w87	450
 tatars	Tatars	127	done	w13	435
 tractor	Tractor	127	done	w13	369
 treaty-of-versailles	Treaty of Versailles	127	done	w13	411
@@ -1551,8 +1603,11 @@ talmud	Talmud	125	done	w13	443
 tangier	Tangier	125	done	w13	385
 trinity	Trinity	125	done	w86	426
 veliky-novgorod	Veliky Novgorod	125	done	w13	407
+well	Well	125	done	w87	378
+zoroaster	Zoroaster	125	done	w87	420
 basseterre	Basseterre	124	done	w13	347
 british-isles	British Isles	124	done	w13	413
+bursa	Bursa	124	done	w87	402
 clermont-ferrand	Clermont-Ferrand	124	done	w13	370
 cultural-revolution	Cultural Revolution	124	done	w13	412
 dag-hammarskjold	Dag Hammarskjöld	124	done	w13	453
@@ -1577,13 +1632,16 @@ carinthia	Carinthia	123	done	w13	364
 cinnamon	Cinnamon	123	done	w13	347
 eugene-delacroix	Eugène Delacroix	123	done	w13	341
 guizhou	Guizhou	123	done	w13	286
+inflation	Inflation	123	done	w87	405
 internal-combustion-engine	Internal combustion engine	123	done	w13	302
 ionian-sea	Ionian Sea	123	done	w13	272
+lake-titicaca	Lake Titicaca	123	done	w87	414
 lorraine	Lorraine	123	done	w13	319
 metz	Metz	123	done	w13	335
 nottingham	Nottingham	123	done	w13	284
 orleans	Orléans	123	done	w13	350
 roman-republic	Roman Republic	123	done	w13	353
+romansh	Romansh language	123	done	w87	433
 sakhalin-oblast	Sakhalin Oblast	123	done	w13	334
 salvador-allende	Salvador Allende	123	done	w13	370
 samuel-taylor-coleridge	Samuel Taylor Coleridge	123	done	w86	382
@@ -1593,6 +1651,7 @@ sri-jayawardenepura-kotte	Sri Jayawardenepura Kotte	123	done	w13	432
 states-of-germany	States of Germany	123	done	w13	305
 tycho-brahe	Tycho Brahe	123	done	w13	368
 united-states-declaration-of-independence	United States Declaration of Independence	123	done	w13	341
+uttarakhand	Uttarakhand	123	done	w87	416
 albert-schweitzer	Albert Schweitzer	122	done	w13	323
 avignon	Avignon	122	done	w13	431
 benelux	Benelux	122	done	w13	316
@@ -1643,11 +1702,14 @@ hadith	Hadith	121	done	w14	393
 heinrich-himmler	Heinrich Himmler	121	done	w14	431
 incheon	Incheon	121	done	w14	358
 jilin	Jilin	121	done	w14	365
+kurds	Kurds	121	done	w87	397
 la-marseillaise	La Marseillaise	121	done	w14	424
 livorno	Livorno	121	done	w14	383
+marrakesh	Marrakesh	121	done	w87	351
 mikheil-saakashvili	Mikheil Saakashvili	121	thin	w14	living
 pope-pius-xi	Pope Pius XI	121	done	w14	388
 pound-sterling	Pound sterling	121	done	w14	427
+salvador	Salvador, Bahia	121	done	w87	404
 styria	Styria	121	done	w14	386
 trabzon	Trabzon	121	done	w14	406
 zen	Zen	121	done	w14	446
@@ -1656,6 +1718,7 @@ arab-israeli-conflict	Arab–Israeli conflict	120	done	w86	390
 augusto-pinochet	Augusto Pinochet	120	done	w14	450
 bonaire	Bonaire	120	done	w14	426
 bruges	Bruges	120	done	w14	335
+cordoba	Córdoba, Spain	120	done	w87	302
 ecclesiastes	Ecclesiastes	120	done	w14	325
 edvard-munch	Edvard Munch	120	done	w14	341
 felipe-vi-of-spain	Felipe VI	120	thin	w14	living
@@ -1728,6 +1791,7 @@ mekong-river	Mekong	118	done	w14	391
 october-revolution	October Revolution	118	done	w14	442
 odia-language	Odia language	118	done	w14	428
 psychoanalysis	Psychoanalysis	118	done	w14	437
+quechua	Quechuan languages	118	done	w87	351
 rama	Rama	118	done	w14	379
 salamanca	Salamanca	118	done	w14	429
 shenyang	Shenyang	118	done	w14	400
@@ -1741,6 +1805,7 @@ book-of-joshua	Book of Joshua	117	done	w14	396
 c-v-raman	C. V. Raman	117	done	w86	399
 cartagena-colombia	Cartagena, Colombia	117	done	w14	400
 edouard-manet	Édouard Manet	117	done	w14	373
+genocide	Genocide	117	done	w87	378
 guarani-language	Guarani language	117	done	w14	417
 gupta-empire	Gupta Empire	117	done	w85	432
 hendrik-lorentz	Hendrik Lorentz	117	done	w86	363
@@ -1790,6 +1855,8 @@ rhodes	Rhodes	116	done	w15	398
 rio-grande-do-norte	Rio Grande do Norte	116	done	w15	387
 robert-boyle	Robert Boyle	116	done	w15	400
 sewing-needle	Sewing needle	116	done	w15	347
+sharia	Sharia	116	done	w87	355
+sichuan	Sichuan	116	done	w87	324
 sovereignty	Sovereignty	116	done	w15	384
 strabo	Strabo	116	done	w15	352
 the-tale-of-genji	The Tale of Genji	116	done	w15	406
@@ -1800,6 +1867,7 @@ warsaw-pact	Warsaw Pact	116	done	w15	413
 abacus	Abacus	115	done	w15	372
 american-revolutionary-war	American Revolutionary War	115	done	w15	418
 amritsar	Amritsar	115	done	w15	391
+antalya	Antalya	115	done	w87	375
 baja-california	Baja California	115	done	w15	388
 chernigov	Chernihiv	115	done	w15	360
 drenthe	Drenthe	115	done	w15	396
@@ -1894,6 +1962,7 @@ abdullah-ii-of-jordan	Abdullah II	112	thin	w15	living
 anaximander	Anaximander	112	done	w15	456
 braille	Braille	112	done	w15	356
 brics	BRICS	112	done	w15	355
+cacao	Theobroma cacao	112	done	w87	378
 carl-benz	Carl Benz	112	done	w86	341
 charles-i-of-england	Charles I of England	112	done	w15	412
 chinese-communist-party	Chinese Communist Party	112	done	w15	434
@@ -1905,6 +1974,7 @@ indian-subcontinent	Indian subcontinent	112	done	w15	340
 ingolstadt	Ingolstadt	112	done	w15	448
 maghreb	Maghreb	112	done	w15	384
 magna-carta	Magna Carta	112	done	w15	437
+mongols	Mongols	112	done	w87	409
 mount-ararat	Mount Ararat	112	done	w15	443
 nobility	Nobility	112	done	w86	281
 nokia	Nokia	112	done	w15	360
@@ -1917,6 +1987,7 @@ santander-spain	Santander, Spain	112	done	w15	346
 sergipe	Sergipe	112	done	w15	371
 skype	Skype	112	done	w15	344
 tarragona	Tarragona	112	done	w15	358
+toledo	Toledo, Spain	112	done	w87	400
 tyrrhenian-sea	Tyrrhenian Sea	112	done	w15	347
 united-nations-charter	Charter of the United Nations	112	done	w15	411
 ural-river	Ural (river)	112	done	w15	387
@@ -1948,6 +2019,7 @@ philip-ii-of-spain	Philip II of Spain	111	done	w21	420
 radar	Radar	111	done	w22	414
 sonora	Sonora	111	done	w24	374
 stavanger	Stavanger	111	done	w24	430
+tarentum	Taranto	111	done	w87	393
 thiruvananthapuram	Thiruvananthapuram	111	done	w26	377
 valais	Valais	111	done	w26	411
 zambezi	Zambezi	111	done	w28	377
@@ -1963,6 +2035,7 @@ christmas-tree	Christmas tree	110	done	w86	303
 corazon-aquino	Corazon Aquino	110	done	w09	353
 david-lloyd-george	David Lloyd George	110	done	w10	405
 elevator	Elevator	110	done	w11	332
+fez	Fez, Morocco	110	done	w87	413
 flanders	Flanders	110	done	w12	411
 grigori-rasputin	Grigori Rasputin	110	done	w13	331
 han-chinese	Han Chinese	110	done	w13	351
@@ -2000,6 +2073,7 @@ coimbra	Coimbra	109	done	w09	350
 constitutional-monarchy	Constitutional monarchy	109	done	w09	448
 don-river	Don (river)	109	done	w10	392
 edward-viii	Edward VIII	109	done	w11	434
+epidemic-disease	Epidemic	109	done	w87	389
 gabriele-dannunzio	Gabriele D'Annunzio	109	done	w12	351
 george-v	George V	109	done	w12	356
 haarlem	Haarlem	109	done	w13	325
@@ -2013,6 +2087,7 @@ manchuria	Manchuria	109	done	w18	415
 maria-montessori	Maria Montessori	109	done	w18	435
 masjid-al-haram	Masjid al-Haram	109	done	w18	429
 muhammad-ali-jinnah	Muhammad Ali Jinnah	109	done	w19	450
+nancy	Nancy, France	109	done	w87	412
 narva	Narva	109	done	w19	362
 olive-oil	Olive oil	109	done	w20	374
 peshawar	Peshawar	109	done	w21	386
@@ -2138,6 +2213,7 @@ ille-et-vilaine	Ille-et-Vilaine	106	done	w14	285
 jan-hus	Jan Hus	106	done	w15	379
 java-sea	Java Sea	106	done	w15	293
 john-d-rockefeller	John D. Rockefeller	106	done	w86	348
+kazakhs	Kazakhs	106	done	w87	390
 levant	Levant	106	done	w17	370
 louis-xv	Louis XV	106	done	w17	381
 luxor	Luxor	106	done	w17	369
@@ -2152,6 +2228,7 @@ reggio-emilia	Reggio Emilia	106	done	w22	446
 robert-baden-powell-1st-baron-baden-powell	Robert Baden-Powell, 1st Baron Baden-Powell	106	done	w86	341
 ryazan	Ryazan	106	done	w23	336
 sibiu	Sibiu	106	done	w24	356
+sinhala-language	Sinhala language	106	done	w87	375
 south-tyrol	South Tyrol	106	done	w24	447
 strait-of-malacca	Strait of Malacca	106	done	w25	344
 tabasco	Tabasco	106	done	w25	424
@@ -2169,6 +2246,7 @@ ares	Ares	105	done	w04	392
 basra	Basra	105	done	w05	358
 bela-bartok	Béla Bartók	105	done	w86	377
 bracara-augusta	Braga	105	done	w07	378
+brunswick	Braunschweig	105	done	w87	409
 burgos	Burgos	105	done	w07	435
 cape-of-good-hope	Cape of Good Hope	105	done	w07	437
 channel-islands	Channel Islands	105	done	w08	378
@@ -2179,6 +2257,7 @@ erlangen	Erlangen	105	done	w11	306
 george-c-marshall	George C. Marshall	105	done	w12	362
 georges-bizet	Georges Bizet	105	done	w86	370
 god-save-the-king	God Save the King	105	done	w13	397
+greeks	Greeks	105	done	w87	435
 hades	Hades	105	done	w86	377
 henry-iv-of-france	Henry IV of France	105	done	w14	365
 hidalgo-state	Hidalgo (state)	105	done	w14	394
@@ -2208,6 +2287,7 @@ vojvodina	Vojvodina	105	done	w27	380
 yucatan-peninsula	Yucatán Peninsula	105	done	w28	419
 abdul-hamid-ii	Abdul Hamid II	104	done	w86	366
 austrian-empire	Austrian Empire	104	done	w04	396
+berbers	Berbers	104	done	w87	392
 bhubaneswar	Bhubaneswar	104	done	w07	427
 chartres	Chartres	104	done	w09	389
 da-lat	Da Lat	104	done	w10	329
@@ -2228,6 +2308,7 @@ lund	Lund	104	done	w17	399
 mohammed-vi-of-morocco	Mohammed VI of Morocco	104	thin	w19	living
 nagpur	Nagpur	104	done	w19	353
 nuevo-leon	Nuevo León	104	done	w20	433
+palma	Palma de Mallorca	104	done	w87	394
 papeete	Papeete	104	done	w21	383
 patagonia	Patagonia	104	done	w21	421
 plotinus	Plotinus	104	done	w21	428
@@ -2258,6 +2339,7 @@ eucharist	Eucharist	103	done	w11	361
 fuzhou	Fuzhou	103	done	w12	458
 husayn-ibn-ali	Husayn ibn Ali	103	done	w14	366
 iranian-revolution	Iranian Revolution	103	done	w15	343
+jihad	Jihad	103	done	w87	385
 leif-erikson	Leif Erikson	103	done	w17	408
 martti-ahtisaari	Martti Ahtisaari	103	done	w18	430
 merida-spain	Mérida, Spain	103	done	w18	403
@@ -2271,6 +2353,7 @@ oxus	Amu Darya	103	done	w20	410
 persepolis	Persepolis	103	done	w21	415
 peter-abelard	Peter Abelard	103	done	w86	401
 pindar	Pindar	103	done	w21	426
+postage-stamp	Postage stamp	103	done	w87	417
 quintana-roo	Quintana Roo	103	done	w22	385
 raciborz	Racibórz	103	done	w22	425
 robert-e-lee	Robert E. Lee	103	done	w23	441
@@ -2282,6 +2365,7 @@ segovia	Segovia	103	done	w24	336
 shamanism	Shamanism	103	done	w24	451
 spanish-flu	Spanish flu	103	done	w86	398
 sulfuric-acid	Sulfuric acid	103	done	w25	407
+theocracy	Theocracy	103	done	w87	401
 tierra-del-fuego	Tierra del Fuego	103	done	w26	396
 timor	Timor	103	done	w26	410
 titus	Titus	103	done	w26	386
@@ -2290,6 +2374,7 @@ wassily-kandinsky	Wassily Kandinsky	103	done	w27	442
 yamagata-prefecture	Yamagata Prefecture	103	done	w28	374
 zwolle	Zwolle	103	done	w28	436
 alfred-the-great	Alfred the Great	102	done	w03	355
+antisemitism	Antisemitism	102	done	w87	400
 apuleius	Apuleius	102	done	w04	452
 arica	Arica	102	done	w04	355
 atomic-bombings-of-hiroshima-and-nagasaki	Atomic bombings of Hiroshima and Nagasaki	102	done	w04	428
@@ -2308,6 +2393,7 @@ douala	Douala	102	done	w10	359
 fatima	Fatima	102	done	w11	378
 flensburg	Flensburg	102	done	w12	333
 georges-clemenceau	Georges Clemenceau	102	done	w12	456
+giza	Giza	102	done	w87	293
 golan-heights	Golan Heights	102	done	w13	371
 grodno	Grodno	102	done	w13	299
 hanseatic-league	Hanseatic League	102	done	w13	360
@@ -2321,6 +2407,7 @@ insulin	Insulin	102	done	w14	390
 johann-gottfried-herder	Johann Gottfried Herder	102	done	w15	397
 john-donne	John Donne	102	done	w86	413
 juan-manuel-santos	Juan Manuel Santos	102	thin	w15	living
+kingdom-of-macedon	Macedonia (ancient kingdom)	102	done	w87	427
 mary-i-of-england	Mary I	102	done	w18	396
 moravia	Moravia	102	done	w19	325
 napoleonic-wars	Napoleonic Wars	102	done	w19	359
@@ -2368,6 +2455,7 @@ hildesheim	Hildesheim	101	done	w14	306
 hiroshima-prefecture	Hiroshima Prefecture	101	done	w14	283
 homo-erectus	Homo erectus	101	done	w86	405
 human-evolution	Human evolution	101	done	w86	415
+imam	Imam	101	done	w87	372
 isle-of-wight	Isle of Wight	101	done	w15	372
 james-bond	James Bond	101	done	w15	349
 jutland	Jutland	101	done	w15	372
@@ -2427,6 +2515,7 @@ niigata-prefecture	Niigata Prefecture	100	done	w20	379
 noumea	Nouméa	100	done	w20	338
 odysseus	Odysseus	100	done	w20	412
 orne-river	Orne	100	thin	w20	
+pashtuns	Pashtuns	100	done	w87	394
 peloponnese	Peloponnese	100	done	w21	397
 pforzheim	Pforzheim	100	done	w21	421
 prometheus	Prometheus	100	done	w86	316
@@ -2453,6 +2542,7 @@ ambrose	Ambrose	99	done	w03	372
 anders-celsius	Anders Celsius	99	done	w04	437
 atlas-mountains	Atlas Mountains	99	done	w04	324
 avila	Ávila	99	done	w04	402
+bath	Bath, Somerset	99	done	w87	375
 beowulf	Beowulf	99	done	w07	367
 book-of-jeremiah	Book of Jeremiah	99	done	w07	338
 central-bank	Central bank	99	done	w08	388
@@ -2502,10 +2592,13 @@ tian-shan	Tian Shan	99	done	w25	382
 yonne-river	Yonne	99	thin	w28	
 abu-bakr-al-razi	Abu Bakr al-Razi	98	done	w86	305
 adi-shankara	Adi Shankara	98	done	w86	307
+ainu	Ainu people	98	done	w87	380
 albi	Albi	98	done	w02	346
 appalachian-mountains	Appalachian Mountains	98	done	w04	448
+archery	Archery	98	done	w87	375
 aveyron	Aveyron	98	done	w05	352
 basel-landschaft	Basel-Landschaft	98	done	w05	340
+bengal	Bengal	98	done	w87	419
 boulogne-sur-mer	Boulogne-sur-Mer	98	done	w07	325
 charles-ii-of-england	Charles II of England	98	done	w08	413
 chinese-new-year	Chinese New Year	98	done	w86	327
@@ -2520,6 +2613,7 @@ evariste-galois	Évariste Galois	98	done	w86	332
 fukui-prefecture	Fukui Prefecture	98	done	w12	342
 gers	Gers	98	done	w12	274
 giotto	Giotto	98	done	w13	436
+golden-horde	Golden Horde	98	done	w87	404
 gulf-of-thailand	Gulf of Thailand	98	done	w13	411
 harun-al-rashid	Harun al-Rashid	98	done	w13	418
 hatshepsut	Hatshepsut	98	done	w13	426
@@ -2556,6 +2650,7 @@ stavropol	Stavropol	98	done	w24	325
 terence	Terence	98	done	w25	350
 uzbeks	Uzbeks	98	done	w26	402
 vichy	Vichy	98	done	w27	437
+western-roman-empire	Western Roman Empire	98	done	w87	408
 wilhelm-von-humboldt	Wilhelm von Humboldt	98	done	w27	450
 william-of-ockham	William of Ockham	98	done	w27	414
 zeno-of-elea	Zeno of Elea	98	done	w28	363
@@ -2605,6 +2700,7 @@ saint-george	Saint George	97	done	w86	317
 saint-martin-island	Saint Martin (island)	97	done	w23	408
 schutzstaffel	Schutzstaffel	97	done	w86	330
 sea-of-galilee	Sea of Galilee	97	done	w24	357
+shaka-zulu-king	Shaka	97	done	w87	428
 shavkat-mirziyoyev	Shavkat Mirziyoyev	97	thin	w24	living
 shkoder	Shkodër	97	done	w24	380
 soria	Soria	97	done	w24	370
@@ -2762,7 +2858,9 @@ george-weah	George Weah	94	thin	w12	living
 germanic-peoples	Germanic peoples	94	done	w13	392
 harold-wilson	Harold Wilson	94	done	w14	378
 hieronymus-bosch	Hieronymus Bosch	94	done	w86	361
+hittite-empire	Hittites	94	done	w87	401
 hugo-grotius	Hugo Grotius	94	done	w14	349
+international-law	International law	94	done	w87	397
 jodhpur	Jodhpur	94	done	w15	369
 josephus	Josephus	94	done	w15	436
 julian-emperor	Julian (emperor)	94	done	w15	400
@@ -2778,6 +2876,7 @@ louis-ix-of-france	Louis IX of France	94	done	w17	445
 maracaibo	Maracaibo	94	done	w18	406
 mendoza-argentina	Mendoza, Argentina	94	done	w18	359
 meuse	Meuse	94	done	w18	421
+nakhchivan	Nakhchivan Autonomous Republic	94	done	w87	406
 obwalden	Obwalden	94	done	w20	382
 othello	Othello	94	done	w20	425
 oxfordshire	Oxfordshire	94	done	w20	383
@@ -2791,6 +2890,7 @@ tenzing-norgay	Tenzing Norgay	94	done	w25	385
 theodosius-i	Theodosius I	94	done	w26	370
 thomas-the-apostle	Thomas the Apostle	94	done	w25	402
 torquato-tasso	Torquato Tasso	94	done	w26	392
+turkic-peoples	Turkic peoples	94	done	w87	418
 west-java	West Java	94	done	w27	345
 western-dvina	Daugava	94	done	w27	369
 xerxes-i	Xerxes I	94	done	w28	432
@@ -2802,6 +2902,7 @@ allies-of-world-war-ii	Allies of World War II	93	done	w86	369
 basil-of-caesarea	Basil of Caesarea	93	done	w86	411
 basse-terre	Basse-Terre	93	done	w05	336
 bedrich-smetana	Bedřich Smetana	93	done	w07	394
+beekeeping	Beekeeping	93	done	w87	386
 boethius	Boethius	93	done	w07	381
 canaan	Canaan	93	done	w07	379
 chieti	Chieti	93	done	w09	296
@@ -2811,12 +2912,14 @@ dordrecht	Dordrecht	93	done	w10	444
 egyptian-hieroglyphs	Egyptian hieroglyphs	93	done	w11	401
 exeter	Exeter	93	done	w11	443
 falklands-war	Falklands War	93	done	w11	429
+fars	Fars province	93	done	w87	385
 francis-i-of-france	Francis I of France	93	done	w86	413
 frederick-ii-holy-roman-emperor	Frederick II, Holy Roman Emperor	93	done	w86	417
 galilee	Galilee	93	done	w12	412
 hanukkah	Hanukkah	93	done	w13	413
 hassanal-bolkiah	Hassanal Bolkiah	93	thin	w13	living
 heresy	Heresy	93	done	w86	400
+hijra	Hijrah	93	done	w87	411
 inverness	Inverness	93	done	w15	320
 john-king-of-england	John, King of England	93	done	w15	394
 joseph-priestley	Joseph Priestley	93	done	w86	410
@@ -2830,6 +2933,7 @@ northumberland	Northumberland	93	done	w20	413
 okayama-prefecture	Okayama Prefecture	93	done	w20	288
 philip-ii-of-macedon	Philip II of Macedon	93	done	w21	435
 phoenician-alphabet	Phoenician alphabet	93	done	w21	399
+poles	Polish people	93	done	w87	406
 pope-leo-x	Pope Leo X	93	done	w21	395
 pope-paul-iii	Pope Paul III	93	done	w21	435
 russo-japanese-war	Russo-Japanese War	93	done	w23	409
@@ -2843,6 +2947,7 @@ susilo-bambang-yudhoyono	Susilo Bambang Yudhoyono	93	thin	w25	living
 taiyuan	Taiyuan	93	done	w25	411
 tokushima-prefecture	Tokushima Prefecture	93	done	w26	412
 trujillo-peru	Trujillo, Peru	93	done	w26	352
+tyre	Tyre, Lebanon	93	done	w87	381
 vannes	Vannes	93	done	w27	339
 willemstad	Willemstad	93	done	w27	368
 william-harvey	William Harvey	93	done	w28	447
@@ -2861,6 +2966,7 @@ benedict-of-nursia	Benedict of Nursia	92	done	w86	425
 bibliotheque-nationale-de-france	Bibliothèque nationale de France	92	done	w07	432
 bolsheviks	Bolsheviks	92	done	w07	413
 chalcolithic	Chalcolithic	92	done	w86	420
+decimal-system	Decimal	92	done	w87	380
 denizli	Denizli	92	done	w10	450
 east-west-schism	East–West Schism	92	done	w10	419
 eastern-cape	Eastern Cape	92	done	w10	430
@@ -2893,6 +2999,7 @@ orkney	Orkney	92	done	w20	334
 parachute	Parachute	92	done	w20	417
 patrick-white	Patrick White	92	done	w20	415
 pereslavl-zalessky	Pereslavl-Zalessky	92	done	w21	320
+persians	Persians	92	done	w87	409
 pieter-bruegel-the-elder	Pieter Bruegel the Elder	92	done	w21	398
 portuguese-empire	Portuguese Empire	92	done	w21	407
 samarra	Samarra	92	done	w23	424
@@ -2904,6 +3011,7 @@ siegen	Siegen	92	done	w24	382
 socotra	Socotra	92	done	w24	426
 spartacus	Spartacus	92	done	w24	430
 stanley-falkland-islands	Stanley, Falkland Islands	92	done	w25	364
+syriac	Syriac language	92	done	w87	399
 t-e-lawrence	T. E. Lawrence	92	done	w25	394
 tok-pisin	Tok Pisin	92	done	w26	353
 vadodara	Vadodara	92	done	w27	442
@@ -2914,6 +3022,7 @@ zeno-of-citium	Zeno of Citium	92	done	w28	368
 zhou-dynasty	Zhou dynasty	92	done	w28	385
 1992-summer-olympics	1992 Summer Olympics	91	done	w02	446
 abellinum	Avellino	91	done	w02	304
+agadir	Agadir	91	done	w87	325
 agamemnon	Agamemnon	91	done	w02	420
 akkadian-empire	Akkadian Empire	91	done	w02	416
 angkor	Angkor	91	done	w05	381
@@ -2952,6 +3061,7 @@ mpumalanga	Mpumalanga	91	done	w19	397
 mycenae	Mycenae	91	done	w19	449
 nizami-ganjavi	Nizami Ganjavi	91	done	w19	392
 norodom-sihanouk	Norodom Sihanouk	91	done	w20	438
+oligarchy	Oligarchy	91	done	w87	368
 otto-i	Otto the Great	91	done	w20	440
 papiamento	Papiamento	91	done	w20	429
 polybius	Polybius	91	done	w21	415
@@ -2985,6 +3095,7 @@ beauvais	Beauvais	90	done	w07	420
 catherine-de-medici	Catherine de' Medici	90	done	w07	444
 cavalry-warfare	Cavalry	90	done	w07	419
 crimean-tatars	Crimean Tatars	90	done	w09	331
+dharma	Dharma	90	done	w87	387
 dissolution-of-the-soviet-union	Dissolution of the Soviet Union	90	done	w10	364
 eastern-front-world-war-ii	Eastern Front (World War II)	90	done	w86	371
 elche	Elche	90	done	w11	436
@@ -3000,6 +3111,7 @@ gulag	Gulag	90	done	w13	396
 gurbanguly-berdimuhamedow	Gurbanguly Berdimuhamedow	90	thin	w13	living
 henry-cavendish	Henry Cavendish	90	done	w86	379
 ibn-arabi	Ibn Arabi	90	done	w14	362
+islamic-jurisprudence	Fiqh	90	done	w87	392
 javier-milei	Javier Milei	90	thin	w15	living
 jelgava	Jelgava	90	done	w15	442
 johann-strauss-ii	Johann Strauss II	90	done	w86	344
@@ -3057,6 +3169,7 @@ william-iii-of-england	William III of England	90	done	w27	436
 yoweri-museveni	Yoweri Museveni	90	thin	w28	living
 african-national-congress	African National Congress	89	done	w02	397
 algeciras	Algeciras	89	done	w03	415
+amun	Amun	89	done	w87	409
 anglo-saxons	Anglo-Saxons	89	done	w05	413
 angouleme	Angoulême	89	done	w05	355
 arad-romania	Arad, Romania	89	done	w05	346
@@ -3071,10 +3184,12 @@ chalons-en-champagne	Châlons-en-Champagne	89	done	w08	335
 chambery	Chambéry	89	done	w08	368
 chester	Chester	89	done	w09	281
 chuvash-people	Chuvash people	89	done	w09	330
+city-state	City-state	89	done	w87	402
 das-kapital	Das Kapital	89	done	w10	359
 derbyshire	Derbyshire	89	done	w10	360
 derry	Derry	89	done	w10	376
 douro	Douro	89	done	w10	337
+famine	Famine	89	done	w87	404
 futurism	Futurism	89	done	w12	414
 galati	Galați	89	done	w12	352
 george-ii-of-great-britain	George II of Great Britain	89	done	w12	413
@@ -3093,9 +3208,12 @@ jose-rizal	José Rizal	89	done	w15	404
 kahramanmaras	Kahramanmaraş	89	done	w15	449
 kassym-jomart-tokayev	Kassym-Jomart Tokayev	89	thin	w15	living
 kirkuk	Kirkuk	89	done	w16	440
+lake-albert	Lake Albert (Africa)	89	done	w87	366
 leon-battista-alberti	Leon Battista Alberti	89	done	w17	403
+limpopo	Limpopo River	89	done	w87	303
 lincolnshire	Lincolnshire	89	done	w17	409
 ludwig-boltzmann	Ludwig Boltzmann	89	done	w86	341
+magyars	Hungarians	89	done	w87	413
 malacca	Malacca	89	done	w18	364
 mangalore	Mangaluru	89	done	w18	446
 manhattan-project	Manhattan Project	89	done	w18	435
@@ -3134,6 +3252,7 @@ william-wallace	William Wallace	89	done	w27	435
 winchester	Winchester	89	done	w28	414
 wittenberg	Wittenberg	89	done	w28	358
 yorkshire	Yorkshire	89	done	w28	381
+acre	Acre, Israel	88	done	w87	380
 aeneas	Aeneas	88	done	w02	373
 ajmer	Ajmer	88	done	w02	384
 aleutian-islands	Aleutian Islands	88	done	w02	434
@@ -3203,7 +3322,9 @@ tisza	Tisza	88	done	w26	422
 typhus	Typhus	88	done	w26	384
 u-thant	U Thant	88	done	w26	421
 university-of-vienna	University of Vienna	88	done	w26	406
+valence	Valence, Drôme	88	done	w87	402
 valley-of-the-kings	Valley of the Kings	88	done	w27	435
+vandals	Vandals	88	done	w87	363
 walloon-brabant	Walloon Brabant	88	done	w27	317
 waterford	Waterford	88	done	w27	391
 west-african-vodun	West African Vodún	88	done	w27	442
@@ -3218,6 +3339,7 @@ alexander-dubcek	Alexander Dubček	87	done	w02	446
 anthony-albanese	Anthony Albanese	87	thin	w05	living
 arianism	Arianism	87	done	w05	394
 ashkelon	Ashkelon	87	done	w05	401
+autocracy	Autocracy	87	done	w87	358
 baalbek	Baalbek	87	done	w05	458
 bali	Bali	87	done	w05	392
 bautzen	Bautzen	87	done	w07	361
@@ -3239,6 +3361,7 @@ imphal	Imphal	87	done	w14	336
 iron-curtain	Iron Curtain	87	done	w15	391
 j-m-w-turner	J. M. W. Turner	87	done	w86	415
 jefferson-davis	Jefferson Davis	87	done	w15	380
+keplers-laws	Kepler's laws of planetary motion	87	done	w87	360
 la-chaux-de-fonds	La Chaux-de-Fonds	87	done	w17	400
 lake-como	Lake Como	87	done	w17	367
 lata-mangeshkar	Lata Mangeshkar	87	done	w17	388
@@ -3281,6 +3404,7 @@ beziers	Béziers	86	done	w07	389
 bharatiya-janata-party	Bharatiya Janata Party	86	done	w07	446
 brandenburg-an-der-havel	Brandenburg an der Havel	86	done	w07	447
 buddhas-of-bamiyan	Buddhas of Bamiyan	86	done	w07	412
+caceres	Cáceres, Spain	86	done	w87	360
 charles-martel	Charles Martel	86	done	w08	413
 charles-the-bald	Charles the Bald	86	done	w08	418
 christina-queen-of-sweden	Christina, Queen of Sweden	86	done	w09	357
@@ -3360,6 +3484,7 @@ valdivia	Valdivia	86	done	w27	417
 vijayawada	Vijayawada	86	done	w27	400
 yom-kippur	Yom Kippur	86	done	w86	409
 adolphe-thiers	Adolphe Thiers	85	done	w03	449
+airship	Airship	85	done	w87	378
 alberto-fujimori	Alberto Fujimori	85	done	w03	397
 arnold-schoenberg	Arnold Schoenberg	85	done	w05	394
 azad-kashmir	Azad Kashmir	85	done	w05	394
@@ -3418,9 +3543,11 @@ potala-palace	Potala Palace	85	done	w22	333
 potosi	Potosí	85	done	w22	356
 puyi	Puyi	85	done	w22	336
 roskilde	Roskilde	85	done	w22	345
+runes	Runes	85	done	w87	334
 scholasticism	Scholasticism	85	done	w23	383
 senegal-river	Senegal River	85	done	w23	423
 sermon-on-the-mount	Sermon on the Mount	85	done	w86	398
+shah-title	Shah	85	done	w87	295
 shogun	Shogun	85	done	w24	337
 stalinism	Stalinism	85	done	w25	386
 tetum-language	Tetun language	85	done	w25	422
@@ -3434,11 +3561,13 @@ warwickshire	Warwickshire	85	done	w27	404
 wehrmacht	Wehrmacht	85	done	w27	432
 west-indies	West Indies	85	done	w27	379
 yuzhno-sakhalinsk	Yuzhno-Sakhalinsk	85	done	w28	274
+absolute-monarchy	Absolute monarchy	84	done	w87	337
 albert-ii-of-belgium	Albert II of Belgium	84	thin	w03	living
 albert-speer	Albert Speer	84	done	w03	454
 amazons	Amazons	84	done	w03	426
 andreas-vesalius	Andreas Vesalius	84	done	w05	397
 anthony-van-dyck	Anthony van Dyck	84	done	w86	417
+aqueduct	Aqueduct (water supply)	84	done	w87	320
 ardabil	Ardabil	84	done	w05	398
 aschaffenburg	Aschaffenburg	84	done	w05	376
 asclepius	Asclepius	84	done	w05	369
@@ -3448,6 +3577,7 @@ byelorussian-ssr	Byelorussian Soviet Socialist Republic	84	done	w07	401
 cetinje	Cetinje	84	done	w08	393
 chihuahua-city	Chihuahua City	84	done	w09	280
 chimborazo	Chimborazo	84	done	w09	313
+czechs	Czechs	84	done	w87	359
 dammam	Dammam	84	done	w10	334
 dead-sea-scrolls	Dead Sea Scrolls	84	done	w10	419
 deventer	Deventer	84	done	w10	391
@@ -3477,6 +3607,7 @@ mercosur	Mercosur	84	done	w18	378
 miguel-diaz-canel	Miguel Díaz-Canel	84	thin	w18	living
 minoan-civilisation	Minoan civilization	84	done	w18	374
 modern-era	Modern era	84	done	w86	402
+mons	Mons, Belgium	84	done	w87	348
 muhammad-al-bukhari	Muhammad al-Bukhari	84	done	w86	396
 nawaz-sharif	Nawaz Sharif	84	thin	w19	living
 nubia	Nubia	84	done	w20	417
@@ -3520,6 +3651,7 @@ baloch-people	Baloch people	83	done	w05	367
 banten	Banten	83	done	w05	342
 bantu-peoples	Bantu peoples	83	done	w05	351
 battle-of-thermopylae	Battle of Thermopylae	83	done	w06	372
+brahmins	Brahmin	83	done	w87	343
 byblos	Byblos	83	done	w07	377
 cape-horn	Cape Horn	83	done	w07	374
 celje	Celje	83	done	w07	367
@@ -3542,7 +3674,9 @@ ipswich	Ipswich	83	done	w14	293
 ismail-i	Ismail I	83	done	w15	370
 john-glenn	John Glenn	83	done	w15	358
 joseph-ii-holy-roman-emperor	Joseph II	83	done	w15	368
+judah	Kingdom of Judah	83	done	w87	308
 kama-river	Kama (river)	83	done	w15	275
+kano	Kano (city)	83	done	w87	346
 khufu	Khufu	83	done	w16	435
 loom	Loom	83	done	w17	417
 louis-daguerre	Louis Daguerre	83	done	w86	322
@@ -3638,12 +3772,14 @@ mamluk	Mamluk	82	done	w18	413
 minotaur	Minotaur	82	done	w18	391
 mirza-ghalib	Ghalib	82	done	w19	411
 mormonism	Mormonism	82	done	w86	396
+nara	Nara (city)	82	done	w87	293
 ninja	Ninja	82	done	w19	420
 o-canada	O Canada	82	done	w20	401
 oahu	Oʻahu	82	done	w20	443
 oedipus	Oedipus	82	done	w20	440
 oka-river	Oka (river)	82	done	w20	418
 oliver-goldsmith	Oliver Goldsmith	82	done	w20	457
+one-party-state	One-party state	82	thin	w87	
 ostrogoths	Ostrogoths	82	done	w20	411
 pachuca	Pachuca	82	done	w20	381
 palencia	Palencia	82	done	w20	431
@@ -3658,6 +3794,7 @@ pope-paul-iv	Pope Paul IV	82	done	w21	412
 pope-sylvester-ii	Pope Sylvester II	82	done	w21	378
 prague-spring	Prague Spring	82	done	w22	394
 province-of-albacete	Province of Albacete	82	done	w22	287
+reservoir	Reservoir	82	done	w87	289
 samos	Samos	82	done	w23	399
 santa-marta	Santa Marta	82	done	w23	307
 saxons	Saxons	82	done	w23	399
@@ -3704,11 +3841,13 @@ carlos-fuentes	Carlos Fuentes	81	done	w07	452
 chemical-weapons	Chemical weapon	81	done	w09	372
 christine-de-pizan	Christine de Pizan	81	done	w86	401
 christoph-willibald-gluck	Christoph Willibald Gluck	81	done	w09	352
+croats	Croats	81	done	w87	372
 douai	Douai	81	done	w10	378
 edward-heath	Edward Heath	81	done	w11	427
 el-cid	El Cid	81	done	w11	360
 evora	Évora	81	done	w11	363
 fontainebleau	Fontainebleau	81	done	w12	360
+francia	Francia	81	done	w87	393
 francisco-de-zurbaran	Francisco de Zurbarán	81	done	w12	344
 french-colonial-empire	French colonial empire	81	done	w12	395
 george-town-penang	George Town, Penang	81	done	w12	383
@@ -3720,6 +3859,7 @@ house-of-commons-of-the-united-kingdom	House of Commons of the United Kingdom	81
 humayun	Humayun	81	done	w14	374
 humboldt-university-of-berlin	Humboldt University of Berlin	81	done	w14	377
 isaiah	Isaiah	81	done	w15	451
+jaen	Jaén, Spain	81	done	w87	369
 jeju-island	Jeju Island	81	done	w15	400
 kairouan	Kairouan	81	done	w15	403
 kerch-strait	Kerch Strait	81	done	w16	370
@@ -3734,10 +3874,12 @@ maximilian-i-holy-roman-emperor	Maximilian I, Holy Roman Emperor	81	done	w18	410
 munich-agreement	Munich Agreement	81	done	w19	441
 murad-ii	Murad II	81	done	w19	391
 ogedei-khan	Ögedei Khan	81	done	w86	396
+olympia	Olympia, Greece	81	done	w87	397
 oswiecim	Oświęcim	81	done	w20	406
 peace-of-westphalia	Peace of Westphalia	81	done	w21	423
 pedro-ii-of-brazil	Pedro II of Brazil	81	done	w21	403
 pope-martin-v	Pope Martin V	81	done	w21	424
+populism	Populism	81	done	w87	312
 porfirio-diaz	Porfirio Díaz	81	done	w21	425
 reinhard-heydrich	Reinhard Heydrich	81	done	w22	394
 ronda	Ronda	81	done	w23	453
@@ -3781,6 +3923,7 @@ dornbirn	Dornbirn	80	done	w10	330
 fall-of-constantinople	Fall of Constantinople	80	done	w11	416
 fano	Fano	80	done	w11	345
 felix-dzerzhinsky	Felix Dzerzhinsky	80	done	w11	380
+finns	Finns	80	done	w87	375
 flag-of-denmark	Dannebrog	80	done	w12	366
 four-noble-truths	Four Noble Truths	80	done	w86	390
 frascati	Frascati	80	done	w12	348
@@ -3805,6 +3948,7 @@ jorge-amado	Jorge Amado	80	done	w15	456
 judaea	Judea	80	done	w15	457
 kalmar-union	Kalmar Union	80	done	w15	414
 khalifa-bin-zayed-al-nahyan	Khalifa bin Zayed Al Nahyan	80	done	w16	383
+kura-river	Kura (South Caucasus river)	80	done	w87	380
 latin-empire	Latin Empire	80	done	w86	409
 le-puy-en-velay	Le Puy-en-Velay	80	done	w17	330
 leopold-i-of-belgium	Leopold I of Belgium	80	done	w17	395
@@ -3834,14 +3978,17 @@ ptolemy-i-soter	Ptolemy I Soter	80	done	w22	375
 puranas	Puranas	80	done	w22	447
 robert-owen	Robert Owen	80	done	w22	447
 roman-law	Roman law	80	done	w22	440
+rupee	Rupee	80	done	w87	382
 saint-helier	St Helier	80	done	w23	435
 schaan	Schaan	80	done	w23	320
+seljuk-empire	Seljuk Empire	80	done	w87	354
 shahrisabz	Shahrisabz	80	done	w24	351
 shaivism	Shaivism	80	done	w24	389
 siege-warfare	Siege	80	done	w24	413
 stamford-connecticut	Stamford, Connecticut	80	done	w24	326
 taichung	Taichung	80	done	w25	353
 taormina	Taormina	80	done	w25	343
+thebes	Thebes, Egypt	80	done	w87	307
 trencin	Trenčín	80	done	w26	396
 triple-entente	Triple Entente	80	done	w26	424
 ujjain	Ujjain	80	done	w26	426
@@ -3926,10 +4073,12 @@ olympe-de-gouges	Olympe de Gouges	79	done	w20	428
 ostfold	Østfold	79	done	w20	326
 pancho-villa	Pancho Villa	79	done	w20	460
 paolo-veronese	Paolo Veronese	79	done	w20	424
+parliamentary-democracy	Parliamentary system	79	done	w87	360
 philip-ii-of-france	Philip II of France	79	done	w21	425
 philip-v-of-spain	Philip V of Spain	79	done	w21	426
 pope-john-xxii	Pope John XXII	79	done	w21	407
 pope-leo-iv	Pope Leo IV	79	done	w21	419
+protectorate	Protectorate	79	done	w87	370
 riau	Riau	79	done	w22	388
 roman-kingdom	Roman Kingdom	79	done	w86	405
 saint-basils-cathedral	Saint Basil's Cathedral	79	done	w23	454
@@ -3941,6 +4090,7 @@ scheldt	Scheldt	79	done	w23	421
 siemens	Siemens	79	done	w24	358
 silent-night	Silent Night	79	done	w24	412
 solar-cell	Solar cell	79	done	w24	394
+stainless-steel	Stainless steel	79	done	w87	270
 stirling	Stirling	79	done	w24	401
 susa	Susa	79	done	w25	348
 telemark	Telemark	79	done	w25	423
@@ -3950,6 +4100,7 @@ ulugh-beg	Ulugh Beg	79	done	w26	409
 union-flag	Union Jack	79	done	w26	443
 wheelbarrow	Wheelbarrow	79	done	w28	342
 willem-barentsz	Willem Barentsz	79	done	w86	407
+worcester	Worcester, England	79	done	w87	313
 zlin	Zlín	79	done	w28	349
 adige	Adige	78	done	w03	308
 alberto-fernandez	Alberto Fernández	78	thin	w03	living
@@ -3991,6 +4142,7 @@ first-sino-japanese-war	First Sino-Japanese War	78	done	w12	445
 foligno	Foligno	78	done	w12	417
 franz-von-papen	Franz von Papen	78	done	w12	427
 frederick-banting	Frederick Banting	78	done	w12	444
+fula	Fula people	78	done	w87	357
 gaeta	Gaeta	78	done	w12	439
 gubbio	Gubbio	78	done	w13	383
 hamad-bin-isa-al-khalifa	Hamad bin Isa Al Khalifa	78	thin	w13	living
@@ -4047,7 +4199,10 @@ war-of-the-spanish-succession	War of the Spanish Succession	78	done	w27	434
 western-new-guinea	Western New Guinea	78	done	w27	440
 wilhelmina-of-the-netherlands	Wilhelmina of the Netherlands	78	done	w28	418
 william-morris	William Morris	78	done	w28	373
+yoruba	Yoruba people	78	done	w87	329
+yurt	Yurt	78	done	w87	366
 zakopane	Zakopane	78	done	w28	384
+zamora	Zamora, Spain	78	done	w87	371
 almoravid-empire	Almoravid dynasty	77	done	w03	444
 altenburg	Altenburg	77	done	w03	395
 amaterasu	Amaterasu	77	done	w86	316
@@ -4093,6 +4248,7 @@ krak-des-chevaliers	Krak des Chevaliers	77	done	w16	458
 kufa	Kufa	77	done	w16	395
 lake-tana	Lake Tana	77	done	w17	413
 macedonia-region	Macedonia (region)	77	done	w18	341
+malays	Malays (ethnic group)	77	done	w87	340
 mercantilism	Mercantilism	77	done	w18	359
 mikhail-kalinin	Mikhail Kalinin	77	done	w19	405
 mount-paektu	Mount Paektu	77	done	w19	382
@@ -4102,6 +4258,7 @@ nablus	Nablus	77	done	w19	401
 nestor-makhno	Nestor Makhno	77	done	w19	391
 nikolai-bukharin	Nikolai Bukharin	77	done	w20	417
 oscar-arias	Óscar Arias	77	thin	w20	living
+parchment	Parchment	77	done	w87	355
 philips	Philips	77	done	w21	442
 phonograph	Phonograph	77	done	w21	430
 phrygia	Phrygia	77	done	w21	428
@@ -4115,6 +4272,7 @@ rashidun-caliphate	Rashidun Caliphate	77	done	w22	412
 robert-peel	Robert Peel	77	done	w23	445
 romanians	Romanians	77	done	w23	389
 saint-dominic	Dominic de Guzmán	77	done	w23	402
+saint-quentin	Saint-Quentin, Aisne	77	done	w87	349
 samia-suluhu-hassan	Samia Suluhu Hassan	77	thin	w23	living
 scipio-africanus	Scipio Africanus	77	done	w24	396
 sejong-the-great	Sejong the Great	77	done	w24	374
@@ -4146,17 +4304,21 @@ ashurbanipal	Ashurbanipal	76	done	w05	280
 bar-le-duc	Bar-le-Duc	76	done	w05	282
 battle-of-marathon	Battle of Marathon	76	done	w06	418
 bayonet	Bayonet	76	done	w08	427
+camphor	Camphor	76	done	w87	398
 chao-phraya-river	Chao Phraya River	76	done	w08	385
+charles-iv	Charles IV, Holy Roman Emperor	76	done	w87	400
 church-of-the-holy-sepulchre	Church of the Holy Sepulchre	76	done	w09	398
 clement-of-alexandria	Clement of Alexandria	76	done	w09	354
 cockburn-town	Cockburn Town	76	done	w09	269
 constantine-xi-palaiologos	Constantine XI Palaiologos	76	done	w09	352
 constantius-i	Constantius Chlorus	76	done	w09	457
 constantius-ii	Constantius II	76	done	w09	459
+direct-democracy	Direct democracy	76	done	w87	375
 djoser	Djoser	76	done	w10	386
 dodecanese	Dodecanese	76	done	w10	386
 donato-bramante	Donato Bramante	76	done	w10	417
 drava	Drava	76	done	w10	273
+dutch	Dutch people	76	done	w87	408
 eamon-de-valera	Éamon de Valera	76	done	w10	418
 elisha	Elisha	76	done	w11	426
 ellora-caves	Ellora Caves	76	done	w11	388
@@ -4181,6 +4343,7 @@ juan-guaido	Juan Guaidó	76	thin	w15	living
 kamakura	Kamakura	76	done	w15	415
 karelia	Karelia	76	done	w15	398
 kde-domov-muj	Kde domov můj	76	done	w16	314
+kimberley	Kimberley, South Africa	76	done	w87	410
 kingdom-of-the-two-sicilies	Kingdom of the Two Sicilies	76	done	w16	416
 kingston-ontario	Kingston, Ontario	76	done	w16	426
 kokand	Kokand	76	done	w16	428
@@ -4216,6 +4379,7 @@ san-miguel-de-tucuman	San Miguel de Tucumán	76	done	w23	383
 santa-fe-argentina	Santa Fe, Argentina	76	done	w23	274
 saul	Saul	76	done	w23	413
 second-punic-war	Second Punic War	76	done	w24	323
+self-determination	Self-determination	76	done	w87	418
 selim-iii	Selim III	76	done	w24	392
 serfdom	Serfdom	76	done	w23	432
 seth	Set (deity)	76	done	w24	425
@@ -4247,6 +4411,7 @@ anabaptism	Anabaptism	75	done	w05	431
 ardahan	Ardahan	75	done	w05	354
 artvin	Artvin	75	done	w05	316
 avalokitesvara	Avalokiteśvara	75	done	w05	362
+ayodhya	Ayodhya	75	done	w87	403
 balikesir	Balıkesir	75	done	w05	246
 bank-of-england	Bank of England	75	done	w05	336
 battle-of-austerlitz	Battle of Austerlitz	75	done	w06	369
@@ -4263,6 +4428,7 @@ courland	Courland	75	done	w09	355
 ctesiphon	Ctesiphon	75	done	w09	363
 edward-elgar	Edward Elgar	75	done	w10	403
 eliezer-ben-yehuda	Eliezer Ben-Yehuda	75	done	w11	403
+emirate	Emirate	75	done	w87	275
 eniac	ENIAC	75	done	w11	372
 essaouira	Essaouira	75	done	w11	383
 fergana-valley	Fergana Valley	75	done	w11	393
@@ -4408,6 +4574,7 @@ pope-clement-ii	Pope Clement II	74	done	w21	351
 pope-clement-iii	Pope Clement III	74	done	w21	359
 puntland	Puntland	74	done	w22	444
 puritans	Puritans	74	done	w22	397
+radiocarbon-dating	Radiocarbon dating	74	done	w87	397
 scottish-highlands	Scottish Highlands	74	done	w23	422
 second-french-empire	Second French Empire	74	done	w23	392
 second-spanish-republic	Second Spanish Republic	74	done	w86	323
@@ -4428,6 +4595,7 @@ tsetse-fly	Tsetse fly	74	done	w26	383
 upper-egypt	Upper Egypt	74	done	w26	394
 uppsala-university	Uppsala University	74	done	w27	377
 valentinian-i	Valentinian I	74	done	w27	375
+vienne	Vienne, Isère	74	done	w87	373
 war-on-terror	War on terror	74	done	w86	404
 warring-states-period	Warring States period	74	done	w27	373
 wessex	Wessex	74	done	w27	379
@@ -4448,6 +4616,7 @@ carl-philipp-emanuel-bach	Carl Philipp Emanuel Bach	73	done	w08	395
 charles-the-fat	Charles the Fat	73	done	w08	446
 circassians	Circassians	73	done	w09	369
 common-law	Common law	73	done	w09	406
+consul	Roman consul	73	done	w87	366
 eth-zurich	ETH Zurich	73	done	w11	315
 fiesole	Fiesole	73	done	w11	363
 frauenfeld	Frauenfeld	73	done	w12	410
@@ -4474,11 +4643,13 @@ llivia	Llívia	73	done	w17	336
 matthias-corvinus	Matthias Corvinus	73	done	w18	385
 max-frisch	Max Frisch	73	done	w18	381
 maximinus-thrax	Maximinus Thrax	73	done	w18	363
+medes	Medes	73	done	w87	412
 mehmed-iv	Mehmed IV	73	done	w18	336
 morlaix	Morlaix	73	thin	w19	
 mount-tambora	Mount Tambora	73	done	w19	383
 nanjing-massacre	Nanjing Massacre	73	done	w19	419
 neoplatonism	Neoplatonism	73	done	w19	431
+panini	Pāṇini	73	done	w87	409
 pannonia	Pannonia	73	done	w20	458
 parsis	Parsis	73	done	w21	431
 phidias	Phidias	73	done	w21	452
@@ -4498,6 +4669,7 @@ second-vatican-council	Second Vatican Council	73	done	w24	420
 shusha	Shusha	73	done	w24	328
 siege-of-leningrad	Siege of Leningrad	73	done	w86	352
 sigismund-holy-roman-emperor	Sigismund, Holy Roman Emperor	73	done	w24	425
+stained-glass	Stained glass	73	done	w87	402
 stephen-i-of-hungary	Stephen I of Hungary	73	done	w25	444
 sugarcane	Sugarcane	73	done	w25	345
 swindon	Swindon	73	done	w25	369
@@ -4506,6 +4678,7 @@ third-crusade	Third Crusade	73	done	w25	438
 tigranes-the-great	Tigranes the Great	73	done	w25	420
 todi	Todi	73	done	w26	446
 treaty-of-rome	Treaty of Rome	73	done	w26	398
+valerian	Valerian (emperor)	73	done	w87	415
 vedanta	Vedanta	73	done	w27	379
 venus-de-milo	Venus de Milo	73	done	w27	356
 walter-raleigh	Walter Raleigh	73	done	w27	397
@@ -4518,6 +4691,7 @@ alexander-stubb	Alexander Stubb	72	thin	w03	living
 alfred-dreyfus	Alfred Dreyfus	72	done	w03	373
 algerian-war	Algerian War	72	done	w03	366
 anagni	Anagni	72	done	w05	397
+argos	Argos, Peloponnese	72	done	w87	397
 atharvaveda	Atharvaveda	72	done	w05	416
 baal	Baal	72	done	w05	345
 battle-of-grunwald	Battle of Grunwald	72	done	w06	375
@@ -4607,6 +4781,7 @@ universal-postal-union	Universal Postal Union	72	done	w26	385
 valmiera	Valmiera	72	done	w27	386
 vatican-library	Vatican Library	72	done	w27	373
 warta	Warta	72	thin	w27	
+zhuangzi	Zhuang Zhou	72	done	w87	325
 zugdidi	Zugdidi	72	done	w28	396
 abdullah-i-of-jordan	Abdullah I of Jordan	71	done	w03	354
 aberdeenshire	Aberdeenshire	71	done	w03	444
@@ -4627,6 +4802,7 @@ battle-of-verdun	Battle of Verdun	71	done	w06	378
 bay-of-fundy	Bay of Fundy	71	done	w08	452
 berlin-conference	Berlin Conference	71	done	w08	426
 biloxi	Biloxi, Mississippi	71	done	w08	385
+brigade	Brigade	71	done	w87	403
 cell-theory	Cell theory	71	done	w08	351
 chagatai-language	Chagatai language	71	done	w08	437
 chinon	Chinon	71	done	w09	378
@@ -4701,6 +4877,7 @@ takamatsu	Takamatsu	71	done	w25	395
 tangerang	Tangerang	71	done	w25	410
 tartus	Tartus	71	done	w25	438
 the-canterbury-tales	The Canterbury Tales	71	done	w25	437
+tokugawa-shogunate	Tokugawa shogunate	71	done	w87	412
 tortosa	Tortosa	71	done	w26	335
 transoxiana	Transoxiana	71	done	w26	345
 tuapse	Tuapse	71	thin	w26	
@@ -4756,6 +4933,7 @@ herceg-novi	Herceg Novi	70	done	w14	407
 hiri-motu	Hiri Motu	70	done	w14	429
 house-of-windsor	House of Windsor	70	done	w86	429
 humayuns-tomb	Humayun's tomb	70	done	w14	442
+iglesias	Iglesias, Sardinia	70	done	w87	416
 imam-shamil	Imam Shamil	70	done	w14	426
 izmail	Izmail	70	done	w15	356
 jaffna	Jaffna	70	done	w15	327
@@ -4765,10 +4943,12 @@ joseph-bonaparte	Joseph Bonaparte	70	done	w15	341
 karl-kautsky	Karl Kautsky	70	done	w16	376
 kastamonu	Kastamonu	70	done	w16	308
 khanate-of-kazan	Khanate of Kazan	70	done	w86	411
+kizilirmak	Kızılırmak River	70	done	w87	372
 kollam	Kollam	70	done	w16	384
 kourou	Kourou	70	done	w16	379
 lower-bavaria	Lower Bavaria	70	done	w17	324
 magadha	Magadha	70	done	w17	401
+mani	Mani (prophet)	70	thin	w87	living
 marajo	Marajó	70	done	w18	374
 marduk	Marduk	70	done	w18	386
 masada	Masada	70	done	w18	378
@@ -4816,6 +4996,7 @@ afonso-i-of-portugal	Afonso I of Portugal	69	done	w03	333
 alexandra-feodorovna-alix-of-hesse	Alexandra Feodorovna (Alix of Hesse)	69	done	w03	402
 alfredo-stroessner	Alfredo Stroessner	69	done	w03	427
 ancient-olympic-games	Ancient Olympic Games	69	done	w05	382
+avars	Pannonian Avars	69	done	w87	409
 battle-of-tours	Battle of Tours	69	done	w06	360
 baudouin-of-belgium	Baudouin of Belgium	69	done	w06	383
 bejaia	Béjaïa	69	done	w08	362
@@ -4894,6 +5075,7 @@ setif	Sétif	69	done	w24	458
 shibam	Shibam	69	done	w24	416
 silistra	Silistra	69	done	w24	423
 sisak	Sisak	69	done	w24	421
+sling	Sling (weapon)	69	done	w87	379
 sobek	Sobek	69	done	w24	453
 solapur	Solapur	69	done	w24	441
 south-yemen	South Yemen	69	done	w24	398
@@ -4919,6 +5101,7 @@ william-tecumseh-sherman	William Tecumseh Sherman	69	done	w27	427
 aegukga	Aegukga	68	done	w03	400
 ahmed-sekou-toure	Ahmed Sékou Touré	68	done	w03	422
 amphora	Amphora	68	done	w05	344
+angles	Angles (tribe)	68	done	w87	326
 antequera	Antequera	68	done	w05	362
 armagh	Armagh	68	done	w05	375
 arturo-toscanini	Arturo Toscanini	68	done	w05	357
@@ -4937,6 +5120,7 @@ canusium	Canosa di Puglia	68	done	w08	432
 capitoline-hill	Capitoline Hill	68	done	w08	418
 carloforte	Carloforte	68	done	w08	372
 casale-monferrato	Casale Monferrato	68	done	w08	456
+conscription	Conscription	68	done	w87	340
 county-clare	County Clare	68	done	w09	387
 cuttack	Cuttack	68	done	w09	347
 dina-boluarte	Dina Boluarte	68	thin	w10	living
@@ -4978,6 +5162,7 @@ jusepe-de-ribera	Jusepe de Ribera	68	done	w86	393
 kaifeng	Kaifeng	68	done	w15	376
 kasimov	Kasimov	68	done	w16	322
 kathmandu-valley	Kathmandu Valley	68	done	w15	276
+kharijites	Kharijites	68	done	w87	327
 kizlyar	Kizlyar	68	done	w16	263
 kolobrzeg	Kołobrzeg	68	done	w16	393
 lake-mweru	Lake Mweru	68	done	w17	398
@@ -5073,6 +5258,7 @@ ferdinand-lassalle	Ferdinand Lassalle	67	done	w11	415
 first-indochina-war	First Indochina War	67	done	w12	399
 first-nagorno-karabakh-war	First Nagorno-Karabakh War	67	done	w12	399
 fuhrer	Führer	67	done	w12	370
+galicia	Galicia (Eastern Europe)	67	done	w87	339
 giorgione	Giorgione	67	done	w12	422
 giovanni-battista-tiepolo	Giovanni Battista Tiepolo	67	done	w12	424
 goppingen	Göppingen	67	done	w13	379
@@ -5095,6 +5281,7 @@ jura-mountains	Jura Mountains	67	done	w15	411
 karl-friedrich-schinkel	Karl Friedrich Schinkel	67	done	w86	410
 kassaman	Kassaman	67	done	w15	316
 khafre	Khafre	67	done	w16	392
+kingdom-of-castile	Kingdom of Castile	67	done	w87	372
 kofu	Kōfu	67	done	w16	353
 kota-bharu	Kota Bharu	67	done	w16	350
 kyiv-pechersk-lavra	Kyiv Pechersk Lavra	67	done	w16	384
@@ -5198,6 +5385,7 @@ george-eastman	George Eastman	66	done	w86	391
 george-i-of-greece	George I of Greece	66	done	more1	
 glorious-revolution	Glorious Revolution	66	done	w13	369
 goliath	Goliath	66	done	w13	371
+grand-canal	Grand Canal (China)	66	done	w87	340
 green-revolution	Green Revolution	66	done	w13	367
 hallein	Hallein	66	done	w13	341
 hanafi-school	Hanafi school	66	done	w13	359
@@ -5205,6 +5393,7 @@ helmand-river	Helmand River	66	done	w14	325
 herisau	Herisau	66	done	w14	334
 hong-kong-island	Hong Kong Island	66	done	w14	422
 howard-florey	Howard Florey	66	done	w14	392
+hutu	Hutu	66	done	w87	322
 ivangorod	Ivangorod	66	done	w15	449
 james-frazer	James George Frazer	66	done	w15	392
 janos-kadar	János Kádár	66	done	w15	382
@@ -5335,6 +5524,7 @@ hoplite	Hoplite	65	done	w14	417
 interwar-period	Interwar period	65	done	w86	409
 jacobin-club	Jacobins	65	done	w15	388
 jeremiah	Jeremiah	65	done	w15	444
+jhelum	Jhelum River	65	done	w87	263
 joseph-i-holy-roman-emperor	Joseph I, Holy Roman Emperor	65	done	w15	403
 juho-kusti-paasikivi	Juho Kusti Paasikivi	65	done	w15	407
 kagera-river	Kagera River	65	done	w15	363
@@ -5421,6 +5611,7 @@ aachen-cathedral	Aachen Cathedral	64	done	w03	362
 adnan-menderes	Adnan Menderes	64	done	w03	386
 agora	Agora	64	done	w03	316
 akhaltsikhe	Akhaltsikhe	64	done	w03	374
+akkad	Akkad (city)	64	done	w87	305
 alcaeus	Alcaeus	64	done	w03	434
 althing	Althing	64	done	w03	392
 american-frontier	American frontier	64	done	w86	407
@@ -5438,6 +5629,7 @@ beer-hall-putsch	Beer Hall Putsch	64	done	w08	360
 berchtesgaden	Berchtesgaden	64	done	w08	297
 bernardo-houssay	Bernardo Houssay	64	done	w08	438
 bhagalpur	Bhagalpur	64	done	w08	291
+bicameral-legislature	Bicameralism	64	done	w87	304
 bingen-am-rhein	Bingen am Rhein	64	done	w08	329
 booker-t-washington	Booker T. Washington	64	done	w08	375
 candlemas	Candlemas	64	done	w86	408
@@ -5486,6 +5678,7 @@ jan-palach	Jan Palach	64	done	w15	362
 justin-i	Justin I	64	done	w15	386
 kangxi-emperor	Kangxi Emperor	64	done	w15	413
 khanate-of-sibir	Khanate of Sibir	64	done	w86	396
+kingdom-of-israel	Kingdom of Israel (Samaria)	64	done	w87	351
 lajos-kossuth	Lajos Kossuth	64	done	w17	430
 lake-malaren	Mälaren	64	done	w17	399
 lancaster-pennsylvania	Lancaster, Pennsylvania	64	done	w17	342
@@ -5545,6 +5738,7 @@ zeami-motokiyo	Zeami Motokiyo	64	done	w28	410
 zenobia	Zenobia	64	done	w28	420
 znojmo	Znojmo	64	done	w28	369
 abd-el-krim	Abd el-Krim	63	done	w03	414
+achaeans-achaea	Achaeans (tribe)	63	done	w87	351
 albert-luthuli	Albert Luthuli	63	done	w03	428
 almagest	Almagest	63	done	w03	396
 amadeo-i-of-spain	Amadeo I of Spain	63	done	w03	374
@@ -5556,6 +5750,7 @@ aung-san	Aung San	63	done	w05	408
 battle-of-karbala	Battle of Karbala	63	done	w06	375
 beqaa-valley	Beqaa Valley	63	done	w08	404
 biladi-biladi-biladi	Biladi, Biladi, Biladi	63	done	w08	302
+bosnia	Bosnia (region)	63	done	w87	267
 bruneck	Bruneck	63	done	w08	326
 bulgars	Bulgars	63	done	w08	380
 burushaski	Burushaski	63	done	w08	460
@@ -5589,6 +5784,7 @@ gordian-ii	Gordian II	63	done	w13	424
 gunzburg	Günzburg	63	done	w13	282
 gustrow	Güstrow	63	done	w13	332
 harran	Harran	63	done	w13	348
+hausa	Hausa people	63	done	w87	321
 heliopolis-ancient-egypt	Heliopolis (ancient Egypt)	63	done	w15	452
 hephthalites	Hephthalites	63	done	w15	414
 hodeidah	Hodeidah	63	done	w15	388
@@ -5608,6 +5804,7 @@ kexholm	Priozersk	63	done	w16	346
 komotini	Komotini	63	done	w16	373
 kothen	Köthen	63	done	w16	328
 kshatriya	Kshatriya	63	done	w16	409
+kushite-empire	Kingdom of Kush	63	done	w87	320
 lake-ohrid	Lake Ohrid	63	done	w17	364
 lake-zurich	Lake Zurich	63	done	w17	361
 lalitpur-nepal	Lalitpur, Nepal	63	done	w17	409
@@ -5618,6 +5815,7 @@ manuel-i-of-portugal	Manuel I of Portugal	63	done	w18	339
 margaret-i-of-denmark	Margaret I of Denmark	63	done	w18	404
 marija-gimbutas	Marija Gimbutas	63	done	w18	396
 maritsa	Maritsa	63	done	w18	330
+marne	Marne (river)	63	done	w87	370
 menes	Menes	63	done	w18	412
 mohammad-najibullah	Mohammad Najibullah	63	done	w19	369
 narni	Narni	63	done	w19	394
@@ -5700,6 +5898,7 @@ cato-the-younger	Cato the Younger	62	done	w08	394
 cfa-franc	CFA franc	62	done	w08	327
 charles-bridge	Charles Bridge	62	done	w08	317
 confederation-of-the-rhine	Confederation of the Rhine	62	done	w09	422
+county-wexford	County Wexford	62	done	w87	284
 coutances	Coutances	62	thin	w09	
 cree	Cree	62	done	w09	389
 crusader-states	Crusader states	62	done	w09	432
@@ -5764,6 +5963,7 @@ puno	Puno	62	thin	w22
 qadi	Qadi	62	done	w22	381
 qarshi	Qarshi	62	done	w22	267
 rainier-iii-prince-of-monaco	Rainier III of Monaco	62	done	w22	353
+ravi	Ravi River	62	done	w87	301
 red-river-asia	Red River (Asia)	62	done	w22	318
 river-clyde	River Clyde	62	done	w22	372
 roermond	Roermond	62	done	w22	285
@@ -5814,6 +6014,7 @@ bal-gangadhar-tilak	Bal Gangadhar Tilak	61	done	w06	388
 baptism-of-jesus	Baptism of Jesus	61	done	w86	321
 battle-of-kosovo	Battle of Kosovo	61	done	w06	438
 battle-of-the-yarmuk	Battle of the Yarmuk	61	done	w06	404
+baza	Baza, Granada	61	done	w87	350
 bilhorod-dnistrovskyi	Bilhorod-Dnistrovskyi	61	done	w08	336
 boeotia	Boeotia	61	done	w08	358
 book-of-the-dead	Book of the Dead	61	done	w86	319
@@ -5855,6 +6056,7 @@ hispania	Hispania	61	done	w16	380
 hor-aha	Hor-Aha	61	done	w16	429
 ingelheim-am-rhein	Ingelheim am Rhein	61	done	w16	351
 ismail-omar-guelleh	Ismaïl Omar Guelleh	61	thin	w16	living
+israelites	Israelites	61	done	w87	401
 jagiellonian-dynasty	Jagiellonian dynasty	61	done	w16	385
 james-iv-of-scotland	James IV	61	done	w16	441
 jamestown	Jamestown	61	done	w16	374
@@ -5889,6 +6091,7 @@ national-peoples-congress	National People's Congress	61	done	w19	380
 nellore	Nellore	61	done	w19	364
 neustrelitz	Neustrelitz	61	done	w19	362
 nimrud	Nimrud	61	done	w19	373
+oghuz-turks	Oghuz Turks	61	done	w87	404
 omo-river	Omo River	61	done	w20	432
 orihuela	Orihuela	61	done	w20	404
 oscar-romero	Óscar Romero	61	done	w20	441
@@ -5897,6 +6100,7 @@ passion-of-jesus	Passion of Jesus	61	done	w21	393
 pasto	Pasto, Colombia	61	done	w20	408
 paul-doumer	Paul Doumer	61	done	more1	
 prakrit	Prakrit	61	done	w22	356
+punic-empire	Ancient Carthage	61	done	w87	421
 pytheas	Pytheas	61	done	w22	330
 ram-baran-yadav	Ram Baran Yadav	61	thin	w22	living
 ratzeburg	Ratzeburg	61	done	w22	323
@@ -6096,6 +6300,7 @@ ani	Ani	59	done	w06	398
 aquifer	Aquifer	59	done	w06	411
 arthur-evans	Arthur Evans	59	done	w06	423
 austrian-peoples-party	Austrian People's Party	59	done	w06	418
+aymara	Aymara people	59	done	w87	392
 bantustan	Bantustan	59	done	w06	451
 basf	BASF	59	done	w06	423
 bathsheba	Bathsheba	59	done	w06	370
@@ -6111,6 +6316,7 @@ charites	Charites	59	done	w08	372
 chateaubriant	Châteaubriant	59	done	w09	382
 cheka	Cheka	59	done	w09	355
 chesapeake-bay	Chesapeake Bay	59	done	w09	357
+civil-law	Civil law (legal system)	59	done	w87	383
 comanche	Comanche	59	done	w09	416
 communist-party-of-vietnam	Communist Party of Vietnam	59	done	w09	392
 county-antrim	County Antrim	59	done	w09	364
@@ -6187,6 +6393,7 @@ river-trent	River Trent	59	done	w23	451
 rose-of-lima	Rose of Lima	59	done	w23	412
 russian-provisional-government	Russian Provisional Government	59	done	w23	448
 rwenzori-mountains	Rwenzori Mountains	59	done	w23	407
+safi-morocco	Safi, Morocco	59	done	w87	365
 saint-kitts	Saint Kitts	59	done	w23	370
 salzwedel	Salzwedel	59	done	w23	383
 sam-houston	Sam Houston	59	done	w23	390
@@ -6250,6 +6457,7 @@ canal-du-midi	Canal du Midi	58	done	w08	444
 carol-i-of-romania	Carol I of Romania	58	done	w08	392
 castel-santangelo	Castel Sant'Angelo	58	done	w08	407
 chaldean-empire	Neo-Babylonian Empire	58	done	w08	422
+chaldean-tribes	Chaldea	58	done	w87	418
 chen-shui-bian	Chen Shui-bian	58	thin	w09	living
 cherrapunji	Cherrapunji	58	done	w09	316
 christian-ii-of-denmark	Christian II of Denmark	58	done	w09	382
@@ -6330,6 +6538,7 @@ naval-blockade	Blockade	58	done	w19	402
 nikolai-yezhov	Nikolai Yezhov	58	done	w19	391
 nogent-le-rotrou	Nogent-le-Rotrou	58	done	w20	262
 odawara	Odawara	58	done	w20	412
+old-persian	Old Persian	58	done	w87	356
 onon-river	Onon (river)	58	thin	w20	
 opium-wars	Opium Wars	58	done	w20	391
 orlande-de-lassus	Orlando di Lasso	58	done	w20	349
@@ -6345,6 +6554,7 @@ ptolemaic-kingdom	Ptolemaic Kingdom	58	done	w22	382
 raetia	Raetia	58	done	w22	398
 rajgir	Rajgir	58	done	w22	342
 ramesses-iii	Ramesses III	58	done	w22	374
+republicanism	Republicanism	58	done	w87	387
 roxana	Roxana	58	done	w23	405
 russification	Russification	58	done	w23	389
 sabac	Šabac	58	done	w23	422
@@ -6452,11 +6662,13 @@ kapuas-river	Kapuas River	57	done	w16	346
 karakalpaks	Karakalpaks	57	done	w16	397
 karakorum	Karakorum	57	done	w16	426
 kasubi-tombs	Kasubi Tombs	57	done	w16	410
+katanga	Katanga Province	57	done	w87	293
 keoladeo-national-park	Keoladeo National Park	57	done	w16	416
 khanate-of-bukhara	Khanate of Bukhara	57	done	w86	354
 khanty	Khanty	57	done	w16	403
 kharg-island	Kharg Island	57	done	w16	389
 kinkaku-ji	Kinkaku-ji	57	done	w16	373
+kish	Kish (Sumer)	57	done	w87	366
 konstantin-pats	Konstantin Päts	57	done	w16	444
 korcula	Korčula	57	done	w16	385
 kulmbach	Kulmbach	57	done	w16	377
@@ -6543,6 +6755,7 @@ willem-drees	Willem Drees	57	done	w28	365
 william-wilberforce	William Wilberforce	57	done	w28	409
 zaria	Zaria	57	done	w28	391
 zhanjiang	Zhanjiang	57	done	w28	446
+afar	Afar people	56	done	w87	410
 aghlabid-dynasty	Aghlabid dynasty	56	done	w03	370
 agustin-de-iturbide	Agustín de Iturbide	56	done	w03	425
 alfonso-garcia-robles	Alfonso García Robles	56	thin	w03	
@@ -6572,6 +6785,7 @@ chlothar-ii	Chlothar II	56	done	w09	368
 christian-viii-of-denmark	Christian VIII	56	done	w09	365
 columba	Columba	56	done	w09	379
 corpus-juris-civilis	Corpus Juris Civilis	56	done	w09	400
+corte	Corte, Haute-Corse	56	thin	w87	
 coxs-bazar	Cox's Bazar	56	done	w09	299
 cybele	Cybele	56	done	w10	341
 david-alfaro-siqueiros	David Alfaro Siqueiros	56	done	w10	335
@@ -6630,6 +6844,7 @@ lake-neuchatel	Lake Neuchâtel	56	done	w17	423
 languedoc	Languedoc	56	done	w17	382
 latgale	Latgale	56	done	w17	399
 le-locle	Le Locle	56	done	w17	399
+legalism	Legalism (Chinese philosophy)	56	done	w87	351
 lend-lease	Lend-Lease	56	done	w17	424
 lin-biao	Lin Biao	56	done	w17	422
 linear-b	Linear B	56	done	w17	440
@@ -6639,6 +6854,7 @@ malik-shah-i	Malik-Shah I	56	done	w18	389
 mamallapuram	Mamallapuram	56	done	w18	321
 manuel-l-quezon	Manuel L. Quezon	56	done	w18	354
 margarita-island	Margarita Island	56	done	w18	362
+mari	Mari, Syria	56	done	w87	382
 mauren	Mauren	56	thin	w18	
 menelik-ii	Menelik II	56	done	w18	415
 mercator-projection	Mercator projection	56	done	w18	390
@@ -6689,6 +6905,7 @@ ubs	UBS	56	done	w26	422
 university-of-freiburg	University of Freiburg	56	done	w26	389
 vajiravudh	Vajiravudh	56	done	w26	424
 valentinian-ii	Valentinian II	56	done	w27	425
+varna	Varna (Hinduism)	56	done	w87	398
 vladimir-ii-monomakh	Vladimir II Monomakh	56	done	w27	410
 w-arthur-lewis	W. Arthur Lewis	56	done	w27	431
 william-iii-of-the-netherlands	William III of the Netherlands	56	done	w28	375
@@ -6706,7 +6923,9 @@ all-india-muslim-league	All-India Muslim League	55	done	w03	399
 andronikos-ii-palaiologos	Andronikos II Palaiologos	55	done	w06	336
 antanas-smetona	Antanas Smetona	55	done	w06	428
 apelles	Apelles	55	done	w06	423
+apis	Apis (deity)	55	done	w87	395
 arquebus	Arquebus	55	done	w06	404
+astorga	Astorga, Spain	55	done	w87	339
 augustus-iii	Augustus III of Poland	55	done	w06	427
 auld-lang-syne	Auld Lang Syne	55	done	w06	456
 ayutthaya-kingdom	Ayutthaya Kingdom	55	done	w06	435
@@ -6744,6 +6963,7 @@ etruria	Etruria	55	done	w12	404
 federal-republic-of-central-america	Federal Republic of Central America	55	done	w12	407
 fidesz	Fidesz	55	done	w12	381
 firth-of-forth	Firth of Forth	55	done	w12	394
+fishing-net	Fishing net	55	done	w87	353
 frederick-vii-of-denmark	Frederick VII of Denmark	55	done	w12	386
 frederick-william-ii-of-prussia	Frederick William II of Prussia	55	done	w12	357
 gaius-maecenas	Gaius Maecenas	55	done	w12	348
@@ -6828,7 +7048,9 @@ sicilian-vespers	Sicilian Vespers	55	done	w24	434
 sigismund-ii-augustus	Sigismund II Augustus	55	done	w24	424
 sikasso	Sikasso	55	done	w24	341
 soca	Soča	55	done	w24	375
+social-darwinism	Social Darwinism	55	done	w87	414
 stepan-razin	Stenka Razin	55	done	w25	408
+subsidy	Subsidy	55	thin	w87	
 surrender-of-japan	Surrender of Japan	55	done	w25	409
 tarazona	Tarazona	55	thin	w25	
 the-second-sex	The Second Sex	55	done	w25	429
@@ -6837,6 +7059,7 @@ thomas-newcomen	Thomas Newcomen	55	done	w86	402
 tien-quan-ca	Tiến quân ca	55	done	w26	363
 tiglath-pileser-iii	Tiglath-Pileser III	55	done	w26	399
 tiryns	Tiryns	55	done	w26	405
+total-war	Total war	55	done	w87	360
 treaty-of-saint-germain-en-laye-1919	Treaty of Saint-Germain-en-Laye (1919)	55	done	w26	407
 treaty-of-san-francisco	Treaty of San Francisco	55	done	w26	454
 vila-velha	Vila Velha	55	done	w27	390
@@ -6875,6 +7098,7 @@ bad-arolsen	Bad Arolsen	54	done	w06	339
 bad-mergentheim	Bad Mergentheim	54	done	w06	302
 balaguer	Balaguer	54	thin	w06	
 balingen	Balingen	54	done	w06	327
+barda	Barda, Azerbaijan	54	done	w87	357
 battle-of-issus	Battle of Issus	54	done	w06	350
 belozersk	Belozersk	54	done	w08	365
 berwick-upon-tweed	Berwick-upon-Tweed	54	done	w08	412
@@ -6937,6 +7161,7 @@ jacobitism	Jacobitism	54	done	w17	444
 jean-claude-duvalier	Jean-Claude Duvalier	54	done	w17	378
 jerash	Jerash	54	done	w17	369
 kargil-war	Kargil War	54	done	w17	430
+khoekhoe	Khoekhoe	54	done	w87	360
 king-james-version	King James Version	54	done	w17	410
 kingdom-of-kongo	Kingdom of Kongo	54	done	w17	415
 kingdom-of-lombardy-venetia	Kingdom of Lombardy–Venetia	54	done	w17	373
@@ -6964,6 +7189,7 @@ pathankot	Pathankot	54	done	w20	391
 pehr-evind-svinhufvud	Pehr Evind Svinhufvud	54	done	w21	441
 perth-amboy	Perth Amboy, New Jersey	54	done	w21	374
 peter-behrens	Peter Behrens	54	done	w21	424
+pietism	Pietism	54	done	w87	331
 ptolemy-iv-philopator	Ptolemy IV Philopator	54	done	w22	409
 puno-region	Department of Puno	54	done	w22	407
 qabala	Qabala	54	done	w22	317
@@ -7008,6 +7234,7 @@ victor-horta	Victor Horta	54	done	w27	458
 vilnius-university	Vilnius University	54	done	w27	408
 volhynia	Volhynia	54	done	w27	395
 wannsee-conference	Wannsee Conference	54	done	w27	451
+war-reparations	War reparations	54	done	w87	386
 weil-der-stadt	Weil der Stadt	54	done	w27	299
 williamsburg-virginia	Williamsburg, Virginia	54	done	w27	386
 windward-islands	Windward Islands	54	done	w27	299
@@ -7019,6 +7246,7 @@ absheron-peninsula	Absheron Peninsula	53	done	w03	294
 abu-muslim	Abu Muslim	53	done	w03	423
 agesilaus-ii	Agesilaus II	53	done	w03	449
 ahab	Ahab	53	done	w03	337
+alalia	Aléria	53	done	w87	327
 albrecht-von-wallenstein	Albrecht von Wallenstein	53	done	w03	444
 alexander-of-greece	Alexander of Greece	53	done	w03	448
 alzey	Alzey	53	done	w03	405
@@ -7074,11 +7302,13 @@ frederick-ii-of-denmark	Frederick II of Denmark	53	done	w17	423
 gallia-belgica	Gallia Belgica	53	done	w17	434
 geoffrey-plantagenet-count-of-anjou	Geoffrey V of Anjou	53	done	w17	450
 georg-forster	Georg Forster	53	done	w17	430
+george-curzon	George Curzon, 1st Marquess Curzon of Kedleston	53	done	w87	354
 georges-de-la-tour	Georges de La Tour	53	done	w17	435
 gerald-durrell	Gerald Durrell	53	done	w17	400
 glauchau	Glauchau	53	thin	w17	
 glomma	Glomma	53	thin	w17	
 good-friday-agreement	Good Friday Agreement	53	done	w17	419
+governorate	Governorate (Russia)	53	done	w87	317
 greco-bactrian-kingdom	Greco-Bactrian Kingdom	53	done	w17	426
 greiz	Greiz	53	done	w17	331
 guayas-province	Guayas Province	53	done	w17	339
@@ -7092,6 +7322,7 @@ harjedalen	Härjedalen	53	done	w17	391
 harmonia	Harmonia	53	done	w17	450
 harsha	Harsha	53	done	w17	384
 herzberg-am-harz	Herzberg am Harz	53	done	w17	364
+hormuz	Hormuz Island	53	done	w87	319
 hussite-wars	Hussite Wars	53	done	w17	454
 ilocos	Ilocos Region	53	done	w17	415
 information-age	Information Age	53	done	w86	295
@@ -7322,6 +7553,7 @@ livingstone-zambia	Livingstone, Zambia	52	done	w19	381
 longmen-grottoes	Longmen Grottoes	52	done	w19	436
 louis-ii-of-hungary	Louis II of Hungary	52	done	w19	404
 macedonia-roman-province	Macedonia (Roman province)	52	done	w19	406
+maharaja	Maharaja	52	done	w87	326
 manabi-province	Manabí Province	52	thin	w19	
 mary-baker-eddy	Mary Baker Eddy	52	done	w86	329
 masovia	Mazovia	52	done	w19	380
@@ -7343,6 +7575,7 @@ nyaya	Nyaya	52	done	w20	410
 nymphenburg-palace	Nymphenburg Palace	52	done	w20	456
 oireachtas	Oireachtas	52	done	w20	421
 operation-torch	Operation Torch	52	done	w20	423
+oromo	Oromo people	52	done	w87	327
 orosius	Orosius	52	done	w20	427
 osaka-castle	Osaka Castle	52	done	w20	438
 our-lady-of-guadalupe	Our Lady of Guadalupe	52	done	w20	442
@@ -7359,6 +7592,7 @@ pirot	Pirot	52	done	w21	366
 plaek-phibunsongkhram	Plaek Phibunsongkhram	52	done	w21	384
 polio-vaccine	Polio vaccine	52	done	w21	354
 polynesians	Polynesians	52	done	w21	342
+pontoon-bridge	Pontoon bridge	52	done	w87	371
 principate	Principate	52	done	w22	423
 pythia	Pythia	52	done	w22	449
 quipu	Quipu	52	done	w22	420
@@ -7540,6 +7774,7 @@ mohammad-daoud-khan	Mohammad Daoud Khan	51	done	w20	384
 nasir-khusraw	Nasir Khusraw	51	done	w20	436
 nghe-an-province	Nghệ An province	51	thin	w20	
 ninh-binh-province	Ninh Bình province	51	thin	w20	
+nome	Nome (Egypt)	51	done	w87	343
 north-china	North China	51	thin	w20	
 novhorod-siverskyi	Novhorod-Siverskyi	51	done	w20	393
 occupation-of-japan	Occupation of Japan	51	done	w20	427
@@ -7675,6 +7910,7 @@ eugene-v-debs	Eugene V. Debs	50	done	w20	418
 faisal-ii-of-iraq	Faisal II	50	done	w20	405
 faizabad	Faizabad	50	done	w20	402
 first-anglo-afghan-war	First Anglo-Afghan War	50	done	w20	398
+frederick-william-elector-of-brandenburg	Frederick William, the Great Elector	50	done	w87	358
 fritzlar	Fritzlar	50	done	w20	423
 fulda-river	Fulda (river)	50	thin	w20	
 gabriel-narutowicz	Gabriel Narutowicz	50	done	w20	428
@@ -7760,13 +7996,16 @@ montereau-fault-yonne	Montereau-Fault-Yonne	50	done	w21	347
 mortagne-au-perche	Mortagne-au-Perche	50	thin	w21	
 muhammad-ahmad	Muhammad Ahmad	50	done	w21	407
 mukalla	Mukalla	50	done	w21	363
+mungo-park	Mungo Park (explorer)	50	done	w87	314
 n-f-s-grundtvig	N. F. S. Grundtvig	50	done	w21	439
 nafud	Nafud desert	50	done	w21	280
 najera	Nájera	50	done	w21	374
 naqsh-e-rostam	Naqsh-e Rostam	50	done	w21	427
 nero-claudius-drusus	Nero Claudius Drusus	50	done	w22	436
+nestor	Nestor (mythology)	50	done	w87	378
 nikephoros-iii-botaneiates	Nikephoros III Botaneiates	50	done	w22	376
 nikola-i-of-montenegro	Nicholas I of Montenegro	50	done	w22	395
+north-channel	North Channel (Great Britain and Ireland)	50	done	w87	274
 november-uprising	November Uprising	50	done	w22	416
 nur-jahan	Nur Jahan	50	done	w22	449
 o-sole-mio	'O sole mio	50	done	w22	350
@@ -7806,10 +8045,12 @@ sino-vietnamese-war	Sino-Vietnamese War	50	done	w24	400
 sognefjord	Sognefjord	50	done	w24	401
 southern-african-development-community	Southern African Development Community	50	done	w24	415
 stefan-dusan	Stefan Dušan	50	done	w24	415
+struma	Struma (river)	50	done	w87	404
 sublime-porte	Sublime Porte	50	done	w25	378
 taha-hussein	Taha Hussein	50	done	w25	443
 tahirid-dynasty	Tahirid dynasty	50	done	w25	403
 takht-e-soleyman	Takht-e Soleymān	50	done	w25	393
+talent	Talent (measurement)	50	done	w87	330
 tanguts	Tangut people	50	done	w25	440
 tapa-estonia	Tapa, Estonia	50	done	w25	368
 tecumseh	Tecumseh	50	done	w25	423
@@ -7846,6 +8087,7 @@ al-mutasim	Al-Mu'tasim	49	done	w22	381
 alfonso-viii	Alfonso VIII of Castile	49	done	w22	355
 aloysius-gonzaga	Aloysius Gonzaga	49	done	w22	388
 amadeus-viii-duke-of-savoy	Amadeus VIII of Savoy	49	done	w22	399
+amazon	Amazon basin	49	held	w87	
 ambrogio-lorenzetti	Ambrogio Lorenzetti	49	done	w22	362
 amenemhat-i	Amenemhat I	49	done	w22	368
 anglo-dutch-wars	Anglo-Dutch wars	49	done	w22	399
@@ -7883,6 +8125,7 @@ charles-i-of-hungary	Charles I of Hungary	49	done	w22	433
 chiang-rai	Chiang Rai	49	done	w22	402
 conrad-i-of-germany	Conrad I of Germany	49	done	w22	433
 continental-system	Continental System	49	done	w22	434
+customs-union	Customs union	49	done	w87	267
 dahshur	Dahshur	49	done	w22	363
 dal-riata	Dál Riata	49	done	w22	366
 daroca	Daroca	49	done	w22	355
@@ -7894,6 +8137,7 @@ dirty-war	Dirty War	49	done	w22	429
 dissolution-of-czechoslovakia	Dissolution of Czechoslovakia	49	done	w22	427
 djemal-pasha	Djemal Pasha	49	done	w22	409
 dominate	Dominate	49	done	w22	361
+double-entry-bookkeeping	Double-entry bookkeeping	49	done	w87	452
 einhard	Einhard	49	done	w22	407
 el-fasher	El Fasher	49	done	w22	313
 emma-of-normandy	Emma of Normandy	49	done	w22	405
@@ -7956,6 +8200,7 @@ lucretia	Lucretia	49	done	w23	358
 madara-rider	Madara Rider	49	done	w23	370
 mahajanga	Mahajanga	49	done	w23	396
 manbij	Manbij	49	done	w23	421
+mandinka	Mandinka people	49	done	w87	311
 marc-antoine-charpentier	Marc-Antoine Charpentier	49	done	w23	417
 maria-carolina-of-austria	Maria Carolina of Austria	49	done	w23	381
 marthas-vineyard	Martha's Vineyard	49	done	w23	406
@@ -7984,6 +8229,7 @@ pargali-ibrahim-pasha	Pargalı Ibrahim Pasha	49	done	w23	434
 parmigianino	Parmigianino	49	done	w23	423
 pattadakal	Pattadakal	49	done	w23	385
 peisistratus	Pisistratus	49	done	w23	411
+peten	Petén Department	49	held	w87	
 pomaks	Pomaks	49	done	w23	403
 ponce-puerto-rico	Ponce, Puerto Rico	49	done	w23	420
 porrentruy	Porrentruy	49	done	w23	448
@@ -8025,6 +8271,7 @@ treaty-of-nystad	Treaty of Nystad	49	done	w26	371
 treaty-of-turkmenchay	Treaty of Turkmenchay	49	done	w26	399
 trinity-lavra-of-st-sergius	Trinity Lavra of St. Sergius	49	done	w26	414
 uherske-hradiste	Uherské Hradiště	49	done	w26	377
+universal-suffrage	Universal suffrage	49	done	w87	297
 urnes-stave-church	Urnes Stave Church	49	done	w26	400
 vaishya	Vaishya	49	thin	w27	
 vasily-ii-of-moscow	Vasily II of Moscow	49	done	w27	377
@@ -8095,6 +8342,7 @@ decembrists	Decembrist revolt	48	done	w24	445
 dies-irae	Dies irae	48	done	w24	390
 dresden-frauenkirche	Frauenkirche, Dresden	48	done	w24	443
 east-frisia	East Frisia	48	done	w24	445
+egyptians	Egyptians	48	done	w87	340
 emil-hacha	Emil Hácha	48	done	w24	411
 enguri	Enguri	48	thin	w24	
 ernest-augustus-king-of-hanover	Ernest Augustus, King of Hanover	48	done	w24	450
@@ -8124,6 +8372,7 @@ hofuf	Hofuf	48	done	w24	346
 hudsons-bay-company	Hudson's Bay Company	48	done	w24	370
 hussein-bin-ali-king-of-hejaz	Hussein, King of Hejaz	48	done	w24	411
 ifriqiya	Ifriqiya	48	done	w24	336
+indigo	Indigo dye	48	done	w87	296
 indonesian-national-revolution	Indonesian National Revolution	48	done	w24	404
 isabeau-of-bavaria	Isabeau of Bavaria	48	done	w24	387
 istaravshan	Istaravshan	48	thin	w24	
@@ -8166,6 +8415,7 @@ louis-the-child	Louis the Child	48	done	w25	375
 louise-of-mecklenburg-strelitz	Louise of Mecklenburg-Strelitz	48	done	w25	421
 lurs	Lurs	48	done	w25	427
 madam-c-j-walker	Madam C. J. Walker	48	done	w86	356
+malabar-coast	Malabar Coast	48	done	w87	303
 march-on-rome	March on Rome	48	done	w25	407
 marwan-ii	Marwan II	48	done	w25	428
 mount-lu	Mount Lu	48	done	w25	383
@@ -8201,6 +8451,7 @@ sabzevar	Sabzevar	48	done	w25	332
 sahagun	Sahagún	48	thin	w25	
 saint-valery-sur-somme	Saint-Valery-sur-Somme	48	done	w25	451
 sainte-marie-aux-mines	Sainte-Marie-aux-Mines	48	done	w25	452
+sais	Sais, Egypt	48	done	w87	303
 salzkammergut	Salzkammergut	48	done	w25	369
 samuel-doe	Samuel Doe	48	done	w25	436
 sandakan	Sandakan	48	done	w25	452
@@ -8223,6 +8474,7 @@ tawi-tawi	Tawi-Tawi	48	done	w26	372
 teltow	Teltow	48	thin	w26	
 the-golden-ass	The Golden Ass	48	done	w26	442
 tisha-bav	Tisha B'Av	48	done	w26	399
+trans-saharan-trade	Trans-Saharan trade	48	done	w87	299
 treaty-of-paris-1763	Treaty of Paris (1763)	48	done	w26	440
 tutuila	Tutuila	48	done	w26	401
 tyrtaeus	Tyrtaeus	48	done	w26	435
@@ -8230,6 +8482,7 @@ ubaid-period	Ubaid period	48	done	w26	459
 ur-nammu	Ur-Nammu	48	done	w27	313
 uwajima	Uwajima, Ehime	48	done	w26	444
 vasily-i-of-moscow	Vasily I of Moscow	48	done	w27	344
+verden	Verden, Aller	48	done	w87	317
 vicente-guerrero	Vicente Guerrero	48	done	w27	424
 vladislaus-ii-of-hungary	Vladislaus II of Hungary	48	done	w27	389
 volta-redonda	Volta Redonda	48	done	w27	338
@@ -8250,7 +8503,9 @@ zedekiah	Zedekiah	48	done	w28	333
 agathias	Agathias	47	done	w26	412
 ahaziah-of-judah	Ahaziah of Judah	47	done	w26	419
 ahmad-sanjar	Ahmad Sanjar	47	done	w26	434
+akan	Akan people	47	done	w87	357
 aksehir	Akşehir	47	done	w26	370
+al-karak	Al-Karak	47	done	w87	364
 al-nawawi	Al-Nawawi	47	done	w86	345
 alfonso-ix-of-leon	Alfonso IX of León	47	done	w26	427
 alfonso-xi-of-castile	Alfonso XI of Castile	47	done	w26	438
@@ -8265,6 +8520,7 @@ antaeus	Antaeus	47	done	w26	425
 antinous	Antinous	47	done	w26	424
 antiochus-ii-theos	Antiochus II Theos	47	done	w26	360
 antipater	Antipater	47	done	w26	423
+aramaeans	Arameans	47	done	w87	345
 aratus-of-soli	Aratus	47	done	w26	425
 arboga	Arboga	47	thin	w26	
 arthur-phillip	Arthur Phillip	47	done	w26	446
@@ -8300,9 +8556,11 @@ carlo-maderno	Carlo Maderno	47	done	w26	364
 castello-d-empuries	Castelló d'Empúries	47	thin	w26	
 cataphract	Cataphract	47	done	w26	443
 catherine-cornaro	Catherine Cornaro	47	done	w26	416
+cham	Chams	47	done	w87	329
 chambal-river	Chambal River	47	done	w26	359
 chinguetti	Chinguetti	47	done	w26	349
 cleobulus	Cleobulus	47	thin	w26	
+cohort	Cohort (military unit)	47	done	w87	294
 comayagua	Comayagua	47	done	w26	391
 conde-sur-lescaut	Condé-sur-l'Escaut	47	done	w26	350
 constantine-iii-western-roman-emperor	Constantine III (Western Roman emperor)	47	done	w27	453
@@ -8311,6 +8569,7 @@ cosimo-i-de-medici	Cosimo I de' Medici	47	done	w27	412
 cuauhtemoc	Cuauhtémoc	47	done	w27	436
 cumbric	Cumbric	47	done	w27	438
 dail-eireann	Dáil Éireann	47	done	w27	456
+dakhla	Dakhla, Western Sahara	47	done	w87	340
 deioces	Deioces	47	done	w27	366
 devshirme	Devshirme	47	done	w27	420
 dholavira	Dholavira	47	done	w27	398
@@ -8401,10 +8660,12 @@ miroslav-krleza	Miroslav Krleža	47	done	w28	402
 mon-people	Mon people	47	done	w28	421
 moorea	Moʼorea	47	done	w28	416
 nagapattinam	Nagapattinam	47	done	w28	432
+naram-sin	Naram-Sin of Akkad	47	done	w87	356
 narmer-palette	Narmer Palette	47	done	w28	433
 national-liberation-front-algeria	National Liberation Front (Algeria)	47	done	w28	441
 niketas-choniates	Niketas Choniates	47	done	w28	378
 oh-uganda-land-of-beauty	Oh Uganda, Land of Beauty	47	thin	w28	
+old-high-german	Old High German	47	done	w87	286
 onati	Oñati	47	thin	w28	
 parthia	Parthia	47	done	w28	342
 pasok	PASOK	47	done	w28	437
@@ -8416,11 +8677,13 @@ plagues-of-egypt	Plagues of Egypt	47	done	w86	406
 politburo	Politburo	47	done	w28	405
 population-transfer-in-the-soviet-union	Population transfer in the Soviet Union	47	done	w86	405
 pribor	Příbor	47	done	w28	354
+primogeniture	Primogeniture	47	done	w87	302
 prohibition-in-the-united-states	Prohibition in the United States	47	done	w28	421
 ptolemy-viii-physcon	Ptolemy VIII Physcon	47	done	w28	447
 reuss-river	Reuss (river)	47	done	w28	423
 rohtas-fort	Rohtas Fort	47	done	w28	424
 rotenburg-an-der-wumme	Rotenburg an der Wümme	47	done	w28	389
+sabha-libya	Sabha, Libya	47	done	w87	343
 saeima	Saeima	47	done	w28	406
 saint-croix	Saint Croix	47	done	w28	438
 saint-sava	Saint Sava	47	done	w28	449
@@ -8464,6 +8727,7 @@ war-of-the-fourth-coalition	War of the Fourth Coalition	47	done	w28	342
 wends	Wends	47	done	w28	396
 werra	Werra	47	thin	w28	
 win-myint	Win Myint	47	thin	w28	living
+wolof	Wolof people	47	done	w87	440
 yining	Yining	47	done	w28	377
 zapatista-army-of-national-liberation	Zapatista Army of National Liberation	47	done	w28	405
 zengid-dynasty	Zengid dynasty	47	done	w28	378
@@ -8569,6 +8833,7 @@ house-of-luxembourg	House of Luxembourg	46	done	w29	420
 huliaipole	Huliaipole	46	done	w29	378
 imjin-war	Imjin War	46	done	w29	428
 iron-gates	Iron Gates	46	done	w29	403
+isin	Isin	46	done	w87	318
 iztaccihuatl	Iztaccihuatl	46	done	w29	301
 jade-emperor	Jade Emperor	46	done	w86	419
 james-ii-of-aragon	James II of Aragon	46	done	w29	452
@@ -8610,6 +8875,7 @@ necho-ii	Necho II	46	done	w29	373
 nicomedia	Nicomedia	46	done	w29	441
 nikola-pasic	Nikola Pašić	46	done	w29	383
 nivelles	Nivelles	46	done	w29	388
+njinga-of-ndongo-and-matamba	Nzinga of Ndongo and Matamba	46	done	w87	319
 ogaden-war	Ogaden War	46	done	w29	414
 ohringen	Öhringen	46	done	w29	343
 oliver-tambo	Oliver Tambo	46	done	w29	411
@@ -8757,6 +9023,7 @@ ferenc-szalasi	Ferenc Szálasi	45	done	w29	370
 florida-keys	Florida Keys	45	done	w29	446
 francesco-sforza	Francesco I Sforza	45	done	w29	443
 franco-dutch-war	Franco-Dutch War	45	done	w29	390
+french-east-india-company	Louis XIV's East India Company	45	done	w87	357
 gang-of-four	Gang of Four	45	done	w29	434
 ghaznavid-empire	Ghaznavid Empire	45	done	w29	417
 gnaeus-julius-agricola	Gnaeus Julius Agricola	45	done	w29	419
@@ -8842,6 +9109,7 @@ new-providence	New Providence	45	done	w29	429
 niassa-province	Niassa Province	45	thin	w29	
 nichiren	Nichiren	45	done	w29	436
 nizwa	Nizwa	45	done	w29	385
+nur-al-din	Nur al-Din Zengi	45	done	w87	324
 oberwart	Oberwart	45	done	w29	410
 ochsenhausen	Ochsenhausen	45	thin	w29	
 oecusse	Oecusse	45	done	w29	387
@@ -8928,6 +9196,7 @@ west-timor	West Timor	45	done	w30	365
 winston-county-mississippi	Winston County, Mississippi	45	done	w30	269
 yavne	Yavne	45	done	w30	357
 yser	Yser	45	done	w30	345
+zapotecs	Zapotec peoples	45	done	w87	441
 zipporah	Zipporah	45	done	w86	424
 zollverein	Zollverein	45	done	w30	365
 abdul-razak-hussein	Abdul Razak Hussein	44	done	w30	380
@@ -8952,8 +9221,10 @@ baldwin-i-latin-emperor	Baldwin I, Latin Emperor	44	done	w30	409
 basileus	Basileus	44	done	w30	422
 battle-of-chaldiran	Battle of Chaldiran	44	done	w30	424
 battle-of-covadonga	Battle of Covadonga	44	done	w30	400
+bay-islands	Bay Islands Department	44	done	w87	339
 bayon	Bayon	44	done	w30	426
 beaumont-hamel	Beaumont-Hamel	44	thin	w30	
+benin-empire	Kingdom of Benin	44	done	w87	356
 bessemer-process	Bessemer process	44	done	w30	435
 boleslaw-iii-wrymouth	Bolesław III Wrymouth	44	done	w30	445
 bolghar	Bolghar	44	done	w30	380
@@ -9014,6 +9285,7 @@ gulbuddin-hekmatyar	Gulbuddin Hekmatyar	44	thin	w30	living
 gulf-of-gabes	Gulf of Gabès	44	done	w30	312
 guru-arjan	Guru Arjan	44	done	w30	397
 gutians	Gutians	44	done	w30	360
+gymnasium	Gymnasium (ancient Greece)	44	done	w87	439
 haigerloch	Haigerloch	44	done	w30	348
 hassaniya-arabic	Hassaniya Arabic	44	done	w30	272
 hattians	Hattians	44	done	w30	360
@@ -9071,6 +9343,7 @@ meskhetian-turks	Meskhetian Turks	44	done	w30	419
 middle-francia	Middle Francia	44	done	w30	327
 mikmaq	Miꞌkmaq	44	done	w30	450
 milan-rastislav-stefanik	Milan Rastislav Štefánik	44	done	w30	343
+military-junta	Military junta	44	done	w87	284
 modu-chanyu	Modu Chanyu	44	done	w30	389
 moruroa	Moruroa	44	done	w30	352
 mozaffar-ad-din-shah-qajar	Mozaffar ad-Din Shah Qajar	44	done	w30	451
@@ -9125,6 +9398,7 @@ sesshu-toyo	Sesshū Tōyō	44	done	w30	353
 sextus-julius-frontinus	Frontinus	44	done	w30	455
 sharpeville-massacre	Sharpeville massacre	44	done	w30	435
 shawnee	Shawnee	44	done	w30	381
+shona	Shona people	44	done	w87	405
 sibylla-queen-of-jerusalem	Sibylla of Jerusalem	44	done	w30	421
 sierra-morena	Sierra Morena	44	done	w30	386
 skardu	Skardu	44	done	w30	370
@@ -9188,6 +9462,7 @@ al-hajjaj-ibn-yusuf	Al-Hajjaj ibn Yusuf	43	done	w30	417
 alaouite-dynasty	Alawi dynasty	43	done	w30	406
 albert-duke-of-prussia	Albert, Duke of Prussia	43	done	w30	409
 albrecht-von-haller	Albrecht von Haller	43	done	w30	433
+altona	Altona, Hamburg	43	done	w87	392
 andrei-bogolyubsky	Andrey Bogolyubsky	43	done	w30	414
 andrew-iii-of-hungary	Andrew III of Hungary	43	done	w30	385
 andronovo-culture	Andronovo culture	43	done	w30	324
@@ -9227,6 +9502,7 @@ clement-of-ohrid	Clement of Ohrid	43	done	w31	382
 corinthian-war	Corinthian War	43	done	w31	434
 council-of-clermont	Council of Clermont	43	done	w31	388
 croatian-parliament	Croatian Parliament	43	done	w31	415
+dagan	Dagon	43	done	w87	342
 danishmendids	Danishmendids	43	done	w31	397
 dawda-jawara	Dawda Jawara	43	done	w31	407
 desiderius	Desiderius	43	done	w31	390
@@ -9291,6 +9567,7 @@ kyrie	Kyrie	43	done	w31	421
 landnamabok	Landnámabók	43	done	w31	385
 lavaux	Lavaux	43	done	w31	284
 lebus	Lebus	43	done	w31	386
+legal-codification	Codification (law)	43	done	w87	333
 leon-mba	Léon M'ba	43	done	w31	425
 li-hongzhang	Li Hongzhang	43	done	w31	420
 lidzbark-warminski	Lidzbark Warmiński	43	done	w31	398
@@ -9317,6 +9594,7 @@ milas	Milas	43	done	w31	397
 mimnermus	Mimnermus	43	done	w31	382
 mongol-invasion-of-kievan-rus	Mongol invasion of Kievan Rus'	43	done	w31	416
 monte-cassino	Monte Cassino	43	done	w31	407
+mossi	Mossi people	43	done	w87	329
 mount-gerizim	Mount Gerizim	43	done	w31	447
 mount-nebo	Mount Nebo	43	done	w86	365
 mutsamudu	Mutsamudu	43	done	w31	278
@@ -9399,6 +9677,7 @@ tuul-river	Tuul River	43	done	w31	249
 twenty-fifth-dynasty-of-egypt	Twenty-fifth Dynasty of Egypt	43	done	w31	416
 university-of-naples-federico-ii	University of Naples Federico II	43	done	w31	385
 urraca-of-leon-and-castile	Urraca of León and Castile	43	done	w31	439
+vaishali	Vaishali (ancient city)	43	done	w87	430
 valdemar-iv-of-denmark	Valdemar IV of Denmark	43	done	w31	434
 vale-of-glamorgan	Vale of Glamorgan	43	done	w31	399
 vani	Vani	43	done	w31	294
@@ -9407,6 +9686,7 @@ vistula-lagoon	Vistula Lagoon	43	done	w31	385
 warsaw-pact-invasion-of-czechoslovakia	Warsaw Pact invasion of Czechoslovakia	43	done	w31	388
 wat-arun	Wat Arun	43	done	w31	357
 wittstock	Wittstock	43	done	w31	339
+wuwei	Wuwei, Gansu	43	done	w87	364
 xanthos	Xanthos	43	done	w31	382
 xiang-yu	Xiang Yu	43	done	w31	439
 yudhishthira	Yudhishthira	43	done	w31	378
@@ -9416,6 +9696,7 @@ ziggurat-of-ur	Ziggurat of Ur	43	done	w31	309
 abel-king-of-denmark	Abel, King of Denmark	42	done	w31	391
 abenaki	Abenaki	42	done	w31	360
 acts-of-union-1800	Acts of Union 1800	42	done	w31	361
+adolf-of-nassau	Adolf, King of the Romans	42	done	w87	320
 adolphe-grand-duke-of-luxembourg	Adolphe, Grand Duke of Luxembourg	42	done	w31	327
 aetolian-league	Aetolian League	42	done	w31	385
 afsluitdijk	Afsluitdijk	42	done	w31	377
@@ -9427,6 +9708,7 @@ alessandro-farnese-duke-of-parma	Alexander Farnese, Duke of Parma	42	done	w31	42
 algirdas	Algirdas	42	done	w31	347
 ali-pasha-of-yanina	Ali Pasha of Yanina	42	done	w31	393
 ambiorix	Ambiorix	42	done	w31	409
+anahita	Anahita	42	done	w87	372
 anglo-egyptian-condominium	Anglo-Egyptian Sudan	42	done	w31	453
 anzac-day	Anzac Day	42	done	w31	390
 apries	Apries	42	done	w31	344
@@ -9434,6 +9716,7 @@ ariq-boke	Ariq Böke	42	done	w31	400
 arverni	Arverni	42	done	w31	380
 ashur-god	Ashur (god)	42	done	w31	460
 assembly-of-experts	Assembly of Experts	42	done	w31	378
+attrition	Attrition warfare	42	done	w87	341
 aukus	AUKUS	42	done	w31	396
 austrian-state-treaty	Austrian State Treaty	42	done	w31	421
 awami-league	Awami League	42	done	w31	344
@@ -9581,6 +9864,7 @@ mausolus	Mausolus	42	done	w32	428
 melisende-queen-of-jerusalem	Melisende of Jerusalem	42	done	w32	403
 michael-the-brave	Michael the Brave	42	done	w32	347
 middle-atlas	Middle Atlas	42	done	w32	345
+miskito	Miskito people	42	done	w87	346
 moravian-church	Moravian Church	42	done	w32	389
 moscow-peace-treaty	Moscow Peace Treaty	42	done	w32	414
 mount-helicon	Mount Helicon	42	done	w32	399
@@ -9634,6 +9918,8 @@ saint-john-u-s-virgin-islands	Saint John, U.S. Virgin Islands	42	done	w32	383
 sakoku	Sakoku	42	done	w32	393
 santa-maria-ship	Santa María (ship)	42	done	w32	406
 sapa-inca	Sapa Inca	42	done	w32	441
+sarai	Sarai (city)	42	done	w87	388
+satara	Satara (city)	42	done	w87	343
 schmalkaldic-league	Schmalkaldic League	42	done	more1	
 schneeberg-saxony	Schneeberg, Saxony	42	done	w32	299
 second-northern-war	Northern War of 1655–1660	42	done	w32	430
@@ -9649,6 +9935,7 @@ stjepan-radic	Stjepan Radić	42	done	w32	452
 stone-of-scone	Stone of Scone	42	done	w32	390
 stuart-restoration	Stuart Restoration	42	done	more1	
 svans	Svans	42	done	w32	247
+syrmia	Syrmia	42	done	w87	311
 taharqa	Taharqa	42	done	w32	399
 taygetus	Taygetus	42	done	w32	395
 teesta-river	Teesta River	42	done	w32	321
@@ -9710,6 +9997,7 @@ attalus-i	Attalus I	41	done	w32	373
 awadh	Awadh	41	done	w32	350
 bad-lobenstein	Bad Lobenstein	41	done	w32	336
 badami	Badami	41	done	w32	454
+bago	Bago, Myanmar	41	done	w87	347
 bakhchysarai-palace	Bakhchysarai Palace	41	done	w32	335
 bambara-people	Bambara people	41	done	w32	422
 bashkir-autonomous-soviet-socialist-republic	Bashkir Autonomous Soviet Socialist Republic	41	thin	w32	
@@ -9780,6 +10068,7 @@ huahine	Huahine	41	done	w32	403
 ibycus	Ibycus	41	done	w32	374
 illyricum-roman-province	Illyricum (Roman province)	41	done	w32	401
 iltutmish	Iltutmish	41	done	w32	392
+imperial-diet	Imperial Diet (Holy Roman Empire)	41	done	w87	348
 imre-thokoly	Emeric Thököly	41	done	w32	397
 imru-al-qais	Imru' al-Qais	41	done	w32	400
 institutional-revolutionary-party	Institutional Revolutionary Party	41	done	w32	440
@@ -9816,6 +10105,7 @@ lazar-of-serbia	Lazar of Serbia	41	done	w32	407
 ligurian-republic	Ligurian Republic	41	done	w32	328
 linderhof-palace	Linderhof Palace	41	done	w32	403
 lotus-sutra	Lotus Sutra	41	done	w32	451
+lucius-licinius-lucullus	Lucullus	41	done	w87	380
 mahdist-war	Mahdist War	41	done	w32	423
 mart-laar	Mart Laar	41	thin	w32	living
 martin-bucer	Martin Bucer	41	done	w32	409
@@ -9828,6 +10118,7 @@ medjerda	Medjerda River	41	done	w32	306
 mijares	Mijares	41			
 mireya-moscoso	Mireya Moscoso	41	thin	w32	living
 mixtecs	Mixtec	41	done	w32	417
+mohawk-people	Mohawk people	41	done	w87	388
 mount-ida-crete	Mount Ida (Crete)	41	done	w32	359
 mouseion	Mouseion	41	done	w32	418
 muhammad-ibn-qasim	Muhammad ibn al-Qasim	41	done	w32	371
@@ -9839,6 +10130,7 @@ nakhchivan-autonomous-soviet-socialist-republic	Nakhichevan Autonomous Soviet So
 national-university-of-san-marcos	National University of San Marcos	41	done	w32	452
 naxalites	Naxalism	41	done	w32	332
 nectanebo-i	Nectanebo I	41	done	w32	420
+neo-confucianism	Neo-Confucianism	41	done	w87	378
 nidaros-cathedral	Nidaros Cathedral	41	done	w32	393
 niger-delta	Niger Delta	41	done	w32	421
 obotrites	Obotrites	41	done	w32	385
@@ -9879,6 +10171,7 @@ shoshone	Shoshone	41	done	w33	410
 sibu	Sibu	41	done	w33	385
 sinjar	Sinjar	41	done	w33	408
 slavery-in-africa	Slavery in Africa	41	done	w86	403
+social-war-91-87-bce	Social War (91–87 BC)	41	done	w87	374
 sohar	Sohar	41	done	w33	369
 sokoto-caliphate	Sokoto Caliphate	41	done	w33	401
 somnath-temple	Somnath Temple	41	done	w33	385
@@ -9892,6 +10185,7 @@ tancred-prince-of-galilee	Tancred of Galilee	41	done	w33	440
 tanegashima	Tanegashima	41	done	w33	346
 tausret	Tausret	41	done	w33	420
 technical-university-of-darmstadt	Technische Universität Darmstadt	41	done	w33	388
+tete	Tete, Mozambique	41	done	w87	264
 thalassocracy	Thalassocracy	41	done	w33	323
 the-federalist-papers	The Federalist Papers	41	done	w33	399
 theodelinda	Theodelinda	41	done	w33	349
@@ -9958,6 +10252,7 @@ battle-of-valmy	Battle of Valmy	40	done	w33	412
 bernardino-rivadavia	Bernardino Rivadavia	40	done	w33	392
 bessarion	Bessarion	40	done	w33	381
 bobr	Bóbr	40	done	w33	366
+bombard	Bombard (weapon)	40	done	w87	358
 brahmanas	Brahmana	40	done	w33	390
 bukoba	Bukoba	40	done	w33	366
 bulguksa	Bulguksa	40	done	w33	384
@@ -9978,6 +10273,7 @@ dieric-bouts	Dieric Bouts	40	done	w33	426
 divrigi-great-mosque-and-hospital	Divriği Great Mosque and Hospital	40	done	w33	304
 dmitry-pozharsky	Dmitry Pozharsky	40	done	w33	347
 dongmyeong-of-goguryeo	Dongmyeong of Goguryeo	40	done	w33	375
+dry-stone-construction	Dry stone	40	done	w87	337
 eauze	Eauze	40	thin	w33	
 eleanor-of-england-queen-of-castile	Eleanor of England, Queen of Castile	40	done	w33	377
 elective-monarchy	Elective monarchy	40	done	w33	458
@@ -9985,6 +10281,7 @@ emilio-garrastazu-medici	Emílio Garrastazu Médici	40	done	w33	381
 emmanuel-philibert-duke-of-savoy	Emmanuel Philibert, Duke of Savoy	40	done	w33	373
 emperor-kanmu	Emperor Kanmu	40	done	w33	348
 emperor-tenmu	Emperor Tenmu	40	done	w33	378
+erebuni	Erebuni Fortress	40	done	w87	328
 eugenia-charles	Eugenia Charles	40	done	w33	357
 eugenius	Eugenius	40	done	w33	345
 extraterritoriality	Extraterritoriality	40	done	w33	388
@@ -10004,6 +10301,7 @@ grand-trunk-road	Grand Trunk Road	40	done	w33	391
 greco-turkish-war-1897	Greco-Turkish War (1897)	40	done	w33	419
 guna-yala	Guna Yala	40	done	w33	416
 hami	Hami	40	done	w33	359
+han-river	Han River (Hubei and Shaanxi)	40	done	w87	270
 hattic-language	Hattic language	40	done	w33	355
 hattusili-iii	Ḫattušili III	40	done	w33	364
 heidelberg-castle	Heidelberg Castle	40	done	w33	389
@@ -10020,6 +10318,7 @@ hwaseong-fortress	Hwaseong Fortress	40	done	w33	401
 ictinus	Ictinus	40	thin	w33	
 ignacy-krasicki	Ignacy Krasicki	40	done	w33	366
 iksan	Iksan	40	thin	w33	
+indian-army	British Indian Army	40	done	w87	348
 isle-of-lewis	Isle of Lewis	40	done	w33	326
 italian-somaliland	Italian Somaliland	40	done	w33	395
 ivan-gundulic	Ivan Gundulić	40	done	w33	409
@@ -10045,6 +10344,7 @@ la-higuera	La Higuera	40	thin	w33
 lake-okeechobee	Lake Okeechobee	40	done	w33	460
 lake-zug	Lake Zug	40	done	w33	342
 latium	Latium	40	done	w33	460
+leopoldina	German National Academy of Sciences Leopoldina	40	done	w87	309
 lhokseumawe	Lhokseumawe	40	done	w33	401
 liutprand-king-of-the-lombards	Liutprand, King of the Lombards	40	done	w33	443
 ljudevit-gaj	Ljudevit Gaj	40	done	w33	396
@@ -10094,6 +10394,7 @@ peleliu	Peleliu	40	done	w33	380
 persian-carpet	Persian carpet	40	done	w33	443
 peter-iv-of-aragon	Peter IV of Aragon	40	done	w33	425
 phraortes	Phraortes	40	done	w33	271
+pike	Pike (weapon)	40	done	w87	395
 pitkern	Pitkern	40	done	w33	309
 place-des-vosges	Place des Vosges	40	done	w33	424
 pohnpei	Pohnpei	40	done	w33	401
@@ -10125,12 +10426,14 @@ sancho-ramirez	Sancho Ramírez	40	done	w33	268
 schmalkaldic-war	Schmalkaldic War	40	done	w33	365
 secunderabad	Secunderabad	40	done	w33	353
 senusret-ii	Senusret II	40	done	w33	346
+serer	Serer people	40	done	w87	395
 shaduf	Shadoof	40	done	more1	
 simplon-pass	Simplon Pass	40	done	w33	360
 sinti	Sinti	40	done	w33	404
 sivasagar	Sivasagar	40	done	w33	275
 smendes	Smendes	40	done	w33	361
 songea	Songea	40	thin	w33	
+soninke	Soninke people	40	done	w87	426
 sophia-dorothea-of-celle	Sophia Dorothea of Celle	40	done	w33	416
 sozh-river	Sozh	40	done	w33	399
 spetses	Spetses	40	done	w33	436
@@ -10197,6 +10500,7 @@ alnwick	Alnwick	39	done	w34	389
 amami-oshima	Amami Ōshima	39	done	w34	396
 ambracian-gulf	Ambracian Gulf	39	done	w34	282
 amundsens-south-pole-expedition	Amundsen's South Pole expedition	39	done	w86	376
+anshan	Anshan (Persia)	39	done	w87	384
 artemisinin	Artemisinin	39	done	w34	367
 asherah	Asherah	39	done	w34	385
 attalus-iii	Attalus III	39	thin	w34	
@@ -10212,6 +10516,7 @@ battle-of-sluys	Battle of Sluys	39	done	w34	418
 battle-of-the-boyne	Battle of the Boyne	39	done	w34	412
 battle-of-vouille	Battle of Vouillé	39	done	w34	257
 battles-of-lexington-and-concord	Battles of Lexington and Concord	39	done	w34	402
+beaujeu	Beaujeu, Rhône	39	thin	w87	
 benadir	Banaadir	39	thin	w34	
 bendorf	Bendorf	39	thin	w34	
 berengar-ii-of-italy	Berengar II of Italy	39	done	w34	402
@@ -10224,6 +10529,7 @@ brunhilda-of-austrasia	Brunhilda of Austrasia	39	done	w34	391
 caedmon	Cædmon	39	done	w34	409
 carloman-mayor-of-the-palace	Carloman (mayor of the palace)	39	done	w34	397
 carrion-de-los-condes	Carrión de los Condes	39	done	w34	301
+catholic-league	Catholic League (German)	39	done	w87	430
 chippenham	Chippenham	39	done	w34	380
 chris-patten	Chris Patten	39	thin	w34	living
 christmas-carol	Christmas carol	39	done	w86	415
@@ -10244,6 +10550,7 @@ edo-castle	Edo Castle	39	done	w34	448
 electorate-of-cologne	Electorate of Cologne	39	done	w34	395
 elizabeth-charlotte-madame-palatine	Elizabeth Charlotte, Madame Palatine	39	done	w34	427
 emperor-go-daigo	Emperor Go-Daigo	39	done	w34	404
+emperor-huizong	Emperor Huizong of Song	39	done	w87	435
 emperor-uda	Emperor Uda	39	done	w34	402
 enabling-act-of-1933	Enabling Act of 1933	39	done	w34	396
 encomienda	Encomienda	39	done	w34	452
@@ -10342,6 +10649,7 @@ magi	Magi	39	done	w34	412
 magnus-eriksson	Magnus Eriksson	39	done	w34	415
 magnus-vi-of-norway	Magnus the Lawmender	39	done	w34	403
 malchow	Malchow	39	done	w34	318
+marka	Merca	39	done	w87	324
 martin-de-porres	Martin de Porres	39	done	w34	458
 matagalpa	Matagalpa	39	done	w34	398
 mattathias	Mattathias	39	done	w34	433
@@ -10636,6 +10944,7 @@ mustafa-barzani	Mustafa Barzani	38	done	w35	438
 nepali-congress	Nepali Congress	38	done	w35	290
 new-zealand-national-party	New Zealand National Party	38	done	w35	322
 nicola-pisano	Nicola Pisano	38	done	w35	437
+nile-cataracts	Cataracts of the Nile	38	done	w87	404
 nomenklatura	Nomenklatura	38	done	w35	300
 noria	Noria	38	done	w35	296
 northern-expedition	Northern Expedition	38	done	w35	434
@@ -10681,6 +10990,7 @@ sanaag	Sanaag	38	done	w35	340
 sangju	Sangju	38	done	w35	389
 scrovegni-chapel	Scrovegni Chapel	38	done	w35	445
 second-anglo-dutch-war	Second Anglo-Dutch War	38	done	w35	422
+sepulveda	Sepúlveda, Segovia	38	thin	w87	
 shahrbaraz	Shahrbaraz	38	done	w35	400
 shoghi-effendi	Shoghi Effendi	38	done	w35	443
 siege-tower	Siege tower	38	done	w35	385
@@ -10755,6 +11065,7 @@ battle-of-cynoscephalae	Battle of Cynoscephalae	37	done	w35	359
 battle-of-ipsus	Battle of Ipsus	37	done	w35	356
 battle-of-marignano	Battle of Marignano	37	done	w35	402
 battle-of-maritsa	Battle of Maritsa	37	done	w35	372
+battle-of-megiddo	Battle of Megiddo (15th century BC)	37	done	w87	408
 battles-of-saratoga	Battles of Saratoga	37	done	w35	389
 bavarian-alps	Bavarian Alps	37	thin	w35	
 beaumaris-castle	Beaumaris Castle	37	done	w35	377
@@ -10856,6 +11167,7 @@ justo-jose-de-urquiza	Justo José de Urquiza	37	done	w36	395
 kariba-dam	Kariba Dam	37	done	w36	407
 kavad-ii	Kavad II	37	done	w36	399
 kaysone-phomvihane	Kaysone Phomvihane	37	done	w36	409
+kharaj	Kharaj	37	done	w87	380
 korla	Korla	37	done	w36	388
 kpalime	Kpalimé	37	done	w36	412
 krishnadevaraya	Krishnadevaraya	37	done	w36	421
@@ -10874,6 +11186,7 @@ lugal-zage-si	Lugal-zage-si	37	done	w36	310
 mahavamsa	Mahāvaṃsa	37	done	w36	342
 mahendra-of-nepal	Mahendra of Nepal	37	done	w36	339
 makar-sankranti	Makar Sankranti	37	done	w86	357
+manueline-style	Manueline	37	done	w87	410
 maronites	Maronites	37	done	w36	366
 mentuhotep-iv	Mentuhotep IV	37	done	w36	265
 mercenary-war	Mercenary War	37	done	w36	345
@@ -11010,10 +11323,12 @@ anglo-spanish-war-1585-1604	Anglo-Spanish War (1585–1604)	36	done	w36	404
 angul-district	Angul district	36	done	w36	358
 antigonus-iii-doson	Antigonus III Doson	36	done	w36	388
 aristobulus-i	Aristobulus I	36	done	w36	383
+arkona	Cape Arkona	36	done	w87	407
 asilah	Asilah	36	done	w36	366
 aspar	Aspar	36	done	w36	369
 athanagild	Athanagild	36	done	w36	384
 atropates	Atropates	36	done	w36	399
+bakhtiari	Bakhtiari people	36	done	w87	401
 balkan-front-world-war-i	Balkan Front (World War I)	36	done	w86	355
 basarab-i	Basarab I of Wallachia	36	done	w36	394
 battle-of-arsuf	Battle of Arsuf	36	done	w36	397
@@ -11027,6 +11342,8 @@ battle-of-tarawa	Battle of Tarawa	36	done	w36	392
 battle-of-the-frigidus	Battle of the Frigidus	36	done	w36	439
 battle-of-zenta	Battle of Zenta	36	done	w36	424
 bogd-khan	Bogd Khan	36	done	w36	406
+boule-ancient-greece	Boule (ancient Greece)	36	done	w87	352
+buddhist-councils	Buddhist councils	36	done	w87	399
 cacique	Cacique	36	done	w36	396
 canute-vi-of-denmark	Canute VI of Denmark	36	done	w36	357
 capetian-house-of-anjou	Capetian House of Anjou	36	done	w36	419
@@ -11065,6 +11382,7 @@ first-anglo-sikh-war	First Anglo-Sikh War	36	done	w36	426
 first-schleswig-war	First Schleswig War	36	done	w36	336
 first-vienna-award	First Vienna Award	36	done	w36	358
 frederick-the-fair	Frederick the Fair	36	done	w36	395
+fugger-family	Fugger family	36	done	w87	414
 fulbert-youlou	Fulbert Youlou	36	done	w36	430
 gabriel-bethlen	Gabriel Bethlen	36	done	w36	406
 galicians	Galicians	36	done	w36	401
@@ -11074,6 +11392,7 @@ gerard-of-cremona	Gerard of Cremona	36	done	w36	426
 gisela-of-bavaria	Gisela of Hungary	36	done	w36	303
 gita-govinda	Gita Govinda	36	done	w36	383
 gnaeus-marcius-coriolanus	Gnaeus Marcius Coriolanus	36	done	w36	418
+gond-people	Gondi people	36	done	w87	369
 gorani-language	Gorani language	36	done	w36	395
 gostynin	Gostynin	36	done	w36	400
 graaff-reinet	Graaff-Reinet	36	done	w36	355
@@ -11115,6 +11434,7 @@ jozsef-antall	József Antall	36	done	w36	446
 juan-jose-flores	Juan José Flores	36	done	w36	414
 jugurthine-war	Jugurthine War	36	done	w36	439
 kalenjin-people	Kalenjin people	36	done	w36	418
+kalinga	Kalinga (region)	36	done	w87	429
 kamehameha-ii	Kamehameha II	36	done	w36	429
 kanesh	Kültepe	36	done	w36	423
 karl-philipp-prince-of-schwarzenberg	Karl Philipp, Prince of Schwarzenberg	36	done	w36	408
@@ -11131,6 +11451,8 @@ lindisfarne-gospels	Lindisfarne Gospels	36	done	w36	392
 long-turkish-war	Long Turkish War	36	done	w36	457
 louvre-abu-dhabi	Louvre Abu Dhabi	36	done	w36	424
 mahakam-river	Mahakam River	36	done	w36	357
+makhanda	Makhanda, South Africa	36	done	w87	409
+malaya	British Malaya	36	done	w87	325
 malayan-emergency	Malayan Emergency	36	done	w36	450
 malolos	Malolos	36	done	w36	410
 manas-river	Manas River	36	done	more1	
@@ -11174,6 +11496,7 @@ oregon-trail	Oregon Trail	36	done	w37	373
 orkhon-inscriptions	Orkhon inscriptions	36	done	w37	412
 outer-mongolia	Outer Mongolia	36	done	w37	369
 ovambo-people	Ovambo people	36	done	w37	437
+ovimbundu	Ovimbundu	36	done	w87	392
 palermo-cathedral	Palermo Cathedral	36	done	w37	348
 panfilo-de-narvaez	Pánfilo de Narváez	36	done	w37	381
 paris-peace-accords	Paris Peace Accords	36	done	w37	355
@@ -11251,6 +11574,7 @@ toungoo-dynasty	Toungoo dynasty	36	done	w86	370
 treaty-of-meerssen	Treaty of Meerssen	36	done	w37	396
 tukaram	Tukaram	36	done	w37	387
 tynwald	Tynwald	36	done	w37	402
+ugra-river	Ugra (Oka)	36	thin	w87	
 united-arab-states	United Arab States	36	thin	w37	
 usman-dan-fodio	Usman dan Fodio	36	done	w37	406
 var-river	Var (river)	36	thin	w37	
@@ -11261,6 +11585,7 @@ vortigern	Vortigern	36	done	w37	413
 walcheren	Walcheren	36	done	w37	408
 wallis-island	Wallis (island)	36	done	w37	388
 wangerland	Wangerland	36	thin	w37	
+western-turkic-khaganate	Western Turkic Khaganate	36	done	w87	426
 wethersfield-connecticut	Wethersfield, Connecticut	36	done	w37	339
 william-prince-of-albania	Wilhelm, Prince of Albania	36	done	w37	428
 yankee-doodle	Yankee Doodle	36	done	w37	390
@@ -11283,6 +11608,7 @@ aleksandar-stamboliyski	Aleksandar Stamboliyski	35	done	w37	438
 alexandros-zaimis	Alexandros Zaimis	35	done	w37	416
 alexios-i-of-trebizond	Alexios I of Trebizond	35	done	w37	407
 allgau	Allgäu	35	thin	w37	
+anitta	Anitta (king)	35	done	w87	396
 antiochus-xiii-asiaticus	Antiochus XIII Asiaticus	35	thin	w37	
 antipope-anacletus-ii	Antipope Anacletus II	35	done	w37	371
 antonio-prior-of-crato	António, Prior of Crato	35	done	w37	381
@@ -11613,6 +11939,7 @@ codex-manesse	Codex Manesse	34	done	w38	381
 colony-of-natal	Colony of Natal	34	done	w38	359
 communist-party-of-nepal-maoist-centre	Communist Party of Nepal (Maoist Centre)	34	done	w38	409
 contras	Contras	34	done	w38	415
+corvee-labour	Corvée	34	done	w87	346
 cristero-war	Cristero War	34	done	w38	444
 darab	Darab	34	thin	w38	
 david-lange	David Lange	34	done	w38	402
@@ -11634,9 +11961,11 @@ gauleiter	Gauleiter	34	done	w38	419
 ge-hong	Ge Hong	34	done	w38	426
 gelao-people	Gelao people	34	done	w38	335
 george-william-elector-of-brandenburg	George William, Elector of Brandenburg	34	done	w38	334
+ghazi	Ghazi (warrior)	34	done	w87	379
 ghiyath-al-din-tughluq	Ghiyath al-Din Tughluq	34	done	w38	445
 gilead	Gilead	34	done	w38	319
 gillo-pontecorvo	Gillo Pontecorvo	34	done	w38	416
+girsu	Girsu	34	done	w87	365
 godwin-earl-of-wessex	Godwin, Earl of Wessex	34	done	w38	412
 granada-war	Granada War	34	done	w38	414
 grand-port	Grand Port District	34	thin	w38	
@@ -11693,12 +12022,15 @@ kruszwica	Kruszwica	34	done	w38	343
 kuttab	Kuttab	34	done	w38	412
 kuzma-minin	Kuzma Minin	34	done	w38	324
 la-mancha	La Mancha	34	done	w38	378
+lance	Lance	34	done	w87	379
 laodicea-on-the-lycus	Laodicea on the Lycus	34	done	w38	412
 latvian-riflemen	Latvian Riflemen	34	done	w38	392
 li-zicheng	Li Zicheng	34	done	w38	418
 liberum-veto	Liberum veto	34	done	w38	425
 lika	Lika	34	done	w38	385
 liutprand-of-cremona	Liutprand of Cremona	34	done	w38	372
+llywelyn-the-great	Llywelyn ab Iorwerth	34	done	w87	406
+lord-protector	Lord Protector	34	done	w87	356
 lugalbanda	Lugalbanda	34	done	w38	333
 m-visvesvaraya	M. Visvesvaraya	34	done	w38	355
 mahoba	Mahoba	34	thin	w38	
@@ -11727,7 +12059,9 @@ munda-people	Munda people	34	done	w38	311
 musaylima	Musaylima	34	done	w38	404
 mutesa-ii-of-buganda	Mutesa II of Buganda	34	done	w38	387
 nama-people	Nama people	34	done	w38	442
+nezahualcoyotl	Nezahualcoyotl (tlatoani)	34	done	w87	351
 niagara-on-the-lake	Niagara-on-the-Lake	34	done	w38	379
+nizari-ismailism	Nizari Isma'ilism	34	done	w87	379
 nur-mountains	Nur Mountains	34	done	w38	294
 occupation-of-istanbul	Occupation of Constantinople	34	done	w38	401
 onin-war	Ōnin War	34	done	w38	385
@@ -11747,6 +12081,7 @@ philip-j-pierre	Philip J. Pierre	34	thin	w38	living
 philopoemen	Philopoemen	34	done	w38	414
 pierre-werner	Pierre Werner	34	done	w38	446
 pir-panjal-range	Pir Panjal Range	34	done	w38	403
+plate-armour	Plate armour	34	done	w87	359
 plotzkau	Plötzkau	34			
 polyperchon	Polyperchon	34	done	w38	415
 port-arthur-tasmania	Port Arthur, Tasmania	34	done	w38	407
@@ -11911,6 +12246,7 @@ ernest-louis-grand-duke-of-hesse	Ernest Louis, Grand Duke of Hesse	33	done	w39	3
 euripus-strait	Euripus Strait	33	done	w39	445
 failaka-island	Failaka Island	33	done	w39	408
 falun-mine	Falun Mine	33	done	w39	451
+ferenc-deak	Ferenc Deák (politician)	33	done	w87	366
 first-continental-congress	First Continental Congress	33	done	w39	441
 first-partition-of-poland	First Partition of Poland	33	done	w39	364
 franco-thai-war	Franco-Thai War	33	done	w39	370
@@ -11974,6 +12310,7 @@ kilo-class-submarine	Kilo-class submarine	33	done	w39	351
 kissamos	Kissamos	33	done	w39	281
 kitbuqa	Kitbuqa	33	done	w39	379
 kittery-maine	Kittery, Maine	33	done	w39	377
+kola-nut	Kola nut	33	done	w87	380
 konrad-henlein	Konrad Henlein	33	done	w39	426
 krivichs	Krivichs	33	done	w39	315
 kuk-swamp	Kuk Swamp	33	done	w39	333
@@ -12003,6 +12340,7 @@ moldova-river	Moldova (river)	33	thin	w39
 muslim-conquest-of-the-maghreb	Muslim conquest of the Maghreb	33	done	w39	408
 mzimba-district	Mzimba District	33	done	w39	268
 naab	Naab	33	thin	w39	
+nabis	Nabis of Sparta	33	done	w87	390
 national-liberation-front-of-angola	National Liberation Front of Angola	33	done	w39	397
 national-museum-of-indonesia	National Museum of Indonesia	33	done	w39	376
 naum-of-ohrid	Saint Naum	33	done	w39	355
@@ -12140,6 +12478,7 @@ apalachicola-river	Apalachicola River	32	done	w40	348
 aristagoras-of-miletus	Aristagoras	32	done	w40	381
 armand-emmanuel-du-plessis-duc-de-richelieu	Armand Emmanuel de Vignerot du Plessis, 5th Duke of Richelieu	32	done	w40	425
 artaxiad-dynasty	Artaxiad dynasty	32	done	w40	370
+askia-muhammad	Askia Muhammad I	32	done	w87	361
 assassination-of-julius-caesar	Assassination of Julius Caesar	32	done	w40	396
 assiniboine	Assiniboine	32	done	w40	373
 ayurbarwada-buyantu-khan	Ayurbarwada Buyantu Khan	32	done	w40	369
@@ -12251,6 +12590,7 @@ gustav-nachtigal	Gustav Nachtigal	32	done	w40	373
 hadibu	Hadibu	32	thin	w40	
 harburg-wilhelmsburg	Harburg, Hamburg	32	thin	w40	
 hauran	Hauran	32	done	w40	368
+hausa-bakwai	Hausa Kingdoms	32	done	w87	349
 heinkel	Heinkel	32	done	w40	433
 helena-dragas	Helena Dragaš	32	done	w40	407
 henry-ii-the-pious	Henry II the Pious	32	done	w40	357
@@ -12258,6 +12598,7 @@ henry-the-bearded	Henry the Bearded	32	done	w40	364
 herbert-samuel	Herbert Samuel, 1st Viscount Samuel	32	done	w40	395
 hexham	Hexham	32	done	w40	333
 hiero-i-of-syracuse	Hiero I of Syracuse	32	done	w40	283
+horse-breeding	Horse breeding	32	done	w87	296
 huancavelica	Huancavelica	32	done	w40	410
 hundwil	Hundwil	32	thin	w40	
 hunminjeongeum	Hunminjeongeum	32	done	w40	435
@@ -12333,6 +12674,7 @@ narmadapuram-district	Hoshangabad district	32	done	w40	346
 nasjonal-samling	Nasjonal Samling	32	done	w40	388
 neferhotep-i	Neferhotep I	32	done	w40	395
 nervion	Nervión	32	done	w40	404
+nicopolis-epirus	Nicopolis	32	done	w87	409
 nodira	Nodira	32	done	w40	222
 obafemi-awolowo	Obafemi Awolowo	32	done	w40	399
 oi-u-luzi-chervona-kalyna	Oi u luzi chervona kalyna	32	done	w40	407
@@ -12428,14 +12770,17 @@ tumshuq	Tumxuk	32	thin	w40
 tupac-amaru-revolutionary-movement	Túpac Amaru Revolutionary Movement	32	done	w40	443
 twinkle-twinkle-little-star	Twinkle, Twinkle, Little Star	32	done	w40	334
 two-treatises-of-government	Two Treatises of Government	32	done	w40	428
+upper-volta	French Upper Volta	32	done	w87	312
 utu-hengal	Utu-hengal	32	done	w40	400
 valley-of-mexico	Valley of Mexico	32	done	w40	444
+ven-island	Ven (Sweden)	32	done	w87	366
 via-salaria	Via Salaria	32	thin	w40	
 viktor-chernov	Viktor Chernov	32	done	w40	430
 vilayet	Vilayet	32	done	w40	439
 vincenzo-i-gonzaga	Vincenzo I Gonzaga	32	done	w40	440
 wars-of-alexander-the-great	Wars of Alexander the Great	32	done	w41	379
 wars-of-the-three-kingdoms	Wars of the Three Kingdoms	32	done	w41	393
+william-walker	William Walker (filibuster)	32	done	w87	454
 yeongjo-of-joseon	Yeongjo of Joseon	32	done	w41	427
 yoshida-shoin	Yoshida Shōin	32	done	w41	416
 yuan-shao	Yuan Shao	32	done	w41	434
@@ -12452,6 +12797,7 @@ al-ashraf-khalil	Al-Ashraf Khalil	31	done	w41	400
 al-mundhir-of-cordoba	Al-Mundhir of Córdoba	31	thin	w41	
 alcoa	Alcoa	31	done	w41	396
 aleksey-yermolov	Aleksey Yermolov	31	done	w41	407
+alesia-city	Alesia (city)	31	done	w87	410
 ali-ibn-yusuf	Ali ibn Yusuf	31	done	w41	335
 aljustrel	Aljustrel	31	thin	w41	
 alp-tegin	Alp-Tegin	31	done	w41	322
@@ -12545,6 +12891,7 @@ emperor-gaozong-of-song	Emperor Gaozong of Song	31	done	w41	410
 emperor-shirakawa	Emperor Shirakawa	31	done	w41	372
 enmebaragesi	Enmebaragesi	31	done	w41	370
 enomoto-takeaki	Enomoto Takeaki	31	done	w41	457
+environmental-degradation	Environmental degradation	31	thin	w87	
 ethiopian-peoples-revolutionary-democratic-front	Ethiopian People's Revolutionary Democratic Front	31	done	w41	399
 eumenes-i	Eumenes I	31	done	w41	297
 evian-accords	Évian Accords	31	done	w41	448
@@ -12568,6 +12915,7 @@ gesta-hungarorum	Gesta Hungarorum	31	done	w41	399
 giray-dynasty	Giray dynasty	31	done	w41	415
 gracchi	Gracchi brothers	31	done	w41	414
 great-lavra	Great Lavra	31	done	w41	413
+great-migration-african-american	Great Migration (African American)	31	done	w87	416
 gregoire-kayibanda	Grégoire Kayibanda	31	done	w41	396
 guillaume-farel	William Farel	31	done	w41	452
 guna-people	Guna people	31	done	w41	410
@@ -12609,6 +12957,7 @@ jos-plateau	Jos Plateau	31	done	w41	386
 jovan-vladimir	Jovan Vladimir	31	done	w41	425
 juno-beach	Juno Beach	31	done	w41	421
 kaidu	Kaidu	31	done	w41	438
+kailua-kona	Kailua-Kona, Hawaii	31	done	w87	326
 kaiseraugst	Kaiseraugst	31	done	w41	405
 karkheh-river	Karkheh River	31	done	w41	284
 karl-august-von-hardenberg	Karl August von Hardenberg	31	done	w41	427
@@ -12794,6 +13143,7 @@ abd-al-hafid-of-morocco	Abd al-Hafid of Morocco	30	done	w42	393
 abi-eshuh	Abi-Eshuh	30	done	w42	261
 aden-protectorate	Aden Protectorate	30	done	w42	431
 aethelbald-of-mercia	Æthelbald of Mercia	30	done	w42	455
+african-diaspora	African diaspora	30	done	w87	425
 agatharchides	Agatharchides	30	done	w42	422
 agis-iii	Agis III	30	done	w42	451
 agustin-gamarra	Agustín Gamarra	30	done	w42	377
@@ -12816,7 +13166,9 @@ anti-fascist-council-for-the-national-liberation-of-yugoslavia	Anti-Fascist Coun
 antonio-da-sangallo-the-younger	Antonio da Sangallo the Younger	30	done	w42	384
 antonio-de-ulloa	Antonio de Ulloa	30	done	w42	405
 ariarathes-i-of-cappadocia	Ariarathes I of Cappadocia	30	done	w42	366
+aristonicus	Eumenes III	30	done	w87	398
 arnulf-duke-of-bavaria	Arnulf, Duke of Bavaria	30	done	w42	427
+ashina-clan	Ashina tribe	30	done	w87	417
 ashot-i-of-armenia	Ashot I of Armenia	30	done	w42	378
 azemmour	Azemmour	30	done	w42	329
 baggara-arabs	Baggara Arabs	30	done	w42	423
@@ -12848,6 +13200,7 @@ charles-canning-1st-earl-canning	Charles Canning, 1st Earl Canning	30	done	w42	4
 charles-iii-prince-of-monaco	Charles III of Monaco	30	done	w42	386
 charles-the-younger	Charles the Younger	30	done	w42	361
 chidambaram	Chidambaram	30	done	w42	433
+chiefdom	Chiefdom	30	done	w87	435
 cimbrian-war	Cimbrian War	30	done	w42	382
 cleombrotus-i	Cleombrotus I	30	thin	w42	
 coele-syria	Coele-Syria	30	done	w42	459
@@ -12863,6 +13216,7 @@ didyma	Didyma	30	done	w42	415
 dingzhou	Dingzhou	30	done	w42	321
 discourses-on-livy	Discourses on Livy	30	done	w42	425
 divan	Divan	30	thin	w42	
+diwan	Divan	30	done	w87	353
 downpatrick	Downpatrick	30	done	w42	374
 dresden-codex	Dresden Codex	30	done	w42	387
 duchy-of-naples	Duchy of Naples	30	done	w42	399
@@ -13094,11 +13448,13 @@ wu-sangui	Wu Sangui	30	done	w43	431
 wu-state	Wu (state)	30	done	w43	423
 yahya-muhammad-hamid-ed-din	Yahya Muhammad Hamid ed-Din	30	done	w43	396
 yaroslav-of-tver	Yaroslav of Tver	30	done	w43	293
+yasa	Yassa	30	done	w87	435
 years-of-lead-italy	Years of Lead (Italy)	30	done	w43	380
 yen-chia-kan	Yen Chia-kan	30	done	w43	385
 yi-hwang	Yi Hwang	30	done	w43	392
 yuri-ii-of-vladimir	Yuri II of Vladimir	30	done	w43	447
 zagwe-dynasty	Zagwe dynasty	30	done	w43	400
+zanata-berbers	Zenata	30	done	w87	428
 zayyanid-dynasty	Zayyanid dynasty	30	done	w43	258
 zeki-velidi-togan	Zeki Velidi Togan	30	done	w43	409
 zolta	Zoltán of Hungary	30	done	w43	388
@@ -13127,6 +13483,7 @@ antiochus-i-theos-of-commagene	Antiochus I of Commagene	29	done	w43	452
 anton-korosec	Anton Korošec	29	done	w43	394
 antonio-vieira	António Vieira	29	done	w43	426
 aratus-of-sicyon	Aratus of Sicyon	29	done	w43	442
+arcadia	Arcadia (region)	29	done	w87	353
 arnoldo-aleman	Arnoldo Alemán	29	thin	w43	living
 ashikaga-yoshimitsu	Ashikaga Yoshimitsu	29	done	w43	401
 ashraf-hotak	Ashraf Hotak	29	done	w43	406
@@ -13137,6 +13494,7 @@ bahrain-island	Bahrain Island	29	done	w43	317
 baldwin-v-count-of-hainaut	Baldwin V of Hainaut	29	done	w43	292
 balli-kombetar	Balli Kombëtar	29	done	w43	324
 barings-bank	Barings Bank	29	done	w43	340
+barlas	Barlas	29	done	w87	343
 baska-tablet	Baška tablet	29	done	w43	353
 battenberg-family	Battenberg family	29	done	w43	395
 battle-of-aljubarrota	Battle of Aljubarrota	29	done	w43	330
@@ -13182,6 +13540,7 @@ chu-ci	Chu Ci	29	done	w43	391
 citeaux-abbey	Cîteaux Abbey	29	done	w43	421
 claus-sluter	Claus Sluter	29	done	w43	365
 constantine-tikh	Constantine I Tih	29	done	w43	412
+cowrie-shell	Cowrie	29	done	w87	418
 crown-of-the-kingdom-of-poland	Crown of the Kingdom of Poland	29	done	w43	422
 cynegils	Cynegils	29	done	w43	374
 danilo-i-prince-of-montenegro	Danilo I, Prince of Montenegro	29	done	w43	377
@@ -13231,6 +13590,7 @@ gegeen-khan	Gegeen Khan	29	done	w43	416
 gentius	Gentius	29	done	w43	368
 george-xii-of-georgia	George XII	29	done	w43	399
 geraldine-of-albania	Geraldine of Albania	29	done	w43	412
+gold-coast	Gold Coast (region)	29	done	w87	341
 gonzalo-pizarro	Gonzalo Pizarro	29	done	w43	364
 gothic-war-376-382	Gothic War (376–382)	29	done	w43	437
 grand-duke-of-tuscany	List of grand dukes of Tuscany	29	done	w43	319
@@ -13312,6 +13672,7 @@ mariano-arista	Mariano Arista	29	done	w43	377
 maule-river	Maule River	29	done	w43	317
 mayflower-compact	Mayflower Compact	29	done	w43	406
 mendes	Mendes	29	done	w43	421
+methoni	Methoni, Messenia	29	done	w87	385
 mfecane	Mfecane	29	done	w43	414
 micipsa	Micipsa	29	done	w43	321
 milindapanha	Milinda Panha	29	done	w43	397
@@ -13352,6 +13713,7 @@ psammuthes	Psammuthes	29	done	w43	333
 quintus-caecilius-metellus-numidicus	Quintus Caecilius Metellus Numidicus	29	done	w43	438
 radama-ii	Radama II	29	done	w43	388
 ralpachen	Ralpachen	29	done	w43	378
+rammed-earth	Rammed earth	29	done	w87	408
 randsfjorden	Randsfjorden	29	thin	w43	
 rifaa-al-tahtawi	Rifa'a at-Tahtawi	29	done	w43	372
 river-lea	River Lea	29	done	w43	362
@@ -13372,6 +13734,7 @@ sajid-dynasty	Sajid dynasty	29	done	w43	348
 sajudis	Sąjūdis	29	done	w43	430
 sam-bellamy	Samuel Bellamy	29	done	w43	424
 samuel-gottlieb-gmelin	Samuel Gottlieb Gmelin	29	done	w43	289
+sanctions	International sanctions	29	done	w87	422
 sardar	Sardar	29	done	w43	433
 sbeitla	Sbeitla	29	done	w43	414
 seleucid-era	Seleucid era	29	done	w43	398
@@ -13390,6 +13753,7 @@ sorghaghtani-beki	Sorghaghtani Beki	29	done	w44	457
 sostratus-of-cnidus	Sostratus of Cnidus	29	thin	w44	
 south-wales	South Wales	29	done	w44	459
 southern-dobruja	Southern Dobruja	29	done	w44	276
+sovereign-default	Sovereign default	29	done	w87	371
 st-marys-church-lubeck	St. Mary's Church, Lübeck	29	done	w44	453
 st-panteleimon-monastery	St. Panteleimon Monastery	29	done	w44	414
 stamp-act-1765	Stamp Act 1765	29	done	w44	460
@@ -13449,6 +13813,7 @@ achterhoek	Achterhoek	28	done	w44	332
 adel-shah	Adel Shah	28	done	w44	429
 adud-al-dawla	'Adud al-Dawla	28	done	w44	393
 aethelfrith-of-northumbria	Æthelfrith	28	done	w44	436
+afghans	Afghans	28	done	w87	405
 agnimitra	Agnimitra	28	done	w44	278
 ahmad-qavam	Ahmad Qavam	28	done	w44	403
 al-nasir-muhammad	Al-Nasir Muhammad	28	done	w44	363
@@ -13482,6 +13847,7 @@ barisan-nasional	Barisan Nasional	28	done	w44	428
 barquq	Barquq	28	done	w44	389
 basilica-of-san-nicola	Basilica of Saint Nicholas, Bari	28	done	w44	421
 batang-hari-river	Batang Hari River	28	thin	w44	
+batavia	Batavia, Dutch East Indies	28	done	w87	433
 battle-of-benevento	Battle of Benevento	28	done	w44	441
 battle-of-carchemish	Battle of Carchemish	28	done	w44	429
 battle-of-custoza-1848	Battle of Custoza (1848)	28	done	w44	405
@@ -13672,6 +14038,7 @@ molossians	Molossians	28	done	w44	420
 mori-motonari	Mōri Motonari	28	done	w44	416
 mudan-river	Mudan River	28	thin	w44	
 muhammad-ibn-tughj-al-ikhshid	Muhammad ibn Tughj al-Ikhshid	28	done	w44	437
+nahe	Nahe (Rhine)	28	done	w87	364
 nart-sagas	Nart saga	28	done	w44	382
 nearer-my-god-to-thee	Nearer, My God, to Thee	28	done	w44	423
 nicomedes-i-of-bithynia	Nicomedes I of Bithynia	28	done	w44	378
@@ -13742,6 +14109,7 @@ siege-of-belgrade-1521	Siege of Belgrade (1521)	28	done	w45	344
 siege-of-paris-885-886	Siege of Paris (885–886)	28	done	w45	376
 sigismund-archduke-of-austria	Sigismund, Archduke of Austria	28	done	w45	348
 silingi	Silingi	28	done	w45	349
+skoda	Škoda Works	28	done	w87	437
 soil-erosion	Soil erosion	28	done	w45	321
 solsones	Solsonès	28			
 st-georges-night-uprising	Saint George's Night Uprising	28	done	w45	385
@@ -13789,6 +14157,7 @@ we-shall-overcome	We Shall Overcome	28	done	w45	438
 wenzel-anton-von-kaunitz-rietberg	Wenzel Anton, Prince of Kaunitz-Rietberg	28	done	w45	425
 western-ganga-dynasty	Western Ganga dynasty	28	done	w45	407
 white-australia-policy	White Australia policy	28	done	w45	429
+white-lotus	White Lotus Societies	28	done	w87	403
 william-clito	William Clito	28	done	w45	438
 william-of-gellone	William of Gellone	28	done	w45	373
 windsor-vermont	Windsor, Vermont	28	done	w45	316
@@ -13808,6 +14177,7 @@ adib-shishakli	Adib Shishakli	27	done	w45	386
 aella-of-northumbria	Ælla of Northumbria	27	done	w45	336
 aelle-of-sussex	Ælle of Sussex	27	done	w45	350
 aethelred-of-mercia	Æthelred of Mercia	27	done	w45	380
+afshar-tribe	Afshar people	27	done	w87	349
 aihole	Aihole	27	done	w45	396
 aishwarya-of-nepal	Queen Aishwarya of Nepal	27	done	w45	310
 al-kitab-al-mukhtasar-fi-hisab-al-jabr-wal-muqabala	Al-Jabr	27	done	w45	378
@@ -13885,6 +14255,7 @@ coenwulf-of-mercia	Coenwulf of Mercia	27	done	w45	363
 colorado-party-uruguay	Colorado Party (Uruguay)	27	done	w45	337
 conon	Conon	27	done	w45	336
 cut-nyak-dhien	Cut Nyak Dhien	27	done	w45	354
+darfur-sultanate	Sultanate of Darfur	27	done	w87	355
 de-humani-corporis-fabrica	De Humani Corporis Fabrica Libri Septem	27	done	w45	337
 demak-sultanate	Demak Sultanate	27	done	w45	344
 di-yi	Di Yi	27	done	w45	328
@@ -13907,6 +14278,7 @@ faleme-river	Falémé River	27	thin	w45
 filarete	Filarete	27	done	w45	381
 final-war-of-the-roman-republic	War of Actium	27	done	w45	413
 fire-of-moscow-1812	Fire of Moscow (1812)	27	done	w45	416
+flintlock	Flintlock	27	done	w87	413
 floris-v-count-of-holland	Floris V of Holland	27	done	w45	400
 former-yan	Former Yan	27	done	w45	447
 foumban	Foumban	27	done	w45	334
@@ -13950,6 +14322,7 @@ ifni-war	Ifni War	27	done	w45	371
 indonesian-independence	Proclamation of Indonesian Independence	27	done	w45	393
 injo-of-joseon	Injo of Joseon	27	done	w45	398
 inner-niger-delta	Inner Niger Delta	27	done	w45	380
+iqta	Iqta'	27	done	w87	439
 irminsul	Irminsul	27	done	w45	411
 istami	Istämi	27	done	w45	270
 ivan-vyhovsky	Ivan Vyhovsky	27	done	w45	415
@@ -13995,7 +14368,9 @@ levellers	Levellers	27	done	w45	359
 li-yu-southern-tang	Li Yu (Southern Tang)	27	done	w45	332
 liber-abaci	Liber Abaci	27	done	w45	357
 lingaraja-temple	Lingaraja Temple	27	done	w45	356
+lingayatism	Lingayats	27	done	w87	372
 linth	Linth	27	done	w45	368
+longbow	Longbow	27	done	w87	458
 lothar-von-trotha	Lothar von Trotha	27	done	w45	374
 lucania	Lucania	27	done	w45	348
 lucius-domitius-ahenobarbus-consul-16-bce	Lucius Domitius Ahenobarbus (consul 16 BC)	27	done	w45	283
@@ -14014,6 +14389,7 @@ maurice-landgrave-of-hesse-kassel	Maurice, Landgrave of Hesse-Kassel	27	done	w45
 mcmahon-hussein-correspondence	McMahon–Hussein correspondence	27	done	w45	372
 medinet-habu	Medinet Habu	27	done	w45	332
 meluhha	Meluhha	27	done	w45	386
+merya	Meryans	27	done	w87	293
 mesannepadda	Mesannepada	27	done	w45	353
 meskwaki	Meskwaki	27	done	w45	411
 mesud-i	Mesud I	27	done	w45	266
@@ -14022,6 +14398,7 @@ michael-i-komnenos-doukas	Michael I Komnenos Doukas	27	done	w45	389
 mieszko-iv-tanglefoot	Mieszko IV Tanglefoot	27	done	w45	366
 mishneh-torah	Mishneh Torah	27	done	w45	345
 mithridates-i-callinicus	Mithridates I Callinicus	27	thin	w45	
+mitra	Mitra (Hindu god)	27	done	w87	361
 mitridate-re-di-ponto	Mitridate, re di Ponto	27	done	w45	362
 mixed-member-proportional-representation	Mixed-member proportional representation	27	done	w45	367
 mohegan	Mohegan	27	done	w46	417
@@ -14124,6 +14501,7 @@ siku-quanshu	Siku Quanshu	27	done	w46	400
 sophonisba	Sophonisba	27	done	w46	365
 spilberk-castle	Špilberk Castle	27	done	w46	360
 sri-lankan-tamils	Sri Lankan Tamils	27	done	w46	454
+standing-professional-army	Standing army	27	done	w87	367
 stephen-f-austin	Stephen F. Austin	27	done	w46	388
 stephen-of-perm	Stephen of Perm	27	done	w46	375
 sun-bin	Sun Bin	27	done	w46	372
@@ -14149,6 +14527,7 @@ treaty-of-paris-1259	Treaty of Paris (1259)	27	done	w46	340
 treaty-of-troyes	Treaty of Troyes	27	done	w46	352
 tribhuwana-wijayatunggadewi	Tribhuwana Wijayatunggadewi	27	done	w46	330
 tuoba	Tuoba	27	done	w46	300
+turanshah	Al-Muazzam Turanshah	27	done	w87	431
 tuscarora-people	Tuscarora people	27	done	w46	326
 uch-sharif	Uch	27	done	w46	415
 ujiji	Ujiji	27	done	w46	291
@@ -14265,6 +14644,7 @@ charles-iii-william-margrave-of-baden-durlach	Charles III William	26	done	w46	42
 charles-vane	Charles Vane	26	done	w46	434
 chincha-islands	Chincha Islands	26	thin	w46	
 chirmiri	Chirmiri	26	done	w46	361
+chokwe	Chokwe people	26	done	w87	408
 choshu-domain	Chōshū Domain	26	done	w46	405
 christian-social-party-austria	Christian Social Party (Austria)	26	done	w46	410
 cisplatine-war	Cisplatine War	26	done	w46	412
@@ -14286,6 +14666,7 @@ droitwich-spa	Droitwich Spa	26	done	w46	410
 dubai-creek	Dubai Creek	26	done	w46	382
 dubrovacko-primorje	Dubrovačko Primorje	26	thin	w46	
 dumbarton-rock	Dumbarton Castle	26	done	w46	406
+early-dynastic-period	Early Dynastic Period (Mesopotamia)	26	done	w87	404
 ecgfrith-of-mercia	Ecgfrith of Mercia	26	thin	w46	
 ecuadorian-peruvian-war	Ecuadorian–Peruvian War	26	done	w46	399
 edwin-barclay	Edwin Barclay	26	done	w46	411
@@ -14397,6 +14778,7 @@ koporye	Koporye	26	done	w47	379
 kozuke-province	Kōzuke Province	26	done	w47	306
 kuelap	Kuélap	26	done	w47	403
 kul-tigin	Kul Tigin	26	done	w47	378
+kumaon	Kumaon division	26	done	w87	452
 kutaisi-governorate	Kutaisi Governorate	26	done	w47	317
 la-cucaracha	La Cucaracha	26	done	w47	425
 lake-ageri	Ägerisee	26	thin	w47	
@@ -14503,6 +14885,7 @@ ranuccio-i-farnese-duke-of-parma	Ranuccio I Farnese	26	done	w47	323
 rasoherina	Rasoherina	26	done	w47	334
 reapers-war	Reapers' War	26	done	w47	336
 red-eyebrows	Red Eyebrows	26	done	w47	404
+religious-tolerance	Religious tolerance	26	done	w87	392
 rene-ii-duke-of-lorraine	René II of Lorraine	26	done	w47	327
 rheingau	Rheingau	26	thin	w47	
 rhodri-the-great	Rhodri Mawr	26	done	w47	287
@@ -14513,6 +14896,7 @@ rudamun	Rudamun	26	done	w47	229
 said-bin-sultan	Said bin Sultan	26	done	w47	375
 salar-jung-museum	Salar Jung Museum	26	done	w47	439
 sandor-garbai	Sándor Garbai	26	done	w47	306
+sanhaja	Sanhaja	26	done	w87	414
 sanjak-of-smederevo	Sanjak of Smederevo	26	done	w47	386
 saxon-wars	Saxon Wars	26	done	w47	428
 school-of-salamanca	School of Salamanca	26	done	w47	381
@@ -14551,8 +14935,10 @@ tosa-province	Tosa Province	26	done	w47	442
 treasury-of-atreus	Treasury of Atreus	26	done	w47	420
 treaty-of-vienna-1738	Treaty of Vienna (1738)	26	thin	w47	
 tropaeum-alpium	Tropaeum Alpium	26	done	w47	438
+tumen	Tumen (unit)	26	done	w87	299
 tyana	Tyana	26	done	w47	414
 ukrainisation	Ukrainization	26	done	w47	452
+umhlanga	Umhlanga (ceremony)	26	done	w87	407
 united-nations-emergency-force	United Nations Emergency Force	26	done	w47	418
 uruguayan-civil-war	Uruguayan Civil War	26	done	w47	451
 urup	Urup (river)	26	thin	w47	
@@ -14581,6 +14967,7 @@ yasinia	Yasinia	26	thin	w47
 yasna	Yasna	26	done	w86	354
 yeha	Yeha	26	done	w47	310
 yekuno-amlak	Yekuno Amlak	26	done	w47	350
+yenisei-kyrgyz	Yenisei Kyrgyz	26	done	w87	394
 york-maine	York, Maine	26	done	w47	412
 yuan-shu	Yuan Shu	26	done	w47	399
 zalavar	Zalavár	26	done	w47	253
@@ -14778,6 +15165,7 @@ hunte	Hunte	25	thin	w48
 huvishka	Huvishka	25	done	w48	362
 hypaspists	Hypaspists	25	done	w48	384
 hyuga-province	Hyūga Province	25	done	w48	408
+ibn-al-khatib	Ibn al-Khatib	25	done	w87	436
 ibn-taghribirdi	Ibn Taghribirdi	25	thin	w48	
 ibrahim-i-ibn-al-aghlab	Ibrahim I ibn al-Aghlab	25	done	w48	359
 idris-ii	Idris II of Morocco	25	done	w48	272
@@ -14824,6 +15212,7 @@ lake-fitri	Lake Fitri	25	thin	w48
 lake-palace	Lake Palace	25	done	w48	402
 lamoral-count-of-egmont	Lamoral, Count of Egmont	25	done	w48	456
 lamphun	Lamphun	25	done	w48	336
+langar-sikhism	Langar (Sikhism)	25	done	w87	419
 latvian-socialist-soviet-republic	Latvian Socialist Soviet Republic	25	done	w48	431
 laurentian-codex	Laurentian Codex	25	done	w48	449
 legio-xii-fulminata	Legio XII Fulminata	25	done	more1	
@@ -14909,6 +15298,7 @@ radhanite	Radhanite	25	done	w48	410
 rakhigarhi	Rakhigarhi	25	done	w48	395
 rawanduz	Rawandiz	25	done	w48	402
 red-vienna	Red Vienna	25	done	w48	414
+reichstag	Reichstag (German Empire)	25	done	w87	416
 rhenish-hesse	Rhenish Hesse	25	done	w48	407
 riad-al-solh	Riad Al Solh	25	done	w48	402
 richard-de-clare-2nd-earl-of-pembroke	Richard de Clare, 2nd Earl of Pembroke	25	done	w48	444
@@ -15008,6 +15398,7 @@ woodes-rogers	Woodes Rogers	25	done	w49	364
 wu-qi	Wu Qi	25	done	w49	320
 yaqui	Yaqui	25	done	w49	363
 yelu-chucai	Yelü Chucai	25	done	w49	398
+yijing	Yijing (monk)	25	done	w87	391
 yodo-river	Yodo River	25	done	w49	322
 zhang-zhidong	Zhang Zhidong	25	done	w49	364
 zhanguo-ce	Zhan Guo Ce	25	done	w49	409
@@ -15051,6 +15442,7 @@ ayushiridara	Biligtü Khan Ayushiridara	24	done	w49	303
 baha-al-din-al-amili	Baha al-Din al-Amili	24	done	w49	328
 balaji-vishwanath	Balaji Vishwanath	24	done	w49	301
 banias	Banias	24	done	w49	335
+bariba	Bariba people	24	done	w87	442
 barsbay	Barsbay	24	done	w49	325
 battle-of-fei-river	Battle of Fei River	24	done	w49	346
 battle-of-jemappes	Battle of Jemappes	24	done	w49	326
@@ -15140,6 +15532,7 @@ frankopan-family	Frankopan family	24	done	w49	344
 funcinpec	FUNCINPEC	24	done	w49	349
 gabelle	Gabelle	24	done	w49	381
 gallura	Gallura	24	done	w49	337
+garhwal	Garhwal division	24	done	w87	406
 garibald-i-of-bavaria	Garibald I of Bavaria	24	done	w49	287
 garnet-wolseley	Garnet Wolseley, 1st Viscount Wolseley	24	done	w49	373
 george-i-landgrave-of-hesse-darmstadt	George I of Hesse-Darmstadt	24	thin	w49	
@@ -15231,11 +15624,13 @@ louis-v-duke-of-bavaria	Louis V of Bavaria	24	done	w49	345
 lower-burgundy	Lower Burgundy	24	done	w49	331
 lower-rhenish-westphalian-circle	Lower Rhenish–Westphalian Circle	24	thin	w49	
 ludovico-iii-gonzaga	Ludovico III Gonzaga of Mantua	24	done	w49	334
+magan	Magan (civilization)	24	done	w87	353
 magnus-erlendsson	Magnus Erlendsson, Earl of Orkney	24	done	w49	337
 malayan-communist-party	Malayan Communist Party	24	done	w49	340
 manuel-iii-of-trebizond	Manuel III of Trebizond	24	done	w49	340
 marcus-antonius-creticus	Marcus Antonius Creticus	24	thin	w49	
 mareb-river	Mereb River	24	done	w49	304
+marzban	Marzban	24	done	w87	387
 maslama-al-majriti	Maslama al-Majriti	24	done	w49	340
 masud-i-of-ghazni	Masʽud I	24	done	w49	396
 mendut	Mendut	24	done	w49	340
@@ -15255,6 +15650,7 @@ narayanhiti-palace	Narayanhiti Palace Museum	24	done	w49	342
 nelsons-dockyard	Nelson's Dockyard	24	done	w49	347
 neumark	Neumark	24	done	w49	376
 new-book-of-tang	New Book of Tang	24	done	w49	351
+nguni	Nguni peoples	24	done	w87	452
 nguyen-van-linh	Nguyễn Văn Linh	24	done	w49	410
 north-sea-canal	North Sea Canal	24	done	w49	356
 noto-province	Noto Province	24	done	w49	283
@@ -15305,6 +15701,7 @@ rivonia-trial	Rivonia Trial	24	done	w49	342
 rostislav-mikhailovich	Rostislav Mikhailovich	24	thin	w49	
 samogitians	Samogitians	24	thin	w49	
 san-miguel-bulacan	San Miguel, Bulacan	24	done	w49	331
+san-pedro-cactus	Echinopsis pachanoi	24	done	w87	370
 sanuki-province	Sanuki Province	24	done	w49	312
 sara-people	Sara people	24	done	w49	327
 second-anglo-mysore-war	Second Anglo-Mysore War	24	done	w49	358
@@ -15320,6 +15717,7 @@ siege-of-bursa	Siege of Bursa	24	done	w49	301
 simele-massacre	Simele massacre	24	done	w49	371
 simunul	Simunul	24	thin	w49	
 sixty-dome-mosque	Sixty Dome Mosque	24	done	w49	319
+state-monopolies	State monopoly	24	thin	w87	
 stefan-vojislav	Stefan Vojislav	24	done	w49	344
 stele-of-the-vultures	Stele of the Vultures	24	done	w50	380
 stroganov-family	Stroganov family	24	done	w50	373
@@ -15384,10 +15782,12 @@ abulkhair-khan	Abul Khair Khan	23	done	w50	252
 act-of-abjuration	Act of Abjuration	23	done	w50	339
 adolphus-frederick-vi-grand-duke-of-mecklenburg-strelitz	Adolphus Frederick VI	23	done	w50	287
 aethelred-lord-of-the-mercians	Æthelred, Lord of the Mercians	23	done	w50	309
+afrasiab	Afrasiyab (Samarkand)	23	done	w87	430
 agum-ii	Agum II	23	done	w50	294
 aimable-pelissier	Aimable Pélissier	23	done	w50	354
 akal-takht	Akal Takht	23	done	w50	371
 akhmet-baitursynov	Ahmet Baitursynuly	23	done	w50	391
+al-afdal	Al-Afdal ibn Salah ad-Din	23	done	w87	343
 al-jazeera	Al Jazeera Media Network	23	done	w50	386
 al-shaykh-al-mufid	Al-Shaykh al-Mufid	23	done	w50	366
 al-zaytuna-mosque	Al-Zaytuna Mosque	23	done	w50	340
@@ -15496,6 +15896,7 @@ clodoald	Clodoald	23	done	w50	355
 clonakilty	Clonakilty	23	done	w50	344
 code-noir	Code noir	23	done	w50	389
 colln	Cölln	23	done	w50	305
+commandery	Commandery (China)	23	done	w87	412
 communist-party-of-burma	Communist Party of Burma	23	done	w50	386
 conan-i-of-brittany	Conan I of Rennes	23	done	w50	294
 council-of-ten	Council of Ten	23	done	w50	348
@@ -15509,6 +15910,7 @@ deeg	Deeg	23	done	more1
 demetrius-of-pharos	Demetrius of Pharos	23	done	w50	337
 demosthenes-general	Demosthenes (general)	23	done	w50	321
 dengizich	Dengizich	23	done	w50	328
+dhu-nuwas	Dhu Nuwas	23	done	w87	427
 dicuil	Dicuil	23	done	w50	363
 dmitry-milyutin	Dmitry Milyutin	23	done	w50	351
 dmitry-of-pereslavl	Dmitry of Pereslavl	23	done	w50	311
@@ -15544,6 +15946,7 @@ francis-james-child	Francis James Child	23	done	w50	365
 franco-turkish-war	Franco-Turkish War	23	done	w50	375
 frederick-i-duke-of-wurttemberg	Frederick I, Duke of Württemberg	23	done	w50	334
 free-aceh-movement	Free Aceh Movement	23	done	w50	368
+freedmen	Freedman	23	done	w87	407
 french-west-india-company	French West India Company	23	done	w50	348
 gagik-i-of-armenia	Gagik I of Armenia	23	done	w50	376
 galdan-boshugtu-khan	Galdan Boshugtu Khan	23	done	w50	367
@@ -15654,6 +16057,7 @@ manuel-esquivel	Manuel Esquivel	23	done	w51	335
 manuel-estrada-cabrera	Manuel Estrada Cabrera	23	done	w51	316
 manuel-kantakouzenos	Manuel Kantakouzenos	23	done	w51	315
 marienberg-fortress	Marienberg Fortress	23	done	w51	323
+masmuda	Masmuda	23	done	w87	350
 matthew-iii-csak	Matthew III Csák	23	done	w51	352
 maurienne	Maurienne	23	done	w51	313
 meryibre-khety	Meryibre Khety	23	thin	w51	
@@ -15667,6 +16071,7 @@ mona-passage	Mona Passage	23	done	w51	281
 montfort-castle	Montfort Castle	23	done	w51	327
 moravian-gate	Moravian Gate	23	thin	w51	
 mount-mycale	Mycale	23	done	w51	333
+mounted-archer	Mounted archery	23	done	w87	367
 murad-giray	Murad Giray	23	done	w51	305
 nagasena	Nagasena	23	done	w51	281
 national-congress-of-honduras	National Congress of Honduras	23	thin	w51	
@@ -15714,6 +16119,7 @@ principality-of-lucca-and-piombino	Principality of Lucca and Piombino	23	done	w5
 principality-of-regensburg	Principality of Regensburg	23	done	w51	263
 ptolemy-apion	Ptolemy Apion	23	thin	w51	
 qabus-nama	Qabus-nama	23	done	w51	327
+qara-yuluk-osman	Qara Yuluk Uthman Beg	23	done	w87	388
 quintus-petillius-cerialis	Quintus Petillius Cerialis	23	done	w51	317
 ragamuffin-war	Ragamuffin War	23	done	w51	361
 ragenfrid	Ragenfrid	23	done	w51	356
@@ -15737,6 +16143,7 @@ sarah-forbes-bonetta	Sarah Forbes Bonetta	23	done	w51	330
 sattar-khan	Sattar Khan	23	done	w51	351
 seria	Seria	23	done	w51	318
 sese-islands	Ssese Islands	23	done	w51	269
+seuna-yadava-dynasty	Seuna dynasty	23	done	w87	378
 sharaf-khan-bidlisi	Sharafkhan Bidlisi	23	done	w51	383
 shashe-river	Shashe River	23	done	w51	307
 shaushtatar	Shaushtatar	23	done	w51	277
@@ -16051,6 +16458,7 @@ menaka	Ménaka	22	thin	w52
 metacom	Metacomet	22	done	w52	354
 michael-joseph-savage	Michael Joseph Savage	22	done	w52	333
 mihailo-i-of-duklja	Mihailo I of Duklja	22	done	w52	338
+mijikenda	Mijikenda peoples	22	done	w87	435
 mirza-kuchik-khan	Mirza Kuchik Khan	22	done	w52	339
 mohammad-ali-khan-zand	Mohammad-Ali Khan Zand	22	thin	w52	
 molla-panah-vagif	Molla Panah Vagif	22	done	w52	331
@@ -16080,6 +16488,7 @@ ntare-v-of-burundi	Ntare V of Burundi	22	done	w52	345
 oc-eo	Óc Eo	22	done	w52	318
 odo-ii-of-blois	Odo II of Blois	22	done	w52	339
 oenopides	Oenopides	22	done	w52	312
+opis	Opis	22	done	w87	344
 oreste-baratieri	Oreste Baratieri	22	done	w52	363
 orisha	Orisha	22	done	w52	347
 osco-umbrian-languages	Osco-Umbrian languages	22	done	w52	321
@@ -16105,6 +16514,7 @@ prasenajit	Pasenadi	22	done	w52	256
 princess-milica-of-serbia	Princess Milica of Serbia	22	done	w52	326
 privilegium-minus	Privilegium Minus	22	done	w52	322
 ptolemaeus-of-commagene	Ptolemaeus of Commagene	22	done	w52	316
+publius-licinius-crassus	Publius Licinius Crassus (son of triumvir)	22	done	w87	365
 pulakeshin-ii	Pulakeshin II	22	done	w52	344
 purepecha-empire	Purépecha Empire	22	done	w52	405
 qaryat-al-faw	Qaryat al-Faw	22	done	w52	364
@@ -16492,6 +16902,7 @@ leopold-prince-of-anhalt-kothen	Leopold, Prince of Anhalt-Köthen	21	done	w53	35
 li-cunxu	Li Cunxu	21	done	w53	372
 liber-linteus	Liber Linteus	21	done	w85	430
 liberal-wars	Liberal Wars	21	done	w53	359
+lime-mortar	Lime mortar	21	done	w87	369
 lingqu	Lingqu	21	thin	w53	
 lobengula	Lobengula	21	done	w53	356
 louis-ix-duke-of-bavaria	Louis IX of Bavaria	21	thin	w53	
@@ -16507,6 +16918,7 @@ malik-muhammad-jayasi	Malik Muhammad Jayasi	21	done	w53	308
 malmesbury-abbey	Malmesbury Abbey	21	done	w53	318
 mandala-political-model	Mandala (political model)	21	done	w53	310
 manendragarh	Manendragarh	21	thin	w53	
+mansa	Mansa (title)	21	thin	w87	
 march-of-verona	March of Verona	21	done	w53	328
 marcomer	Marcomer	21	done	w53	293
 marib-dam	Marib Dam	21	done	w53	413
@@ -16628,6 +17040,7 @@ simla-convention	Simla Convention	21	done	w53	387
 sisowath-sirik-matak	Sisowath Sirik Matak	21	done	w53	385
 siyavash	Siyâvash	21	done	w53	350
 skibbereen	Skibbereen	21	done	w53	340
+social-war-357-355-bce	Social War (357–355 BC)	21	done	w87	326
 somoza-family	Somoza family	21	done	w53	352
 son-of-heaven	Son of Heaven	21	done	w53	329
 sonargaon	Sonargaon	21	done	w53	327
@@ -16652,6 +17065,7 @@ theodore-i-palaiologos	Theodore I Palaiologos	21	done	w54	332
 third-anglo-mysore-war	Third Anglo-Mysore War	21	done	w54	395
 thoros-of-edessa	Thoros of Edessa	21	done	w54	265
 tiberius-coruncanius	Tiberius Coruncanius	21	done	w54	273
+tiele	Tiele people	21	done	w87	376
 toprak-kala	Toprak-Kala	21	done	w54	281
 torghut	Torghut	21	done	w54	321
 tran-nhan-tong	Trần Nhân Tông	21	done	w54	356
@@ -16835,6 +17249,7 @@ dhiban	Dhiban, Jordan	20	done	w54	353
 diagoras-of-rhodes	Diagoras of Rhodes	20	done	w54	324
 dinder-river	Dinder River	20	thin	w54	
 dipayal-silgadhi	Dipayal Silgadhi	20	thin	w54	
+dogras	Dogras	20	done	w87	364
 domini-di-terraferma	Domini di Terraferma	20	done	w54	335
 dominicus-gundissalinus	Dominicus Gundissalinus	20	done	w54	343
 douce-i-countess-of-provence	Douce I of Provence	20	done	w54	262
@@ -16866,6 +17281,7 @@ fenoarivo-atsinanana	Fenoarivo Atsinanana	20	thin	w54
 ferdinand-von-hompesch-zu-bolheim	Ferdinand von Hompesch zu Bolheim	20	done	w54	363
 fergus-mor	Fergus Mór	20	done	w54	319
 ficksburg	Ficksburg	20	done	w54	310
+field-artillery	Field artillery	20	done	w87	358
 fils-river	Fils (river)	20	done	w54	269
 firishta	Firishta	20	done	w54	341
 first-chimurenga	First Chimurenga	20	done	w54	366
@@ -17147,8 +17563,10 @@ taghaza	Taghaza	20	done	w55	325
 talamone	Talamone	20	done	w55	277
 taleh	Taleh	20	done	w55	322
 tang-jingsong	Tang Jingsong	20	done	w55	332
+texcoco	Tetzcoco (altepetl)	20	done	w87	368
 the-book-of-the-courtier	The Book of the Courtier	20	done	w55	340
 the-first-nowell	The First Noel	20	done	w86	332
+theodora-megale-komnene	Despina Khatun	20	done	w87	348
 thoros-i-prince-of-armenia	Thoros I	20	thin	w55	
 thrall	Thrall	20	done	w55	340
 thyra	Thyra	20	done	w55	342
@@ -17287,6 +17705,7 @@ book-of-optics	Book of Optics	19	done	w55	352
 born-in-the-purple	Born in the purple	19	done	w55	343
 brabant-revolution	Brabant Revolution	19	done	w55	413
 brahmani-river	Brahmani River	19	thin	w55	
+brennus-3rd-century-bce	Brennus (3rd century BC)	19	done	w87	317
 bridei-son-of-beli	Bridei son of Beli	19	done	w55	395
 bridei-son-of-maelchon	Bridei I	19	done	w55	365
 buenaventura-baez	Buenaventura Báez	19	done	w55	416
@@ -17359,6 +17778,7 @@ eulji-mundeok	Ŭlchi Mundŏk	19	done	w56	375
 eurybiades	Eurybiades	19	done	w56	314
 eustace-grenier	Eustace Grenier	19	done	w56	381
 ezion-geber	Ezion-Geber	19	done	w56	331
+fante	Fante people	19	done	w87	369
 felix-manz	Felix Manz	19	done	w56	400
 ferdinando-carlo-gonzaga	Ferdinando Carlo Gonzaga	19	done	w56	375
 flower-wars	Flower war	19	done	w56	363
@@ -17378,6 +17798,7 @@ fuvahmulah	Fuvahmulah	19	done	w56	332
 gabran-mac-domangairt	Gabrán mac Domangairt	19	thin	w56	
 gaius-sextius-calvinus	Gaius Sextius Calvinus	19	done	w56	299
 garsenda-of-forcalquier	Garsenda, Countess of Forcalquier	19	done	w56	354
+gaur	Gauḍa (city)	19	done	w87	388
 geoffrey-i-of-villehardouin	Geoffrey I of Villehardouin	19	thin	w56	
 gisulf-i-of-friuli	Gisulf I of Friuli	19	thin	w56	
 gobelins-manufactory	Gobelins Manufactory	19	done	w56	349
@@ -17386,6 +17807,7 @@ gods-wife-of-amun	God's Wife of Amun	19	done	w56	429
 gongola-river	Gongola River	19	thin	w56	
 goryeosa	Goryeosa	19	done	w56	364
 gregory-tsamblak	Gregory Tsamblak	19	thin	w56	
+griqua	Griqua people	19	done	w87	368
 grobogan-regency	Grobogan Regency	19	done	w56	316
 gwanggaeto-stele	Gwanggaeto Stele	19	done	w56	357
 hambach-festival	Hambach Festival	19	done	w56	357
@@ -17416,6 +17838,7 @@ ii-naomasa	Ii Naomasa	19	done	w56	373
 ilisu-dam	Ilısu Dam	19	done	w56	367
 increase-mather	Increase Mather	19	done	w56	396
 inflanty-voivodeship	Inflanty Voivodeship	19	done	w56	312
+inflation-and-currency-debasement	Debasement	19	done	w87	377
 isa-bey-mosque	İsa Bey Mosque	19	thin	w56	
 ishaq-ibn-ali	Ishaq ibn Ali	19	thin	w56	
 italian-war-of-1499-1504	Italian Wars of 1499–1504	19	done	w56	393
@@ -17447,6 +17870,7 @@ karamchand-gandhi	Karamchand Gandhi	19	done	w56	308
 karl-ludwig-sand	Karl Ludwig Sand	19	done	w56	342
 kashtiliash-iv	Kaštiliašu IV	19	done	w56	343
 khababash	Khabash	19	thin	w56	
+kharavela	Kharavela	19	done	w87	385
 khas-people	Khas people	19	done	w56	376
 kimmeridge	Kimmeridge	19	done	w56	375
 kimpa-vita	Kimpa Vita	19	done	w56	423
@@ -17474,6 +17898,7 @@ leonardo-iii-tocco	Leonardo III Tocco	19	done	w56	395
 li-keyong	Li Keyong	19	done	w56	405
 li-mu	Li Mu	19	done	w56	381
 liberal-party-of-honduras	Liberal Party of Honduras	19	done	w56	385
+licchavi	Licchavis of Vaishali	19	done	w87	442
 lithuanian-soviet-war	Lithuanian–Soviet War	19	done	w56	361
 lower-dir-district	Lower Dir District	19	thin	w56	
 lubart	Liubartas	19	done	w56	346
@@ -17483,6 +17908,7 @@ mago-agricultural-writer	Mago (agricultural writer)	19	done	w56	283
 malaysian-chinese-association	Malaysian Chinese Association	19	done	w56	387
 mam-people	Mam people	19	thin	w56	
 mamikonian-dynasty	Mamikonian	19	done	w56	370
+mande-peoples	Mandé peoples	19	done	w87	429
 manuchihri	Manuchehri	19	done	w56	371
 mardavij	Mardavij	19	done	w56	345
 mariel-boatlift	Mariel boatlift	19	done	w56	359
@@ -17498,6 +17924,7 @@ mihna	Mihna	19	done	w56	345
 miron-costin	Miron Costin	19	thin	w56	
 misirlou	Misirlou	19	done	w56	407
 missi-dominici	Missus dominicus	19	done	w56	354
+mita	Mit'a	19	done	w87	389
 modhera-sun-temple	Sun Temple, Modhera	19	done	w56	357
 moldovita-monastery	Moldovița Monastery	19	done	w56	306
 morgantina	Morgantina	19	done	w56	382
@@ -17700,6 +18127,7 @@ abu-bakar-of-johor	Abu Bakar of Johor	18	done	w57	370
 abu-kalijar	Abu Kalijar	18	done	w57	429
 acre-war	Acre War	18	done	w57	400
 adelaide-countess-of-vermandois	Adelaide, Countess of Vermandois	18	thin	w57	
+adikavi-pampa	Adikavi Pampa	18	done	w87	314
 adina-mosque	Adina Mosque	18	done	w57	338
 aelius-gallus	Aelius Gallus	18	done	w57	352
 afonso-costa	Afonso Costa	18	done	w57	367
@@ -17782,6 +18210,7 @@ battleford	Battleford	18	done	w57	326
 ben-hadad-iii	Ben-Hadad III	18	thin	w57	
 benedicto-kiwanuka	Benedicto Kiwanuka	18	done	w57	326
 bernard-vii-count-of-armagnac	Bernard VII of Armagnac	18	done	w57	277
+bernhard-duke-of-saxony	Bernhard, Count of Anhalt	18	done	w87	429
 bertrada-of-prum	Bertrada of Prüm	18	thin	w57	
 bharhut	Bharhut	18	done	w57	357
 bhutia	Bhutia	18	done	w57	383
@@ -17964,6 +18393,7 @@ kayastha	Kayastha	18	done	w57	387
 kerei-khan	Kerei Khan	18	done	w57	314
 khalifa-bin-harub	Khalifa bin Harub	18	done	w57	291
 kharak-singh	Kharak Singh	18	done	w57	339
+kondh	Khond people	18	done	w87	413
 koppany	Koppány	18	done	w57	330
 kotrag	Kotrag	18	thin	w57	
 kru-people	Kru people	18	done	w57	345
@@ -18154,6 +18584,7 @@ treaty-of-berlin-1742	Treaty of Berlin (1742)	18	done	w58	328
 treaty-of-nymphaeum-1261	Treaty of Nymphaeum (1261)	18	done	w58	378
 treaty-of-stettin-1570	Treaty of Stettin (1570)	18	done	w58	362
 tres-zapotes	Tres Zapotes	18	done	w58	339
+turkmen	Turkoman (ethnonym)	18	done	w87	409
 tuskahoma-oklahoma	Tuskahoma, Oklahoma	18	done	w58	315
 uckermark	Uckermark	18	done	w58	345
 udayagiri-and-khandagiri-caves	Udayagiri and Khandagiri caves	18	done	w58	318
@@ -18336,6 +18767,7 @@ charles-prince-of-nassau-usingen	Charles, Prince of Nassau-Usingen	17	thin	w59
 charles-riviere-herard	Charles Rivière-Hérard	17	done	w59	330
 charles-vyner-brooke	Charles Vyner Brooke	17	done	w59	344
 chencang	Chencang District	17	thin	w59	
+cholon	Chợ Lớn	17	done	w87	428
 chormaqan	Chormaqan	17	done	w59	318
 christian-august-of-saxe-zeitz	Christian August of Saxe-Zeitz	17	done	w59	337
 cihuacoatl	Cihuacōātl	17	thin	w59	
@@ -18488,6 +18920,7 @@ jovan-uglesa	Jovan Uglješa	17	thin	w59
 juan-de-onate	Juan de Oñate	17	done	w59	389
 juan-esteban-montero	Juan Esteban Montero	17	done	w59	319
 judicial-committee-of-the-privy-council	Judicial Committee of the Privy Council	17	done	w59	353
+jukun-people	Jukun people (West Africa)	17	done	w87	429
 juliana-of-cornillon	Juliana of Liège	17	done	w59	349
 julio-c-tello	Julio C. Tello	17	done	w59	361
 kahal-zur-israel-synagogue	Kahal Zur Israel Synagogue	17	done	w59	272
@@ -18571,6 +19004,7 @@ minox	Minox	17	done	w59	377
 misima	Misima Island	17	done	w59	366
 mizpah-in-benjamin	Mizpah in Benjamin	17	done	w59	380
 mkwawa	Chief Mkwawa	17	done	w59	394
+mohe	Mohe people	17	done	w87	408
 moncef-bey	Moncef Bey	17	done	w59	366
 mongol-conquest-of-the-jin-dynasty	Mongol conquest of the Jin dynasty	17	done	w59	405
 mont-cenis	Mont Cenis	17	done	w59	356
@@ -18751,6 +19185,7 @@ uz-marsala-tita	Uz maršala Tita	17	thin	w60
 viceroy-of-kush	Viceroy of Kush	17	done	w60	275
 vienna-general-hospital	Vienna General Hospital	17	done	w60	349
 viet-nam-quoc-dan-dang	Việt Nam Quốc Dân Đảng	17	done	w60	338
+vsevolod-mstislavich	Vsevolod of Pskov	17	done	w87	385
 vulca	Vulca	17	thin	w60	
 waalo	Waalo	17	done	w60	381
 wadiyar-dynasty	Wadiyar dynasty	17	done	w60	356
@@ -18798,6 +19233,7 @@ ahmad-baba-al-timbukti	Ahmad Baba al-Timbukti	16	done	w60	324
 akaki-chkhenkeli	Akaki Chkhenkeli	16	done	w60	353
 akwamu	Akwamu Empire	16	done	w60	398
 al-nasir-yusuf	An-Nasir Yusuf	16	done	w60	345
+al-umari	Ibn Fadlallah al-Umari	16	thin	w87	
 alaksandu	Alaksandu	16	thin	w60	
 alba-fucens	Alba Fucens	16	done	w60	315
 albany-congress	Albany Congress	16	done	w60	334
@@ -19090,6 +19526,7 @@ macva	Mačva	16	done	w61	338
 mad-war	Mad War	16	done	w61	405
 madurai-nayak-dynasty	Madurai Nayak dynasty	16	done	w61	377
 mahadji-scindia	Mahadaji Shinde	16	done	w61	321
+mahavihara	Anuradhapura Maha Viharaya	16	done	w87	320
 malayan-peoples-anti-japanese-army	Malayan Peoples' Anti-Japanese Army	16	done	w61	378
 manikongo	Manikongo	16	thin	w61	
 manuel-da-nobrega	Manuel da Nóbrega	16	done	w61	346
@@ -19182,6 +19619,7 @@ quintus-fulvius-flaccus-consul-179-bce	Quintus Fulvius Flaccus (consul 179 BC)	1
 qutb-al-din-mawdud	Qutb al-Din Mawdud	16	done	w61	253
 radelchis-i-of-benevento	Radelchis I of Benevento	16	thin	w61	
 raimbaut-d-orange	Raimbaut d'Aurenga	16	thin	w61	
+ras	Ras (title)	16	done	w87	320
 rathcroghan	Rathcroghan	16	done	w61	405
 ratibor-i-duke-of-pomerania	Ratibor I	16	thin	w61	
 raymond-roger-of-foix	Raymond-Roger of Foix	16	done	w61	327
@@ -19373,6 +19811,7 @@ battle-of-anchialus-763	Battle of Anchialus (763)	15	thin	w62
 battle-of-ashdown	Battle of Ashdown	15	done	w62	346
 battle-of-assaye	Battle of Assaye	15	done	w62	403
 battle-of-basiani	Battle of Basiani	15	done	w62	354
+battle-of-bornhoved	Battle of Bornhöved (1227)	15	done	w87	361
 battle-of-brunkeberg	Battle of Brunkeberg	15	done	w62	356
 battle-of-curupayty	Battle of Curupayty	15	done	w62	336
 battle-of-ellendun	Battle of Ellendun	15	done	w62	308
@@ -19427,6 +19866,7 @@ caracazo	Caracazo	15	done	w62	413
 carians	Carians	15	done	w62	386
 casimir-i-of-kuyavia	Casimir I of Kuyavia	15	done	w62	351
 casimir-i-of-opole	Casimir I of Opole	15	done	w62	355
+censorate	Censorate	15	thin	w87	
 chaiya	Chaiya district	15	done	w62	352
 charles-grant-1st-baron-glenelg	Charles Grant, 1st Baron Glenelg	15	done	w62	311
 cherokee-phoenix	Cherokee Phoenix	15	done	w62	360
@@ -19742,6 +20182,7 @@ rawa-voivodeship	Rawa Voivodeship	15	done	w63	287
 red-clouds-war	Red Cloud's War	15	done	w63	364
 red-jacket	Red Jacket	15	done	w63	330
 red-river-resistance	Red River Rebellion	15	done	w63	359
+repatriation-of-cultural-property	Repatriation (cultural property)	15	done	w87	439
 revolution-nationale	Révolution nationale	15	done	w63	345
 reynald-of-sidon	Reginald of Sidon	15	done	w63	333
 ribchester	Ribchester	15	done	w63	327
@@ -19830,6 +20271,7 @@ theodemir-visigoth	Theodemir (Visigoth)	15	done	w63	320
 theodor-leutwein	Theodor Leutwein	15	thin	w63	
 thomas-chittenden	Thomas Chittenden	15	done	w63	325
 tibnin	Tibnin	15	done	w63	331
+tlatelolco	Tlatelolco (altepetl)	15	done	w87	419
 toledan-tables	Toledan Tables	15	done	w63	317
 tomas-mejia	Tomás Mejía	15	done	w63	330
 tome-de-sousa	Tomé de Sousa	15	done	w63	337
@@ -20088,6 +20530,7 @@ francis-i-duke-of-nevers	François I, Duke of Nevers	14	done	w64	359
 francisco-ferrera	Francisco Ferrera	14	thin	w64	
 francois-mackandal	François Mackandal	14	done	w64	357
 fukanggan	Fuk'anggan	14	thin	w64	
+gaekwads	Gaekwad dynasty	14	done	w87	393
 gahadavala-dynasty	Gahadavala dynasty	14	done	w64	332
 gal-vihara	Gal Vihara	14	done	w64	383
 gang-gam-chan	Kang Kamch'an	14	done	w64	352
@@ -20194,6 +20637,7 @@ keladi	Keladi	14	done	w64	356
 keladi-chennamma	Keladi Chennamma	14	done	w64	351
 ken-arok	Ken Arok	14	done	w64	415
 khana-ratsadon	Khana Ratsadon	14	done	w64	404
+khayr-al-din-al-tunisi	Hayreddin Pasha	14	done	w87	441
 klarjeti	Klarjeti	14	done	w64	345
 kletorologion	Kletorologion	14	done	w64	332
 kondapalli	Kondapalli	14	done	w64	264
@@ -20389,6 +20833,7 @@ simon-august-count-of-lippe-detmold	Simon August, Count of Lippe-Detmold	14	done
 sindhudurg-fort	Sindhudurg Fort	14	done	w65	240
 sinmun-of-silla	Sinmun of Silla	14	done	w65	369
 siphnian-treasury	Siphnian Treasury	14	done	w65	368
+siraces	Siraces	14	done	w87	380
 sitric-silkbeard	Sigtrygg Silkbeard	14	done	w65	381
 skilurus	Skilurus	14	thin	w65	
 soba	Soba (city)	14	done	w65	308
@@ -20428,8 +20873,10 @@ theodorus-of-samos	Theodorus of Samos	14	thin	w65
 thesprotians	Thesprotians	14	done	w65	314
 thomas-hooker	Thomas Hooker	14	done	w65	356
 tigurini	Tigurini	14	done	w65	381
+timber	Lumber	14	thin	w87	
 timia	Timia	14	thin	w65	
 tomb-of-the-diver	Tomb of the Diver	14	done	w65	330
+tophet	Tophet	14	done	w87	416
 tordera-river	Tordera (river)	14	thin	w65	
 treaty-of-greenville	Treaty of Greenville	14	done	w65	340
 treaty-of-limerick	Treaty of Limerick	14	done	w65	332
@@ -20437,6 +20884,7 @@ treaty-of-madrid-1670	Treaty of Madrid (1670)	14	done	w65	347
 treaty-of-neuberg	Treaty of Neuberg	14	done	w65	321
 trinidad-and-tobago-carnival	Trinidad and Tobago Carnival	14	done	w65	325
 tripartitum	Tripartitum	14	thin	w65	
+turan-shah-ibn-ayyub	Turan-Shah	14	done	w87	375
 tydings-mcduffie-act	Tydings–McDuffie Act	14	done	w65	308
 uganda-peoples-congress	Uganda People's Congress	14	done	w65	351
 uicheon	Ŭich'ŏn	14	done	w65	302
@@ -20539,6 +20987,7 @@ asinius-quadratus	Gaius Asinius Quadratus	13	done	w65	256
 askeaton	Askeaton	13	done	w65	351
 assynt	Assynt	13	done	w65	334
 atlit-castle	Château Pèlerin	13	done	w65	333
+audiencia	Real Audiencia	13	done	w87	404
 aulerci	Aulerci	13	thin	w65	
 azawagh	Azawagh	13	done	w65	368
 babylonian-chronicles	Babylonian Chronicles	13	done	w65	333
@@ -20736,6 +21185,7 @@ han-shizhong	Han Shizhong	13	done	w66	379
 hanamkonda	Hanamkonda	13	done	w66	304
 harold-macmichael	Harold MacMichael	13	done	w66	340
 hasan-agha	Hasan Agha	13	thin	w66	
+hasanwayhids	Hasanwayhids	13	done	w87	381
 hawiye	Hawiye	13	done	more1	
 heinrich-xi-prince-reuss-of-greiz	Heinrich XI, Prince Reuss of Greiz	13	thin	w66	
 hellanodikai	Hellanodikai	13	done	w66	332
@@ -20823,6 +21273,7 @@ kuchuk-muhammad	Küchük Muhammad	13	done	w66	339
 la-galigo	La Galigo	13	done	w66	320
 labotsibeni-mdluli	Labotsibeni Mdluli	13	done	w66	364
 lady-hyegyeong	Lady Hyegyeong	13	done	w66	383
+lak	Laks (Kurdistan)	13	done	w87	371
 lake-tempe	Lake Tempe	13	thin	w66	
 lalitaditya-muktapida	Lalitaditya Muktapida	13	done	w66	339
 lanuvium	Lanuvium	13	done	w66	317
@@ -20904,11 +21355,13 @@ ndwandwe	Ndwandwe	13	done	w66	397
 nemesis-1839	Nemesis (1839 ship)	13	done	w66	398
 neo-destour	Neo Destour	13	done	w66	384
 nezahualpilli	Nezahualpilli	13	thin	w66	
+ngoni	Ngoni people	13	done	w87	421
 nicocreon	Nicocreon of Cyprus	13	thin	w66	
 nicopolis-lesser-armenia	Nicopolis (Armenia)	13	done	w66	344
 nikola-altomanovic	Nikola Altomanović	13	done	w66	301
 ninurta-kudurri-usur-i	Ninurta-kudurri-usur I	13	done	w66	264
 north-west-frontier-province	North-West Frontier Province	13	done	w66	347
+notger	Notker of Liège	13	done	w87	350
 noumea-accord	Nouméa Accord	13	done	w66	342
 obatala	Ọbatala	13	done	w66	362
 olof-tratalja	Olof Trätälja	13	done	w66	352
@@ -21191,6 +21644,7 @@ banu-hassan	Beni Ḥassān	12	done	w67	392
 baraq-hajib	Buraq Hajib	12	done	w67	327
 barbar-temple	Barbar Temple	12	done	w67	395
 baschurch	Baschurch	12	done	w67	318
+basmyls	Basmyls	12	done	w87	388
 bato-the-daesitiate	Bato the Daesitiate	12	done	w67	301
 battiad-dynasty	Battiadae	12	done	w67	274
 battle-of-assietta	Battle of Assietta	12	done	w67	353
@@ -21294,6 +21748,7 @@ cupisnique	Cupisnique	12	done	w67	352
 czechoslovak-national-council	Czechoslovak National Council	12	done	w67	379
 daingean	Daingean	12	done	w67	285
 dantidurga	Dantidurga	12	done	w67	285
+dariuss-scythian-campaign	Scythian campaign of Darius I	12	done	w87	419
 daud-khan-karrani	Daud Khan Karrani	12	done	w67	382
 dawachi	Dawachi	12	done	w67	383
 debal	Debal	12	done	w67	378
@@ -21403,10 +21858,12 @@ hungarian-diet	Diet of Hungary	12	done	w68	395
 hyecho	Hyech'o	12	done	w68	341
 i-saw-three-ships	I Saw Three Ships	12	done	w86	347
 iblul-il	Iblul-Il	12	done	w68	281
+ibn-mardanish	Abū ʿAbd Allāh Muḥammad ibn Saʿd ibn Mardanīsh	12	done	w87	365
 ibrahim-ii-of-karaman	Ibrahim II of Karaman	12	done	w68	365
 ide-anak-agung-gde-agung	Ide Anak Agung Gde Agung	12	done	w68	342
 igboland	Igboland	12	done	w68	391
 imagawa-ujizane	Imagawa Ujizane	12	done	w68	271
+ince-minareli-madrasa	İnce Minareli Medrese	12	done	w87	393
 indra-jatra	Indra Jatra	12	done	w68	399
 indrapura-champa	Indrapura (Champa)	12	done	w68	351
 irineu-evangelista-de-sousa-viscount-of-maua	Irineu Evangelista de Sousa, Viscount of Mauá	12	done	w68	421
@@ -21496,6 +21953,8 @@ lex-baiuvariorum	Lex Baiuvariorum	12	done	w68	393
 lichfield-gospels	Lichfield Gospels	12	done	w68	420
 lied-der-partei	Lied der Partei	12	done	w68	261
 limyra	Limyra	12	done	w68	365
+linear-elamite	Linear Elamite	12	done	w87	401
+linzi	Ancient Linzi	12	done	w87	349
 lithuanian-riflemens-union	Lithuanian Riflemen's Union	12	done	w68	412
 liturgy-ancient-greece	Liturgy (ancient Greece)	12	done	w68	385
 loma-people	Loma people	12	done	w68	262
@@ -21525,6 +21984,7 @@ maka-satrapy	Maka (satrapy)	12	done	w68	284
 malaika	Malaika	12	done	w68	347
 malik-ashraf	Malek Ashraf	12	done	w68	354
 mamia-iii-gurieli	Mamia III Gurieli	12	done	w68	356
+man-singh-ii-of-jaipur	Man Singh II	12	done	w87	395
 manifestis-probatum	Manifestis Probatum	12	done	w68	346
 mariano-escobedo	Mariano Escobedo	12	thin	w68	
 marta-river	Marta (river)	12	thin	w68	
@@ -21545,6 +22005,7 @@ muhyiddin-of-brunei	Muhyiddin of Brunei	12	done	w68	311
 muirchertach-ua-briain	Muirchertach Ua Briain	12	done	w68	386
 murong-de	Murong De	12	done	w68	391
 murong-hui	Murong Hui	12	done	w68	262
+murong-xianbei	Murong	12	done	w87	422
 mustapha-harun	Datu Mustapha Datu Harun	12	done	w68	359
 mutesa-i-of-buganda	Muteesa I of Buganda	12	done	w68	348
 muzaffar-al-din-gokbori	Gökböri	12	done	w68	354
@@ -21639,6 +22100,7 @@ satake-yoshishige	Satake Yoshishige	12	done	w68	300
 sawad	Sawad	12	done	w68	396
 saxe-merseburg	Saxe-Merseburg	12	done	w68	267
 scorpion-macehead	Scorpion Macehead	12	done	w68	296
+sekhukhune-i	Sekhukhune	12	done	w87	420
 selyf-ap-cynan	Selyf ap Cynan	12	thin	w68	
 semna	Semna (Nubia)	12	done	w68	313
 setthathirath-ii	Setthathirath II	12	done	w68	295
@@ -21653,6 +22115,7 @@ siege-of-xiangyang	Battle of Xiangyang	12	done	w68	344
 siemowit-iii-of-masovia	Siemowit III of Masovia	12	done	w68	322
 sieradz-voivodeship	Sieradz Voivodeship	12	thin	w68	
 sikandar-begum	Sikandar Begum	12	done	w68	328
+silahara-dynasty	Shilahara dynasty	12	done	w87	386
 silla-tang-war	Silla–Tang War	12	done	w68	357
 simon-patino	Simón Iturri Patiño	12	done	w68	321
 sobornoe-ulozhenie	Sobornoye Ulozheniye	12	done	w68	361
@@ -21796,6 +22259,7 @@ alvand-beg	Alvand Beg	11	done	w69	264
 amadocus-ii	Amadocus II	11	done	w69	260
 amangkurat-i	Amangkurat I of Mataram	11	done	w69	367
 amedee-francois-lamy	Amédée-François Lamy	11	done	w69	342
+amida	Amida (Mesopotamia)	11	done	w87	393
 amoghavarsha-i	Amoghavarsha	11	done	w69	364
 an-qingxu	An Qingxu	11	done	w69	374
 anantavarman-chodaganga	Anantavarman Chodaganga	11	done	w69	356
@@ -21929,6 +22393,7 @@ diwanus	Diwanus	11	done	w69	303
 dong-son-drum	Dong Son drum	11	done	w69	312
 donglin-movement	Donglin movement	11	done	w69	284
 duan-ye	Duan Ye	11	done	w69	336
+dughlat	Dughlats	11	done	w87	398
 duke-wen-of-qin	Duke Wen of Qin	11	thin	w69	
 duke-xiang-of-song	Duke Xiang of Song	11	done	w69	280
 duong-dinh-nghe	Dương Đình Nghệ	11	done	w69	321
@@ -21952,6 +22417,7 @@ falaki-shirvani	Falaki Shirvani	11	done	w69	346
 fall-of-harran	Fall of Harran	11	thin	w69	
 famenne	Famenne	11	thin	w69	
 farrukhan-the-great	Farrukhan the Great	11	done	w69	337
+feigned-retreat	Feigned retreat	11	done	w87	411
 felou-falls	Félou Falls	11	done	w69	323
 feng-ba	Feng Ba	11	done	w69	387
 feng-hong	Feng Hong	11	done	w69	384
@@ -22030,6 +22496,7 @@ ihuatzio	Ihuatzio	11	thin	w69
 ikkeri	Ikkeri	11	done	w69	276
 ilyas-shahi-dynasty	Ilyas Shahi dynasty	11	done	w69	299
 imbangala	Imbangala	11	done	w69	356
+indian-ocean-trade	Indian Ocean trade	11	done	w87	390
 indo-persian-culture	Indo-Persian culture	11	done	w69	362
 institutional-act-number-five	Institutional Act Number Five	11	done	w69	323
 internal-passport	Internal passport	11	done	w69	374
@@ -22160,6 +22627,7 @@ mixton-war	Mixtón War	11	done	w70	391
 miyoshi-nagayoshi	Miyoshi Nagayoshi	11	done	w70	383
 molly-brant	Molly Brant	11	done	w70	371
 monastery-of-san-pedro-de-siresa	Abbey of San Pedro de Siresa	11	done	w70	338
+muaro-jambi	Muaro Jambi Temple Compounds	11	done	w87	293
 muirchertach-mac-lochlainn	Muirchertach Mac Lochlainn	11	thin	w70	
 mumuye	Mumuye people	11	done	w70	373
 munis-al-muzaffar	Mu'nis al-Muzaffar	11	done	w70	397
@@ -22177,6 +22645,7 @@ narathihapate	Narathihapate	11	done	w70	395
 national-front-czechoslovakia	National Front (Czechoslovakia)	11	done	w70	376
 national-peoples-power	National People's Power	11	done	w70	332
 national-womens-monument	National Women's Monument	11	done	w70	332
+navarrese-company	Navarrese Company	11	done	w87	340
 naveta-des-tudons	Naveta d'Es Tudons	11	done	w70	361
 nesactium	Nesactium	11	thin	w70	
 newar-buddhism	Newar Buddhism	11	done	w70	331
@@ -22448,7 +22917,9 @@ anwaruddin-khan	Anwaruddin Khan	10	done	w71	329
 aravidu-dynasty	Aravidu dynasty	10	thin	w71	
 arbed	ARBED	10	done	w71	345
 archaeanactids	Archaeanactid dynasty	10	thin	w71	
+arco-etrusco	Etruscan Arch	10	done	w87	310
 argilus	Argilus	10	thin	w71	
+arma-people	Arma people	10	thin	w87	
 armistice-of-cherasco	Armistice of Cherasco	10	thin	w71	
 army-of-flanders	Army of Flanders	10	done	w71	372
 arte-della-lana	Arte della Lana	10	done	w71	340
@@ -22550,6 +23021,7 @@ cross-of-the-angels	Cross of the Angels	10	done	w71	269
 dambal	Dambal	10	thin	w71	
 danish-hanseatic-war-1361-1370	Danish–Hanseatic War (1361–1370)	10	done	w71	381
 daulat-rao-scindia	Daulat Rao Sindhia	10	done	w71	352
+daulatabad	Daulatabad Fort	10	done	w87	353
 daurama	Daurama	10	thin	w71	
 david-roentgen	David Roentgen	10	done	w71	356
 debarwa	Debarwa	10	done	w71	321
@@ -22625,6 +23097,7 @@ great-ming-code	Great Ming Code	10	done	w71	383
 gregory-chioniades	Gregory Chioniades	10	done	w71	297
 grigol-dadiani	Grigol Dadiani	10	done	w71	341
 grito-de-lares	Grito de Lares	10	done	w71	388
+groundwater-depletion	Groundwater depletion	10	done	w87	306
 guala-bicchieri	Guala Bicchieri	10	done	w71	334
 guhila-dynasty	Guhila dynasty	10	done	w71	339
 guido-novello-da-polenta	Guido II da Polenta	10	thin	w71	
@@ -22667,6 +23140,8 @@ idris-alooma	Idris Alooma	10	done	w71	363
 iftikhar-ali-khan-pataudi	Iftikhar Ali Khan Pataudi	10	done	w71	350
 inariyama-sword	Inariyama Sword	10	thin	w71	
 incident-at-the-gaoping-tombs	Incident at the Gaoping Tombs	10	done	w71	376
+indigenat	Native code (France)	10	done	w87	417
+indirect-rule	Indirect rule	10	done	w87	378
 isonokami-shrine	Isonokami Shrine	10	done	w71	404
 iverni	Iverni	10	done	w71	332
 iwellemmeden	Iwellemmedan people	10	done	w71	361
@@ -22745,7 +23220,9 @@ lebou-people	Lebu people	10	done	w71	333
 leonard-calvert	Leonard Calvert	10	done	w71	368
 leopold-anton-von-firmian	Leopold Anton von Firmian	10	done	w71	339
 lex-manilia	Lex Manilia	10	done	more1	
+li-jing	Li Jing (Tang dynasty)	10	done	w87	412
 li-shou	Li Shou	10	done	w71	395
+li-thai	Maha Thammaracha I	10	done	w87	397
 li-xin-qin	Li Xin (Qin)	10	done	w71	374
 liaoshen-campaign	Liaoshen campaign	10	done	w71	343
 lindum-colonia	Lindum Colonia	10	done	w71	377
@@ -22866,6 +23343,7 @@ pyinbya	Pyinbya	10	done	w72	280
 qifu-gangui	Qifu Gangui	10	done	w72	338
 qifu-mumo	Qifu Mumo	10	done	w72	363
 qin-zhong	Qin Zhong	10	thin	w72	
+quanrong	Quanrong	10	done	w87	328
 ralambo	Ralambo	10	done	w72	377
 rang-ghar	Rang Ghar	10	done	w72	338
 ranoji-scindia	Ranoji Scindia	10	done	more1	
@@ -22873,6 +23351,7 @@ ranulf-de-blondeville-6th-earl-of-chester	Ranulf de Blondeville, 6th Earl of Che
 ranulf-de-gernon-4th-earl-of-chester	Ranulf de Gernon, 4th Earl of Chester	10	done	w72	378
 rao-jodha	Rao Jodha	10	done	w72	353
 ratu-kalinyamat	Ratu Kalinyamat	10	thin	w72	
+raymondines	House of Toulouse	10	done	w87	385
 recollects	Recollects	10	done	w72	357
 regulator-movement	Regulator Movement in North Carolina	10	done	w72	337
 richard-og-de-burgh-2nd-earl-of-ulster	Richard Óg de Burgh, 2nd Earl of Ulster	10	done	w72	359
@@ -22886,6 +23365,7 @@ roxburgh-castle	Roxburgh Castle	10	done	w72	331
 rukun-negara	Rukun Negara	10	done	w72	305
 sadashiva-raya	Sadasiva Raya	10	thin	w72	
 sadiya	Sadiya	10	done	w72	324
+sahib-ata-fakhr-al-din-ali	Sâhib Ata	10	thin	w87	
 sahl-smbatean	Sahl Smbatean	10	done	w72	341
 saint-comgall	Comgall	10	done	w72	334
 saint-tysilio	Tysilio	10	done	w72	337
@@ -22924,6 +23404,7 @@ simon-de-la-loubere	Simon de la Loubère	10	done	w72	311
 sin-don	Sin Ton	10	thin	w72	
 sineus	Sineus and Truvor	10	done	w72	284
 smertrios	Smertrios	10	thin	w72	
+spanish-america	Spanish America	10	done	w87	308
 spanish-portuguese-war-1776-1777	Spanish–Portuguese War (1776–1777)	10	done	w72	413
 statuta-valachorum	Statuta Valachorum	10	done	w72	386
 stephen-ii-of-naples	Stephen II of Naples	10	thin	w72	
@@ -22932,6 +23413,7 @@ strata-florida-abbey	Strata Florida Abbey	10	done	w72	393
 strateia	Strateia	10	done	w72	399
 sue-harukata	Sue Harukata	10	done	w72	284
 sukkalmah	Sukkalmah dynasty	10	done	w72	379
+sultan-ageng-tirtayasa	Ageng Tirtayasa of Banten	10	done	w87	298
 sumedang	Sumedang	10	done	w72	265
 sunan-giri	Sunan Giri	10	done	w72	283
 suq-al-shuyukh	Suq al-Shuyukh District	10	done	w72	343
@@ -23187,6 +23669,7 @@ central-india-agency	Central India Agency	9	done	w73	319
 cerball-mac-dunlainge	Cerball mac Dúnlainge	9	done	w73	371
 ceretic-of-elmet	Ceretic of Elmet	9	thin	w73	
 chak-tok-ichaak-i	Chak Tok Ichʼaak I	9	done	w73	266
+chauth	Chauth	9	done	w87	302
 chithira-thirunal-balarama-varma	Chithira Thirunal Balarama Varma	9	done	w73	362
 christoph-schappeler	Christoph Schappeler	9	thin	w73	
 chucuito	Chucuito	9	thin	w73	
@@ -23224,6 +23707,7 @@ dhruva-dharavarsha	Dhruva Dharavarsha	9	done	w73	300
 diaeus	Diaeus	9	done	w73	321
 diego-de-vargas	Diego de Vargas	9	done	w73	358
 dimitrov-constitution	Dimitrov Constitution	9	done	w73	281
+diplomatic-marriage	Marriage of state	9	done	w87	342
 diyar-bakr	Diyar Bakr	9	done	w73	316
 diyar-mudar	Diyar Mudar	9	done	w73	300
 domingo-de-monteverde	Juan Domingo de Monteverde	9	done	w73	352
@@ -23251,6 +23735,7 @@ esnaf	Esnaf	9	done	w73	358
 etowah-indian-mounds	Etowah Indian Mounds	9	done	w73	436
 ezequiel-zamora	Ezequiel Zamora	9	done	w73	441
 faramurz	Faramurz	9	done	w73	315
+fatali-khan-of-quba	Fath-Ali Khan of Quba	9	done	w87	398
 ferchar-fota	Ferchar Fota	9	thin	w73	
 finnic-peoples	Finnic peoples	9	done	w73	353
 first-battle-of-tarain	First Battle of Tarain	9	done	w73	379
@@ -23292,6 +23777,7 @@ grebo-people	Grebo people	9	done	w73	335
 gresivaudan	Grésivaudan	9	thin	w73	
 grigol-of-khandzta	Gregory of Khandzta	9	done	w73	313
 group-areas-act	Group Areas Act	9	done	w73	383
+guarnacci-museum	Museo Etrusco Guarnacci	9	done	w87	302
 guayana-province	Guayana Province	9	thin	w73	
 guayaquil-conference	Guayaquil Conference	9	done	w73	371
 guided-democracy-in-indonesia	Guided Democracy in Indonesia	9	done	w73	383
@@ -23400,6 +23886,7 @@ kvirike-iii-of-kakheti	Kvirike III of Kakheti	9	done	w73	307
 lake-muhazi	Lake Muhazi	9	done	w73	378
 lands-of-overmaas	Lands of Overmaas	9	done	w73	362
 lanzon	Lanzón	9	done	w73	347
+latins	Latins (Middle Ages)	9	thin	w87	
 le-trang-tong	Lê Trang Tông	9	thin	w73	
 le-uy-muc	Lê Uy Mục	9	done	w73	391
 lee-stack	Lee Stack	9	done	w73	320
@@ -23457,6 +23944,7 @@ merewalh	Merewalh	9	done	w85	245
 michigamea	Mitchigamea	9	done	w73	329
 middle-angles	Middle Angles	9	done	w73	358
 military-settlement	Military settlement	9	done	w73	412
+minbu	Minbu	9	thin	w87	
 mirobriga	Miróbriga	9	done	w73	346
 mirza-hosein-khan-sepahsalar	Mirza Hosein Khan Sepahsalar	9	done	w73	310
 mirza-reza-kermani	Mirza Reza Kermani	9	done	w73	279
@@ -23486,6 +23974,7 @@ national-congress-belgium	National Congress of Belgium	9	done	w73	276
 national-liberation-front-south-yemen	National Liberation Front (South Yemen)	9	done	w73	360
 nationalist-liberal-party	Nationalist Liberal Party	9	done	w73	263
 naval-defence-act-1889	Naval Defence Act 1889	9	done	w73	323
+ndyuka	Ndyuka people	9	done	w87	441
 nekrasov-cossacks	Nekrasov Cossacks	9	thin	w73	
 new-laws	New Laws	9	done	w73	375
 ngai-tahu	Ngāi Tahu	9	done	w73	375
@@ -23569,6 +24058,7 @@ rudolf-brun	Rudolf Brun	9	done	w74	282
 rudrasimha-iii	Rudrasimha III	9	thin	w74	
 rustringen	Rüstringen	9	thin	w74	
 sabellians	Sabellians	9	thin	w74	
+sacred-kingship	Sacred king	9	done	w87	431
 sacro-catino	Sacro Catino	9	done	w74	328
 sadashivrao-bhau	Sadashivrao Bhau	9	done	more1	
 said-mohamed-cheikh	Saïd Mohamed Cheikh	9	done	w74	248
@@ -23692,6 +24182,7 @@ vorau-abbey	Vorau Abbey	9	done	w74	292
 vortiporius	Vortiporius	9	done	w74	329
 wang-meng-former-qin	Wang Meng (Former Qin)	9	done	w74	387
 wang-yanzheng	Wang Yanzheng	9	done	w74	390
+wangara	Wangara people	9	done	w87	425
 war-of-the-burgundian-succession	War of the Burgundian Succession	9	done	w74	363
 war-of-the-euboeote-succession	War of the Euboeote Succession	9	done	w74	379
 war-of-the-luneburg-succession	War of the Lüneburg Succession	9	done	w74	367
@@ -23982,6 +24473,7 @@ hartapu	Ḫartapus	8	done	w75	357
 hasan-al-utrush	Hasan al-Utrush	8	done	w75	356
 haw-wars	Haw wars	8	done	w75	356
 hayagriva-madhava-temple	Hayagriva Madhava Temple	8	thin	w75	
+hazara	Hazara region	8	done	w87	452
 heiau	Heiau	8	done	w75	340
 heidecksburg	Heidecksburg	8	thin	w75	
 heinrich-plutschau	Heinrich Plütschau	8	thin	w75	
@@ -24020,6 +24512,7 @@ jambo-bwana	Jambo Bwana	8	done	w75	306
 james-stanley-7th-earl-of-derby	James Stanley, 7th Earl of Derby	8	done	w75	388
 james-wright-governor	James Wright (governor)	8	done	w75	360
 japanese-village-ayutthaya	Japanese Village (Ayutthaya)	8	done	w75	366
+jatavarman-sundara-pandya-i	Jatavarman Sundara Pandyan I	8	done	w87	387
 jean-francois-allard	Jean-François Allard	8	done	w75	307
 jeongnimsa	Jeongnimsa	8	done	w75	263
 jiang-guangnai	Jiang Guangnai	8	done	w75	301
@@ -24428,6 +24921,7 @@ afobaka-dam	Afobaka Dam	7	thin	w76
 african-lakes-company	African Lakes Corporation	7	done	w76	389
 ahmad-bin-rashid-al-mualla	Ahmad bin Rashid Al Mualla	7	thin	w76	
 ahmed-ali-abdullah-saleh	Ahmed Saleh	7	thin	w76	living
+ahmed-bey-of-constantine	Ahmed Bey	7	done	w87	392
 ahupua-a	Ahupuaʻa	7	done	w76	338
 al-ashraf-umar-ii	Al-Ashraf Umar II	7	done	w76	313
 al-bu-falasah	House of Al Falasi	7	done	w76	309
@@ -24464,6 +24958,7 @@ badr-ibn-hasanwayh	Badr ibn Hasanwayh	7	thin	w76
 baluchistan-agency	Baluchistan Agency	7	done	w76	259
 banul-furat	Banu'l-Furat	7	thin	w76	
 barchuq-art-tegin	Barchuq Art Tegin	7	done	w76	296
+barolong	Rolong	7	done	w87	447
 bartolomeu-bueno-da-silva	Bartolomeu Bueno da Silva	7	done	w76	375
 battle-of-aclea	Battle of Aclea	7	thin	w76	
 battle-of-ameixial	Battle of Ameixial	7	done	w76	308
@@ -24557,6 +25052,7 @@ constitutio-romana	Constitutio Romana	7	done	w76	313
 coudenberg-palace	Palace of Coudenberg	7	done	w76	405
 court-of-the-myrtles	Court of the Myrtles	7	done	w76	334
 coxcox	Coxcox	7	thin	w76	
+criollo-people	Criollo people	7	done	w87	410
 crown-of-ireland-act-1542	Crown of Ireland Act 1542	7	done	w76	304
 cuffy	Cuffy	7	done	w76	327
 dakshina-kosala	Dakshina Kosala	7	done	w76	301
@@ -24578,6 +25074,7 @@ dubnovellaunus	Dubnovellaunus	7	thin	w76
 dule-temple	Dule Temple	7	done	w76	345
 durvinita	Durvinita	7	done	w76	350
 dutch-conquest-of-the-banda-islands	Dutch conquest of the Banda Islands	7	done	w76	395
+dyah-pitaloka	Dyah Pitaloka Citraresmi	7	done	w87	345
 eastern-states-agency	Eastern States Agency	7	done	w76	284
 eblana	Eblana	7	done	w76	314
 eidsivating	Eidsivating	7	thin	w76	
@@ -24650,6 +25147,7 @@ guipuzcoan-company-of-caracas	Guipuzcoan Company of Caracas	7	done	w77	337
 gutalag	Gutalagen	7	done	w77	326
 gwenwynwyn-ab-owain	Gwenwynwyn ab Owain Cyfeiliog	7	done	w77	348
 gwgon-ap-meurig	Gwgon ap Meurig	7	thin	w77	
+hadiwijaya	Joko Tingkir	7	thin	w87	
 hailongtun	Hailongtun	7	thin	w77	
 hamburg-dramaturgy	Hamburg Dramaturgy	7	done	w77	318
 han-liner	Han Lin'er	7	done	w77	345
@@ -24759,6 +25257,7 @@ lower-rhine	Lower Rhine	7	thin	w77
 lu-wan	Lu Wan	7	done	w77	401
 lucas-meyer	Lucas Johannes Meyer	7	done	w77	362
 luchuan-pingmian-campaigns	Luchuan–Pingmian campaigns	7	done	w77	359
+ludwig-railway	Bavarian Ludwig Railway	7	done	w87	436
 luis-vicente-de-velasco	Luis Vicente de Velasco	7	done	w77	307
 m-c-ricklefs	M. C. Ricklefs	7	done	w77	341
 macehualtin	Macehualtin	7	done	w77	313
@@ -24891,6 +25390,7 @@ raymond-fitzgerald	Raymond FitzGerald	7	done	w77	326
 raymond-westerling	Raymond Westerling	7	done	w77	373
 raza-ali-khan	Raza Ali Khan of Rampur	7	done	w77	263
 reciprocal-guarantee-of-two-nations	Reciprocal Guarantee of Two Nations	7	done	w77	277
+red-river-expedition-1870	Wolseley expedition	7	done	w87	424
 red-sticks	Red Sticks	7	done	w77	393
 red-sun-in-the-sky	Red Sun in the Sky	7	thin	w77	
 reginald-grey-3rd-baron-grey-de-ruthyn	Reynold Grey, 3rd Baron Grey of Ruthin	7	done	w77	348
@@ -24926,6 +25426,7 @@ seeberg-observatory	Gotha Observatory	7	done	w77	266
 sesebi	Sesebi	7	thin	w77	
 sevilla-la-nueva	Sevilla la Nueva (Jamaica)	7	thin	w77	
 shah-suwar	Shah Suwar	7	done	w77	381
+shammar-yahrish	Shammar Yahri'sh	7	done	w87	228
 sharqiyin	Sharqiyin	7	done	w77	357
 shutrukid-dynasty	Shutrukid dynasty	7	done	w77	283
 shwenankyawshin	Shwenankyawshin	7	done	w77	345
@@ -25014,6 +25515,7 @@ vierlande	Vierlande	7	thin	w78
 vigraharaja-iv	Vigraharaja IV	7	done	w78	332
 vijaydurg	Vijaydurg Fort	7	done	w78	352
 vikramaditya-i	Vikramaditya I	7	done	more1	
+vikramapura	Bikrampur	7	done	w87	323
 villac-umu	Villac Umu	7	thin	w78	
 vindhyashakti	Vindhyashakti	7	done	w78	299
 vira-someshwara	Vira Someshwara	7	done	w78	260
@@ -25209,6 +25711,7 @@ durrow-abbey	Durrow Abbey	6	done	w78	318
 earl-of-clanricarde	Earl of Clanricarde	6	done	w78	318
 east-sumatra-revolution	East Sumatra revolution	6	done	w78	329
 edmond-van-eetvelde	Edmond van Eetvelde	6	done	w78	310
+egidian-constitutions	Constitutiones Sanctæ Matris Ecclesiæ	6	thin	w87	
 el-castillo-de-huarmey	El Castillo de Huarmey	6	done	w78	308
 el-chorrillo	El Chorrillo	6	thin	w78	
 elisabethenburg-palace	Elisabethenburg Palace	6	done	w78	247
@@ -25392,6 +25895,7 @@ luka-bych	Luka Bych	6	thin	w79
 luo-fangbo	Luo Fangbo	6	done	w79	391
 machimoi	Machimoi	6	done	w79	366
 madakari-nayaka-v	Madakari Nayaka V	6	done	w79	365
+maharana	Maharana	6	thin	w87	
 mahi-kantha-agency	Mahi Kantha Agency	6	done	w79	315
 mahinda-v	Mahinda V	6	thin	w79	
 mahipala-ii	Mahipala II	6	thin	w79	
@@ -25511,6 +26015,7 @@ sa-caleta	Sa Caleta	6	thin	w79
 sack-of-delhi-1398	Sack of Delhi (1398)	6	done	w79	286
 sahibdin	Sahibdin	6	thin	w79	
 sainte-marie-among-the-hurons	Sainte-Marie among the Hurons	6	done	w79	329
+salinar	Salinar culture	6	done	w87	230
 san-juancito	San Juancito, Honduras	6	done	w79	328
 san-paragorio	San Paragorio	6	done	w79	323
 sandinista-popular-army	Sandinista Popular Army	6	done	w79	333
@@ -25723,6 +26228,7 @@ bernabe-araoz	Bernabé Aráoz	5	done	w80	342
 berthold-of-reichenau	Berthold of Reichenau	5	done	w80	286
 bhai-mardana	Bhai Mardana	5	done	w86	416
 bhojshala	Bhojshala	5	done	w80	372
+bhuyan	Bhuiya	5	done	w87	381
 binh-ngo-dai-cao	Bình Ngô đại cáo	5	done	w80	378
 biridiya	Biridiya	5	done	w80	299
 bombay-burmah-trading-corporation	Bombay Burmah Trading Corporation	5	done	w80	309
@@ -25750,6 +26256,7 @@ chilean-civil-code	Chilean Civil Code	5	done	w80	337
 cis-sutlej-states	Cis-Sutlej states	5	done	w80	389
 cochasqui	Cochasquí	5	done	w80	337
 cockacoeske	Cockacoeske	5	done	w80	353
+cocom	Cocom	5	thin	w87	
 coles-creek-culture	Coles Creek culture	5	done	w80	308
 committee-for-the-preparation-of-korean-independence	Committee for the Preparation of Korean Independence	5	done	w80	265
 committee-of-togolese-unity	Party of Togolese Unity	5	thin	w80	
@@ -26542,6 +27049,7 @@ rory-og-omore	Rory O'More	4	done	w82	348
 rudrabhatta	Rudrabhatta	4	done	w82	289
 sa-die-de-sa-sardigna	Sa die de sa Sardigna	4	done	w82	319
 sabagadis-woldu	Subagadis Woldu	4	done	w82	361
+sadr	Sadr (title)	4	thin	w87	
 sakai-tadashige	Sakai Tadashige	4	thin	w82	
 samuel-gorton	Samuel Gorton	4	done	w82	380
 samuel-kirkland	Samuel Kirkland	4	done	w82	369
@@ -26613,6 +27121,7 @@ vale-of-pickering	Vale of Pickering	4	done	w82	342
 vale-of-york	Vale of York	4	done	w82	331
 varaguna-ii	Varaguna II	4	done	w82	316
 vasyl-chuchupak	Vasyl Chuchupak	4	done	w82	281
+vatsaraja	Vatsaraja	4	done	w87	298
 vibhuti-narayan-singh	Vibhuti Narayan Singh	4	thin	w82	
 victor-lieberman	Victor Lieberman	4	thin	w82	living
 vigraharaja-ii	Vigraharaja II	4	done	w82	322
@@ -26688,6 +27197,7 @@ battle-of-tellaru	Battle of Tellaru	3
 battle-of-zarumilla	Battle of Zarumilla	3	done	w82	347
 beaubassin	Beaubassin	3	done	w82	367
 bhagavadgomandal	Bhagavadgomandal	3	done	w82	239
+bhonsles	Bhonsle dynasty	3	done	w87	431
 bimaal	Bimaal	3	done	w82	341
 biswa-singha	Biswa Singha	3	done	w82	380
 black-power-revolution	Black Power Revolution	3	done	w82	351
@@ -26751,6 +27261,7 @@ francis-peirson	Francis Peirson	3	done	w82	308
 fugumba	Fugumba	3	thin	w82	
 funj-chronicle	Funj Chronicle	3	done	w82	301
 fyodor-romanovich-of-beloozero	Fyodor II of Beloozero	3	thin	w82	
+ganga-risala	Bikaner Camel Corps	3	done	w87	294
 gaudavaho	Gaudavaho	3	done	w82	310
 gennaro-annese	Gennaro Annese	3	done	w82	315
 george-cowgill	George Cowgill	3	done	w82	291
@@ -26883,6 +27394,7 @@ pandara-vanniyan	Pandara Vanniyan	3	done	more1
 pangeran-pekik	Pangeran Pekik	3	done	w82	335
 paper-money	Paper money	3	done	w82	382
 paranjothi	Paranjothi	3	done	w82	279
+partible-inheritance	Partible inheritance	3	thin	w87	
 patriotic-front-zimbabwe	Patriotic Front (Zimbabwe)	3	thin	w82	
 pelo-telefone	Pelo Telefone	3	done	w82	289
 pennal-letter	Pennal Letter	3	done	w82	306
@@ -27069,6 +27581,7 @@ carrigafoyle-castle	Siege of Carrigafoyle Castle	2	done	w83	351
 chakradhar-singh	Chakradhar Singh	2	done	w83	331
 charibael	Charibael	2	done	w83	339
 charles-lienard-de-lolive	Charles Liénard de L'Olive	2	done	w83	381
+charles-maccarthy	Charles MacCarthy (British Army officer)	2	done	w87	412
 chatusadom	Chatusadom	2	done	w83	368
 chikunda	Chikunda	2	done	w83	380
 committee-of-safety-hawaii	Committee of Safety (Hawaii)	2	done	w83	339
@@ -27131,6 +27644,7 @@ jarnac-convention	Jarnac Convention	2	thin	w83
 jean-du-plessis-dossonville	Jean du Plessis d'Ossonville	2	done	w83	325
 jesuit-missions-of-moxos	Jesuit Missions of Moxos	2	thin	w83	
 jesus-de-cardenas	Jesús de Cárdenas	2	thin	w83	
+jhalawad	Jhalawad (region)	2	thin	w87	
 joao-dos-santos	João dos Santos	2	thin	w83	
 joginder-sen	Joginder Sen	2	thin	w83	
 john-clarkson	John Clarkson (abolitionist)	2	done	w83	355
@@ -27274,8 +27788,10 @@ william-worthington-jordan	William Worthington Jordan	2	thin	w83
 yashastilaka	Yashastilaka	2	done	w83	402
 yen-the-insurrection	Yên Thế Insurrection	2	done	w83	364
 yeshwantrao-ghorpade	Yeshwantrao Ghorpade	2	done	w83	266
+zimbabwean-plateau	Zimbabwean plateau	2	thin	w87	
 zumaque-i	Zumaque I	2	done	w83	352
 a-theology-of-liberation	A Theology of Liberation	1	thin	w83	
+afonja	Afonja	1	done	w87	391
 armanum	Armanum	1	done	w83	317
 ayyanadikal-thiruvadikal	Ayyanadikal Thiruvadikal	1	done	w83	289
 badan-chandra-borphukan	Badan Chandra Borphukan	1	thin	w85	
@@ -27297,6 +27813,7 @@ chand-sultan	Chand Sultan	1	done	w84	319
 charles-town-jamaica	Charles Town, Jamaica	1	done	w84	324
 charles-wheler	Charles Wheler	1	done	w84	351
 chemirocha	Chemirocha	1	done	w84	375
+chewa	Chewa regiments	1	done	w87	389
 composition-of-connacht	Composition of Connacht	1	done	w84	296
 da-monzon-diarra	Da Mansong Diarra	1	thin	w84	
 david-oates	David Oates	1	thin	w84	
@@ -27334,14 +27851,17 @@ landlord-and-tenant-ireland-act-1870	Landlord and Tenant (Ireland) Act 1870	1	do
 life-of-columba	Life of Columba	1	done	w84	317
 liulihe	Liulihe	1	thin	w84	
 lygonia	Lygonia	1	done	w84	325
+marasimha-ii	Marasimha II Satyavakya	1	done	w87	250
 mpondomise	Mpondomise people	1	done	w85	402
 mushikavamsa	Mushika-vamsha	1	done	w84	347
 nabongo-mumia	Nabongo Mumia	1	done	w84	351
 northern-frontier-district	Northern Frontier District	1	done	w84	344
 nyamazana-dlamini	Nyamazana	1	thin	w85	
+nyantio	Nyancho	1	thin	w87	
 ordinance-50	Ordinance 50	1	thin	w84	
 oyo-mesi	Oyo Mesi	1	done	w84	286
 pant-pratinidhi	Pant Pratinidhi family	1	done	w84	275
+patwardhan	Patwardhan dynasty	1	done	w87	248
 philip-francis-little	Philip Francis Little	1	done	w84	275
 prabhashankar-pattani	Prabhashankar Pattani	1	done	w84	406
 pradyumna-shah	Pradyumna Shah	1	thin	w84	
