@@ -3986,6 +3986,10 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
   birthplace, a state's locator (ties only to states on the near side, clear of the rim), the worksheets' numbered map
   (the globe nearest the middle of the twelve best-known states; numbers only within about 65 degrees of its middle),
   the home page's still picture (the turning globe replaces it as before).
+- **An entry's locator is a pair** (28 Nov 2026; LocPair, span.loc-pair): the closer view first (svg.map-near: the same
+  grid picture through a viewBox a third as wide round the dot, cut to a disc by border-radius, so nothing more is
+  fetched) and the whole globe at 31% in its lower left corner. Entry "On the map" and a person's birthplace; the state
+  locator and the worksheets keep the single globe. Entry pages change only in a full build.
 - **A country's map** is a globe turned to the country's label point and drawn close (R 159.155 units, the old plane's
   scale at its middle): its own sphere, meridians and parallels (.map-sphere, .map-grat; 5, 10 or 30 degrees by the
   view's width), the land cut to the view, the country lit. svg.map-cty carries data-globe="lng,lat,R": enc-page.js

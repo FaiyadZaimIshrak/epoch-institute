@@ -34,6 +34,17 @@ ok('no page draws on the flat world picture', !flat.length, flat.slice(0, 8));
 ok('every globe picture named exists', named.size >= 20 && !missing.size, [named.size, [...missing].slice(0, 6)]);
 ok('world maps are two hemispheres and their dots lie on the discs', worlds > 150 && !offDisc.length, [worlds, offDisc.slice(0, 5)]);
 ok('a locator\'s dot lies near the middle of its globe', locs > 300 && !offMid.length, [locs, offMid.slice(0, 5)]);
+// an entry's locator is a pair: the closer view (the same globe picture, a window a third as wide round the dot) and the whole globe
+let nears = 0; const badNear = [];
+for (const f of sample(ls('encyclopedia'), 1500)) {
+  let t; try { t = read(f); } catch (e) { continue; }
+  for (const m of t.matchAll(/<span class="loc-pair"><svg class="map map-globe map-near" viewBox="(-?\d+) (-?\d+) 3334 3334"[^>]*><image href="\/maps\/globes\/([a-z0-9]+)\.svg"[^>]*\/>([\s\S]*?)<\/svg><svg class="map map-globe map-loc" viewBox="0 0 10000 10000"[^>]*><image href="\/maps\/globes\/([a-z0-9]+)\.svg"/g)) {
+    nears++; const d = /class="map-dot-me" d="M(-?\d+) (-?\d+)h0"/.exec(m[4]);
+    if (!d || m[3] !== m[5] || Math.abs(+d[1] - (+m[1] + 1667)) > 1 || Math.abs(+d[2] - (+m[2] + 1667)) > 1 || Math.hypot(+d[1] - 5000, +d[2] - 5000) + 1667 > 4900) badNear.push(f);
+  }
+  if (/map-loc/.test(t) && !/loc-pair/.test(t)) badNear.push(f + ': no pair');
+}
+ok('an entry\'s locator is a closer view and the whole globe, of one picture, the dot at the lens\'s middle', nears > 200 && !badNear.length, [nears, badNear.slice(0, 5)]);
 ok('a country\'s map is a globe turned to the country', ctys >= 180 && !badCty.length, [ctys, badCty.slice(0, 5)]);
 const globes = fs.readdirSync(path.join(R, 'maps', 'globes')).filter(f => f.endsWith('.svg'));
 ok('the globe pictures: two hemispheres, the home page\'s and a grid of 48', globes.length === 51 && ['west.svg', 'east.svg', 'home.svg', 'g000n30.svg', 'g330s30.svg'].every(g => globes.includes(g)) && globes.every(g => { const s = read('maps/globes/' + g); return s.length > 3000 && s.includes('r="4900"'); }), globes.length);

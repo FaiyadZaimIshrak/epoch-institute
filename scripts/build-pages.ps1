@@ -802,6 +802,12 @@ function SvgRole([string]$inner) { if ($inner -match '<a ') { 'group' } else { '
 function MapGlobe($g, [string]$inner, [string]$label, [string]$cls) {   # one globe: $g = @(name, lng0, lat0)
   return '<svg class="map map-globe' + $(if ($cls) { ' ' + $cls } else { '' }) + '" viewBox="0 0 10000 10000" role="' + (SvgRole $inner) + '" aria-label="' + (Hx $label) + '"><image href="/maps/globes/' + $g[0] + '.svg" x="0" y="0" width="10000" height="10000"/>' + $inner + '</svg>'
 }
+# a locator is a pair (28 Nov 2026): the same shared globe three times as close round the point, cut to a disc (a lens:
+# where in the country), and the whole globe small in its corner (where in the world). No further picture is fetched.
+function LocPair($g, $pxy, [string]$inner, [string]$label, [string]$near) {
+  $nx = [long][Math]::Round([double]$pxy[0] * 10) - 1667; $ny = [long][Math]::Round([double]$pxy[1] * 10) - 1667
+  return '<span class="loc-pair"><svg class="map map-globe map-near" viewBox="' + $nx + ' ' + $ny + ' 3334 3334" role="img" aria-label="' + (Hx $near) + '"><image href="/maps/globes/' + $g[0] + '.svg" x="0" y="0" width="10000" height="10000"/>' + $inner + '</svg>' + (MapGlobe $g $inner $label 'map-loc') + '</span>'
+}
 function MapWorld([string]$inner, [string]$label, [string]$cls) {   # the world as two hemispheres
   return '<svg class="map map-world map-globes' + $(if ($cls) { ' ' + $cls } else { '' }) + '" viewBox="0 0 20400 10000" role="' + (SvgRole $inner) + '" aria-label="' + (Hx $label) + '"><image href="/maps/globes/west.svg" x="0" y="0" width="10000" height="10000"/><image href="/maps/globes/east.svg" x="10400" y="0" width="10000" height="10000"/>' + $inner + '</svg>'
 }
@@ -1248,7 +1254,7 @@ function EntryLocator($e) {
   $inner = (DotPath 'map-dot-halo' @(, $pxy)) + (DotPath 'map-dot-me' @(, $pxy))
   $yr = if ($EAT.ContainsKey($e.slug)) { '&amp;year=' + $EAT[$e.slug] } else { '' }
   $href = '/atlas?at=' + (Fd $ll[0]) + ',' + (Fd $ll[1]) + $yr
-  return '<section class="enc-where"><h2 class="enc-section-title">On the map</h2><figure class="st-locator enc-loc"><a href="' + $href + '" aria-label="' + (Hx "$($e.name) on the atlas") + '">' + (MapGlobe $elg $inner "Globe: where $($e.name) lies" 'map-loc') + '</a><figcaption>' +
+  return '<section class="enc-where"><h2 class="enc-section-title">On the map</h2><figure class="st-locator enc-loc"><a href="' + $href + '" aria-label="' + (Hx "$($e.name) on the atlas") + '">' + (LocPair $elg $pxy $inner "Globe: where $($e.name) lies" "Closer view of the globe round $($e.name)") + '</a><figcaption>' +
     (Fd $ll[0]).TrimStart('-') + '&#176;' + $(if ($ll[0] -lt 0) { 'S' } else { 'N' }) + ', ' + (Fd $ll[1]).TrimStart('-') + '&#176;' + $(if ($ll[1] -lt 0) { 'W' } else { 'E' }) +
     ' (Wikidata). <a href="' + $href + '">What was here' + $(if ($yr) { ' in ' + (Hx (ScaleLbl $EAT[$e.slug])) } else { '' }) + '? &rarr;</a></figcaption></figure></section>' + "`n"
 }
@@ -1282,7 +1288,7 @@ function PersonPlaces($e) {
       $yr = if ($EAT.ContainsKey($e.slug)) { '&amp;year=' + $EAT[$e.slug] } else { '' }
       $href = '/atlas?at=' + (Fd $plat) + ',' + (Fd $plng) + $yr
       $what = if ($pdot[1] -eq 'b') { 'the birthplace' } else { 'the place of death' }
-      $fig = '<figure class="st-locator enc-loc"><a href="' + $href + '" aria-label="' + (Hx "$($pdot[3]) on the atlas") + '">' + (MapGlobe $elg $inner "Globe: $what of $($e.name)" 'map-loc') + '</a><figcaption>The dot marks ' + $what + '. <a href="' + $href + '">What was here' + $(if ($yr) { ' in ' + (Hx (ScaleLbl $EAT[$e.slug])) } else { '' }) + '? &rarr;</a></figcaption></figure>'
+      $fig = '<figure class="st-locator enc-loc"><a href="' + $href + '" aria-label="' + (Hx "$($pdot[3]) on the atlas") + '">' + (LocPair $elg $pxy $inner "Globe: $what of $($e.name)" "Closer view of the globe round $what of $($e.name)") + '</a><figcaption>The dot marks ' + $what + '. <a href="' + $href + '">What was here' + $(if ($yr) { ' in ' + (Hx (ScaleLbl $EAT[$e.slug])) } else { '' }) + '? &rarr;</a></figcaption></figure>'
     }
   }
   return '<section class="enc-where enc-born"><h2 class="enc-section-title">Born and died</h2><p class="enc-born-p">' + $txt + '<span class="enc-born-src">Places as Wikidata records them.</span></p>' + $fig + "</section>`n"
