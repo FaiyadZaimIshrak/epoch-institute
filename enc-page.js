@@ -5,6 +5,7 @@
 (function () {
   var IDX_V = '5747184fc4';
   var MW_V = 'f609889f', MWJS_V = 'b31422fb';
+  var WT_V = '1547deed', WGLOBE_V = 'a9637d50b2';
   if (typeof initNav === 'function') initNav(document.body.getAttribute('data-nav') || '');
 
   // today's date in citations ("Accessed 23 October 2026")
@@ -61,6 +62,39 @@
         lat /= D2R; lng /= D2R; while (lng > 180) lng -= 360; while (lng < -180) lng += 360;
         if (!isFinite(lat) || !isFinite(lng)) return;
         location.href = '/atlas?at=' + lat.toFixed(2) + ',' + lng.toFixed(2);
+      });
+    });
+  })();
+
+  // world maps of two hemispheres: "Turn the globe" makes one globe of them that the reader turns (world-turn.js, with
+  // d3-geo and the outlines, fetched on the press). The button lies over the empty ground between the two discs, so
+  // nothing moves when it appears; turned, the map is a square with its controls under it.
+  (function () {
+    var maps = document.querySelectorAll('svg.map-globes'); if (!maps.length || !window.Promise) return;
+    function need() {
+      return (window.d3 && d3.geoOrthographic ? Promise.resolve() : loadScript('/d3-geo.js?v=1'))
+        .then(function () { return window.ATLAS_GLOBE ? null : loadScript('/maps/globe-land.js?v=' + WGLOBE_V); })
+        .then(function () { return window.WorldTurn ? null : loadScript('/world-turn.js?v=' + WT_V); });
+    }
+    [].forEach.call(maps, function (svg) {
+      var box = document.createElement('span'); box.className = 'wt-box'; svg.parentNode.insertBefore(box, svg); box.appendChild(svg);
+      var go = document.createElement('button'); go.type = 'button'; go.className = 'wt-go'; go.textContent = 'Turn the globe'; box.appendChild(go);
+      var row = null, wt = null;
+      go.addEventListener('click', function () {
+        go.disabled = true; go.textContent = 'Loading…';
+        need().then(function () {
+          wt = WorldTurn.mount(svg); box.classList.add('is-turning'); go.hidden = true; go.disabled = false; go.textContent = 'Turn the globe';
+          row = document.createElement('span'); row.className = 'wt-row';
+          row.innerHTML = '<button type="button" class="wt-b" data-wt="-30" aria-label="Turn west">&lsaquo;</button><button type="button" class="wt-b wt-back" data-wt="back">Two hemispheres</button><button type="button" class="wt-b" data-wt="30" aria-label="Turn east">&rsaquo;</button>';
+          box.appendChild(row);
+          row.addEventListener('click', function (ev) {
+            var b = ev.target.closest('[data-wt]'); if (!b || !wt) return;
+            var k = b.getAttribute('data-wt');
+            if (k !== 'back') { wt.by(+k); return; }
+            wt.back(); wt = null; box.classList.remove('is-turning'); box.removeChild(row); row = null; go.hidden = false; go.focus();
+          });
+          svg.focus({ preventScroll: true });
+        }).catch(function () { go.disabled = false; go.textContent = 'The globe did not load: try again'; });
       });
     });
   })();

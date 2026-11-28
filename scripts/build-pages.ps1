@@ -4654,7 +4654,9 @@ SetBlock "$Repo\encyclopedia\index" 'browse' ('<section class="ref-browse" id="e
 $t = [IO.File]::ReadAllText("$Repo\encyclopedia\index", $U8); $t2 = [regex]::Replace($t, 'index-data\.js\?v=[0-9a-f]*', "index-data.js?v=$IDXV"); if ($t2 -ne $t -and [EpochBuild.W]::WriteIfChanged("$Repo\encyclopedia\index", $t2)) { $NWRITE++ }
 $MWJS_V = [EpochBuild.W]::Sha1([IO.File]::ReadAllText("$Repo\meanwhile.js", $U8)).Substring(0, 8)
 $t = [IO.File]::ReadAllText("$Repo\enc-page.js", $U8); $t2 = [regex]::Replace($t, "var IDX_V = '[^']*';", "var IDX_V = '$IDXV';")
-$t2 = [regex]::Replace($t2, "var MW_V = '[^']*', MWJS_V = '[^']*';", "var MW_V = '$MW_V', MWJS_V = '$MWJS_V';"); if ($t2 -ne $t -and [EpochBuild.W]::WriteIfChanged("$Repo\enc-page.js", $t2)) { $NWRITE++ }
+$t2 = [regex]::Replace($t2, "var MW_V = '[^']*', MWJS_V = '[^']*';", "var MW_V = '$MW_V', MWJS_V = '$MWJS_V';")
+$WT_V = [EpochBuild.W]::Sha1([IO.File]::ReadAllText("$Repo\world-turn.js", $U8)).Substring(0, 8)   # the turning world map and the globe's outlines
+$t2 = [regex]::Replace($t2, "var WT_V = '[^']*', WGLOBE_V = '[^']*';", "var WT_V = '$WT_V', WGLOBE_V = '$GLOBEV';"); if ($t2 -ne $t -and [EpochBuild.W]::WriteIfChanged("$Repo\enc-page.js", $t2)) { $NWRITE++ }
 SetBlock "$Repo\state\index" 'regions' ('<section class="ref-browse" aria-labelledby="st-reg-title"><h2 class="ref-sec-title" id="st-reg-title">Browse by region</h2><ul class="ref-cent-list">' + (($REGIONS.Keys | Where-Object { $REGIONS[$_].Count } | ForEach-Object { '<li><a href="/state/browse/' + $_ + '">' + (Hx (RegionLabel $_)) + ' <span>' + $REGIONS[$_].Count + '</span></a></li>' }) -join '') + '</ul></section>')
 SetBlock "$Repo\today-in-history\index" 'calendar' ('<section class="day-cal-wrap day-cal-year" aria-labelledby="cal-title"><h2 class="ref-sec-title" id="cal-title">Every day of the year</h2><div class="day-cal-grid">' + ((1..12 | ForEach-Object { MonthCal $_ '' }) -join '') + '</div></section>')
 # the Research Hub's section cards and the home page's doors, map, centuries and countries (counts kept current)

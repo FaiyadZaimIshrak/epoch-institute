@@ -3995,6 +3995,14 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
   view's width), the land cut to the view, the country lit. svg.map-cty carries data-globe="lng,lat,R": enc-page.js
   turns a click back into a place with the orthographic inverse. $CINFO.view stays the Equal Earth box the atlas's
   ?c= data is made from.
+- **A world map turns** (28 Nov 2026; world-turn.js, loaded by enc-page.js with d3-geo and globe-land.js on the press; WT_V and
+  WGLOBE_V stamped into enc-page.js by the builder): enc-page.js wraps every svg.map-globes in span.wt-box and lays
+  "Turn the globe" (button.wt-go) over the empty ground between the discs, so nothing moves. Pressed, the picture's
+  dots and circles are read back to degrees (WorldTurn.inv), the two images go, and one globe is drawn in the same
+  SVG (map-sphere, map-grat, map-land; viewBox -60 -60 10120 10120; the box a square of 460 px at most) opened on the
+  middle of its dots; a mouse drags it both ways, a finger sideways only (touch-action pan-y), arrow keys and the
+  ‹ › buttons turn it; dots behind the globe are hidden (a link's whole <a>); a drag that ends on a link opens
+  nothing; "Two hemispheres" puts the markup back byte for byte. scripts/tests/world-turn.js.
 - **The three globe pages have no flat view:** atlas.js and journeys.js lost the flat map's code and SVG on 28 Nov (atlas.js
   60 to 48 KB, atlas.js?v=12; EE stays for window.epochAtlas) and maps/basemap.js is no longer written or deployed;
   faith-map.js keeps its flat code unreached (view always 'globe': its areas and marks are built once for both
