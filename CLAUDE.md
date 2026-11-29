@@ -3344,6 +3344,9 @@ the globe, E6 cities through time, E7 battles as pages, E8 sources under each pr
     words that are a state or house on their own (Qin, Tokugawa). A clue that still names the person is left out, and
     a life left with fewer than five kinds of clue stops the build. --show prints a life's clues: read them when a
     life is added.
+  - A boxed name is drawn as a label (29 Nov 2026; the user's screenshot of "great-grandson of ▢▢▢ I": the three box
+    signs read as letters the font lacks): games.js hid() turns ▢▢▢ into span.gm-whose-hid "name hidden". The data
+    keeps the signs. games.js?v=25.
   - games.js Whose (MODS.whose, window.epochWhose; epoch-games whose-<n> {g: the lives chosen in order, done, w},
     whose-streak; stars 3 on the first or second clue, 2 on the third, 1 later; Share gives the squares and never the
     name), its tab and lobby card (New until 23 Dec), a column on My Week, a row on /today, its calendar on /past-games

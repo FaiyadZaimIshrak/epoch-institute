@@ -2201,10 +2201,13 @@ initNav('games');
       $('whose-done').hidden = true; $('whose-done').innerHTML = '';
       draw(); if (K.done) finish(true);
     }
+    // a name the data hides inside another name ("great-grandson of ▢▢▢ I") is drawn as a plain label, not as three
+    // box signs, which read as letters the font lacks
+    function hid(s) { return s.replace(/▢{3}/g, '<span class="gm-whose-hid">name hidden</span>'); }
     function dots() { var h = '<ol class="gm-said-dots" aria-hidden="true">'; for (var k = 0; k < N; k++) h += '<li class="' + (k < K.g.length ? (K.g[k] === K.p[0] ? 'ok' : 'no') : k === K.g.length && !K.done ? 'now' : '') + '"></li>'; return h + '</ol>'; }
     function draw() {
       var c = clues(K.p), shown = K.done ? N : Math.min(N, K.g.length + 1), h = dots() + '<ol class="gm-whose-clues">';
-      for (var k = 0; k < shown; k++) h += '<li' + (k === shown - 1 && !K.done ? ' class="is-new"' : '') + '><b>Clue ' + (k + 1) + '</b>' + escHtml(c[k]) + '</li>';
+      for (var k = 0; k < shown; k++) h += '<li' + (k === shown - 1 && !K.done ? ' class="is-new"' : '') + '><b>Clue ' + (k + 1) + '</b>' + hid(escHtml(c[k])) + '</li>';
       h += '</ol>';
       if (!K.done) h += '<p class="gm-whose-ask" aria-live="polite">' + (K.g.length ? 'Not ' + escHtml(D.l[K.g[K.g.length - 1]][0]) + '. ' : '') + 'Whose life is it? ' + (shown < N ? 'A wrong answer brings the next clue.' : 'This is the last clue.') + '</p>';
       h += '<div class="gm-whose-opts" role="group" aria-label="Whose life is it?">' + choices(K.p).map(function (i) {
