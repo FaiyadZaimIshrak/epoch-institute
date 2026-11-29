@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -124,6 +124,13 @@
       <div class="ty" data-ty="kabul"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Babur captures Kabul and makes it his headquarters","o":["1919","1996","870","1504"],"a":3,"w":"1504: Babur captures Kabul and makes it his headquarters."},{"p":"Which came first?","q":"","o":["The Seleucid Empire cedes Kabul Valley to the Maurya Empire","Timur Shah Durrani moves the capital of the Durrani Empire to Kabul"],"a":0,"w":"305 BCE: The Seleucid Empire cedes Kabul Valley to the Maurya Empire · 1776: Timur Shah Durrani moves the capital of the Durrani Empire to Kabul."},{"p":"In which year?","q":"The Seleucid Empire cedes Kabul Valley to the Maurya Empire","o":["1919","305 BCE","870","1842"],"a":1,"w":"305 BCE: The Seleucid Empire cedes Kabul Valley to the Maurya Empire."},{"p":"Which came first?","q":"","o":["Amanullah Khan announces Afghanistan's independence in foreign affairs at the Eidgah Mosque","The Taliban seize Kabul"],"a":0,"w":"1919: Amanullah Khan announces Afghanistan's independence in foreign affairs at the Eidgah Mosque · 1996: The Taliban seize Kabul."},{"p":"In which year?","q":"Ya'qub bin Laith as-Saffar conquers Kabul from the Hindu Shahis","o":["1504","870","305 BCE","1842"],"a":1,"w":"870: Ya'qub bin Laith as-Saffar conquers Kabul from the Hindu Shahis."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>M. Hassan Kakar, Kabul (Oxford University Press, 2008)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other citys</p>

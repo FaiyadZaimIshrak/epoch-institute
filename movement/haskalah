@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#background">Background</a></li><li><a href="#aims">Aims</a></li><li><a href="#events">Course of Events</a></li><li><a href="#people">People</a></li><li><a href="#outcomes">Outcomes</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#background">Background</a></li><li><a href="#aims">Aims</a></li><li><a href="#events">Course of Events</a></li><li><a href="#people">People</a></li><li><a href="#outcomes">Outcomes</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,14 @@
       <div class="ty" data-ty="haskalah"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Joseph Perl publishes Megaleh Tmirin, a satire on Hasidic Judaism","o":["1819","1783","1755","1782"],"a":0,"w":"1819: Joseph Perl publishes Megaleh Tmirin, a satire on Hasidic Judaism."},{"p":"Which came first?","q":"","o":["Aleksander Zederbaum launches Ha-Melitz in Odessa, whose motto makes Haskalah the standard name of the movement","Maskilim help to found the Berlin Jewish Free School, the first institution among Ashkenazi Jews to teach general studies beside a reduced traditional curriculum"],"a":1,"w":"1860: Aleksander Zederbaum launches Ha-Melitz in Odessa, whose motto makes Haskalah the standard name of the movement · 1778: Maskilim help to found the Berlin Jewish Free School, the first institution among Ashkenazi Jews to teach general studies beside a reduced traditional curriculum."},{"p":"In which year?","q":"Pogroms in Imperial Russia lead many adherents of the Haskalah to turn towards proto-Zionist groups such as Hibbat Zion","o":["1860","1819","1881","1755"],"a":2,"w":"1881: Pogroms in Imperial Russia lead many adherents of the Haskalah to turn towards proto-Zionist groups such as Hibbat Zion."},{"p":"Which came first?","q":"","o":["Aleksander Zederbaum launches Ha-Melitz in Odessa, whose motto makes Haskalah the standard name of the movement","Moses Mendelssohn begins publishing Qohelet Musar, regarded as the first journal in Hebrew and the beginning of modern writing in the language"],"a":1,"w":"1860: Aleksander Zederbaum launches Ha-Melitz in Odessa, whose motto makes Haskalah the standard name of the movement · 1755: Moses Mendelssohn begins publishing Qohelet Musar, regarded as the first journal in Hebrew and the beginning of modern writing in the language."},{"p":"In which year?","q":"Hartwig Wessely circulates Divrei Shalom v'Emeth, calling on Jews to add science and the vernacular language to their children's curriculum","o":["1783","1881","1782","1819"],"a":2,"w":"1782: Hartwig Wessely circulates Divrei Shalom v'Emeth, calling on Jews to add science and the vernacular language to their children's curriculum."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Olga Litvak, Haskalah. The Romantic Movement in Judaism (Rutgers University Press, 2012)</li>
+        <li>Marcin Wodzinski, Haskalah and Hasidism in the Kingdom of Poland: a History of Conflict (Littman Library of Jewish Civilization, 2009)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other movements</p>

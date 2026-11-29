@@ -657,6 +657,13 @@ function LinkDesc([string]$text, [string]$self, $ctx) {
   $cands = New-Object System.Collections.Generic.List[object]; $q = 0
   # a person's own name on their own page: its spans, inside which no other person is linked (a namesake)
   $ownP = [bool]($self -and $BY.ContainsKey($self) -and $BY[$self].type -eq 'person'); $ownSp = New-Object System.Collections.Generic.List[object]
+  # the page's own name, matched exactly: another entry never takes that very text by its plural ("Argos", the city's
+  # own page, is not the ship Argo with an s); the text is claimed and left plain (29 Nov 2026)
+  $ownEx = New-Object 'System.Collections.Generic.HashSet[string]'
+  # the first word of the page's own two-word name is not another entry: "Asia" in Anatolia's "Asia Minor", "Latin" in
+  # the Latins' "Latin Christians"; the word is claimed and left plain
+  $ownTwo = @{}
+  if ($self) { foreach ($c in $list) { if (-not $c.grp -and $c.slug -eq $self) { foreach ($m in $c.rx.Matches($text)) { if ($m.Length -gt 0) { [void]$ownEx.Add("$($m.Index):$($m.Index + $m.Length)"); if ($m.Value.Split(' ').Count -eq 2) { $ownTwo[$m.Index] = $m.Index + $m.Value.IndexOf(' ') } } } } } }
   foreach ($c in ($list | Sort-Object id)) {
     if (-not $c.grp -and $c.slug -eq $self) { if ($ownP) { foreach ($m in $c.rx.Matches($text)) { if ($m.Length -gt 0) { $ownSp.Add(@($m.Index, ($m.Index + $m.Length))) } } }; continue }
     foreach ($m in $c.rx.Matches($text)) {
@@ -666,11 +673,15 @@ function LinkDesc([string]$text, [string]$self, $ctx) {
       $s0 = $m.Index; $e0 = $s0 + $m.Length
       if ($c.grp) { $sl = EncPick @($c.grp.m | Where-Object { $_ -ne $self }) $text $s0 $e0 $ctx $null $Y $c.grp.p }
       elseif (EncOk $c.slug $text $s0 $e0 $Y) { $sl = $c.slug } else { $sl = $null }
-      $cands.Add([pscustomobject]@{ s = $s0; e = $e0; slug = $sl; q = $q++ })
+      # a match by the plural ("Argo" + s): it gives way to an entry named exactly so, and to the page's own name
+      $plm = [int]([bool]$c.pl -and $m.Length -eq $c.pl + 1 -and $m.Value.EndsWith('s'))
+      if ($plm -and $ownEx.Contains("${s0}:$e0")) { $sl = $null }
+      if ($ownTwo.ContainsKey($s0) -and $ownTwo[$s0] -eq $e0) { $sl = $null }
+      $cands.Add([pscustomobject]@{ s = $s0; e = $e0; slug = $sl; q = $q++; plm = $plm })
     }
   }
   $sb = New-Object Text.StringBuilder; $pos = 0; $used = @{}
-  foreach ($c in ($cands | Sort-Object @{ e = { $_.s } }, @{ e = { $_.e - $_.s }; Descending = $true }, @{ e = { [int][bool]$_.slug }; Descending = $true }, @{ e = { $_.q } })) {
+  foreach ($c in ($cands | Sort-Object @{ e = { $_.s } }, @{ e = { $_.e - $_.s }; Descending = $true }, @{ e = { [int][bool]$_.slug }; Descending = $true }, @{ e = { $_.plm } }, @{ e = { $_.q } })) {
     if ($c.s -lt $pos) { continue }
     if (-not $c.slug) { [void]$sb.Append((Hx $text.Substring($pos, $c.e - $pos))); $pos = $c.e; continue }
     # a name already linked (or without a page) still claims its text, so no shorter name inside it links

@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -119,6 +119,13 @@
       <div class="ty" data-ty="nazca-lines"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"UNESCO designated the area a World Heritage Site","o":["1940","1927","1994","2019"],"a":2,"w":"1994: UNESCO designated the area a World Heritage Site."},{"p":"Which came first?","q":"","o":["Yamagata University and IBM Japan announced 143 new geoglyphs, one of them found by machine learning","Toribio Mejía Xesspe spotted the lines while hiking through the foothills"],"a":1,"w":"2019: Yamagata University and IBM Japan announced 143 new geoglyphs, one of them found by machine learning · 1927: Toribio Mejía Xesspe spotted the lines while hiking through the foothills."},{"p":"In which year?","q":"Archaeologists from Yamagata University's Nazca Institute and IBM Research used artificial intelligence to find 303 previously unknown figurative geoglyphs","o":["1927","1940","2019","2024"],"a":3,"w":"2024: Archaeologists from Yamagata University's Nazca Institute and IBM Research used artificial intelligence to find 303 previously unknown figurative geoglyphs."},{"p":"Which came first?","q":"","o":["Yamagata University and IBM Japan announced 143 new geoglyphs, one of them found by machine learning","UNESCO designated the area a World Heritage Site"],"a":1,"w":"2019: Yamagata University and IBM Japan announced 143 new geoglyphs, one of them found by machine learning · 1994: UNESCO designated the area a World Heritage Site."},{"p":"In which year?","q":"Toribio Mejía Xesspe spotted the lines while hiking through the foothills","o":["2019","1553","1994","1927"],"a":3,"w":"1927: Toribio Mejía Xesspe spotted the lines while hiking through the foothills."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Anthony F. Aveni, The Lines of Nazca (American Philosophical Society, 1990)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

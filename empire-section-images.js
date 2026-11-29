@@ -1344,7 +1344,7 @@ var SECTION_IMAGES = {
     military:{slug:"tacitus",name:"Tacitus",img:"/images/encyclopedia/tacitus.jpg",artist:"Pe-Jo",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Wien-_Parlament-Tacitus.jpg"},
     governance:{slug:"apollonius-of-tyana",name:"Apollonius of Tyana",img:"/images/encyclopedia/apollonius-of-tyana.jpg",artist:"Zde",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Philosopher,_probably_Apollonius_of_Tyana,_marble,_ca_200_AD,_from_Gortys,_AMH,_145418.jpg"},
     impact:{slug:"phanagoria",name:"Phanagoria",img:"/images/encyclopedia/phanagoria.jpg",artist:"kmorozov",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Phanagoria_excavations_(2008).JPG"},
-    decline:{slug:"scilurus",name:"Scilurus",img:"/images/encyclopedia/scilurus.jpg",artist:"Janmad",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:Skiluros.jpg"}
+    decline:{slug:"skilurus",name:"Skilurus",img:"/images/encyclopedia/skilurus.jpg",artist:"Janmad",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:Skiluros.jpg"}
   },
   "Rhodes": {
     foundation:{slug:"peloponnesian-war",name:"Peloponnesian War",img:"/images/encyclopedia/peloponnesian-war.jpg",artist:"Translator was Kenmayer",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Pelop_war_en.png"},
@@ -3477,7 +3477,7 @@ var SECTION_IMAGES = {
     decline:{slug:"mississippi-river",name:"Mississippi River",img:"/images/encyclopedia/mississippi-river.jpg",artist:"NPS photo",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Efmo_View_from_Fire_Point.jpg"}
   },
   "Powhatan Confederacy": {
-    foundation:{slug:"wahunsenacah",name:"Wahunsenacah",img:"/images/encyclopedia/wahunsenacah.jpg",artist:"engraved by William Hole",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Powhatan_john_smith_map.jpg"},
+    foundation:{slug:"powhatan",name:"Powhatan",img:"/images/encyclopedia/powhatan.jpg",artist:"engraved by William Hole",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Powhatan_john_smith_map.jpg"},
     military:{slug:"opechancanough",name:"Opechancanough",img:"/images/encyclopedia/opechancanough.jpg",artist:"Robert Vaughan",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:John_Smith_taking_the_King_of_Pamavnkee_prisoner_-_etching.jpg"},
     impact:{slug:"john-rolfe",name:"John Rolfe",img:"/images/encyclopedia/john-rolfe.jpg",artist:"J. W. Glass",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Pocahontas_Rolfe_crop.jpg"},
     decline:{slug:"cockacoeske",name:"Cockacoeske",img:"/images/encyclopedia/cockacoeske.jpg",artist:"Kss5pj",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Cockacoeske_VWM_Statue.jpg"}
@@ -3939,7 +3939,7 @@ var SECTION_IMAGES = {
   "Ainu": {
     origins:{slug:"okhotsk-culture",name:"Okhotsk culture",img:"/images/encyclopedia/okhotsk-culture.jpg",artist:"Ozizo",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Moyoro_Shell_Midden.jpg"},
     society:{slug:"ainu",name:"Ainu",img:"/images/encyclopedia/ainu.jpg",artist:"Torbenbrinker",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:AinuSan.jpg"},
-    arts:{slug:"lacquerware",name:"Lacquerware",img:"/images/encyclopedia/lacquerware.jpg",artist:"Hiart",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Covered_box_from_Japan,_Momoyama_period,_1573-1615,_Honolulu_Museum_of_Art_4842.1.jpg"},
+    arts:{slug:"lacquer",name:"Lacquerware",img:"/images/encyclopedia/lacquer.jpg",artist:"Hiart",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Covered_box_from_Japan,_Momoyama_period,_1573-1615,_Honolulu_Museum_of_Art_4842.1.jpg"},
     exchange:{slug:"nivkh-people",name:"Nivkh people",img:"/images/encyclopedia/nivkh-people.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nivkh_People.JPG"},
     legacy:{slug:"meiji-restoration",name:"Meiji Restoration",img:"/images/encyclopedia/meiji-restoration.jpg",artist:"Takahashi Yuichi (1828-1894)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Emperor_Meiji_by_Takahashi_Yuichi.jpg"}
   },
@@ -3974,7 +3974,7 @@ var SECTION_IMAGES = {
     legacy:{slug:"british-museum",name:"British Museum",img:"/images/encyclopedia/british-museum.jpg",artist:"Ham",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG"}
   },
   "Jōmon culture": {
-    arts:{slug:"lacquerware",name:"Lacquerware",img:"/images/encyclopedia/lacquerware.jpg",artist:"Hiart",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Covered_box_from_Japan,_Momoyama_period,_1573-1615,_Honolulu_Museum_of_Art_4842.1.jpg"},
+    arts:{slug:"lacquer",name:"Lacquerware",img:"/images/encyclopedia/lacquer.jpg",artist:"Hiart",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Covered_box_from_Japan,_Momoyama_period,_1573-1615,_Honolulu_Museum_of_Art_4842.1.jpg"},
     exchange:{slug:"rice",name:"Rice",img:"/images/encyclopedia/rice.jpg",artist:"Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Oryza_sativa_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-232.jpg"},
     legacy:{slug:"ainu",name:"Ainu",img:"/images/encyclopedia/ainu.jpg",artist:"Torbenbrinker",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:AinuSan.jpg"}
   },

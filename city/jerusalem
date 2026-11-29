@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -124,6 +124,14 @@
       <div class="ty" data-ty="jerusalem"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Jerusalem is conquered by the Rashidun Caliphate","o":["638","3000 BCE","1099","70"],"a":0,"w":"638: Jerusalem is conquered by the Rashidun Caliphate."},{"p":"Which came first?","q":"","o":["The Neo-Babylonian Empire captures Jerusalem and burns the Temple","First settlement is established near the Gihon Spring, according to archaeological evidence"],"a":1,"w":"586 BCE: The Neo-Babylonian Empire captures Jerusalem and burns the Temple · 3000 BCE: First settlement is established near the Gihon Spring, according to archaeological evidence."},{"p":"In which year?","q":"Judas Maccabeus captures Jerusalem and restores temple worship","o":["1967","164 BCE","3000 BCE","1099"],"a":1,"w":"164 BCE: Judas Maccabeus captures Jerusalem and restores temple worship."},{"p":"Which came first?","q":"","o":["Judas Maccabeus captures Jerusalem and restores temple worship","The Crusaders take Jerusalem and make it capital of the Kingdom of Jerusalem"],"a":0,"w":"164 BCE: Judas Maccabeus captures Jerusalem and restores temple worship · 1099: The Crusaders take Jerusalem and make it capital of the Kingdom of Jerusalem."},{"p":"In which year?","q":"First settlement is established near the Gihon Spring, according to archaeological evidence","o":["3000 BCE","586 BCE","638","70"],"a":0,"w":"3000 BCE: First settlement is established near the Gihon Spring, according to archaeological evidence."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Moshe Ma'oz, Jerusalem: Points of Friction-And Beyond (Brill Academic Publishers, 2000)</li>
+        <li>Breger Marshall J., Jerusalem: A City and Its Future (Syracuse University Press, 2002)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other citys</p>

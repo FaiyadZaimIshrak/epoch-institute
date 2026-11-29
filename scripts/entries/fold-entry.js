@@ -11,7 +11,20 @@ if (!OLD || !KEEP || OLD === KEEP) throw new Error('usage: fold-entry.js <old sl
 const out = {}, rd = f => (f in out ? out[f] : fs.readFileSync(path.join(R, f), 'utf8'));
 const once = (f, a, b) => { const t = rd(f), n = t.split(a).length - 1; if (n !== 1) throw new Error(f + ': ' + n + ' x ' + JSON.stringify(a.slice(0, 80))); out[f] = t.replace(a, () => b); };
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const whole = s => new RegExp('(?<![a-z0-9-])' + esc(s) + '(?![a-z0-9-])', 'g');
+const whole = s => new RegExp('(?<![A-Za-z0-9_\'-])' + esc(s) + '(?![A-Za-z0-9_-])', 'g');
+// The old slug where it stands as a slug: [[e:slug|, /encyclopedia/slug, slug:"slug", a JSON string that is the slug alone
+// (not a ruler's name in a state's "ru" list), a whole field of a .tsv or .txt line, and in a social ladder only on its
+// terms:, people:, picture: and nolink: lines. A word of the prose that happens to equal the slug stays: on 29 Nov 2026
+// the fold of amir into emir had made "Hamir Singh" "Hemir Singh", "the Pamir" "the Pemir" and every "amir" of the
+// Mamluk ladder "emir". Returns [text, replaced, left].
+const slugRep = (f, t, old, keep) => { const tsv = /\.(tsv|txt)$/.test(f), soc = /scripts\/societies\//.test(f); let n = 0, left = 0;
+  const t2 = t.replace(whole(old), (o, i) => { const b = t.slice(Math.max(0, i - 16), i), a = t.slice(i + o.length, i + o.length + 2), line0 = t.slice(t.lastIndexOf('\n', i) + 1, i);
+    let ok = (/\[\[e:$/.test(b) && a[0] === '|') || /\/encyclopedia\/$/.test(b) || /slug:"$/.test(b) || /"slug": "$/.test(b)
+      || (/[,:\[{]\s*"$/.test(b) && a[0] === '"' && !/"ru":\[[^\]]*$/.test(t.slice(Math.max(0, i - 300), i)));
+    if (soc) ok = /^(terms|people|picture|nolink):/.test(line0);
+    else if (tsv) ok = ok || ((b === '' || /[\t\n|;,=]$/.test(b)) && (a === '' || /^[\t\r\n|;,]/.test(a)) && !/\[\[e:[^\]]*$/.test(b));
+    if (ok) { n++; return keep; } left++; return o; });
+  return [t2, n, left]; };
 
 // the two entries
 const ED = rd('encyclopedia-data.js'), line = s => { const i = ED.indexOf('  {slug:"' + s + '",'); if (i < 0 || ED.indexOf('  {slug:"' + s + '",', i + 1) >= 0) throw new Error('entry line of ' + s); return [i, ED.indexOf('\n', i)]; };
@@ -73,7 +86,7 @@ console.log('fold ' + OLD + ' (' + oldName + ') into ' + KEEP + ' (' + keepName 
 { // added-entries.json: an entry of a wave goes with its block; rows naming the old slug are pointed at the kept one, as text
   const f = 'scripts/added-entries.json'; let t = rd(f); const a = t.indexOf('  {\n   "slug": ' + JSON.stringify(OLD) + ',');
   if (a >= 0) { const e = t.indexOf('\n  }', a); const tail = t.slice(e + 4, e + 6); t = t.slice(0, a) + t.slice(e + 4 + (tail.startsWith(',\n') ? 2 : 0)); console.log('  its block left added-entries.json'); }
-  const n = (t.match(whole(OLD)) || []).length; if (n) { console.log('  added-entries.json: ' + n + ' other rows name the old slug: READ THEM'); t = t.replace(whole(OLD), KEEP); }
+  { const r = slugRep(f, t, OLD, KEEP); if (r[1]) console.log('  added-entries.json: ' + r[1] + ' other rows name the old slug: READ THEM'); if (r[2]) console.log('  added-entries.json: ' + r[2] + ' times the word stands in a text or a link name, left'); t = r[0]; }
   JSON.parse(t); out[f] = t;
 }
 // source files that name the old slug as a whole slug
@@ -87,8 +100,8 @@ const SRC = ['scripts/connections.tsv', 'data/history.json', 'data/enc-states.js
   .concat(fs.readdirSync(path.join(R, 'scripts/essays')).filter(x => x.endsWith('.html')).map(x => 'scripts/essays/' + x))
   .concat(fs.readdirSync(path.join(R, 'scripts/battles')).filter(x => x.endsWith('.json')).map(x => 'scripts/battles/' + x))
   .concat(fs.readdirSync(path.join(R, 'scripts/journeys')).filter(x => x.endsWith('.json')).map(x => 'scripts/journeys/' + x));
-for (const f of SRC) { if (!fs.existsSync(path.join(R, f))) continue; const t = rd(f), n = (t.match(whole(OLD)) || []).length; if (!n) continue;
-  let t2 = t.replace(whole(OLD), KEEP);
+for (const f of SRC) { if (!fs.existsSync(path.join(R, f))) continue; const t = rd(f); if (!whole(OLD).test(t)) continue;
+  let [t2, n, left] = slugRep(f, t, OLD, KEEP); if (left) console.log('  ' + f + ': the word stands ' + left + ' times in the text, left'); if (!n) continue;
   if (f === 'data/enc-states.json') { const j = JSON.parse(t); if (KEEP in j && OLD in j) throw new Error('enc-states.json holds both: merge by hand'); }
   if (f === 'empire-section-images.js' && oldName !== keepName) t2 = t2.split('slug:"' + KEEP + '",name:' + JSON.stringify(oldName) + ',').join('slug:"' + KEEP + '",name:' + JSON.stringify(keepName) + ',');
   if (/\.json$/.test(f)) JSON.parse(t2); out[f] = t2; console.log('  ' + f + ': ' + n); }

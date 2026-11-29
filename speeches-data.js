@@ -564,7 +564,7 @@ before:"At the ceremony granting independence to the Belgian Congo, King Baudoui
 excerpt:"We have known sarcasm, insults and blows that we had to endure morning, noon and night, because we were Black.",
 source:"Speech at the independence ceremony, Léopoldville, 30 June 1960, translated from the French.",
 after:"Within days the army mutinied against its Belgian officers, Belgium sent troops, and the mineral-rich province of Katanga seceded with Belgian backing, beginning the Congo Crisis. Lumumba appealed to the United Nations and then to the Soviet Union; he was dismissed in September, arrested, and in January 1961 handed over to his enemies in Katanga and murdered. Belgium later acknowledged a moral responsibility for his death.",
-links:["/encyclopedia/patrice-lumumba|Patrice Lumumba","/encyclopedia/baudouin-of-belgium|King Baudouin","/encyclopedia/leopold-ii|Leopold II","/empire/congo-free-state|Congo Free State"],
+links:["/encyclopedia/patrice-lumumba|Patrice Lumumba","/encyclopedia/baudouin-of-belgium|King Baudouin","/encyclopedia/leopold-ii-of-belgium|Leopold II","/empire/congo-free-state|Congo Free State"],
 led:["/encyclopedia/congo-crisis|Congo Crisis","/encyclopedia/katanga|Katanga","/encyclopedia/mobutu-sese-seko|Mobutu Sese Seko"],
 full:"https://www.marxists.org/subject/africa/lumumba/1960/06/independence.htm|Marxists Internet Archive"},
 {slug:"macmillan-wind-of-change",title:"Macmillan's Wind of Change",speaker:"Harold Macmillan",speakerSlug:"harold-macmillan",era:"postwar",year:1960,display:"3 February 1960",place:"Cape Town",empire:"/empire/british-empire|British Empire",

@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#background">Background</a></li><li><a href="#aims">Aims</a></li><li><a href="#events">Course of Events</a></li><li><a href="#people">People</a></li><li><a href="#outcomes">Outcomes</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#background">Background</a></li><li><a href="#aims">Aims</a></li><li><a href="#events">Course of Events</a></li><li><a href="#people">People</a></li><li><a href="#outcomes">Outcomes</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,13 @@
       <div class="ty" data-ty="hussites"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"News of the death of King Wenceslaus produces a revolution in Prague: churches and monasteries are destroyed and church property seized","o":["1420","1419","1415","1434"],"a":1,"w":"1419: News of the death of King Wenceslaus produces a revolution in Prague: churches and monasteries are destroyed and church property seized."},{"p":"Which came first?","q":"","o":["Jan Hus is tried for heresy by the Council of Constance and burned at the stake","The Battle of White Mountain opens the way for the reimposition of Roman Catholicism"],"a":0,"w":"1415: Jan Hus is tried for heresy by the Council of Constance and burned at the stake · 1620: The Battle of White Mountain opens the way for the reimposition of Roman Catholicism."},{"p":"In which year?","q":"Jan Hus is tried for heresy by the Council of Constance and burned at the stake","o":["1420","1722","1620","1415"],"a":3,"w":"1415: Jan Hus is tried for heresy by the Council of Constance and burned at the stake."},{"p":"Which came first?","q":"","o":["A settlement of Hussites at Herrnhut in Saxony leads to the emergence of the Moravian Church","The Diet of Kutná Hora makes an agreement between Catholics and Utraquists"],"a":1,"w":"1722: A settlement of Hussites at Herrnhut in Saxony leads to the emergence of the Moravian Church · 1485: The Diet of Kutná Hora makes an agreement between Catholics and Utraquists."},{"p":"In which year?","q":"The Four Articles of Prague, written by Jacob of Mies, set out the programme of the moderate Hussites","o":["1415","1420","1485","1433"],"a":1,"w":"1420: The Four Articles of Prague, written by Jacob of Mies, set out the programme of the moderate Hussites."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Thomas A. Fudge, The magnificent ride : the first reformation in Hussite Bohemia (Aldershot, Hants; Brookfield, Vt. : Ashgate, 1998)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other movements</p>

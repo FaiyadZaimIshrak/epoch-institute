@@ -4045,10 +4045,43 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
   credit keys there are artist, licence, source.
 - **Seen and left:** "Argos" links the ship Argo on 82 pages (descriptions; the city's entry has no row that wins): move
   the name with a "drop" and a pattern, then rescan, in the round that folds the duplicates.
-- **Found and not done:** 37 of the unconfirmed entries share their subject with an entry that holds the article (amir and
-  emir, legion and roman-legion, sind and sindh, pippin- and pepin-of-herstal, scilurus and skilurus …): c2\dupes.txt.
-  About 28 are true duplicates for fold-entry.js; crusade/crusades, persia/iran, phoenicians/phoenicia and the like are
-  meant apart. 235 entries have no article of their own (the "factor" entries, broader articles, namesakes).
+- **22 duplicates folded (29 Nov; c2\pairs.txt):** amir into emir, arabia into arabian-peninsula, asia-minor into anatolia,
+  deccan into deccan-plateau, adil-shah into adel-shah, francis-ii, frederick-ii and leopold-ii into their full-named
+  entries, groundnut into peanut, lacquerware into lacquer, sind into sindh, ghulam into ghilman, pippin- into
+  pepin-of-herstal, bundelas, toghrul-iii, la-rioja-spain, scilurus, sisodia, baloch, mount-taygetus, wahunsenacah into
+  powhatan, shira-muren into xar-moron-river. 243 profiles rescanned (two namesake links excluded).
+  - **The fold tool had replaced the old slug as a bare word in the prose too:** "Hamir Singh" became "Hemir Singh",
+    "the Pamir" "the Pemir", every "amir" of the Mamluk ladder "emir", a Commons address was broken. Found in the build's
+    link diff, put back in 49 places of 19 files (c2\fold-prose.js). fold-entry.js slugRep now replaces the slug only
+    where it stands as a slug and reports the words it left. After a fold, read `git diff --word-diff` of the source
+    files all the same.
+  - A kept entry of added-entries.json needs the old names in its links there (c2\kept-links.js did four).
+  - With "Frederick II" now a name of the dated emperor, the name group picked him for Frederick II the Quarrelsome of
+    Austria and Frederick II of Prussia on six pages: pairs in entry-more-nolink.tsv, and the Babenberg entry says
+    "Duke Frederick the Quarrelsome". Seen and left: the day event of 19 August links "Francis II of France" to the
+    emperor (no entry for the French king).
+  - Not folded: gokturk-khaganate (the profile Gokturk Empire has it as its own entry), santarem (two link rows),
+    legion/roman-legion, unesco-world-heritage-site/world-heritage-site, chaubise-rajya/chaubisi-rajya; and those meant
+    apart (crusade/crusades, persia/iran, phoenicians/phoenicia, catholicism/catholic-church …).
+- **An exact name beats a plural (build-pages.ps1 LinkDesc, 29 Nov):** a pattern also matches its name with an s, and of
+  two matches of the same text the earlier row won, so "Argos" linked the ship Argo on 120 pages, "the Cortes" the town
+  of Corte (101), "Sikhs" Sikhism (105), "Lombards" the kingdom (178), "Latins" Latin (44), "Olympias" Olympia (29),
+  "Amazons" the river (17). Now a match by the plural (plm) gives way to an entry named exactly so, and to the page's
+  own name ("Tartus" on its own page is not Tartu, "Gauls" not Gaul, "Asturias" not Asturia). generator.html's linkify
+  and relink-states.js do not have the rule yet.
+- **The first word of a page's own two-word name is left plain** ($ownTwo, the same day; written for "Asia" in
+  Anatolia's "Asia Minor", it reaches every two-word name and other name): 336 links came off. Most were namesakes
+  (Milan Kundera to the city, France Prešeren to France, Islam Karimov to Islam, Paris Lodron, Virginia Woolf, Santiago
+  Derqui, Song Jiaoren to the Song dynasty, Sunni Ali to Sunni Islam, Sati Beg to sati, the Rama kings to the god,
+  Easter Island to Easter, Ivory Coast to the ivory trade, Hindu Kush to Hinduism, Gilbert Islands to Humphrey Gilbert,
+  Astana Cemetery to Kazakhstan's capital); some were right (Aachen Cathedral, Berlin Wall, Munich Agreement, Oslo
+  Accords). Where the text names the place again, that mention now links (about 75 pages); on 263 pages the entry is
+  no longer linked. Names of three words and more are untouched (Hastings on the Battle of Hastings).
+- Seen and left: the pair ottokar-ii-of-bohemia → frederick-ii-holy-roman-emperor in entry-more-nolink.tsv also takes
+  off the one right link there ("Emperor Frederick II").
+- **References from a profile's own entry** (scripts/kinds/refs-from-entries.js list | write; refs3/picks.tsv): the works
+  entry-sources.json holds for the profile's own entry, chosen by eye: 12 more profiles; 82 still have none.
+- 235 unconfirmed well-known entries have no article of their own (the "factor" entries, broader articles, namesakes).
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

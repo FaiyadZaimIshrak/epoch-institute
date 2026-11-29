@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -126,6 +126,14 @@
       <div class="ty" data-ty="battle-of-kulikovo"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Khan Tokhtamysh takes and burns Moscow and Dmitry accepts him as sovereign","o":["1380","1378","1382","1374"],"a":2,"w":"1382: Khan Tokhtamysh takes and burns Moscow and Dmitry accepts him as sovereign."},{"p":"Which came first?","q":"","o":["A regiment placed in ambush strikes the Horde and the Horde is routed and pursued to the Krasivaya Mecha","The Great Stand on the Ugra River formally ends Russian vassalage to the Golden Horde"],"a":0,"w":"1380: A regiment placed in ambush strikes the Horde and the Horde is routed and pursued to the Krasivaya Mecha · 1480: The Great Stand on the Ugra River formally ends Russian vassalage to the Golden Horde."},{"p":"In which year?","q":"Mamai's army under Murza Begich is defeated by the Moscow forces at the Vozha River","o":["1480","1378","1380","1382"],"a":1,"w":"1378: Mamai's army under Murza Begich is defeated by the Moscow forces at the Vozha River."},{"p":"Which came first?","q":"","o":["The Great Stand on the Ugra River formally ends Russian vassalage to the Golden Horde","Mamai's army under Murza Begich is defeated by the Moscow forces at the Vozha River"],"a":1,"w":"1480: The Great Stand on the Ugra River formally ends Russian vassalage to the Golden Horde · 1378: Mamai's army under Murza Begich is defeated by the Moscow forces at the Vozha River."},{"p":"In which year?","q":"Dmitry gathers an army at Kolomna and moves south, crossing the Oka and then the Don","o":["1389","1374","1480","1380"],"a":3,"w":"1380: Dmitry gathers an army at Kolomna and moves south, crossing the Oka and then the Don."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Mark Galeotti, Kulikovo 1380: The Battle that Made Russia (Bloomsbury USA, 2019)</li>
+        <li>Kati Parppei, The Battle of Kulikovo Refought: &quot;The First National Feat&quot; (Brill, 2017)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

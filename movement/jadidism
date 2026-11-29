@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#background">Background</a></li><li><a href="#aims">Aims</a></li><li><a href="#events">Course of Events</a></li><li><a href="#people">People</a></li><li><a href="#outcomes">Outcomes</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#background">Background</a></li><li><a href="#aims">Aims</a></li><li><a href="#events">Course of Events</a></li><li><a href="#people">People</a></li><li><a href="#outcomes">Outcomes</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,13 @@
       <div class="ty" data-ty="jadidism"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"A school for training teachers in Jadid methods is founded in Turfan by Heyder Sayrani and the merchant Mukhsut Muhiti","o":["1884","1913","1917","1926"],"a":1,"w":"1913: A school for training teachers in Jadid methods is founded in Turfan by Heyder Sayrani and the merchant Mukhsut Muhiti."},{"p":"Which came first?","q":"","o":["Ismail Gaspirali founds the first new-method school in Crimea","The 1905 Revolution opens a period in which Turkic-language newspapers appear in Turkestan; Russian authorities forbid them again in 1908"],"a":0,"w":"1884: Ismail Gaspirali founds the first new-method school in Crimea · 1905: The 1905 Revolution opens a period in which Turkic-language newspapers appear in Turkestan; Russian authorities forbid them again in 1908."},{"p":"In which year?","q":"Jadid-run institutions of learning number over 5,000","o":["1884","1917","1916","1905"],"a":2,"w":"1916: Jadid-run institutions of learning number over 5,000."},{"p":"Which came first?","q":"","o":["Ismail Gaspirali founds the first new-method school in Crimea","A school for training teachers in Jadid methods is founded in Turfan by Heyder Sayrani and the merchant Mukhsut Muhiti"],"a":0,"w":"1884: Ismail Gaspirali founds the first new-method school in Crimea · 1913: A school for training teachers in Jadid methods is founded in Turfan by Heyder Sayrani and the merchant Mukhsut Muhiti."},{"p":"In which year?","q":"Ismail Gaspirali founds the first new-method school in Crimea","o":["1884","1926","1913","1917"],"a":0,"w":"1884: Ismail Gaspirali founds the first new-method school in Crimea."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Adeeb Khalid, The Politics of Muslim Cultural Reform: Jadidism in Central Asia (University of California Press, 1998)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other movements</p>
