@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,13 @@
       <div class="ty" data-ty="prambanan"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The main temples of the central zone were complete and inaugurated by President Suharto","o":["1733","1805","1993","1953"],"a":2,"w":"1993: The main temples of the central zone were complete and inaugurated by President Suharto."},{"p":"Which came first?","q":"","o":["The reconstruction of the main Shiva temple was completed and inaugurated by President Sukarno","The Abhiṣeka ceremony was held for the first time, to cleanse and sanctify the temple as a focus of Hindu worship"],"a":0,"w":"1953: The reconstruction of the main Shiva temple was completed and inaugurated by President Sukarno · 2019: The Abhiṣeka ceremony was held for the first time, to cleanse and sanctify the temple as a focus of Hindu worship."},{"p":"In which year?","q":"The reconstruction of the main Shiva temple was completed and inaugurated by President Sukarno","o":["1993","856","1805","1953"],"a":3,"w":"1953: The reconstruction of the main Shiva temple was completed and inaugurated by President Sukarno."},{"p":"Which came first?","q":"","o":["Cornelis Antonie Lons, a VOC employee, gave the first report on the ruins in his journal","The reconstruction of the main Shiva temple was completed and inaugurated by President Sukarno"],"a":0,"w":"1733: Cornelis Antonie Lons, a VOC employee, gave the first report on the ruins in his journal · 1953: The reconstruction of the main Shiva temple was completed and inaugurated by President Sukarno."},{"p":"In which year?","q":"Cornelis Antonie Lons, a VOC employee, gave the first report on the ruins in his journal","o":["1733","856","1805","2019"],"a":0,"w":"1733: Cornelis Antonie Lons, a VOC employee, gave the first report on the ruins in his journal."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Ariswara, Prambanan (Intermasa, 1993)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

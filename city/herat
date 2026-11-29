@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,13 @@
       <div class="ty" data-ty="herat"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Husayn Bayqara begins his rule of Herat, which lasts until 1506","o":["1863","1716","1469","1380"],"a":2,"w":"1469: Husayn Bayqara begins his rule of Herat, which lasts until 1506."},{"p":"Which came first?","q":"","o":["Hephthalites and Turks fight the Arab forces in the battle of Qohestan and are defeated","Afghanistan conquers Herat under Dost Muhammad Khan"],"a":0,"w":"651: Hephthalites and Turks fight the Arab forces in the battle of Qohestan and are defeated · 1863: Afghanistan conquers Herat under Dost Muhammad Khan."},{"p":"In which year?","q":"Afghanistan conquers Herat under Dost Muhammad Khan","o":["1863","1380","1716","1222"],"a":0,"w":"1863: Afghanistan conquers Herat under Dost Muhammad Khan."},{"p":"Which came first?","q":"","o":["The Abdali Afghans of the city revolt and found the Sadozai Sultanate of Herat","Afghanistan conquers Herat under Dost Muhammad Khan"],"a":0,"w":"1716: The Abdali Afghans of the city revolt and found the Sadozai Sultanate of Herat · 1863: Afghanistan conquers Herat under Dost Muhammad Khan."},{"p":"In which year?","q":"The Mongols take Herat after a second siege lasting seven months","o":["1222","1716","651","1469"],"a":0,"w":"1222: The Mongols take Herat after a second siege lasting seven months."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Christine Noelle-Karimi, The Pearl in Its Midst: Herat and the Mapping of Khurasan (15th-19th Centuries) (Austrian Academy of Sciences Press, 2014)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other citys</p>

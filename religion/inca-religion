@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#faith-map">Spread through the centuries</a></li><li><a href="#origins">Origins</a></li><li><a href="#beliefs">Beliefs &amp; Practice</a></li><li><a href="#texts">Texts &amp; Teachers</a></li><li><a href="#spread">Spread</a></li><li><a href="#community">Community &amp; Society</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#faith-map">Spread through the centuries</a></li><li><a href="#origins">Origins</a></li><li><a href="#beliefs">Beliefs &amp; Practice</a></li><li><a href="#texts">Texts &amp; Teachers</a></li><li><a href="#spread">Spread</a></li><li><a href="#community">Community &amp; Society</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -129,6 +129,15 @@
       <div class="ty" data-ty="inca-religion"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Polo de Ondegardo, newly appointed Corregidor of Cuzco, hunts down the mummies of the Inca kings and sends them to the viceroy in Lima","o":["1527","1572","1559","1438"],"a":2,"w":"1559: Polo de Ondegardo, newly appointed Corregidor of Cuzco, hunts down the mummies of the Inca kings and sends them to the viceroy in Lima."},{"p":"Which came first?","q":"","o":["As many as 4,000 servants, court officials, favourites and concubines are killed on the death of the Inca Huayna Capac, one of the human sacrifices the Inca made","The last Inca stronghold is conquered, and the Taki Unquy practice is estimated to have ended in the same year"],"a":0,"w":"1527: As many as 4,000 servants, court officials, favourites and concubines are killed on the death of the Inca Huayna Capac, one of the human sacrifices the Inca made · 1572: The last Inca stronghold is conquered, and the Taki Unquy practice is estimated to have ended in the same year."},{"p":"In which year?","q":"As many as 4,000 servants, court officials, favourites and concubines are killed on the death of the Inca Huayna Capac, one of the human sacrifices the Inca made","o":["1572","1527","1559","1532"],"a":1,"w":"1527: As many as 4,000 servants, court officials, favourites and concubines are killed on the death of the Inca Huayna Capac, one of the human sacrifices the Inca made."},{"p":"Which came first?","q":"","o":["The Spanish begin the conquest of the Inca Empire, and on their arrival the Inca begin to hide the bodies of their kings and worship more secretly","Polo de Ondegardo, newly appointed Corregidor of Cuzco, hunts down the mummies of the Inca kings and sends them to the viceroy in Lima"],"a":0,"w":"1532: The Spanish begin the conquest of the Inca Empire, and on their arrival the Inca begin to hide the bodies of their kings and worship more secretly · 1559: Polo de Ondegardo, newly appointed Corregidor of Cuzco, hunts down the mummies of the Inca kings and sends them to the viceroy in Lima."},{"p":"In which year?","q":"Under the ninth Sapa Inca, Pachacuti, the Inca begin the expansion that brings much of western South America into the empire, with the cult of the Sun as its official tradition","o":["1527","1572","1532","1438"],"a":3,"w":"1438: Under the ninth Sapa Inca, Pachacuti, the Inca begin the expansion that brings much of western South America into the empire, with the cult of the Sun as its official tradition."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Sabine MacCormack, Religion in the Andes (Princeton Press, 1991)</li>
+        <li>Kenneth Mills, Idolatry and Its Enemies: Colonial Andean Religion and Extirpation, 1640–1750 (Princeton University Press, 2012)</li>
+        <li>Geoffrey W. Conrad, Religion and Empire: the dynamics of Aztec and Inca expansionism (Cambridge University Press, 1984)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other religions</p>

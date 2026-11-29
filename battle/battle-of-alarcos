@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -126,6 +126,14 @@
       <div class="ty" data-ty="battle-of-alarcos"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"At the end of the truce Alfonso invades southern al-Andalus, led by the Archbishop of Toledo and the Order of Calatrava","o":["1195","1198","1194","1191"],"a":2,"w":"1194: At the end of the truce Alfonso invades southern al-Andalus, led by the Archbishop of Toledo and the Order of Calatrava."},{"p":"Which came first?","q":"","o":["Al-Mansur's successor Muhammad al-Nasir is defeated at Las Navas de Tolosa","Al-Mansur recaptures Silves from Portugal and returns to his capital, and an armistice with the Christian kings follows"],"a":1,"w":"1212: Al-Mansur's successor Muhammad al-Nasir is defeated at Las Navas de Tolosa · 1191: Al-Mansur recaptures Silves from Portugal and returns to his capital, and an armistice with the Christian kings follows."},{"p":"In which year?","q":"Al-Mansur returns to Africa, and he dies in February 1199","o":["1198","1191","1212","1194"],"a":0,"w":"1198: Al-Mansur returns to Africa, and he dies in February 1199."},{"p":"In which year?","q":"Many nearby castles, among them Calatrava and Malagón, surrender or are abandoned, and al-Mansur takes the title al-Mansur Billah","o":["1198","1191","1194","1195"],"a":3,"w":"1195: Many nearby castles, among them Calatrava and Malagón, surrender or are abandoned, and al-Mansur takes the title al-Mansur Billah."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Muhammad Abdullah Enan, The State of Islam in Andalusia, Vol. III: The Era of Almoravids and Almohads, Part 2 (1964)</li>
+        <li>Hugh Kennedy, Muslim Spain and Portugal: A Political History of al-Andalus (Routledge, 1996)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

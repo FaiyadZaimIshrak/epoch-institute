@@ -80,7 +80,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#background">Background</a></li><li><a href="#aims">Aims</a></li><li><a href="#events">Course of Events</a></li><li><a href="#people">People</a></li><li><a href="#outcomes">Outcomes</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#background">Background</a></li><li><a href="#aims">Aims</a></li><li><a href="#events">Course of Events</a></li><li><a href="#people">People</a></li><li><a href="#outcomes">Outcomes</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -126,6 +126,15 @@
       <div class="ty" data-ty="environmental-movement"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The international environmental conference in Stockholm is held","o":["1974","1992","1962","1972"],"a":3,"w":"1972: The international environmental conference in Stockholm is held."},{"p":"Which came first?","q":"","o":["John Muir founds the Sierra Club in the United States","The international environmental conference in Stockholm is held"],"a":0,"w":"1892: John Muir founds the Sierra Club in the United States · 1972: The international environmental conference in Stockholm is held."},{"p":"In which year?","q":"The Chipko movement begins in India","o":["1992","1972","1974","1842"],"a":2,"w":"1974: The Chipko movement begins in India."},{"p":"Which came first?","q":"","o":["Rachel Carson publishes Silent Spring","The Madras Board of Revenue begins state forest conservation under the botanist Alexander Gibson"],"a":1,"w":"1962: Rachel Carson publishes Silent Spring · 1842: The Madras Board of Revenue begins state forest conservation under the botanist Alexander Gibson."},{"p":"In which year?","q":"The Commons Preservation Society is founded in Britain to defend the countryside against industrialisation","o":["1962","1892","1865","1972"],"a":2,"w":"1865: The Commons Preservation Society is founded in Britain to defend the countryside against industrialisation."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>John McCormick, Reclaiming Paradise: The Global Environmental Movement (Indiana University Press, 1991)</li>
+        <li>Marco Giugni, Social Protest and Policy Change: Ecology, Antinuclear, and Peace Movements in Comparative Perspective (Rowman &amp; Littlefield, 2018)</li>
+        <li>Greg Barton, Empire Forestry and the Origins of Environmentalism (Cambridge University Press, 2002)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other movements</p>

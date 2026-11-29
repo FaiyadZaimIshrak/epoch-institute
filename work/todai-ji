@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,13 @@
       <div class="ty" data-ty="todai-ji"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Emperor Shōmu commanded that a very large Buddha image be built, and work began at Shigaraki","o":["743","752","1181","1980"],"a":0,"w":"743: Emperor Shōmu commanded that a very large Buddha image be built, and work began at Shigaraki."},{"p":"Which came first?","q":"","o":["A second large-scale restoration, begun in 1974 and using steel framing, was completed","The eye-opening ceremony celebrating the completion of the Great Buddha was held"],"a":1,"w":"1980: A second large-scale restoration, begun in 1974 and using steel framing, was completed · 752: The eye-opening ceremony celebrating the completion of the Great Buddha was held."},{"p":"In which year?","q":"Minamoto Yoritomo initiated a reconstruction, entrusted to the monk Chogen","o":["1181","743","1980","752"],"a":0,"w":"1181: Minamoto Yoritomo initiated a reconstruction, entrusted to the monk Chogen."},{"p":"Which came first?","q":"","o":["Ganjin, who had reached Japan after six attempts to cross the sea, gave ordination at Tōdai-ji to Empress Kōken, former Emperor Shōmu and others","The head of the Great Buddha fell to the ground, and gifts from across the empire paid for a new head"],"a":0,"w":"754: Ganjin, who had reached Japan after six attempts to cross the sea, gave ordination at Tōdai-ji to Empress Kōken, former Emperor Shōmu and others · 855: The head of the Great Buddha fell to the ground, and gifts from across the empire paid for a new head."},{"p":"In which year?","q":"The head of the Great Buddha fell to the ground, and gifts from across the empire paid for a new head","o":["754","855","1181","1980"],"a":1,"w":"855: The head of the Great Buddha fell to the ground, and gifts from across the empire paid for a new head."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Yutaka Mino, The Great Eastern Temple: Treasures of Japanese Buddhist Art From Tōdai-Ji (Garland Publishing Inc., 1986)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

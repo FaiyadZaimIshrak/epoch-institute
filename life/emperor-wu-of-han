@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,14 @@
       <div class="ty" data-ty="emperor-wu-of-han"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Crown Prince Ju's revolt is crushed in Chang'an after five days of fighting; he and his mother Empress Wei die","o":["87 BCE","108 BCE","91 BCE","111 BCE"],"a":2,"w":"91 BCE: Crown Prince Ju's revolt is crushed in Chang'an after five days of fighting; he and his mother Empress Wei die."},{"p":"Which came first?","q":"","o":["He succeeds to the throne at 15, and soon launches the Jianyuan Reforms, which his grandmother Empress Dowager Dou defeats","Han forces take Panyu and annex the whole of Nanyue, establishing ten commanderies"],"a":0,"w":"141 BCE: He succeeds to the throne at 15, and soon launches the Jianyuan Reforms, which his grandmother Empress Dowager Dou defeats · 111 BCE: Han forces take Panyu and annex the whole of Nanyue, establishing ten commanderies."},{"p":"In which year?","q":"He sends Zhang Qian to seek the Yuezhi, the start of Han exploration of the Western Regions","o":["91 BCE","139 BCE","111 BCE","108 BCE"],"a":1,"w":"139 BCE: He sends Zhang Qian to seek the Yuezhi, the start of Han exploration of the Western Regions."},{"p":"Which came first?","q":"","o":["Crown Prince Ju's revolt is crushed in Chang'an after five days of fighting; he and his mother Empress Wei die","He sends Zhang Qian to seek the Yuezhi, the start of Han exploration of the Western Regions"],"a":1,"w":"91 BCE: Crown Prince Ju's revolt is crushed in Chang'an after five days of fighting; he and his mother Empress Wei die · 139 BCE: He sends Zhang Qian to seek the Yuezhi, the start of Han exploration of the Western Regions."},{"p":"In which year?","q":"Han forces take Panyu and annex the whole of Nanyue, establishing ten commanderies","o":["141 BCE","119 BCE","111 BCE","108 BCE"],"a":2,"w":"111 BCE: Han forces take Panyu and annex the whole of Nanyue, establishing ten commanderies."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Michael Loewe, Crisis and Conflict in Han China (Routledge, 2005)</li>
+        <li>Denis Twitchett (ed.), The Cambridge History of China, Volume 1: The Ch'in and Han Empires, 221 B.C. – A.D. 220 (Cambridge University Press, 1986)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other lifes</p>

@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,13 @@
       <div class="ty" data-ty="bagan"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Pagan Empire collapsed, which the chronicles attribute to repeated Mongol invasions between 1277 and 1301","o":["1975","1044","1287","2019"],"a":2,"w":"1287: The Pagan Empire collapsed, which the chronicles attribute to repeated Mongol invasions between 1277 and 1301."},{"p":"Which came first?","q":"","o":["Bagan formally ceased to be the capital when the Myinsaing Kingdom became the new power in Upper Burma","UNESCO inscribed Bagan as a World Heritage Site, 24 years after its first nomination"],"a":0,"w":"1297: Bagan formally ceased to be the capital when the Myinsaing Kingdom became the new power in Upper Burma · 2019: UNESCO inscribed Bagan as a World Heritage Site, 24 years after its first nomination."},{"p":"In which year?","q":"Bagan formally ceased to be the capital when the Myinsaing Kingdom became the new power in Upper Burma","o":["1975","1297","849","2019"],"a":1,"w":"1297: Bagan formally ceased to be the capital when the Myinsaing Kingdom became the new power in Upper Burma."},{"p":"Which came first?","q":"","o":["Bagan formally ceased to be the capital when the Myinsaing Kingdom became the new power in Upper Burma","According to the Burmese chronicles, King Pyinbya fortified Bagan, while Western scholarship holds that the Mranma founded it in the mid-to-late 9th century"],"a":1,"w":"1297: Bagan formally ceased to be the capital when the Myinsaing Kingdom became the new power in Upper Burma · 849: According to the Burmese chronicles, King Pyinbya fortified Bagan, while Western scholarship holds that the Mranma founded it in the mid-to-late 9th century."},{"p":"In which year?","q":"A major earthquake on 8 July damaged many temples, some of them irreparably","o":["1044","1287","1975","1297"],"a":2,"w":"1975: A major earthquake on 8 July damaged many temples, some of them irreparably."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Michael Aung-Thwin, Pagan: The Origins of Modern Burma (University of Hawai'i Press, 1985)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

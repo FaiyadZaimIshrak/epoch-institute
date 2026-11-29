@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -125,6 +125,14 @@
       <div class="ty" data-ty="battle-of-mohacs"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Ottomans take Nándorfehérvár (Belgrade) and Szabács, leaving most of southern Hungary indefensible","o":["1976","1521","1514","1541"],"a":1,"w":"1521: The Ottomans take Nándorfehérvár (Belgrade) and Szabács, leaving most of southern Hungary indefensible."},{"p":"Which came first?","q":"","o":["The Ottomans decide to occupy Buda after the siege of that year","A peasant rebellion led by György Dózsa is crushed by the nobles under John Zápolya"],"a":1,"w":"1541: The Ottomans decide to occupy Buda after the siege of that year · 1514: A peasant rebellion led by György Dózsa is crushed by the nobles under John Zápolya."},{"p":"In which year?","q":"A peasant rebellion led by György Dózsa is crushed by the nobles under John Zápolya","o":["1976","1541","1514","1521"],"a":2,"w":"1514: A peasant rebellion led by György Dózsa is crushed by the nobles under John Zápolya."},{"p":"Which came first?","q":"","o":["The Ottomans take Nándorfehérvár (Belgrade) and Szabács, leaving most of southern Hungary indefensible","The battlefield becomes a national historical memorial site on the 450th anniversary"],"a":0,"w":"1521: The Ottomans take Nándorfehérvár (Belgrade) and Szabács, leaving most of southern Hungary indefensible · 1976: The battlefield becomes a national historical memorial site on the 450th anniversary."},{"p":"In which year?","q":"The Ottomans decide to occupy Buda after the siege of that year","o":["1514","1976","1541","1521"],"a":2,"w":"1541: The Ottomans decide to occupy Buda after the siege of that year."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Norbert Pap (ed.), The battle of Mohács, 1526 (Brill, 2024)</li>
+        <li>Pál Fodor, Ottomans, Hungarians, and Habsburgs in Central Europe: The Military Confines in the Era of Ottoman Conquest (Brill, 2021)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

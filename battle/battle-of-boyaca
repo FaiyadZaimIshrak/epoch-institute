@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -117,6 +117,14 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>At <a class="enc-link" href="/encyclopedia/boyaca-department">Boyacá</a> on 7 August 1819 a Patriot army under <a class="enc-link" href="/encyclopedia/simon-bolivar">Simón Bolívar</a> caught the Spanish III Division under Barreiro as it marched for Santa Fe and in about two hours took 1,600 prisoners, for 66 casualties. The viceroy fled, and Gran <a class="enc-link" href="/encyclopedia/colombia">Colombia</a> followed in December.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Daniel Gutiérrez Ardila, 1819: campaña de la Nueva Granada (Universidad Externado de Colombia, 2019)</li>
+        <li>Camilo Riaño, La Campaña Libertadora de 1819 (Editorial Andes, 1969)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

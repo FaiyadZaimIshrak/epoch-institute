@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#ideas">Core Ideas</a></li><li><a href="#spread">Spread &amp; Variants</a></li><li><a href="#power">In Power</a></li><li><a href="#critiques">Critiques &amp; Debates</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#ideas">Core Ideas</a></li><li><a href="#spread">Spread &amp; Variants</a></li><li><a href="#power">In Power</a></li><li><a href="#critiques">Critiques &amp; Debates</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,15 @@
       <div class="ty" data-ty="libertarianism"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"John Locke’s Two Treatises of Government sets out the basis of liberal political theory","o":["1857","1974","1689","1936"],"a":2,"w":"1689: John Locke’s Two Treatises of Government sets out the basis of liberal political theory."},{"p":"Which came first?","q":"","o":["Leonard E. Read founds the Foundation for Economic Education","Javier Milei is elected president of Argentina at the head of the La Libertad Avanza coalition"],"a":0,"w":"1946: Leonard E. Read founds the Foundation for Economic Education · 2023: Javier Milei is elected president of Argentina at the head of the La Libertad Avanza coalition."},{"p":"In which year?","q":"Paterson, Lane and Rand each publish a book promoting individualism and capitalism","o":["1974","1943","1857","1936"],"a":1,"w":"1943: Paterson, Lane and Rand each publish a book promoting individualism and capitalism."},{"p":"Which came first?","q":"","o":["Javier Milei is elected president of Argentina at the head of the La Libertad Avanza coalition","The Spanish Revolution brings libertarian socialism its greatest popularity"],"a":1,"w":"2023: Javier Milei is elected president of Argentina at the head of the La Libertad Avanza coalition · 1936: The Spanish Revolution brings libertarian socialism its greatest popularity."},{"p":"In which year?","q":"Leonard E. Read founds the Foundation for Economic Education","o":["1946","1974","1943","1936"],"a":0,"w":"1946: Leonard E. Read founds the Foundation for Economic Education."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Jason Brennan, Libertarianism What Everyone Needs to Know (Oxford University Press, 2012)</li>
+        <li>Craig Duncan, Libertarianism: For and Against (Rowman &amp; Littlefield, 2024)</li>
+        <li>Robert Nozick, Anarchy, State, and Utopia (Basic Books, 1974)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other ideologys</p>

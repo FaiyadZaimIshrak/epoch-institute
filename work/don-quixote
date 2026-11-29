@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,14 @@
       <div class="ty" data-ty="don-quixote"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Parts One and Two are published together as one edition in Barcelona","o":["1604","1614","1612","1617"],"a":3,"w":"1617: Parts One and Two are published together as one edition in Barcelona."},{"p":"Which came first?","q":"","o":["Parts One and Two are published together as one edition in Barcelona","John Ormsby's translation appears and becomes the model for most modern English translators"],"a":0,"w":"1617: Parts One and Two are published together as one edition in Barcelona · 1885: John Ormsby's translation appears and becomes the model for most modern English translators."},{"p":"In which year?","q":"A spurious second part by an author using the name Avellaneda is published in Tarragona","o":["1885","1604","1614","1605"],"a":2,"w":"1614: A spurious second part by an author using the name Avellaneda is published in Tarragona."},{"p":"Which came first?","q":"","o":["Part One appears in Madrid, and by August there are two Madrid editions, two Lisbon editions and one in Valencia","John Ormsby's translation appears and becomes the model for most modern English translators"],"a":0,"w":"1605: Part One appears in Madrid, and by August there are two Madrid editions, two Lisbon editions and one in Valencia · 1885: John Ormsby's translation appears and becomes the model for most modern English translators."},{"p":"In which year?","q":"Thomas Shelton's English translation of Part One appears while Cervantes is still alive","o":["1604","1612","1885","1614"],"a":1,"w":"1612: Thomas Shelton's English translation of Part One appears while Cervantes is still alive."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Roberto González Echevarría, Cervantes' Don Quixote (Yale University Press, 2015)</li>
+        <li>Daniel Eisenberg, Estudios cervantinos (Sirmio, 1991)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

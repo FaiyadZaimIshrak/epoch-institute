@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -119,6 +119,16 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>In August 1920 Soviet armies under Tukhachevsky reached the approaches to <a class="enc-link" href="/encyclopedia/warsaw">Warsaw</a>, where a Polish counterattack from the south led by <a class="enc-link" href="/encyclopedia/jozef-pilsudski">Piłsudski</a> broke their offensive and sent them eastward in disorder. The <a class="enc-link" href="/encyclopedia/peace-of-riga">Treaty of Riga</a> of 1921 then fixed <a class="enc-link" href="/encyclopedia/poland">Poland</a>'s eastern frontier.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Adam Zamoyski, Warsaw 1920: Lenin's Failed Conquest of Europe (HarperPress, 2008)</li>
+        <li>Norman Davies, White Eagle, Red Star – The Polish-Soviet War 1919-20 and 'The Miracle On The Vistula' (Pimlico, 2003)</li>
+        <li>Lech Wyszczelski, Operacja Warszawska, Sierpień 1920 (Bellona, 2005)</li>
+        <li>Zdzisław Musialik, General Weygand and the Battle of the Vistula, 1920 (Piłsudski Institute, 1987)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

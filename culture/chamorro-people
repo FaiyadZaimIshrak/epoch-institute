@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#society">Society</a></li><li><a href="#beliefs">Beliefs &amp; Worldview</a></li><li><a href="#arts">Arts &amp; Knowledge</a></li><li><a href="#exchange">Contact &amp; Exchange</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#society">Society</a></li><li><a href="#beliefs">Beliefs &amp; Worldview</a></li><li><a href="#arts">Arts &amp; Knowledge</a></li><li><a href="#exchange">Contact &amp; Exchange</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -119,6 +119,14 @@
       <div class="ty" data-ty="chamorro-people"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"CHamoru was announced as the standard spelling of the people and language","o":["1672","2018","1950","1521"],"a":1,"w":"2018: CHamoru was announced as the standard spelling of the people and language."},{"p":"Which came first?","q":"","o":["CHamoru was announced as the standard spelling of the people and language","A Chamorro man and his friend killed the missionary Diego Luis de San Vitores and the catechist Pedro Calungsod"],"a":1,"w":"2018: CHamoru was announced as the standard spelling of the people and language · 1672: A Chamorro man and his friend killed the missionary Diego Luis de San Vitores and the catechist Pedro Calungsod."},{"p":"In which year?","q":"A Chamorro man and his friend killed the missionary Diego Luis de San Vitores and the catechist Pedro Calungsod","o":["1521","1672","1898","1941"],"a":1,"w":"1672: A Chamorro man and his friend killed the missionary Diego Luis de San Vitores and the catechist Pedro Calungsod."},{"p":"Which came first?","q":"","o":["CHamoru was announced as the standard spelling of the people and language","Ferdinand Magellan’s ships reached the Marianas after crossing the Pacific"],"a":1,"w":"2018: CHamoru was announced as the standard spelling of the people and language · 1521: Ferdinand Magellan’s ships reached the Marianas after crossing the Pacific."},{"p":"In which year?","q":"Japanese forces invaded Guam hours after the attack on Pearl Harbor","o":["1941","1898","2018","1521"],"a":0,"w":"1941: Japanese forces invaded Guam hours after the attack on Pearl Harbor."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Lawrence Cunningham, Ancient Chamorro Society (Bess Press, Inc., 1992)</li>
+        <li>William L. Wuerch, Historical Dictionary of Guam and Micronesia (Scarecrow Press, 1994)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other cultures</p>

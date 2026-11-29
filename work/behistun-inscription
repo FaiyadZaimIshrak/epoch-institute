@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,14 @@
       <div class="ty" data-ty="behistun-inscription"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The site became a UNESCO World Heritage Site","o":["1604","1835","2006","1598"],"a":2,"w":"2006: The site became a UNESCO World Heritage Site."},{"p":"Which came first?","q":"","o":["Darius fought nineteen battles in a period of one year, ending in December, to put down the rebellions","The site became a UNESCO World Heritage Site"],"a":0,"w":"521 BCE: Darius fought nineteen battles in a period of one year, ending in December, to put down the rebellions · 2006: The site became a UNESCO World Heritage Site."},{"p":"In which year?","q":"Darius fought nineteen battles in a period of one year, ending in December, to put down the rebellions","o":["1598","2006","521 BCE","1604"],"a":2,"w":"521 BCE: Darius fought nineteen battles in a period of one year, ending in December, to put down the rebellions."},{"p":"Which came first?","q":"","o":["Henry Rawlinson began studying the inscription in earnest and later scaled the cliff to copy the Old Persian text","Robert Sherley saw the inscription on a diplomatic mission to Safavid Persia and brought it to the attention of Western European scholars"],"a":1,"w":"1835: Henry Rawlinson began studying the inscription in earnest and later scaled the cliff to copy the Old Persian text · 1598: Robert Sherley saw the inscription on a diplomatic mission to Safavid Persia and brought it to the attention of Western European scholars."},{"p":"In which year?","q":"Pietro della Valle visited the inscription and made preliminary drawings","o":["1604","1598","521 BCE","2006"],"a":0,"w":"1604: Pietro della Valle visited the inscription and made preliminary drawings."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>L.W. King, The Sculptures and Inscription of Darius the Great: On the Rock of Behistûn in Persia (British museum, 1907)</li>
+        <li>Lesley Adkins, Empires of the Plain: Henry Rawlinson and the Lost Languages of Babylon (St. Martin's Press, 2003)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

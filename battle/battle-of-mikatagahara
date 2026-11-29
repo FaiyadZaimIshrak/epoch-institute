@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -119,6 +119,13 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>On 25 January 1573 <a class="enc-link" href="/encyclopedia/takeda-shingen">Takeda Shingen</a>'s army, marching towards <a class="enc-link" href="/encyclopedia/kyoto">Kyoto</a>, overran <a class="enc-link" href="/encyclopedia/tokugawa-ieyasu">Tokugawa Ieyasu</a> and his Oda allies on the plain of Mikatagahara. Ieyasu escaped to <a class="enc-link" href="/encyclopedia/hamamatsu">Hamamatsu</a> with five men, and Shingen withdrew after a night attack; he died in May 1573.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Stephen Turnbull, Battles of the Samurai (Arms and Armour Press, 1987)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

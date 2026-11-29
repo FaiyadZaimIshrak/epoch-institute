@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,13 @@
       <div class="ty" data-ty="yaa-asantewaa"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"She dies in exile in the Seychelles","o":["1924","1902","1921","1883"],"a":2,"w":"1921: She dies in exile in the Seychelles."},{"p":"Which came first?","q":"","o":["The British exile her grandson, King Prempeh I and other Asante leaders to the Seychelles; she becomes regent of the Ejisu–Juaben district","She dies in exile in the Seychelles"],"a":0,"w":"1896: The British exile her grandson, King Prempeh I and other Asante leaders to the Seychelles; she becomes regent of the Ejisu–Juaben district · 1921: She dies in exile in the Seychelles."},{"p":"In which year?","q":"Her brother dies, and as Queen Mother she nominates her own grandson as Ejisuhene","o":["1924","1896","1883","1894"],"a":3,"w":"1894: Her brother dies, and as Queen Mother she nominates her own grandson as Ejisuhene."},{"p":"Which came first?","q":"","o":["A civil war begins in the Ashanti Confederacy and lasts until 1888","She dies in exile in the Seychelles"],"a":0,"w":"1883: A civil war begins in the Ashanti Confederacy and lasts until 1888 · 1921: She dies in exile in the Seychelles."},{"p":"In which year?","q":"The Asante lay siege to the British fort at Kumasi; she is chosen war leader of the Asante forces","o":["1900","1894","1896","1883"],"a":0,"w":"1900: The Asante lay siege to the British fort at Kumasi; she is chosen war leader of the Asante forces."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>A. Adu Boahen, Queen Yaa Asantewaa and the Asante-British War of 1900-1 (James Currey Publishers, 2003)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other lifes</p>

@@ -4081,6 +4081,13 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
   off the one right link there ("Emperor Frederick II").
 - **References from a profile's own entry** (scripts/kinds/refs-from-entries.js list | write; refs3/picks.tsv): the works
   entry-sources.json holds for the profile's own entry, chosen by eye: 12 more profiles; 82 still have none.
+- **References from every book an article names** (scripts/kinds/refs-from-wikitext.js list | write; refs4/picks.tsv,
+  picks2.tsv, tidy.js, tidy2.js): the cached wikitext of the profile's article (refs-cache; nothing fetched), every
+  cite book in notes and lists with any publisher, plain book lines too; the editor picks only works about the
+  subject, its campaign or its site (never guide books, novels, general encyclopedias) and tidies names and
+  publishers' slips. 55 more profiles; 27 still have none (their articles name no such book: Thebes, Samarkand,
+  Barcelona, Kathmandu, Seoul, Honolulu, Issus, Leuctra, Pydna, Raphia, the Nile, the Principia, the Potala …). An
+  article not yet cached is fetched by profile-section-sources.js --out=<scratch file> <names>.
 - 235 unconfirmed well-known entries have no article of their own (the "factor" entries, broader articles, namesakes).
 
 ## Connections map and the states register

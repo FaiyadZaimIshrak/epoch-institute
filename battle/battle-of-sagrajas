@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,14 @@
       <div class="ty" data-ty="battle-of-sagrajas"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Al-Mu'tamid ibn Abbad of Seville writes to Yusuf ibn Tashfin asking for help against Alfonso VI","o":["1088","1085","1082","1091"],"a":2,"w":"1082: Al-Mu'tamid ibn Abbad of Seville writes to Yusuf ibn Tashfin asking for help against Alfonso VI."},{"p":"In which year?","q":"Almoravid armies capture Córdoba, and Seville falls, ending the rule of the taifa kings","o":["1091","1085","1088","1082"],"a":0,"w":"1091: Almoravid armies capture Córdoba, and Seville falls, ending the rule of the taifa kings."},{"p":"In which year?","q":"Yusuf ibn Tashfin crosses a third time and besieges Toledo, then lifts the siege for lack of supplies","o":["1082","1090","1085","1088"],"a":1,"w":"1090: Yusuf ibn Tashfin crosses a third time and besieges Toledo, then lifts the siege for lack of supplies."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Bernard F. Reilly, The Contest of Christian and Muslim Spain 1031-1157 (Blackwell, 1992)</li>
+        <li>Shawky Abu Khalil, The Battle Of Zalqa - Led By Yusuf Bin Tashfin (Dar Al-Fikr for Printing, Publishing and Distribution, 2010)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

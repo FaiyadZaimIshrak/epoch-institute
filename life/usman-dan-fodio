@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -119,6 +119,14 @@
       <div class="ty" data-ty="usman-dan-fodio"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"He begins itinerant preaching, first in Gobir and Kebbi and later in Zamfara","o":["1808","1817","1774","1804"],"a":2,"w":"1774: He begins itinerant preaching, first in Gobir and Kebbi and later in Zamfara."},{"p":"Which came first?","q":"","o":["Usman is born in Maratta, in Gobir, into a Fulani family of the Toronkawa clan","By this year Usman has defeated the rulers of Gobir, Kano, Katsina and other Hausa kingdoms"],"a":0,"w":"1754: Usman is born in Maratta, in Gobir, into a Fulani family of the Toronkawa clan · 1808: By this year Usman has defeated the rulers of Gobir, Kano, Katsina and other Hausa kingdoms."},{"p":"In which year?","q":"Usman and his followers leave Degel for Gudu and name him Commander of the Faithful; the jihad begins with the victory at Tabkin Kwotto","o":["1754","1808","1804","1774"],"a":2,"w":"1804: Usman and his followers leave Degel for Gudu and name him Commander of the Faithful; the jihad begins with the victory at Tabkin Kwotto."},{"p":"Which came first?","q":"","o":["Usman dies in Sokoto and his son Muhammed Bello succeeds him as the second caliph","A mystical vision leads him to believe he has the power to work miracles and to teach his own litany, or wird"],"a":1,"w":"1817: Usman dies in Sokoto and his son Muhammed Bello succeeds him as the second caliph · 1789: A mystical vision leads him to believe he has the power to work miracles and to teach his own litany, or wird."},{"p":"In which year?","q":"Yunfa, the new king of Gobir and once Usman's student, revokes the autonomy of Degel and tries to have him killed","o":["1808","1789","1754","1802"],"a":3,"w":"1802: Yunfa, the new king of Gobir and once Usman's student, revokes the autonomy of Degel and tries to have him killed."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Shehu Usman Aliyu Shagari, Uthman Dan Fodio: The Theory and Practice of His Leadership (Islamic Publications Bureau, 1978)</li>
+        <li>Murray Last, The Sokoto Caliphate (Humanities Press, 1967)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other lifes</p>

@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,16 @@
       <div class="ty" data-ty="mosque-cathedral-of-cordoba"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Al-Mansur began the last great Muslim-era expansion, extending the mosque eastward","o":["958","1523","1816","987"],"a":3,"w":"987: Al-Mansur began the last great Muslim-era expansion, extending the mosque eastward."},{"p":"Which came first?","q":"","o":["Abd al-Rahman III completed the first true minaret and the reworked courtyard","Work began on the Renaissance cathedral nave and transept in the middle of the mosque"],"a":0,"w":"958: Abd al-Rahman III completed the first true minaret and the reworked courtyard · 1523: Work began on the Renaissance cathedral nave and transept in the middle of the mosque."},{"p":"In which year?","q":"Ferdinand III of Castile conquered Córdoba and the mosque became a Catholic cathedral","o":["987","1816","1236","1523"],"a":2,"w":"1236: Ferdinand III of Castile conquered Córdoba and the mosque became a Catholic cathedral."},{"p":"Which came first?","q":"","o":["The Mosque–Cathedral was declared a UNESCO World Heritage Site","Abd al-Rahman III completed the first true minaret and the reworked courtyard"],"a":1,"w":"1984: The Mosque–Cathedral was declared a UNESCO World Heritage Site · 958: Abd al-Rahman III completed the first true minaret and the reworked courtyard."},{"p":"In which year?","q":"The Mosque–Cathedral was declared a UNESCO World Heritage Site","o":["1523","1984","1236","785"],"a":1,"w":"1984: The Mosque–Cathedral was declared a UNESCO World Heritage Site."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Henri Stern, Les mosaïques de la Grande Mosquée de Cordoue (Walter de Gruyter, 1976)</li>
+        <li>Barbara Messina, Geometrie in pietra. La moschea di Cordova (Giannini, 2004)</li>
+        <li>Jorge Fernández-Miranda (ed.), Estudio histórico y jurídico sobre la titularidad de la Mezquita-Catedral de Córdoba (Dykinson, 2019)</li>
+        <li>Jonathan M. Bloom, Architecture of the Islamic West: North Africa and the Iberian Peninsula, 700–1800 (Yale University Press, 2020)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

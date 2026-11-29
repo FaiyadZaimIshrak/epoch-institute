@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -124,6 +124,13 @@
       <div class="ty" data-ty="battle-of-guandu"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Yuan Shao advances from Yangwu in the eighth month and the armies settle into trench warfare at Guandu","o":["202","199","207","200"],"a":3,"w":"200: Yuan Shao advances from Yangwu in the eighth month and the armies settle into trench warfare at Guandu."},{"p":"In which year?","q":"In the tenth month Cao Cao raids Wuchao by night, Zhang He and Gao Lan surrender, and Yuan Shao's army collapses","o":["207","199","202","200"],"a":3,"w":"200: In the tenth month Cao Cao raids Wuchao by night, Zhang He and Gao Lan surrender, and Yuan Shao's army collapses."},{"p":"In which year?","q":"Liu Bei rebels and seizes Xu Province, and Cao Cao turns east and retakes it","o":["207","202","200","199"],"a":2,"w":"200: Liu Bei rebels and seizes Xu Province, and Cao Cao turns east and retakes it."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Rafe de Crespigny, Imperial warlord: a biography of Cao Cao 155–220 AD (Brill, 2010)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

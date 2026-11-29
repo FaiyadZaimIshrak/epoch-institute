@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#ideas">Core Ideas</a></li><li><a href="#spread">Spread &amp; Variants</a></li><li><a href="#power">In Power</a></li><li><a href="#critiques">Critiques &amp; Debates</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#ideas">Core Ideas</a></li><li><a href="#spread">Spread &amp; Variants</a></li><li><a href="#power">In Power</a></li><li><a href="#critiques">Critiques &amp; Debates</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,15 @@
       <div class="ty" data-ty="african-socialism"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Nyerere steps down from the presidency of Tanzania","o":["1985","1981","1966","1967"],"a":0,"w":"1985: Nyerere steps down from the presidency of Tanzania."},{"p":"Which came first?","q":"","o":["Tanzania commits to a National Economic Survival Programme of policy changes to liberalise its economy","Nkrumah helps found the Union of Independent African States of Ghana, Mali and Guinea; Senegal votes 97% for association with France in the referendum"],"a":1,"w":"1981: Tanzania commits to a National Economic Survival Programme of policy changes to liberalise its economy · 1958: Nkrumah helps found the Union of Independent African States of Ghana, Mali and Guinea; Senegal votes 97% for association with France in the referendum."},{"p":"In which year?","q":"Senegal's Socialist Party is declared the country's only legal party","o":["1960","1981","1966","1956"],"a":2,"w":"1966: Senegal's Socialist Party is declared the country's only legal party."},{"p":"Which came first?","q":"","o":["Senegal becomes independent and Léopold Senghor is elected its president","Nyerere steps down from the presidency of Tanzania"],"a":0,"w":"1960: Senegal becomes independent and Léopold Senghor is elected its president · 1985: Nyerere steps down from the presidency of Tanzania."},{"p":"In which year?","q":"Nkrumah helps found the Union of Independent African States of Ghana, Mali and Guinea; Senegal votes 97% for association with France in the referendum","o":["1985","1958","1967","1956"],"a":1,"w":"1958: Nkrumah helps found the Union of Independent African States of Ghana, Mali and Guinea; Senegal votes 97% for association with France in the referendum."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>William H. Friedland (ed.), African Socialism (Stanford University Press, 1964)</li>
+        <li>Arthur Klinghoffer, Soviet Perspectives on African Socialism (Fairleigh Dickinson Univ Press, 1969)</li>
+        <li>Crawford Young, Ideology and Development in Africa (Yale University Press, 1982)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other ideologys</p>

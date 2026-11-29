@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -119,6 +119,14 @@
       <div class="ty" data-ty="sigiriya"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Kashyapa I seized the throne and moved the capital from Anuradhapura to Sigiriya","o":["1831","495","477","1982"],"a":2,"w":"477: Kashyapa I seized the throne and moved the capital from Anuradhapura to Sigiriya."},{"p":"Which came first?","q":"","o":["Moggallana defeated Kashyapa, who died, and returned the capital to Anuradhapura","Major Jonathan Forbes of the British Army came upon the brushwood-covered summit of the rock"],"a":0,"w":"495: Moggallana defeated Kashyapa, who died, and returned the capital to Anuradhapura · 1831: Major Jonathan Forbes of the British Army came upon the brushwood-covered summit of the rock."},{"p":"In which year?","q":"Moggallana defeated Kashyapa, who died, and returned the capital to Anuradhapura","o":["495","1831","1967","477"],"a":0,"w":"495: Moggallana defeated Kashyapa, who died, and returned the capital to Anuradhapura."},{"p":"Which came first?","q":"","o":["Paint was splashed on the frescoes in an act of vandalism, and restoration lasted until April 1968","Major Jonathan Forbes of the British Army came upon the brushwood-covered summit of the rock"],"a":1,"w":"1967: Paint was splashed on the frescoes in an act of vandalism, and restoration lasted until April 1968 · 1831: Major Jonathan Forbes of the British Army came upon the brushwood-covered summit of the rock."},{"p":"In which year?","q":"Paint was splashed on the frescoes in an act of vandalism, and restoration lasted until April 1968","o":["1967","495","1831","477"],"a":0,"w":"1967: Paint was splashed on the frescoes in an act of vandalism, and restoration lasted until April 1968."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Senake Bandaranayake, Sigiriya: City, Palace, Gardens, Monasteries, Painting (Central Cultural Fund, 2005)</li>
+        <li>Senake Bandaranayake, Sigiriya: city, palace, and royal gardens (Central Cultural Fund, Ministry of Cultural Affairs, 1999)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

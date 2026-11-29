@@ -10884,7 +10884,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Since the 1970s growing public awareness and advances in environmental science, ecology and technology have brought new concerns to the fore: ozone depletion, climate change, acid rain and genetically modified crops and livestock. American environmentalists campaigned against nuclear weapons and power in the 1960s and 1970s, acid rain in the 1980s, ozone depletion and deforestation in the 1990s, and most recently climate change and global warming, while an anti-environmental “Wise Use” movement emerged in the 1990s.</p><p>The movement takes a different shape in each country. In India its most influential part is the anti-dam movement, following the Chipko movement from 1974 and the Bhopal gas leak of 1984, which immediately killed 2,259 people. In Brazil, under scrutiny at the Rio conference of 1992, the Blue Wave Foundation runs campaigns to keep beaches clean, Funatura a wildlife sanctuary programme, and the Landless Workers Movement has blockaded the Carajás iron ore mine. In the Arab world activists press on industrial pollution, though some doubt their governments’ commitment, and in Europe the polluter pays principle entered the Single European Act.</p><p>Its history also holds uncomfortable chapters. In the 1930s the Nazi regime passed an animal-protection law and the Reich Nature Protection Act of 1935, and several Nazis, notably Rudolf Hess, were environmentalists; in the Spanish Revolution of 1936 anarchist territories undertook reforestation and other environmental reforms.</p>",
     summary: "The environmental movement is an international social movement that seeks to protect the natural world and create sustainable living. It grew from 19th-century campaigns against smoke pollution and for forests, wildlife and countryside in Britain, British India and the United States, broadened after Rachel Carson’s Silent Spring of 1962, and today is much concerned with climate change.",
     references: [
-
+    "John McCormick, Reclaiming Paradise: The Global Environmental Movement (Indiana University Press, 1991)",
+    "Marco Giugni, Social Protest and Policy Change: Ecology, Antinuclear, and Peace Movements in Comparative Perspective (Rowman & Littlefield, 2018)",
+    "Greg Barton, Empire Forestry and the Origins of Environmentalism (Cambridge University Press, 2002)"
     ]
   },
   "Taiping Rebellion": {
@@ -13381,7 +13383,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>According to the 2020 census, about 63,035 people with Chamorro ancestry live on Guam and 17,163 in the Northern Marianas, and roughly 168,226 Chamorros live in the United States as a whole. Migration began in the first decade of the 20th century and grew after the Second World War, often through military service; enlistment rates in the Marianas are higher than anywhere else in the United States. San Diego County has the largest Chamorro population on the mainland.</p><p>Chamorro culture has taken in Spanish, Mexican, American, Japanese and Filipino influences, but holds to inafa’maolek, “doing good for each other”, and respect for family, community and the elderly. The language is spoken in fewer homes than before, yet all public schools on Guam and in the Northern Marianas must now teach it. On Guam a Chamorro rights movement seeks the return of ancestral lands and self-determination. The brown tree snake brought in during the Second World War has decimated the islands’ birds and threatens the fruit bat, once used in kå’du fanihi soup.</p>",
     summary: "The Chamorro are the Indigenous people of the Mariana Islands, Austronesian seafarers who arrived about 1,500 BCE and built on latte stones. Ruled in turn by Spain, Germany, Japan and the United States, and brutally occupied by Japan in 1941–1944, they keep their language, matrilineal clans and values today, on Guam, in the Northern Marianas and across the United States.",
     references: [
-
+    "Lawrence Cunningham, Ancient Chamorro Society (Bess Press, Inc., 1992)",
+    "William L. Wuerch, Historical Dictionary of Guam and Micronesia (Scarecrow Press, 1994)"
     ]
   },
   "Cimmerians": {
@@ -14724,7 +14727,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Cusco was built on layers of cultures: Inca buildings stood on Killke structures, and Spanish churches and mansions replaced Inca temples and palaces. Much of the Inca masonry is visible today. After the 1950 earthquake the granite retaining walls of the Qurikancha were exposed, and restoration at the Santo Domingo complex uncovered Inca masonry without damaging the colonial building. The Cuzco School of painting is the first school established in Peru and in the Americas, and its pictures fill the cathedral and the Jesuit church, among them a Last Supper in which Jesus and the apostles eat guinea pig. The Quechua festival Inti Raymi continues on the esplanade of Sacsayhuamán.</p><p>The city's spelling is not fixed: in 1976 the mayor ordered the spelling Cusco in municipal publications, and in 1990 local authorities adopted Qosqo, which later administrations did not follow. The Constitution of Peru of 1993 names Cusco the Historical Capital of Peru, and UNESCO declared it a World Heritage Site in 1983. It is the capital of the Cusco Province and Department, the seat of an archbishop, and the base for visiting Inca sites such as Ollantaytambo and Machu Picchu. Several hundred thousand people live in the city today.</p>",
     summary: "Cusco is a city in the Peruvian Andes where the Killke people built Sacsayhuamán about 1100 and the Inca placed their capital. The Spanish entered it in 1533 and built a new city on Inca walls, and earthquakes in 1650 and 1950 uncovered those walls again.",
     references: [
-
+    "Víctor Angles Vargas, Historia del Cusco Colonial Tomo I (Industrial Gráfica S.A, 1988)",
+    "Víctor Angles Vargas, Historia del Cusco: Cusco Colonial, Tomo II Libro segundo (Industrialgrafica S.A, 1983)",
+    "José Tamayo Herrera, Historia social del Cuzco republicano (Editorial Universo S.A., 1981)"
     ]
   },
   "Delhi": {
@@ -14774,7 +14779,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Kyoto is regarded as the cultural capital of Japan. About 20% of the country's National Treasures and 14% of its Important Cultural Properties are in the city. In 1994 seventeen monuments were inscribed as the Historic Monuments of Ancient Kyoto, among them the Kamo Shrines, Tō-ji, Kiyomizu-dera, Daigo-ji, Ninna-ji, Saihō-ji, Tenryū-ji, Rokuon-ji (Kinkaku-ji), Jishō-ji (Ginkaku-ji), Ryōan-ji, Hongan-ji, Kōzan-ji and Nijō Castle. Kiyomizu-dera is a wooden temple supported by pillars off the slope of a mountain, Kinkaku-ji is the Temple of the Golden Pavilion, Ginkaku-ji the Temple of the Silver Pavilion, and Ryōan-ji has a rock garden.</p><p>The Heian Jingū, a Shinto shrine built in 1895, commemorates the first and last emperors to reside in Kyoto, and the temple of Sennyū-ji holds the tombs of the emperors from Shijō to Kōmei.</p><p>The abundance of prewar buildings is unusual among Japanese cities, although modernisation continues to replace traditional Kyoto with newer architecture such as the Kyōto Station complex. Kyoto is now the capital of Kyoto Prefecture, in the Kansai region, with about one and a half million people.</p>",
     summary: "Kyoto was founded in 794 as Heian-kyō and was the seat of Japan's imperial court until the court moved to Tokyo in 1869. It was rebuilt after the Ōnin War, built a canal and electric power after losing the capital, and was spared large-scale destruction in the Second World War, so that many older buildings remain.",
     references: [
-
+    "Richard Ponsonby-Fane, Kyoto; its History and Vicissitudes Since its Foundation in 792 to 1868 (1931)"
     ]
   },
   "London": {
@@ -15199,7 +15204,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The success of the battle proved short-lived. The raids that followed brought the caliph no territorial gains, the alliances his diplomacy won with León and Navarre lasted only a time, and he lost interest in the affairs of the Iberian Peninsula. His aim of keeping a hold over al-Andalus appeared to be a complete success when he left in 1198.</p><p>Sixteen years after Alarcos the Almohad caliph Muhammad al-Nasir tried to build on it with a new Iberian offensive and was defeated at the Battle of Las Navas de Tolosa in 1212. That battle was a turning point that led to the end of Moorish rule in the Iberian Peninsula. The Almohad Caliphate itself collapsed a few decades later.</p><p>For Castile the immediate legacy was the loss of its southern frontier. Alarcos had marked the southern limit of the kingdom, and the surrender or abandonment of Malagón, Benavente, Calatrava, Caracuel and Torre de Guadalferza left the passage to Toledo wide open, while the raids of the following two years reached the country around Toledo itself. The defeat also strained relations among the Christian kingdoms: Alfonso IX of León, enraged that Alfonso VIII had not waited for him, allied with the Almohads for a time, and Navarre stayed neutral. Al-Mansur, by contrast, took the title al-Mansur Billah after the victory.</p>",
     summary: "At Alarcos on 18 July 1195 the Almohad caliph al-Mansur defeated Alfonso VIII of Castile, destroyed his field army and left the road to Toledo open. The gains were brief, and the Almohads were beaten at Las Navas de Tolosa in 1212.",
     references: [
-
+    "Muhammad Abdullah Enan, The State of Islam in Andalusia, Vol. III: The Era of Almoravids and Almohads, Part 2 (1964)",
+    "Hugh Kennedy, Muslim Spain and Portugal: A Political History of al-Andalus (Routledge, 1996)"
     ]
   },
   "Battle of Alesia": {
@@ -15251,7 +15257,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle is considered a crucial point in the independence of the north of South America. It ensured the success of Bolívar's campaign to liberate New Granada and allowed further Patriot victories at Carabobo in Venezuela, Pichincha in Ecuador, and Junín and Ayacucho in Peru. The defeat of the royal forces in central New Granada weakened the rest of the royal forces in America and ended Spanish control of the provinces there when the viceroy escaped. In December 1819 New Granada and Venezuela were united in the Republic of Colombia, called Gran Colombia. Fighting with royalist forces went on for years, and Venezuela, Peru and Ecuador became independent, and Bolivia was created, after a liberation campaign.</p><p>In Colombia 7 August is a national holiday. Every four years on that date the elected president takes the oath of office and receives the presidential sash in the Plaza de Bolívar in Bogotá. It is also Army Day, established officially in 1978 under President Alfonso López Michelsen, and on it the Colombian Army holds a large military ceremony at the site of the battle to commemorate the anniversary.</p>",
     summary: "At Boyacá on 7 August 1819 a Patriot army under Simón Bolívar caught the Spanish III Division under Barreiro as it marched for Santa Fe and in about two hours took 1,600 prisoners, for 66 casualties. The viceroy fled, and Gran Colombia followed in December.",
     references: [
-
+    "Daniel Gutiérrez Ardila, 1819: campaña de la Nueva Granada (Universidad Externado de Colombia, 2019)",
+    "Camilo Riaño, La Campaña Libertadora de 1819 (Editorial Andes, 1969)"
     ]
   },
   "Battle of Caporetto": {
@@ -15341,7 +15348,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle was the point at which Cao Cao became the dominant power in northern China, which led to the establishment of the state of Cao Wei in the Three Kingdoms period. By 207 most of northern China was unified under his control, and he could turn his attention to the south. The victory is called decisive, the turning point of the war between the two warlords and the climactic event of Cao Cao's life.</p><p>Later commentators and military writers have studied it hoping to imitate his success. In the twentieth century the Chinese Nationalists and Communists each made their own interpretation. Mao Zedong, writing on strategic retreat, set Guandu beside the battles of Chenggao, Kunyang, Red Cliffs, Xiaoting and the Fei River. In all of them, he wrote, the contestants were unequal in strength, and the weaker one, yielding a step at first, pinned down the stronger through delayed action and defeated him.</p><p>Mao's words drew attention to the battle, and many papers analysed it in Maoist terms. That reading notes Yuan Shao's serious errors of judgement and holds that a strong enemy will make fateful errors which the weaker opponent need only wait for. The Marxist interpretation portrays Yuan Shao as the representative of the great landlord-official class and Cao Cao as of the middle and small landlord class, so that the battle was a product of class conflict and Yuan Shao's fall inevitable.</p>",
     summary: "In 200 CE Cao Cao held the camp at Guandu against Yuan Shao's larger army, burned its grain at Wuchao and broke it. Yuan Shao fled north with about 800 cavalry, and Cao Cao went on to control most of northern China.",
     references: [
-
+    "Rafe de Crespigny, Imperial warlord: a biography of Cao Cao 155–220 AD (Brill, 2010)"
     ]
   },
   "Battle of Isandlwana": {
@@ -15633,7 +15640,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Battle of Mikatagahara was one of the most famous battles of Takeda Shingen's campaigns and one of the most notable demonstrations of cavalry tactics of the Sengoku period. It was also Tokugawa Ieyasu's most decisive defeat: his army was effectively annihilated, and he himself escaped death only narrowly, through a bluff and a perilous night attack.</p><p>The battle's effect on the campaign was limited by Shingen's own fate. His march towards Kyoto, which had begun in October 1572 as a campaign against Oda Nobunaga, did not continue. He was fatally wounded in February 1573 at the Siege of Noda Castle and died in May 1573, so there was no following attack on Hamamatsu.</p><p>The episode of the open gates, the braziers and the war drum, and the tales of Natsume Yoshinobu's charge and of Saigagake, belong to the way the battle has been told. The site of the alleged Saigagake ruse is a Shizuoka Prefecture Historic Site, designated in 1952. The historian Kawai Atsushi's reading, that Ieyasu fought because he needed to keep the respect of the Mikawa samurai clans, offers a reason why Ieyasu fought a far larger army against the advice of others.</p>",
     summary: "On 25 January 1573 Takeda Shingen's army, marching towards Kyoto, overran Tokugawa Ieyasu and his Oda allies on the plain of Mikatagahara. Ieyasu escaped to Hamamatsu with five men, and Shingen withdrew after a night attack; he died in May 1573.",
     references: [
-
+    "Stephen Turnbull, Battles of the Samurai (Arms and Armour Press, 1987)"
     ]
   },
   "Battle of Mohács": {
@@ -15645,7 +15652,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Mohács was a decisive Ottoman victory, achieved through planning, firepower and encirclement, and the beginning of sustained Ottoman and Habsburg wars. For all intents and purposes it meant the end of the independent Kingdom of Hungary as a unified entity, and the end of the Jagiellonian dynasty in Hungary and Bohemia. Ferdinand's aim was to create a new empire from his kingdoms, officially named the Austrian Empire only in 1804.</p><p>The partition was followed by near constant warfare. Territory held by the Kingdom of Hungary shrank by around 60% during the Ottoman wars. Crusader armies besieged Buda several times between 1530 and 1686. Suleiman died of natural causes in Hungary during the siege of Szigetvár in 1566, and the Ottomans failed at Eger in 1552 and took it only in 1596. The Habsburgs needed Hungary's economic power for these wars; Royal Hungary remained as important economically as the Austrian lands and was Ferdinand's largest source of revenue.</p><p>In Hungarian memory Mohács is a national trauma and the turning point in the country's history, summed up in the saying Több is veszett Mohácsnál, 'more was lost at Mohács'. Hungary would only regain its former boundaries in the 19th century, with full independence from Habsburg rule coming after the First World War. The battlefield beside the village of Sátorhely became an official national historical memorial site in 1976, on the 450th anniversary, with a memorial by the architect György Vadász; a reception hall and exhibition building by him was completed in 2011.</p>",
     summary: "At Mohács on 29 August 1526 the Ottoman army of Suleiman the Magnificent encircled and broke the Hungarian army of King Louis II, who drowned in flight. The kingdom was later partitioned, and Hungarians remember the battle as a national tragedy.",
     references: [
-
+    "Norbert Pap (ed.), The battle of Mohács, 1526 (Brill, 2024)",
+    "Pál Fodor, Ottomans, Hungarians, and Habsburgs in Central Europe: The Military Confines in the Era of Ottoman Conquest (Brill, 2021)"
     ]
   },
   "Battle of Mycale": {
@@ -15689,7 +15697,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle is often cited as a turning point in Japanese warfare and as the first modern battle in Japan, and after it Nobunaga's unification of the country was seen as certain. It came to be remembered as the battle in which Katsuyori recklessly drove his cavalry against long horse defence fences where Nobunaga waited with 3,000 matchlock guns. A myth grew that Nobunaga was a military genius who devised three-stage shooting, and the scene has been depicted repeatedly in films, television dramas and other fiction. The historical community at the time of Sohō held a similar view, which lasted long after the Second World War.</p><p>Recent research has overturned this belief, and Katsuyori is being re-evaluated. The allied victory is attributed to their superiority in firepower and troop numbers, Nobunaga's placing of his forces, and the Takeda misjudging their opponents' strength and attacking head on. Charging at the enemy line was common in battles of the time, and the term Takeda cavalry is inappropriate. The Takeda had promoted guns since Shingen's time but found lead, nitrates and guns hard to obtain, while Nobunaga controlled the port of Sakai and the Kyoto and Kinai trade and bought materials from overseas. Recent writing calls the battle one between the Oda, with abundant supplies in the west, and the Takeda, who lacked them in the east. The battle is now often named the Battle of Nagashino and Shitaragahara, after the castle and the place where the final fighting took place.</p>",
     summary: "In June 1575 Oda Nobunaga and Tokugawa Ieyasu defeated Takeda Katsuyori near Nagashino Castle in Mikawa, killing many Takeda generals. The familiar tale of volleys fired in turn by 3,000 guns is now thought a later invention, and recent research stresses allied numbers, firepower and supplies.",
     references: [
-
+    "Stephen Turnbull, Battles of the Samurai (Arms and Armour Press, 1987)"
     ]
   },
   "Battle of Navarino": {
@@ -15701,7 +15709,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle has been called the last major naval battle fought entirely with sailing ships. It destroyed the Ottoman Mediterranean fleet and saved the fledgling Greek state from collapse, though it took the Russo-Turkish War of 1828 to 1829 and the French expedition to secure Greek independence.</p><p>In Britain Codrington was a hero to the public, but in Whitehall officials thought he had grossly exceeded his instructions and weakened the Ottoman ability to resist Russia. King George IV is reported to have called it \"this untoward event\". Wellington became prime minister in January 1828, and in June the Admiralty announced Codrington's recall, though he received the Grand Cross of the Bath and was refused his crews' prize money. He was given no further operational command in his remaining decade of service and spent his later years defending his actions.</p><p>In Pylos, Three Admirals' Square has a marble monument with profiles of Codrington, Van Heiden and Rigny, and British, French and Russian memorials stand on islands in the bay. The battle is commemorated each year on 20 October, with representatives of the three governments attending. Russian and French ships were named Navarin for it. Bronze from the sunken ships was used in 1834 for a church bell in Carniola, now in Slovenia, which carries an inscription by the poet France Prešeren.</p>",
     summary: "At Navarino Bay on 20 October 1827 an Allied fleet of British, French and Russian ships under Codrington destroyed most of an Ottoman and Egyptian fleet at anchor, after a clash at the harbour mouth turned into a general battle. Greek independence followed only after Russian and French campaigns.",
     references: [
-
+    "Mark Mazower, The Greek Revolution: 1821 and the making of modern Europe (Penguin Books, 2022)"
     ]
   },
   "Battle of Nicopolis": {
@@ -15804,7 +15812,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle was an inspiration to Mexico during the war and a revelation to a world that had largely expected a quick victory for French arms. It filled Juárez's government with high hopes. On 9 May 1862 Juárez declared the anniversary a national holiday, the Battle of Puebla Day or Battle of Cinco de Mayo. It is celebrated chiefly in the state of Puebla, with some limited recognition elsewhere in Mexico. Cinco de Mayo is not the national day of Mexico: the most important patriotic holiday is Independence Day on 16 September, which commemorates the call to arms of 1810 that began the War of Independence. Since the 1930s a re-enactment of the battle has been held each year at Peñón de los Baños, a rocky outcrop near Mexico City International Airport.</p><p>In the United States the day grew into a celebration of Mexican heritage. The Good Neighbor Policy of President Franklin D. Roosevelt, meant to promote links with Latin American nations and peoples, was one of the key factors in its spread, and it gained popularity in the 1950s and 1960s. The first celebrations were local, among Mexican immigrants from the state of Puebla commemorating the battle. Over time the origins became less emphasised, and the date became a general celebration of Mexican culture by immigrants and their descendants from all parts of Mexico. A comparable change is seen in St Patrick's Day, which has moved from a church holiday marking the arrival of Christianity in Ireland to a largely secular celebration of Irish American culture.</p>",
     summary: "On 5 May 1862 French troops under Lorencez failed three times to storm the Mexican forts above Puebla and withdrew to Orizaba. The French won the Second Battle of Puebla in 1863, but the earlier victory is the origin of the holiday of Cinco de Mayo.",
     references: [
-
+    "Hubert Howe Bancroft, History of Mexico volume VI: 1861–1867 (1888)",
+    "Edward Shawcross, France, Mexico and Informal Empire in Latin America, 1820–1867 (Springer, 2018)"
     ]
   },
   "Battle of Pydna": {
@@ -15840,7 +15849,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Muslim writers treated the battle as a great deliverance. Muhammad ibn al-Samak al-Amili wrote that it was a day unmatched since Yarmouk and Qadisiyyah. Ibn al-Kardabus said the stranglehold on the peninsula was eased, and Ibn Buluggin that since that day the Christians had been filled with fear. Before the battle, Andalusian rulers had been paying tribute to their Christian neighbours, and afterwards Yusuf was hailed as a saviour and his name was invoked in mosques. His influence grew across both al-Andalus and the Maghreb.</p><p>Spanish historians stress the scale of Alfonso's defeat, though he went on launching new offensives and never again had the same success. The battle halted Christian expansion for a time and preserved al-Andalus from Alfonso's Reconquista efforts.</p><p>The political result ran against the taifa kings who had called for help. The rulers returned to their quarrels, Yusuf crossed again in 1088 and 1090, and within eighteen months the Almoravids had conquered Granada, Málaga, Jaén, Córdoba, Seville, Almería, Valencia, Badajoz and the Balearic Islands. That ended the era of the taifa kings and began Almoravid control of al-Andalus.</p>",
     summary: "At Sagrajas, or az-Zallaqah, on 23 October 1086 Almoravid and Andalusian forces under Yusuf ibn Tashfin and Al-Mu'tamid defeated Alfonso VI of Castile, who fled by night to Coria. The victory halted his advance but was followed by Almoravid conquest of the taifa kingdoms.",
     references: [
-
+    "Bernard F. Reilly, The Contest of Christian and Muslim Spain 1031-1157 (Blackwell, 1992)",
+    "Shawky Abu Khalil, The Battle Of Zalqa - Led By Yusuf Bin Tashfin (Dar Al-Fikr for Printing, Publishing and Distribution, 2010)"
     ]
   },
   "Battle of Salamis": {
@@ -15864,7 +15874,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Houston became a national celebrity, and the cries \"Remember the Alamo\" and \"Remember Goliad\" became part of Texian history and legend. Santa Anna's treaties did not necessarily recognise Texas as a sovereign nation but stipulated that he was to lobby for recognition in Mexico City. In the months after the battle so many American volunteers flocked to the Texian army that the government could not keep an accurate list. Voters made Houston the first president of the Republic of Texas, ratified its constitution and approved a request for annexation to the United States.</p><p>In Mexico, authorities used the plan to reconquer Texas to justify new taxes and to put the army first in the budget, but larger expeditions were postponed as funds went to other rebellions. The northern Mexican states briefly launched an independent Republic of the Rio Grande in 1839, and in June 1843 leaders of the two nations declared an armistice. Santa Anna was disgraced until the following year, when he became a hero of the Pastry War.</p><p>The San Jacinto Battleground State Historic Site was designated a National Historic Landmark in 1960. It holds the 570 ft San Jacinto Monument, authorised on 21 April 1936 and dedicated on 21 April 1939, and holds a San Jacinto Day festival and battle re-enactment each April. The Texas Navy and the United States Navy named ships after the battle, and the battleship USS Texas was anchored near the monument as a museum ship in 1948.</p>",
     summary: "At San Jacinto on 21 April 1836 a Texian army of around 800 under Sam Houston overran the camp of Santa Anna's Mexican force of approximately 1,200 to 1,500 in 18 minutes. Santa Anna was captured and agreed to withdraw his army from Texas, though Mexico refused to recognise Texan independence.",
     references: [
-
+    "Stephen L. Moore, Eighteen Minutes: The Battle of San Jacinto and the Texas Independence Campaign (Republic of Texas Press, 2004)",
+    "Stephen L. Hardin, Texian Iliad: A Military History of the Texas Revolution (University of Texas Press, 1994)",
+    "William C Davis, Lone Star Rising: The Revolutionary Birth of the Texas Republic (Free Press, 2004)"
     ]
   },
   "Battle of Sedan (1870)": {
@@ -16183,7 +16195,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Some historians hold that the battle was a turning point in the Ottoman–Habsburg wars, a struggle of 300 years, and the culmination of 150 years of tension since the failed siege of 1529. It marked the start of military cooperation between the Holy Roman Empire and the Polish–Lithuanian Commonwealth against the Ottomans. In the war that lasted until 1699 Charles of Lorraine captured Buda and most of Hungary in 1686, established Habsburg control over southern Hungary and most of Transylvania in 1687 and took Belgrade in 1688. Louis of Baden, Maximilian II Emanuel of Bavaria and Prince Eugene of Savoy went on to further conquests. The Treaty of Karlowitz in 1699 ceded much of Hungary to the Habsburgs. The battle has been called the historic end of Ottoman expansion into Europe.</p><p>News of the defeat caused celebrations in Safavid Iran, where Shah Suleiman I considered a march to Baghdad but did not make one, because officials were aware of the decline of Safavid military strength.</p><p>Sobieski is recorded as saying \"Venimus, vidimus, Deus vicit\", \"We came, we saw, God conquered\". Pope Innocent XI extended the feast of the Holy Name of Mary to the whole Church in commemoration, and the Austrians built a church on the Kahlenberg. Some have proposed that Al-Qaeda chose 11 September 2001 for its attacks because of the day's perceived significance in this battle. In 2024 the city of Vienna rejected a monument to Sobieski over concerns about Islamophobia and anti-Turkish sentiment.</p>",
     summary: "On 12 September 1683 a relief army of Imperial and Polish forces under John III Sobieski defeated the Ottoman army of Kara Mustafa Pasha outside Vienna, ending a siege of two months. The Ottomans fought on until 1699 and lost most of Hungary.",
     references: [
-
+    "John Stoye, The Siege of Vienna: The Last Great Trial between Cross & Crescent (Pegasus Books, 2011)",
+    "Andrew Wheatcroft, The Enemy at the Gate: Habsburgs, Ottomans and the Battle for Europe (Random House, 2009)",
+    "Jan Wimmer, Wiedeń 1683 (MON, 1983)",
+    "Gábor Ágoston, The Last Muslim Conquest: The Ottoman Empire and Its Wars in Europe (Princeton University Press, 2021)"
     ]
   },
   "Battle of Warsaw (1920)": {
@@ -16195,7 +16210,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Lenin called the result \"an enormous defeat\" for the Red Army. The Treaty of Riga secured the Polish state's eastern frontiers until 1939. The politician and diplomat Edgar Vincent regards the battle as one of the most important in history, since the Polish victory halted the spread of communism further west. In his view a Soviet victory would have led to a Soviet-established government in Poland and put the Soviets directly on the German border, where they were expecting or had been promised aligned forces.</p><p>The name \"Miracle on the Vistula\" was coined by the National Democrat deputy Stanisław Stroński to underline his disapproval of Piłsudski's earlier Ukrainian adventure. Prime Minister Wincenty Witos answered that whatever one wrote and whomever one dressed in laurels, this was the 1920 Miracle on the Vistula. Diaries of many participants attribute the outcome to the Blessed Virgin Mary, citing widespread national prayer beforehand and later reports of her appearance on the battlefield. The turn of the battle, 15 August, is the feast of the Assumption, an important date in the Catholic year.</p><p>For many years a myth persisted that the arrival of Allied forces had saved Poland, with Weygand at its centre. The raid of the 203rd Uhlans is sometimes called the Miracle of Ciechanów. Lieutenant Jan Kowalewski, credited with the original breakthrough in breaking Russian ciphers, received the Order of Virtuti Militari in 1921.</p>",
     summary: "In August 1920 Soviet armies under Tukhachevsky reached the approaches to Warsaw, where a Polish counterattack from the south led by Piłsudski broke their offensive and sent them eastward in disorder. The Treaty of Riga of 1921 then fixed Poland's eastern frontier.",
     references: [
-
+    "Adam Zamoyski, Warsaw 1920: Lenin's Failed Conquest of Europe (HarperPress, 2008)",
+    "Norman Davies, White Eagle, Red Star – The Polish-Soviet War 1919-20 and 'The Miracle On The Vistula' (Pimlico, 2003)",
+    "Lech Wyszczelski, Operacja Warszawska, Sierpień 1920 (Bellona, 2005)",
+    "Zdzisław Musialik, General Weygand and the Battle of the Vistula, 1920 (Piłsudski Institute, 1987)"
     ]
   },
   "Battle of Yamen": {
@@ -16508,7 +16526,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Leningrad was named a Hero City in 1945 in Stalin's order of 1 May, and a law of 1965 confirmed the title. It received the Order of Lenin and the Gold Star medal for the resistance of the city and the endurance of those who survived the siege. The city was rebuilt over the following decades, partly according to prewar plans, and the Amber Room, looted by the Germans from the Catherine Palace, was re-created in 2003.</p><p>The centre of Saint Petersburg, mostly Baroque and neoclassical buildings of the 18th and 19th centuries, has been largely preserved. Because the capital moved to Moscow, later large building projects tended to be put up there, which helped keep the old centre's appearance. Many historic churches and some other buildings were destroyed in the Soviet period for ideological reasons. Since 1991 the Historic Centre of Saint Petersburg and Related Groups of Monuments have been a UNESCO World Heritage Site. The Hermitage, which includes the Winter Palace, is one of the largest art museums in the world, and the Bronze Horseman, the equestrian monument to Peter the Great on Senate Square, is among the city's best-known symbols.</p><p>Saint Petersburg is the second-largest city of Russia, with about 5.6 million people in the 2021 census. It is a federal city, and from 1991 it again bears the name given to it by Peter the Great.</p>",
     summary: "Saint Petersburg, on the Neva at the head of the Gulf of Finland, was founded by Peter the Great in 1703 and was the capital of the Russian Empire until 1918. It was renamed Petrograd and Leningrad, endured a siege of 872 days, and is now Russia's second-largest city.",
     references: [
-
+    "W. Bruce Lincoln, Sunlight at Midnight: St. Petersburg and the Rise of Modern Russia (Basic Books, 2000)",
+    "Solomon Volkov, St. Petersburg: A Cultural History (Free Press, 1995)",
+    "Anthony Cross, St. Petersburg, 1703–1825 (Palgrave Macmillan, 2003)",
+    "James H. Bater, St. Petersburg: Industrialization and Change (McGill-Queen's University Press, 1976)",
+    "Wladimir Berelowitch, Histoire de Saint-Pétersbourg (Fayard, 1996)"
     ]
   },
   "Florence": {
@@ -16599,7 +16621,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Old Town and the historic centre of Kraków, with the Wawel Castle and Cathedral, the Main Market Square, the Cloth Hall, St Florian's Gate and the Barbican and Kazimierz, were placed on the first list of UNESCO World Heritage Sites in 1978. Wawel Cathedral holds the burials of many Polish kings. St Mary's Basilica has the altarpiece by Veit Stoss, the largest Gothic altarpiece in the world. The Planty Park, laid out between 1822 and 1830, took the place of the old city walls. The Jagiellonian University, founded in 1364, is the oldest university in Poland, and the Jagiellonian Library holds more than four million volumes, among them Copernicus's De Revolutionibus.</p><p>Under Austrian rule after 1866 Kraków became a Polish national symbol and a centre of culture and art, known as the Polish Athens. Painters and writers such as Jan Matejko and Stanisław Wyspiański lived there. After the Second World War the Polish People's Republic built the country's largest steel mill in the new suburb of Nowa Huta, which turned Kraków from a university city into an industrial centre. Karol Wojtyła, archbishop of Kraków from 1964 to 1978, was elevated to the papacy as John Paul II on 16 October 1978, the first non-Italian pope in 455 years.</p><p>Kraków is today the second-largest city of Poland and the capital of the Lesser Poland Voivodeship, with about 816,000 people.</p>",
     summary: "Kraków, on the Vistula in southern Poland, began as a fortified settlement around the 8th century and was the seat of Polish monarchs from 1038 until the court moved to Warsaw in 1596. It kept its university and cultural life under Habsburg rule and survived the Second World War largely undamaged.",
     references: [
-
+    "Andrzej Fischinger, Cracow: History, Art, Renovation (The Citizen's Committee for the Restoration of Cracow's Historical Monuments, 1991)",
+    "Jan M. Małecki, A history of Kraków for everyone (Wydawnictwo Literackie, 2008)",
+    "Nathaniel D. Wood, Becoming Metropolitan: Urban Selfhood and the Making of Modern Cracow (Northern Illinois University Press, 2010)"
     ]
   },
   "Warsaw": {
@@ -16690,7 +16714,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Medina is regarded as the second holiest city in Islam after Mecca and is generally considered the cradle of Islamic culture and civilisation. Its Prophet's Mosque holds the tomb of Muhammad, and Abu Bakr and Umar are also buried there under the Green Dome, which began as a cupola built under the Mamluk sultan Qalawun in 1297. Observant Muslims usually visit the tomb at least once in a lifetime, although this is not obligatory. The city's names record its history: Yathrib, then Madinat an-Nabi, the City of the Prophet, and then the modern Madinah.</p><p>Under Saudi rule the city was expanded and the old walls were pulled down and replaced by three ring roads. Almost all of the historic city has been demolished, including the tombs at al-Baqi, which the authorities held to violate Islamic law. Critics claim that 300 historic sites linked to Muhammad, his family or companions have been lost in Medina and Mecca. There is no archaeology or architecture from the time of Muhammad except what remains of a few stone defensive towers. The rebuilt city is centred on the greatly enlarged Prophet's Mosque, and the sacred core of the old city is closed to non-Muslims.</p><p>Medina is today the capital of Medina Province and has roughly 1.5 million inhabitants. The King Fahd Complex, founded in 1985, prints most modern copies of the Quran.</p>",
     summary: "Medina, an oasis in the Hejaz called Yathrib before Islam, became the base of the early Muslim community when Muhammad migrated there in 622, and was capital of the first caliphs. Later rulers added to its mosque; in the Saudi period most of the historic city was demolished.",
     references: [
-
+    "Abdulbasit A. Badr, Madinah, The Enlightened City: History and Landmarks (2015)"
     ]
   },
   "Bukhara": {
@@ -16715,7 +16739,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Herat was called the pearl of Khorasan, and the poet Rumi wrote of it as the pearl in the middle of the oyster of that province. After Timur's conquest it became an important centre of intellectual and artistic life in the Islamic world, and under Shah Rukh and Husayn Bayqara it was the focal point of the Timurid Renaissance, whose grandeur is thought to have matched that of Florence. In Safavid texts it was called the greatest of the cities of Iran, and Shah Abbas the Great was born there.</p><p>The city holds the Great Mosque, built by Ghiyasuddin Ghori in 1201, the citadel, called Qala Ikhtyaruddin or the Arg, and the Musalla Complex. Of the more than a dozen minarets that once stood in the city, many have been toppled by war and neglect during the past century, and UNESCO personnel and Afghan authorities have worked to stabilise the Fifth Minaret. The tomb of Dost Muhammad Khan, founder of the Barakzai dynasty, is in the city.</p><p>Afghanistan conquered Herat on 26 May 1863 under Dost Muhammad Khan, two weeks before his death, and it has been part of Afghanistan since. Herat fell to the Taliban on 12 August 2021. It is the capital of Herat Province and the third-largest city of Afghanistan.</p>",
     summary: "Herat, in the Hari River valley of western Afghanistan, was an Achaemenid district town, a Ghurid city and the seat of the Kartid dynasty, and under the Timurids the capital of an empire and a centre of art. It joined Afghanistan in 1863 and is its third-largest city.",
     references: [
-
+    "Christine Noelle-Karimi, The Pearl in Its Midst: Herat and the Mapping of Khurasan (15th-19th Centuries) (Austrian Academy of Sciences Press, 2014)"
     ]
   },
   "Merv": {
@@ -16775,7 +16799,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Greek name Persepolis is a compound of Pérsēs and pólis, \"the city of the Persians\". The ancient Persians called the city Pārsa, also the word for the region of Persia. An inscription of 311 CE by the Sasanian prince Shapur Sakanshah names the site Sad-stun, \"Hundred Pillars\". Medieval Persians attributed it to Jamshid, a king of Iranian mythology, and called it Takht-e Jamshid, and also Chehel Minar, \"Forty Minarets\".</p><p>Visitors described the ruins from the 15th century. Giosafat Barbaro visited in 1474, and in 1618 García de Silva Figueroa was the first Western traveller to link Chehel Minar with the Persepolis of the classical authors. Pietro Della Valle noticed in 1621 that only 25 of the 72 original columns still stood. The exploration of the site from the early 17th century led to the modern rediscovery of cuneiform and, through studies of the trilingual royal inscriptions, to its initial decipherment in the early 19th century. Ernst Herzfeld and Erich Schmidt of the Oriental Institute of the University of Chicago excavated for eight seasons from 1930.</p><p>Today the ruins of colossal buildings of dark-grey marble stand on the terrace. Fifteen pillars are intact and three more have been re-erected since 1970. Reliefs and other objects are held by the British Museum, the Oriental Institute in Chicago and other museums. In 1971 the site was the main staging ground of the celebration of 2,500 years of the Persian Empire under Mohammad Reza Pahlavi. Persepolis is a UNESCO World Heritage Site and one of the key Iranian cultural heritage sites.</p>",
     summary: "Persepolis was the ceremonial capital of the Achaemenid Empire, a complex of palaces on a walled terrace in Fars, begun by Darius I around 519 BCE. Alexander the Great took it in 330 BCE, and fire destroyed its palaces. Its ruins are a World Heritage Site.",
     references: [
-
+    "Ali Mousavi, Persepolis: Discovery and Afterlife of a World Wonder (Walter de Gruyter, 2012)"
     ]
   },
   "Nineveh": {
@@ -16855,7 +16879,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Great Mosque of Sidi-Uqba, also called the Great Mosque of Kairouan, is one of the largest Islamic monuments in North Africa and one of the oldest places of worship in the Islamic world. It was rebuilt substantially under the Aghlabids in the 9th century and now occupies over 9,000 square metres. The Mosque of the Three Doors was founded in 866, and its facade carries three inscriptions in Kufic script. The Zawiya of Sidi Sahib, or Mosque of the Barber, holds the tomb of Abu Zama' al-Balawi, who according to legend kept three hairs of Muhammad's beard.</p><p>The Aghlabid basins are considered to be among the most important hydraulic systems in the history of the Muslim world. The French built the Sousse to Kairouan railway, which ran from 1882 to 1996. The old city and its monuments became a UNESCO World Heritage Site in 1988.</p><p>Kairouan is today the capital of the Kairouan Governorate in Tunisia, and in 2014 it had about 187,000 inhabitants. The Jewish community returned only after Tunisia became a French protectorate in 1881 and had disappeared by the 1960s; its dilapidated cemetery remains. The city is also known for its pastries, such as zlebia and makroudh.</p>",
     summary: "Kairouan, in central Tunisia, was founded around 670 as an Arab military post. It was the Aghlabid capital and a centre of Islamic and Jewish learning until the Banu Hilal destroyed it in 1057, and its Great Mosque still stands.",
     references: [
-
+    "Henri Saladin, Tunis et Kairouan. Voyages à travers l'architecture, l'artisanat et les mœurs du début du XXe siècle (Henri Laurens, 1908)",
+    "Gisela Kircher, Die Moschee des Muhammad b. Hairun (Drei-Tore-Moschee) in Qairawân/Tunesien (Publications de l'Institut archéologique allemand, 1970)"
     ]
   },
   "Fustat": {
@@ -16978,7 +17003,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Anuradhapura remained a vital pilgrimage site for Buddhists throughout the medieval period and continues to be one. Its revival began in the 1870s under British colonial rule, with infrastructure and urban planning meant to support administration and to receive pilgrims, and in the late 19th century the British authorities began archaeological surveys and restoration. The opening of the Northern Railway line and the railway station in 1904 made the town a transport hub.</p><p>In 1949 the Government of Ceylon began the Anuradhapura Preservation Plan, drawn up by Oliver Weerasinghe, to protect the ancient city by building a separate planned township, the New Town, to the east. Government offices and law courts were moved there and the Anuradhapura Preservation Board was set up. From 1958 to 1962 Nissanka Wijeyeratne served as Government Agent and chairman of the board during the move of the old city's residents. Anuradhapura was designated a UNESCO World Heritage Site in 1982. It is the capital of the North Central Province and of Anuradhapura District, and the headquarters of Sri Lanka's archaeological survey.</p>",
     summary: "Anuradhapura, on the Malwathu Oya in northern Sri Lanka, was settled from about the 10th century BCE and was the Sinhalese capital for about 1,500 years and a centre of Theravada Buddhism. It was largely deserted after the Chola invasion of 993 and was revived under British rule.",
     references: [
-
+    "B. W. Harischandra, The Sacred City of Anuradhapura (New Delhi, 1998)"
     ]
   },
   "Madurai": {
@@ -16990,7 +17015,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Meenakshi Temple, the Koodal Azhagar Temple and the Thirumalai Nayakkar Mahal are the most prominent monuments of Madurai. The temple, whose complex has 14 gopurams, is a significant symbol for Tamils and has been mentioned in Tamil literature since antiquity. Of the old fort, the west gate, the eastern gateway called Vitta Vasal and two sculptures of the wall, Yanaikkal and Simmakkal, remain. The street plan of the old city, with concentric streets around the temple, was kept when the British laid out the new town.</p><p>Madurai was also a place of the independence movement. In 1921 Gandhi first adopted the loin cloth there, after seeing agricultural labourers wearing it. In 1939, under the Temple Entry Authorization and Indemnity Act of the Madras Presidency, the restrictions that prohibited Shanars and Dalits from entering Hindu temples were removed, and the temple entry movement was first led at the Meenakshi Temple by A. Vaidyanatha Iyer. The palace of Rani Mangammal houses the Gandhi Memorial Museum.</p><p>Madurai became a municipality in 1866 and a municipal corporation in 1971. It is today the administrative headquarters of Madurai district and has a bench of the Madras High Court. The city had a population of 1,470,755 in 2011, and it is called the cultural capital of Tamil Nadu.</p>",
     summary: "Madurai, on the Vaigai River in Tamil Nadu, has a recorded history from the 3rd century BCE and was the capital of the Pandyas and later of the Madurai Nayaks. It was plundered in 1311, besieged in 1763 and 1764 and ceded to the East India Company in 1801. It is now a major city of Tamil Nadu.",
     references: [
-
+    "Narasaiah, Aalavai – Madurai Managarathin Kadhai (Palaniyappa Brothers, 2009)",
+    "William P Harman, The sacred marriage of a Hindu goddess (Motilal Banarsidass, 1992)"
     ]
   },
   "Taxila": {
@@ -17199,7 +17225,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Gyeongju is often called the museum without walls, because so many archaeological sites and cultural properties from the Silla period remain in it. A museum, the forerunner of the Gyeongju National Museum, was set up in 1915 to show the finds from the tombs, which had remained largely intact over the centuries and were excavated in the early 20th century, largely by Japanese archaeologists. Their work is often accused of recklessness and plunder, although others take a more neutral view, and few excavation reports were published. The museum now holds 16,333 artefacts, and the city has 31 National Treasures. Seokguram and Bulguksa were the first Korean sites included on the UNESCO World Heritage List, in 1995.</p><p>For most of the 20th century the city was relatively small and no longer ranked among the major cities of Korea. It became a railway junction in the later years of the Japanese occupation, and the steel mill at Pohang and the chemical complex at Ulsan, both begun in 1973, helped to support the growth of its own manufacturing sector. The city was united with the surrounding county in 1995 and is today an urban and rural complex of 23 administrative districts, with a population of about 264,000. The Gyeongju dialect, which it shares with northern parts of Ulsan, has been treated by some linguists as keeping vestiges of the Silla language.</p>",
     summary: "Gyeongju, in the far south-east of South Korea, was the capital of Silla, traditionally from 57 BCE to 935, and the centre of Korean political and cultural life after 668. It declined under Goryeo and Joseon, and its tombs, temples and sculptures remain the record of the Silla city.",
     references: [
-
+    "Soyoung Lee, Silla: Korea's Golden Kingdom (Metropolitan Museum of Art, 2013)"
     ]
   },
   "Lhasa": {
@@ -17224,7 +17250,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>In 1585 Abtai Sain Khan, the senior Genghisid of the central Mongolian region, restored the area of the permanent palace as a monastery, Erdene Zuu, using the stones and bricks of Karakorum. Fragments of the Sino-Mongolian inscription of 1342 are built into its walls. Erdene Zuu is likely the oldest surviving Buddhist monastery in Mongolia and became the mother monastery of Urga, present-day Ulaanbaatar, which Tusheet Khan Gombodorj founded in 1639.</p><p>The location of the city was long unclear. Its identification with Erdene Zuu was hinted at in the 18th century, and there was a dispute into the 20th century over whether the ruins of Karabalgasun were those of Karakorum. In 1889 Nikolai Yadrintsev conclusively identified the site as the Mongol capital, and Wilhelm Radloff confirmed his conclusion. The first excavations took place in 1933 and 1934 under D. Bukinich. Sergei Kiselyov concluded from his work of 1948 and 1949 that he had found Ögödei's palace, but the German-Mongolian excavations of 2000 to 2004 seem to identify the remains as the great stupa temple. The finds include paved roads, brick and adobe buildings, floor heating systems, the working of copper, gold, silver, iron and glass, four kilns, and ceramics and coins from China and Central Asia.</p><p>The ruins lie beside the present town of Kharkhorin in the upper part of the Orkhon Valley World Heritage Site. In 2023 the President of Mongolia announced a plan to rebuild the historical capital.</p>",
     summary: "Karakorum was founded in 1220 in the Orkhon valley and was the capital of the Mongol Empire from 1235 to 1260. After the empire divided it became a provincial centre, and Ming armies damaged it in 1372 and 1380. Its stones went into the Erdene Zuu Monastery.",
     references: [
-
+    "William Woodville Rockhill (ed.), The Journey of William of Rubruck to the Eastern Parts of the World, 1253–55 (Hakluyt Society, 1900)"
     ]
   },
   "Hong Kong": {
@@ -17282,7 +17308,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Benin Bronzes were looted from the palace by the expeditionary force. Most of them are today in western museums at locations around the world, and in recent years appeals have gone to various museums and governments to return them. The best-known of them, the Queen Idia mask, was used as the mascot of the Second Festival of Arts and Culture (FESTAC '77), held in Nigeria in 1977, and is now known as the Festac Mask.</p><p>Benin City is the home of one of the oldest ongoing monarchies in the world. The Oba's palace, the National Museum, the Benin moats, King's Square and the city's traditional markets mark the old city. The Benin moats measure about 20 to 40 feet.</p><p>Benin City is today the capital and largest city of Edo State in southern Nigeria. By the 2006 census it was the fourth-largest city in Nigeria, after Lagos, Kano and Ibadan. It is one of the principal commercial and industrial centres in the south of the country and the centre of Nigeria's rubber industry, and palm oil and palm kernels are significant exports. The University of Benin is among its institutions of higher learning.</p>",
     summary: "Benin City, in southern Nigeria, was the seat of the Ọba of Benin and grew rich on trade in pepper and ivory with the Portuguese. A British force burnt it and took its bronzes in 1897. It is now the capital of Edo State.",
     references: [
-
+    "Henry Ling Roth, Great Benin; its customs, art and horrors (F. King & Sons, ltd., 1903)"
     ]
   },
   "Ife": {
@@ -17294,7 +17320,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Ife is known worldwide for its ancient and naturalistic sculptures in bronze, stone and terracotta, which date to between 1200 and 1400 CE and are significant examples of naturalism in pre-colonial African art. They are distinguished by their variations in regalia, facial marking patterns and body proportions, and they include the life-size copper mask honouring Obalufon II, who is said to have invented bronze casting. The glass beads of Igbo Olokun are evidence of a glass industry that, by composition, was largely independent of glass-making traditions documented farther afield and took part in regional trade networks.</p><p>The city remains the holy city of the Yoruba, and the Ọọ̀ni is regarded as the chief priest and custodian of that city. The old palace was built of enamelled bricks and decorated with porcelain tiles and ornaments. Ife is today a city in Osun State, in Nigeria, about 218 kilometres north-east of Lagos, with two local government areas. It has a regional agricultural centre and is the home of Obafemi Awolowo University, formerly the University of Ife.</p>",
     summary: "Ifẹ̀ is an ancient Yoruba city in south-western Nigeria, founded between 1000 and 500 BCE and held by Yoruba tradition to be the first city. It was a regional capital and a centre of naturalistic sculpture and glass-making, and its Ọọ̀ni remains the chief priest of the Yoruba.",
     references: [
-
+    "Suzanne Preston Blier, Art and Risk in Ancient Yoruba: Ife History, Politics, and Identity c. 1300 (Cambridge University Press, 2015)",
+    "Olubayo Okelola, Political History of Ile-Ife (cradle of Yoruba Race) 1900-1980 (Lichfield, 2001)"
     ]
   },
   "Addis Ababa": {
@@ -17318,7 +17345,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Several old places remain: the Castle of Good Hope, the oldest building in South Africa, and the Company's Garden, the country's oldest park. Robben Island in Table Bay, a place of banishment and imprisonment for nearly 400 years and also a leper colony and a mental hospital, was declared a UNESCO World Heritage Site in 1999. Nelson Mandela served 18 of his 27 years of imprisonment there, as did Kgalema Motlanthe and Jacob Zuma. On 11 February 1990, hours after his release, Mandela spoke from the balcony of the City Hall in his first public speech in decades. The District Six Museum records the history of the Cape Coloured community and of District Six.</p><p>Cape Town is the legislative capital of South Africa and the seat of its Parliament, the capital of the Western Cape and the country's second-most populous city. The 2011 census counted 3,740,026 people in the metropolitan municipality. Table Mountain National Park lies within the city boundaries, in the Cape Floristic Region. About 60% of the population live in townships and informal settlements far from the centre, and the legacy of apartheid's planning means that Cape Town remains one of the most racially segregated cities in South Africa.</p>",
     summary: "Cape Town was inhabited by Khoe and San peoples before the Dutch East India Company founded a station there in 1652. Enslaved and banished people were brought to it, Britain took it permanently in 1814, and apartheid removed whole districts such as District Six. It is South Africa's legislative capital.",
     references: [
-
+    "Nigel Worden, Cape Town: The Making of a City (David Philip Publishers, 1998)",
+    "Willem Steenkamp, Assegais, drums and dragoons: a military and social history of the Cape, 1510–1806 (Jonathan Ball Publishers, 2012)"
     ]
   },
   "Kumasi": {
@@ -17355,7 +17383,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The most famous buildings of Gondar stand in the royal enclosure, Fasil Ghebbi, a UNESCO World Heritage Site, which has been called the \"Camelot of Africa\". They include the castle of Fasilides, the palace of Iyasu, Dawit's Hall, a banqueting hall, stables, the castle of Empress Mentewab, a chancellery, a library and three churches. Near the city lie Fasilides' Bath, which is blessed and then opened for bathing in an annual ceremony, the Qusquam complex built by Mentewab, the palace of Ras Mikael Sehul and the church of Debre Berhan Selassie.</p><p>The Italian occupation of the late 1930s left its mark on the centre. Colonial planners laid out a piazza beside the castle compound and new buildings in a modernist style, and built roads to Azezo, Gojjam and Eritrea. They also built the city's first mosque with a minaret beside the Saturday market. The main piazza still has shops, a cinema and public buildings in a simplified Italian Moderne style.</p><p>Gondar is today a city of the Amhara Region with an estimated population of about 443,000. It was also the capital of the former Begemder Province. The University of Gondar, which includes Ethiopia's main faculty of medicine, is in the city.</p>",
     summary: "Gondar, in northern Ethiopia, was chosen as a royal camp by Fasilides in 1636 and became the first permanent capital of the Ethiopian Empire, with castles and churches. It declined after 1706, was sacked in 1864 and raided by the Mahdists, and was occupied by Italy in 1936.",
     references: [
-
+    "Solomon Getamun, History of the City of Gondar (Africa World Press, 2005)",
+    "Richard Pankhurst, History Of Ethiopian Towns (1982)"
     ]
   },
   "Harar": {
@@ -17392,7 +17421,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Zócalo, the old Aztec ceremonial centre, became the Plaza Mayor of the colony and is now the central square of the nation, with the Metropolitan Cathedral on one side. Many colonial buildings and palaces remain in the historic centre and serve as government buildings and museums. The Ciudad Universitaria of the National Autonomous University, built from 1950 to 1953 with murals by Rivera and Siqueiros, was named a UNESCO World Heritage Site in 2007, and the Metro opened its first line in 1969. The soft clay of the former lake bed is collapsing as groundwater is over-extracted, and the city has sunk as much as nine metres in some areas since the start of the 20th century. From the 1940s a freeze on rents, repealed in 1998, left the centre's buildings to decay, and the area lost about 100,000 residents before efforts to restore it began in the early 2000s.</p><p>Mexico City is today the capital and largest city of Mexico, and about 9.2 million people live in the city proper and about 21.8 million in Greater Mexico City, which extends into the State of Mexico and Hidalgo. Its centre sits on the site of Tenochtitlan, whose name endured in the Indigenous section of San Juan Tenochtitlan and in the eagle and cactus at the centre of the Mexican flag.</p>",
     summary: "Mexico City is the capital of Mexico, in the Valley of Mexico. The Mexica founded Tenochtitlan there in 1325 or 1327, and after Spanish forces and their allies razed it in 1521 Cortés built the colonial capital of New Spain on its ruins. It became the capital of independent Mexico in 1821.",
     references: [
-
+    "Nicholas Caistor, Mexico City (Reaktion Books, 2019)",
+    "Jose Maria Marroqui, La Ciudad de Mexico (Ayuntamiento del Distrito Federal, 1969)",
+    "David Lida, First Stop in the New World: Mexico City, the Capital of the 21st Century (Riverhead Books, 2008)"
     ]
   },
   "Copán": {
@@ -17467,7 +17498,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>After 1960 about a third of all federal public bodies and companies remained in Rio, among them the National Library, Fiocruz, BNDES and Petrobras, and more than half of the federal civil servants of the Executive branch stayed in the city. Many of its older institutions date from the court's years or the empire: the National Library with the largest collection in Latin America, the Botanical Garden and the Passeio Público, the first public park in the Americas. Tijuca National Park has been a national park since 1961.</p><p>Rio is the home of samba and bossa nova, which was born there, and its samba schools parade in the Sambódromo during Carnival. The Valongo Wharf, where so many enslaved people landed, is a World Heritage Site, and the city's arts, urban culture and designed landscapes set around the natural environment have also been inscribed by UNESCO. The old centre keeps the Paço Imperial, built for the Portuguese governors, and the churches and monasteries of the colonial city, while the Belle Époque buildings around Cinelândia date from the early 20th century.</p><p>Rio de Janeiro is today the capital and largest city of the state of Rio de Janeiro and the second-largest city in Brazil after São Paulo, which passed it in 1960. About 6 million people live in the city proper and about 13 million in its metropolitan area. Its residents are called cariocas, and its official song is \"Cidade Maravilhosa\".</p>",
     summary: "Rio de Janeiro was founded by the Portuguese in 1565 at the entrance to Guanabara Bay. It became the colonial capital in 1763, the seat of the Portuguese court from 1808, and the capital of the Empire and the Republic of Brazil until 1960. Its port was the largest slave port in the Americas.",
     references: [
-
+    "Vivaldo Coaracy, Memória da cidade do Rio de Janeiro (1955)"
     ]
   },
   "Boston": {
@@ -17596,7 +17627,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The book had a major influence on the literary community and is directly referenced in 19th-century French works such as Alexandre Dumas's The Three Musketeers and Edmond Rostand's Cyrano de Bergerac. Its pair of characters, the tall, thin, idealistic Quixote and the fat, world-weary Panza, became a motif echoed ever since, and Sancho Panza and Rocinante are emblems of Western literary culture. It has inspired works by Pablo Picasso and Richard Strauss, and the French opera Don Quichotte.</p><p>The language took in its terms. The word quixotic, defined by Merriam-Webster as the foolishly impractical pursuit of ideals, was quickly adopted by many languages, and tilting at windmills, meaning attacking imaginary enemies, comes from the scene of the windmills. The phrase the pot calling the kettle black also has its own article. The opening sentence created a classic Spanish cliche with de cuyo nombre no quiero acordarme. Species have been named after the novel and its characters, among them the amphipod Dulcibella camanchaca and the dinosaurs Lohuecotitan pandafilandi and Qunkasaura pintiquiniestra.</p>",
     summary: "Don Quixote is Cervantes's Spanish novel of a gentleman of La Mancha who, after reading too many chivalric romances, sets out as a knight-errant with Sancho Panza. Published in 1605 and 1615, it is regarded as the first modern novel and one of the most-translated books in the world.",
     references: [
-
+    "Roberto González Echevarría, Cervantes' Don Quixote (Yale University Press, 2015)",
+    "Daniel Eisenberg, Estudios cervantinos (Sirmio, 1991)"
     ]
   },
   "The Prince": {
@@ -17815,7 +17847,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Great Mosque of Córdoba is regarded as a high point of the architecture of al-Andalus and one of the most important monuments of early Islamic architecture. It strongly influenced the later \"Moorish\" architecture of al-Andalus and the Maghreb. The gate known today as the Puerta de San Esteban, with a horseshoe arch, alternating voussoirs and a rectangular alfiz, became a recurring motif in the region, and the minaret of 951–952 served as a model for later minarets. Georges Marçais traces later interlacing arches, polylobed arches and the sebka motif to al-Hakam II's expansion, and its ribbed domes appear in simpler form in Toledo and in the Great Mosque of Tlemcen. The mosaics of the mihrab were admired but not copied.</p><p>The building is also a place of disputes. Muslims across Spain have lobbied the Catholic Church to allow them to pray in the building, with the Islamic Council of Spain lodging a formal request with the Vatican, and the Spanish church authorities and the Vatican have opposed it. The cathedral chapter registered the building in 2006, and defenders of ecclesiastical and of public ownership argue over who holds it. The poet Muhammad Iqbal visited in 1931–32 and wrote a poem, \"The Mosque of Cordoba\". Mass is celebrated in the cathedral daily.</p>",
     summary: "The Mosque–Cathedral of Córdoba was begun in 785 as the Great Mosque of the Umayyad emirs and enlarged until 988. It became a cathedral in 1236, and a Renaissance nave was built inside it from 1523. Its arches and gateways shaped later architecture in al-Andalus and the Maghreb.",
     references: [
-
+    "Henri Stern, Les mosaïques de la Grande Mosquée de Cordoue (Walter de Gruyter, 1976)",
+    "Barbara Messina, Geometrie in pietra. La moschea di Cordova (Giannini, 2004)",
+    "Jorge Fernández-Miranda (ed.), Estudio histórico y jurídico sobre la titularidad de la Mezquita-Catedral de Córdoba (Dykinson, 2019)",
+    "Jonathan M. Bloom, Architecture of the Islamic West: North Africa and the Iberian Peninsula, 700–1800 (Yale University Press, 2020)"
     ]
   },
   "United States Declaration of Independence": {
@@ -17896,7 +17931,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Sacsayhuamán is regarded as an important example of Inca architecture, and the walls of its terraces are the best-known surviving part of the work. Its place in the plan of Cusco, as the head of the lion that Pachacuti was said to have seen in the city, gave the Inca capital a form that the Spanish town grew over. The Inca repeated a similar relationship between a city and a fortress in a distant colony, where Santiago, Chile, later developed: the Inca fortress there, known as Chena, predated the Spanish colonial city and was a ceremonial ritual site, the Huaca de Chena.</p><p>The site is still used for ceremony. Peruvians continue to celebrate Inti Raymi, the annual Inca festival of the winter solstice and new year, which is held near Sacsayhuamán on 24 June. Another important festival, Warachikuy, is held there each year on the third Sunday of September. Some people from Cusco also use the large field within the walls for jogging, tai chi and other athletic activities. How the great blocks were moved and set has also been tested by experiment, with limited success, in work led by Vince Lee at Ollantaytambo.</p>",
     summary: "Sacsayhuamán is the Inca citadel above Cusco, built in the 15th century with dry stone terrace walls of huge cut blocks. The Spaniards quarried much of it for colonial Cusco after the siege of the city, and the large stones that remain were listed with Cusco by UNESCO in 1983.",
     references: [
-
+    "Brian S. Bauer, Ancient Cuzco: Heartland of the Inca (University of Texas Press, 2010)"
     ]
   },
   "Moai": {
@@ -17908,7 +17943,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Routledge expedition of 1914 established a cultural link between the designs on the statues' backs and the island's traditional tattooing. Until modern DNA analysis of the islanders and their ancestors, this was key scientific evidence that the moai had been carved by the Rapa Nui and not by a separate group from South America. In the 19th century the abandoned quarries had led to the conjecture that the island was the remnant of a sunken continent with most completed moai under the sea; that idea has long been debunked.</p><p>From 1955 to 1978 the American archaeologist William Mulloy investigated the production, transport and erection of the statues and restored several ahu, among them Ahu Akivi, Tahai and the ceremonial village at Orongo. The Rapa Nui National Park and the moai were listed by UNESCO in 1995. The Easter Island Statue Project has documented many moai on the island and the pieces held in overseas museums, giving the results to the Rapa Nui families and the public agencies responsible for conservation. Today about 50 moai have been re-erected on their ahu or in museums elsewhere, and statues are still being discovered.</p>",
     summary: "The moai are the monolithic statues carved by the Rapa Nui on Easter Island, mostly between 1250 and 1500, chiefly as the living faces of deified ancestors. More than 900 were made, nearly half still at the Rano Raraku quarry; all the erected ones had fallen by the 19th century, and about 50 have been re-erected.",
     references: [
-
+    "Jo Anne Van Tilburg, Easter Island: Archaeology, Ecology and Culture (Smithsonian Institution Press, 1994)",
+    "Terry Hunt, The Statues That Walked: Unraveling the Mystery of Easter Island (Free Press, 2012)",
+    "Katherine Routledge, The Mystery of Easter Island: The Story of an Expedition. 2nd ed. (1919)",
+    "E. Kjellgren, Splendid Isolation: Art of Easter Island (Metropolitan Museum of Art, 2001)"
     ]
   },
   "Abu Simbel": {
@@ -17977,7 +18015,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The inscription became important to the decipherment of cuneiform because it is the longest known trilingual cuneiform text. The same account stands in three languages, and the Old Persian version, which Rawlinson copied and sent in full to Europe in 1847, gave scholars a text they could work from. Because the town's name was anglicised as Behistun at the time Rawlinson began his study in 1835, the monument became known as the Behistun Inscription.</p><p>Its text is also a source for the history of the early reign of Darius. It records the ancestry he claimed, the lands he ruled and his own version of the rebellions after the death of Cambyses II. Scholars have continued to study it, with new readings and editions published in recent years of its Elamite version and of one of its paragraphs, and with one hypothesis that treats it as an imperial calendar.</p><p>The Behistun complex holds eighteen other historical monuments registered in the Iranian national list of historical sites. Paul J. Since its listing as a World Heritage Site in 2006 the inscription has remained a subject of conservation and research.</p>",
     summary: "The Behistun Inscription is a trilingual rock inscription and relief that Darius the Great had cut into a cliff in western Iran, recounting his ancestry and his nineteen battles against rebels in one year. It was copied by European travellers and scholars from 1598 and was important to the decipherment of cuneiform.",
     references: [
-
+    "L.W. King, The Sculptures and Inscription of Darius the Great: On the Rock of Behistûn in Persia (British museum, 1907)",
+    "Lesley Adkins, Empires of the Plain: Henry Rawlinson and the Lost Languages of Babylon (St. Martin's Press, 2003)"
     ]
   },
   "Ishtar Gate": {
@@ -17989,7 +18028,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The acquisition of the Ishtar Gate by the Pergamon Museum is surrounded by controversy, since the gate was excavated as part of the excavation of Babylon and shipped to Berlin, where it remains. The government of Iraq has petitioned the German government to return it many times, notably in 2002 and 2009. The gate is frequently used as an example in the debate over repatriating artefacts of cultural significance to countries affected by war, and over whether such pieces are safer in another country. In the gate's case the question concerns its safety after the Iraq War, and whether it would be safer at the Pergamon Museum, where it was damaged by bombs in the Second World War.</p><p>Under Saddam Hussein a smaller reproduction was built in Iraq as the entrance to a museum that has not been completed; it was completed in 1987, with the purpose of reconnecting to Iraq's history, and it has been damaged since the Iraq War. The façade of the Iraqi embassy in Beijing includes a replica of the gate, and those in Amman and Islamabad evoke it. In 2011 a joint Italian-Iranian team found at Tol-e Ajori, near the Achaemenid capital of Persepolis, a monumental gate with similar plan and decoration, with glazed brick fragments showing the same aurochs and mušḫuššu motifs, dated to the mid-to-late sixth century BCE.</p>",
     summary: "The Ishtar Gate was built c. 569 BCE by Nebuchadnezzar II as the northern entrance of Babylon, faced in blue glazed bricks with dragons, aurochs and lions. German excavators took most of it to Berlin, where the smaller frontal gate was rebuilt, and Iraq has asked for its return.",
     references: [
-
+    "Robert Koldewey, The Excavations at Babylon (Macmillan and Company, 1914)",
+    "F.R. Matson, Compositional Studies of the Glazed Brick from the Ishtar Gate at Babylon (Museum of Fine Arts. The Research Laboratory, 1985)",
+    "Joachim Marzahn, Babylon und das Neujahrsfest (Berlin: Vorderasiatisches Museum, 1981)"
     ]
   },
   "Göbekli Tepe": {
@@ -18129,7 +18170,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Sanchi encompasses most of the evolutions of ancient Indian and Buddhist architecture, from the early stages of Buddhism and its first artistic expression to the decline of the religion in the subcontinent. The Great Stupa is one of the oldest stone structures in India, and about fifty monuments remain on the hill, including three main stupas and several temples. The reliefs, especially those depicting Indian cities, have been important in trying to imagine what ancient Indian cities looked like, and many modern simulations are based on them. The Sanchi pillar capital also belongs to a line of capitals running from the Pataliputra capital through the pillar capitals of Bharhut.</p><p>The relics found by Maisey and Cunningham were divided and taken to England, and Maisey's family sold the objects to the Victoria and Albert Museum. Buddhists in England, Sri Lanka and India, led by the Mahabodhi Society, demanded their return. Some relics of Sariputta and Moggallana were sent to Sri Lanka and shown in 1947, and the Chetiyagiri Vihara was built in 1952 to house them, an event that in a nationalistic sense marked the formal re-establishment of the Buddhist tradition in India. The monuments have been a UNESCO World Heritage Site since 1989.</p>",
     summary: "Sanchi is a hilltop Buddhist complex in Madhya Pradesh whose Great Stupa, commissioned by Ashoka, was enlarged under the Shungas and given four carved gateways under the Satavahanas. It fell into disuse, was recorded in 1818 and restored in the early 20th century.",
     references: [
-
+    "John Marshall, The Monuments of Sanchi, vol.1 (Swati Publications, 1982)",
+    "Julia Shaw, Buddhist Landscapes in Central India: Sanchi Hill and Archaeologies of Religious and Social Change, c. Third Century BC to Fifth Century AD (Routledge, 2016)",
+    "Debala Mitra, Sanchi (Archeological Survey of India, 2001)"
     ]
   },
   "Edicts of Ashoka": {
@@ -18185,7 +18228,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Prambanan is a UNESCO World Heritage Site and the largest Hindu temple site in Indonesia, and the second largest in Southeast Asia after Angkor Wat. The Shiva temple was completed in 1953 and inaugurated by Sukarno. The Brahma temple was rebuilt in 1978 to 1987 and the Vishnu temple in 1982 to 1991; by 1993 the main central temples were complete. Because much of the original stonework was stolen and reused elsewhere, the government decided to rebuild a shrine only where at least 75% of its masonry survives. Of the 224 pervara temples, six were fully reconstructed by February 2023; the rest are mostly foundations or scattered stones, and rebuilding them all would take at least 200 years at 8 to 12 months each.</p><p>Since the 1960s a Ramayana ballet, the Javanese court dance, has been performed on full moon nights on stages west of the Opak River. After the 1990s reconstruction, Balinese and Javanese Hindu communities revived ceremonies there such as Galungan, Tawur Kesanga and Nyepi. A grand Abhiṣeka ceremony in November 2019, the first held there, was meant to cleanse and sanctify the temple and restore its function as a focus of Hindu worship. The 2006 Yogyakarta earthquake damaged the site, which reopened some weeks later.</p>",
     summary: "Prambanan is a Hindu temple compound in southern Java, begun by the Mataram court in the 9th century and dedicated to Brahma, Vishnu and Shiva. It was abandoned, collapsed in an earthquake and was rebuilt from the 1930s by anastylosis; it is a World Heritage Site.",
     references: [
-
+    "Ariswara, Prambanan (Intermasa, 1993)"
     ]
   },
   "Bagan": {
@@ -18197,7 +18240,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Bagan's stupas were the prototypes for later Burmese stupas in symbolism, form, design, building techniques and even materials. The masonry of its buildings shows \"an astonishing degree of perfection\", and many of the immense structures survived the 1975 earthquake more or less intact. Its vaulting was not matched afterwards: only much smaller gu-style temples were built after Bagan.</p><p>In the 1990s the military government restored many damaged pagodas, seeking to make Bagan an international tourist destination. The restorations drew widespread condemnation from art historians and preservationists worldwide, who objected that they paid little attention to original architectural styles and used modern materials; the government also established a golf course, a paved highway and a 61 m watchtower. Bagan was not listed by UNESCO until 6 July 2019, allegedly mainly on account of the restorations, and it became the second World Heritage Site in Myanmar after the Ancient Cities of Pyu. The Bagan Archaeological Museum holds the original Myazedi inscriptions, called the Rosetta Stone of Burma.</p>",
     summary: "Bagan, the capital of the Pagan Kingdom from 1044 to 1287, was the site of over 10,000 Buddhist monuments built mainly between the 11th and 13th centuries. Earthquakes and renovations altered it, and it was inscribed as a World Heritage Site in 2019.",
     references: [
-
+    "Michael Aung-Thwin, Pagan: The Origins of Modern Burma (University of Hawai'i Press, 1985)"
     ]
   },
   "Sigiriya": {
@@ -18209,7 +18252,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Sigiriya is a UNESCO World Heritage Site and is regarded as one of the best preserved examples of ancient urban planning. It is considered one of the most important urban planning sites of the first millennium, with a plan described as very elabourate and imaginative. The Cultural Triangle Project, launched by the Government of Sri Lanka, turned its attention to Sigiriya in 1982, and archaeological work began on the entire city for the first time under it.</p><p>Its gardens are counted among the oldest landscaped gardens in the world. Senake Bandaranayake identifies three traditions of landscape gardening there: the symmetrical water gardens, the asymmetrical cave and boulder gardens, and the terraced gardens at the base of the rock; he suggests that the palace garden on the summit combines all three. Interpretations of the site differ. Some regard it as the work of a Buddhist community without a military function, and it may have been important in the competition between the Mahayana and Theravada Buddhist traditions in ancient Sri Lanka. Its fountains of circular limestone plates, fed by underground conduits, still work, especially in the rainy season.</p>",
     summary: "Sigiriya, the Lion Rock, is a granite column in Sri Lanka that King Kashyapa made his fortress capital from 477 CE. After his defeat in 495 it became a Buddhist monastery. Its frescoes, mirror wall poems and gardens survive and are a World Heritage Site.",
     references: [
-
+    "Senake Bandaranayake, Sigiriya: City, Palace, Gardens, Monasteries, Painting (Central Cultural Fund, 2005)",
+    "Senake Bandaranayake, Sigiriya: city, palace, and royal gardens (Central Cultural Fund, Ministry of Cultural Affairs, 1999)"
     ]
   },
   "Panchatantra": {
@@ -18277,7 +18321,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The novel gave Chinese many proverbs still in use and its writing style belonged to the emergence of the written vernacular in the Ming period, with the other works known as the Four Masterworks. It has influenced literature, drama, games and popular accounts of the Three Kingdoms. Guan Yu, whom a local cult near Jade Spring Mountain in Hubei had already held as a deity, is reverenced as a Bodhisattva in Buddhist tradition, and the popularity of the novel's story of his spirit is said to have largely pushed the earlier tale of a dragon at the monastery out of sight.</p><p>In Korea it reached what has been called canonical status and has been described as the national novel of Korea. After the Imjin War its acceptance improved among all literate classes, and the Ming generals who came to repel the Japanese insisted on a shrine to Guan Yu, an episode that led to the Dongmyo temple. Fan fiction, mainly by young Chinese women, takes up the novel's plotlines and relationships. The Manchu ruler Nurhaci was said to have learned Chinese military and political strategy from it.</p>",
     summary: "Romance of the Three Kingdoms is a Chinese historical novel attributed to Luo Guanzhong, telling of the fall of the Han and the rivalry of Shu, Wei and Wu. First printed in 1522, it is read in the Mao recension and has been translated widely.",
     references: [
-
+    "Kimberly Besio (ed.), Three Kingdoms and Chinese Culture (State University of New York Press, 2007)",
+    "Andrew H. Plaks, The Four Masterworks of the Ming Novel (Princeton University Press, 1987)",
+    "Chih-tsing Hsia, The Classic Chinese Novel: A Critical Introduction (Cornell University East Asia Program, 1996)"
     ]
   },
   "Journey to the West": {
@@ -18356,7 +18402,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The temple's role in maintaining authority declined as the centre of power in Japanese Buddhism shifted from Nara to Mount Hiei and the Tendai sect, and as political power moved from the emperor's capital to the shōgun's base at Kamakura after the Genpei war. The Vinaya lineage later died out despite repeated attempts to revive it, so no ordination ceremonies are held at Tōdai-ji now.</p><p>The Great Buddha Hall houses a bronze statue of the Buddha Vairocana that is counted the largest in the world, and until 1998 the hall was counted the world's largest wooden building. Tōdai-ji is listed by UNESCO as one of the Historic Monuments of Ancient Nara, together with seven other sites in the city. The Nio of the Nandaimon were examined and extensively restored by a team of 15 conservators between 1988 and 1993, the first time they had been moved from their niches. The Tōdai-ji Culture Center, with a museum, library and research centre, opened on 10 October 2011. The poet Matsuo Bashō refers to the Great Buddha in a haiku. After the Notre-Dame de Paris fire of 2019, the temple, which has been rebuilt every time it burned, placed a donation box asking visitors to help rebuild the cathedral.</p>",
     summary: "Tōdai-ji, founded in 738 and opened in 752, was Emperor Shōmu's answer to epidemics and unrest: a temple at Nara holding a bronze Vairocana, the Great Buddha, and the centre of Nara-period Buddhism and monastic ordination. Fires, earthquakes and decay led to repeated rebuilding, most recently in 1974–1980.",
     references: [
-
+    "Yutaka Mino, The Great Eastern Temple: Treasures of Japanese Buddhist Art From Tōdai-Ji (Garland Publishing Inc., 1986)"
     ]
   },
   "Albert Einstein": {
@@ -18643,7 +18689,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Under Usman the caliphate expanded into present-day Burkina Faso, Cameroon, southern Niger and most of northern Nigeria, and at the time it was the largest state south of the Sahara. It combined an Islamic state with a modified Hausa monarchy. David Westerlund described the result as a federal theocratic state, with extensive autonomy for emirates, which recognised the spiritual authority of the caliph. The nomadic Fulani herders were settled and mosques and schools were built; Arabic, Hausa and Fulfulde poetry revived, and Islam was taught in Hausa and Fulfulde.</p><p>Usman wrote more than a hundred books, on law, government, society and religion, and many poems; estimates of his poems range from 118 to about 480. His litanies are still widely practised. Many Muslims regard him as a mujaddid, a divinely sent renewer of the faith, and the Encyclopedia Britannica has treated him as the most important reforming leader of the 19th-century Western Sudan. His movement followed the jihads of Futa Bundu, Futa Tooro and Fouta Djallon, and inspired later ones, among them those of Seku Amadu, who founded the Massina Empire, and Omar Saidou Tall, founder of the Toucouleur Empire, who married one of his granddaughters.</p>",
     summary: "Usman dan Fodio (1754–1817), a Fulani scholar from Gobir, preached for years against the Hausa rulers, withdrew with his followers in 1804 and led a jihad that by 1808 had defeated Gobir, Kano and Katsina. He founded the Sokoto Caliphate, left its government to his son Muhammed Bello and his brother Abdullahi, and wrote more than a hundred books.",
     references: [
-
+    "Shehu Usman Aliyu Shagari, Uthman Dan Fodio: The Theory and Practice of His Leadership (Islamic Publications Bureau, 1978)",
+    "Murray Last, The Sokoto Caliphate (Humanities Press, 1967)"
     ]
   },
   "Yaa Asantewaa": {
@@ -18655,7 +18702,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Asante protectorate gained independence as part of Ghana on 6 March 1957, which is presented as the realisation of her dream of an Asante free of colonial rule. The Golden Stool is still used to initiate and crown the Asantehene. She remains a known figure in Ashanti history and in the broader history of Ghana for her part in confronting British colonialism, and Ghanaians today see her as a queen mother who exercised her political and social right to defend her kingdom. A song remembers her as the woman who fights before cannons.</p><p>The Yaa Asantewaa Girls' Secondary School was established in Kumasi in 1960. In 2000, the hundredth anniversary of the war, Ghana held a week-long celebration with a festival, an international conference, a women's convention and a funeral service for her remains; a museum was dedicated to her at Kwaso in the Ejisu–Juaben District on 3 August 2000. A fire on 23 July 2004 destroyed several items there, among them her sandals and battle dress. The current queen mother of Ejisu is Yaa Asantewaa II. The Yaa Asantewaa Centre, an African–Caribbean arts and community centre, was established in Maida Vale, west London, in 1986 and named after her.</p>",
     summary: "Yaa Asantewaa (c. 1840–1921) was Queen Mother of Ejisu in the Ashanti Empire. After the British exiled King Prempeh I and demanded the Golden Stool, she was chosen war leader of the Asante in 1900. The war ended in defeat and her exile to the Seychelles, where she died.",
     references: [
-
+    "A. Adu Boahen, Queen Yaa Asantewaa and the Asante-British War of 1900-1 (James Currey Publishers, 2003)"
     ]
   },
   "Nebuchadnezzar II": {
@@ -18832,7 +18879,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Wu roughly doubled the size of the Han empire, and much of the territory he annexed is now part of modern China. At its height its borders ran from the Fergana Valley in the west to northern Korea in the east and northern Vietnam in the south. Under him the Han dynasty opened trade with Central Asia, and contacts with western Eurasia greatly increased. Historians have treated him with ambivalence: he officially promoted Confucianism, yet like Qin Shi Huang personally governed by a Legalist system of rewards and punishments. He is said to have been extravagant and superstitious, and to have killed thousands of people and their families in the Liu An affair, the Hengshan case, the witchcraft prosecutions and Prince Ju's revolt.</p><p>His reforms strengthened the emperor's power at the expense of the prime minister, and the post of Shangshu, once a keeper of documents, became the emperor's close adviser, which it remained until the end of the imperial era. An examination of over 100 young scholars in 140 BCE, in which Dong Zhongshu argued for Confucianism, marks the start of its establishment as imperial doctrine, though it is unclear how far Wu himself decided this, since the prime minister Wei Wan was also a Confucian. His Imperial Music Bureau gave its name to the yuefu style of poetry, and the fu style took shape at his court around Sima Xiangru. Maoling was later looted by the Chimei.</p>",
     summary: "Emperor Wu of Han (156-87 BCE) ruled China for 54 years from 141 BCE. He drove back the Xiongnu, annexed lands from Central Asia to Korea and Vietnam and promoted Confucian learning, but his wars, taxes and witchcraft persecutions brought heavy suffering, including the death of his own crown prince.",
     references: [
-
+    "Michael Loewe, Crisis and Conflict in Han China (Routledge, 2005)",
+    "Denis Twitchett (ed.), The Cambridge History of China, Volume 1: The Ch'in and Han Empires, 221 B.C. – A.D. 220 (Cambridge University Press, 1986)"
     ]
   },
   "Kangxi Emperor": {
@@ -19193,7 +19241,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>On 19 October 1977 the government declared 19 groups associated with the movement illegal, and many members then joined more tightly structured parties such as the ANC, which used underground cells to keep its organisation intact. Meetings to discuss resistance nonetheless continued, and the Azanian People's Organisation (AZAPO), formed in 1978, persists to this day. Other groups sharing its principles followed, including the Congress of South African Students, the Azanian Student Organisation and the Port Elizabeth Black Civic Organisation. In 1980 Pityana formed the Black Consciousness Movement of Azania, an avowedly Marxist group that used AZAPO as its political voice.</p><p>The most lasting legacy is described as that of an intellectual movement. AZAPO has been unable to win significant electoral support in modern-day South Africa, but the diffusion of Black Consciousness language and strategy into most corners of black South African politics is seen as a measure of the ideas' strength. They helped organise action beyond any specific organisation, so that when one group's leader was imprisoned, more black South Africans still agreed on the importance of black leadership and active resistance. One assessment holds that Biko and the movement helped give the resistance a culture of fearlessness, and that this spirit fuelled the later street confrontations with police and army.</p><p>Even after the end of apartheid, Black Consciousness politics live on in community development projects and \"acts of dissent\" staged both to bring about change and to develop a distinct black identity.</p>",
     summary: "The Black Consciousness Movement was a South African anti-apartheid movement, led by Steve Biko from the mid-1960s, that sought the psychological liberation of black people through pride and black leadership. Its organisations were banned in 1977, but its ideas spread widely and AZAPO persists.",
     references: [
-
+    "Robert Fatton, Black consciousness in South Africa: the dialectics of ideological resistance to white supremacy (State University of New York Press, 1986)"
     ]
   },
   "Wahhabism": {
@@ -19327,7 +19375,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Modern libertarianism gained recognition in academia with Robert Nozick’s Anarchy, State, and Utopia (1974), which won a National Book Award in 1975. Written in response to John Rawls’s A Theory of Justice, it argued for a minimal state on the ground that an ultraminimal state arises without violating individual rights. Through Nozick the term spread in academic and philosophical circles outside the United States.</p><p>The project of spreading libertarian ideals in the United States has been so successful that some Americans who do not call themselves libertarian seem to hold libertarian views. Gallup polls of 2015 put the figure of libertarian-leaning voters at 27 percent, and a Reuters poll that year found 23 percent of American voters self-identifying as libertarian; a 2014 Pew poll found that 11 percent both identified as libertarians and understood the term. Libertarian typology is often drawn on a two-dimensional chart such as the Nolan Chart, culturally liberal and fiscally conservative, favouring legalised victimless crimes, lower taxes and non-interventionism. The Free State Project, founded in 2001, recruited libertarians to move to New Hampshire, where about 6,232 participants had moved by May 2022.</p><p>Elsewhere the word still often means anarchism or libertarian socialism, and the free-market form is often called liberalism, for example in Europe. After the fall of the Soviet Union libertarian socialism grew in influence alongside anti-globalisation movements, and Gabriel Boric, a self-described libertarian socialist, became president of Chile in 2022.</p>",
     summary: "Libertarianism is a political philosophy built on negative liberty, personal sovereignty and the non-aggression principle. It began in the 19th century as a left-wing anti-state politics, and in the mid-20th century American free-market thinkers made the word their own, so that left and right schools now differ over property and capital.",
     references: [
-
+    "Jason Brennan, Libertarianism What Everyone Needs to Know (Oxford University Press, 2012)",
+    "Craig Duncan, Libertarianism: For and Against (Rowman & Littlefield, 2024)",
+    "Robert Nozick, Anarchy, State, and Utopia (Basic Books, 1974)"
     ]
   },
   "Populism": {
@@ -19510,7 +19560,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Ujamaa has been praised for linking economic development and social liberation, a connection that anticipated a framework which did not become mainstream in Western sociology until the late 20th century. By the end of Nyerere's tenure 96% of children had gone to primary school, 50% of them girls; female life expectancy had risen from 41 to 50.7 years between 1960 and 1980, and maternal mortality had fallen from 450 per 100,000 births to under 200 by 1973.</p><p>Nyerere stepped down in 1985 but continued to advocate his model of socialism until his death. Since then he and Ujamaa have seen a resurgence in popularity in Tanzania. Ujamaa had also tied its aims to resisting Western-controlled international economic institutions: Nyerere claimed that true liberation from colonialism required Tanzania to be economically self-sufficient, with its farming villages at the heart of that development.</p><p>Senghor's career shows another strand. A leading figure of the Négritude movement, which informed his politics, he published Chants d'ombre in 1945 and the Anthologie de la nouvelle poésie nègre et malagache in 1948, and hoped Négritude would represent the sum total of the values of the civilisation of the African world. As president he later liberalised the election laws to allow a three-party system of one socialist, one liberal and one communist party.</p>",
     summary: "African socialism is a set of post-colonial theories holding that traditional African communities are naturally socialist and classless. Nyerere's Ujamaa, Nkrumah's Nkrumahism and Senghor's moderate socialism shaped policy in Tanzania, Ghana and Senegal, with mixed results.",
     references: [
-
+    "William H. Friedland (ed.), African Socialism (Stanford University Press, 1964)",
+    "Arthur Klinghoffer, Soviet Perspectives on African Socialism (Fairleigh Dickinson Univ Press, 1969)",
+    "Crawford Young, Ideology and Development in Africa (Yale University Press, 1982)"
     ]
   },
   "Gandhism": {
@@ -19770,7 +19822,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Hittite religion ended with the Hittite empire, and little of it survives in narrative form: most of the narratives of Hittite mythology are lost, and the tablets recovered at the capital Hattusa and other sites lack the elements that would give a balanced view. What is known comes from tablets, stone carvings, seal stones and the ground plans of temples, along with a few images of deities.</p><p>Scholars have compared its myths with others. The conflict of Tarhunt and Illuyanka resembles that of Indra and Vritra, that of Thor and Jörmungandr and the daily struggle of Ra and Apophis in Egyptian mythology. Ullikummi, a stone monster fathered by Kumarbi, is otherwise vaguely reminiscent of Hesiod's Typhon, and the Luwian god Pihassassa may be at the origin of Pegasus.</p><p>In the 13th century BCE, the queen and priestess Puduhepa worked on organising and rationalising her people's religion. In an inscription she invokes the sun goddess of Arinna, queen of all lands, who in the land of Hatti has that name and in the land of cedars the name Hebat. Such efforts toward syncretism are among the few explicit ones that appear in inscriptions.</p>",
     summary: "Hittite religion was the cult of an Anatolian empire that lasted from about 1600 to 1180 BCE. The king served as priest, the gods were many and often local, and storm-god and sun-goddess myths were told and enacted. Most narratives are lost; what remains is chiefly administrative.",
     references: [
-
+    "Volkert Haas, Der Kult von Nerik (1970)"
     ]
   },
   "Etruscan religion": {
@@ -19782,7 +19834,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Etruscan religion survived chiefly through Rome. The Roman Senate adopted key elements of it, and haruspicy passed to the Romans, while the Etruscans had taken Juno, Minerva and Neptunus as Uni, Menrua and Nethuns. Etruscan beliefs and mythologies were often incorporated into Roman culture, following the Roman tendency to absorb the local gods and customs of other peoples. The tripartite temples of Tinia, Uni and Menrva resemble the later Roman Temple of Jupiter Capitolinus.</p><p>Because no Etruscan sacred text survives except the Liber Linteus, it is impossible to understand the religion fully, and what is known comes from archaeology and from Roman writers. Altars, animal bones in sanctuaries and cemeteries, votive objects, inscriptions and engraved mirrors give insight into practice. The Etruscan inscriptions have been presented by Helmut Rix in Etruskische Texte and analysed linguistically by Rex Wallace in Zikh Rasna, and a catalogue of mythological figures is held in the Lexicon Iconographicum Mythologiae Classicae.</p><p>The Etruscans’ own beliefs remain open to interpretation. Scholars still debate whether Hercle and Menvra were largely Greek in origin, and whether Odysseus served as a leader for the Etruscans.</p>",
     summary: "Etruscan religion was the polytheistic belief and practice of the Etruscans of central Italy, from the Villanovan period. It centred on seers’ revelations, sacred books and divination by entrails, thunder and lightning, and is known only from archaeology and Roman writers. After the defeat of 264 BCE it was absorbed into Roman religion through the haruspices.",
     references: [
-
+    "Nancy Thomson De Grummond (ed.), The religion of the Etruscans (University of Texas Press, 2006)",
+    "Jean-René Jannot, Religion in Ancient Etruria (University of Wisconsin Press, 2005)",
+    "Margarita Gleba, Votives, Places and Rituals in Etruscan Religion (BRILL, 2008)",
+    "Nancy Thomson De Grummond, Etruscan myth, sacred history, and legend (University of Pennsylvania Museum of Archaeology and Anthropology, 2006)"
     ]
   },
   "Hawaiian religion": {
@@ -19889,7 +19944,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Rulers were often mummified at death and worshipped within the palaces. Several times a year the mummies were seated in the order of their reigns in Cuzco's plaza, and in other months they were returned to their palaces and visited. The ruling Inca was expected to seek their advice on important matters. Not all mummies were honoured: Topa Inca Yupanqui's was burned and his bloodline killed for siding with Huascar in the civil war.</p><p>The Spanish began the conquest in 1532, and the Incas began to hide the bodies of the kings and worship more secretly. Polo de Ondegardo, appointed Corregidor of Cuzco in 1559, tried to stop what he saw as the Incas' idolatrous sins, found most of the mummified kings and sent them to the viceroy in Lima, where they stayed in a hospital for around 80 years before their whereabouts became unknown. Taki Unquy (c. 1564 to c. 1572), a movement that began in Huamanga, held that the wak'as would return and defeat the Spanish God. The visitador Cristóbal de Albornoz suppressed it harshly: its leader Juan Chocne and the other spiritual leaders were taken to Cusco to reject their beliefs in public, the women were imprisoned in convents and the kurakas were fined. The last Inca stronghold fell in 1572. Pachamama is still described as a source of fertility and abundance in Bolivian indigenous belief.</p>",
     summary: "Inca religion was the polytheist system of the Inca Empire, growing out of older Andean traditions and officially centred on the cult of the Sun, with Viracocha as creator and sacred places called wak'a. After the Spanish conquest began in 1532 the royal mummies were hunted down and the Taki Unquy movement was suppressed.",
     references: [
-
+    "Sabine MacCormack, Religion in the Andes (Princeton Press, 1991)",
+    "Kenneth Mills, Idolatry and Its Enemies: Colonial Andean Religion and Extirpation, 1640–1750 (Princeton University Press, 2012)",
+    "Geoffrey W. Conrad, Religion and Empire: the dynamics of Aztec and Inca expansionism (Cambridge University Press, 1984)"
     ]
   },
   "Serer religion": {
@@ -19901,7 +19958,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Serer religion survives in the practices of its followers and in the ceremonies that gather them. The Xooy ceremony takes place at Fatick, usually beginning in the first week of June, when the Saltigue, the Serer high priests and priestesses, foretell the future in front of the community, including the coming weather, politics and economy. It brings thousands of people to Holy Sine from all over the world, among them Serers who follow only the old religion, Serers who syncretise, and non-Serers such as the Lebou. The Raan festival is held at Tukar every year on the second Thursday after the new moon in April, and some villages of Sine hold an annual rain ceremony, A Cuur Ale.</p><p>Serer knowledge of herbalism, passed down over years of learning, is taught at a school and centre set up by the Senegalese government; the CEMETRA, the experimental centre of traditional medicine at Fatick, has at least 550 professional Serer healers as members in Sine-Saloum.</p><p>The religion is also held to have left its mark on other faiths of the region. The Serers are one of very few communities in Senegambia, apart from the Jola, whose name for god is not borrowed from Arabic. Senegambian Muslims are said to have taken the names of old Serer festivals, among them Tobaski, Gamo, Korite and Weri Kor, to name Islamic festivals in their own language.</p>",
     summary: "The Serer religion, A ƭat Roog, is the original religion of the Serer people of Senegambia, built on the supreme deity Roog, the veneration of ancestral spirits called pangool, family totems and the divination of the Saltigue priests. The Serers resisted Islamisation from the 11th century to the 19th; most converted to Islam or Christianity after colonisation, but many in the old Kingdom of Sine still follow it.",
     references: [
-
+    "Henry Gravrand, La civilisation sereer: Pangool (1990)",
+    "Simone Kalis, Médecine Traditionnelle, Religion et Divination Chez les Seereer Siin du Sénégal (L'Harmattan, 1997)"
     ]
   },
   "Battle of Adrianople": {
@@ -19954,7 +20012,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The victory began the expulsion of Spanish forces from Chile, completed the following year at the Battle of Maipú. It ended the period of the Reconquista, or Restoration, and began the Patria Nueva, with O'Higgins in office until 1823. The Chilean army was reconstituted under Argentine officers, and San Martín was appointed commander of the United Army, which joined the Army of the Andes with Chilean troops and fought Osorio's royalist army at Cancha Rayada and Maipú.</p><p>The battle raised the morale of the Army of the Andes and is placed within the wider movement of liberation from Spanish rule across South America, in which San Martín was one of the leaders. He refused the governorship in accordance with his own resolve and instructions from Buenos Aires, and the Chilean state that followed was led by O'Higgins, who had fought in the left wing at Chacabuco.</p><p>Several ships of the Chilean Navy have been named after the battle, and a Monument to the Victory of Chacabuco commemorates it. The flag taken from the Chiloé regiment was carried to Buenos Aires with San Martín's report by Major Manuel Escalada on 26 February.</p>",
     summary: "At Chacabuco on 12 February 1817 the Army of the Andes under San Martín defeated a royalist force of about 1,500 under Maroto, and entered Santiago within days. Accounts of the fighting differ; O'Higgins became Supreme Director of Chile.",
     references: [
-
+    "John Lynch, San Martin (Yale University Press, 2009)"
     ]
   },
   "Battle of the Kalka River": {

@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,14 @@
       <div class="ty" data-ty="cape-town"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The first democratic election is held on 27 April","o":["1652","1994","1658","1488"],"a":1,"w":"1994: The first democratic election is held on 27 April."},{"p":"Which came first?","q":"","o":["Bartolomeu Dias reaches the Cape and names it the Cape of Storms","District Six is declared a white-only area and its housing is demolished"],"a":0,"w":"1488: Bartolomeu Dias reaches the Cape and names it the Cape of Storms · 1965: District Six is declared a white-only area and its housing is demolished."},{"p":"In which year?","q":"Jan van Riebeeck lands with employees of the Dutch East India Company to found a permanent station","o":["1488","1658","1994","1652"],"a":3,"w":"1652: Jan van Riebeeck lands with employees of the Dutch East India Company to found a permanent station."},{"p":"Which came first?","q":"","o":["The first democratic election is held on 27 April","Jan van Riebeeck lands with employees of the Dutch East India Company to found a permanent station"],"a":1,"w":"1994: The first democratic election is held on 27 April · 1652: Jan van Riebeeck lands with employees of the Dutch East India Company to found a permanent station."},{"p":"In which year?","q":"Bartolomeu Dias reaches the Cape and names it the Cape of Storms","o":["1990","1652","1488","1510"],"a":2,"w":"1488: Bartolomeu Dias reaches the Cape and names it the Cape of Storms."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Nigel Worden, Cape Town: The Making of a City (David Philip Publishers, 1998)</li>
+        <li>Willem Steenkamp, Assegais, drums and dragoons: a military and social history of the Cape, 1510–1806 (Jonathan Ball Publishers, 2012)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other citys</p>

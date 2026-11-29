@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#faith-map">Spread through the centuries</a></li><li><a href="#origins">Origins</a></li><li><a href="#beliefs">Beliefs &amp; Practice</a></li><li><a href="#texts">Texts &amp; Teachers</a></li><li><a href="#spread">Spread</a></li><li><a href="#community">Community &amp; Society</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#faith-map">Spread through the centuries</a></li><li><a href="#origins">Origins</a></li><li><a href="#beliefs">Beliefs &amp; Practice</a></li><li><a href="#texts">Texts &amp; Teachers</a></li><li><a href="#spread">Spread</a></li><li><a href="#community">Community &amp; Society</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -125,6 +125,14 @@
       <div class="ty" data-ty="serer-religion"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"French colonial forces conquer Senegal, ending the inter-ethnic wars involving the Serer; conversion to Islam then accelerates","o":["1861","1887","1969","1867"],"a":1,"w":"1887: French colonial forces conquer Senegal, ending the inter-ethnic wars involving the Serer; conversion to Islam then accelerates."},{"p":"Which came first?","q":"","o":["French colonial forces conquer Senegal, ending the inter-ethnic wars involving the Serer; conversion to Islam then accelerates","The funeral rites of the Serer kings are last performed after the death of Maad a Sinig Mahecor Joof, the last king of Sine"],"a":0,"w":"1887: French colonial forces conquer Senegal, ending the inter-ethnic wars involving the Serer; conversion to Islam then accelerates · 1969: The funeral rites of the Serer kings are last performed after the death of Maad a Sinig Mahecor Joof, the last king of Sine."},{"p":"In which year?","q":"The Serer king of Sine, Kumba Ndoffene Famak Joof, defeats and kills Maba Diakhou Bâ at the Battle of Fandane-Thiouthioune","o":["1867","1887","1969","1861"],"a":0,"w":"1867: The Serer king of Sine, Kumba Ndoffene Famak Joof, defeats and kills Maba Diakhou Bâ at the Battle of Fandane-Thiouthioune."},{"p":"Which came first?","q":"","o":["The Serers are a target of the jihad led by the Mandinka cleric Ma Ba Jaxoo","French colonial forces conquer Senegal, ending the inter-ethnic wars involving the Serer; conversion to Islam then accelerates"],"a":0,"w":"1861: The Serers are a target of the jihad led by the Mandinka cleric Ma Ba Jaxoo · 1887: French colonial forces conquer Senegal, ending the inter-ethnic wars involving the Serer; conversion to Islam then accelerates."},{"p":"In which year?","q":"The funeral rites of the Serer kings are last performed after the death of Maad a Sinig Mahecor Joof, the last king of Sine","o":["1861","1887","1867","1969"],"a":3,"w":"1969: The funeral rites of the Serer kings are last performed after the death of Maad a Sinig Mahecor Joof, the last king of Sine."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Henry Gravrand, La civilisation sereer: Pangool (1990)</li>
+        <li>Simone Kalis, Médecine Traditionnelle, Religion et Divination Chez les Seereer Siin du Sénégal (L'Harmattan, 1997)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other religions</p>

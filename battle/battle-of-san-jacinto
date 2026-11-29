@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -119,6 +119,15 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>At San Jacinto on 21 April 1836 a Texian army of around 800 under <a class="enc-link" href="/encyclopedia/sam-houston">Sam Houston</a> overran the camp of <a class="enc-link" href="/encyclopedia/antonio-lopez-de-santa-anna">Santa Anna</a>'s Mexican force of approximately 1,200 to 1,500 in 18 minutes. Santa Anna was captured and agreed to withdraw his army from <a class="enc-link" href="/encyclopedia/texas">Texas</a>, though <a class="enc-link" href="/encyclopedia/mexico">Mexico</a> refused to recognise Texan independence.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Stephen L. Moore, Eighteen Minutes: The Battle of San Jacinto and the Texas Independence Campaign (Republic of Texas Press, 2004)</li>
+        <li>Stephen L. Hardin, Texian Iliad: A Military History of the Texas Revolution (University of Texas Press, 1994)</li>
+        <li>William C Davis, Lone Star Rising: The Revolutionary Birth of the Texas Republic (Free Press, 2004)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

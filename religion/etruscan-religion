@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#faith-map">Spread through the centuries</a></li><li><a href="#origins">Origins</a></li><li><a href="#beliefs">Beliefs &amp; Practice</a></li><li><a href="#texts">Texts &amp; Teachers</a></li><li><a href="#spread">Spread</a></li><li><a href="#community">Community &amp; Society</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#faith-map">Spread through the centuries</a></li><li><a href="#origins">Origins</a></li><li><a href="#beliefs">Beliefs &amp; Practice</a></li><li><a href="#texts">Texts &amp; Teachers</a></li><li><a href="#spread">Spread</a></li><li><a href="#community">Community &amp; Society</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,16 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>Etruscan religion was the polytheistic belief and practice of the <a class="enc-link" href="/encyclopedia/etruscans">Etruscans</a> of central <a class="enc-link" href="/encyclopedia/italy">Italy</a>, from the Villanovan period. It centred on seers’ revelations, sacred books and divination by entrails, thunder and lightning, and is known only from archaeology and Roman writers. After the defeat of 264 BCE it was absorbed into Roman religion through the haruspices.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Nancy Thomson De Grummond (ed.), The religion of the Etruscans (University of Texas Press, 2006)</li>
+        <li>Jean-René Jannot, Religion in Ancient Etruria (University of Wisconsin Press, 2005)</li>
+        <li>Margarita Gleba, Votives, Places and Rituals in Etruscan Religion (BRILL, 2008)</li>
+        <li>Nancy Thomson De Grummond, Etruscan myth, sacred history, and legend (University of Pennsylvania Museum of Archaeology and Anthropology, 2006)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other religions</p>

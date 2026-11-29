@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,13 @@
       <div class="ty" data-ty="sacsayhuaman"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Pedro Cieza de León wrote his account of the fortress and of its pillaging by the Spaniards","o":["2008","1983","1609","1553"],"a":3,"w":"1553: Pedro Cieza de León wrote his account of the fortress and of its pillaging by the Spaniards."},{"p":"Which came first?","q":"","o":["Garcilaso de la Vega described how the Spaniards pulled down the smooth masonry for their houses","Pedro Cieza de León wrote his account of the fortress and of its pillaging by the Spaniards"],"a":1,"w":"1609: Garcilaso de la Vega described how the Spaniards pulled down the smooth masonry for their houses · 1553: Pedro Cieza de León wrote his account of the fortress and of its pillaging by the Spaniards."},{"p":"In which year?","q":"Garcilaso de la Vega described how the Spaniards pulled down the smooth masonry for their houses","o":["1983","1553","1609","2008"],"a":2,"w":"1609: Garcilaso de la Vega described how the Spaniards pulled down the smooth masonry for their houses."},{"p":"Which came first?","q":"","o":["Cusco and Sacsayhuamán together were placed on the UNESCO World Heritage List","Garcilaso de la Vega described how the Spaniards pulled down the smooth masonry for their houses"],"a":1,"w":"1983: Cusco and Sacsayhuamán together were placed on the UNESCO World Heritage List · 1609: Garcilaso de la Vega described how the Spaniards pulled down the smooth masonry for their houses."},{"p":"In which year?","q":"Cusco and Sacsayhuamán together were placed on the UNESCO World Heritage List","o":["1983","1609","2008","1553"],"a":0,"w":"1983: Cusco and Sacsayhuamán together were placed on the UNESCO World Heritage List."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Brian S. Bauer, Ancient Cuzco: Heartland of the Inca (University of Texas Press, 2010)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

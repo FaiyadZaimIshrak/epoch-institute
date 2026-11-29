@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,13 @@
       <div class="ty" data-ty="kyoto"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The imperial court moves to Tokyo","o":["1889","1869","794","1864"],"a":1,"w":"1869: The imperial court moves to Tokyo."},{"p":"Which came first?","q":"","o":["Emperor Kanmu makes Heian-kyō the seat of the imperial court","The Hamaguri rebellion burns 28,000 houses"],"a":0,"w":"794: Emperor Kanmu makes Heian-kyō the seat of the imperial court · 1864: The Hamaguri rebellion burns 28,000 houses."},{"p":"In which year?","q":"Seventeen historic monuments of Kyoto are inscribed as World Heritage Sites","o":["1994","1869","794","1864"],"a":0,"w":"1994: Seventeen historic monuments of Kyoto are inscribed as World Heritage Sites."},{"p":"Which came first?","q":"","o":["Emperor Kanmu makes Heian-kyō the seat of the imperial court","The imperial court moves to Tokyo"],"a":0,"w":"794: Emperor Kanmu makes Heian-kyō the seat of the imperial court · 1869: The imperial court moves to Tokyo."},{"p":"In which year?","q":"The modern municipality of Kyoto is formed","o":["1864","794","1869","1889"],"a":3,"w":"1889: The modern municipality of Kyoto is formed."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Richard Ponsonby-Fane, Kyoto; its History and Vicissitudes Since its Foundation in 792 to 1868 (1931)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other citys</p>

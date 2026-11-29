@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,16 @@
       <div class="ty" data-ty="moai"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Slave traders raided the island, and within a year those who remained were sick or injured and lacking leadership","o":["1838","1722","1862","1995"],"a":2,"w":"1862: Slave traders raided the island, and within a year those who remained were sick or injured and lacking leadership."},{"p":"Which came first?","q":"","o":["Sergio Rapu Haoa and a team of archaeologists showed that the eye sockets had held coral eyes","Slave traders raided the island, and within a year those who remained were sick or injured and lacking leadership"],"a":1,"w":"1979: Sergio Rapu Haoa and a team of archaeologists showed that the eye sockets had held coral eyes · 1862: Slave traders raided the island, and within a year those who remained were sick or injured and lacking leadership."},{"p":"In which year?","q":"Jacob Roggeveen arrived, and the statues still gazed inland across their clan lands; all those erected on ahu were toppled in the years after","o":["1838","1722","1868","1995"],"a":1,"w":"1722: Jacob Roggeveen arrived, and the statues still gazed inland across their clan lands; all those erected on ahu were toppled in the years after."},{"p":"Which came first?","q":"","o":["The moai Hoa Hakananai'a was removed from the island; it is now in the British Museum","Sergio Rapu Haoa and a team of archaeologists showed that the eye sockets had held coral eyes"],"a":0,"w":"1868: The moai Hoa Hakananai'a was removed from the island; it is now in the British Museum · 1979: Sergio Rapu Haoa and a team of archaeologists showed that the eye sockets had held coral eyes."},{"p":"In which year?","q":"The Routledge expedition linked the designs on the statues' backs to the island's traditional tattooing","o":["1868","1914","1979","1995"],"a":1,"w":"1914: The Routledge expedition linked the designs on the statues' backs to the island's traditional tattooing."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Jo Anne Van Tilburg, Easter Island: Archaeology, Ecology and Culture (Smithsonian Institution Press, 1994)</li>
+        <li>Terry Hunt, The Statues That Walked: Unraveling the Mystery of Easter Island (Free Press, 2012)</li>
+        <li>Katherine Routledge, The Mystery of Easter Island: The Story of an Expedition. 2nd ed. (1919)</li>
+        <li>E. Kjellgren, Splendid Isolation: Art of Easter Island (Metropolitan Museum of Art, 2001)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

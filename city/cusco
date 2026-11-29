@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -124,6 +124,15 @@
       <div class="ty" data-ty="cusco"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Manco Inca besieges Cusco for ten months and then retreats to Vilcabamba","o":["1950","1536","1650","1534"],"a":1,"w":"1536: Manco Inca besieges Cusco for ten months and then retreats to Vilcabamba."},{"p":"Which came first?","q":"","o":["Francisco Pizarro arrives in Cusco on 15 November","An earthquake on 21 May damages more than a third of the city's structures"],"a":0,"w":"1533: Francisco Pizarro arrives in Cusco on 15 November · 1950: An earthquake on 21 May damages more than a third of the city's structures."},{"p":"In which year?","q":"The Spanish re-establish the city on 23 March","o":["1950","1534","1533","1650"],"a":1,"w":"1534: The Spanish re-establish the city on 23 March."},{"p":"Which came first?","q":"","o":["An earthquake destroys almost all the colonial buildings","Manco Inca besieges Cusco for ten months and then retreats to Vilcabamba"],"a":1,"w":"1650: An earthquake destroys almost all the colonial buildings · 1536: Manco Inca besieges Cusco for ten months and then retreats to Vilcabamba."},{"p":"In which year?","q":"An earthquake destroys almost all the colonial buildings","o":["1950","1781","1650","1534"],"a":2,"w":"1650: An earthquake destroys almost all the colonial buildings."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Víctor Angles Vargas, Historia del Cusco Colonial Tomo I (Industrial Gráfica S.A, 1988)</li>
+        <li>Víctor Angles Vargas, Historia del Cusco: Cusco Colonial, Tomo II Libro segundo (Industrialgrafica S.A, 1983)</li>
+        <li>José Tamayo Herrera, Historia social del Cuzco republicano (Editorial Universo S.A., 1981)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other citys</p>

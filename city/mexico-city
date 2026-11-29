@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,15 @@
       <div class="ty" data-ty="mexico-city"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Thousands of Indigenous workers are drafted to dig the first Desagüe, the drainage ditch and tunnel","o":["1607","1985","1821","1913"],"a":0,"w":"1607: Thousands of Indigenous workers are drafted to dig the first Desagüe, the drainage ditch and tunnel."},{"p":"Which came first?","q":"","o":["The Army of the Three Guarantees enters the city and Mexico is declared independent","The Decena Trágica ends with the coup of Victoriano Huerta and the killing of Francisco Madero"],"a":0,"w":"1821: The Army of the Three Guarantees enters the city and Mexico is declared independent · 1913: The Decena Trágica ends with the coup of Victoriano Huerta and the killing of Francisco Madero."},{"p":"In which year?","q":"An earthquake of magnitude 8.1 collapses hundreds of buildings","o":["1985","1913","1997","1821"],"a":0,"w":"1985: An earthquake of magnitude 8.1 collapses hundreds of buildings."},{"p":"Which came first?","q":"","o":["Cuauhtémoc surrenders after the three-month siege and Tenochtitlan is razed, and Cortés refounds the city as Mexico","An earthquake of magnitude 8.1 collapses hundreds of buildings"],"a":0,"w":"1521: Cuauhtémoc surrenders after the three-month siege and Tenochtitlan is razed, and Cortés refounds the city as Mexico · 1985: An earthquake of magnitude 8.1 collapses hundreds of buildings."},{"p":"In which year?","q":"The Army of the Three Guarantees enters the city and Mexico is declared independent","o":["1821","1607","1913","1325"],"a":0,"w":"1821: The Army of the Three Guarantees enters the city and Mexico is declared independent."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Nicholas Caistor, Mexico City (Reaktion Books, 2019)</li>
+        <li>Jose Maria Marroqui, La Ciudad de Mexico (Ayuntamiento del Distrito Federal, 1969)</li>
+        <li>David Lida, First Stop in the New World: Mexico City, the Capital of the 21st Century (Riverhead Books, 2008)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other citys</p>

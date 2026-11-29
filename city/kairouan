@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,14 @@
       <div class="ty" data-ty="kairouan"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Fatimids overthrow the Aghlabids and neglect Kairouan","o":["1881","702","1057","909"],"a":3,"w":"909: The Fatimids overthrow the Aghlabids and neglect Kairouan."},{"p":"Which came first?","q":"","o":["The Banu Hilal take Kairouan from the Zirids and destroy it","The French take Kairouan and open it to non-Muslims"],"a":0,"w":"1057: The Banu Hilal take Kairouan from the Zirids and destroy it · 1881: The French take Kairouan and open it to non-Muslims."},{"p":"In which year?","q":"The French take Kairouan and open it to non-Muslims","o":["1881","800","702","742"],"a":0,"w":"1881: The French take Kairouan and open it to non-Muslims."},{"p":"Which came first?","q":"","o":["Ibrahim ibn al-Aghlab becomes emir of Ifriqiya and makes Kairouan his capital","The Banu Hilal take Kairouan from the Zirids and destroy it"],"a":0,"w":"800: Ibrahim ibn al-Aghlab becomes emir of Ifriqiya and makes Kairouan his capital · 1057: The Banu Hilal take Kairouan from the Zirids and destroy it."},{"p":"In which year?","q":"The Berber leader Al-Kahina is killed and her army defeated","o":["1881","702","1057","909"],"a":1,"w":"702: The Berber leader Al-Kahina is killed and her army defeated."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Henri Saladin, Tunis et Kairouan. Voyages à travers l'architecture, l'artisanat et les mœurs du début du XXe siècle (Henri Laurens, 1908)</li>
+        <li>Gisela Kircher, Die Moschee des Muhammad b. Hairun (Drei-Tore-Moschee) in Qairawân/Tunesien (Publications de l'Institut archéologique allemand, 1970)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other citys</p>

@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -124,6 +124,15 @@
       <div class="ty" data-ty="romance-of-the-three-kingdoms"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Moss Roberts publishes a full English translation with maps, a list of characters and notes","o":["1925","1991","1591","1321"],"a":1,"w":"1991: Moss Roberts publishes a full English translation with maps, a list of characters and notes."},{"p":"Which came first?","q":"","o":["Théodore Pavie begins publishing a French translation, the first into a European language","The Sanguozhi Pinghua, the earliest written work to combine the Three Kingdoms stories, is published sometime between 1321 and 1323"],"a":1,"w":"1845: Théodore Pavie begins publishing a French translation, the first into a European language · 1321: The Sanguozhi Pinghua, the earliest written work to combine the Three Kingdoms stories, is published sometime between 1321 and 1323."},{"p":"In which year?","q":"Théodore Pavie begins publishing a French translation, the first into a European language","o":["1845","1991","1591","1321"],"a":0,"w":"1845: Théodore Pavie begins publishing a French translation, the first into a European language."},{"p":"Which came first?","q":"","o":["Théodore Pavie begins publishing a French translation, the first into a European language","Zhou Yue publishes an illustrated edition in 12 volumes, with 240 two-page illustrations"],"a":1,"w":"1845: Théodore Pavie begins publishing a French translation, the first into a European language · 1591: Zhou Yue publishes an illustrated edition in 12 volumes, with 240 two-page illustrations."},{"p":"In which year?","q":"The novel is first printed as Sanguozhi Tongsu Yanyi, in an edition bearing a preface dated 1494","o":["1991","1925","1321","1522"],"a":3,"w":"1522: The novel is first printed as Sanguozhi Tongsu Yanyi, in an edition bearing a preface dated 1494."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Kimberly Besio (ed.), Three Kingdoms and Chinese Culture (State University of New York Press, 2007)</li>
+        <li>Andrew H. Plaks, The Four Masterworks of the Ming Novel (Princeton University Press, 1987)</li>
+        <li>Chih-tsing Hsia, The Classic Chinese Novel: A Critical Introduction (Cornell University East Asia Program, 1996)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>
