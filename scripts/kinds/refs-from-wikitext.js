@@ -5,9 +5,14 @@
 // editor chooses by eye: only works about the subject itself, no novels, guide books or school books.
 //   node scripts/kinds/refs-from-wikitext.js list                 per profile without references, the books, numbered
 //   node scripts/kinds/refs-from-wikitext.js write <picks.tsv>    picks: profile name TAB numbers (1,2) or "-"
+//   --second=<file.tsv> (list, write, fetch): profile name TAB further article titles (| between); their books are
+//   listed instead of the profile's own article's. `fetch --second=` saves them into the cache (r2-<title's slug>), 3 s apart.
 const fs = require('fs'), path = require('path'), vm = require('vm'), R = path.join(__dirname, '..', '..');
 const CACHE = path.join(process.env.LOCALAPPDATA || require('os').tmpdir(), 'epoch-tools', 'refs-cache');
-const [cmd, picksF] = process.argv.slice(2);
+const [cmd, picksF] = process.argv.slice(2).filter(a => !a.startsWith('--'));
+const secF = (process.argv.find(a => a.startsWith('--second=')) || '').slice(9), SEC = {};
+if (secF) for (const l of fs.readFileSync(secF, 'utf8').split(/\r?\n/)) { const [n, ts] = l.split('\t'); if (n && !n.startsWith('#') && ts) SEC[n] = ts.split('|').map(x => x.trim()).filter(Boolean); }
+const r2 = title => path.join(CACHE, 'r2-' + title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.json');
 const c = {}; vm.createContext(c);
 for (const f of ['shared-data.js', 'empire-profiles.js', 'encyclopedia-links.js']) vm.runInContext(fs.readFileSync(path.join(R, f), 'utf8').replace(/\b(const|let) ([A-Z_]+)\s*=/g, 'var $2 ='), c);
 const none = c.EMPIRES.filter(e => c.EMPIRE_PROFILES[e.name] && !(c.EMPIRE_PROFILES[e.name].references || []).length);
@@ -31,7 +36,8 @@ function books(wt) { const out = [], seen = new Set();
     const title = clean(m[2]), k = title.toLowerCase().slice(0, 40); if (seen.has(k) || /^\d|^'|^"/.test(auth)) continue; seen.add(k);
     const line = auth + ', ' + title + ' (' + m[3].trim() + ', ' + m[4] + ')'; if (line.length <= 200) out.push(line); }
   return out; }
-const worksOf = e => { const j = cached(e); return j ? books(j.w) : null; };
+const worksOf = e => { if (secF) { if (!SEC[e.name]) return null; let w = ''; for (const ti of SEC[e.name]) { if (!fs.existsSync(r2(ti))) throw new Error('not fetched: ' + ti); const j = JSON.parse(fs.readFileSync(r2(ti), 'utf8')); if (j.w && !j.dis) w += '\n' + j.w; else console.log('  (no article or a disambiguation page: ' + ti + ')'); } return books(w); }
+  const j = cached(e); return j ? books(j.w) : null; };
 if (cmd === 'list') { let no = [];
   for (const e of none) { const w = worksOf(e); if (!w) { no.push(e.name); continue; } console.log('\n== ' + e.name + (w.length ? '' : '   (no book named)') + '\n' + w.map((x, i) => '  ' + (i + 1) + ' ' + x).join('\n')); }
   console.log('\nNO CACHED ARTICLE: ' + no.join(' | '));
@@ -48,4 +54,10 @@ if (cmd === 'list') { let no = [];
   }
   new Function(t.replace(/^\s*const /gm, 'var '));
   fs.writeFileSync(f, t); console.log(n + ' profiles given references');
+} else if (cmd === 'fetch') { (async () => { const sleep = ms => new Promise(r => setTimeout(r, ms));
+  for (const ti of [].concat(...Object.values(SEC))) { if (fs.existsSync(r2(ti))) continue;
+    const r = await fetch('https://en.wikipedia.org/w/api.php?action=parse&format=json&redirects=1&prop=wikitext|properties&page=' + encodeURIComponent(ti), { headers: { 'User-Agent': 'EpochInstitute/1.0 (the-epoch-institute.org)' } });
+    if (!r.ok) { console.log(r.status + ' ' + ti + (r.headers.get('retry-after') ? ' retry-after ' + r.headers.get('retry-after') : '')); if (r.status === 429) break; await sleep(3000); continue; }
+    const j = await r.json(); const c = j.parse && j.parse.wikitext ? { t: j.parse.title, w: j.parse.wikitext['*'], dis: (j.parse.properties || []).some(p => p.name === 'disambiguation') } : { t: ti, w: '' };
+    fs.writeFileSync(r2(ti), JSON.stringify(c)); console.log((c.w ? c.w.length : 'NONE') + (c.dis ? ' DIS' : '') + '\t' + ti + (c.t !== ti ? ' -> ' + c.t : '')); await sleep(3000); } })();
 } else console.log('usage: refs-from-wikitext.js list | write <picks.tsv>');

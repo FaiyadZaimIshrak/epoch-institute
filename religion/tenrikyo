@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#faith-map">Spread through the centuries</a></li><li><a href="#origins">Origins</a></li><li><a href="#beliefs">Beliefs &amp; Practice</a></li><li><a href="#texts">Texts &amp; Teachers</a></li><li><a href="#spread">Spread</a></li><li><a href="#community">Community &amp; Society</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#faith-map">Spread through the centuries</a></li><li><a href="#origins">Origins</a></li><li><a href="#beliefs">Beliefs &amp; Practice</a></li><li><a href="#texts">Texts &amp; Teachers</a></li><li><a href="#spread">Spread</a></li><li><a href="#community">Community &amp; Society</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -125,6 +125,15 @@
       <div class="ty" data-ty="tenrikyo"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Agency for Cultural Affairs counts 1,121,541 followers in Japan","o":["1974","2025","1887","1945"],"a":1,"w":"2025: The Agency for Cultural Affairs counts 1,121,541 followers in Japan."},{"p":"Which came first?","q":"","o":["The period of Tenrikyo's designation as one of the groups of Sect Shinto, which began in 1908, ends","Nakayama begins to compose the Ofudesaki, the poems that run to 1882"],"a":1,"w":"1945: The period of Tenrikyo's designation as one of the groups of Sect Shinto, which began in 1908, ends · 1869: Nakayama begins to compose the Ofudesaki, the poems that run to 1882."},{"p":"In which year?","q":"The period of Tenrikyo's designation as one of the groups of Sect Shinto, which began in 1908, ends","o":["1887","1908","1945","1869"],"a":2,"w":"1945: The period of Tenrikyo's designation as one of the groups of Sect Shinto, which began in 1908, ends."},{"p":"Which came first?","q":"","o":["The period of Tenrikyo's designation as one of the groups of Sect Shinto, which began in 1908, ends","Nakayama begins to administer the Grant for Safe Childbirth and so begins to recruit her first followers"],"a":1,"w":"1945: The period of Tenrikyo's designation as one of the groups of Sect Shinto, which began in 1908, ends · 1854: Nakayama begins to administer the Grant for Safe Childbirth and so begins to recruit her first followers."},{"p":"In which year?","q":"Nakayama dies, and Izo Iburi's oral revelations as Honseki begin in the same month","o":["1887","2025","1838","1869"],"a":0,"w":"1887: Nakayama dies, and Izo Iburi's oral revelations as Honseki begin in the same month."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Robert S. Ellwood, Tenrikyo, a Pilgrimage Faith: The Structure and Meanings of a Modern Japanese Religion (Tenri University Press, 1982)</li>
+        <li>Tenrikyo Church Headquarters, The Doctrine of Tenrikyo (Tenrikyo Church Headquarters, 1993)</li>
+        <li>Tenrikyo Church Headquarters, The Life of Oyasama, Foundress of Tenrikyo (Tenrikyo Church Headquarters, 1996)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other religions</p>

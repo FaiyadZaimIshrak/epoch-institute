@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,13 @@
       <div class="ty" data-ty="grand-canal-of-china"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Emperor Yang of Sui completed the network after levies of conscripted labour, begun in 604, linking Yangzhou, Luoyang, Suzhou and Hangzhou and the northeast","o":["609","1128","2014","486 BCE"],"a":0,"w":"609: Emperor Yang of Sui completed the network after levies of conscripted labour, begun in 604, linking Yangzhou, Luoyang, Suzhou and Hangzhou and the northeast."},{"p":"Which came first?","q":"","o":["The Yellow River flooded and changed its course, severing the canal in Shandong","UNESCO's World Heritage Conference listed the Grand Canal as a World Heritage Site"],"a":0,"w":"1855: The Yellow River flooded and changed its course, severing the canal in Shandong · 2014: UNESCO's World Heritage Conference listed the Grand Canal as a World Heritage Site."},{"p":"In which year?","q":"UNESCO's World Heritage Conference listed the Grand Canal as a World Heritage Site","o":["1855","2014","609","984"],"a":1,"w":"2014: UNESCO's World Heritage Conference listed the Grand Canal as a World Heritage Site."},{"p":"Which came first?","q":"","o":["Emperor Yang of Sui completed the network after levies of conscripted labour, begun in 604, linking Yangzhou, Luoyang, Suzhou and Hangzhou and the northeast","The Yellow River flooded and changed its course, severing the canal in Shandong"],"a":0,"w":"609: Emperor Yang of Sui completed the network after levies of conscripted labour, begun in 604, linking Yangzhou, Luoyang, Suzhou and Hangzhou and the northeast · 1855: The Yellow River flooded and changed its course, severing the canal in Shandong."},{"p":"In which year?","q":"Kaifeng's governor Du Chong broke the dykes holding back the Yellow River against the Jurchen, and the floods ruined much of the canal","o":["1128","609","984","1411"],"a":0,"w":"1128: Kaifeng's governor Du Chong broke the dykes holding back the Yellow River against the Jurchen, and the floods ruined much of the canal."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Joseph Needham, Science and Civilisation in China: Physics and physical technology. Civil engineering and nautics (Cambridge University Press, 1971)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

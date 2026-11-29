@@ -80,7 +80,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#background">Background</a></li><li><a href="#aims">Aims</a></li><li><a href="#events">Course of Events</a></li><li><a href="#people">People</a></li><li><a href="#outcomes">Outcomes</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#background">Background</a></li><li><a href="#aims">Aims</a></li><li><a href="#events">Course of Events</a></li><li><a href="#people">People</a></li><li><a href="#outcomes">Outcomes</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -126,6 +126,13 @@
       <div class="ty" data-ty="decembrist-revolt"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"About 3,000 rebel troops refuse the oath to Nicholas I in Senate Square, Saint Petersburg, and are scattered by artillery","o":["1825","1856","1826","1821"],"a":0,"w":"1825: About 3,000 rebel troops refuse the oath to Nicholas I in Senate Square, Saint Petersburg, and are scattered by artillery."},{"p":"Which came first?","q":"","o":["About 3,000 rebel troops refuse the oath to Nicholas I in Senate Square, Saint Petersburg, and are scattered by artillery","On the accession of Alexander II the Decembrists are amnestied and their rights restored"],"a":0,"w":"1825: About 3,000 rebel troops refuse the oath to Nicholas I in Senate Square, Saint Petersburg, and are scattered by artillery · 1856: On the accession of Alexander II the Decembrists are amnestied and their rights restored."},{"p":"In which year?","q":"Alexander I dies suddenly, and parts of the army swear loyalty to Konstantin, unaware that he has renounced the throne","o":["1856","1825","1826","1821"],"a":1,"w":"1825: Alexander I dies suddenly, and parts of the army swear loyalty to Konstantin, unaware that he has renounced the throne."},{"p":"Which came first?","q":"","o":["Alexander I dies suddenly, and parts of the army swear loyalty to Konstantin, unaware that he has renounced the throne","On the accession of Alexander II the Decembrists are amnestied and their rights restored"],"a":0,"w":"1825: Alexander I dies suddenly, and parts of the army swear loyalty to Konstantin, unaware that he has renounced the throne · 1856: On the accession of Alexander II the Decembrists are amnestied and their rights restored."},{"p":"In which year?","q":"The Chernigov Regiment, led by Sergey Muravyov-Apostol, rises in Ukraine and is defeated within five days","o":["1823","1821","1826","1816"],"a":2,"w":"1826: The Chernigov Regiment, led by Sergey Muravyov-Apostol, rises in Ukraine and is defeated within five days."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Patrick O'Meara, The Decembrist Pavel Pestel: Russia's First Republican (Springer, 2016)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other movements</p>

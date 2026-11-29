@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#empire-stats-panel">Historical analysis</a></li><li><a href="#timeline">Rise &amp; fall</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#socioeconomy">Socioeconomy</a></li><li><a href="#military">Military</a></li><li><a href="#governance">Governance &amp; Law</a></li><li><a href="#impact">Global &amp; Regional Impact</a></li><li><a href="#decline">Decline &amp; Fall</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#empire-stats-panel">Historical analysis</a></li><li><a href="#timeline">Rise &amp; fall</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#socioeconomy">Socioeconomy</a></li><li><a href="#military">Military</a></li><li><a href="#governance">Governance &amp; Law</a></li><li><a href="#impact">Global &amp; Regional Impact</a></li><li><a href="#decline">Decline &amp; Fall</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <div id="empire-stats-panel" data-empire="Thebes"></div>
@@ -129,6 +129,14 @@
       <div class="ty" data-ty="thebes"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Alexander the Great destroyed Thebes after its revolt and sold its people into slavery","o":["362 BCE","382 BCE","315 BCE","335 BCE"],"a":3,"w":"335 BCE: Alexander the Great destroyed Thebes after its revolt and sold its people into slavery."},{"p":"Which came first?","q":"","o":["At the head of the Boeotian levy the Thebans defeated an Athenian army at the Battle of Delium","Theban forces under Epaminondas defeated the Spartans at the Battle of Leuctra"],"a":0,"w":"424 BCE: At the head of the Boeotian levy the Thebans defeated an Athenian army at the Battle of Delium · 371 BCE: Theban forces under Epaminondas defeated the Spartans at the Battle of Leuctra."},{"p":"Which city was a capital of Thebes?","q":"","o":["Ephesus","Athens","Thebes","Chios"],"a":2,"w":"Capital: Thebes, with its citadel, the Cadmea."},{"p":"In which year?","q":"Philip II of Macedon defeated Thebes and Athens at the Battle of Chaeronea","o":["424 BCE","338 BCE","382 BCE","362 BCE"],"a":1,"w":"338 BCE: Philip II of Macedon defeated Thebes and Athens at the Battle of Chaeronea."},{"p":"Which came first?","q":"","o":["At the head of the Boeotian levy the Thebans defeated an Athenian army at the Battle of Delium","Epaminondas died at the Battle of Mantinea and Thebes sank back to a secondary power"],"a":0,"w":"424 BCE: At the head of the Boeotian levy the Thebans defeated an Athenian army at the Battle of Delium · 362 BCE: Epaminondas died at the Battle of Mantinea and Thebes sank back to a secondary power."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Robert J. Buck, Boiotia and the Boiotian League, 432-371 B.C. (University of Alberta, 1994)</li>
+        <li>John Buckler and Hans Beck, Central Greece and the Politics of Power in the Fourth Century BC (Cambridge University Press, 2008)</li>
+      </ul>
+    </div>
 
     <section class="mini-connections" id="connections" aria-labelledby="mini-cx-title" hidden>
       <p class="profile-references-title" id="mini-cx-title">Connections</p>

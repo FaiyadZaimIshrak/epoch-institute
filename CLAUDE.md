@@ -4088,6 +4088,12 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
   publishers' slips. 55 more profiles; 27 still have none (their articles name no such book: Thebes, Samarkand,
   Barcelona, Kathmandu, Seoul, Honolulu, Issus, Leuctra, Pydna, Raphia, the Nile, the Principia, the Potala …). An
   article not yet cached is fetched by profile-section-sources.js --out=<scratch file> <names>.
+- **References from second articles** (refs-from-wikitext.js fetch | list | write with --second=scripts/kinds/refs5/second.tsv:
+  profile, then further article titles, | between; cached as r2-<title>; Wikipedia answers 429 after about fifteen: wait
+  the Retry-After and run fetch again): the war's, campaign's or commander's article for a battle, "History of …" for a
+  city. refs5/picks.tsv, tidy.js (Murasaki Shikibu's two by hand from her article's plain list): 20 more profiles. Seven
+  still have none (Samarkand, Kathmandu, Huế, Seoul, Chan Chan, Santo Domingo, the Potala Palace): no article read names
+  a book about them (Huế's only on the battle of 1968).
 - 235 unconfirmed well-known entries have no article of their own (the "factor" entries, broader articles, namesakes).
 
 ## Connections map and the states register

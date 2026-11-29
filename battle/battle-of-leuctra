@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -129,6 +129,14 @@
       <div class="ty" data-ty="battle-of-leuctra"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Thebans refuse to let each Boeotian city sign the new peace separately, and King Cleombrotus I marches into Boeotia","o":["370 BCE","362 BCE","382 BCE","371 BCE"],"a":3,"w":"371 BCE: The Thebans refuse to let each Boeotian city sign the new peace separately, and King Cleombrotus I marches into Boeotia."},{"p":"Which came first?","q":"","o":["The Spartan general Phoebidas seizes the Cadmea, the acropolis of Thebes","Thebes wins the Second Battle of Mantinea, where Epaminondas dies, and its hegemony ends"],"a":0,"w":"382 BCE: The Spartan general Phoebidas seizes the Cadmea, the acropolis of Thebes · 362 BCE: Thebes wins the Second Battle of Mantinea, where Epaminondas dies, and its hegemony ends."},{"p":"In which year?","q":"The Thebans under Epaminondas defeat the Spartans and their allies at Leuctra","o":["362 BCE","371 BCE","379 BCE","370 BCE"],"a":1,"w":"371 BCE: The Thebans under Epaminondas defeat the Spartans and their allies at Leuctra."},{"p":"In which year?","q":"Thebes allies with Elis, Argos and the Arcadian League","o":["370 BCE","362 BCE","382 BCE","371 BCE"],"a":0,"w":"370 BCE: Thebes allies with Elis, Argos and the Arcadian League."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>John Buckler, The Theban Hegemony, 371–362 BC (Harvard University Press, 1980)</li>
+        <li>Robert J. Buck, Boiotia and the Boiotian League, 432–371 B.C. (University of Alberta Press, 1994)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

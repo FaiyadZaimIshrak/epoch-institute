@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,14 @@
       <div class="ty" data-ty="malacca"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Malaya becomes independent on 31 August","o":["1405","1511","1942","1957"],"a":3,"w":"1957: Malaya becomes independent on 31 August."},{"p":"Which came first?","q":"","o":["Malaya becomes independent on 31 August","Zheng He brings a stone tablet and an imperial order raising the port to a country"],"a":1,"w":"1957: Malaya becomes independent on 31 August · 1405: Zheng He brings a stone tablet and an imperial order raising the port to a country."},{"p":"In which year?","q":"The first official Chinese trade envoy, Admiral Yin Qing, arrives","o":["1824","1403","1396","1942"],"a":1,"w":"1403: The first official Chinese trade envoy, Admiral Yin Qing, arrives."},{"p":"Which came first?","q":"","o":["The first official Chinese trade envoy, Admiral Yin Qing, arrives","The Dutch East India Company, with Johor, take Malacca from the Portuguese"],"a":0,"w":"1403: The first official Chinese trade envoy, Admiral Yin Qing, arrives · 1641: The Dutch East India Company, with Johor, take Malacca from the Portuguese."},{"p":"In which year?","q":"The Portuguese under Afonso de Albuquerque capture the city","o":["1942","1641","1403","1511"],"a":3,"w":"1511: The Portuguese under Afonso de Albuquerque capture the city."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Peter Borschberg, The Melaka Empire, c.1400–1528 (Brill, 2019)</li>
+        <li>R. J. Wilkinson, The Malacca Sultanate (The Malayan Branch of the Royal Asiatic Society, 1912)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other citys</p>

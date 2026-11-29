@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -127,6 +127,14 @@
       <div class="ty" data-ty="battle-of-ayacucho"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Bolívar faces Canterac at Junín, and in October gives Sucre command of the new front","o":["1821","1825","1824","1826"],"a":2,"w":"1824: Bolívar faces Canterac at Junín, and in October gives Sucre command of the new front."},{"p":"In which year?","q":"General José de la Serna overthrows Viceroy Pezuela in a coup at Aznapuquio","o":["1820","1824","1821","1826"],"a":2,"w":"1821: General José de la Serna overthrows Viceroy Pezuela in a coup at Aznapuquio."},{"p":"In which year?","q":"The siege of the fortresses of Callao ends","o":["1820","1826","1824","1825"],"a":1,"w":"1826: The siege of the fortresses of Callao ends."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Timothy E. Anna, The Fall of the Royal Government in Peru (University of Nebraska Press, 1979)</li>
+        <li>Guillermo A. Sherwell, Antonio José de Sucre (Gran Mariscal de Ayacucho): Hero and Martyr of American Independence (Byron S. Adams, 1924)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

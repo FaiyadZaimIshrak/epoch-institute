@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#growth">Growth &amp; Great Ages</a></li><li><a href="#rulers">Who Ruled It</a></li><li><a href="#life">Life in the City</a></li><li><a href="#crises">Sieges &amp; Disasters</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,13 @@
       <div class="ty" data-ty="khartoum"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Heavy rains and floods destroy most of the city, which is rebuilt in mud and stone","o":["1885","1854","1903","1898"],"a":1,"w":"1854: Heavy rains and floods destroy most of the city, which is rebuilt in mud and stone."},{"p":"Which came first?","q":"","o":["The Mahdists take Khartoum after a siege that began in 1884, and the garrison is annihilated","Khartoum becomes the capital of independent Sudan"],"a":0,"w":"1885: The Mahdists take Khartoum after a siege that began in 1884, and the garrison is annihilated · 1956: Khartoum becomes the capital of independent Sudan."},{"p":"In which year?","q":"Isma'il Kamil Pasha establishes Khartoum as an outpost of the Egyptian Army","o":["1956","1885","1821","1903"],"a":2,"w":"1821: Isma'il Kamil Pasha establishes Khartoum as an outpost of the Egyptian Army."},{"p":"Which came first?","q":"","o":["Fighting between the Sudanese Armed Forces and the Rapid Support Forces begins in the city","Egypt moves the seat of its colonial government from Wad Madani to Khartoum"],"a":1,"w":"2023: Fighting between the Sudanese Armed Forces and the Rapid Support Forces begins in the city · 1823: Egypt moves the seat of its colonial government from Wad Madani to Khartoum."},{"p":"In which year?","q":"Khartoum becomes the capital of independent Sudan","o":["1903","2023","1823","1956"],"a":3,"w":"1956: Khartoum becomes the capital of independent Sudan."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Michael Asher, Khartoum: The Ultimate Imperial Adventure (Penguin, 2006)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other citys</p>

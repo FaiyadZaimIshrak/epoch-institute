@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#how-it-was-fought">How it was fought</a></li><li><a href="#background">Background</a></li><li><a href="#forces">The Two Sides</a></li><li><a href="#course">How It Went</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#sources">How We Know</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -125,6 +125,13 @@
       <div class="ty" data-ty="battle-of-raphia"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Antiochus defeats the army of Ptolemy V Epiphanes at Panium and recaptures Coele-Syria and Judea","o":["217 BCE","207 BCE","219 BCE","200 BCE"],"a":3,"w":"200 BCE: Antiochus defeats the army of Ptolemy V Epiphanes at Panium and recaptures Coele-Syria and Judea."},{"p":"In which year?","q":"Theodotus the Aetolian enters the Ptolemaic camp to kill Ptolemy but finds the king's tent empty","o":["207 BCE","219 BCE","217 BCE","200 BCE"],"a":2,"w":"217 BCE: Theodotus the Aetolian enters the Ptolemaic camp to kill Ptolemy but finds the king's tent empty."},{"p":"In which year?","q":"Priests meet at Memphis to give thanks for the victory, and a stele honours Ptolemy as pharaoh in Greek as well as Egyptian","o":["217 BCE","207 BCE","219 BCE","200 BCE"],"a":0,"w":"217 BCE: Priests meet at Memphis to give thanks for the victory, and a stele honours Ptolemy as pharaoh in Greek as well as Egyptian."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>John D. Grainger, The Syrian Wars (Brill, 2010)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other battles</p>

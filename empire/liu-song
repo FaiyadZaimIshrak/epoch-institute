@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#empire-stats-panel">Historical analysis</a></li><li><a href="#timeline">Rise &amp; fall</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#socioeconomy">Socioeconomy</a></li><li><a href="#military">Military</a></li><li><a href="#governance">Governance &amp; Law</a></li><li><a href="#impact">Global &amp; Regional Impact</a></li><li><a href="#decline">Decline &amp; Fall</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#empire-stats-panel">Historical analysis</a></li><li><a href="#timeline">Rise &amp; fall</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#socioeconomy">Socioeconomy</a></li><li><a href="#military">Military</a></li><li><a href="#governance">Governance &amp; Law</a></li><li><a href="#impact">Global &amp; Regional Impact</a></li><li><a href="#decline">Decline &amp; Fall</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <div id="empire-stats-panel" data-empire="Liu Song"></div>
@@ -127,6 +127,14 @@
       <div class="ty" data-ty="liu-song"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The heir apparent Liu Shao assassinates Emperor Wen and is overthrown by his brother Liu Jun, Emperor Xiaowu","o":["453","479","464","420"],"a":0,"w":"453: The heir apparent Liu Shao assassinates Emperor Wen and is overthrown by his brother Liu Jun, Emperor Xiaowu."},{"p":"Which came first?","q":"","o":["Xiao Daocheng takes the throne as Emperor of Qi, ending the Liu Song","Sima Dewen abdicates in favour of Liu Yu, who founds the Song dynasty"],"a":1,"w":"479: Xiao Daocheng takes the throne as Emperor of Qi, ending the Liu Song · 420: Sima Dewen abdicates in favour of Liu Yu, who founds the Song dynasty."},{"p":"Which city was a capital of Liu Song?","q":"","o":["Jiankang","Hanseong","Wiryeseong","Ungjin"],"a":0,"w":"Capital: Jiankang (present-day Nanjing)."},{"p":"Who founded Liu Song?","q":"","o":["Jumong","Liu Yu","Tuoba Gui","Onjo"],"a":1,"w":"Founder: Liu Yu (Emperor Wu)."},{"p":"In which year?","q":"Liu Ziye succeeds his father and rules as a tyrant until his uncle assassinates him","o":["479","464","450","420"],"a":1,"w":"464: Liu Ziye succeeds his father and rules as a tyrant until his uncle assassinates him."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Albert E. Dien, Six Dynasties Civilization (Yale University Press, 2007)</li>
+        <li>Andrew Chittick, The Jiankang Empire in Chinese and World History (Oxford University Press, 2020)</li>
+      </ul>
+    </div>
 
     <section class="mini-connections" id="connections" aria-labelledby="mini-cx-title" hidden>
       <p class="profile-references-title" id="mini-cx-title">Connections</p>

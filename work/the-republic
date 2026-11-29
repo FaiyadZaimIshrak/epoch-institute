@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#origins">Origins</a></li><li><a href="#content">What It Is</a></li><li><a href="#making">How It Was Made</a></li><li><a href="#reception">Reception</a></li><li><a href="#survival">Survival &amp; Rediscovery</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,16 @@
       <div class="ty" data-ty="the-republic"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"John Burnet publishes the Greek text in his Platonis opera","o":["1871","2003","1945","1902"],"a":3,"w":"1902: John Burnet publishes the Greek text in his Platonis opera."},{"p":"Which came first?","q":"","o":["John Burnet publishes the Greek text in his Platonis opera","Simon R. Slings publishes a new Oxford edition of the Greek text"],"a":0,"w":"1902: John Burnet publishes the Greek text in his Platonis opera · 2003: Simon R. Slings publishes a new Oxford edition of the Greek text."},{"p":"In which year?","q":"Benjamin Jowett publishes his translation","o":["2003","1871","1945","1902"],"a":1,"w":"1871: Benjamin Jowett publishes his translation."},{"p":"Which came first?","q":"","o":["Benjamin Jowett publishes his translation","John Burnet publishes the Greek text in his Platonis opera"],"a":0,"w":"1871: Benjamin Jowett publishes his translation · 1902: John Burnet publishes the Greek text in his Platonis opera."},{"p":"In which year?","q":"Karl Popper's The Open Society and Its Enemies singles out Plato's state as a dystopia, and fragments of a different version are discovered at Nag Hammadi","o":["1871","2003","1945","1902"],"a":2,"w":"1945: Karl Popper's The Open Society and Its Enemies singles out Plato's state as a dystopia, and fragments of a different version are discovered at Nag Hammadi."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>G. R. F. Ferrari (ed.), The Cambridge Companion to Plato's Republic (Cambridge University Press, 2007)</li>
+        <li>Allan Bloom, The Republic of Plato. Translated, with notes and an interpretive essay (Basic Books, 1991)</li>
+        <li>C.D.C. Reeve, Philosopher-Kings: The Argument of Plato's Republic (Princeton University Press, 1988)</li>
+        <li>Stanley Rosen, Plato's Republic: A Study (Yale University Press, 2005)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other great works</p>

@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,14 @@
       <div class="ty" data-ty="murasaki-shikibu"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Her husband dies during a cholera epidemic","o":["996","1001","999","1008"],"a":1,"w":"1001: Her husband dies during a cholera epidemic."},{"p":"In which year?","q":"Returns to Kyoto, probably in this year, to marry Fujiwara no Nobutaka","o":["998","996","1008","999"],"a":0,"w":"998: Returns to Kyoto, probably in this year, to marry Fujiwara no Nobutaka."},{"p":"In which year?","q":"Her daughter Kenshi (Kataiko) is born","o":["998","999","1001","1008"],"a":1,"w":"999: Her daughter Kenshi (Kataiko) is born."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Richard Bowring (ed.), The Diary of Lady Murasaki (Penguin, 1996)</li>
+        <li>Haruo Shirane, The Bridge of Dreams: A Poetics of &quot;The Tale of Genji&quot; (Stanford University Press, 1987)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other lifes</p>

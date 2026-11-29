@@ -10790,7 +10790,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>In exile the Decembrists deeply influenced Siberian life. At Petrovsky Zavod they taught each other languages, crafts and music and set up “academies” of libraries, schools and symposia. In their settlements they founded many schools for native people, the first at Nerchinsk, and schools for women; they introduced crops such as vegetables, tobacco, rye, buckwheat and barley and methods such as hothouse growing, and their doctors organised medical aid. Their exile planted a lasting intelligentsia in Siberia, for the first time a cultural and political elite living there permanently.</p><p>To some extent the Decembrists stood in the tradition of the palace revolutionaries of 1725–1825, who wanted to put their own candidate on the throne, but unlike earlier Romanov palace revolutions their rising has been considered the beginning of a revolutionary movement: it was the first open breach between the government and the reformist nobility, which would widen. Their call for reform, including the end of serfdom, made them idols of the populist movement of the 1860s and 1870s.</p><p>Though the subject was proscribed under Nicholas I, Alexander Herzen put the profiles of the executed Decembrists on the cover of his periodical Polar Star. Alexander Pushkin addressed poems to Decembrist friends, Nikolai Nekrasov wrote a long poem about their wives, and Leo Tolstoy began a novel about them that grew into War and Peace. Yuri Shaporin’s opera The Decembrists premiered at the Bolshoi Theatre in 1953, and the revolt is portrayed in the 2019 Russian film Union of Salvation.</p>",
     summary: "The Decembrist revolt was the failed rising of liberal officers and nobles in Saint Petersburg in December 1825, after secret societies formed from 1816 had sought a constitution and the end of serfdom. Artillery scattered the rebels, five leaders were hanged and many were exiled to Siberia, but the revolt has been seen as the beginning of Russia’s revolutionary movement.",
     references: [
-
+    "Patrick O'Meara, The Decembrist Pavel Pestel: Russia's First Republican (Springer, 2016)"
     ]
   },
   "Impressionism": {
@@ -12590,7 +12590,8 @@ const EMPIRE_PROFILES = {
     decline: "<p>Emperor Ming's refusal to pardon those who had supported Liu Ziye led the governors of the northern commanderies, fearing execution at Jiankang, to surrender to Wei. The dynasty lost the Chinese heartland and its most fertile lands, and Ming's attempts to recover them were defeated. His purges of his brothers and nephews left the royal family greatly weakened.</p><p>His son, Emperor Houfei, resented the control that Xiao Daocheng held over him and said openly several times that he would kill him. Xiao had him assassinated and placed Emperor Shun on the throne. In 479 Xiao took the throne himself as Emperor of Qi, ending the Liu Song, and the former emperor Shun and his clan were soon put to the sword. Some of the family survived in the north: Liu Hui, a descendant of the royal house who fled to Northern Wei, married Princess Lanling, a daughter of Emperor Xiaowen of Northern Wei.</p>",
     summary: "The Liu Song, founded in 420 by the general Liu Yu after he took the throne of the Eastern Jin, was the first of the Southern dynasties of China. It prospered in the Reign of Yuanjia under Emperor Wen and encouraged poetry and science, but defeats by Northern Wei and murderous struggles in the imperial family brought its end in 479.",
     references: [
-
+    "Albert E. Dien, Six Dynasties Civilization (Yale University Press, 2007)",
+    "Andrew Chittick, The Jiankang Empire in Chinese and World History (Oxford University Press, 2020)"
     ]
   },
   "Republic of Lithuania (1918-1940)": {
@@ -12663,7 +12664,8 @@ const EMPIRE_PROFILES = {
     decline: "<p>The Theban hegemony was short-lived: the states it protected would not accept its control for long, and Athens worked to prevent a Theban empire. With the death of Epaminondas at Mantinea in 362 BCE Thebes became a secondary power. By asking Philip II to crush the Phocians it brought Macedonian power close to its borders, and in 338 BCE, persuaded by Demosthenes, it joined Athens and lost at Chaeronea. When it revolted against Alexander in 335 BCE while he campaigned in the north, he and his Greek allies destroyed the city, divided its land among the other Boeotian cities and sold its people into slavery.</p><p>Cassander re-established Thebes in 315 BCE; the Athenians rebuilt much of its wall, and help came from Megalopolis, Messene, Sicily and Italy. The city never regained its former standing. Demetrius Poliorcetes besieged it in 293 BCE and again after a revolt in 292 BCE, taking it a second time. After the dissolution of the Boeotian League following the Achaean War of 146 BCE, Thebes came under Roman rule, and in 27 BCE it was included in the Province of Achaia. The city itself lived on, later the capital of the Byzantine Theme of Hellas and a great centre of silk weaving.</p>",
     summary: "Thebes was the chief city of Boeotia and head of the Boeotian League. It sided with Persia in 480 BCE, fought beside Sparta and then against it, and under Epaminondas won the hegemony of Greece at Leuctra in 371 BCE. Defeated by Macedon at Chaeronea and destroyed by Alexander in 335 BCE, it was rebuilt by Cassander but never recovered, and came under Rome in 146 BCE.",
     references: [
-
+    "Robert J. Buck, Boiotia and the Boiotian League, 432-371 B.C. (University of Alberta, 1994)",
+    "John Buckler and Hans Beck, Central Greece and the Politics of Power in the Fourth Century BC (Cambridge University Press, 2008)"
     ]
   },
   "Tibet (1912-1951)": {
@@ -15245,7 +15247,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>In Peru the battle is considered the end of the Spanish American wars of independence. It secured the independence of Peru and ensured that of the other South American states still fighting. Sucre's campaign continued through 1825 in Upper Peru, and the modern Peruvian Army celebrates the anniversary of the battle.</p><p>In Lima, Bolívar summoned the Congress of Panama on 7 December to unite the new independent countries, but only Gran Colombia ratified the project. Four years later Gran Colombia split into the countries that now exist in northern South America, owing to the personal ambitions of many of its generals and the lack of a shared vision of South America as one nation.</p><p>Upper Peru declared its independence on 6 August 1825, and the new state was named República Bolívar in honour of the Liberator, who declined the presidency and gave it to Sucre. A Potosí deputy, Manuel Martín Cruz, proposed that as Rome came from Romulus, Bolivia could come from Bolívar.</p><p>Sucre was made General in Chief of the Army of the Republic by the Congress of Colombia and Grand Marshal of Ayacucho by the Congress of Peru. In 1825 Bolívar published a short life of Sucre in which he called the battle the work of Sucre and wrote that its planning was perfect and its execution divine.</p>",
     summary: "At Ayacucho on 9 December 1824 Sucre's United Liberation Army defeated the royalist army of Viceroy La Serna, who was wounded and captured, and Canterac signed a capitulation. The battle is held in Peru to mark the end of the Spanish American wars of independence, though fighting continued in Upper Peru and at Callao.",
     references: [
-
+    "Timothy E. Anna, The Fall of the Royal Government in Peru (University of Nebraska Press, 1979)",
+    "Guillermo A. Sherwell, Antonio José de Sucre (Gran Mariscal de Ayacucho): Hero and Martyr of American Independence (Byron S. Adams, 1924)"
     ]
   },
   "Battle of Boyacá": {
@@ -15374,7 +15377,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle is called a decisive Hellenic victory that marked the beginning of the end of Persian power. It was the first time the Persian army had been defeated with the King present, and it was the second major battle of Alexander's invasion of the Persian empire and his first encounter with Darius III. Darius, after fleeing, no longer had his family or his treasury, both of which were in Alexander's hands.</p><p>Its shape resembles that of Gaugamela two years later, where Parmenion again held the left wing long enough against superior Persian numbers for Alexander to make his cavalry strike against Darius and break the Persian army. The present-day Turkish city of Iskenderun, close to ancient Issus, bears the Turkish equivalent of Alexandria, a city Alexander founded to commemorate his victory.</p><p>The battle has been pictured by later artists. The German Renaissance painter and printmaker Albrecht Altdorfer made The Battle of Alexander at Issus in 1529, and Jan Brueghel the Elder painted The Battle of Issus in about 1599 to 1600; it hangs in the Louvre. Both works are dated well over a thousand years after the battle.</p>",
     summary: "At Issus on 5 November 333 BCE Alexander the Great's army defeated the Persian army of Darius III on a narrow coastal plain in southern Anatolia. Darius fled, and Alexander captured his family and treasury. Ancient and modern figures for the Persian army differ widely.",
     references: [
-
+    "Waldemar Heckel, The Wars of Alexander the Great, 336–323 B.C. (Taylor & Francis, 2003)",
+    "Arrian, The Campaigns of Alexander (Penguin Books, 1976)"
     ]
   },
   "Battle of Iwo Jima": {
@@ -15543,7 +15547,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>For nearly two centuries Sparta had been a Greek superpower, and in 404 BCE, after its Persian-aided victory over Athens in the Peloponnesian War, it had become the undisputed leader of the Greek world. After Leuctra its hegemony was broken. In the Peloponnese, democratic factions in cities long dominated by Sparta revived, leading to civil strife, local power struggles and shifting alliances. Less than a decade after Leuctra Sparta had lost its Peloponnesian League and half its territory.</p><p>Thebes was the principal beneficiary, and the period 371–362 BCE is widely known as the Theban hegemony. It extended its power in central Greece, and in 370 BCE allied with Elis, Argos and the Arcadian League, which had seceded from the Peloponnesian League. In the winter of 370/69 BCE a Theban-led army invaded Laconia and Messenia. Further invasions in 369 and 366 BCE won Sikyon, Achaean Pellene and all of Achaea. The Second Battle of Mantinea in 362 BCE, in which Epaminondas died, marked the end of the Theban hegemony. Less than thirty years later Thebes suffered utter destruction at the hands of Alexander the Great.</p><p>The Theban victory is commonly attributed to innovations of Epaminondas: the concentration of elite forces on the left, an oblique attack, a refused right wing, forces held in reserve and the integrated use of cavalry and infantry. How revolutionary these were is debatable, but they are commonly thought to have influenced Philip II of Macedon, who lived in Thebes as a hostage between 368 and 365 BCE. Pausanias called it the most famous victory ever won by Greeks over Greeks.</p>",
     summary: "On 6 July 371 BCE the Thebans under Epaminondas defeated a Spartan army under King Cleombrotus at Leuctra after a dispute over renewing the King's Peace. Sparta lost its hegemony over Greece, and Thebes held the leading place for about nine years.",
     references: [
-
+    "John Buckler, The Theban Hegemony, 371–362 BC (Harvard University Press, 1980)",
+    "Robert J. Buck, Boiotia and the Boiotian League, 432–371 B.C. (University of Alberta Press, 1994)"
     ]
   },
   "Battle of Madagascar": {
@@ -15825,7 +15830,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle saw the further ascendancy of Rome in the Hellenistic world and the end of the Antigonid line of kings, whose power traced back to Antigonus Monophthalmus, one of Alexander the Great's Diadochi. It was not the final conflict between the two rivals, but it broke the back of Macedonian power. The battle and its political aftermath mark the effective end of Macedonian independence, although formal annexation was still some years away.</p><p>The battle is often considered a victory of the flexibility of the Roman legion's manipular system over the rigidity of the Macedonian phalanx. The case of the 3,000 Agema peltasts, who kept their cohesion far longer than the regular phalanx, has been taken to show that the training of the troops played an important part in determining both the frontal strength of the pike phalanx and the success of infantry trying to break through the pike wall.</p>",
     summary: "At Pydna on 22 June 168 BCE the legions of the consul Lucius Aemilius Paullus broke the Macedonian phalanx of King Perseus, who fled. The kingdom was dissolved, Perseus was paraded in Rome in chains, and the Antigonid line of kings ended.",
     references: [
-
+    "Paul J. Burton, Rome and the Third Macedonian War (Cambridge University Press, 2017)"
     ]
   },
   "Battle of Raphia": {
@@ -15837,7 +15842,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle was one of the largest of the Hellenistic kingdoms and of the ancient world, and it determined the sovereignty of Coele-Syria, although only until 200 BCE. Ptolemy owed his victory in part to a properly equipped and trained native Egyptian phalanx, which for the first time formed a large proportion of his phalangites and ended his manpower problems.</p><p>The self-confidence the Egyptians gained was credited by Polybius as one of the causes of the secession of Upper Egypt in 207 to 186 BCE under the pharaohs Hugronaphor and Ankhmakis, who created a separate kingdom that lasted nearly twenty years. The battle marks a turning point in Ptolemaic history. The native Egyptian element in the administration and culture of the 2nd century BCE grew in influence, driven in part by the major role Egyptians had played in the battle and in part by the financial pressures on the state, made worse by the cost of the war itself.</p><p>The Memphis stele gives Ptolemy full pharaonic honours in the Greek texts as well as the Egyptian ones for the first time, and this later became the norm.</p>",
     summary: "At Raphia on 22 June 217 BCE the army of Ptolemy IV of Egypt defeated that of Antiochus III of the Seleucid Empire, in a battle where African and Asian elephants met. Egypt kept Coele-Syria, and the large native Egyptian phalanx changed its politics.",
     references: [
-
+    "John D. Grainger, The Syrian Wars (Brill, 2010)"
     ]
   },
   "Battle of Sagrajas": {
@@ -15932,7 +15937,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle brought peace to Africa. Caesar left and returned to Rome on 25 July of the same year. The Optimate cause was not finished, since Labienus, the sons of Pompey, Varus and several others gathered another army in Baetica in Hispania Ulterior. The civil war was not over, and the Battle of Munda was to follow.</p><p>The deaths of Scipio and Cato, of Juba and Petreius, and of Afranius and Faustus Cornelius Sulla removed most of the leadership that had held the African provinces against Caesar. Caesar is reported by Plutarch to have been upset at Cato's suicide.</p><p>The Battle of Thapsus is generally regarded as marking the last large-scale use of war elephants in the West. Legio V Alaudae was awarded an elephant as its symbol for its stand against them.</p>",
     summary: "At Thapsus on 6 April 46 BCE Caesar's twelve legions routed the Optimate army of Scipio and King Juba of Numidia, said to number around 90,000, after the elephants panicked. Scipio, Cato, Juba and Petreius killed themselves soon after, but the civil war went on in Hispania.",
     references: [
-
+    "Adrian Goldsworthy, Caesar's Civil War: 49–44 BC (Osprey Publishing, 2002)",
+    "Pseudo-Caesar, Caesar: Alexandrian war, African war, Spanish war (Harvard University Press, 1955)"
     ]
   },
   "Battle of the Bulge": {
@@ -16023,7 +16029,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle reversed the strategic situation in the Mediterranean. The Royal Navy returned in force and blockaded French and allied ports, and the siege of Malta lasted two years before the French defenders were starved into surrender. British ships played a crucial part in Bonaparte's defeat at the siege of Acre in 1799, after which he returned to France without his army, leaving Kléber in command of Egypt. The Ottoman Empire was encouraged to go to war with France, and the Austrian and Russian empires declared war in 1799 as part of a Second Coalition. A British expeditionary force defeated the remains of the French army in Egypt in 1801.</p><p>Nelson was made Baron Nelson of the Nile and Burnham Thorpe, a title with which he was privately dissatisfied. Each captain received a gold medal, and the Ottoman Emperor Selim III made him a Knight Commander of the new Order of the Crescent. On 29 September 1798 he described his officers as \"We few, we happy few, we band of brothers\", from which grew the idea of the Nelsonic Band of Brothers. Some have called the battle \"arguably, the most decisive naval engagement of the great age of sail\". Edward Ingram noted that the campaign has sometimes been considered a strategic success for France, since Bonaparte was free to continue the war in the Middle East.</p><p>The battle is remembered in cartoons, paintings, poems and plays, among them Felicia Hemans's poem Casabianca of 1826, about the death of the captain's son on Orient. Cleopatra's Needle in London, given by Muhammad Ali of Egypt in 1819, was raised on the Victoria Embankment in 1878.</p>",
     summary: "Between 1 and 3 August 1798 a British fleet under Nelson attacked the French fleet anchored in Aboukir Bay, killed its commander Brueys, and destroyed or captured 11 of its 13 ships of the line. The defeat left Napoleon's army in Egypt cut off and gave Britain control of the Mediterranean.",
     references: [
-
+    "Oliver Warner, The Battle of the Nile (B. T. Batsford, 1960)",
+    "Robert Gardiner (ed.), Nelson Against Napoleon (Caxton Editions, 2001)"
     ]
   },
   "Battle of the Plains of Abraham": {
@@ -16225,7 +16232,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The battle is considered the last stand of the Song dynasty against the Yuan, and it ended the Song. The conquest of the south completed Yuan rule over all of China, which lasted until the Ming under the Hongwu Emperor, when the Chinese regained control of the lost territory from the Mongols.</p><p>The defeat also left a mark on those who had been on the Song side. Pu Shougeng went over to the Yuan, but towards the end of the Yuan dynasty the Yuan Mongols turned against his family and the Muslims and killed his descendants in the Ispah rebellion. Mosques and other buildings of foreign architecture were almost all destroyed.</p><p>At the site a rock was carved in memory of Zhang Hongfan. Many temples were built in the surrounding area in memory of those who lost their lives in the last years of the Song, among them Wen Tianxiang, Lu Xiufu and Zhang Shijie. In the 1980s another memorial was built near Shekou to commemorate Zhao Bing. The Teochew people remember the boy emperor through the preparation of a leafy greens soup, patriotic soup. A museum complex, the Song-Yuan Yamen Sea Warfare Culture Tourist Zone, lies just east of the battle site.</p>",
     summary: "At Yamen on 19 March 1279 a Yuan fleet under Zhang Hongfan overwhelmed the Song fleet, chained together in the bay, after a blockade had cut off its water. The boy emperor Zhao Bing died in the sea, which effectively ended the Song dynasty.",
     references: [
-
+    "James Waterson, Defending Heaven: China's Mongol Wars, 1209–1370 (Casemate Publishers, 2013)"
     ]
   },
   "Battle of Zama": {
@@ -16609,7 +16616,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Roman Barcino survives in the layout of the historic centre, where the Roman grid plan is still visible in the Barri Gòtic, in fragments of the Roman walls built into the cathedral, and in the remains displayed underground at Plaça del Rei by the Museum of the History of Barcelona. The Eixample of Cerdà, imposed by the Spanish government after the city council had given the design of the extension to another architect, became the form of the modern city.</p><p>Catalan modernisme left an important legacy between 1885 and 1950. The work of Antoni Gaudí includes the Sagrada Família, under construction since 1882 and financed by private donations; Park Güell, the Palau Güell and Casa Milà were inscribed as a World Heritage Site in 1984, with four more works added in 2005. The Palau de la Música Catalana and the Hospital de Sant Pau, by Lluís Domènech i Montaner, were inscribed in 1997. Mies van der Rohe's Barcelona Pavilion of 1929 was torn down in 1930, and a re-creation was built in 1986.</p><p>Under Franco the use of Catalan in public life was suppressed, and large-scale immigration from Andalusia, Murcia and Galicia followed. After the demonstrations of 11 September 1977 autonomy was restored, and the Olympic Games of 1992 brought the demolition of industrial buildings along the sea-front and the creation of 3 km of beach. Barcelona is now the capital of Catalonia and the second largest city of Spain, with about 1.7 million people.</p>",
     summary: "Barcelona, on the Mediterranean coast of north-eastern Spain, grew from an Iberian settlement into the Roman colony of Barcino and later the seat of the Counts of Barcelona. It became a great port of the Crown of Aragon and an industrial city, and is the capital of Catalonia.",
     references: [
-
+    "Felipe Fernández-Armesto, Barcelona: A Thousand Years of the City's Past (Oxford University Press, 1992)",
+    "Stephen P. Bensch, Barcelona and Its Rulers, 1096-1291 (Cambridge University Press, 2002)",
+    "Luis R. Corteguera, For the Common Good: Popular Politics in Barcelona, 1580-1640 (Cornell University Press, 2002)",
+    "Robert Hughes, Barcelona (Knopf Doubleday Publishing Group, 2011)"
     ]
   },
   "Kraków": {
@@ -17109,7 +17119,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Portuguese, Dutch and British each left marks on the city. The Dutch Square is surrounded by Dutch buildings such as the Stadthuys and Christ Church, and the Portuguese traces are mostly the Porta de Santiago and St Peter's Church. The British dismantled the old fort and made rules for infrastructure that produced back alleys, back yards, fire escapes and pedestrian arcades. The historic central area lies near the old coastline, with St Paul's Hill and the ruins of the Portuguese fortress and the Dutch Square on the eastern bank of the river and the old Chinatown on the western.</p><p>The communities that grew from the city's history keep their traditions: the Peranakan Chinese in Chinatown, the Chitty and the Kristang, whose Portuguese Settlement is the centre of Portuguese culture, with many Eurasians descended from Portuguese men and local women. The Kuomintang Cenotaph on Bukit Cina commemorates thousands of Chinese in Malacca who were killed by the Japanese during the occupation. The Padang Pahlawan is the site where Tunku Abdul Rahman made his first announcement of independence.</p><p>Malacca was given the title of Historical City on 15 April 1989, was granted city status on 15 April 2003, and on 7 July 2008 was listed, with George Town in the north of the peninsula, as a UNESCO World Heritage Site. Its council area was set at 270 square kilometres after land reclamation carried out since 1974, and the city today is the political and economic centre of the state of Malacca.</p>",
     summary: "Malacca City, on the Strait of Malacca, was founded by the Sumatran prince Parameswara in 1396, and became a great entrepôt protected by Ming China. The Portuguese took it in 1511, the Dutch in 1641 and the British in 1825. It is the capital of the Malaysian state of Malacca.",
     references: [
-
+    "Peter Borschberg, The Melaka Empire, c.1400–1528 (Brill, 2019)",
+    "R. J. Wilkinson, The Malacca Sultanate (The Malayan Branch of the Royal Asiatic Society, 1912)"
     ]
   },
   "Bangkok": {
@@ -17409,7 +17420,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Khartoum was largely destroyed in 1885, and what stands from the next period includes the street plan, the rebuilt mosques, the Governor-General's Palace and Gordon Memorial College, now the University of Khartoum. Its architecture reflects the history of the city since the early 1820s and is marked by native Sudanese, Turkish, British and modern buildings. The Republican Palace Museum stands in the former Anglican All Saints' cathedral beside the old Presidential Palace, and the National Botanical Garden in the Mogran district is one of the oldest in Africa.</p><p>As capital of independent Sudan, Khartoum hosted the Organization of African Unity summit of 18 to 22 July 1978, the African Union summit of January 2006 and the Arab League summit of March 2006. In July 2020 activists demanded that al-Zibar Basha street be renamed, after al-Zubayr Rahma Mansur, a slave trader; the street leads to the military base where the 2019 massacre took place. Literary works and Arabic poetry have taken the city's movement, political instability and social change as their subject.</p><p>Khartoum is today the capital and most populous city of Sudan and of Khartoum State. With Khartoum North and Omdurman it forms Greater Khartoum, the largest urban area in Sudan, with an estimated population of 7.1 million people.</p>",
     summary: "Khartoum, at the meeting of the Blue and White Niles, was founded in 1821 as an Egyptian army outpost. It fell to the Mahdists in 1885, was rebuilt as the capital of Anglo-Egyptian Sudan after 1898, and became the capital of independent Sudan in 1956.",
     references: [
-
+    "Michael Asher, Khartoum: The Ultimate Imperial Adventure (Penguin, 2006)"
     ]
   },
   "Mexico City": {
@@ -17586,7 +17597,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Honolulu holds the buildings of the monarchy. ʻIolani Palace, Aliʻiōlani Hale and St. Andrew's Cathedral were raised by the kings of the nineteenth century, and the statue of Kamehameha I stands in the Capitol District. The Bishop Museum keeps the largest collection of Hawaiian and Pacific artifacts in the world.</p><p>The city is today the capital and most populous city of the state of Hawaii and the county seat of the City and County of Honolulu, which covers its part of the southeast coast of Oʻahu. The Urban Honolulu census area has an area of 68.4 square miles (177.2 square kilometres), and the population was 350,964 at the census of 2020, up from 337,256 in 2010. The metropolitan area, which takes in all of Oʻahu, had 1,016,508 people in 2020.</p><p>The harbour that gave Honolulu its name is still its port, and the harbour at Pearl Harbor nearby remains a major base of the United States Navy. The city's mix of Asian, Western and Pacific peoples shows in its population, and the National Memorial Cemetery of the Pacific lies in Punchbowl Crater. Waikiki, once the residence of Kamehameha I, is now a district of the city.</p>",
     summary: "Honolulu, on the southeast coast of Oʻahu, was a Polynesian settlement by the 11th century and grew around its harbour in the early 19th. It became the capital of the Hawaiian Kingdom in 1845 and of the territory and state of Hawaii after the overthrow of 1893 and annexation in 1898.",
     references: [
-
+    "Laura Fish Judd, Honolulu, sketches of life, social, political, and religious, in the Hawaiian Islands from 1828 to 1861 (A.D.F. Randolph & Co., 1880)"
     ]
   },
   "The Republic": {
@@ -17598,7 +17609,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Readers in the 20th century drew very different conclusions. Mussolini admired the Republic and often read it for inspiration, and it contains ideas that fascism promoted, such as rule by an elite and the militarisation of a nation through a class of warriors, though Plato was an idealist focused on justice and morality, while fascism was realist, focused on political goals. Martin Luther King Jr. named the Republic as the one book, apart from the Bible, that he would want on a desert island.</p><p>Critics disagreed on its purpose. Karl Popper, in The Open Society and Its Enemies of 1945, called Plato's state a totalitarian dystopia and held that it was meant as a topical political manifesto; Bertrand Russell argued that it was meant as a practical form of government, and G. A. Cohen that it was not totalitarian in the strict sense. Gadamer, Leo Strauss and Allan Bloom read it as a heuristic utopia or a learning exercise, and Voegelin considered Popper's reading a gross misunderstanding. Others read the city as an analogy for the individual soul. Aldous Huxley's Brave New World has been compared to it, and Louis Andriessen composed De Staat on its text in the early 1970s.</p>",
     summary: "The Republic is Plato's Socratic dialogue of about 375 BCE on justice, in which Socrates and others describe a hypothetical just city ruled by philosopher-kings and compare it with the soul. It was taken up by later philosophers and remains disputed as to its purpose.",
     references: [
-
+    "G. R. F. Ferrari (ed.), The Cambridge Companion to Plato's Republic (Cambridge University Press, 2007)",
+    "Allan Bloom, The Republic of Plato. Translated, with notes and an interpretive essay (Basic Books, 1991)",
+    "C.D.C. Reeve, Philosopher-Kings: The Argument of Plato's Republic (Princeton University Press, 1988)",
+    "Stanley Rosen, Plato's Republic: A Study (Yale University Press, 2005)"
     ]
   },
   "Histories of Herodotus": {
@@ -17766,7 +17780,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Four full English translations have been made from the third edition. The first, by Andrew Motte in 1729, was the basis of a modernised version of 1934 under Florian Cajori's name. I. Bernard Cohen, Anne Whitman and Julia Budenz published a new translation in 1999, after Cohen criticised the 1934 version. Charles Leedham-Green published another with Cambridge University Press in 2021. In 1739 to 1742 two Minim priests, Thomas LeSeur and François Jacquier, produced an annotated edition, often called the Jesuit edition, which was reprinted more than once in Scotland in the 19th century. Émilie du Châtelet translated all three books into French, with a commentary that applied calculus to Newton's most controversial theories, and hers remains the standard French translation.</p><p>The sequence of definitions in the Principia is recognisable in many textbooks today, and its four Rules of Reasoning in Philosophy have been described as the basis of modern approaches to science. In 1977 the Voyager spacecraft carried a picture of a page of the Principia on the Golden Record, and in 2014 the astronaut Tim Peake named his mission to the International Space Station Principia after the book.</p>",
     summary: "The Principia is Isaac Newton's Latin work of 1687 on the mathematical principles of natural philosophy, setting out his laws of motion and law of universal gravitation. Prompted by Edmond Halley and published at his expense, it was revised in 1713 and 1726 and translated many times.",
     references: [
-
+    "Isaac Newton, The Mathematical Principles of Natural Philosophy, Volume I (B. Motte, 1729)"
     ]
   },
   "On the Origin of Species": {
@@ -18348,7 +18362,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Grand Canal has been upgraded to serve as the eastern route of the South-North Water Diversion Project, which pumps water from the Yangtze at Jiangdu near Yangzhou, repumps it through 23 stations to the watershed at Nanwang and carries it by gravity to reservoirs in Tianjin. Industrialisation left the canal greatly polluted: by the 1990s barge crews could tell when they neared Hangzhou by the stench of the black water, and fishermen on Dongping Lake objected when water from the Yangtze appeared to kill fish. In the 21st century efforts to improve conditions have increased. Around Hangzhou a $250 million restoration project begun in 2001 improved water quality until the water no longer produced a noticeable odor and could support some fauna.</p><p>On 22 June 2014 UNESCO's World Heritage Conference listed the Grand Canal as a World Heritage Site, a complex of 31 sections and a number of accessory heritage sites. The China Grand Canal Museum opened in 2021. Within China the canal is credited with enabling cultural exchange and political integration between north and south and with serving as the economic lifeline of indigenous trade, and rulers used it for tours of inspection: the Kangxi and Qianlong emperors made twelve trips to the south, on all occasions but one reaching Hangzhou. At Tongzhou, where the modern canal stops, a Grand Canal Cultural Park has been built.</p>",
     summary: "The Grand Canal is a system of linked canals in North and East China, begun with the Han Canal in 486 BCE and completed by Emperor Yang of Sui in 609. It carried grain and trade between north and south for centuries, was broken by floods and shifts of the Yellow River, and was listed as a World Heritage Site in 2014.",
     references: [
-
+    "Joseph Needham, Science and Civilisation in China: Physics and physical technology. Civil engineering and nautics (Cambridge University Press, 1971)"
     ]
   },
   "Mogao Caves": {
@@ -18853,7 +18867,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Within a decade of its completion Genji had been distributed through the provinces; Emperor Ichijō had it read to him, and by 1021 all the chapters were known to be complete. Within a century it was regarded as a classic, and as early as the 12th century it was required reading for court poets and was studied by scholars who produced authoritative versions and criticism. Fujiwara no Teika published her poems in 1206. Edwin Reischauer writes that Genji, written in kana, \"was the outstanding work of the period\". Donald Keene calls it the \"supreme work of Japanese fiction\" and argues that she developed the monogatari form far beyond its bounds, while Shively sees as its themes \"the tyranny of time and the inescapable sorrow of romantic love\".</p><p>In 1673 Kumazawa Banzan argued that her writing was valuable for its sensitivity, and in the 17th century women were encouraged to read her books. Genji was copied and illustrated as early as a century after her death: the Genji Monogatari Emaki, a handscroll of the 12th century, is dated between 1110 and 1120. Artists such as Hiroshige, Kiyonaga and Utamaro illustrated editions, and ukiyo-e prints put the illustrations within reach of samurai and commoners. Dowry sets decorated with scenes from Genji were popular among noblewomen, and she was often painted at Ishiyama Temple, looking at the Moon.</p><p>Waley's translation was published in 1933, and reviewers compared Genji to Austen, Proust and Shakespeare. Kyoto held a year-long celebration of its thousandth anniversary in 2008.</p>",
     summary: "Murasaki Shikibu (c. 973 – c. 1014 or 1025) was a lady-in-waiting at the Heian court who, from a learned Fujiwara household, wrote The Tale of Genji, a diary and a collection of poems. Her husband died after about two years of marriage, and scholars still disagree about when she died.",
     references: [
-
+    "Richard Bowring (ed.), The Diary of Lady Murasaki (Penguin, 1996)",
+    "Haruo Shirane, The Bridge of Dreams: A Poetics of \"The Tale of Genji\" (Stanford University Press, 1987)"
     ]
   },
   "Empress Dowager Cixi": {
@@ -19735,7 +19750,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Tenrikyo's practice is built on its services. The daily service, the Otsutome, is performed twice a day, and can be done anywhere so long as the practitioner faces the direction of the Jiba. Its purpose, as taught by Nakayama, is to sweep away the Eight Mental Dusts: miserliness, covetousness, hatred, self-love, grudge-bearing, anger, greed and arrogance. The monthly service, the Tsukinamisai, is a performance of the entire Mikagura-uta; at the Jiba it is held on the 26th of every month, the day of the revelation in 1838. Instruments include the hyoshigi, chanpon, surigane, taiko, shamisen, kokyū and koto, and the performers include three men and three women dancers and a singer.</p><p>Hinokishin, \"daily service\", is a spontaneous act of gratitude for being allowed to borrow one's body from God the Parent, done without thought of compensation. It can range from helping someone to a simple smile, and encouraged examples include cleaning public bathrooms and parks. The Divine Grant of Sazuke is a healing prayer received by attending the nine Besseki lectures, after which a person is considered a Yoboku, \"useful timber\".</p><p>Tenrikyo's followers number over a million in Japan today, and its hospitals, universities, schools and relief corps are among the institutions it maintains. Its followers include the writer Avram Davidson and the singer Ayaka Hirahara.</p>",
     summary: "Tenrikyo is a Japanese new religion that arose from the teachings of Nakayama Miki, whom followers call Oyasama and regard as the Shrine of God through whom God the Parent was revealed in 1838. Its aim is the Joyous Life, practised through hinokishin and the Service, and it counts 1,121,541 followers in Japan in 2025.",
     references: [
-
+    "Robert S. Ellwood, Tenrikyo, a Pilgrimage Faith: The Structure and Meanings of a Modern Japanese Religion (Tenri University Press, 1982)",
+    "Tenrikyo Church Headquarters, The Doctrine of Tenrikyo (Tenrikyo Church Headquarters, 1993)",
+    "Tenrikyo Church Headquarters, The Life of Oyasama, Foundress of Tenrikyo (Tenrikyo Church Headquarters, 1996)"
     ]
   },
   "Samaritanism": {
