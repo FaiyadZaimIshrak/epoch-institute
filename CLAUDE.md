@@ -4035,6 +4035,13 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
   22 texts (a sentence left without its subject or antecedent). Fars: Wikipedia's "defeated in 333 BC" left without a year.
 - **Wrong links in the new texts:** 18 pairs in entry-more-nolink.tsv ("Argos" the city linked the ship Argo, "the Cortes"
   the town of Corte, "Department" the French département, "Hazaras" the region Hazara).
+- **Pictures (29 Nov):** 139 of the 370 without one (scripts/entries/c2: list.tsv, cands.json, picks.txt), chosen on
+  contact sheets and then by each file's name (13 dropped there: a 5-mina weight for the talent, clay cones from a paper
+  museum for Isin, Ngoni warriors for the Nguni, a lake for the Kızılırmak). None for the Hijra (its miniature may show
+  Muhammad) or Zoroaster. Four were entries of added-entries.json already applied: they needed "pictures" rows, whose
+  credit keys there are artist, licence, source.
+- **Seen and left:** "Argos" links the ship Argo on 82 pages (descriptions; the city's entry has no row that wins): move
+  the name with a "drop" and a pattern, then rescan, in the round that folds the duplicates.
 - **Found and not done:** 37 of the unconfirmed entries share their subject with an entry that holds the article (amir and
   emir, legion and roman-legion, sind and sindh, pippin- and pepin-of-herstal, scilurus and skilurus …): c2\dupes.txt.
   About 28 are true duplicates for fold-entry.js; crusade/crusades, persia/iran, phoenicians/phoenicia and the like are
