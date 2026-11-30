@@ -1,0 +1,79 @@
+# The first word of a page's own two-word name ("Berlin" in "Berlin Wall") is linked only when the page is not a
+# person's and the word is a place entry (build-pages.ps1 LinkDesc, $OWNTWONO). The pairs here are the exceptions,
+# read by eye on 30 Nov 2026: host entry TAB the place not linked TAB why.
+anatolia	asia	Asia Minor is not the continent
+africa-nova	africa	the Roman province, not the continent
+battle-of-ain-jalut	ain	Ain is "spring" in Arabic, not the French department
+ain-farah	ain	as above
+ain-mallaha	ain	as above
+benin-bronzes	benin	the kingdom in Nigeria, not the present-day country
+benin-city	benin	as above
+benin-empire	benin	as above
+dahomey-amazons	benin	the kingdom of Dahomey, not the present-day country
+ghana-empire	ghana	the medieval empire lay elsewhere than the present-day country
+kitab-al-farq	kitob	Kitab is "book", not the town in Uzbekistan
+kitab-ghanja	kitob	as above
+kitab-al-itibar	kitob	as above
+porto-ercole	porto	Porto is "port", not the Portuguese city
+puerto-alonso	porto	as above
+porto-longone	porto	as above
+porto-torres	porto	as above
+pemba-mozambique	porto	as above
+battle-of-porto-bello	porto	as above
+gran-sasso	esztergom	Gran is "great", not Esztergom's German name
+valira	esztergom	as above
+gran-chaco	esztergom	as above
+hamar-weyne	hamar	a quarter of Mogadishu, not the Norwegian town
+monte-cavo	mons	Mons is "mount", not the Belgian city
+mount-pilgrim	mons	as above
+perth-amboy	perth	the town in New Jersey, not the Australian city
+tui-viti	tui	Tui is a title, not the Galician town
+tui-lau	tui	as above
+yale-university	ial	the university, not the Welsh commote
+goa-gajah	goa	a cave in Bali, not the Indian region
+chach-nama	tashkent	Chach of Sindh, not Tashkent's old name
+newcastle-west	newcastle-upon-tyne	the Irish town
+volta-redonda	volta-river	the Brazilian city
+astana-gede	astana	a site in Java, not Kazakhstan's capital
+astana-cemetery	astana	the cemetery at Turfan
+alor-setar	aror	the Malaysian city, not Aror in Sindh
+lodi-vecchio	laus	Laus Pompeia, not the Greek city of Laus
+northern-thai-language	kham	Kham Mueang, not the Tibetan region
+firozpur-jhirka	firozpur	another town
+angkor-borei	angkor	another site
+ionian-sea	ionia	the sea west of Greece, not Ionia in Anatolia
+ionian-academy	ionia	of the Ionian Islands
+kalyan-minaret	kalyan	the minaret at Bukhara, not the Indian city
+spanish-town	spain	the town in Jamaica
+spanish-flu	spain	a name, not a place of origin
+sunda-kelapa	sunda-strait	the port of the Sunda kingdom
+surat-thani	surat	the Thai city
+kestros	aksu	the river in Anatolia, not the city in Xinjiang
+norfolk-island	norfolk	the Pacific island
+york-factory	york	the trading post on Hudson Bay
+medina-elvira	medina	medina is "city", not Medina in the Hejaz
+shibam-kawkaban	shibam	another Shibam
+chad-gadya	chad	Aramaic "one little goat", not the country
+havana-hopewell-culture	havana	Havana in Illinois
+georgia-salzburgers	georgia	the American colony, not the country in the Caucasus
+alexandria-eschate	alexandria	Alexandria the Furthest, not the city in Egypt
+cartagena-manifesto	carthago-nova	Cartagena de Indias, not Cartagena in Spain
+liechtenstein-castle	liechtenstein	the castle in Austria, not the principality
+maryland-county	maryland	the county in Liberia
+florida-parishes	florida	parishes of Louisiana
+niger-bend	niger	the river, not the country
+niger-delta	niger	as above
+niger-river	niger	as above
+tisza-party	tisza	a party, not the river
+lalitpur-district	lalitpur	the district may be another Lalitpur
+kasimov	gorodets	Gorodets Meshchersky, another town
+tongeren	atuatuca	Atuatuca Tungrorum; the stronghold's site is not settled
+ganden-phodrang	ganden-monastery	the government, named after a residence at Drepung
+ilisu-dam	ilisu	the dam in Turkey, not the village in Azerbaijan
+arras-culture	arras	named after Arras in Yorkshire
+warwick-patent	warwick	named after the Earl of Warwick
+warwick-patent	warwick-rhode-island	as above
+arabia-petraea	arabian-peninsula	the Roman province, not the peninsula
+moldova-river	moldova	the river in Romania; the republic is named further on
+acre-war	acre	Acre in South America, not the port in the Levant
+matanzas-inlet	matanzas	the inlet in Florida, not the Cuban city

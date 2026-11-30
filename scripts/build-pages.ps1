@@ -633,7 +633,8 @@ Say "link patterns: $nPat (keywords $($KW.Count))"
 # A person's own name on their own page. $OWNRUN: the entry's names as runs of words (' Josiah Wedgwood | Wedgwood '),
 # brackets and a relation's tail ('Mary, mother of Jesus' is ' Mary ') left out. $OWNKEEP: scripts/own-name-links.tsv, the
 # pairs where such a run does mean another person. $OWNCUE: a kinship phrase just before the name ('son of the governor').
-$OWNRUN = @{}; $OWNKEEP = @{}
+$OWNRUN = @{}; $OWNKEEP = @{}; $OWNTWONO = @{}
+if (Test-Path "$Repo\scripts\own-two-nolink.tsv") { foreach ($l in [IO.File]::ReadAllLines("$Repo\scripts\own-two-nolink.tsv", $U8)) { if ($l -and $l[0] -ne '#') { $c = $l.Split("`t"); if ($c.Count -ge 2) { $OWNTWONO[$c[0] + '|' + $c[1]] = 1 } } } }
 if (Test-Path "$Repo\scripts\own-name-links.tsv") { foreach ($l in [IO.File]::ReadAllLines("$Repo\scripts\own-name-links.tsv", $U8)) { if ($l -and $l[0] -ne '#') { $c = $l.Split("`t"); if ($c.Count -ge 2) { $OWNKEEP[$c[0] + '|' + $c[1]] = 1 } } } }
 $OWNKIN = 'son|daughter|grandson|granddaughter|nephew|niece|father|mother|brother|sister|uncle|aunt|cousin|wife|husband|grandfather|grandmother'
 $OWNCUE = [regex]('\b(?:(?:' + $OWNKIN + '|widow|heir|successor|descendant) (?:of|to)|(?:[Hh]is|[Hh]er) (?:[a-z]+ ){0,2}(?:' + $OWNKIN + '),?)(?: [^\s.,;:]+){0,4} $')
@@ -676,7 +677,9 @@ function LinkDesc([string]$text, [string]$self, $ctx) {
       # a match by the plural ("Argo" + s): it gives way to an entry named exactly so, and to the page's own name
       $plm = [int]([bool]$c.pl -and $m.Length -eq $c.pl + 1 -and $m.Value.EndsWith('s'))
       if ($plm -and $ownEx.Contains("${s0}:$e0")) { $sl = $null }
-      if ($ownTwo.ContainsKey($s0) -and $ownTwo[$s0] -eq $e0) { $sl = $null }
+      # ... unless the page is not a person's and the word is a place ("Berlin" in "Berlin Wall", "Aachen" in "Aachen
+      # Cathedral"; 30 Nov 2026), the pairs of scripts/own-two-nolink.tsv excepted ("Ain" in "Ain Jalut")
+      if ($ownTwo.ContainsKey($s0) -and $ownTwo[$s0] -eq $e0 -and -not ($sl -and -not $script:OWNTWOALL -and -not $ownP -and $BY.ContainsKey($sl) -and $BY[$sl].type -eq 'place' -and -not $OWNTWONO.ContainsKey($self + '|' + $sl))) { $sl = $null }
       $cands.Add([pscustomobject]@{ s = $s0; e = $e0; slug = $sl; q = $q++; plm = $plm })
     }
   }
@@ -1433,10 +1436,12 @@ foreach ($e in $ENT) {
   [void]$body.Append('<div class="enc-body"><p class="enc-desc">' + $descHtml + '</p>' + $fig + "</div>`n")
   if ($EMORE.ContainsKey([string]$e.slug)) {   # the entry told in more detail (scripts/entry-more.json), gold-linked like the description
     $emH = New-Object Text.StringBuilder
+    $script:OWNTWOALL = $true   # in the longer text MoreUnlink would take "[Mexico] City" off again and the later mentions would stay plain
     foreach ($emS in $EMORE[[string]$e.slug]) {
       [void]$emH.Append('<h2 class="enc-more-h">' + (Hx ([string]$emS[0])) + '</h2>')
       foreach ($emP in $emS[1]) { [void]$emH.Append('<p>' + (MoreUnlink (LinkDesc ([string]$emP) $e.slug (EncYears $e.dates)) ([string]$e.slug)) + '</p>') }
     }
+    $script:OWNTWOALL = $false
     $emW = $EWD[[string]$e.slug]
     if ($emW) { [void]$emH.Append('<p class="enc-more-src">This account follows the Wikipedia article “' + (Hx $emW[0]) + '” (CC BY-SA 4.0), linked under Read further below.</p>') }
     [void]$body.Append('<section class="enc-more">' + $emH.ToString() + "</section>`n")

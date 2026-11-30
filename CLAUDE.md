@@ -4089,8 +4089,16 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
   Astana Cemetery to Kazakhstan's capital); some were right (Aachen Cathedral, Berlin Wall, Munich Agreement, Oslo
   Accords). Where the text names the place again, that mention now links (about 75 pages); on 263 pages the entry is
   no longer linked. Names of three words and more are untouched (Hastings on the Battle of Hastings).
-- Seen and left: the pair ottokar-ii-of-bohemia → frederick-ii-holy-roman-emperor in entry-more-nolink.tsv also takes
-  off the one right link there ("Emperor Frederick II").
+- **The rule narrowed (30 Nov 2026; the user: "do what's best"):** the first word links again when the page is not a
+  person's and the word is a PLACE entry (Berlin Wall, Aachen Cathedral, Munich Agreement, Nile Delta); in the longer
+  texts it stays plain as before ($script:OWNTWOALL: MoreUnlink would take "[Mexico] City" off again and the later
+  mentions would stay unlinked); the 77 pairs of
+  scripts/own-two-nolink.tsv (host, place, why; read by eye from the 537 such pairs) stay plain: "Ain" in Ain Jalut,
+  "Porto" in Porto Torres, "Gran" in Gran Chaco, Benin City and the Benin Bronzes as the present-day country, "Asia"
+  in Asia Minor. A new entry with such a name: read whether its first word is a place entry and add the pair if wrong.
+- Ottokar II's pair is gone from entry-more-nolink.tsv: his longer text names the duke "Frederick the Quarrelsome", so
+  "Emperor Frederick II" links. The day event of 19 August says "her husband, the king of France" (Francis II of
+  France has no entry and the name went to the emperor).
 - **References from a profile's own entry** (scripts/kinds/refs-from-entries.js list | write; refs3/picks.tsv): the works
   entry-sources.json holds for the profile's own entry, chosen by eye: 12 more profiles; 82 still have none.
 - **References from every book an article names** (scripts/kinds/refs-from-wikitext.js list | write; refs4/picks.tsv,
