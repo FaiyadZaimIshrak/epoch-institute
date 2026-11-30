@@ -109,7 +109,7 @@
 
 <script src="/shared-nav.js"></script>
 <script src="/maps/atlas-data.js?v=bba1c9e163"></script>
-<script>var ATLAS_GLOBE_SRC = '/maps/globe-land.js?v=a9637d50b2', ATLAS_YEARS_SRC = '/data/years.json?v=ff53bfd305', ATLAS_BORN_SRC = '/data/born-near.json?v=4e91f371c3', ATLAS_SONGS_SRC = '/data/songs-by-country.json?v=903d9adb51';</script>
+<script>var ATLAS_GLOBE_SRC = '/maps/globe-land.js?v=a9637d50b2', ATLAS_YEARS_SRC = '/data/years.json?v=ff53bfd305', ATLAS_BORN_SRC = '/data/born-near.json?v=40bf592563', ATLAS_SONGS_SRC = '/data/songs-by-country.json?v=903d9adb51';</script>
 <script src="/atlas.js?v=12"></script>
 <script>initNav('atlas');</script>
 </body>

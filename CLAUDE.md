@@ -793,6 +793,12 @@ description cut at a sentence, canonical, Open Graph, BreadcrumbList + Article J
   or century is never a firm year, so they join the century and people pages but no year page). Left undated on
   purpose: founders and rulers dated only by tradition or a chronicle (Cerdic, Yadega, Queen Amina, Tuanku Gocah
   Pahlawan), people whose dates scholars dispute (Hartapu, Salim Suwari) and the legendary. 275 left.
+  30 Nov 2026: 24 more whose description gives the century in words ("in the fourteenth century BCE": the earlier
+  rounds had searched for digits), each "fl." with birth "-" (Tushratta, Kashta, Caiaphas, the jurists Gaius and
+  Paulus, Dhu Nuwas, Nyatsimba Mutota …). Wikidata's dates for the 234 undated entries with a confirmed article were
+  read beside each text (work folder %LOCALAPPDATA%\epoch-tools\dates: wd.js, cand.js, add.js) and gave nothing more:
+  an "or" date, a traditional date or a millennium is no date. 279 people and 70 events are undated (later waves had
+  added undated people), nearly all legendary, biblical, festivals or dated only by tradition.
 - New entries since Nov 2026 (A7, scripts/entries/): candidates from what the site names and lacks
   (harvest-names.js: proper names in the profiles of the newer kinds; the ladders' MISSING lines; the speeches' gaps),
   prepare-list.js (titles through redirects, a slug as toSlug makes it, subjects that have an entry dropped),
@@ -2876,7 +2882,7 @@ with the English beside them (never a withheld song's or one under a caution not
 lines and the song's own name in its script, large and faint, at the right, no drawn melody; types, languages and region
 as chips; a long name is drawn faint only up to 8 characters), and the words of Ninkasi and the Kesh Temple Hymn (ETCSL).
 (Done 7 Nov 2026) Yoruba religion has section pictures in five sections now, from the orisha entries of wave a7y.
-275 people of the encyclopedia still have no dates (8 Nov 2026: 147 dated from their own descriptions, 12 Nov: 41 more by decade or century; legendary and biblical figures, and people whose Wikidata dates are
+279 people of the encyclopedia still have no dates (8 Nov 2026: 147 dated from their own descriptions, 12 Nov: 41 more by decade or century, 30 Nov: 24 more by a century written in words; legendary and biblical figures, and people whose Wikidata dates are
 missing or doubtful; scratchpad r6/dates-decisions.tsv): an undated person is on no century or people page and in no
 year's births and deaths.
 Found in the R9 checks (29 Oct 2026), not fixed yet:
