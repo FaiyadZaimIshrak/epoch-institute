@@ -590,7 +590,7 @@ section { scroll-margin-top: 60px; }
 .nav-logo-img { height: 36px; width: auto; display: block; }
 .nav-logo-text { font-family: var(--font-display); font-size: 14px; letter-spacing: 0.16em; color: var(--gold); transition: color 0.2s; }
 .nav-logo:hover .nav-logo-text { color: var(--gold-light); }
-.logo-e { display: inline-block; height: 0.86em; width: 0.704em; fill: currentColor; vertical-align: -0.035em; margin: 0 0.07em 0 -0.05em; overflow: visible; }
+.logo-e { display: inline-block; height: 0.6em; width: 0.491em; fill: currentColor; vertical-align: -0.012em; margin: 0 0.09em 0 0; overflow: visible; }
 .nav-links { display: flex; gap: 32px; }
 @media (min-width: 769px) {
 .nav-links { position: absolute; left: 50%; transform: translateX(-50%); width: max-content; white-space: nowrap; }

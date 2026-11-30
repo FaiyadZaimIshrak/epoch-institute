@@ -17,7 +17,9 @@
 - **The wordmark** is THE, that outline (svg.logo-e, fill currentColor; .logo-e in shared.css), POCH INSTITUTE: the
   header's face, Cinzel, has no lower case. shared-nav.js LOGO_E (header a.nav-logo with an aria-label, footer
   span.footer-logo role="img"), scripts/posters/poster.html BRAND, share-card.js brand() (Path2D; share-card.js?v=7).
-  In a Cinzel heading the typed name shows its e as a small capital; that is left so.
+  In a Cinzel heading the typed name shows its e as a small capital; that is left so. The e is drawn at x-height
+  (0.6em: lower than the capitals, on their baseline): the first release drew it taller than the capitals and the
+  user found it "weird and out of place". The home page's name line (p.home-kicker) uses the same outline.
 - **The story** is on /about#name ("Why a small e") and in essay 15, "The Number in the Name: Ibn Khaldun, the
   Constant e and the Lifespans of States". Its figures come from scripts/tools/essay-numbers-4.js: the 2,303 ended
   monarchies of the register stand at each age within a percentage point of e^(-age / mean life), and the share ending

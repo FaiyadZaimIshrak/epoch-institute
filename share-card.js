@@ -35,7 +35,7 @@ var EpochCard = (function () {
   // the wordmark, centred on x: THE, the emblem's italic e as an outline (scripts/tools/make-logo.js), POCH INSTITUTE
   var LOGO_E = 'M183 8Q113 8 70.5 -34Q28 -76 28 -148Q28 -206 48.5 -259Q69 -312 104.5 -353.5Q140 -395 187 -419.5Q234 -444 287 -444Q342 -444 370 -420.5Q398 -397 398 -363Q398 -339 384.5 -315Q371 -291 340.5 -266.5Q310 -242 258 -215.5Q206 -189 129 -161L129 -210Q187 -233 223 -256.5Q259 -280 275.5 -304.5Q292 -329 292 -355Q292 -372 282 -382.5Q272 -393 254 -393Q227 -393 201.5 -365Q176 -337 159.5 -287.5Q143 -238 143 -173Q143 -124 164.5 -99Q186 -74 221 -74Q246 -74 280.5 -89.5Q315 -105 347 -145L375 -104Q334 -48 282 -20Q230 8 183 8Z';
   function brand(c, x, y, px, size) {
-    var a = 'THE '.split(''), b = 'POCH INSTITUTE'.split(''), k = 0.92 * size / 452, ew = 370 * k, w = ew + px, s;
+    var a = 'THE '.split(''), b = 'POCH INSTITUTE'.split(''), k = 0.6 * size / 452, ew = 370 * k, w = ew + px, s;
     if (typeof Path2D !== 'function') return spaced(c, 'THE ePOCH INSTITUTE', x, y, px, 'center');
     a.concat(b).forEach(function (ch) { w += c.measureText(ch).width + px; }); w -= px;
     s = x - w / 2; c.textAlign = 'left';
