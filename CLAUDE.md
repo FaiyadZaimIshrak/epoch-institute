@@ -2874,6 +2874,12 @@ Found while building the social ladders (30 Oct 2026), not done yet:
   trades), "magnates" (Polish-Lithuanian), "Mahdi" (the messianic figure, also the caliph al-Mahdi). "Gao" was
   handled on 6 Nov 2026: the bare name is a profile-only form on the six profiles where it is the Malian city, the
   pattern elsewhere is "Gao, Mali", and the state texts' Chinese Gao were unlinked.
+30 Nov 2026: performances for 20 of the 39 songs that had none (anthems sung by choirs on their own channels, Topic
+releases, the Longest Johns' Wellerman, Pedro Infante's Las Mañanitas, Rachid Taha's Ya Rayah; the Marcha Real by a
+band, as it has no words). Still without, on purpose: the ancient texts, the Ghost Dance songs, the Horst-Wessel-Lied
+and the regime songs with only re-uploads; and All Hail, Liberia, Hail (no fitting channel). A -SkipEntries build does
+not rewrite the song pages: a new performance needs a full build. The 32 missing words were looked at again (The
+Wearing of the Green stands inside a score on Wikisource, King's Enuma Elish is no text there) and stay missing.
 Songs in History, not yet: the words of the public-domain songs without a free edition (make-data.js GAPS, 39: Dle
 Yaman, Tizita, the Hanuman Chalisa, the Delphic hymns …). Done since: the "Songs in history" chips on the profiles
 (scripts/song-links.js), "Songs from here" on the country histories, entries for the songs, posters of their own (7 Nov
