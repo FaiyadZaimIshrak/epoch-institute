@@ -1,4 +1,4 @@
-# Writing a battle profile for The Epoch Institute
+# Writing a battle profile for The ePoch Institute
 
 A battle profile tells one battle or siege in full: Kadesh, Cannae, Hattin, Waterloo, Stalingrad. You write one JSON
 file per battle, ONLY from the source you are given: its saved English Wikipedia article (`wp/<slug>.txt`; the first

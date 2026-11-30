@@ -1,4 +1,4 @@
-# Writing a culture profile for The Epoch Institute
+# Writing a culture profile for The ePoch Institute
 
 A culture profile is about a people or an archaeological culture that is not a state of its own: the Jōmon, the Kerma
 culture, the Ainu, the Vikings. You write one JSON file per culture, in the format below, ONLY from the sources you are

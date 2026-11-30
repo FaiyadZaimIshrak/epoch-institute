@@ -1,4 +1,4 @@
-# Writing encyclopedia entries for The Epoch Institute (A7, Nov 2026)
+# Writing encyclopedia entries for The ePoch Institute (A7, Nov 2026)
 
 You write short encyclopedia entries, each ONLY from its saved English Wikipedia article (`wp/<slug>.txt`; the first
 lines give the URL and title). Do NOT use the web or your memory for facts. An editor checks every number and name

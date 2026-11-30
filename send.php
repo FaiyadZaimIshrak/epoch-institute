@@ -72,11 +72,11 @@ function done(int $status, string $error = ''): void {
   [$title, $text] = $error === '' ? ['Thank you', 'Your message is with the Institute. We will reply by email.'] : ['Not sent', $error];
   header('Content-Type: text/html; charset=utf-8');
   echo '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' .
-    '<meta name="robots" content="noindex"><title>' . h($title) . ' — The Epoch Institute</title><style>' .
+    '<meta name="robots" content="noindex"><title>' . h($title) . ' — The ePoch Institute</title><style>' .
     'body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:#f4efe4;color:#2b2416;font:18px/1.6 Georgia,serif}' .
     '@media (prefers-color-scheme:dark){body{background:#0b0c10;color:#e8e2d2}a{color:#d4b469}}main{max-width:560px}' .
     'h1{font-weight:normal;font-size:30px;margin:0 0 12px}a{color:#7a5c14}</style></head><body><main><h1>' . h($title) . '</h1><p>' . h($text) .
-    '</p><p><a href="' . h($back) . '">&larr; Back</a> &middot; <a href="/">The Epoch Institute</a></p></main></body></html>';
+    '</p><p><a href="' . h($back) . '">&larr; Back</a> &middot; <a href="/">The ePoch Institute</a></p></main></body></html>';
   exit;
 }
 
@@ -324,7 +324,7 @@ if (isset($hints[$kind])) $text .= "\n" . $hints[$kind] . "\n";
 $text .= "\n-- \nSent from " . (strpos($referer, SITE . '/') === 0 ? clean($referer, false) : SITE) . "\n";
 
 // the mail itself: plain text (base64, so long pasted paragraphs are safe), the file attached when there is one
-$headers = ['From: "Epoch Institute website" <' . $to . '>', 'MIME-Version: 1.0'];
+$headers = ['From: "ePoch Institute website" <' . $to . '>', 'MIME-Version: 1.0'];
 if (($v['email'] ?? '') !== '' && $kind !== 'newsletter') $headers[] = 'Reply-To: ' . mailbox($v['name'] ?? '', $v['email']);
 if ($file) {
   $b = 'epoch-' . bin2hex(random_bytes(12));

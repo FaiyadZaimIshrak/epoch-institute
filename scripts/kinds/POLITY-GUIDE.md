@@ -1,4 +1,4 @@
-# Writing a state profile for The Epoch Institute
+# Writing a state profile for The ePoch Institute
 
 You write one JSON file per state, in the format below, ONLY from the sources you are given: the state's saved English
 Wikipedia article (`wp/<slug>.txt`; its first line is the URL) and, where present, `wp/<slug>.<lang>.txt`, the article

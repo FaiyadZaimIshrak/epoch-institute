@@ -1,4 +1,4 @@
-# Writing a Kids story for a culture profile (The Epoch Institute)
+# Writing a Kids story for a culture profile (The ePoch Institute)
 
 In Kids mode a culture's profile opens with a short picture story, read aloud on request, before the full profile
 (which stays folded behind "Read the whole story"). Readers are about 7 to 11 years old.

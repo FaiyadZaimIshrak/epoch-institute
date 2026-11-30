@@ -32,6 +32,17 @@ var EpochCard = (function () {
     var s = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x; c.textAlign = 'left';
     ch.forEach(function (k) { c.fillText(k, s, y); s += c.measureText(k).width + px; });
   }
+  // the wordmark, centred on x: THE, the emblem's italic e as an outline (scripts/tools/make-logo.js), POCH INSTITUTE
+  var LOGO_E = 'M183 8Q113 8 70.5 -34Q28 -76 28 -148Q28 -206 48.5 -259Q69 -312 104.5 -353.5Q140 -395 187 -419.5Q234 -444 287 -444Q342 -444 370 -420.5Q398 -397 398 -363Q398 -339 384.5 -315Q371 -291 340.5 -266.5Q310 -242 258 -215.5Q206 -189 129 -161L129 -210Q187 -233 223 -256.5Q259 -280 275.5 -304.5Q292 -329 292 -355Q292 -372 282 -382.5Q272 -393 254 -393Q227 -393 201.5 -365Q176 -337 159.5 -287.5Q143 -238 143 -173Q143 -124 164.5 -99Q186 -74 221 -74Q246 -74 280.5 -89.5Q315 -105 347 -145L375 -104Q334 -48 282 -20Q230 8 183 8Z';
+  function brand(c, x, y, px, size) {
+    var a = 'THE '.split(''), b = 'POCH INSTITUTE'.split(''), k = 0.92 * size / 452, ew = 370 * k, w = ew + px, s;
+    if (typeof Path2D !== 'function') return spaced(c, 'THE ePOCH INSTITUTE', x, y, px, 'center');
+    a.concat(b).forEach(function (ch) { w += c.measureText(ch).width + px; }); w -= px;
+    s = x - w / 2; c.textAlign = 'left';
+    a.forEach(function (ch) { c.fillText(ch, s, y); s += c.measureText(ch).width + px; });
+    c.save(); c.translate(s - 28 * k, y); c.scale(k, k); c.fill(new Path2D(LOGO_E)); c.restore(); s += ew + px;
+    b.forEach(function (ch) { c.fillText(ch, s, y); s += c.measureText(ch).width + px; });
+  }
   function lines(c, text, max, n) {   // words to at most n lines of max width (the last one ends in …)
     var words = String(text || '').split(/\s+/), out = [], cur = '';
     words.forEach(function (w) { var t = cur ? cur + ' ' + w : w; if (c.measureText(t).width <= max || !cur) cur = t; else { out.push(cur); cur = w; } });
@@ -64,7 +75,7 @@ var EpochCard = (function () {
     c.strokeStyle = T.frame; c.lineWidth = 2; if (s.kids) { round(c, 28, 28, W - 56, H - 56, 30); c.stroke(); } else c.strokeRect(28, 28, W - 56, H - 56);
     c.textBaseline = 'alphabetic';
     // the Institute, the game
-    c.fillStyle = T.gold; c.font = '600 28px ' + T.disp; spaced(c, 'THE EPOCH INSTITUTE', mid, 104, 8, 'center');
+    c.fillStyle = T.gold; c.font = '600 28px ' + T.disp; brand(c, mid, 104, 8, 28);
     c.fillStyle = T.gl; c.font = '600 34px ' + T.ui; spaced(c, String(s.title || '').toUpperCase(), mid, 176, 4, 'center');
     // the score
     var y = 360;

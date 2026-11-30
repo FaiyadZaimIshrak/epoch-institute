@@ -314,7 +314,7 @@ initNav('games');
     d.innerHTML = '<div class="gm-done-card">' + stars(s) + '<p class="gm-done-t">All ' + P.n + ' pairs found</p><p class="gm-done-s">' + P.flips + ' flips · ' + fmtTime(t) + '</p>' +
       (isBest ? '<p class="gm-newbest">New best!</p>' : '') + '<div class="gm-done-row">' + shareBtn() + '<button type="button" class="hero-cta gm-done-btn">Play again</button></div></div>';
     var found = []; Array.prototype.forEach.call($('pairs-grid').querySelectorAll('.gm-card'), function (c) { var n = c.getAttribute('data-n'); if (found.indexOf(n) < 0) found.push(n); });
-    share(d, 'Emblem Pairs: all ' + P.n + ' pairs in ' + P.flips + ' flips at The Epoch Institute', 'pairs', { title: 'Emblem Pairs', score: String(P.flips), unit: 'flips to match all ' + P.n + ' pairs', stars: s,
+    share(d, 'Emblem Pairs: all ' + P.n + ' pairs in ' + P.flips + ' flips at The ePoch Institute', 'pairs', { title: 'Emblem Pairs', score: String(P.flips), unit: 'flips to match all ' + P.n + ' pairs', stars: s,
       emblems: found.map(function (n) { return '/logos/thumbs/' + encodeURIComponent(n) + '.png'; }), note: fmtTime(t) + (isBest ? ' · a new best' : '') });
     d.hidden = false; confetti(d);
     d.querySelector('.gm-done-btn').addEventListener('click', newPairs);
@@ -441,7 +441,7 @@ initNav('games');
     var d = $('order-done');
     d.innerHTML = '<div class="gm-done-card">' + stars(s) + '<p class="gm-done-t">' + (O.checks === 1 ? 'Right first time!' : 'In order after ' + O.checks + ' checks') + '</p>' +
       (isBest ? '<p class="gm-newbest">New best!</p>' : '') + '<div class="gm-done-row">' + shareBtn() + '<button type="button" class="hero-cta gm-done-btn">Next round</button></div></div>';
-    share(d, 'Order the Ages: ' + (O.checks === 1 ? 'right first time' : 'in order after ' + O.checks + ' checks') + ' at The Epoch Institute', 'order', { title: 'Order the Ages', score: n + '/' + n,
+    share(d, 'Order the Ages: ' + (O.checks === 1 ? 'right first time' : 'in order after ' + O.checks + ' checks') + ' at The ePoch Institute', 'order', { title: 'Order the Ages', score: n + '/' + n,
       unit: O.checks === 1 ? 'in order, right first time' : 'in order after ' + O.checks + ' checks', stars: s, pics: O.items.map(function (e) { return { src: e.img, label: e.name, sub: shortDates(e) }; }) });
     d.hidden = false; confetti(d);
     d.querySelector('.gm-done-btn').addEventListener('click', function () { newOrder(); $('order-list').scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' }); });
@@ -494,7 +494,7 @@ initNav('games');
       '<p class="gm-rk-more"><a href="/societies/' + escHtml(so[0]) + '">The whole ladder of ' + escHtml(so[2]) + ' &rarr;</a></p>' +
       rkCredits(R.items) +
       '<div class="gm-done-row">' + shareBtn() + '<button type="button" class="hero-cta gm-done-btn">Next round</button></div></div>';
-    share(d, 'Order the Ranks (' + so[1] + '): ' + (R.checks === 1 ? 'right first time' : 'in order after ' + R.checks + ' checks') + ' at The Epoch Institute', 'ranks', { title: 'Order the Ranks', score: n + '/' + n,
+    share(d, 'Order the Ranks (' + so[1] + '): ' + (R.checks === 1 ? 'right first time' : 'in order after ' + R.checks + ' checks') + ' at The ePoch Institute', 'ranks', { title: 'Order the Ranks', score: n + '/' + n,
       unit: so[1] + (R.checks === 1 ? ', right first time' : ', after ' + R.checks + ' checks'), stars: s, pics: R.items.map(function (t, i) { return { src: t[5], label: t[0], sub: String(i + 1) }; }) });
     d.hidden = false; confetti(d);
     d.querySelector('.gm-done-btn').addEventListener('click', function () { newRanks(); $('ranks-list').scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' }); });
@@ -787,7 +787,7 @@ initNav('games');
         '<ol class="gm-sum">' + H.results.map(function (r) { return '<li><span>' + escHtml(r.n) + '</span><span>' + r.km.toLocaleString('en-GB') + ' km</span><b>+' + r.pts + '</b></li>'; }).join('') + '</ol>' +
         '<div class="gm-done-row">' + shareBtn() + '<button type="button" class="hero-cta gm-done-btn">Play again</button></div></div>';
       var gname = lvl === 'born' ? 'Born Where?' : 'Globe Hunt';
-      share(d, gname + ': ' + H.score + ' of 500 points at The Epoch Institute', lvl === 'born' ? 'hunt-born' : 'hunt', { title: gname, score: String(H.score), unit: 'of 500 points', stars: s,
+      share(d, gname + ': ' + H.score + ' of 500 points at The ePoch Institute', lvl === 'born' ? 'hunt-born' : 'hunt', { title: gname, score: String(H.score), unit: 'of 500 points', stars: s,
         rows: H.results.map(function (r) { return [r.n, r.km.toLocaleString('en-GB') + ' km', '+' + r.pts]; }), note: lvl === 'born' ? 'Where they were born' : lvl === 'all' ? 'All states' : 'Famous states' });
       d.hidden = false; confetti(d);
       d.querySelector('.gm-done-btn').addEventListener('click', newGame);
@@ -940,7 +940,7 @@ initNav('games');
         (isBest ? '<p class="gm-newbest">New best!</p>' : '') + '<div class="gm-done-row">' + shareBtn() + '<button type="button" class="hero-cta gm-done-btn">Play again</button></div>' +
         '<p class="gm-done-more"><a href="#first-daily" data-daily>Try today&rsquo;s Daily Ten &rarr;</a></p></div>';
       var gn = lv === 'lasted' ? 'Longer or Shorter?' : 'Which Came First?';
-      share(dn, gn + ' ' + F.streak + ' in a row at The Epoch Institute', lv === 'lasted' ? 'first-lasted' : 'first', { title: gn, score: String(F.streak), unit: 'right in a row', stars: s,
+      share(dn, gn + ' ' + F.streak + ' in a row at The ePoch Institute', lv === 'lasted' ? 'first-lasted' : 'first', { title: gn, score: String(F.streak), unit: 'right in a row', stars: s,
         pics: F.trail.slice(-6).map(function (c) { return { src: c.img, label: c.name, sub: lv === 'lasted' ? c.dur.toLocaleString('en-GB') + ' years' : shortDates(c) }; }), note: F.trail.length ? 'The last ones I got right' : '' });
       dn.hidden = false; confetti(dn); Sfx.play('win');
       dn.querySelector('.gm-done-btn').addEventListener('click', newGame); dn.querySelector('.gm-done-btn').focus({ preventScroll: true });
@@ -958,7 +958,7 @@ initNav('games');
         '<p class="gm-daily-sq" aria-label="' + n + ' right, ' + (tot - n) + ' wrong">' + squares + '</p>' +
         '<p class="gm-done-s">Daily Ten #' + num + (DDAY !== QDAY ? ' (an earlier one)' : sk.n > 1 ? ' · played ' + sk.n + ' days in a row' : '') + ' · a new ten in <span data-countdown></span></p>' +
         '<div class="gm-done-row">' + shareBtn() + '<button type="button" class="hero-cta gm-done-btn">Play the endless game</button></div>' + newsletterPrompt('daily-ten') + '</div>';
-      share(dn, 'Epoch Daily Ten #' + num + ': ' + n + '/' + tot + '\n' + squares, 'first-daily', { title: 'Daily Ten #' + num, score: n + '/' + tot, unit: 'right today', stars: s, squares: m,
+      share(dn, 'ePoch Daily Ten #' + num + ': ' + n + '/' + tot + '\n' + squares, 'first-daily', { title: 'Daily Ten #' + num, score: n + '/' + tot, unit: 'right today', stars: s, squares: m,
         note: sk.n > 1 && DDAY === QDAY ? 'Played ' + sk.n + ' days in a row' : new Date(DDAY * 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }), cta: 'Ten new pairs every day', url: 'the-epoch-institute.org/games#first-daily' });
       // the board is emptied, so the card stands in its place instead of over it (an overlay of an empty board clipped it)
       dn.classList.add('gm-done-inline'); dn.hidden = false; $('first-duel').innerHTML = ''; $('first-res').innerHTML = '';
@@ -1104,7 +1104,7 @@ initNav('games');
         var nx = nextAfter(c), dn = $('puzzle-done');
         dn.innerHTML = '<div class="gm-done-card gm-pz-card">' + stars(s) + '<p class="gm-done-t">' + escHtml(c.name) + '</p><p class="gm-done-s">' + Z.moves + ' moves' + (t ? ' · ' + fmtTime(t) : '') + '</p>' +
           '<p class="gm-pz-cap">' + escHtml(c.cap) + ' ' + entryLink(c, 'Read more &rarr;') + '</p><div class="gm-done-row">' + shareBtn() + '<button type="button" class="hero-cta gm-done-btn">' + (nx && nx !== c ? 'Next picture &rarr;' : 'Play again') + '</button></div></div>';
-        share(dn, 'Picture Puzzle: ' + c.name + ' in ' + Z.moves + ' moves at The Epoch Institute', 'puzzle', { title: 'Picture Puzzle', score: String(Z.moves), unit: 'moves on a ' + Z.n + ' × ' + Z.n + ' board' + (t ? ' · ' + fmtTime(t) : ''), stars: s, hero: { src: c.big, label: c.name } });
+        share(dn, 'Picture Puzzle: ' + c.name + ' in ' + Z.moves + ' moves at The ePoch Institute', 'puzzle', { title: 'Picture Puzzle', score: String(Z.moves), unit: 'moves on a ' + Z.n + ' × ' + Z.n + ' board' + (t ? ' · ' + fmtTime(t) : ''), stars: s, hero: { src: c.big, label: c.name } });
         dn.hidden = false; confetti(dn);
         dn.querySelector('.gm-done-btn').addEventListener('click', function () { load(nx || c); });
         dn.querySelector('.gm-done-btn').focus({ preventScroll: true });
@@ -1225,7 +1225,7 @@ initNav('games');
         dn.innerHTML = '<div class="gm-done-card">' + stars(s) + '<p class="gm-done-t">All ' + W.list.length + ' words found</p><p class="gm-done-s">' + escHtml(W.theme.t) + ' · ' + fmtTime(t) + '</p>' + (isBest ? '<p class="gm-newbest">New best!</p>' : '') +
           '<p class="gm-pz-cap"><a href="/kids#t-' + escHtml(W.theme.k) + '">Explore ' + escHtml(W.theme.t) + ' in the Kids corner &rarr;</a></p>' +
           '<div class="gm-done-row">' + shareBtn() + '<button type="button" class="hero-cta gm-done-btn">Next theme: ' + escHtml(nx.t) + ' &rarr;</button></div></div>';
-        share(dn, 'Word Hunt, ' + W.theme.t + ': all ' + W.list.length + ' words in ' + fmtTime(t) + ' at The Epoch Institute', 'words-' + W.theme.k, { title: 'Word Hunt · ' + W.theme.t, score: fmtTime(t), unit: 'to find all ' + W.list.length + ' words', stars: s,
+        share(dn, 'Word Hunt, ' + W.theme.t + ': all ' + W.list.length + ' words in ' + fmtTime(t) + ' at The ePoch Institute', 'words-' + W.theme.k, { title: 'Word Hunt · ' + W.theme.t, score: fmtTime(t), unit: 'to find all ' + W.list.length + ' words', stars: s,
           words: W.list.map(function (w) { return w[0]; }), wordPic: W.theme.img });
         dn.hidden = false; confetti(dn);
         dn.querySelector('.gm-done-btn').addEventListener('click', function () { choose(nx.k); });
@@ -1365,7 +1365,7 @@ initNav('games');
       dn.innerHTML = '<div class="gm-done-card">' + stars(s) + '<p class="gm-done-t">' + Y.score + ' of ' + (Y.plan.length * 100) + ' points</p>' + (isBest ? '<p class="gm-newbest">New best!</p>' : '') +
         '<ol class="gm-sum">' + Y.results.map(function (r) { return '<li><span>' + escHtml(r.n) + '</span><span>' + (r.d ? r.d.toLocaleString('en-GB') + ' yrs off' : 'spot on') + '</span><b>+' + r.pts + '</b></li>'; }).join('') + '</ol>' +
         '<div class="gm-done-row">' + shareBtn() + '<button type="button" class="hero-cta gm-done-btn">Play again</button></div></div>';
-      share(dn, 'Guess the Year: ' + Y.score + ' of ' + (Y.plan.length * 100) + ' points at The Epoch Institute', 'year', { title: 'Guess the Year', score: String(Y.score), unit: 'of ' + (Y.plan.length * 100) + ' points', stars: s,
+      share(dn, 'Guess the Year: ' + Y.score + ' of ' + (Y.plan.length * 100) + ' points at The ePoch Institute', 'year', { title: 'Guess the Year', score: String(Y.score), unit: 'of ' + (Y.plan.length * 100) + ' points', stars: s,
         pics: Y.plan.map(function (c, i) { var r = Y.results[i] || { pts: 0 }; return { src: c.img, label: c.name, sub: '+' + r.pts }; }) });
       dn.hidden = false; confetti(dn); Sfx.play('win');
       dn.querySelector('.gm-done-btn').addEventListener('click', newGame); dn.querySelector('.gm-done-btn').focus({ preventScroll: true });
@@ -1469,7 +1469,7 @@ initNav('games');
         '<div class="gm-done-row">' + shareBtn() + '</div>' +
         '<div class="gm-conn-links">' + [0, 1, 2, 3].sort(function (a, b) { return K.pz.g[a][1] - K.pz.g[b][1]; }).map(function (gi) { var g = K.pz.g[gi]; return '<p><i class="gm-cdot gm-cl' + g[1] + '"></i><b>' + escHtml(g[0]) + ':</b> ' + g[2].map(function (it) { return '<a href="' + escHtml(it[1].charAt(0) === '/' ? it[1] : '/encyclopedia/' + encodeURIComponent(it[1])) + '">' + escHtml(it[0]) + '</a>'; }).join(', ') + '</p>'; }).join('') + '</div>' +
         (K.practice ? '' : newsletterPrompt('connections')) + '</div>';
-      share(dn, 'Epoch Connections #' + K.num + '\n' + squares, 'conn', { title: 'Connections #' + K.num, score: K.s.length + '/4', unit: won ? (K.m ? K.m + (K.m === 1 ? ' mistake' : ' mistakes') : 'no mistakes') : 'groups found', stars: won ? s : null, grid: K.h,
+      share(dn, 'ePoch Connections #' + K.num + '\n' + squares, 'conn', { title: 'Connections #' + K.num, score: K.s.length + '/4', unit: won ? (K.m ? K.m + (K.m === 1 ? ' mistake' : ' mistakes') : 'no mistakes') : 'groups found', stars: won ? s : null, grid: K.h,
         note: sk.n > 1 && !K.practice ? 'Played ' + sk.n + ' days in a row' : '', cta: 'A new puzzle every day', url: 'the-epoch-institute.org/games#conn' });
       dn.classList.add('gm-done-inline'); dn.hidden = false;
       if (!again) { if (won) { confetti(dn); Sfx.play('win'); } }
@@ -1661,7 +1661,7 @@ initNav('games');
         '<div class="gm-cw-ans"><div><p class="gm-cw-h">Across</p><ol>' + ans(0) + '</ol></div><div><p class="gm-cw-h">Down</p><ol>' + ans(1) + '</ol></div></div>' +
         (K.practice ? '' : newsletterPrompt('crossword')) + '</div>';
       var shape = []; for (var r = 0; r < N; r++) { var row = ''; for (var c = 0; c < N; c++) row += K.sol[r * N + c] ? '1' : '0'; shape.push(row); }
-      share(dn, 'Epoch Crossword #' + K.num + ': ' + (solved ? (kids() ? 'solved' : t) + ', ' + help : 'answers shown'), 'cross', { title: 'Crossword #' + K.num, score: solved ? (kids() ? '✓' : t) : '—', unit: solved ? help : 'answers shown', stars: solved ? s : null, cw: shape,
+      share(dn, 'ePoch Crossword #' + K.num + ': ' + (solved ? (kids() ? 'solved' : t) + ', ' + help : 'answers shown'), 'cross', { title: 'Crossword #' + K.num, score: solved ? (kids() ? '✓' : t) : '—', unit: solved ? help : 'answers shown', stars: solved ? s : null, cw: shape,
         note: sk.n > 1 && solved && !K.practice ? 'Solved ' + sk.n + ' days in a row' : '', cta: 'A new crossword every day', url: 'the-epoch-institute.org/games#cross' });
       dn.classList.add('gm-done-inline'); dn.hidden = false;
       if (!again && solved) { confetti(dn); Sfx.play('win'); }
@@ -1752,7 +1752,7 @@ initNav('games');
         '<p class="gm-daily-sq" aria-label="Your answers: ' + n + ' right">' + squares + '</p>' +
         '<p class="gm-done-s">Who Said It? #' + K.num + (K.practice ? ' (an earlier one)' : (sk.n > 1 ? ' · played ' + sk.n + ' days in a row' : '')) + ' · five new quotations in <span data-countdown></span></p>' +
         '<div class="gm-done-row">' + shareBtn() + '</div>' + (K.practice ? '' : newsletterPrompt('said')) + '</div>';
-      share(dn, 'Epoch Who Said It? #' + K.num + ': ' + n + '/' + N + '\n' + squares, 'said', { title: 'Who Said It? #' + K.num, score: n + '/' + N, unit: 'right today', stars: s, squares: K.m,
+      share(dn, 'ePoch Who Said It? #' + K.num + ': ' + n + '/' + N + '\n' + squares, 'said', { title: 'Who Said It? #' + K.num, score: n + '/' + N, unit: 'right today', stars: s, squares: K.m,
         note: sk.n > 1 && !K.practice ? 'Played ' + sk.n + ' days in a row' : '', cta: 'Five quotations every day', url: 'the-epoch-institute.org/games#said' });
       dn.classList.add('gm-done-inline'); dn.hidden = false;
       if (!again && n >= 4) { confetti(dn); Sfx.play('win'); }
@@ -1845,7 +1845,7 @@ initNav('games');
         '<p class="gm-daily-sq" aria-label="Your answers: ' + n + ' right">' + squares + '</p>' +
         '<p class="gm-done-s">Where Is This Song From? #' + K.num + (K.practice ? ' (an earlier one)' : (sk.n > 1 ? ' · played ' + sk.n + ' days in a row' : '')) + ' · five new songs in <span data-countdown></span></p>' +
         '<div class="gm-done-row">' + shareBtn() + '</div>' + (K.practice ? '' : newsletterPrompt('songq')) + '</div>';
-      share(dn, 'Epoch Where Is This Song From? #' + K.num + ': ' + n + '/' + N + '\n' + squares, 'songq', { title: 'Where Is This Song From? #' + K.num, score: n + '/' + N, unit: 'placed today', stars: s, squares: K.m,
+      share(dn, 'ePoch Where Is This Song From? #' + K.num + ': ' + n + '/' + N + '\n' + squares, 'songq', { title: 'Where Is This Song From? #' + K.num, score: n + '/' + N, unit: 'placed today', stars: s, squares: K.m,
         note: sk.n > 1 && !K.practice ? 'Played ' + sk.n + ' days in a row' : '', cta: 'Five songs every day', url: 'the-epoch-institute.org/games#songq' });
       dn.classList.add('gm-done-inline'); dn.hidden = false;
       if (!again && n >= 4) { confetti(dn); Sfx.play('win'); }
@@ -1938,7 +1938,7 @@ initNav('games');
       dn.innerHTML = '<div class="gm-done-card">' + stars(s) + '<p class="gm-done-t">' + (won ? (K.c <= par ? 'The shortest route!' : 'You got there in ' + K.c + ' clicks') : 'A route is shown above') + '</p>' +
         '<p class="gm-done-s">Six Degrees #' + K.num + (K.practice ? ' (an earlier one)' : (sk.n > 1 && won ? ' · played ' + sk.n + ' days in a row' : '')) + ' · a new puzzle in <span data-countdown></span></p>' +
         '<div class="gm-done-row">' + shareBtn() + '</div>' + (K.practice ? '' : newsletterPrompt('six')) + '</div>';
-      share(dn, 'Epoch Six Degrees #' + K.num + ': ' + (won ? name(K.pz[0]) + ' to ' + name(K.pz[1]) + ' in ' + K.c + ' clicks (shortest ' + par + ')' : 'not this time'), 'six',
+      share(dn, 'ePoch Six Degrees #' + K.num + ': ' + (won ? name(K.pz[0]) + ' to ' + name(K.pz[1]) + ' in ' + K.c + ' clicks (shortest ' + par + ')' : 'not this time'), 'six',
         { title: 'Six Degrees #' + K.num, score: won ? String(K.c) : '-', unit: won ? (K.c === 1 ? 'click' : 'clicks') + ' (shortest ' + par + ')' : 'route shown', stars: s, cta: 'From one entry to another, a new pair every day', url: 'the-epoch-institute.org/games#six' });
       dn.classList.add('gm-done-inline'); dn.hidden = false;
       if (!again && won) { confetti(dn); Sfx.play('win'); }
@@ -2058,7 +2058,7 @@ initNav('games');
         '<p class="gm-said-src">' + escHtml(q[3]) + (q[4] && q[4] !== 'original' ? ', ' + escHtml(q[4]) : '') + (q[7] ? '; ' + escHtml(q[7]) : '') + '. <a href="' + escHtml(q[5]) + '" target="_blank" rel="noopener">' + escHtml(q[6]) + '</a>' + (q[8] ? ' &middot; ' + escHtml(q[8]) : '') + '</p>' +
         '<p class="gm-done-s">Quote Cipher #' + K.num + ' · ' + help + (sk.n > 1 && !K.gave ? ' · solved ' + sk.n + ' days in a row' : '') + ' · a new cipher in <span data-countdown></span></p>' +
         '<div class="gm-done-row">' + shareBtn() + '</div>' + newsletterPrompt('cipher') + '</div>';
-      share(dn, 'Epoch Quote Cipher #' + K.num + ': ' + (K.gave ? 'answer shown' : 'solved, ' + help), 'cipher', { title: 'Quote Cipher #' + K.num, score: K.gave ? '–' : 'Solved', unit: help, stars: s,
+      share(dn, 'ePoch Quote Cipher #' + K.num + ': ' + (K.gave ? 'answer shown' : 'solved, ' + help), 'cipher', { title: 'Quote Cipher #' + K.num, score: K.gave ? '–' : 'Solved', unit: help, stars: s,
         note: sk.n > 1 && !K.gave ? 'Solved ' + sk.n + ' days in a row' : '', cta: 'A quotation in cipher every day', url: 'the-epoch-institute.org/games#cipher' });
       dn.classList.add('gm-done-inline'); dn.hidden = false;
       if (!again && !K.gave) { confetti(dn); Sfx.play('win'); }
@@ -2153,7 +2153,7 @@ initNav('games');
         '<p class="gm-daily-sq" aria-label="Your answers: ' + n + ' right">' + squares + '</p>' +
         '<p class="gm-done-s">Finish the Line #' + K.num + (K.practice ? ' (an earlier one)' : (sk.n > 1 ? ' · played ' + sk.n + ' days in a row' : '')) + ' · five new songs in <span data-countdown></span></p>' +
         '<div class="gm-done-row">' + shareBtn() + '</div>' + (K.practice ? '' : newsletterPrompt('line')) + '</div>';
-      share(dn, 'Epoch Finish the Line #' + K.num + ': ' + n + '/' + N + '\n' + squares, 'line', { title: 'Finish the Line #' + K.num, score: n + '/' + N, unit: 'lines today', stars: st, squares: K.m,
+      share(dn, 'ePoch Finish the Line #' + K.num + ': ' + n + '/' + N + '\n' + squares, 'line', { title: 'Finish the Line #' + K.num, score: n + '/' + N, unit: 'lines today', stars: st, squares: K.m,
         note: sk.n > 1 && !K.practice ? 'Played ' + sk.n + ' days in a row' : '', cta: 'Five songs every day', url: 'the-epoch-institute.org/games#line' });
       dn.classList.add('gm-done-inline'); dn.hidden = false;
       if (!again && n >= 4) { confetti(dn); Sfx.play('win'); }
@@ -2232,7 +2232,7 @@ initNav('games');
         '<p class="gm-daily-sq" aria-label="Your answers">' + squares + '</p>' +
         '<p class="gm-done-s">Whose Life? #' + K.num + (K.practice ? ' (an earlier one)' : (sk.n > 1 ? ' · played ' + sk.n + ' days in a row' : '')) + ' · a new life in <span data-countdown></span></p>' +
         '<div class="gm-done-row">' + shareBtn() + '</div>' + (K.practice ? '' : newsletterPrompt('whose')) + '</div>';
-      share(dn, 'Epoch Whose Life? #' + K.num + ': ' + score + '\n' + squares, 'whose', { title: 'Whose Life? #' + K.num, score: score, unit: K.won ? (n === 1 ? 'clue needed' : 'clues needed') : 'not found today', stars: st, squares: m,
+      share(dn, 'ePoch Whose Life? #' + K.num + ': ' + score + '\n' + squares, 'whose', { title: 'Whose Life? #' + K.num, score: score, unit: K.won ? (n === 1 ? 'clue needed' : 'clues needed') : 'not found today', stars: st, squares: m,
         note: sk.n > 1 && !K.practice ? 'Played ' + sk.n + ' days in a row' : '', cta: 'A great life every day', url: 'the-epoch-institute.org/games#whose' });
       dn.classList.add('gm-done-inline'); dn.hidden = false;
       if (!again && K.won && n <= 3) { confetti(dn); Sfx.play('win'); }
@@ -2341,7 +2341,7 @@ initNav('games');
         '<p class="gm-daily-sq" aria-label="Your answers">' + squares + '</p>' +
         '<p class="gm-done-s">Which Battle Is This? #' + K.num + (K.practice ? ' (an earlier one)' : (sk.n > 1 ? ' · played ' + sk.n + ' days in a row' : '')) + ' · a new battle in <span data-countdown></span></p>' +
         '<div class="gm-done-row">' + shareBtn() + '</div>' + (K.practice ? '' : newsletterPrompt('battle')) + '</div>';
-      share(dn, 'Epoch Which Battle Is This? #' + K.num + ': ' + score + '\n' + squares, 'battle', { title: 'Which Battle Is This? #' + K.num, score: score, unit: K.won ? (n === 1 ? 'clue needed' : 'clues needed') : 'not found today', stars: st, squares: m,
+      share(dn, 'ePoch Which Battle Is This? #' + K.num + ': ' + score + '\n' + squares, 'battle', { title: 'Which Battle Is This? #' + K.num, score: score, unit: K.won ? (n === 1 ? 'clue needed' : 'clues needed') : 'not found today', stars: st, squares: m,
         note: sk.n > 1 && !K.practice ? 'Played ' + sk.n + ' days in a row' : '', cta: 'A battle every day', url: 'the-epoch-institute.org/games#battle' });
       dn.classList.add('gm-done-inline'); dn.hidden = false;
       if (!again && K.won && n <= 3) { confetti(dn); Sfx.play('win'); }

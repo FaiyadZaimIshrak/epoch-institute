@@ -54,11 +54,11 @@ for ($k = 0; $k -lt $Days; $k++) {
 $build = $now.ToString('ddd, dd MMM yyyy HH:mm:ss', $INV) + ' +0000'
 $xml = '<?xml version="1.0" encoding="UTF-8"?>' + "`n" +
   '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">' + "`n<channel>`n" +
-  "<title>The Epoch Institute &#8212; Today in History</title>`n<link>$SITE/today-in-history/</link>`n" +
+  "<title>The ePoch Institute &#8212; Today in History</title>`n<link>$SITE/today-in-history/</link>`n" +
   "<atom:link href=`"$SITE/feeds/today.xml`" rel=`"self`" type=`"application/rss+xml`"/>`n" +
   "<description>What happened on this day in history, with an encyclopedia entry of the day: a new item every morning.</description>`n" +
   "<language>en-gb</language>`n<lastBuildDate>$build</lastBuildDate>`n<ttl>360</ttl>`n" +
-  "<image><url>$SITE/logo.png</url><title>The Epoch Institute &#8212; Today in History</title><link>$SITE/today-in-history/</link></image>`n" +
+  "<image><url>$SITE/logo.png</url><title>The ePoch Institute &#8212; Today in History</title><link>$SITE/today-in-history/</link></image>`n" +
   ($items -join "`n") + "`n</channel>`n</rss>`n"
 [IO.File]::WriteAllText($Out, $xml, $u8)
 "feed: $($items.Count) days, $([Math]::Round($xml.Length / 1KB)) KB -> $Out"

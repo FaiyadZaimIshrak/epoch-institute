@@ -14,18 +14,18 @@ const P = read('privacy'), head0 = P.slice(0, P.indexOf('</head>')), foot = P.sl
 function page(slug, title, name, desc, type, main) {
   const url = 'https://the-epoch-institute.org/' + slug;
   const h = head0
-    .replace(/<title>[^<]*<\/title>/, () => '<title>' + esc(title) + ' — The Epoch Institute</title>')
+    .replace(/<title>[^<]*<\/title>/, () => '<title>' + esc(title) + ' — The ePoch Institute</title>')
     .replace(/<meta name="description" content="[^"]*">/, () => '<meta name="description" content="' + esc(desc) + '">')
     .replace(/<link rel="canonical" href="[^"]*">/, () => '<link rel="canonical" href="' + url + '">')
-    .replace(/<meta property="og:title" content="[^"]*">/, () => '<meta property="og:title" content="' + esc(name) + ' — The Epoch Institute">')
+    .replace(/<meta property="og:title" content="[^"]*">/, () => '<meta property="og:title" content="' + esc(name) + ' — The ePoch Institute">')
     .replace(/<meta property="og:description" content="[^"]*">/, () => '<meta property="og:description" content="' + esc(desc) + '">')
     .replace(/<meta property="og:url" content="[^"]*">/, () => '<meta property="og:url" content="' + url + '">')
-    .replace(/<meta name="twitter:title" content="[^"]*">/, () => '<meta name="twitter:title" content="' + esc(name) + ' — The Epoch Institute">')
+    .replace(/<meta name="twitter:title" content="[^"]*">/, () => '<meta name="twitter:title" content="' + esc(name) + ' — The ePoch Institute">')
     .replace(/<meta name="twitter:description" content="[^"]*">/, () => '<meta name="twitter:description" content="' + esc(desc) + '">')
     .replace('href="/css/privacy.css"', 'href="/css/' + slug + '.css"')
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': [
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://the-epoch-institute.org/' }, { '@type': 'ListItem', position: 2, name }] },
-      { '@type': type, name, url, description: desc, publisher: { '@type': 'Organization', name: 'The Epoch Institute', url: 'https://the-epoch-institute.org/' } }] }) + '</script>');
+      { '@type': type, name, url, description: desc, publisher: { '@type': 'Organization', name: 'The ePoch Institute', url: 'https://the-epoch-institute.org/' } }] }) + '</script>');
   for (const [what, rx] of [['title', new RegExp('<title>' + esc(title).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))], ['canonical', new RegExp('canonical" href="' + url + '"')], ['css', new RegExp('/css/' + slug + '\\.css')], ['description', /<meta name="description" content="[^"]{70,160}">/]])
     if (!rx.test(h)) throw new Error('/privacy\'s head has changed: make-method.js no longer fits it (' + what + ' of /' + slug + ')');
   const out = h + '</head>\n<body data-nav="about">\n' + main + '\n' + foot;
@@ -77,7 +77,7 @@ const coverage = (() => {
     '<p>The coverage is uneven. ' + esc(by[0][0]) + ' has ' + pct(by[0][1]) + ' of the entries; ' + esc(by[by.length - 1][0]) + ' has ' + pct(by[by.length - 1][1]) + ' and ' + esc(by[by.length - 2][0]) + ' ' + pct(by[by.length - 2][1]) + '. ' + pct(eraTot[3]) + ' of the entries belong to the years since 1800 and ' + pct(eraTot[0]) + ' to the time before 500. Entries without a date are mostly places, peoples and terms. The balance follows the sources the encyclopedia is written from. New entries and profiles are chosen with the thin regions first.</p>');
 })();
 const methodMain = wrap('How we work', 'How the Institute works', 'What the Institute publishes, where each kind of page comes from, how it is written and checked, and what to do when you think a page is wrong. Last updated 14 November 2026.', [
-  sec('what', 'What this is', '<p>The Epoch Institute is an independent reference work on the history of states, peoples and ideas, free to read and run by its editor. It is not a university or a learned society, and it does not publish original research in the scholarly sense: it compiles, orders and explains what published sources say, and adds its own maps, charts and data tables. Where a page gives the Institute\'s own reading or estimate, it says so.</p>'),
+  sec('what', 'What this is', '<p>The ePoch Institute is an independent reference work on the history of states, peoples and ideas, free to read and run by its editor. It is not a university or a learned society, and it does not publish original research in the scholarly sense: it compiles, orders and explains what published sources say, and adds its own maps, charts and data tables. Where a page gives the Institute\'s own reading or estimate, it says so.</p>'),
   sec('sources', 'Where each kind of page comes from', '<ul>' +
     '<li><b>Profiles</b> of states, empires, religions, languages, cultures, movements, forms of government, ideologies, works and lives are written from the works listed in each profile\'s references and, for the newer kinds, from the Wikipedia article on the subject and the books that article cites.</li>' +
     '<li><b>Encyclopedia entries</b> (' + n(E.length) + ') are short accounts written from the Wikipedia article each entry links under “Read further”. An entry links an article only where something besides the name agrees: its picture, its dates or its text. Where no article could be confirmed the entry links none.</li>' +

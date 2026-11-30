@@ -60,7 +60,7 @@
     if (!a || !b) { out.innerHTML = '<p class="cmp-hint">Choose two profiles: two cultures, a state and a religion, a movement and a form of government. Any two of the ' + NAMES.length + ' can be compared.</p>' + suggestions(); return; }
     if (a === b) { out.innerHTML = '<p class="cmp-hint">Choose two different profiles.</p>'; return; }
     var ea = BY[a], eb = BY[b];
-    document.title = a + ' and ' + b + ' compared — The Epoch Institute';
+    document.title = a + ' and ' + b + ' compared — The ePoch Institute';
     out.innerHTML = '<div class="cmp-heads">' + head(ea, 'is-a') + head(eb, 'is-b') + '</div>' + timeline(ea, eb) + '<p class="cmp-hint">Loading…</p>';
     Promise.all([load(a), load(b)]).then(function (d) {
       if (pick(A.value) !== a || pick(B.value) !== b) return;

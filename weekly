@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-<title>My Week of Daily Games — The Epoch Institute</title>
+<title>My Week of Daily Games — The ePoch Institute</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -14,10 +14,10 @@
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://the-epoch-institute.org/weekly">
 <meta property="og:type" content="website">
-<meta property="og:title" content="My Week of Daily Games — The Epoch Institute">
-<meta property="og:description" content="Seven days of the daily history games at The Epoch Institute, side by side.">
+<meta property="og:title" content="My Week of Daily Games — The ePoch Institute">
+<meta property="og:description" content="Seven days of the daily history games at The ePoch Institute, side by side.">
 <meta property="og:url" content="https://the-epoch-institute.org/weekly">
-<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:site_name" content="The ePoch Institute">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/page-games.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -101,7 +101,7 @@
   sb.addEventListener('pointerenter', function () { if (!poster && typeof scoreCard === 'function') poster = scoreCard(spec); }, { once: true });
   sb.addEventListener('click', function () {
     if (!poster && typeof scoreCard === 'function') poster = scoreCard(spec);
-    var text = 'My week of history games at The Epoch Institute: ' + played + ' of 7 days played. ' + lines.join('; ') + '.';
+    var text = 'My week of history games at The ePoch Institute: ' + played + ' of 7 days played. ' + lines.join('; ') + '.';
     if (typeof sharePoster === 'function') sharePoster({ text: text, url: 'https://the-epoch-institute.org/weekly', title: 'My week of history games', heading: 'Share your week', image: poster, file: 'epoch-week.jpg', alt: 'My week of history games' });
   });
 })();

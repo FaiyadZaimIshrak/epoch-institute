@@ -1,4 +1,4 @@
-# Writing a Research Series essay for The Epoch Institute
+# Writing a Research Series essay for The ePoch Institute
 
 An essay reads the Institute's own pages as evidence and says what they show together. Everything in it rests on the
 site: the profiles, the encyclopedia entries, the data files you are given. Never use the web or your memory for a fact,

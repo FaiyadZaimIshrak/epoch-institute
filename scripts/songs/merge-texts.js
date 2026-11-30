@@ -19,7 +19,7 @@ for (const f of fs.readdirSync(path.join(D, 'imported'))) {
   if (tr) {
     for (const k of ['en', 'rom']) if (tr[k]) {
       if (P[k]) { problems.push(slug + ': both an imported and an Institute ' + k); continue; }
-      P[k] = { stanzas: tr[k], credit: k === 'en' ? 'Translation: The Epoch Institute' : 'Romanization: The Epoch Institute (' + (tr.scheme || '') + ')', own: true };
+      P[k] = { stanzas: tr[k], credit: k === 'en' ? 'Translation: The ePoch Institute' : 'Romanization: The ePoch Institute (' + (tr.scheme || '') + ')', own: true };
       if (P.orig && shape(tr[k]) !== shape(P.orig.stanzas)) problems.push(slug + ': ' + k + ' ' + shape(tr[k]) + ' vs orig ' + shape(P.orig.stanzas));
     }
   }

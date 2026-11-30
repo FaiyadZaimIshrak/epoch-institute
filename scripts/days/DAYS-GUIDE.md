@@ -1,6 +1,6 @@
 # Today in History: writing events
 
-Each day page of The Epoch Institute lists events that happened on that day of the year. You write new events, one
+Each day page of The ePoch Institute lists events that happened on that day of the year. You write new events, one
 for each candidate in your batch, ONLY from the material given: the event's line from Wikipedia's "On this day", the
 saved Wikipedia article of its main subject (or its lead), the leads of the event's other pages, and the passage that
 states the day and the year (the candidate was kept because one of them gives both). Never from memory or the web.

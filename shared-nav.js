@@ -1,4 +1,4 @@
-// shared-nav.js — injected on every page of The Epoch Institute
+// shared-nav.js — injected on every page of The ePoch Institute
 
 // ── Shared utilities ──────────────────────────────────────────────────────────
 function escHtml(str) {
@@ -163,7 +163,7 @@ function sharePoster(o) {
 // the line, the address and a button: the old signature, kept for the pages that call it
 function shareThis(text, url, btn) { sharePoster({ text: text, url: url, btn: btn }); }
 // a score poster (share-card.js, fetched the first time a result is shown): { p: promise of the picture, b: once drawn }
-var SHARE_CARD_SRC = '/share-card.js?v=6', CARD_LIB = null;
+var SHARE_CARD_SRC = '/share-card.js?v=7', CARD_LIB = null;
 function scoreCard(spec) {
   CARD_LIB = CARD_LIB || new Promise(function (ok, no) {
     if (window.EpochCard) return ok();
@@ -185,7 +185,7 @@ function shareSheet(o) {
     ['facebook', 'Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' + enc(url)],
     ['x', 'X', 'https://twitter.com/intent/tweet?text=' + enc(line) + '&url=' + enc(url)],
     ['telegram', 'Telegram', 'https://t.me/share/url?url=' + enc(url) + '&text=' + enc(line)],
-    ['email', 'Email', 'mailto:?subject=' + enc(o.title || 'From The Epoch Institute') + '&body=' + enc(all)]
+    ['email', 'Email', 'mailto:?subject=' + enc(o.title || 'From The ePoch Institute') + '&body=' + enc(all)]
   ];
   box.id = 'share-sheet'; box.className = 'shr'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-labelledby', 'shr-t');
   box.innerHTML = '<div class="shr-box"><div class="shr-head"><p class="shr-t" id="shr-t">' + escHtml(o.heading || o.title || 'Share') + '</p><button type="button" class="shr-x" aria-label="Close">&times;</button></div>' +
@@ -531,7 +531,7 @@ function searchThumb(r) {
   return '';
 }
 var SEARCH_INDEX_SRC = '/search-index.js?v=71cec0b266';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
-var SEARCH_PAGES_SRC = '/search-pages.js?v=e18621069d';
+var SEARCH_PAGES_SRC = '/search-pages.js?v=b8715429ee';
 var SEARCH_PROFILES_SRC = '/search-profiles.js?v=2';   // the profiles of every kind, for pages without shared-data.js
 // everything the search needs, loaded once; then cb()
 var searchLoading = null, searchReady = false;
@@ -777,11 +777,13 @@ function initNav(activePage) {
     </div>`;
   const ddSec = (label, open, links) => `<details class="nav-dd-sec"${open ? ' open' : ''}><summary class="nav-dd-sum">${label}</summary><div class="nav-dd-list">${links}</div></details>`;
 
+  // the wordmark: THE, the italic e of the emblem (an outline: scripts/tools/make-logo.js), POCH INSTITUTE
+  const LOGO_E = '<svg class="logo-e" viewBox="28 -444 370 452" aria-hidden="true" focusable="false"><path d="M183 8Q113 8 70.5 -34Q28 -76 28 -148Q28 -206 48.5 -259Q69 -312 104.5 -353.5Q140 -395 187 -419.5Q234 -444 287 -444Q342 -444 370 -420.5Q398 -397 398 -363Q398 -339 384.5 -315Q371 -291 340.5 -266.5Q310 -242 258 -215.5Q206 -189 129 -161L129 -210Q187 -233 223 -256.5Q259 -280 275.5 -304.5Q292 -329 292 -355Q292 -372 282 -382.5Q272 -393 254 -393Q227 -393 201.5 -365Q176 -337 159.5 -287.5Q143 -238 143 -173Q143 -124 164.5 -99Q186 -74 221 -74Q246 -74 280.5 -89.5Q315 -105 347 -145L375 -104Q334 -48 282 -20Q230 8 183 8Z"/></svg>';
   const navHtml = `
 <a class="skip-link" href="#main">Skip to content</a>
 <nav class="site-nav" id="site-nav" aria-label="Main">
-  <a href="/" class="nav-logo">
-    <span class="nav-logo-text">THE EPOCH INSTITUTE</span>
+  <a href="/" class="nav-logo" aria-label="The ePoch Institute: home">
+    <span class="nav-logo-text">THE ${LOGO_E}POCH INSTITUTE</span>
   </a>
   <div class="nav-links">
     <a href="/discover" class="nav-link"${activeStyle('discover')}>Discover${newTag('/discover')}</a>
@@ -825,12 +827,12 @@ ${MENUS.map(menuHtml).join('')}
     </div>
     <div class="footer-base">
       <div class="footer-brand">
-        <span class="footer-logo">THE EPOCH INSTITUTE</span>
+        <span class="footer-logo" role="img" aria-label="The ePoch Institute">THE ${LOGO_E}POCH INSTITUTE</span>
         <span class="footer-brand-tag" data-i18n="brand_tag">Historical &amp; Societal Research</span>
         <div class="footer-social">
-          <a class="footer-social-link" href="https://www.facebook.com/the.epoch.institute" target="_blank" rel="noopener" aria-label="The Epoch Institute on Facebook">
+          <a class="footer-social-link" href="https://www.facebook.com/the.epoch.institute" target="_blank" rel="noopener" aria-label="The ePoch Institute on Facebook">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-            <span class="footer-social-text">The Epoch Institute</span>
+            <span class="footer-social-text">The ePoch Institute</span>
           </a>
           <a class="footer-social-link" href="https://www.instagram.com/the.epoch.institute/" target="_blank" rel="noopener" aria-label="@the.epoch.institute on Instagram">
             <svg width="22" height="22" viewBox="0 0 24 24"><defs><radialGradient id="ig-grad" cx="30%" cy="107%" r="150%"><stop offset="0%" stop-color="#fdf497"/><stop offset="45%" stop-color="#fd5949"/><stop offset="60%" stop-color="#d6249f"/><stop offset="90%" stop-color="#285AEB"/></radialGradient></defs><path fill="url(#ig-grad)" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
@@ -854,7 +856,7 @@ ${MENUS.map(menuHtml).join('')}
     </div>
   </div>
   <div class="footer-bottom">
-    <span data-i18n="footer_copy">© ${new Date().getFullYear()} The Epoch Institute</span>
+    <span data-i18n="footer_copy">© ${new Date().getFullYear()} The ePoch Institute</span>
     <span class="footer-legal"><a href="/method">How we work</a> · <a href="/corrections">Corrections</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms and licences</a> · <button type="button" class="footer-cookies" data-consent-open>Cookie settings</button></span>
     <button type="button" class="footer-quote-btn" id="footer-quote-btn" aria-expanded="false" aria-label="A word from the past" title="A word from the past">✦</button>
   </div>
@@ -907,7 +909,7 @@ ${MENUS.map(menuHtml).join('')}
     var host = document.querySelector('.empire-page .info-share-row') || document.querySelector('.day-page .ref-head, .cty-head, .cen-head, .path-head');
     if (!host || host.querySelector('.page-share')) return;
     var t = document.querySelector('meta[property="og:title"]'), c = document.querySelector('link[rel="canonical"]');
-    var name = ((t && t.getAttribute('content')) || document.title).replace(/\s+—\s+The Epoch Institute$/, '');
+    var name = ((t && t.getAttribute('content')) || document.title).replace(/\s+—\s+The ePoch Institute$/, '');
     var b = document.createElement('button');
     b.type = 'button'; b.className = host.classList.contains('info-share-row') ? 'info-share-btn page-share' : 'sp-share page-share';
     b.textContent = 'Share'; b.setAttribute('data-share-text', name); b.setAttribute('data-share-title', name); b.setAttribute('data-share-heading', 'Share this page');

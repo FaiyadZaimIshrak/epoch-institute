@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-<title>History Now: In the News, Coming Anniversaries, What Is New — The Epoch Institute</title>
+<title>History Now: In the News, Coming Anniversaries, What Is New — The ePoch Institute</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -14,10 +14,10 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://the-epoch-institute.org/now">
 <meta property="og:type" content="website">
-<meta property="og:title" content="History Now — The Epoch Institute">
+<meta property="og:title" content="History Now — The ePoch Institute">
 <meta property="og:description" content="History and archaeology in the news, each headline beside its background at the Institute; the round anniversaries of the next thirty days; what is new.">
 <meta property="og:url" content="https://the-epoch-institute.org/now">
-<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:site_name" content="The ePoch Institute">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -56,12 +56,12 @@
 <section class="now-sec" id="new" aria-labelledby="now-new-t">
   <h2 class="ref-sec-title" id="now-new-t">New at the Institute</h2>
   <ol class="wn-list">
+    <li class="wn-note"><p class="wn-d"><time datetime="2026-11-30">30 November 2026</time></p><h3 class="wn-t">The ePoch Institute: a new name and emblem</h3><p class="wn-s">The Institute now writes its name with a small e, the number mathematicians call e, and its emblem is that letter. About tells why, and a new essay, The Number in the Name, sets Ibn Khaldun’s 120 years for a dynasty beside the lifespans of the 5,000 ended states of the register.</p><p class="wn-links"><a href="/about#name">Why a small e</a> <a href="/essays/the-number-in-the-name">The Number in the Name</a></p></li>
     <li class="wn-note"><p class="wn-d"><time datetime="2026-11-27">27 November 2026</time></p><h3 class="wn-t">Every map is a globe</h3><p class="wn-s">The maps of the site are drawn on the sphere: a globe for each country, state, place and birthplace, and the world as two hemispheres on the century and year pages. The atlas, the faith maps and the journeys keep only their globes.</p><p class="wn-links"><a href="/atlas">Atlas</a> <a href="/centuries/">Centuries</a> <a href="/countries/">Country histories</a></p></li>
     <li class="wn-note"><p class="wn-d"><time datetime="2026-11-26">26 November 2026</time></p><h3 class="wn-t">The inventions tree, grown and made to walk</h3><p class="wn-s">The tree of inventions and discoveries has 161 more cards, 452 in all, from the hand axe and the fish hook to the laser and the smartphone. Pick a road, such as the road to the aeroplane or to penicillin, and walk it step by step as the tree lights up; see today’s invention, take the daily five-question quiz What did it take?, and watch the count of the cards you have opened grow.</p><p class="wn-links"><a href="/inventions">Inventions Tree</a></p></li>
     <li class="wn-note"><p class="wn-d"><time datetime="2026-11-25">25 November 2026</time></p><h3 class="wn-t">The Battle of the Kalka RiverA battle page with its field for the Kalka River, 1223, told from the Russian chronicles' account.</h3><p class="wn-s">Battle of the Kalka River|/battle/battle-of-the-kalka-river</p></li>
     <li class="wn-note"><p class="wn-d"><time datetime="2026-11-24">24 November 2026</time></p><h3 class="wn-t">Battles that play as a film on a mapThe battle fields are now drawn as topographic maps, with contour lines, the usual signs for woodland, marsh, water, roads and buildings, and a legend. Each formation is ranks of small marks with a standard military map symbol beside its name. Press Play and the battle runs as one film: formations march along their routes, volleys fly, lines meet, a beaten force scatters, and the view moves in on the fighting. Pause it, drag the time bar, or go step by step.</h3><p class="wn-s">All battles|/battle/ ; Hastings|/battle/battle-of-hastings ; Waterloo|/battle/battle-of-waterloo</p></li>
     <li class="wn-note"><p class="wn-d"><time datetime="2026-11-24">24 November 2026</time></p><h3 class="wn-t">Battle fields redrawn, with more steps</h3><p class="wn-s">The fields of the battle pages now show shaded hills, woods as tree tops, rivers with their banks, roads, walls with towers and towns as roofs, and the formations carry pictures of their age (galleys, sailing ships, steamships; shields, muskets, helmets). Ninety-nine battles are told in more steps, up to fourteen, each from its source: 1,026 steps where there were 649.</p><p class="wn-links"><a href="/battle/">All battles</a> <a href="/battle/battle-of-gettysburg">Gettysburg</a> <a href="/games#battle">Which Battle Is This?</a></p></li>
-    <li class="wn-note"><p class="wn-d"><time datetime="2026-11-24">24 November 2026</time></p><h3 class="wn-t">Which Battle Is This? A new daily game</h3><p class="wn-s">A battle a day, shown as its field in motion with every name taken off. Choose among eight battles; each wrong answer puts a kind of name back on the plan: the ground, the century and region, the two sides, the commanders. The first battle is dealt on 27 November.</p><p class="wn-links"><a href="/games#battle">Which Battle Is This?</a> <a href="/battle/">All battles</a></p></li>
   </ol>
   <p class="now-note"><a href="/new">Everything that is new, and every page added in the last thirty days &rarr;</a></p>
 </section>
@@ -70,7 +70,7 @@
 
 <script src="/shared-nav.js"></script>
 <script>initNav('today');</script>
-<script>var NOW_SRC = '/data/now.json?v=e9d55e5bd3';</script>
+<script>var NOW_SRC = '/data/now.json?v=2fa3fca8bf';</script>
 <script src="/now.js?v=c2dd4fc8be"></script>
 </body>
 </html>

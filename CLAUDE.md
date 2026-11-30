@@ -1,4 +1,32 @@
-# The Epoch Institute — Site
+# The ePoch Institute — Site
+
+## The name and the emblem (30 Nov 2026; the user: "Change the name of Epoch Institute to ePoch … make the logo e instead of E")
+- **The name is written "The ePoch Institute"** everywhere a reader sees it (titles, descriptions, JSON-LD, footer,
+  posters, share texts "ePoch Daily Ten #N", mail From). The user's reason: e is the base of the natural logarithm,
+  which occurs naturally in many places, "just like the pattern of history". Older sections of this file still say
+  "Epoch Institute": read them as the same thing. Unchanged on purpose: the domain and every address, the mailboxes,
+  the social accounts' addresses, the data files' names (epoch-institute-states.csv), the localStorage keys (epoch-*),
+  scribe.js's font-family names ("Epoch Cuneiform"). The home page's JSON-LD keeps the old spellings as alternateName.
+- **How it was changed:** one byte-exact replace of "Epoch Institute" by "ePoch Institute" in every tracked text file
+  (44,531 files, 610,977 places; the work folder %LOCALAPPDATA%\epoch-tools\glyph: rename.js), then a full build, which
+  wrote the same pages and dated them all. Every title changed, so every lastmod is 30 Nov 2026.
+- **The emblem** is a gold italic e on the dark square: the italic e of Crimson Pro at weight 600 (OFL), kept as an
+  outline so it is one shape on every device and needs no font (the italic font file is 51 KB and is not loaded for
+  it). scripts/tools/make-logo.js holds the outline (E.d) and writes favicon.svg, favicon.ico (a 48 px PNG in an ICO),
+  favicon-192.png, apple-touch-icon.png and logo.png. glyph\e.js read the outline from the woff2 with fontkit.
+- **The wordmark** is THE, that outline (svg.logo-e, fill currentColor; .logo-e in shared.css), POCH INSTITUTE: the
+  header's face, Cinzel, has no lower case. shared-nav.js LOGO_E (header a.nav-logo with an aria-label, footer
+  span.footer-logo role="img"), scripts/posters/poster.html BRAND, share-card.js brand() (Path2D; share-card.js?v=7).
+  In a Cinzel heading the typed name shows its e as a small capital; that is left so.
+- **The story** is on /about#name ("Why a small e") and in essay 15, "The Number in the Name: Ibn Khaldun, the
+  Constant e and the Lifespans of States". Its figures come from scripts/tools/essay-numbers-4.js: the 2,303 ended
+  monarchies of the register stand at each age within a percentage point of e^(-age / mean life), and the share ending
+  in each fifty years is about 18 per cent at every age. Say it as the essay does: Ibn Khaldun's figure is close, his
+  ageing mechanism is not what the register shows, a state is not a dynasty, and the curve describes the crowd, never
+  one state. Never write that history "follows" e or that the curve forecasts anything. The About figures are typed
+  from that output: re-run the tool and update both if the register changes much.
+- The user asked for "a series": one essay is written. Further essays tying the Institute's data to Ibn Khaldun
+  (asabiyya and the steppe frontier, the generations of ruling houses from entry-houses.tsv) are open.
 
 Multi-page historical research site. Static files; the reference pages (encyclopedia entries, states, days, country
 histories, centuries, glossary, reading paths) are pre-built from the data by scripts/build-pages.ps1 (see

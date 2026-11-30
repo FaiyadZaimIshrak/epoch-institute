@@ -1,5 +1,5 @@
 // Titles and descriptions that came out broken: a bracket opened and not closed (12 Nov 2026: "Tian Heng (d. 202 BCE):
-// King of Qi ( — The Epoch Institute"), a label ending in a preposition, article or conjunction, doubled punctuation,
+// King of Qi ( — The ePoch Institute"), a label ending in a preposition, article or conjunction, doubled punctuation,
 // a bracket inside a bracket in a description, an empty label after the colon.
 //   node scripts/tools/title-audit.js [--all]     exits 1 when a title is broken
 const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..', '..');

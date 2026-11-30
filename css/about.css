@@ -254,6 +254,7 @@ section { scroll-margin-top: 60px; }
 .nav-logo-img { height: 36px; width: auto; display: block; }
 .nav-logo-text { font-family: var(--font-display); font-size: 14px; letter-spacing: 0.16em; color: var(--gold); transition: color 0.2s; }
 .nav-logo:hover .nav-logo-text { color: var(--gold-light); }
+.logo-e { display: inline-block; height: 0.86em; width: 0.704em; fill: currentColor; vertical-align: -0.035em; margin: 0 0.07em 0 -0.05em; overflow: visible; }
 .nav-links { display: flex; gap: 32px; }
 @media (min-width: 769px) {
 .nav-links { position: absolute; left: 50%; transform: translateX(-50%); width: max-content; white-space: nowrap; }
@@ -1052,6 +1053,14 @@ html[data-kids="1"] .page-useful { display: none; }
 .door { display: grid; grid-template-columns: 60px minmax(0, 1fr); gap: 12px; align-items: start; height: 100%; padding: 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); text-decoration: none; color: var(--text); transition: border-color 0.2s, transform 0.2s; }
 .door:hover { border-color: var(--gold); transform: translateY(-2px); }
 .about-lede { font-family: var(--font-text); font-size: 20px; line-height: 1.65; color: var(--text); max-width: 760px; margin: -24px auto 40px; }
+.about-name { max-width: 1100px; margin: 0 auto; padding: 8px 24px 56px; text-align: center; }
+.about-name-body { max-width: 720px; margin: 0 auto; text-align: left; }
+.about-name-body p { font-family: var(--font-text); font-size: 18px; line-height: 1.7; color: var(--text); margin: 0 0 16px; }
+.about-name-body p a:not(.research-card-cta) { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 600px) {
+.about-name { padding: 0 16px 40px; }
+.about-name-body p { font-size: 17px; }
+}
 .nav-group-wrap.open .nav-mega { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(228px, 1fr); gap: 0 10px; padding: 14px 10px 10px; }
 .nav-mega .nav-col { display: grid; align-content: start; gap: 1px; min-width: 0; }
 .nav-col-h { margin: 0 12px 6px; padding: 0 0 7px; font-family: var(--font-ui); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); border-bottom: 1px solid var(--border); }

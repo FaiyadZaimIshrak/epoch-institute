@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>On This Day — The Epoch Institute</title>
-<meta name="description" content="An On This Day card from The Epoch Institute for other websites to show: today's events in history, a picture and a link to the whole day.">
+<title>On This Day — The ePoch Institute</title>
+<meta name="description" content="An On This Day card from The ePoch Institute for other websites to show: today's events in history, a picture and a link to the whole day.">
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://the-epoch-institute.org/today-card">
-<meta property="og:title" content="On This Day — The Epoch Institute">
+<meta property="og:title" content="On This Day — The ePoch Institute">
 <meta property="og:url" content="https://the-epoch-institute.org/today-card">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/page-today.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"On This Day card","url":"https://the-epoch-institute.org/today-card","publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"On This Day card","url":"https://the-epoch-institute.org/today-card","publisher":{"@type":"Organization","name":"The ePoch Institute","url":"https://the-epoch-institute.org/"}}</script>
 <!-- The embeddable "On this day" card (Nov 2026): other sites show it in an <iframe> (the snippet is on /today-in-history/).
      Self-contained: its own small styles, no menus, no analytics; ?theme=light|dark, ?n=1-5 events. The day comes from
      data/days/<mm-dd>.json (DAYS_V stamped by build-pages.ps1); every link opens the Institute in a new tab. -->
@@ -42,7 +42,7 @@ li a:hover .tc-t { color: var(--gold-light); text-decoration: underline; }
   <div class="tc-head"><div><span class="tc-k">On this day</span><h1 id="tc-date">Today in history</h1></div></div>
   <div id="tc-pic"></div>
   <ol id="tc-list"><li><span class="tc-t">Loading today&#8217;s events…</span></li></ol>
-  <div class="tc-foot"><a id="tc-more" href="https://the-epoch-institute.org/today-in-history/" target="_blank" rel="noopener">See the whole day &rarr;</a><a class="tc-src" href="https://the-epoch-institute.org/" target="_blank" rel="noopener">The Epoch Institute</a></div>
+  <div class="tc-foot"><a id="tc-more" href="https://the-epoch-institute.org/today-in-history/" target="_blank" rel="noopener">See the whole day &rarr;</a><a class="tc-src" href="https://the-epoch-institute.org/" target="_blank" rel="noopener">The ePoch Institute</a></div>
 </main>
 <script>
 (function () {

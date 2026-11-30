@@ -6,18 +6,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
-<title>Connections Map of 5,546 States — The Epoch Institute</title>
+<link rel="alternate" type="application/rss+xml" title="The ePoch Institute — Research Series" href="/feed.xml">
+<title>Connections Map of 5,546 States — The ePoch Institute</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="An interactive map of how states, kingdoms and empires were connected through history: who ruled whom, who succeeded whom, and when.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:title" content="Connections Map of 5,546 States — The Epoch Institute">
+<meta property="og:title" content="Connections Map of 5,546 States — The ePoch Institute">
 <meta property="og:description" content="Click a state to see the kingdoms, provinces, vassals and successors connected to it, and when.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://the-epoch-institute.org/connections">
-<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:site_name" content="The ePoch Institute">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/page-connections.jpg">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="/css/connections.css">
 <link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Connections Map"}]},{"@type":"WebPage","name":"Connections Map","url":"https://the-epoch-institute.org/connections","description":"An interactive map of how states, kingdoms and empires were connected through history: who ruled whom, who succeeded whom, and when.","inLanguage":"en-GB","isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Connections Map"}]},{"@type":"WebPage","name":"Connections Map","url":"https://the-epoch-institute.org/connections","description":"An interactive map of how states, kingdoms and empires were connected through history: who ruled whom, who succeeded whom, and when.","inLanguage":"en-GB","isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
 <!-- Google tag (gtag.js) -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
 </head>
@@ -78,7 +78,7 @@ initNav('connections');
       onSelect: function (nid) { show(nid); window.scrollTo({ top: map.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' }); },
       onExpand: function (t) { expand = t; showAll = false; show(current, false); } }).then(function (h) {
       var n = CM.get(id), e = CM.esc;
-      document.title = n.n + ' — Connections — The Epoch Institute';
+      document.title = n.n + ' — Connections — The ePoch Institute';
       card.innerHTML = '<p class="featured-region">' + e((n.t || 'state').replace(/-/g, ' ')) + (n.b ? ' · ' + e(n.b) : '') + '</p>' +
         '<h2 class="cx-name">' + e(n.n) + '</h2><p class="cx-dates">' + e(CM.span(n)) + (n.x ? ' (approx.)' : '') + '</p>' +
         '<dl class="cx-facts">' + (n.c ? '<dt>Capital</dt><dd>' + e(n.c) + '</dd>' : '') + (n.m ? '<dt>Character</dt><dd>' + e(n.m) + '</dd>' : '') +

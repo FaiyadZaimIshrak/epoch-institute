@@ -58,15 +58,15 @@ const h = head0
   .replace(/<title>[^<]*<\/title>/, () => '<title>' + esc(title) + '</title>')
   .replace(/<meta name="description" content="[^"]*">/, () => '<meta name="description" content="' + esc(desc) + '">')
   .replace(/<link rel="canonical" href="[^"]*">/, () => '<link rel="canonical" href="' + url + '">')
-  .replace(/<meta property="og:title" content="[^"]*">/, () => '<meta property="og:title" content="' + esc(name) + ' — The Epoch Institute">')
+  .replace(/<meta property="og:title" content="[^"]*">/, () => '<meta property="og:title" content="' + esc(name) + ' — The ePoch Institute">')
   .replace(/<meta property="og:description" content="[^"]*">/, () => '<meta property="og:description" content="' + esc(desc) + '">')
   .replace(/<meta property="og:url" content="[^"]*">/, () => '<meta property="og:url" content="' + url + '">')
-  .replace(/<meta name="twitter:title" content="[^"]*">/, () => '<meta name="twitter:title" content="' + esc(name) + ' — The Epoch Institute">')
+  .replace(/<meta name="twitter:title" content="[^"]*">/, () => '<meta name="twitter:title" content="' + esc(name) + ' — The ePoch Institute">')
   .replace(/<meta name="twitter:description" content="[^"]*">/, () => '<meta name="twitter:description" content="' + esc(desc) + '">')
   .replace('href="/css/privacy.css"', 'href="/css/' + slug + '.css"')
   .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': [
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://the-epoch-institute.org/' }, { '@type': 'ListItem', position: 2, name }] },
-    { '@type': 'CollectionPage', name, url, description: desc, publisher: { '@type': 'Organization', name: 'The Epoch Institute', url: 'https://the-epoch-institute.org/' },
+    { '@type': 'CollectionPage', name, url, description: desc, publisher: { '@type': 'Organization', name: 'The ePoch Institute', url: 'https://the-epoch-institute.org/' },
       mainEntity: { '@type': 'ItemList', itemListElement: J.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.j.title, url: url + '?j=' + x.slug })) } }] }) + '</script>');
 for (const [what, rx] of [['title', /<title>Journeys on the Globe: \d+ Great Journeys, Stop by Stop<\/title>/], ['canonical', /canonical" href="https:\/\/the-epoch-institute\.org\/journeys"/], ['css', /\/css\/journeys\.css/], ['description', /<meta name="description" content="[^"]{70,160}">/]])
   if (!rx.test(h)) throw new Error('/privacy\'s head has changed: make-journeys.js no longer fits it (' + what + ')');

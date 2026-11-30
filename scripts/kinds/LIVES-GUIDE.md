@@ -1,4 +1,4 @@
-# Writing a "great life" profile for The Epoch Institute
+# Writing a "great life" profile for The ePoch Institute
 
 A great-life profile is about one person of history: Ashoka, Cleopatra, Ibn Khaldun, Lincoln. You write one JSON file
 per person, ONLY from the source you are given: the saved English Wikipedia article (`wp/<slug>.txt`; the first line

@@ -1,6 +1,6 @@
 # Your task as a writer in the campaign (read with MORE-GUIDE.md)
 
-You write the longer texts ("told in more detail") for ONE batch of 20 encyclopedia entries of The Epoch Institute, a
+You write the longer texts ("told in more detail") for ONE batch of 20 encyclopedia entries of The ePoch Institute, a
 history website, strictly from saved source articles. Your prompt names the wave folder and your batch file.
 
 1. Read `MORE-GUIDE.md` (in this folder) completely and follow it exactly, above all its sections "The present day"

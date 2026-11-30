@@ -95,7 +95,7 @@
   function icsText(now) {
     var p2 = function (n) { return (n < 10 ? '0' : '') + n; }, t = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
     var stamp = now.getUTCFullYear() + p2(now.getUTCMonth() + 1) + p2(now.getUTCDate()) + 'T' + p2(now.getUTCHours()) + p2(now.getUTCMinutes()) + p2(now.getUTCSeconds()) + 'Z';
-    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Epoch Institute//Today//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The ePoch Institute//Today//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
       'UID:today-reminder@the-epoch-institute.org', 'DTSTAMP:' + stamp, 'DTSTART:' + t.getFullYear() + p2(t.getMonth() + 1) + p2(t.getDate()) + 'T080000', 'DURATION:PT10M', 'RRULE:FREQ=DAILY',
       'SUMMARY:Today at the Institute', 'DESCRIPTION:Today in history\\, the song of the day and the daily games: https://the-epoch-institute.org/today',
       'URL:https://the-epoch-institute.org/today', 'TRANSP:TRANSPARENT', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n') + '\r\n';

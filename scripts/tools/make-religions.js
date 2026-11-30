@@ -44,19 +44,19 @@ const slug = 'religions', url = 'https://the-epoch-institute.org/' + slug, name 
 const title = 'Faiths Side by Side: ' + rel.length + ' Religions Compared';
 const desc = rel.length + ' religions in one table: where and when each began, its founder, scriptures and followers today, with the lives and sacred texts behind them.';
 const h = head0
-  .replace(/<title>[^<]*<\/title>/, () => '<title>' + esc(title) + ' — The Epoch Institute</title>')
+  .replace(/<title>[^<]*<\/title>/, () => '<title>' + esc(title) + ' — The ePoch Institute</title>')
   .replace(/<meta name="description" content="[^"]*">/, () => '<meta name="description" content="' + esc(desc) + '">')
   .replace(/<link rel="canonical" href="[^"]*">/, () => '<link rel="canonical" href="' + url + '">')
-  .replace(/<meta property="og:title" content="[^"]*">/, () => '<meta property="og:title" content="' + esc(name) + ' — The Epoch Institute">')
+  .replace(/<meta property="og:title" content="[^"]*">/, () => '<meta property="og:title" content="' + esc(name) + ' — The ePoch Institute">')
   .replace(/<meta property="og:description" content="[^"]*">/, () => '<meta property="og:description" content="' + esc(desc) + '">')
   .replace(/<meta property="og:url" content="[^"]*">/, () => '<meta property="og:url" content="' + url + '">')
-  .replace(/<meta name="twitter:title" content="[^"]*">/, () => '<meta name="twitter:title" content="' + esc(name) + ' — The Epoch Institute">')
+  .replace(/<meta name="twitter:title" content="[^"]*">/, () => '<meta name="twitter:title" content="' + esc(name) + ' — The ePoch Institute">')
   .replace(/<meta name="twitter:description" content="[^"]*">/, () => '<meta name="twitter:description" content="' + esc(desc) + '">')
   .replace('href="/css/privacy.css"', 'href="/css/' + slug + '.css"')
   .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': [
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://the-epoch-institute.org/' }, { '@type': 'ListItem', position: 2, name: 'Profiles', item: 'https://the-epoch-institute.org/profiles' }, { '@type': 'ListItem', position: 3, name }] },
-    { '@type': 'CollectionPage', name, url, description: desc, publisher: { '@type': 'Organization', name: 'The Epoch Institute', url: 'https://the-epoch-institute.org/' } }] }) + '</script>');
-for (const [what, rx] of [['title', /<title>Faiths Side by Side: \d+ Religions Compared — The Epoch Institute<\/title>/], ['canonical', /canonical" href="https:\/\/the-epoch-institute\.org\/religions"/], ['css', /\/css\/religions\.css/], ['description', /<meta name="description" content="[^"]{70,160}">/]])
+    { '@type': 'CollectionPage', name, url, description: desc, publisher: { '@type': 'Organization', name: 'The ePoch Institute', url: 'https://the-epoch-institute.org/' } }] }) + '</script>');
+for (const [what, rx] of [['title', /<title>Faiths Side by Side: \d+ Religions Compared — The ePoch Institute<\/title>/], ['canonical', /canonical" href="https:\/\/the-epoch-institute\.org\/religions"/], ['css', /\/css\/religions\.css/], ['description', /<meta name="description" content="[^"]{70,160}">/]])
   if (!rx.test(h)) throw new Error('/privacy\'s head has changed: make-religions.js no longer fits it (' + what + ')');
 const main = `<main id="main" class="ref-page fs-page" data-no-toc>
 <div class="fs-wrap">

@@ -7,27 +7,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-<title>The Epoch Institute — States, Empires and World History</title>
+<title>The ePoch Institute — States, Empires and World History</title>
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Five thousand years of history: 1305 profiles of states, empires, faiths, cultures, movements and forms of government, and a 32,149-entry encyclopedia.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:title" content="The Epoch Institute — States, Empires and World History">
+<meta property="og:title" content="The ePoch Institute — States, Empires and World History">
 <meta property="og:description" content="Five thousand years of states, empires and civilisations: profiles, an encyclopedia, an atlas, country histories and century pages.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://the-epoch-institute.org/">
-<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:site_name" content="The ePoch Institute">
 <meta property="og:locale" content="en_GB">
 <link rel="canonical" href="https://the-epoch-institute.org/">
-<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
-<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Today in History" href="/feeds/today.xml">
+<link rel="alternate" type="application/rss+xml" title="The ePoch Institute — Research Series" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The ePoch Institute — Today in History" href="/feeds/today.xml">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Epoch Institute — States, Empires and World History">
+<meta name="twitter:title" content="The ePoch Institute — States, Empires and World History">
 <meta name="twitter:description" content="Five thousand years of states, empires and civilisations: profiles, an encyclopedia, an atlas, country histories and century pages.">
 <meta name="twitter:site" content="@Epoch_Institute">
 <meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
@@ -41,11 +41,11 @@
     {
       "@type": "Organization",
       "@id": "https://the-epoch-institute.org/#org",
-      "name": "The Epoch Institute",
-      "alternateName": "Epoch Institute",
+      "name": "The ePoch Institute",
+      "alternateName": ["ePoch Institute", "ePoch", "The Epoch Institute", "Epoch Institute"],
       "url": "https://the-epoch-institute.org/",
       "logo": { "@type": "ImageObject", "url": "https://the-epoch-institute.org/logo.png", "width": 512, "height": 512 },
-      "description": "The Epoch Institute researches human civilisation: the rise and fall of states and empires across five millennia, through profiles, an encyclopedia, an atlas and open data.",
+      "description": "The ePoch Institute researches human civilisation: the rise and fall of states and empires across five millennia, through profiles, an encyclopedia, an atlas and open data.",
       "email": "research@the-epoch-institute.org",
       "foundingDate": "2024",
       "knowsAbout": ["World history", "Civilisational analysis", "Empire studies", "Historical data visualisation"],
@@ -58,8 +58,8 @@
     {
       "@type": "WebSite",
       "@id": "https://the-epoch-institute.org/#website",
-      "name": "The Epoch Institute",
-      "alternateName": "Epoch Institute",
+      "name": "The ePoch Institute",
+      "alternateName": ["ePoch Institute", "ePoch", "The Epoch Institute", "Epoch Institute"],
       "url": "https://the-epoch-institute.org/",
       "inLanguage": "en-GB",
       "publisher": { "@id": "https://the-epoch-institute.org/#org" }
@@ -76,7 +76,7 @@
 <!-- Hero: who we are, search, and the world in the year 1000 -->
 <section class="home-hero" id="hero">
   <div class="home-hero-text">
-    <p class="home-kicker">The Epoch Institute</p>
+    <p class="home-kicker" role="img" aria-label="The ePoch Institute">The <svg class="logo-e" viewBox="28 -444 370 452" aria-hidden="true" focusable="false"><path d="M183 8Q113 8 70.5 -34Q28 -76 28 -148Q28 -206 48.5 -259Q69 -312 104.5 -353.5Q140 -395 187 -419.5Q234 -444 287 -444Q342 -444 370 -420.5Q398 -397 398 -363Q398 -339 384.5 -315Q371 -291 340.5 -266.5Q310 -242 258 -215.5Q206 -189 129 -161L129 -210Q187 -233 223 -256.5Q259 -280 275.5 -304.5Q292 -329 292 -355Q292 -372 282 -382.5Q272 -393 254 -393Q227 -393 201.5 -365Q176 -337 159.5 -287.5Q143 -238 143 -173Q143 -124 164.5 -99Q186 -74 221 -74Q246 -74 280.5 -89.5Q315 -105 347 -145L375 -104Q334 -48 282 -20Q230 8 183 8Z"/></svg>Poch Institute</p>
     <h1 class="home-h1">Five thousand years of states, empires and civilisations</h1>
     <p class="home-lede">How states rise, endure and fall: researched profiles, an encyclopedia of people, places and events, and an atlas of every state we know of, from the first cities to today.</p>
     <form class="home-search" id="home-search" role="search">

@@ -1,6 +1,6 @@
 # Reading paths: writing a path
 
-A reading path at The Epoch Institute is a themed route of 6 to 10 stops through the site's own pages: profiles (of
+A reading path at The ePoch Institute is a themed route of 6 to 10 stops through the site's own pages: profiles (of
 states and empires, religions, languages, cultures, movements, forms of government and ideologies) and encyclopedia
 entries. Each stop carries one sentence saying why it is on the path. Readers follow a path stop by stop, so the order
 matters (usually by time, sometimes by argument), and the reasons should build a story.

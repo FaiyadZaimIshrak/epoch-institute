@@ -1,6 +1,6 @@
 # Telling an encyclopedia entry in more detail
 
-Some entries of The Epoch Institute's encyclopedia are what readers reach from a search engine, and at 60 words they
+Some entries of The ePoch Institute's encyclopedia are what readers reach from a search engine, and at 60 words they
 answer too little. For each entry you are given you write three short sections that stand BELOW its existing
 description on the page. You write ONLY from the saved English Wikipedia article (`wp/<slug>.txt`; the first line is its
 address). Do not use the web or your memory for facts: an editor checks every number and name against that file, and a

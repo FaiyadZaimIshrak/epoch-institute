@@ -933,6 +933,7 @@ var SEARCH_PAGES = [
 ["The Written Word","/essays/the-written-word","essay",""],
 ["Midwinter","/essays/midwinter","essay",""],
 ["Christmas Day in History","/essays/christmas-day-in-history","essay",""],
+["The Number in the Name","/essays/the-number-in-the-name","essay",""],
 ["Social Hierarchy of Old Babylonia","/societies/old-babylonia","ladder","social classes of Old Babylonia|social structure of Old Babylonia|Old Babylonia social hierarchy|Old Babylonia social classes"],
 ["Social Hierarchy of the Achaemenid Empire","/societies/achaemenid-persia","ladder","social classes of the Achaemenid Empire|social structure of the Achaemenid Empire|Achaemenid Persia social hierarchy|Achaemenid Persia social classes"],
 ["Social Hierarchy of Ancient Egypt","/societies/ancient-egypt","ladder","social classes of Ancient Egypt|social structure of Ancient Egypt|New Kingdom Egypt social hierarchy|New Kingdom Egypt social classes"],

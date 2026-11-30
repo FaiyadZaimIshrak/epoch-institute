@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use the Institute's open data, please cite it as below."
 type: dataset
-title: "The Epoch Institute Open Data: the states register, power curves, people, songs and inventions"
+title: "The ePoch Institute Open Data: the states register, power curves, people, songs and inventions"
 authors:
-  - name: "The Epoch Institute"
+  - name: "The ePoch Institute"
     website: "https://the-epoch-institute.org/"
 url: "https://the-epoch-institute.org/dataset"
 version: "2026.11"
@@ -16,7 +16,7 @@ keywords:
   - world history
   - open data
 abstract: >-
-  Tables compiled by The Epoch Institute, a free historical research site: a register of recorded states with their
+  Tables compiled by The ePoch Institute, a free historical research site: a register of recorded states with their
   years, regions, capitals and dated relations to one another; power curves of states and empires; the people of the
   encyclopedia with their dates, regions and places of birth and death as Wikidata records them; songs in history;
   and inventions with what each built on. The files and their columns are described at

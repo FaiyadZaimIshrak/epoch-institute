@@ -6,17 +6,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-<title>Privacy: How the Institute Uses Data — The Epoch Institute</title>
+<title>Privacy: How the Institute Uses Data — The ePoch Institute</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="What The Epoch Institute collects and why: analytics only with your consent, your reading kept in your own browser, and what happens to the forms you send.">
+<meta name="description" content="What The ePoch Institute collects and why: analytics only with your consent, your reading kept in your own browser, and what happens to the forms you send.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:title" content="Privacy: How the Institute Uses Data — The Epoch Institute">
-<meta property="og:description" content="What The Epoch Institute collects and why: analytics only with your consent, your reading kept in your own browser, and what happens to the forms you send.">
+<meta property="og:title" content="Privacy: How the Institute Uses Data — The ePoch Institute">
+<meta property="og:description" content="What The ePoch Institute collects and why: analytics only with your consent, your reading kept in your own browser, and what happens to the forms you send.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://the-epoch-institute.org/privacy">
-<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:site_name" content="The ePoch Institute">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="/css/privacy.css">
 <link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Privacy"}]},{"@type":"WebPage","name":"Privacy: How the Institute Uses Data — The Epoch Institute","description":"What The Epoch Institute collects and why: analytics only with your consent, your reading kept in your own browser, and what happens to the forms you send.","url":"https://the-epoch-institute.org/privacy","inLanguage":"en-GB","isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"publisher":{"@type":"Organization","@id":"https://the-epoch-institute.org/#org","name":"The Epoch Institute"},"dateModified":"2026-11-08"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Privacy"}]},{"@type":"WebPage","name":"Privacy: How the Institute Uses Data — The ePoch Institute","description":"What The ePoch Institute collects and why: analytics only with your consent, your reading kept in your own browser, and what happens to the forms you send.","url":"https://the-epoch-institute.org/privacy","inLanguage":"en-GB","isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"https://the-epoch-institute.org/"},"publisher":{"@type":"Organization","@id":"https://the-epoch-institute.org/#org","name":"The ePoch Institute"},"dateModified":"2026-11-08"}]}</script>
 <!-- Google tag (gtag.js) -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
 </head>
@@ -35,8 +35,8 @@
 <main id="main" class="ws-page ref-page legal-page">
 <div class="ws-wrap ws-guide">
 <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Privacy</li></ol></nav>
-<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">Privacy</h1><p class="ref-lede">The Epoch Institute collects as little as it can. This page says what, why, for how long, and how to change your mind. Last updated 8 November 2026.</p></header>
-<section class="ws-guide-sec"><h2 class="ref-sec-title">Who is responsible</h2><p>The Epoch Institute (the-epoch-institute.org), an independent project run by its editor. For anything about your data, write to <a href="mailto:info@the-epoch-institute.org">info@the-epoch-institute.org</a>.</p></section>
+<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">Privacy</h1><p class="ref-lede">The ePoch Institute collects as little as it can. This page says what, why, for how long, and how to change your mind. Last updated 8 November 2026.</p></header>
+<section class="ws-guide-sec"><h2 class="ref-sec-title">Who is responsible</h2><p>The ePoch Institute (the-epoch-institute.org), an independent project run by its editor. For anything about your data, write to <a href="mailto:info@the-epoch-institute.org">info@the-epoch-institute.org</a>.</p></section>
 <section class="ws-guide-sec" id="cookies"><h2 class="ref-sec-title">Counting readers: Google Analytics</h2><p>The Institute uses Google Analytics to count visits: which pages are read, from what kind of device, and from which country. It also counts a few actions without saying who took them: a game finished, a page shared, Listen started, a link to a source or to a suggested next page followed, an answer to &#8220;Was this page useful?&#8221;, a newsletter sign-up, a press on &#8220;Add it to your home screen&#8221; or &#8220;Add a daily reminder&#8221; (the calendar file itself is made in your browser and sent nowhere). It helps decide what to write next.</p><ul><li>Until you choose, and if you choose <b>No thanks</b>, Analytics sets no cookies: Google receives only anonymous signals without identifiers (Google&#8217;s consent mode).</li><li>If you choose <b>Allow</b>, Analytics sets its cookies (<code>_ga</code> and <code>_ga_*</code>) to recognise a returning browser. Google Analytics does not store IP addresses.</li><li>Kids mode never sets these cookies, whatever was chosen.</li></ul></section>
 <section class="ws-guide-sec"><h2 class="ref-sec-title">Change your choice</h2><p><button type="button" class="hero-cta" data-consent-open>Change cookie settings</button></p><p>The choice is kept in your browser (<code>epoch-consent</code>). Clearing your browser&#8217;s site data resets it.</p></section>
 <section class="ws-guide-sec"><h2 class="ref-sec-title">What stays in your browser</h2><p>Your settings (theme, Kids mode), the pages you have read, your shelf, your game scores and streaks, your flashcards, the pages you have marked useful or not, and your Passport are kept in your own browser&#8217;s storage (localStorage). They are never sent to the Institute. Clear them from My Passport (<a href="/passport">Clear</a>) or your browser&#8217;s settings.</p></section>

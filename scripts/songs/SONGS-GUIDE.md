@@ -1,4 +1,4 @@
-# Writing a song entry for The Epoch Institute's "Songs in History" wing
+# Writing a song entry for The ePoch Institute's "Songs in History" wing
 
 You draft one file per song. Every fact will be checked against your sources by an editor, so write only what your
 source says. Your sources are the files you are given (songs/wp/<slug>.txt, the English Wikipedia article). Do NOT use

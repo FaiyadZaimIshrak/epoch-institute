@@ -42,11 +42,11 @@ const hash = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10)
 const W = read('weekly'), head = W.slice(0, W.indexOf('</head>'));
 const T = 'History Now: In the News, Coming Anniversaries, What Is New', D = 'History and archaeology in the news, each headline beside its background at the Institute; the round anniversaries of the next thirty days; what is new.';
 const h = head
-  .replace(/<title>[^<]*<\/title>/, '<title>' + T + ' — The Epoch Institute</title>')
+  .replace(/<title>[^<]*<\/title>/, '<title>' + T + ' — The ePoch Institute</title>')
   .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(D) + '">')
   .replace('<meta name="robots" content="noindex, follow">', '<meta name="robots" content="index, follow, max-image-preview:large">')
   .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://the-epoch-institute.org/now">')
-  .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="History Now — The Epoch Institute">')
+  .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="History Now — The ePoch Institute">')
   .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + esc(D) + '">')
   .replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://the-epoch-institute.org/now">')
   .replace(/\/images\/og\/page-games\.jpg/g, '/images/og/default.jpg')

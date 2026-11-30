@@ -1,4 +1,4 @@
-# Writing a great-work profile for The Epoch Institute
+# Writing a great-work profile for The ePoch Institute
 
 A great-work profile is about one text or monument that has lasted: the Epic of Gilgamesh, the Analects, the Parthenon,
 Angkor Wat. You write one JSON file per work, ONLY from the source you are given: its saved English Wikipedia article

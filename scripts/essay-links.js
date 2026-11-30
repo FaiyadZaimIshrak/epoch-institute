@@ -13,7 +13,7 @@ var ESSAY_LINKS = {
 "Hittite Empire":[["/essays/the-collapse-problem","The Collapse Problem"]],
 "Tang Dynasty":[["/essays/the-collapse-problem","The Collapse Problem"],["/essays/who-invented-it-first","Who Invented It First?"]],
 "Buyid dynasty":[["/essays/the-collapse-problem","The Collapse Problem"]],
-"Mamluk Sultanate":[["/essays/the-collapse-problem","The Collapse Problem"],["/essays/the-military-revolution","The Military Revolution"],["/essays/from-ruler-to-enslaved","From Ruler to Enslaved"]],
+"Mamluk Sultanate":[["/essays/the-collapse-problem","The Collapse Problem"],["/essays/the-military-revolution","The Military Revolution"],["/essays/from-ruler-to-enslaved","From Ruler to Enslaved"],["/essays/the-number-in-the-name","The Number in the Name"]],
 "Yuan Dynasty":[["/essays/the-collapse-problem","The Collapse Problem"],["/essays/cross-cultural-exchange","Cross-Cultural Exchange"],["/essays/who-invented-it-first","Who Invented It First?"]],
 "Ilkhanate":[["/essays/the-collapse-problem","The Collapse Problem"],["/essays/cross-cultural-exchange","Cross-Cultural Exchange"]],
 "Chagatai Empire":[["/essays/the-collapse-problem","The Collapse Problem"]],
@@ -203,5 +203,14 @@ var ESSAY_LINKS = {
 "Abolitionism":[["/essays/christmas-day-in-history","Christmas Day in History"]],
 "New Netherland":[["/essays/christmas-day-in-history","Christmas Day in History"]],
 "Republic of Latvia":[["/essays/christmas-day-in-history","Christmas Day in History"]],
-"Zengid dynasty":[["/essays/christmas-day-in-history","Christmas Day in History"]]
+"Zengid dynasty":[["/essays/christmas-day-in-history","Christmas Day in History"]],
+"Ibn Khaldun":[["/essays/the-number-in-the-name","The Number in the Name"]],
+"Muqaddimah":[["/essays/the-number-in-the-name","The Number in the Name"]],
+"Almoravid Empire":[["/essays/the-number-in-the-name","The Number in the Name"]],
+"Almohad Caliphate":[["/essays/the-number-in-the-name","The Number in the Name"]],
+"Marinid Sultanate":[["/essays/the-number-in-the-name","The Number in the Name"]],
+"Hafsid Sultanate":[["/essays/the-number-in-the-name","The Number in the Name"]],
+"Umayyad Caliphate":[["/essays/the-number-in-the-name","The Number in the Name"]],
+"Ayyubid Empire":[["/essays/the-number-in-the-name","The Number in the Name"]],
+"Timurid Empire":[["/essays/the-number-in-the-name","The Number in the Name"]]
 };

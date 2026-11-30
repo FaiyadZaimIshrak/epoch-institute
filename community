@@ -6,18 +6,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
-<title>Community: Articles and Opinions — The Epoch Institute</title>
+<link rel="alternate" type="application/rss+xml" title="The ePoch Institute — Research Series" href="/feed.xml">
+<title>Community: Articles and Opinions — The ePoch Institute</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="The Epoch Community: read articles, share opinions, and contribute to the study of civilisational history.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:title" content="Community: Articles and Opinions — The Epoch Institute">
+<meta property="og:title" content="Community: Articles and Opinions — The ePoch Institute">
 <meta property="og:description" content="A space for readers, researchers, and thinkers to read, write, and reflect on history and its implications.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://the-epoch-institute.org/community">
-<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:site_name" content="The ePoch Institute">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
 <meta property="og:image:width" content="1200">
@@ -191,7 +191,7 @@
   .newsletter-form { flex-direction: column; }
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"The Epoch Community"}]},{"@type":"CollectionPage","name":"The Epoch Community","url":"https://the-epoch-institute.org/community","description":"The Epoch Community: read articles, share opinions, and contribute to the study of civilisational history.","inLanguage":"en-GB","isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"The Epoch Community"}]},{"@type":"CollectionPage","name":"The Epoch Community","url":"https://the-epoch-institute.org/community","description":"The Epoch Community: read articles, share opinions, and contribute to the study of civilisational history.","inLanguage":"en-GB","isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
 <!-- Google tag (gtag.js) -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
 </head>
@@ -377,7 +377,7 @@
 // The readers' opinions on this page. One sent with the form below reaches info@ by email (send.php) and is added here
 // once the Institute has read it: { name, text, ts } (ts: when it was sent, in milliseconds).
 var OPINIONS = [
-  { name: "Faiyad Zaim Ishrak", text: "Arguably one of the richest datasets on the internet regarding history and civilizations. I didn't even know Africa had such a rich heritage before going through The Epoch Institute's database.", ts: 1778234740978 }
+  { name: "Faiyad Zaim Ishrak", text: "Arguably one of the richest datasets on the internet regarding history and civilizations. I didn't even know Africa had such a rich heritage before going through The ePoch Institute's database.", ts: 1778234740978 }
 ];
 
 // ── Articles and opinions: drawn here, before the shared scripts load, so nothing moves when those arrive ───────────

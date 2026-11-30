@@ -1,4 +1,4 @@
-# Writing a language profile for The Epoch Institute
+# Writing a language profile for The ePoch Institute
 
 You write one JSON file per language, ONLY from the source you are given: its saved English Wikipedia article
 (`wp/<file>.txt`; the first line is the URL). Do NOT use the web or your memory for facts. Every claim will be checked

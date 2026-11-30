@@ -92,7 +92,7 @@ var EpochQuiz = (function () {
       if (opts.daily) {
         // the share sheet on phones, else a panel (sharePoster, shared-nav.js), with a poster of the clues used: never
         // the answer, so it spoils no one's puzzle
-        var t = 'The Epoch Institute daily quiz #' + puzzle.num + ' (' + puzzle.noun + '): ' + (st.won ? 'solved with ' + st.guesses.length + '/' + clues.length + ' clues' : 'stumped today') + '.';
+        var t = 'The ePoch Institute daily quiz #' + puzzle.num + ' (' + puzzle.noun + '): ' + (st.won ? 'solved with ' + st.guesses.length + '/' + clues.length + ' clues' : 'stumped today') + '.';
         // (drawn when the button is first pointed at or touched: a returning reader's result shows on every visit)
         var poster = null, make = function () {
           if (!poster && typeof scoreCard === 'function') poster = scoreCard({ title: 'Daily quiz #' + puzzle.num + ' · ' + puzzle.title, score: (st.won ? st.guesses.length : 'X') + '/' + clues.length,
@@ -104,7 +104,7 @@ var EpochQuiz = (function () {
         btn.addEventListener('pointerdown', make); btn.addEventListener('mouseenter', make); btn.addEventListener('focus', make);
         btn.onclick = function () {
           make();
-          if (typeof sharePoster === 'function') sharePoster({ text: t, url: 'https://the-epoch-institute.org/quiz', title: 'The Epoch Institute daily quiz #' + puzzle.num, heading: 'Share your result', image: poster, file: 'epoch-quiz-' + puzzle.num + '.jpg', btn: this });
+          if (typeof sharePoster === 'function') sharePoster({ text: t, url: 'https://the-epoch-institute.org/quiz', title: 'The ePoch Institute daily quiz #' + puzzle.num, heading: 'Share your result', image: poster, file: 'epoch-quiz-' + puzzle.num + '.jpg', btn: this });
           else shareThis(t, 'https://the-epoch-institute.org/quiz', this);
         };
       }

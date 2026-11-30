@@ -233,7 +233,7 @@ const pick = (slugs) => slugs.map(s => picOf(s, 25)).filter(Boolean).map(p => ({
 const GAMEPICS = fs.readdirSync(path.join(ROOT, 'images/games')).filter(f => f.endsWith('.jpg')).map(f => f.slice(0, -4));
 const nStates = POL.nodes.length;
 function page(name, j) { JOBS.pages.push(Object.assign({ file: name === 'default' ? 'default.jpg' : 'page-' + name + '.jpg', url: 'the-epoch-institute.org' }, j)); }
-page('default', { kind: 'tiles', tiles: EMB.slice(0, 96), kicker: 'Historical & societal research', title: 'The Epoch Institute', sub: 'Histories of states, empires and civilisations',
+page('default', { kind: 'tiles', tiles: EMB.slice(0, 96), kicker: 'Historical & societal research', title: 'The ePoch Institute', sub: 'Histories of states, empires and civilisations',
   chips: [EMPIRES.length + ' profiles', fmt(HOME_COUNTS.entries) + ' encyclopedia entries', fmt(nStates) + ' states', '365 days in history'] });
 page('profiles', { kind: 'tiles', tiles: EMB.slice(0, 96), kicker: 'Profiles', title: 'States and empires', sub: EMPIRES.length + ' profiles, from Elam to the present', chips: ['Rise and fall', 'Key events', 'Emblems', 'Sources'], url: 'the-epoch-institute.org/profiles' });
 page('games', { kind: 'mosaic', pics: pick(['great-wall-of-china', 'cleopatra-vii', 'rosetta-stone', 'bayeux-tapestry', 'borobudur', 'napoleon']), kicker: 'History games', title: 'Play with the past',

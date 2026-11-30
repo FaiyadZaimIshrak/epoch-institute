@@ -72,7 +72,7 @@ const A = (h, t) => '<a href="' + esc(h) + '" style="color:' + C.gold + ';text-d
 const B = [];
 B.push('<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>' + esc(subject) + '</title></head>');
 B.push('<body style="margin:0;padding:0;background:' + C.bg + '"><div style="max-width:600px;margin:0 auto;padding:24px 20px;background:' + C.card + '">');
-B.push('<p style="margin:0;font:600 12px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:' + C.gold + '">The Epoch Institute</p>');
+B.push('<p style="margin:0;font:600 12px/1.3 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:' + C.gold + '">The ePoch Institute</p>');
 B.push('<h1 style="margin:6px 0 18px;font:28px/1.2 Georgia,serif;color:' + C.text + '">The week of ' + esc(wk) + '</h1>');
 if (notes.length) { B.push(H('New on the site')); for (const n of notes) B.push(P('<b>' + esc(n.title) + '.</b> ' + esc(n.text) + (n.links.length ? '<br>' + n.links.map(l => A(l.h, l.t)).join(' &middot; ') : ''))); if (more) B.push(P('And ' + more + ' more on ' + A(SITE + '/new', 'What’s new') + '.')); }
 B.push(H('This week in history'));

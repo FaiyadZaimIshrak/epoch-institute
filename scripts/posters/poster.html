@@ -15,6 +15,7 @@
   .amb { position: absolute; inset: -80px; background-size: cover; background-position: center; filter: blur(52px) saturate(1.2) brightness(0.5); opacity: 0.5; z-index: 0; }
   .shade { position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #0b0c10 0%, rgba(11,12,16,0.96) 42%, rgba(11,12,16,0.6) 70%, rgba(11,12,16,0.42) 100%); }
   .brand { position: absolute; left: 60px; top: 46px; z-index: 10; font: 600 17px/1 var(--font-display); letter-spacing: 0.34em; color: var(--g); white-space: nowrap; }
+  .brand .logo-e { margin-right: 0.3em; height: 0.95em; width: 0.778em; }
   .brand i { font-style: normal; color: rgba(201,168,76,0.55); margin: 0 0.5em 0 0.2em; letter-spacing: 0; }
   .brand span { letter-spacing: 0.2em; color: rgba(201,168,76,0.75); }
   .col { position: absolute; left: 60px; top: 96px; bottom: 76px; width: 610px; z-index: 10; display: flex; flex-direction: column; }
@@ -109,7 +110,8 @@
 <script>
 'use strict';
 function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-var BRAND = '<div class="brand">THE EPOCH INSTITUTE</div>';
+// the wordmark's e is the emblem's outline (scripts/tools/make-logo.js; .logo-e in shared.css)
+var BRAND = '<div class="brand">THE <svg class="logo-e" viewBox="28 -444 370 452"><path d="M183 8Q113 8 70.5 -34Q28 -76 28 -148Q28 -206 48.5 -259Q69 -312 104.5 -353.5Q140 -395 187 -419.5Q234 -444 287 -444Q342 -444 370 -420.5Q398 -397 398 -363Q398 -339 384.5 -315Q371 -291 340.5 -266.5Q310 -242 258 -215.5Q206 -189 129 -161L129 -210Q187 -233 223 -256.5Q259 -280 275.5 -304.5Q292 -329 292 -355Q292 -372 282 -382.5Q272 -393 254 -393Q227 -393 201.5 -365Q176 -337 159.5 -287.5Q143 -238 143 -173Q143 -124 164.5 -99Q186 -74 221 -74Q246 -74 280.5 -89.5Q315 -105 347 -145L375 -104Q334 -48 282 -20Q230 8 183 8Z"/></svg>POCH INSTITUTE</div>';
 function foot(url, credit) { return '<div class="foot"><span class="url">' + esc(url || 'the-epoch-institute.org') + '</span>' + (credit ? '<span class="cr">' + esc(credit) + '</span>' : '') + '</div>'; }
 function amb(src) { return src ? '<div class="amb" style="background-image:url(\'' + src + '\')"></div><div class="shade"></div>' : ''; }
 

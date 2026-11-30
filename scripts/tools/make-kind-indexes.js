@@ -69,13 +69,13 @@ for (const [kind, [title0, h, what, holds]] of Object.entries(KINDS)) {
   const title = title0.replace('{n}', n); if (title.length > 70) throw new Error('title over 70: ' + title);
   const regions = SD.REGIONS.filter(r => list.some(e => e.region === r)); const other = list.filter(e => !SD.REGIONS.includes(e.region)); if (other.length) throw new Error(kind + ': region not in REGIONS: ' + other[0].name);
   const oldest = list.slice().sort((a, b) => SD.profileSpan(a)[0] - SD.profileSpan(b)[0]);
-  const desc = (n + ' ' + what + ' profiled by The Epoch Institute, by region and oldest first, from ' + oldest[0].name + ' to ' + oldest[n - 1].name + '. Each gives ' + holds.split(',')[0] + ' and more.');
-  const description = desc.length <= 160 ? desc : (n + ' ' + what + ' profiled by The Epoch Institute, by region and oldest first, from ' + oldest[0].name + ' to ' + oldest[n - 1].name + '.').slice(0, 160);
+  const desc = (n + ' ' + what + ' profiled by The ePoch Institute, by region and oldest first, from ' + oldest[0].name + ' to ' + oldest[n - 1].name + '. Each gives ' + holds.split(',')[0] + ' and more.');
+  const description = desc.length <= 160 ? desc : (n + ' ' + what + ' profiled by The ePoch Institute, by region and oldest first, from ' + oldest[0].name + ' to ' + oldest[n - 1].name + '.').slice(0, 160);
   if (description.length > 160 || description.length < 70) throw new Error(kind + ': description length ' + description.length);
   const url = SITE + '/' + K.path + '/';
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Profiles', item: SITE + '/profiles' }, { '@type': 'ListItem', position: 3, name: h, item: url }] },
-    { '@type': 'CollectionPage', name: title, description, url, isPartOf: { '@type': 'WebSite', name: 'The Epoch Institute', url: SITE + '/' } }] };
+    { '@type': 'CollectionPage', name: title, description, url, isPartOf: { '@type': 'WebSite', name: 'The ePoch Institute', url: SITE + '/' } }] };
   let head = head0.split(esc(oldTitle)).join(esc(title)).split(oldTitle).join(esc(title)).split(oldDesc).join(esc(description))
     .split(SITE + '/encyclopedia/wars').join(url)
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>');

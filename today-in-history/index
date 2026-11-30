@@ -6,19 +6,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
-<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Today in History" href="/feeds/today.xml">
-<title>Today in History: What Happened on This Day — The Epoch Institute</title>
+<link rel="alternate" type="application/rss+xml" title="The ePoch Institute — Research Series" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The ePoch Institute — Today in History" href="/feeds/today.xml">
+<title>Today in History: What Happened on This Day — The ePoch Institute</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="Explore what happened throughout history on this very day — from ancient civilisations to modern milestones, curated by The Epoch Institute.">
+<meta name="description" content="Explore what happened throughout history on this very day — from ancient civilisations to modern milestones, curated by The ePoch Institute.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:title" content="Today in History — The Epoch Institute">
+<meta property="og:title" content="Today in History — The ePoch Institute">
 <meta property="og:description" content="Historical events from across five millennia, surfaced for today's date.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://the-epoch-institute.org/today-in-history/">
-<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:site_name" content="The ePoch Institute">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/page-today.jpg">
 <meta property="og:image:width" content="1200">
@@ -35,10 +35,10 @@
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Today in History — The Epoch Institute",
-  "description": "Explore what happened throughout history on this very day — from ancient civilisations to modern milestones, curated by The Epoch Institute.",
+  "name": "Today in History — The ePoch Institute",
+  "description": "Explore what happened throughout history on this very day — from ancient civilisations to modern milestones, curated by The ePoch Institute.",
   "url": "https://the-epoch-institute.org/today-in-history/",
-  "isPartOf": { "@type": "WebSite", "name": "The Epoch Institute", "url": "https://the-epoch-institute.org" }
+  "isPartOf": { "@type": "WebSite", "name": "The ePoch Institute", "url": "https://the-epoch-institute.org" }
 }
 </script>
 </head>
@@ -103,7 +103,7 @@
 <!-- /build:calendar -->
 <section class="tih-embed" aria-labelledby="tih-embed-t"><h2 class="ref-sec-title" id="tih-embed-t">Put this day on your site</h2>
 <p>A small card with today&#8217;s events, which changes by itself every day, for a school, library or club website. Copy the code into your page; add <code>?theme=light</code> to the address for a light card, or <code>?n=5</code> for five events.</p>
-<div class="tih-embed-row"><textarea id="tih-embed-code" readonly rows="3" aria-label="The code to copy">&lt;iframe src="https://the-epoch-institute.org/today-card" title="On this day, from The Epoch Institute" width="100%" height="430" style="border:0;max-width:640px" loading="lazy"&gt;&lt;/iframe&gt;</textarea><button type="button" class="tih-embed-copy" id="tih-embed-copy">Copy the code</button></div>
+<div class="tih-embed-row"><textarea id="tih-embed-code" readonly rows="3" aria-label="The code to copy">&lt;iframe src="https://the-epoch-institute.org/today-card" title="On this day, from The ePoch Institute" width="100%" height="430" style="border:0;max-width:640px" loading="lazy"&gt;&lt;/iframe&gt;</textarea><button type="button" class="tih-embed-copy" id="tih-embed-copy">Copy the code</button></div>
 <p class="tih-embed-see"><a href="/today-card" target="_blank" rel="noopener">See the card on its own &rarr;</a></p>
 <script>(function () { var b = document.getElementById('tih-embed-copy'), t = document.getElementById('tih-embed-code'); b.addEventListener('click', function () { var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy the code'; }, 1600); }; if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t.value).then(done, function () { t.select(); }); else { t.select(); try { document.execCommand('copy'); done(); } catch (e) {} } }); })();</script>
 </section>
