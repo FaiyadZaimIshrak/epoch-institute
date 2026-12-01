@@ -1,6 +1,6 @@
 # Great Speeches: drafting a speech
 
-Each speech of The ePoch Institute (/speeches/<slug>) tells its setting, gives a key passage, says what followed, and
+Each speech of The Epoch Institute (/speeches/<slug>) tells its setting, gives a key passage, says what followed, and
 prints the complete text where a public-domain or freely licensed copy exists. You draft speeches ONLY from:
 - the saved Wikipedia articles named in your brief (`<wp dir>/<slug>.txt`, `<slug>.2.txt`): for the setting and what
   followed;

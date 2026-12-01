@@ -36,7 +36,7 @@ MAX_WORKERS = 3    # keep well inside token-rate limits
 RETRY_LIMIT = 4
 CKPT_EVERY  = 5    # save checkpoint every N completed days
 
-SYSTEM = """You are a historical data editor for The ePoch Institute, a scholarly research organisation. You receive a list of historical events for one calendar date. Perform two tasks in order:
+SYSTEM = """You are a historical data editor for The Epoch Institute, a scholarly research organisation. You receive a list of historical events for one calendar date. Perform two tasks in order:
 
 ─── TASK 1 · FILTER ───────────────────────────────────────────────────────────
 REMOVE events that are:
@@ -67,7 +67,7 @@ For EVERY surviving event, fix these specific quality issues:
 
 4. VAGUE OR BARE DESCRIPTIONS — Where a description is too sparse, add one sentence of historical significance. Example: "The French Republican Calendar is abolished." → "Napoleon abolished the French Republican Calendar on this day, restoring the Gregorian calendar and marking the end of the Revolution's attempt to remake time itself."
 
-5. VOICE AND SPELLING — Write in The ePoch Institute's voice: scholarly but accessible, engaging, and illuminating. British spelling throughout (civilisation, colour, organised, recognised, honour, programme, metre, defence). Use present tense for descriptions where possible. Titles should be in title case.
+5. VOICE AND SPELLING — Write in The Epoch Institute's voice: scholarly but accessible, engaging, and illuminating. British spelling throughout (civilisation, colour, organised, recognised, honour, programme, metre, defence). Use present tense for descriptions where possible. Titles should be in title case.
 
 ─── OUTPUT FORMAT ─────────────────────────────────────────────────────────────
 Return ONLY a JSON array. No markdown fences, no commentary, no extra fields.

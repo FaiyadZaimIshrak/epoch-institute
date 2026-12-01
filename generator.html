@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Empire Page Generator — The ePoch Institute</title>
+<title>Empire Page Generator — The Epoch Institute</title>
 <style>
   body { font-family: monospace; background: #0d0d0d; color: #c9a84c; padding: 40px; max-width: 800px; margin: 0 auto; }
   h1 { font-size: 18px; letter-spacing: 0.1em; margin-bottom: 8px; }
@@ -524,13 +524,13 @@ function buildPage(emp) {
   var A = Math.round(startY), B = Math.round(endY);
   var titleSpan    = living ? (A < 0 ? Math.abs(A) + ' BCE – present' : A + '–present')
                    : A < 0 && B < 0 ? Math.abs(A) + '–' + Math.abs(B) + ' BCE' : A < 0 ? Math.abs(A) + ' BCE – ' + B + ' CE' : A + '–' + B;
-  var pageTitle    = name + (isPolity ? ' (' + titleSpan + '): History' + (living ? '' : ', Rise and Fall') : ': ' + (kind.title || 'Profile')) + ' — The ePoch Institute';
-  if (pageTitle.length > 70) pageTitle = pageTitle.replace(/ — The ePoch Institute$/, '');
+  var pageTitle    = name + (isPolity ? ' (' + titleSpan + '): History' + (living ? '' : ', Rise and Fall') : ': ' + (kind.title || 'Profile')) + ' — The Epoch Institute';
+  if (pageTitle.length > 70) pageTitle = pageTitle.replace(/ — The Epoch Institute$/, '');
   // the breadcrumb's third step: the region for states and empires, the kind (Religions & faiths, Languages) for the rest
   var regionUrl    = isPolity ? '/profiles?region=' + encodeURIComponent(region) : '/profiles?kind=' + profileKind(emp);
   var crumbName    = isPolity ? region : kind.label;
   // structured data: breadcrumbs and the article (search engines); '<' escaped so nothing can close the script
-  var ORG = { '@type': 'Organization', name: 'The ePoch Institute', url: 'https://the-epoch-institute.org/', logo: { '@type': 'ImageObject', url: 'https://the-epoch-institute.org/logo.png', width: 512, height: 512 } };
+  var ORG = { '@type': 'Organization', name: 'The Epoch Institute', url: 'https://the-epoch-institute.org/', logo: { '@type': 'ImageObject', url: 'https://the-epoch-institute.org/logo.png', width: 512, height: 512 } };
   var ldJson = JSON.stringify({ '@context': 'https://schema.org', '@graph': [
     { '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://the-epoch-institute.org/' },
@@ -538,7 +538,7 @@ function buildPage(emp) {
       { '@type': 'ListItem', position: 3, name: crumbName, item: 'https://the-epoch-institute.org' + regionUrl },
       { '@type': 'ListItem', position: 4, name: name } ] },
     { '@type': 'Article', headline: name, description: metaDesc, url: canonicalUrl, mainEntityOfPage: canonicalUrl, inLanguage: 'en-GB',
-      dateModified: '2026-10-23', author: ORG, publisher: ORG, isPartOf: { '@type': 'WebSite', name: 'The ePoch Institute', url: 'https://the-epoch-institute.org/' },
+      dateModified: '2026-10-23', author: ORG, publisher: ORG, isPartOf: { '@type': 'WebSite', name: 'The Epoch Institute', url: 'https://the-epoch-institute.org/' },
       about: Object.assign({ '@type': isPolity ? 'Country' : profileKind(emp) === 'language' ? 'Language' : 'Thing', name: name },
         typeof PROFILE_SAMEAS !== 'undefined' && PROFILE_SAMEAS[name] ? { sameAs: PROFILE_SAMEAS[name] } : {}),
       image: { '@type': 'ImageObject', url: 'https://the-epoch-institute.org/images/og/' + slug + '.jpg', width: 1200, height: 630 } } ] }).replace(/</g, '\\u003c');
@@ -547,7 +547,7 @@ function buildPage(emp) {
 '<script>(function(){try{var t=localStorage.getItem(\'epoch-theme\');if(!t&&window.matchMedia&&matchMedia(\'(prefers-color-scheme: light)\').matches)t=\'light\';if(t===\'light\')document.documentElement.setAttribute(\'data-theme\',\'light\');else if(t===\'dark\')document.documentElement.setAttribute(\'data-theme\',\'dark\');var s=localStorage.getItem(\'epoch-skin\');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s=\'winter\'}if(s&&s!==\'classic\')document.documentElement.setAttribute(\'data-skin\',s);if(localStorage.getItem(\'epoch-kids\')===\'1\')document.documentElement.setAttribute(\'data-kids\',\'1\');if(document.documentElement.getAttribute(\'data-kids\')===\'1\')[\'nunito-normal-latin\',\'baloo-2-latin\'].forEach(function(f){var l=document.createElement(\'link\');l.rel=\'preload\';l.as=\'font\';l.type=\'font/woff2\';l.crossOrigin=\'anonymous\';l.href=\'/fonts/\'+f+\'.woff2\';document.head.appendChild(l)});}catch(e){}})()\x3C/script>\n' +
 '<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n' +
 '<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">\n<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">\n' +
-'<link rel="alternate" type="application/rss+xml" title="The ePoch Institute — Research Series" href="/feed.xml">\n' +
+'<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">\n' +
 '<title>'+esc(pageTitle)+'</title>\n' +
 '<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="/favicon.ico" sizes="48x48">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n' +
 '<meta name="description" content="'+esc(metaDesc)+'">\n' +
@@ -556,7 +556,7 @@ function buildPage(emp) {
 '<meta property="og:description" content="'+esc(metaDesc)+'">\n' +
 '<meta property="og:type" content="article">\n' +
 '<meta property="og:url" content="'+canonicalUrl+'">\n' +
-'<meta property="og:site_name" content="The ePoch Institute">\n<meta property="og:locale" content="en_GB">\n' +
+'<meta property="og:site_name" content="The Epoch Institute">\n<meta property="og:locale" content="en_GB">\n' +
 '<meta property="og:image" content="https://the-epoch-institute.org/images/og/'+slug+'.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:site" content="@Epoch_Institute">\n<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/'+slug+'.jpg">\n' +
 '<link rel="canonical" href="'+canonicalUrl+'">\n' +
 '<link rel="stylesheet" href="/css/pages.css">\n' +
@@ -639,9 +639,9 @@ noProfileNote + '\n' +
 '  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];\n' +
 '  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();\n' +
 '  var cites=[\n' +
-'    {label:"Harvard",text:"The ePoch Institute Research Team (2024). "+name+". The ePoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},\n' +
-'    {label:"APA",text:"The ePoch Institute Research Team. (2024). "+name+" [Research profile]. The ePoch Institute. "+url},\n' +
-'    {label:"Chicago",text:\'The ePoch Institute Research Team. "\'+name+\'." The ePoch Institute, 2024. Accessed \'+month+" "+day+", "+year+". "+url}\n' +
+'    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},\n' +
+'    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},\n' +
+'    {label:"Chicago",text:\'The Epoch Institute Research Team. "\'+name+\'." The Epoch Institute, 2024. Accessed \'+month+" "+day+", "+year+". "+url}\n' +
 '  ];\n' +
 '  var dropdown=document.getElementById("cite-dropdown");\n' +
 '  dropdown.innerHTML=cites.map(function(c,i){return \'<div class="cite-block"><div class="cite-block-header"><span class="cite-label">\'+c.label+\'</span><button class="cite-copy-btn" data-cite="\'+i+\'">Copy</button></div><p class="cite-text">\'+escHtml(c.text)+\'</p></div>\';}).join("");\n' +
@@ -649,7 +649,7 @@ noProfileNote + '\n' +
 '  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});\n' +
 '  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});\n' +
 '})();\n' +
-'document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring '+name.replace(/\\/g,'\\\\').replace(/"/g,'\\"')+' on The ePoch Institute — '+(isPolity ? 'detailed civilisational history and power trajectory data. '+canonicalUrl+' #history #empires #EpochInstitute' : (kind.title || 'its history').toLowerCase()+'. '+canonicalUrl+' #history #EpochInstitute')+'"),"_blank");});\n' +
+'document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring '+name.replace(/\\/g,'\\\\').replace(/"/g,'\\"')+' on The Epoch Institute — '+(isPolity ? 'detailed civilisational history and power trajectory data. '+canonicalUrl+' #history #empires #EpochInstitute' : (kind.title || 'its history').toLowerCase()+'. '+canonicalUrl+' #history #EpochInstitute')+'"),"_blank");});\n' +
 'document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("'+canonicalUrl+'"),"_blank");});\n' +
 '(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}\n' +
 'function on(){return get().some(function(r){return r&&r.u===location.pathname})}\n' +

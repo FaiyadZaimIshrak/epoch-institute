@@ -1,4 +1,4 @@
-# Writing a city profile for The ePoch Institute
+# Writing a city profile for The Epoch Institute
 
 A city profile tells one city through time: Jerusalem, Baghdad, Chang'an, Tenochtitlan. You write one JSON file per
 city, ONLY from the sources you are given: the saved English Wikipedia articles `wp/<slug>.txt` (the city's own

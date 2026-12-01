@@ -767,8 +767,6 @@
   .nav-logo-img { height: 36px; width: auto; display: block; }
   .nav-logo-text { font-family: var(--font-display); font-size: 14px; letter-spacing: 0.16em; color: var(--gold); transition: color 0.2s; }
   .nav-logo:hover .nav-logo-text { color: var(--gold-light); }
-  /* the e of the wordmark: the emblem's italic e as an outline, at x-height, lower than the capitals beside it */
-  .logo-e { display: inline-block; height: 0.6em; width: 0.491em; fill: currentColor; vertical-align: -0.012em; margin: 0 0.09em 0 0; overflow: visible; }
   .nav-links { display: flex; gap: 32px; }
   @media (min-width: 769px) {
     /* one line, as wide as its links: centred, the box could otherwise take only half the bar and wrap its links */
@@ -4332,12 +4330,6 @@ html[data-kids="1"] .page-useful { display: none; }
 .home-col .enc-day-img { flex-basis: auto; aspect-ratio: 16 / 9; max-height: 260px; }
 .home .browse-cols { margin-top: 26px; }
 .about-lede { font-family: var(--font-text); font-size: 20px; line-height: 1.65; color: var(--text); max-width: 760px; margin: -24px auto 40px; }
-/* About: the story of the name */
-.about-name { max-width: 1100px; margin: 0 auto; padding: 8px 24px 56px; text-align: center; }
-.about-name-body { max-width: 720px; margin: 0 auto; text-align: left; }
-.about-name-body p { font-family: var(--font-text); font-size: 18px; line-height: 1.7; color: var(--text); margin: 0 0 16px; }
-.about-name-body p a:not(.research-card-cta) { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
-@media (max-width: 600px) { .about-name { padding: 0 16px 40px; } .about-name-body p { font-size: 17px; } }
 /* the menus Maps & Time, Themes and Play (31 Oct 2026): headed columns, a name and a line on each */
 .nav-group-wrap.open .nav-mega { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(228px, 1fr); gap: 0 10px; padding: 14px 10px 10px; }
 .nav-mega .nav-col { display: grid; align-content: start; gap: 1px; min-width: 0; }

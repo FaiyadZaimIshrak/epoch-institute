@@ -1493,7 +1493,7 @@ const TRANSLATIONS = {
   en: {
     nav_research:"Research", nav_community:"Community", nav_explorer:"Explorer",
     hero_tagline:"Understanding civilizational patterns to illuminate the present.",
-    hero_mission:"The ePoch Institute researches human civilization with objectivity and curiosity — studying the rise and fall of empires, examining the real-time implications of historical events, and tracing how the past shapes modern society. We make the story of humanity not just informative, but compelling. History is not a closed book; it is the foundation of everything around us.",
+    hero_mission:"The Epoch Institute researches human civilization with objectivity and curiosity — studying the rise and fall of empires, examining the real-time implications of historical events, and tracing how the past shapes modern society. We make the story of humanity not just informative, but compelling. History is not a closed book; it is the foundation of everything around us.",
     hero_cta:"Browse Projects →",
     exp_label:"Interactive Explorer", exp_title:"The Rise & Fall of Empires",
     exp_desc:"Ninety civilizations. Five millennia. Each trajectory scaled to its own peak — so you can compare not absolute size, but the shape of a civilization's story. Use the controls below to filter by region, era, or search for a specific empire.",
@@ -1515,7 +1515,7 @@ const TRANSLATIONS = {
     footer_join:"Join the Institute", footer_newsletter:"Newsletter", footer_discussion:"Discussion",
     footer_mission:"Our Mission", footer_contact:"Contact",
     footer_hint:"Hover over a line to inspect · Click to isolate · Use region tabs or era selector to filter",
-    footer_copy:"© 2025 The ePoch Institute", brand_tag:"Historical & Societal Research",
+    footer_copy:"© 2025 The Epoch Institute", brand_tag:"Historical & Societal Research",
     zoom_out:"← Zoom Out",
     events:"Events"
   }

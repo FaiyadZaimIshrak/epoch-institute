@@ -21,7 +21,7 @@ let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n
     ok(vp.width + ': Connections chosen, kept in the address', p.url().endsWith('#conn') && (await p.$eval('.pg-game[data-k="conn"]', x => x.getAttribute('aria-pressed'))) === 'true');
     const c3 = await p.$eval('a.pg-day[href="/games#conn-3"]', a => [a.className, a.textContent]); ok(vp.width + ': Connections #3 shows as solved', /is-done/.test(c3[0]) && /Solved/.test(c3[1]), c3);
     await p.click('.pg-game[data-k="line"]'); await p.waitForTimeout(200);
-    ok(vp.width + ': Finish the Line starts on 15 November', (await p.$$('.pg-day')).length === Q - d0(10, 15) + 1 && (await p.$$('.pg-month')).length === 1);
+    ok(vp.width + ': Finish the Line starts on 15 November', (await p.$$('.pg-day')).length === Q - d0(10, 15) + 1 && (await p.$$('.pg-month')).length === (new Date().getUTCFullYear() - 2026) * 12 + new Date().getUTCMonth() - 10 + 1);   // a month block for every month since November 2026 (the check said 1 and failed on 1 December)
     // every game opens the number asked for
     for (const [hash, id, num] of [['conn-2', 'conn-num', 2], ['cross-2', 'cw-num', 2], ['said-3', 'said-num', 3], ['songq-2', 'songq-num', 2], ['six-2', 'six-num', 2], ['cipher-1', 'cp-num', 1], ['line-1', 'line-num', 1]]) {
       await p.goto(base + '/games#' + hash); await p.waitForTimeout(1500);

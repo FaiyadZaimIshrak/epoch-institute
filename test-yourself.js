@@ -72,7 +72,7 @@
     var h1 = document.querySelector('h1'), title = h1 ? h1.textContent.replace(/\s+/g, ' ').trim() : document.title;
     var url = location.origin + location.pathname;
     var sh = document.createElement('div'); sh.className = 'ty-sheet'; sh.setAttribute('aria-hidden', 'true');
-    sh.innerHTML = '<p class="ty-sheet-kicker">The ePoch Institute &middot; Test yourself</p><h1 class="ty-sheet-title">' + esc(title) + '</h1>' +
+    sh.innerHTML = '<p class="ty-sheet-kicker">The Epoch Institute &middot; Test yourself</p><h1 class="ty-sheet-title">' + esc(title) + '</h1>' +
       '<p class="ty-sheet-who"><span>Name</span><span>Date</span></p>' +
       '<p class="ty-sheet-how">Circle the letter of the right answer. The answers are on the last page.</p>' +
       '<ol class="ty-sheet-qs">' + qs.map(function (q) {

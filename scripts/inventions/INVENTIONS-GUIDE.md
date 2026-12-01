@@ -1,6 +1,6 @@
 # The inventions tree: drafting a new node
 
-The ePoch Institute's inventions tree (/inventions) shows inventions and discoveries in eleven lanes, each a card
+The Epoch Institute's inventions tree (/inventions) shows inventions and discoveries in eleven lanes, each a card
 linked to the things it built on. Every node is also an encyclopedia entry. For each candidate in your batch you write
 BOTH the entry and the tree row, ONLY from its saved English Wikipedia article (`<wp dir>/<slug>.txt`; the first lines
 give its URL and title). Never from memory or the web. The editor checks every number and name against that file.

@@ -1,4 +1,4 @@
-# Translating and romanizing a song for The ePoch Institute
+# Translating and romanizing a song for The Epoch Institute
 
 You are given the original words of a song in the public domain (texts/<slug>.json, part "orig": stanzas of lines,
 imported from Wikisource, Wikipedia or Project Gutenberg). You write two things, line by line:

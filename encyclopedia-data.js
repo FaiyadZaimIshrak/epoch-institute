@@ -1,4 +1,4 @@
-// encyclopedia-data.js - The ePoch Institute Encyclopedia. Generated; do not edit by hand.
+// encyclopedia-data.js - The Epoch Institute Encyclopedia. Generated; do not edit by hand.
 // Entries for every person, event, place, state, group, institution, term, idea, work and factor named in the
 // empire profiles. 'empires' lists the profiles that mention each entry.
 // Images: Wikimedia Commons, freely licensed; credit gives author, licence and source page.

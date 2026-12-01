@@ -1,4 +1,4 @@
-# Writing a movement profile for The ePoch Institute
+# Writing a movement profile for The Epoch Institute
 
 A movement profile is about a movement, a reform or a revolution: a body of people pursuing shared aims over time
 (Chartism, the Meiji Restoration, Négritude, the Arab Spring). You write one JSON file per movement, ONLY from the source

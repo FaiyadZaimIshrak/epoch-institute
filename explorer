@@ -6,18 +6,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-<link rel="alternate" type="application/rss+xml" title="The ePoch Institute — Research Series" href="/feed.xml">
-<title>Empire Explorer: Rise and Fall Charts — The ePoch Institute</title>
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Empire Explorer: Rise and Fall Charts — The Epoch Institute</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Explore the rise and fall of 426 states and empires across five millennia with interactive power charts, key events and side-by-side comparisons.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:title" content="Empire Explorer: Rise and Fall Charts — The ePoch Institute">
+<meta property="og:title" content="Empire Explorer: Rise and Fall Charts — The Epoch Institute">
 <meta property="og:description" content="Explore the rise and fall of 426 states and empires across five millennia with interactive power charts, key events and side-by-side comparisons.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://the-epoch-institute.org/explorer">
-<meta property="og:site_name" content="The ePoch Institute">
+<meta property="og:site_name" content="The Epoch Institute">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/page-explorer.jpg">
 <meta property="og:image:width" content="1200">
@@ -29,7 +29,7 @@
 <link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/source-sans-3-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Empire Explorer"}]},{"@type":"WebPage","name":"Empire Explorer","url":"https://the-epoch-institute.org/explorer","description":"Explore the rise and fall of 426 states and empires across five millennia with interactive power charts, key events and side-by-side comparisons.","inLanguage":"en-GB","isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Empire Explorer"}]},{"@type":"WebPage","name":"Empire Explorer","url":"https://the-epoch-institute.org/explorer","description":"Explore the rise and fall of 426 states and empires across five millennia with interactive power charts, key events and side-by-side comparisons.","inLanguage":"en-GB","isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
 <!-- Google tag (gtag.js) -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
 </head>
@@ -89,11 +89,11 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
         </button>
         <div class="tih-share-dropdown" id="explorer-share-dd" style="display:none; bottom:auto; top:calc(100% + 4px);">
-          <button class="tih-share-dd-item" data-action="tweet"    data-dd="explorer-share-dd" data-url="https://the-epoch-institute.org/explorer" data-tweet="Explore civilisational history on The ePoch Institute. #History #EpochInstitute">Post on X</button>
+          <button class="tih-share-dd-item" data-action="tweet"    data-dd="explorer-share-dd" data-url="https://the-epoch-institute.org/explorer" data-tweet="Explore civilisational history on The Epoch Institute. #History #EpochInstitute">Post on X</button>
           <button class="tih-share-dd-item" data-action="facebook" data-dd="explorer-share-dd" data-url="https://the-epoch-institute.org/explorer">Share on Facebook</button>
           <button class="tih-share-dd-item" data-action="linkedin" data-dd="explorer-share-dd" data-url="https://the-epoch-institute.org/explorer">Share on LinkedIn</button>
-          <button class="tih-share-dd-item" data-action="reddit"   data-dd="explorer-share-dd" data-url="https://the-epoch-institute.org/explorer" data-title="The ePoch Institute — Empire Explorer">Share on Reddit</button>
-          <button class="tih-share-dd-item" data-action="whatsapp" data-dd="explorer-share-dd" data-url="https://the-epoch-institute.org/explorer" data-tweet="Explore civilisational history on The ePoch Institute. #History #EpochInstitute">Share on WhatsApp</button>
+          <button class="tih-share-dd-item" data-action="reddit"   data-dd="explorer-share-dd" data-url="https://the-epoch-institute.org/explorer" data-title="The Epoch Institute — Empire Explorer">Share on Reddit</button>
+          <button class="tih-share-dd-item" data-action="whatsapp" data-dd="explorer-share-dd" data-url="https://the-epoch-institute.org/explorer" data-tweet="Explore civilisational history on The Epoch Institute. #History #EpochInstitute">Share on WhatsApp</button>
           <button class="tih-share-dd-item" data-action="copy"     data-dd="explorer-share-dd" data-url="https://the-epoch-institute.org/explorer">Copy link</button>
         </div>
       </div>
@@ -201,7 +201,7 @@ function updateExplorerShareText() {
   var eraEl = document.getElementById('era-select');
   var eraLabel = ERA_DISPLAY[(eraEl ? eraEl.value : '') || ''] || 'five millennia';
   var text = 'Explore the rise and fall of ' + regionLabel + ' civilisations across ' + eraLabel +
-    ' — interactive trajectories from The ePoch Institute. #History #EpochInstitute';
+    ' — interactive trajectories from The Epoch Institute. #History #EpochInstitute';
   var tweetBtn = document.querySelector('#explorer-share-dd [data-action="tweet"]');
   if (tweetBtn) tweetBtn.dataset.tweet = text;
 }

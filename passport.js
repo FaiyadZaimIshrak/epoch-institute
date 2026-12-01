@@ -263,7 +263,7 @@
   ['pointerenter', 'pointerdown', 'focus'].forEach(function (t) { $('pass-tl-share').addEventListener(t, tlCard); });
   $('pass-tl-share').addEventListener('click', function () {
     if (!TL) return;
-    if (typeof sharePoster === 'function') sharePoster({ text: 'My timeline at The ePoch Institute: ' + num(TL.items.length) + ' pages of history, from ' + yl(TL.lo) + ' to ' + yl(TL.late) + '.', url: 'https://the-epoch-institute.org/passport', title: 'My timeline', heading: 'Share your timeline', image: tlCard(), file: 'epoch-timeline.jpg', alt: 'My timeline: ' + num(TL.items.length) + ' pages placed in time', btn: this });
+    if (typeof sharePoster === 'function') sharePoster({ text: 'My timeline at The Epoch Institute: ' + num(TL.items.length) + ' pages of history, from ' + yl(TL.lo) + ' to ' + yl(TL.late) + '.', url: 'https://the-epoch-institute.org/passport', title: 'My timeline', heading: 'Share your timeline', image: tlCard(), file: 'epoch-timeline.jpg', alt: 'My timeline: ' + num(TL.items.length) + ' pages placed in time', btn: this });
   });
 
   // ── share: a poster of the stamps (scoreCard, shared-nav.js) ──
@@ -271,7 +271,7 @@
   $('pass-share').addEventListener('click', function () {
     var names = cur.earned.map(function (b) { return b[1]; });
     poster = poster || (typeof scoreCard === 'function' ? scoreCard({ title: 'My Passport', score: num(cur.S.pages), unit: cur.S.pages === 1 ? 'page read' : 'pages read', stamps: names.length ? names : ['First page'], note: names.length + (names.length === 1 ? ' stamp' : ' stamps') + ' · ' + cur.S.days + (cur.S.days === 1 ? ' day' : ' days'), cta: 'Start your own passport', url: 'the-epoch-institute.org/passport', kids: document.documentElement.getAttribute('data-kids') === '1' }) : null);
-    if (typeof sharePoster === 'function') sharePoster({ text: 'My Passport at The ePoch Institute: ' + num(cur.S.pages) + ' pages read and ' + names.length + ' stamps.', url: 'https://the-epoch-institute.org/passport', title: 'My Passport', heading: 'Share your passport', image: poster, file: 'epoch-passport.jpg', alt: 'My Passport: ' + names.join(', '), btn: $('pass-share') });
+    if (typeof sharePoster === 'function') sharePoster({ text: 'My Passport at The Epoch Institute: ' + num(cur.S.pages) + ' pages read and ' + names.length + ' stamps.', url: 'https://the-epoch-institute.org/passport', title: 'My Passport', heading: 'Share your passport', image: poster, file: 'epoch-passport.jpg', alt: 'My Passport: ' + names.join(', '), btn: $('pass-share') });
   });
 
   // ── backup code, restore, clear ──

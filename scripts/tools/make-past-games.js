@@ -9,10 +9,10 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 const W = fs.readFileSync(path.join(R, 'weekly'), 'utf8'), head = W.slice(0, W.indexOf('</head>'));
 const T = 'Past Games', D = 'Every past day of the daily history games in one calendar: open any earlier puzzle and see which you have played.';
 const h = head
-  .replace(/<title>[^<]*<\/title>/, () => '<title>' + T + ' — The ePoch Institute</title>')
+  .replace(/<title>[^<]*<\/title>/, () => '<title>' + T + ' — The Epoch Institute</title>')
   .replace(/<meta name="description" content="[^"]*">/, () => '<meta name="description" content="' + esc(D) + '">')
   .replace(/<link rel="canonical" href="[^"]*">/, () => '<link rel="canonical" href="https://the-epoch-institute.org/past-games">')
-  .replace(/<meta property="og:title" content="[^"]*">/, () => '<meta property="og:title" content="' + T + ' — The ePoch Institute">')
+  .replace(/<meta property="og:title" content="[^"]*">/, () => '<meta property="og:title" content="' + T + ' — The Epoch Institute">')
   .replace(/<meta property="og:description" content="[^"]*">/, () => '<meta property="og:description" content="' + esc(D) + '">')
   .replace(/<meta property="og:url" content="[^"]*">/, () => '<meta property="og:url" content="https://the-epoch-institute.org/past-games">')
   .replace('href="/css/weekly.css"', 'href="/css/past-games.css"')

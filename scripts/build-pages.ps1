@@ -422,7 +422,7 @@ $THEME0 = "<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(
 # pages are hashed with it (Stamp), so changing the snippet dates no page.
 $GTAG0 = "<script async src=`"https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4`"></script>`n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B163TLDMP4');</script>"
 $GTAG = "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>"
-$ORG = '{"@type":"Organization","name":"The ePoch Institute","url":"' + $SITE + '/","logo":{"@type":"ImageObject","url":"' + $SITE + '/logo.png","width":512,"height":512}}'
+$ORG = '{"@type":"Organization","name":"The Epoch Institute","url":"' + $SITE + '/","logo":{"@type":"ImageObject","url":"' + $SITE + '/logo.png","width":512,"height":512}}'
 function Crumbs($items) {   # items: @(@(name, path or $null), ...); returns @(html, jsonld)
   $li = New-Object Text.StringBuilder; $ld = New-Object Text.StringBuilder; $i = 0
   foreach ($it in $items) {
@@ -440,7 +440,7 @@ function Crumbs($items) {   # items: @(@(name, path or $null), ...); returns @(h
 # essays and speeches nearly all)
 function FitTitle([string]$t) {
   if ($t.Length -le 70) { return $t }
-  $t2 = $t -replace ' — The ePoch Institute$', ''
+  $t2 = $t -replace ' — The Epoch Institute$', ''
   if ($t2.Length -le 70) { return $t2 }
   return ($t2 -replace " — (Encyclopedia|States|Great Speeches|Songs in History|Teachers' Corner|Community)$", '')
 }
@@ -463,14 +463,14 @@ function Page($p) {
   $sb = New-Object Text.StringBuilder(8192)
   [void]$sb.Append("<!DOCTYPE html>`n<html lang=`"en`">`n<head>`n$THEME`n<meta charset=`"UTF-8`">`n<meta name=`"viewport`" content=`"width=device-width, initial-scale=1.0`">`n")
   [void]$sb.Append("<meta name=`"theme-color`" content=`"#0b0c10`" media=`"(prefers-color-scheme: dark)`">`n<meta name=`"theme-color`" content=`"#f4efe4`" media=`"(prefers-color-scheme: light)`">`n")
-  [void]$sb.Append("<link rel=`"alternate`" type=`"application/rss+xml`" title=`"The ePoch Institute — Research Series`" href=`"/feed.xml`">`n")
-  if ($p.path -like '/today-in-history/*') { [void]$sb.Append("<link rel=`"alternate`" type=`"application/rss+xml`" title=`"The ePoch Institute — Today in History`" href=`"/feeds/today.xml`">`n") }
+  [void]$sb.Append("<link rel=`"alternate`" type=`"application/rss+xml`" title=`"The Epoch Institute — Research Series`" href=`"/feed.xml`">`n")
+  if ($p.path -like '/today-in-history/*') { [void]$sb.Append("<link rel=`"alternate`" type=`"application/rss+xml`" title=`"The Epoch Institute — Today in History`" href=`"/feeds/today.xml`">`n") }
   [void]$sb.Append('<title>' + (Hx $p.title) + "</title>`n")
   [void]$sb.Append("<link rel=`"icon`" href=`"/favicon.svg`" type=`"image/svg+xml`">`n<link rel=`"icon`" href=`"/favicon.ico`" sizes=`"48x48`">`n<link rel=`"apple-touch-icon`" href=`"/apple-touch-icon.png`">`n")
   $robots = if ($p.noindex) { $script:NOIDX[$p.path] = 1; 'noindex, follow' } else { 'index, follow, max-image-preview:large' }
   [void]$sb.Append('<meta name="description" content="' + (Hx $p.desc) + "`">`n<meta name=`"robots`" content=`"$robots`">`n<link rel=`"canonical`" href=`"$url`">`n")
   [void]$sb.Append('<meta property="og:type" content="' + $p.type + "`">`n<meta property=`"og:title`" content=`"" + (Hx $p.title) + "`">`n<meta property=`"og:description`" content=`"" + (Hx $p.desc) + "`">`n")
-  [void]$sb.Append("<meta property=`"og:url`" content=`"$url`">`n<meta property=`"og:site_name`" content=`"The ePoch Institute`">`n<meta property=`"og:locale`" content=`"en_GB`">`n")
+  [void]$sb.Append("<meta property=`"og:url`" content=`"$url`">`n<meta property=`"og:site_name`" content=`"The Epoch Institute`">`n<meta property=`"og:locale`" content=`"en_GB`">`n")
   [void]$sb.Append("<meta property=`"og:image`" content=`"$img`">`n")
   if ($w -and $h) { [void]$sb.Append("<meta property=`"og:image:width`" content=`"$w`">`n<meta property=`"og:image:height`" content=`"$h`">`n") }
   [void]$sb.Append("<meta name=`"twitter:card`" content=`"$card`">`n<meta name=`"twitter:site`" content=`"@Epoch_Institute`">`n<meta name=`"twitter:image`" content=`"$img`">`n")
@@ -488,7 +488,7 @@ function ArticleLd([string]$headline, [string]$desc, [string]$path, [string]$abo
   $about = '{"@type":"' + $aboutType + '","name":' + (Js $aboutName) + $(if ($aka -and @($aka).Count) { ',"alternateName":[' + ((@($aka) | ForEach-Object { Js ([string]$_) }) -join ',') + ']' } else { '' }) +
     $(if ($same -and @($same).Count) { ',"sameAs":[' + ((@($same) | ForEach-Object { Js ([string]$_) }) -join ',') + ']' } else { '' }) + '}'
   return '{"@type":"Article","headline":' + (Js $headline) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + ',"mainEntityOfPage":' + (Js ($SITE + $path)) +
-    ',"inLanguage":"en-GB","dateModified":"@@MOD@@","author":' + $ORG + ',"publisher":' + $ORG + ',"isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"' + $SITE + '/"},"about":' + $about +
+    ',"inLanguage":"en-GB","dateModified":"@@MOD@@","author":' + $ORG + ',"publisher":' + $ORG + ',"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"' + $SITE + '/"},"about":' + $about +
     $(if ($image) { ',"image":' + $image } else { '' }) + '}'
 }
 function ImageLd([string]$path, $w, $h, [string]$artist, [string]$licence, [string]$source) {
@@ -502,10 +502,10 @@ function ImageLd([string]$path, $w, $h, [string]$artist, [string]$licence, [stri
 function CiteBox([string]$name, [string]$url, [string]$work) {
   $n = Hx $name; $wk = Hx $work
   return '<details class="ref-cite"><summary>Cite this ' + $(if ($work -like '*Encyclopedia') { 'entry' } elseif ($work -eq 'Research Series') { 'essay' } else { 'page' }) + '</summary><dl>' +
-    "<dt>APA</dt><dd><span>The ePoch Institute. ($YEAR). $n. In <i>$wk</i>. $url</span> <button type=`"button`" class=`"ref-copy`" data-copy>Copy</button></dd>" +
-    "<dt>MLA</dt><dd><span>&#8220;$n.&#8221; <i>$wk</i>, The ePoch Institute, $YEAR, $url. Accessed <span data-today></span>.</span> <button type=`"button`" class=`"ref-copy`" data-copy>Copy</button></dd>" +
-    "<dt>Chicago</dt><dd><span>The ePoch Institute. &#8220;$n.&#8221; <i>$wk</i>. $YEAR. $url.</span> <button type=`"button`" class=`"ref-copy`" data-copy>Copy</button></dd>" +
-    "<dt>Harvard</dt><dd><span>The ePoch Institute ($YEAR) &#8216;$n&#8217;, <i>$wk</i>. Available at: $url (Accessed: <span data-today></span>).</span> <button type=`"button`" class=`"ref-copy`" data-copy>Copy</button></dd>" +
+    "<dt>APA</dt><dd><span>The Epoch Institute. ($YEAR). $n. In <i>$wk</i>. $url</span> <button type=`"button`" class=`"ref-copy`" data-copy>Copy</button></dd>" +
+    "<dt>MLA</dt><dd><span>&#8220;$n.&#8221; <i>$wk</i>, The Epoch Institute, $YEAR, $url. Accessed <span data-today></span>.</span> <button type=`"button`" class=`"ref-copy`" data-copy>Copy</button></dd>" +
+    "<dt>Chicago</dt><dd><span>The Epoch Institute. &#8220;$n.&#8221; <i>$wk</i>. $YEAR. $url.</span> <button type=`"button`" class=`"ref-copy`" data-copy>Copy</button></dd>" +
+    "<dt>Harvard</dt><dd><span>The Epoch Institute ($YEAR) &#8216;$n&#8217;, <i>$wk</i>. Available at: $url (Accessed: <span data-today></span>).</span> <button type=`"button`" class=`"ref-copy`" data-copy>Copy</button></dd>" +
     '</dl></details>'
 }
 function Pager([string]$base, [int]$cur, [int]$tot) {   # links: base, base-2, ...
@@ -1530,9 +1530,9 @@ foreach ($e in $ENT) {
       $(if ($wdSame) { ' <a href="' + $wdSame[1] + '" rel="noopener">Wikidata ' + $wdx[1] + '</a>' } else { '' }) + '</p>' + "`n")
     }
   }
-  [void]$body.Append((CiteBox $e.name $url 'The ePoch Institute Encyclopedia') + "`n")
+  [void]$body.Append((CiteBox $e.name $url 'The Epoch Institute Encyclopedia') + "`n")
   [void]$body.Append('<p class="ref-updated"><span>Last reviewed ' + $Reviewed + '</span><a class="enc-random-link" href="/encyclopedia/" data-random="entry">Random entry &#8635;</a></p>' + "`n</article>`n</div>`n</main>`n")
-  $kind = KindOf $e; $desc = [EpochBuild.W]::Summary($(if ($e.desc) { $e.desc } else { "$($e.name): an entry in The ePoch Institute Encyclopedia." }), 155)
+  $kind = KindOf $e; $desc = [EpochBuild.W]::Summary($(if ($e.desc) { $e.desc } else { "$($e.name): an entry in The Epoch Institute Encyclopedia." }), 155)
   # a song's entry and its page in Songs in History start from the same story: the entry's description says what it is first
   if ($e.sub -eq 'song' -and $e.desc) { $desc = [EpochBuild.W]::Summary("$($e.name)" + $(if ($e.dates) { " ($(([string]$e.dates) -replace '\s*[;(].*$', ''))" } else { '' }) + ', a song: ' + $e.desc, 155) }
   $tDates = if ($e.dates -and $e.dates.Length -le 16 -and $e.dates -match '^[\dc.r\s–\-BCEAD]+$' -and ($e.name.Length + $e.dates.Length) -le 48) { $e.dates } else { '' }
@@ -1543,7 +1543,7 @@ foreach ($e in $ENT) {
   if (-not $eLab -or ($eNY + ": " + $eLab).Length -gt 70) { $eLab = WdLabel ('e:' + $e.slug) }
   if (-not $eLab -or ($eNY + ": " + $eLab).Length -gt 70) { $eLab = $ELAB2[[string]$e.slug] }
   if ($eLab) { $eLab = ($eLab -replace '\s*\([^)]*$', '') -replace '[\s;,:]+$', '' }   # a label cut inside a bracket, or ending in the source's own semicolon (title-audit.js)
-  $eTitle = if ($eLab -and ($eNY + ": " + $eLab).Length -le 70) { "${eNY}: $eLab — The ePoch Institute" } else { "$eNY — Encyclopedia — The ePoch Institute" }
+  $eTitle = if ($eLab -and ($eNY + ": " + $eLab).Length -le 70) { "${eNY}: $eLab — The Epoch Institute" } else { "$eNY — Encyclopedia — The Epoch Institute" }
   Emit $path (Page @{ title = $eTitle; desc = $desc; path = $path; type = 'article'; img = $e.img; imgW = $(if ($sz) { $sz[0] }); imgH = $(if ($sz) { $sz[1] }); ld = $ld; nav = 'encyclopedia'; noindex = $thin; body = $body.ToString() })
   if (($e.i % 2000) -eq 1999) { Say "  $($e.i + 1) entries" }
 }
@@ -1567,9 +1567,9 @@ foreach ($L in $LETTERS) {
         '<span class="enc-name">' + (Hx $o.name) + '</span><span class="enc-type">' + (Hx (TypeLine $o)) + '</span>' + $(if ($o.desc) { '<span class="enc-snip">' + (Hx ([EpochBuild.W]::FirstSentence($o.desc, 170))) + '</span>' } else { '' }) + '</a></li>')
     }
     [void]$sb.Append("</ul>`n" + (Pager ('/encyclopedia/browse/' + $L) $pg $tot) + "`n</div>`n</main>`n")
-    $title = "Encyclopedia Index: $lbl" + $(if ($tot -gt 1) { ", Page $pg of $tot" } else { '' }) + ' — The ePoch Institute'
-    $desc = [EpochBuild.W]::Summary("Encyclopedia entries $range" + ': people, places, events, states and ideas from The ePoch Institute''s profiles of states and empires.', 155)
-    Emit $path (Page @{ title = $title; desc = $desc; path = $path; type = 'website'; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"url":' + (Js ($SITE + $path)) + ',"isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"' + $SITE + '/"}}'); nav = 'encyclopedia'; body = $sb.ToString() })
+    $title = "Encyclopedia Index: $lbl" + $(if ($tot -gt 1) { ", Page $pg of $tot" } else { '' }) + ' — The Epoch Institute'
+    $desc = [EpochBuild.W]::Summary("Encyclopedia entries $range" + ': people, places, events, states and ideas from The Epoch Institute''s profiles of states and empires.', 155)
+    Emit $path (Page @{ title = $title; desc = $desc; path = $path; type = 'website'; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"url":' + (Js ($SITE + $path)) + ',"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"' + $SITE + '/"}}'); nav = 'encyclopedia'; body = $sb.ToString() })
     $nBrowse++
   }
 }
@@ -1590,8 +1590,8 @@ foreach ($c in $CENTORDER) {
     [void]$sb.Append("</ul></section>`n")
   }
   [void]$sb.Append("</div>`n</main>`n")
-  $title = $(if ($c -eq 'Undated') { 'Undated Battles, Wars and Treaties' } else { 'Battles, Wars and Treaties of the ' + $c.Replace(' century', ' Century') }) + ' — The ePoch Institute'
-  $desc = [EpochBuild.W]::Summary("$($lst.Count) battles, sieges, wars, revolts, crises and treaties " + $(if ($c -eq 'Undated') { 'without a firm date' } else { "of the $c" }) + ' in The ePoch Institute Encyclopedia, grouped by kind and in date order.', 155)
+  $title = $(if ($c -eq 'Undated') { 'Undated Battles, Wars and Treaties' } else { 'Battles, Wars and Treaties of the ' + $c.Replace(' century', ' Century') }) + ' — The Epoch Institute'
+  $desc = [EpochBuild.W]::Summary("$($lst.Count) battles, sieges, wars, revolts, crises and treaties " + $(if ($c -eq 'Undated') { 'without a firm date' } else { "of the $c" }) + ' in The Epoch Institute Encyclopedia, grouped by kind and in date order.', 155)
   Emit $path (Page @{ title = $title; desc = $desc; path = $path; type = 'website'; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"url":' + (Js ($SITE + $path)) + '}'); nav = 'encyclopedia'; body = $sb.ToString() })
   $nBrowse++
 }
@@ -1745,7 +1745,7 @@ foreach ($n in $POL['nodes']) {
     '<div class="st-body"><div class="st-text">' + $text + '</div><aside class="st-side">' + $fig + $facts + $locator + "</aside></div>`n" + $lineage + "`n" +
     '<section class="st-mapwrap" id="connections" hidden><h2 class="st-sec-title">On the connections map</h2><div class="cx-map" id="st-map" data-id="' + $id + '"></div><a class="st-maplink" href="/connections#' + $id + '">Open the full map &rarr;</a></section>' + "`n" + $ties + "`n" +
     $(if ($rg) { '<p class="enc-article-foot"><a class="enc-random-link" href="/state/browse/' + $rg + '">More states of ' + (Hx $rgl) + ' &rarr;</a></p>' + "`n" } else { '' }) +
-    (CiteBox $name $url 'The ePoch Institute States Register') + "`n" +
+    (CiteBox $name $url 'The Epoch Institute States Register') + "`n" +
     '<p class="ref-updated"><span>Last reviewed ' + $Reviewed + '</span><a class="enc-random-link" href="/state/" data-random="state">Random state &#8635;</a></p>' + "`n</article>`n</div>`n</main>`n"
   $tYears = SpanShort $n['s'] $n['e']
   $teaser = if ($d['t']) { [string]$d['t'] } else { "$name ($yrs): a $(TypeLabel $n['t']) of $rgl, with its lineage and connections." }
@@ -1757,7 +1757,7 @@ foreach ($n in $POL['nodes']) {
   $ld = $crumb[1] + ',' + (ArticleLd $name $desc $path 'Country' $name @($n['a'] | Where-Object { $_ }) $imgLd)
   # with Wikidata's description where the title still keeps " — States" (so it never equals an entry's title)
   $stNY = NameYears $name $tYears; $stLab = WdLabel ('s:' + $id)
-  $stTitle = if ($stLab -and ("${stNY}: $stLab — States").Length -le 70) { "${stNY}: $stLab — States — The ePoch Institute" } else { "$stNY — States — The ePoch Institute" }
+  $stTitle = if ($stLab -and ("${stNY}: $stLab — States").Length -le 70) { "${stNY}: $stLab — States — The Epoch Institute" } else { "$stNY — States — The Epoch Institute" }
   Emit $path (Page @{ title = $stTitle; desc = $desc; path = $path; type = 'article'; img = $img; imgW = $(if ($sz) { $sz[0] }); imgH = $(if ($sz) { $sz[1] }); ld = $ld; nav = 'states'; body = $body })
   $nState++; if (($nState % 1000) -eq 0) { Say "  $nState states" }
 }
@@ -1782,7 +1782,7 @@ foreach ($rg in @($REGIONS.Keys)) {
     [void]$sb.Append('<li class="st-item"><a href="' + (StateUrl $n) + '"><span class="st-name">' + (Hx ([string]$n['n'])) + '</span><span class="st-yrs">' + (Hx (Span $n)) + '</span><span class="st-sub"><b>' + $(if ($n['p']) { 'profile' } else { Hx (TypeLabel $n['t']) }) + '</b>' + $(if ($n['mo'] -and @($n['mo']).Count) { ' · today ' + (Hx ((@($n['mo']) | Select-Object -First 3 | ForEach-Object { [string]$_ }) -join ', ')) } else { '' }) + '</span></a></li>')
   }
   [void]$sb.Append("</ul></section>`n</div>`n</main>`n")
-  $title = "States of $rgl`: $($lst.Count) Historical States — The ePoch Institute"
+  $title = "States of $rgl`: $($lst.Count) Historical States — The Epoch Institute"
   $desc = [EpochBuild.W]::Summary("$($lst.Count) historical states of $rgl, from $from to the present: kingdoms, principalities, republics and more, each with a short history, lineage and connections.", 155)
   Emit $path (Page @{ title = $title; desc = $desc; path = $path; type = 'website'; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"url":' + (Js ($SITE + $path)) + '}'); nav = 'states'; body = $sb.ToString() })
 }
@@ -1902,7 +1902,7 @@ for ($di = 0; $di -lt $DAYS.Count; $di++) {
   [void]$sb.Append('<nav class="ref-prevnext" aria-label="Neighbouring days"><a class="prev" rel="prev" href="/today-in-history/' + (DaySlug $pk) + '"><span class="lbl">&larr; Previous day</span><span class="nm">' + (DayLabel $pk) + '</span></a><a class="next" rel="next" href="/today-in-history/' + (DaySlug $nk) + '"><span class="lbl">Next day &rarr;</span><span class="nm">' + (DayLabel $nk) + "</span></a></nav>`n")
   [void]$sb.Append('<section class="day-cal-wrap" aria-label="Other days of ' + $MONTHS[[int]$k.Substring(0, 2) - 1] + '">' + (MonthCal ([int]$k.Substring(0, 2)) $k) + '<p><a class="enc-random-link" href="/today-in-history/">All days of the year &rarr;</a></p></section>' + "`n</div>`n</main>`n")
   $dHasPpl = $DAYPPL.ContainsKey($k)
-  $title = "What Happened on $lbl in History" + $(if ($dHasPpl) { ": Events, Births and Deaths" } else { "" }) + " — The ePoch Institute"
+  $title = "What Happened on $lbl in History" + $(if ($dHasPpl) { ": Events, Births and Deaths" } else { "" }) + " — The Epoch Institute"
   # the snippet leads with the day's best-known events (Nov 2026; until then the first three in year order, often the
   # most obscure): an event weighs what its best-known subject weighs, by the Wikipedia editions with an article on it
   # (entry-wikidata.tsv sitelinks): the entries its title links, else those of its text; places and states are not
@@ -1984,7 +1984,7 @@ for ($monI = 1; $monI -le 12; $monI++) {
   $monP = (($monI + 10) % 12) + 1; $monN = ($monI % 12) + 1
   [void]$sb.Append('<nav class="ref-prevnext" aria-label="Neighbouring months"><a class="prev" rel="prev" href="/today-in-history/' + $MONTHS[$monP - 1].ToLowerInvariant() + '"><span class="lbl">&larr; Previous month</span><span class="nm">' + $MONTHS[$monP - 1] + '</span></a><a class="next" rel="next" href="/today-in-history/' + $MONTHS[$monN - 1].ToLowerInvariant() + '"><span class="lbl">Next month &rarr;</span><span class="nm">' + $MONTHS[$monN - 1] + "</span></a></nav>`n")
   [void]$sb.Append('<section class="day-cal-wrap" aria-label="The days of ' + $monName + '">' + (MonthCal $monI '') + '<p><a class="enc-random-link" href="/today-in-history/">All days of the year &rarr;</a></p></section>' + "`n</div>`n</main>`n")
-  $monTitle = "$monName in History: Events, Births, Deaths and Festivals — The ePoch Institute"
+  $monTitle = "$monName in History: Events, Births, Deaths and Festivals — The Epoch Institute"
   $monDesc = [EpochBuild.W]::Summary("$monName in history: " + ((@($monLead | Sort-Object @{ e = { $_.k } } | ForEach-Object { [string]$_.ev['title'] + ' (' + (DayLabel $_.k) + ' ' + (MonYear ([double]$_.ev['year'])) + ')' })) -join '; ') + '; and the people, festivals and songs of the month.', 155)
   $monOg = Poster ('month-' + $monName.ToLowerInvariant())
   Emit $monPath (Page @{ title = $monTitle; desc = $monDesc; path = $monPath; type = 'website'; img = $(if ($monOg) { $monOg } else { Poster 'default' }); imgW = 1200; imgH = 630; ld = ($monCrumb[1] + ',{"@type":"CollectionPage","name":' + (Js $monTitle) + ',"description":' + (Js $monDesc) + ',"url":' + (Js ($SITE + $monPath)) + '}'); nav = 'today'; body = $sb.ToString() })
@@ -2210,10 +2210,10 @@ foreach ($m in @($CPAGE.Keys | Sort-Object)) {
   if ($nbs.Count) { [void]$sb.Append('<section><h2 class="ref-sec-title">Shared histories</h2><p class="cty-note">States that also lay in other present-day countries:</p><ul class="cty-chips">' + (($nbs | ForEach-Object { '<li><a href="/countries/' + $CPAGE[$_] + '">' + (Hx $_) + ' <span>' + $nb[$_] + '</span></a></li>' }) -join '') + "</ul></section>`n") }
   $rgs = @($CLIST | Where-Object { $_['rg'] } | Group-Object { [string]$_['rg'] } | Sort-Object Count -Descending | Select-Object -First 2)
   [void]$sb.Append('<p class="enc-article-foot">' + (($rgs | ForEach-Object { '<a class="enc-random-link" href="/state/browse/' + $_.Name + '">States of ' + (Hx (RegionLabel $_.Name)) + ' &rarr;</a>' }) -join ' ') + ' <a class="enc-random-link" href="/countries/">All country histories &rarr;</a></p>' + "`n")
-  [void]$sb.Append((CiteBox "History of $(TheCountry $m)" ($SITE + $path) 'The ePoch Institute States Register') + "`n</div>`n</main>`n")
-  $title = "History of $(TheCountry $m)`: $($CLIST.Count) Historical States — The ePoch Institute"
+  [void]$sb.Append((CiteBox "History of $(TheCountry $m)" ($SITE + $path) 'The Epoch Institute States Register') + "`n</div>`n</main>`n")
+  $title = "History of $(TheCountry $m)`: $($CLIST.Count) Historical States — The Epoch Institute"
   $desc = [EpochBuild.W]::Summary("$($CLIST.Count) states that rose and fell in what is now $(TheCountry $m)" + $(if ($first) { ", from $([string]$first['n']) ($(Yr $first['s']))" } else { '' }) + ' to today: a timeline, a map, the empires that ruled here, and profiles.', 155)
-  $ld = $crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + ',"about":{"@type":"Country","name":' + (Js $m) + '},"isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"' + $SITE + '/"}}'
+  $ld = $crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + ',"about":{"@type":"Country","name":' + (Js $m) + '},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"' + $SITE + '/"}}'
   $ogC = '/images/og/country-' + $slug + '.jpg'
   Emit $path (Page @{ title = $title; desc = $desc; path = $path; type = 'website'; img = $(if (Test-Path (Join-Path $Repo ($ogC.TrimStart('/') -replace '/', '\'))) { $ogC }); imgW = 1200; imgH = 630; ld = $ld; nav = 'countries'; body = $sb.ToString() })
 }
@@ -2235,7 +2235,7 @@ foreach ($cont in $CONTS + @('')) {
   [void]$sb.Append('<section class="ref-group"><h2>' + $(if ($cont) { Hx $cont } else { 'Elsewhere' }) + ' <span class="n">' + $lst.Count + '</span></h2><ul class="ref-cent-list">' + (($lst | ForEach-Object { '<li><a href="/countries/' + $CINFO[$_].slug + '">' + (Hx $_) + ' <span>' + $CINFO[$_].n + '</span></a></li>' }) -join '') + "</ul></section>`n")
 }
 [void]$sb.Append("</div>`n</main>`n")
-$title = 'Country Histories: ' + $CPAGE.Count + ' Countries Through Time — The ePoch Institute'
+$title = 'Country Histories: ' + $CPAGE.Count + ' Countries Through Time — The Epoch Institute'
 $desc = [EpochBuild.W]::Summary("The history of $($CPAGE.Count) present-day countries through the states that lay on their soil, from the first cities to today, with maps and timelines.", 155)
 Emit '/countries/' (Page @{ title = $title; desc = $desc; path = '/countries/'; type = 'website'; img = (Poster 'page-countries'); imgW = 1200; imgH = 630; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js "$SITE/countries/") + '}'); nav = 'countries'; body = $sb.ToString() })
 Say "country pages: $($CPAGE.Count)"
@@ -2445,15 +2445,15 @@ for ($ci = 0; $ci -lt $CENTPAGES.Count; $ci++) {
   $pv = if ($ci -gt 0) { $CENTPAGES[$ci - 1] } else { $null }; $nx = if ($ci -lt $CENTPAGES.Count - 1) { $CENTPAGES[$ci + 1] } else { $null }
   [void]$sb.Append('<nav class="ref-prevnext" aria-label="Neighbouring centuries">' + $(if ($pv) { '<a class="prev" rel="prev" href="/centuries/' + (CenturySlug $pv) + '"><span class="lbl">&larr; Previous century</span><span class="nm">' + (Hx (CentTitle $pv)) + '</span></a>' } else { '' }) +
     $(if ($nx) { '<a class="next" rel="next" href="/centuries/' + (CenturySlug $nx) + '"><span class="lbl">Next century &rarr;</span><span class="nm">' + (Hx (CentTitle $nx)) + '</span></a>' } else { '' }) + "</nav>`n")
-  [void]$sb.Append((CiteBox "The $ct" ($SITE + $path) 'The ePoch Institute') + "`n</div>`n</main>`n")
+  [void]$sb.Append((CiteBox "The $ct" ($SITE + $path) 'The Epoch Institute') + "`n</div>`n</main>`n")
   # the title gives the century's years and what the page holds, the description its best-known events and people
   # (12 Nov 2026: century pages were shown for "14th century" at position 7-9 and clicked 3 times in 1,000)
   $cenN = [int]([regex]::Match($c, '^\d+').Value); $cenRange = if ($c -match 'BCE') { "$($cenN * 100 - 1)–$(($cenN - 1) * 100) BCE" } elseif ($cenN -eq 1) { '1–99' } else { "$(($cenN - 1) * 100)–$($cenN * 100 - 1)" }
-  $title = "The $($ct -replace ' century', ' Century') ($cenRange): Events, People, Empires and Map — The ePoch Institute"
+  $title = "The $($ct -replace ' century', ' Century') ($cenRange): Events, People, Empires and Map — The Epoch Institute"
   $cenEv = @($evs | Select-Object -First 3 | ForEach-Object { [string]$_.name }); $cenPp = @($ppl | Select-Object -First 3 | ForEach-Object { [string]$_.name })
   $desc = if ($cenEv.Count -ge 2 -and $cenPp.Count -ge 2) { [EpochBuild.W]::Summary("The $c ($cenRange): $($cenEv -join ', '); $($cenPp -join ', '); $($cs.alive.Count.ToString('N0')) states, the great powers and a world map of $midLbl.", 158) }
     else { [EpochBuild.W]::Summary("The $c ($dec) in world history: $($cs.alive.Count.ToString('N0')) states, the great powers of the age, key events and people, and a map of the world in $midLbl.", 155) }
-  $ld = $crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + $(if ($rg[0] -ge 0) { ',"temporalCoverage":' + (Js ($rg[0].ToString('0000') + '/' + $rg[1].ToString('0000'))) } else { '' }) + ',"isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"' + $SITE + '/"}}'
+  $ld = $crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + $(if ($rg[0] -ge 0) { ',"temporalCoverage":' + (Js ($rg[0].ToString('0000') + '/' + $rg[1].ToString('0000'))) } else { '' }) + ',"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"' + $SITE + '/"}}'
   $ogY = '/images/og/century-' + $slug + '.jpg'
   Emit $path (Page @{ title = $title; desc = $desc; path = $path; type = 'website'; img = $(if (Test-Path (Join-Path $Repo ($ogY.TrimStart('/') -replace '/', '\'))) { $ogY }); imgW = 1200; imgH = 630; ld = $ld; nav = 'centuries'; body = $sb.ToString() })
 }
@@ -2472,7 +2472,7 @@ foreach ($c in $CENTPAGES) {
     $(if ($ii.powers.Count) { '<span class="cen-c-p">' + (Hx ($ii.powers -join ' · ')) + '</span>' } else { '' }) + '</a></li>')
 }
 [void]$sb.Append("</ul>`n</div>`n</main>`n")
-$title = 'History by Century: ' + $CENTPAGES.Count + ' Centuries of World History — The ePoch Institute'
+$title = 'History by Century: ' + $CENTPAGES.Count + ' Centuries of World History — The Epoch Institute'
 $desc = [EpochBuild.W]::Summary("World history one century at a time, from the $($CENTPAGES[0]) to the $($CENTPAGES[-1]): states, great powers, key events and people, with maps.", 155)
 Emit '/centuries/' (Page @{ title = $title; desc = $desc; path = '/centuries/'; type = 'website'; img = (Poster 'page-centuries'); imgW = 1200; imgH = 630; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js "$SITE/centuries/") + '}'); nav = 'centuries'; body = $sb.ToString() })
 Say "century pages: $($CENTPAGES.Count)"
@@ -2493,7 +2493,7 @@ foreach ($L in $glL.Keys) {
   [void]$sb.Append("</dl></section>`n")
 }
 [void]$sb.Append("</div>`n</main>`n")
-$title = "Glossary of Historical Terms: $($TERMS.Count) Definitions — The ePoch Institute"
+$title = "Glossary of Historical Terms: $($TERMS.Count) Definitions — The Epoch Institute"
 $desc = [EpochBuild.W]::Summary("$($TERMS.Count) terms of history explained in a sentence each, from $($TERMS[0].name) to $($TERMS[-1].name): offices, institutions, laws, warfare and faith, with links to full entries.", 155)
 $ld = $crumb[1] + ',{"@type":"DefinedTermSet","name":"Glossary of Historical Terms","url":' + (Js "$SITE/encyclopedia/glossary") + ',"description":' + (Js $desc) + ',"hasDefinedTerm":[' + (($TERMS | ForEach-Object { '{"@type":"DefinedTerm","name":' + (Js $_.name) + ',"url":' + (Js ($SITE + '/encyclopedia/' + $_.slug)) + '}' }) -join ',') + ']}'
 Emit '/encyclopedia/glossary' (Page @{ title = $title; desc = $desc; path = '/encyclopedia/glossary'; type = 'website'; ld = $ld; nav = 'glossary'; body = $sb.ToString() })
@@ -2555,7 +2555,7 @@ for ($pi2 = 0; $pi2 -lt $RP.Count; $pi2++) {
   [void]$sb.Append($SUPFOOT.Replace('@@SRC@@', 'path') + "`n")
   [void]$sb.Append('<nav class="ref-prevnext" aria-label="Other reading paths"><a class="prev" rel="prev" href="/paths/' + $pv['slug'] + '"><span class="lbl">&larr; Previous path</span><span class="nm">' + (Hx ([string]$pv['title'])) + '</span></a><a class="next" rel="next" href="/paths/' + $nx['slug'] + '"><span class="lbl">Next path &rarr;</span><span class="nm">' + (Hx ([string]$nx['title'])) + "</span></a></nav>`n")
   [void]$sb.Append('<p class="enc-article-foot"><a class="enc-random-link" href="/paths/">All reading paths &rarr;</a></p>' + "`n</article>`n</div>`n</main>`n")
-  $title = [string]$p['title'] + ': A Reading Path — The ePoch Institute'
+  $title = [string]$p['title'] + ': A Reading Path — The Epoch Institute'
   $desc = [EpochBuild.W]::Summary([string]$p['tagline'] + ' ' + [string]$p['intro'], 155)
   $ld = $crumb[1] + ',{"@type":"ItemList","name":' + (Js ([string]$p['title'])) + ',"description":' + (Js ([string]$p['tagline'])) + ',"url":' + (Js ($SITE + $path)) + ',"itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":' + $steps.Count + ',"itemListElement":[' +
     ((0..($steps.Count - 1) | ForEach-Object { '{"@type":"ListItem","position":' + ($_ + 1) + ',"name":' + (Js ([string]$steps[$_]['name'])) + ',"url":' + (Js ($SITE + [string]$steps[$_]['href'])) + '}' }) -join ',') + ']}'
@@ -2568,7 +2568,7 @@ $body = "<script>(function(){var h=location.hash.slice(1);if(/^[a-z0-9-]+`$/.tes
   '<main id="main" class="paths-page ref-page">' + "`n<div class=`"paths-wrap`">`n" + $crumb[0] + "`n" +
   '<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">Reading Paths</h1><p class="ref-lede">Curated routes through the profiles and the encyclopedia. Pick a theme and follow it across empires, people and events, one stop at a time.</p></header>' + "`n" +
   '<div class="paths-grid">' + (($RP | ForEach-Object { PathCard $_ }) -join '') + "</div>`n</div>`n</main>`n"
-$title = 'Reading Paths Through World History — The ePoch Institute'
+$title = 'Reading Paths Through World History — The Epoch Institute'
 $desc = 'Curated routes through world history: the Silk Road, the steppe empires, the crusades, great conquerors and explorers, one stop at a time.'
 Emit '/paths/' (Page @{ title = $title; desc = $desc; path = '/paths/'; type = 'website'; img = (Poster 'page-paths'); imgW = 1200; imgH = 630; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js "$SITE/paths/") + '}'); nav = 'paths'; body = $body })
 Say "glossary: $($TERMS.Count) terms; reading paths: $($RP.Count); Test yourself on $($TYN.century) century and $($TYN.path) path pages"
@@ -2639,7 +2639,7 @@ for ($si = 0; $si -lt $SPS.Count; $si++) {
   $pv = $SPS[($si - 1 + $SPS.Count) % $SPS.Count]; $nx = $SPS[($si + 1) % $SPS.Count]
   [void]$sb.Append('<nav class="ref-prevnext" aria-label="Other speeches"><a class="prev" rel="prev" href="/speeches/' + $pv['slug'] + '"><span class="lbl">&larr; Earlier speech</span><span class="nm">' + (Hx ([string]$pv['title'])) + '</span></a><a class="next" rel="next" href="/speeches/' + $nx['slug'] + '"><span class="lbl">Later speech &rarr;</span><span class="nm">' + (Hx ([string]$nx['title'])) + "</span></a></nav>`n")
   [void]$sb.Append('<p class="enc-article-foot"><a class="enc-random-link" href="/speeches/">All great speeches &rarr;</a></p>' + "`n</article>`n</div>`n</main>`n")
-  $title = [string]$s['title'] + ' (' + [string]$s['display'] + ') — Great Speeches — The ePoch Institute'
+  $title = [string]$s['title'] + ' (' + [string]$s['display'] + ') — Great Speeches — The Epoch Institute'
   # the snippet says what the page offers first (Nov 2026): the key passage, its setting and what followed, and the text
   # when the page carries it (in full, or in part), then the setting's first sentence
   $spOffer = 'the key passage, its setting and what followed' + $(if ($ft -and -not $ftPart) { ', with the full text' } elseif ($ft) { ', with the text' } else { '' })
@@ -2665,7 +2665,7 @@ foreach ($era in $SPERA.Keys) {
   [void]$ib.Append("</div></section>`n")
 }
 [void]$ib.Append("</div>`n</main>`n")
-$title = 'Great Speeches in History: The Words That Moved the World — The ePoch Institute'
+$title = 'Great Speeches in History: The Words That Moved the World — The Epoch Institute'
 $desc = 'Speeches that moved history, from King Wu of Zhou to Reagan: the setting, the key passage, what followed, and the full text wherever it is free to print.'
 Emit '/speeches/' (Page @{ title = $title; desc = $desc; path = '/speeches/'; type = 'website'; img = (Poster 'page-speeches'); imgW = 1200; imgH = 630; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js "$SITE/speeches/") + '}'); nav = 'speeches'; body = $ib.ToString() })
 Say "great speeches: $($SPS.Count) ($spWhole with their full text, $spFull more linked to it)"
@@ -2973,7 +2973,7 @@ for ($socI = 0; $socI -lt $SOCS.Count; $socI++) {
   [void]$sb.Append('<script type="application/json" id="soc-data">' + (SocJson $so).Replace('</', '<\/') + "</script>`n<script src=`"/societies.js?v=$SOCJSV`" defer></script>")
   $ogS = Poster ('society-' + $so.slug); $isz = if ($so.pic -and $so.pic.img) { ImgSize $so.pic.img } else { $null }
   $ld = $crumb[1] + ',' + (ArticleLd ('Social Hierarchy of ' + $so.of) $so.desc $path 'Thing' ('Social hierarchy of ' + $so.of) $null $null)
-  Emit $path (Page @{ title = ($so.title + ' — The ePoch Institute'); desc = $so.desc; path = $path; type = 'article'; img = $(if ($ogS) { $ogS } elseif ($isz) { $so.pic.img }); imgW = $(if ($ogS) { 1200 } elseif ($isz) { $isz[0] }); imgH = $(if ($ogS) { 630 } elseif ($isz) { $isz[1] }); ld = $ld; nav = 'societies'; body = $sb.ToString() })
+  Emit $path (Page @{ title = ($so.title + ' — The Epoch Institute'); desc = $so.desc; path = $path; type = 'article'; img = $(if ($ogS) { $ogS } elseif ($isz) { $so.pic.img }); imgW = $(if ($ogS) { 1200 } elseif ($isz) { $isz[0] }); imgH = $(if ($ogS) { 630 } elseif ($isz) { $isz[1] }); ld = $ld; nav = 'societies'; body = $sb.ToString() })
 }
 # /societies/: Born into history anywhere, Compare, and the ladders by region
 $crumb = Crumbs @(@('Home', '/'), @('Social Ladders', $null))
@@ -2991,7 +2991,7 @@ foreach ($socRg in $SOCREG) {
 }
 [void]$ib.Append('<section class="soc-sec soc-howto"><h2 class="ref-sec-title">How to read the ladders</h2><p>Each ladder runs from the top of its society to the bottom, by rank in law and honour rather than by wealth alone: a rich Roman freedman still stood below the freeborn. Every rank has a share of the whole population, children included: from the scholarship where scholars have counted or estimated one, and otherwise an estimate, marked est. and drawn dashed, made from related figures and from the same rank in comparable societies. To compare societies, every rank is also placed in one of eight broad kinds: ' + (Hx ((@($SOCBAND.Values | ForEach-Object { $_.ToLowerInvariant() })) -join ', ')) + '.</p></section>' + "`n")
 [void]$ib.Append("</div>`n</main>`n<script type=`"application/json`" id=`"soc-index`">[" + ((@($SOCS | ForEach-Object { '[' + (Js $_.slug) + ',' + (Js $_.short) + ',' + (Js $_.in) + ',' + (Js $SOCV[$_.slug]) + ']' })) -join ',') + "]</script>`n<script src=`"/societies.js?v=$SOCJSV`" defer></script>")
-$title = 'Social Hierarchies in History: From Emperors to the Enslaved — The ePoch Institute'
+$title = 'Social Hierarchies in History: From Emperors to the Enslaved — The Epoch Institute'
 $desc = 'The social ladders of ' + $SOCS.Count + ' societies, from Rome and the Mughals to feudal Europe and the Aztecs: every rank, how many it held, and how people rose or fell.'
 Emit '/societies/' (Page @{ title = $title; desc = $desc; path = '/societies/'; type = 'website'; img = (Poster 'page-societies'); imgW = 1200; imgH = 630; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js "$SITE/societies/") + '}'); nav = 'societies'; body = $ib.ToString() })
 # the Order the Ranks game: each society's agreed ranks, one per level (games.js deals four to six of them)
@@ -3199,7 +3199,7 @@ for ($songI = 0; $songI -lt $SONGS.Count; $songI++) {
   # the longest subtitle that keeps the title within 70 characters (FitTitle drops the labels after it first)
   $ptName = $title + $(if ($loc -and $loc -ne $title -and ($title.Length + $loc.Length) -lt 40) { ' (' + $loc + ')' } else { '' })
   $ptSub = @($(if ($hasWords) { ': Story, Meaning and Lyrics'; ': History and Lyrics' } else { ': Story and Meaning'; ': History' }) | Where-Object { ($ptName + $_).Length -le 70 })
-  $pt = $ptName + $(if ($ptSub.Count) { $ptSub[0] } else { '' }) + ' — Songs in History — The ePoch Institute'
+  $pt = $ptName + $(if ($ptSub.Count) { $ptSub[0] } else { '' }) + ' — Songs in History — The Epoch Institute'
   # the snippet says what the page offers (Nov 2026; until then the story's first sentence, which began mid-history),
   # each part only where the page has it, then the song in one line (the kid line, else the story's first sentence)
   $sgParts = $(if ($sg['text']) { $sgP = $sg['text']['parts']; $sgL = if ($sg['langs'] -and @($sg['langs']).Count) { [string]@($sg['langs'])[0]['name'] } else { '' }
@@ -3310,7 +3310,7 @@ $slV = [EpochBuild.W]::Sha1($slJson).Substring(0, 8)
 [void]$ib.Append('<section class="sg-sec sg-lines" aria-labelledby="sg-lines-t"><h2 class="ref-sec-title" id="sg-lines-t">Find a line</h2><p>Remember a line but not the song? Search the words of the ' + $slRows.Count + ' songs that carry them, in the original, romanized or in English.</p>' +
   '<label class="sg-f-q"><span class="sr-only">A line or a few words</span><input type="search" id="sg-line" data-src="/data/song-lines.json?v=' + $slV + '" placeholder="A line or a few words…" autocomplete="off"></label><ol class="sg-line-res" id="sg-line-res" aria-live="polite"></ol></section>' + "`n")
 [void]$ib.Append("</div>`n</main>`n<script src=`"/songs.js?v=$songJsV`" defer></script>`n")
-$title = 'Songs in History: Hymns, Anthems, Laments and Folk Songs — The ePoch Institute'
+$title = 'Songs in History: Hymns, Anthems, Laments and Folk Songs — The Epoch Institute'
 $desc = "$($SONGS.Count) songs handed down through history, from ancient hymns to protest songs: who made them, what they say, their words and their meaning, and a performance."
 Emit '/songs/' (Page @{ title = $title; desc = $desc; path = '/songs/'; type = 'website'; img = (Poster 'page-songs'); imgW = 1200; imgH = 630; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js "$SITE/songs/") + '}'); nav = 'songs'; body = $ib.ToString() })
 Say ("songs in history: {0} songs ({1} with their words, {2} with a performance, {3} public-domain songs still without a text)" -f $SONGS.Count, $songW, $songV, $songNoText)
@@ -3403,7 +3403,7 @@ for ($ei = 0; $ei -lt $ESSAYS.Count; $ei++) {
     ',"isPartOf":{"@type":"CreativeWorkSeries","name":"Research Series","url":"' + $SITE + '/research-series"},"position":' + [int]$ey.num +
     $(if ($imgLd) { ',"image":' + $imgLd } elseif ($ogImg) { ',"image":' + (Js ($SITE + $ogImg)) } else { '' }) + $(if ($cites.Count) { ',"citation":[' + ($cites -join ',') + ']' } else { '' }) + '}'
   $esJoin = if ($title -match '[?!]$') { ' ' } else { ': ' }   # "Who Should Rule? One, Few or Many", not "Rule?: One"
-  Emit $path (Page @{ title = $title + $esJoin + $hd['subtitle'] + ' — The ePoch Institute'; desc = $hd['desc']; path = $path; type = 'article'; img = $ogImg; imgW = $ogW; imgH = $ogH; ld = $ld; nav = 'series'; body = $sb.ToString() })
+  Emit $path (Page @{ title = $title + $esJoin + $hd['subtitle'] + ' — The Epoch Institute'; desc = $hd['desc']; path = $path; type = 'article'; img = $ogImg; imgW = $ogW; imgH = $ogH; ld = $ld; nav = 'series'; body = $sb.ToString() })
 }
 if ($esMiss.Count) { throw ("essays: unknown links " + (($esMiss | Sort-Object -Unique) -join ', ')) }
 # the profiles' links to the essays that name them (generator.html reads it: "In the Research Series", after the legacy)
@@ -3417,7 +3417,7 @@ SetBlock "$Repo\research-series" 'essays' ('<script>(function(){var s={' + (($ES
   '<span class="rs-foot"><span class="rs-cta">Read the essay &rarr;</span><span class="rs-time">' + $_.mins + ' min read</span></span></span></a></li>' }) -join '') + '</ul>')
 # feed.xml: the essays, newest first (the guid of each stays the old #series-NN address, so readers see none twice)
 $fx = New-Object Text.StringBuilder
-[void]$fx.Append('<?xml version="1.0" encoding="UTF-8"?>' + "`n" + '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">' + "`n  <channel>`n    <title>The ePoch Institute — Research Series</title>`n    <link>$SITE/research-series</link>`n    <description>Thematic essays on civilisational rise and collapse.</description>`n    <language>en-gb</language>`n    <atom:link href=`"$SITE/feed.xml`" rel=`"self`" type=`"application/rss+xml`"/>`n")
+[void]$fx.Append('<?xml version="1.0" encoding="UTF-8"?>' + "`n" + '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">' + "`n  <channel>`n    <title>The Epoch Institute — Research Series</title>`n    <link>$SITE/research-series</link>`n    <description>Thematic essays on civilisational rise and collapse.</description>`n    <language>en-gb</language>`n    <atom:link href=`"$SITE/feed.xml`" rel=`"self`" type=`"application/rss+xml`"/>`n")
 foreach ($ey in @($ESSAYS | Sort-Object @{ e = { $_.date }; Descending = $true }, @{ e = { $_.num }; Descending = $true })) {
   [void]$fx.Append("    <item>`n      <title>" + (Hx "Series $($ey.num) — $($ey.hd['title'])") + "</title>`n      <link>$SITE/essays/$($ey.slug)</link>`n      <description>" + (Hx "$($ey.hd['subtitle']). $($ey.hd['card'])") + "</description>`n" +
     "      <pubDate>" + $ey.date.ToString('ddd, dd MMM yyyy', $INV) + " 09:00:00 +0000</pubDate>`n      <guid isPermaLink=`"false`">$SITE/research-series#series-$($ey.num)</guid>`n    </item>`n")
@@ -3487,8 +3487,8 @@ foreach ($x in $cmList) {
   [void]$sb.Append('<p class="enc-article-foot"><a class="enc-random-link" href="/community">More from the community &rarr;</a></p>' + "`n</article>`n</div>`n</main>`n")
   $ld = $crumb[1] + ',{"@type":"Article","headline":' + (Js $title) + $(if ($sub) { ',"alternativeHeadline":' + (Js $sub) } else { '' }) + ',"description":' + (Js $desc) + ',"url":' + (Js $url) + ',"mainEntityOfPage":' + (Js $url) +
     ',"inLanguage":"en","datePublished":"' + $iso + '","dateModified":"@@MOD@@","wordCount":' + $words + ',"author":{"@type":"Person","name":' + (Js $author) + '},"publisher":' + $ORG +
-    ',"isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"' + $SITE + '/"}}'
-  Emit $path (Page @{ title = $title + ' — Community — The ePoch Institute'; desc = $desc; path = $path; type = 'article'; ld = $ld; nav = 'community'; body = $sb.ToString() })
+    ',"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"' + $SITE + '/"}}'
+  Emit $path (Page @{ title = $title + ' — Community — The Epoch Institute'; desc = $desc; path = $path; type = 'article'; ld = $ld; nav = 'community'; body = $sb.ToString() })
   $CMART.Add([pscustomobject]@{ key = [string]$x.title; path = $path; title = $title; author = $author; iso = $iso; excerpt = $(if ($first.Length -gt 180) { $first.Substring(0, $first.LastIndexOf(' ', 178)) + '…' } else { $first }) })
 }
 # /community: its article cards, each opening the article's page
@@ -3561,12 +3561,12 @@ function WsPage($sh, [string]$kicker, [string]$title, [string]$lede, [string]$on
     '<p class="ws-who" aria-hidden="true"><span>Name</span><span>Class</span><span>Date</span></p>' +
     '<p class="ws-tools"><button type="button" class="ws-print" data-key="0">Print the worksheet</button><button type="button" class="ws-print" data-key="1">Print with the answers</button><a href="' + $online + '">' + $onlineLbl + ' &rarr;</a></p></header>' + "`n")
   $n = 0; foreach ($t in $tasks) { $n++; [void]$sb.Append((WsTask $n $t[0] $t[1] $t[2])) }
-  [void]$sb.Append('<p class="ws-src">From The ePoch Institute: ' + (Hx ($SITE -replace '^https://', '')) + $online + '. Free to print and copy for use in class.</p>' + "`n")
+  [void]$sb.Append('<p class="ws-src">From The Epoch Institute: ' + (Hx ($SITE -replace '^https://', '')) + $online + '. Free to print and copy for use in class.</p>' + "`n")
   [void]$sb.Append('<details class="ws-key" id="answers"><summary>Answer key</summary><div class="ws-key-b"><p class="ws-key-t">Answer key: ' + (Hx $title) + '</p>')
   $n = 0; foreach ($k in $keys) { $n++; if ($k) { [void]$sb.Append('<section><h2><span class="ws-n">' + $n + '</span>' + $k[0] + '</h2>' + $k[1] + '</section>') } }
   [void]$sb.Append("</div></details>`n</article>`n</div>`n</main>`n")
   $ld = $crumb[1] + ',{"@type":"LearningResource","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + ',"learningResourceType":"Worksheet","educationalLevel":"Secondary school","inLanguage":"en-GB","isAccessibleForFree":true,"publisher":' + $ORG + '}'
-  Emit $path (Page @{ title = $title + " — Teachers' Corner — The ePoch Institute"; desc = $desc; path = $path; type = 'website'; ld = $ld; nav = 'teachers'; body = $sb.ToString() })
+  Emit $path (Page @{ title = $title + " — Teachers' Corner — The Epoch Institute"; desc = $desc; path = $path; type = 'website'; ld = $ld; nav = 'teachers'; body = $sb.ToString() })
 }
 $wsN = @{ path = 0; century = 0 }; $WSOK = @{}
 foreach ($sh in $SHEETS) {
@@ -3704,7 +3704,7 @@ $sb = New-Object Text.StringBuilder(40000)
 [void]$sb.Append('<section class="ws-guide-sec"><h2 class="ref-sec-title">Ages and levels</h2><p>The worksheets suit pupils of about eleven to sixteen. For younger classes, use Kids mode and the <a href="/kids">Kids Corner</a>; older students can follow the references at the end of each profile and the works listed in the essays.</p></section>' + "`n")
 [void]$sb.Append('<section class="ws-guide-sec"><h2 class="ref-sec-title">Citing the Institute and using its pictures</h2><p>Every page offers a ready-made citation (APA, MLA, Chicago and Harvard) under <b>Cite this page</b>. The pictures come from Wikimedia Commons under free licences, with the author and licence under each one: keep that credit when you reuse a picture. The states register and the power curves are free to download from <a href="/dataset">Open Data</a> for projects of your own.</p><p>Spotted a mistake, or have an idea for a worksheet? <a href="/contact?topic=suggest&amp;page=/teachers/">Tell us</a>.</p></section>' + "`n")
 [void]$sb.Append("</div>`n</main>`n")
-$title = "Teachers' Corner: Free History Worksheets and Classroom Ideas — The ePoch Institute"
+$title = "Teachers' Corner: Free History Worksheets and Classroom Ideas — The Epoch Institute"
 $desc = 'Free printable world history worksheets with answer keys on the reading paths and the centuries, and ideas for teaching with the atlas, timeline and games.'
 Emit '/teachers/' (Page @{ title = $title; desc = $desc; path = '/teachers/'; type = 'website'; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js "$SITE/teachers/") + ',"audience":{"@type":"EducationalAudience","educationalRole":"teacher"}}'); nav = 'teachers'; body = $sb.ToString() })
 Say "teachers corner: $($wsN.path) path and $($wsN.century) century worksheets"
@@ -3811,11 +3811,11 @@ for ($yi = 0; $yi -lt $YEARLIST.Count; $yi++) {
   [void]$sb.Append('<nav class="ref-prevnext" aria-label="Neighbouring years">' + $(if ($null -ne $pv) { '<a class="prev" rel="prev" href="' + (YearHref $pv) + '"><span class="lbl">&larr; Earlier year</span><span class="nm">' + (Hx (YearLabel $pv)) + '</span></a>' } else { '' }) +
     $(if ($null -ne $nx) { '<a class="next" rel="next" href="' + (YearHref $nx) + '"><span class="lbl">Later year &rarr;</span><span class="nm">' + (Hx (YearLabel $nx)) + '</span></a>' } else { '' }) + "</nav>`n")
   [void]$sb.Append('<p class="enc-article-foot"><a class="enc-random-link" href="/years/">All years &rarr;</a>' + $(if ($CENTSET.ContainsKey($cy)) { ' <a class="enc-random-link" href="/centuries/' + (CenturySlug $cy) + '">The ' + (Hx $cy) + ' &rarr;</a>' } else { '' }) + "</p>`n")
-  [void]$sb.Append((CiteBox $label ($SITE + $path) 'The ePoch Institute, Year by Year') + "`n</div>`n</main>`n")
+  [void]$sb.Append((CiteBox $label ($SITE + $path) 'The Epoch Institute, Year by Year') + "`n</div>`n</main>`n")
   $top = @($evRows | Sort-Object @{ e = { $_.sc }; Descending = $true } | Select-Object -First 3 | ForEach-Object { $_.t })
-  $title = "What Happened in $label`? Events, Births and Deaths — The ePoch Institute"
+  $title = "What Happened in $label`? Events, Births and Deaths — The Epoch Institute"
   $desc = [EpochBuild.W]::Summary("$label in world history: " + $(if ($top.Count) { ($top -join '; ') + '. ' } else { '' }) + 'The events, births and deaths of the year, the states founded and ended, and a map of the world.', 155)
-  $ld = $crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + ',"temporalCoverage":' + (Js (IsoY $yv)) + ',"isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"' + $SITE + '/"}}'
+  $ld = $crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + ',"temporalCoverage":' + (Js (IsoY $yv)) + ',"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"' + $SITE + '/"}}'
   $yw = WordsIn ([regex]::Replace($sb.ToString(), '(?s)<nav.*?</nav>|<script.*?</script>|<details class="ref-cite">.*?</details>', ' '))   # a year with little on it: noindex (as the thin entries)
   if ($yw -lt $THINY) { $nYThin++ }
   Emit $path (Page @{ title = $title; desc = $desc; path = $path; type = 'website'; ld = $ld; nav = 'years'; noindex = ($yw -lt $THINY); body = $sb.ToString() })
@@ -3833,7 +3833,7 @@ foreach ($c in $byCent.Keys) {
 }
 [void]$sb.Append("<script>(function(){var f=document.getElementById('yr-jump');if(!f)return;var Y=[].map.call(document.querySelectorAll('.yr-chips a'),function(a){var m=a.getAttribute('href').match(/\/years\/(\d+)(-bce)?`$/);return m?(m[2]?-m[1]:+m[1]):null;}).filter(function(v){return v!==null;});f.addEventListener('submit',function(e){e.preventDefault();var v=parseInt(document.getElementById('yr-in').value,10);if(!v||v<1||!Y.length)return;if(document.getElementById('yr-era').value==='bce')v=-v;var b=Y[0];Y.forEach(function(z){if(Math.abs(z-v)<Math.abs(b-v))b=z;});location.href='/years/'+(b<0?(-b)+'-bce':b);});})();</script>`n")
 [void]$sb.Append("</div>`n</main>`n")
-$title = 'Year by Year: ' + $YEARLIST.Count.ToString('N0') + ' Years of World History — The ePoch Institute'
+$title = 'Year by Year: ' + $YEARLIST.Count.ToString('N0') + ' Years of World History — The Epoch Institute'
 $desc = [EpochBuild.W]::Summary("$($YEARLIST.Count.ToString('N0')) years of world history, from $(YearLabel $YEARLIST[0]) to $(YearLabel $YEARLIST[-1]), each with its events, births and deaths, the states founded and ended, and a world map.", 155)
 Emit '/years/' (Page @{ title = $title; desc = $desc; path = '/years/'; type = 'website'; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js "$SITE/years/") + '}'); nav = 'years'; body = $sb.ToString() })
 $yearsJs = '[' + ($YEARLIST -join ',') + "]`n"; $YEARSV = [EpochBuild.W]::Sha1($yearsJs).Substring(0, 10)
@@ -3920,10 +3920,10 @@ for ($pi3 = 0; $pi3 -lt $PCENTS.Count; $pi3++) {
   [void]$sb.Append('<nav class="ref-prevnext" aria-label="Neighbouring centuries">' + $(if ($pv) { '<a class="prev" rel="prev" href="/people/' + (CenturySlug $pv) + '"><span class="lbl">&larr; Earlier century</span><span class="nm">' + (Hx (CentTitle $pv)) + '</span></a>' } else { '' }) +
     $(if ($nx) { '<a class="next" rel="next" href="/people/' + (CenturySlug $nx) + '"><span class="lbl">Later century &rarr;</span><span class="nm">' + (Hx (CentTitle $nx)) + '</span></a>' } else { '' }) + "</nav>`n")
   [void]$sb.Append('<p class="enc-article-foot"><a class="enc-random-link" href="/people/">All people &rarr;</a> <a class="enc-random-link" href="/centuries/' + $slug + '">The ' + (Hx $c) + ' &rarr;</a></p>' + "`n")
-  [void]$sb.Append((CiteBox "People of the $ct" ($SITE + $path) 'The ePoch Institute Encyclopedia') + "`n</div>`n</main>`n")
-  $title = "People of the $($ct -replace ' century', ' Century'): $($lst.Count.ToString('N0')) Historical Figures — The ePoch Institute"
+  [void]$sb.Append((CiteBox "People of the $ct" ($SITE + $path) 'The Epoch Institute Encyclopedia') + "`n</div>`n</main>`n")
+  $title = "People of the $($ct -replace ' century', ' Century'): $($lst.Count.ToString('N0')) Historical Figures — The Epoch Institute"
   $desc = [EpochBuild.W]::Summary("$($lst.Count.ToString('N0')) people of the $c ($(CentDecades $c)) by region, from $(ProseList @($PCINFO[$c].top)) to the less known, with a chart of who lived when.", 155)
-  $ld = $crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + ',"isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"' + $SITE + '/"}}'
+  $ld = $crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + ',"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"' + $SITE + '/"}}'
   Emit $path (Page @{ title = $title; desc = $desc; path = $path; type = 'website'; ld = $ld; nav = 'people'; body = $sb.ToString() })
 }
 # people by region (/people/<region>): the same people by the region of their lives (PersonRegion, with the corrections of
@@ -3958,10 +3958,10 @@ for ($ri3 = 0; $ri3 -lt $PREGS.Count; $ri3++) {
   [void]$sb.Append('<nav class="ref-prevnext" aria-label="Other regions">' + $(if ($pv) { '<a class="prev" rel="prev" href="/people/' + (PRegSlug $pv) + '"><span class="lbl">&larr; Previous region</span><span class="nm">' + (Hx $pv) + '</span></a>' } else { '' }) +
     $(if ($nx) { '<a class="next" rel="next" href="/people/' + (PRegSlug $nx) + '"><span class="lbl">Next region &rarr;</span><span class="nm">' + (Hx $nx) + '</span></a>' } else { '' }) + "</nav>`n")
   [void]$sb.Append('<p class="enc-article-foot"><a class="enc-random-link" href="/people/">All people &rarr;</a></p>' + "`n")
-  [void]$sb.Append((CiteBox "People of $rname" ($SITE + $path) 'The ePoch Institute Encyclopedia') + "`n</div>`n</main>`n")
-  $title = "People of $rname in History: $($lst.Count.ToString('N0')) Figures — The ePoch Institute"; if ($title.Length -gt 92) { $title = $title.Replace(" in History:", ":") }
+  [void]$sb.Append((CiteBox "People of $rname" ($SITE + $path) 'The Epoch Institute Encyclopedia') + "`n</div>`n</main>`n")
+  $title = "People of $rname in History: $($lst.Count.ToString('N0')) Figures — The Epoch Institute"; if ($title.Length -gt 92) { $title = $title.Replace(" in History:", ":") }
   $desc = [EpochBuild.W]::Summary("$($lst.Count.ToString('N0')) people of $rname in history, from $(ProseList @($PRINFO[$rg].top)) to the less known, century by century from the $($cs[0]) to the $($cs[-1]).", 155)
-  $ld = $crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + ',"isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"' + $SITE + '/"}}'
+  $ld = $crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js ($SITE + $path)) + ',"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"' + $SITE + '/"}}'
   Emit $path (Page @{ title = $title; desc = $desc; path = $path; type = 'website'; ld = $ld; nav = 'people'; body = $sb.ToString() })
 }
 # people-data.js: everyone with years, for the chart on /people/ (pictures are /images/encyclopedia/<slug>.jpg)
@@ -3986,7 +3986,7 @@ $opts = ($PCENTS | ForEach-Object { $r0 = CentRange $_; '<option value="' + (Cen
 [void]$sb.Append('<section><h2 class="ref-sec-title">By region</h2><ul class="cen-cards">' + (($PREGS | ForEach-Object { $ii = $PRINFO[$_]; '<li><a href="/people/' + (PRegSlug $_) + '"><span class="cen-c-t">' + (Hx $_) + '</span><span class="cen-c-n">' + $ii.n.ToString('N0') + ' people</span><span class="cen-c-p">' + (Hx ($ii.top -join ' · ')) + '</span></a></li>' }) -join '') + "</ul></section>`n")
 [void]$sb.Append('<section><h2 class="ref-sec-title">By century</h2><ul class="cen-cards">' + (($PCENTS | ForEach-Object { $ii = $PCINFO[$_]; '<li><a href="/people/' + (CenturySlug $_) + '"><span class="cen-c-t">' + (Hx (CentTitle $_)) + '</span><span class="cen-c-d">' + (Hx (CentDecades $_)) + '</span><span class="cen-c-n">' + $ii.n.ToString('N0') + ' people</span><span class="cen-c-p">' + (Hx ($ii.top -join ' · ')) + '</span></a></li>' }) -join '') + "</ul></section>`n")
 [void]$sb.Append("<script src=`"/people-data.js?v=$PEOPLEV`" defer></script>`n<script src=`"/people.js?v=2`" defer></script>`n</div>`n</main>`n")
-$title = 'People in History: ' + $PPL.Count.ToString('N0') + ' Rulers, Thinkers and Explorers — The ePoch Institute'
+$title = 'People in History: ' + $PPL.Count.ToString('N0') + ' Rulers, Thinkers and Explorers — The Epoch Institute'
 $desc = [EpochBuild.W]::Summary("$($PPL.Count.ToString('N0')) people of world history, from rulers and rebels to thinkers, artists and explorers: a chart of who lived when, and every century's people by region.", 155)
 Emit '/people/' (Page @{ title = $title; desc = $desc; path = '/people/'; type = 'website'; ld = ($crumb[1] + ',{"@type":"CollectionPage","name":' + (Js $title) + ',"description":' + (Js $desc) + ',"url":' + (Js "$SITE/people/") + '}'); nav = 'people'; body = $sb.ToString() })
 Say ("people pages: {0} centuries, {1:N0} people, people-data.js {2:N0} KB" -f $PCENTS.Count, $PPL.Count, ($pdText.Length / 1KB))
@@ -4193,7 +4193,7 @@ foreach ($qbA in $qbAges.Keys) {
   [void]$sb.Append("</ul></section>`n")
 }
 [void]$sb.Append('<p class="ref-note">The words are never typed from memory: each quotation is imported from a public-domain text or translation, named under it. Where the words reach us through another writer (a historian&#8217;s account, a character in a dialogue), the note says so. The same quotations are the pool of the daily games <a href="/games#said">Who Said It?</a> and <a href="/games#cipher">Quote Cipher</a>.</p>' + "`n</div>`n</main>`n")
-$title = "Quotations: " + $qbTotal.ToString('N0', $INV) + " Lines from History, with Their Sources — The ePoch Institute"
+$title = "Quotations: " + $qbTotal.ToString('N0', $INV) + " Lines from History, with Their Sources — The Epoch Institute"
 $desc = [EpochBuild.W]::Summary("$($qbTotal.ToString('N0', $INV)) quotations from $($QBY.Count) people of history, from the ancient world to the twentieth century, each from a named public-domain edition with its work, translator and source.", 155)
 $ld = $crumb[1] + ',{"@type":"CollectionPage","name":"Quotations","url":' + (Js "$SITE/encyclopedia/quotations") + ',"description":' + (Js $desc) + '}'
 Emit '/encyclopedia/quotations' (Page @{ title = $title; desc = $desc; path = '/encyclopedia/quotations'; type = 'website'; ld = $ld; nav = 'encyclopedia'; body = $sb.ToString() })
@@ -4224,7 +4224,7 @@ foreach ($rr in $hsByReg.Keys) {
 }
 [void]$sb.Append('<p class="ref-note">A house&#8217;s people are those whose Wikidata record names it as their family. Its years run from the earliest member&#8217;s first recorded year to the latest member&#8217;s last. Houses with fewer than three dated people in the encyclopedia are not listed.</p>' + "`n</div>`n</main>`n")
 $hsAll = @($hsByReg.Values | ForEach-Object { $_ } | Sort-Object @{ e = { $_.n }; Descending = $true })
-$title = "Ruling Houses and Dynasties: $hsN Families of History — The ePoch Institute"
+$title = "Ruling Houses and Dynasties: $hsN Families of History — The Epoch Institute"
 $desc = [EpochBuild.W]::Summary("$hsN dynasties and royal houses, from the $($hsAll[0].e.name) and the $($hsAll[1].e.name) to the $($hsAll[2].e.name), each with its members in the encyclopedia on one scale of years.", 155)
 $ld = $crumb[1] + ',{"@type":"CollectionPage","name":"Ruling Houses and Dynasties","url":' + (Js "$SITE/encyclopedia/dynasties") + ',"description":' + (Js $desc) + '}'
 Emit '/encyclopedia/dynasties' (Page @{ title = $title; desc = $desc; path = '/encyclopedia/dynasties'; type = 'website'; ld = $ld; nav = 'dynasties'; body = $sb.ToString() })
@@ -4915,7 +4915,7 @@ foreach ($l in $POL['links']) {
   [void]$jsR.Append('{"source_id":' + (Js $s) + ',"relation":' + (Js ([string]$l['r'])) + ',"target_id":' + (Js $t) + ',"from_year":' + $(if ($null -eq $l['f']) { 'null' } else { IntOrBlank $l['f'] }) + ',"until_year":' + $(if ($null -eq $l['u']) { 'null' } else { IntOrBlank $l['u'] }) + '}')
   $nRel++
 }
-$odHead = '"source":"The ePoch Institute","url":"' + $SITE + '/dataset","licence":"CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)","citation":"The ePoch Institute (' + $YEAR + '). States Register [Data set]. ' + $SITE + '/dataset"'
+$odHead = '"source":"The Epoch Institute","url":"' + $SITE + '/dataset","licence":"CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)","citation":"The Epoch Institute (' + $YEAR + '). States Register [Data set]. ' + $SITE + '/dataset"'
 $OD = [ordered]@{
   'epoch-institute-states.csv' = $csvS.ToString(); 'epoch-institute-state-relations.csv' = $csvR.ToString()
   'epoch-institute-states.json' = '{' + $odHead + ",`n" + '"states":[' + "`n" + $jsS.ToString() + "`n],`n" + '"relations":[' + "`n" + $jsR.ToString() + "`n]}`n"
@@ -4931,7 +4931,7 @@ foreach ($em in $POLS) {
     ',"points":[' + (($pts | ForEach-Object { '[' + (IntOrBlank $_[0]) + ',' + ([double]$_[1]).ToString('0.##', $INV) + ']' }) -join ',') + ']}')
 }
 $OD['epoch-institute-power-curves.csv'] = $csvP.ToString()
-$OD['epoch-institute-power-curves.json'] = '{"source":"The ePoch Institute","url":"' + $SITE + '/dataset","licence":"CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)","note":"Interpretive scores (0-10) at each turning point, scaled to each profile''s own peak: compare shapes, not sizes.","profiles":[' + "`n" + $jsP.ToString() + "`n]}`n"
+$OD['epoch-institute-power-curves.json'] = '{"source":"The Epoch Institute","url":"' + $SITE + '/dataset","licence":"CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)","note":"Interpretive scores (0-10) at each turning point, scaled to each profile''s own peak: compare shapes, not sizes.","profiles":[' + "`n" + $jsP.ToString() + "`n]}`n"
 $ODSIZE = @{}; foreach ($f in $OD.Keys) { if ([EpochBuild.W]::WriteIfChanged("$Repo\$f", $OD[$f])) { $NWRITE++ }; $ODSIZE[$f] = $U8.GetByteCount($OD[$f]) }
 function FileSize([string]$f) { $b = $ODSIZE[$f]; if ($b -ge 1MB) { ($b / 1MB).ToString('0.0', $INV) + ' MB' } else { [string][Math]::Max(1, [Math]::Round($b / 1KB)) + ' KB' } }
 function Dl([string]$f, [string]$label) { '<a class="od-dl-btn" href="/' + $f + '" download>' + $label + ' <span>' + (FileSize $f) + '</span></a>' }
@@ -4945,15 +4945,15 @@ function Spark($em) {   # a small line of the power curve
   $pts = $em['points']; $x0 = [double]$pts[0][0]; $x1 = [double]$pts[-1][0]; $w = [Math]::Max(1, $x1 - $x0)
   '<svg class="od-spark" viewBox="0 0 120 30" aria-hidden="true"><polyline points="' + (($pts | ForEach-Object { ((([double]$_[0] - $x0) / $w) * 118 + 1).ToString('0.#', $INV) + ',' + (29 - [double]$_[1] * 2.8).ToString('0.#', $INV) }) -join ' ') + '"/></svg>'
 }
-$ldStates = '{"@type":"Dataset","@id":"' + $SITE + '/dataset#states","name":"The ePoch Institute States Register","description":' + (Js ("Every state recorded by The ePoch Institute: $($odNodes.Count.ToString('N0')) kingdoms, empires, principalities, republics and chiefdoms from $(Yr $minY) to today, with years, type, region, capital, present-day countries and map position, and $($nRel.ToString('N0')) dated relations between them (succession, conquest, vassalage, union, colonial rule).")) +
+$ldStates = '{"@type":"Dataset","@id":"' + $SITE + '/dataset#states","name":"The Epoch Institute States Register","description":' + (Js ("Every state recorded by The Epoch Institute: $($odNodes.Count.ToString('N0')) kingdoms, empires, principalities, republics and chiefdoms from $(Yr $minY) to today, with years, type, region, capital, present-day countries and map position, and $($nRel.ToString('N0')) dated relations between them (succession, conquest, vassalage, union, colonial rule).")) +
   ',"url":"' + $SITE + '/dataset","identifier":"' + $SITE + '/dataset#states","keywords":["historical states","world history","gazetteer","empires","kingdoms","historical geography"],"license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"creator":' + $ORG + ',"publisher":' + $ORG +
   ',"temporalCoverage":"' + (IsoYear $minY) + '/' + $YEAR + '","spatialCoverage":{"@type":"Place","name":"World"},"variableMeasured":["start year","end year","type of state","region","capital","present-day countries","latitude","longitude","relation between states"]' +
   ',"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"' + $SITE + '/epoch-institute-states.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"' + $SITE + '/epoch-institute-state-relations.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"' + $SITE + '/epoch-institute-states.json"}]}'
-$ldCurves = '{"@type":"Dataset","@id":"' + $SITE + '/dataset#curves","name":"The ePoch Institute Power Curves","description":' + (Js "The Institute's interpretive power curves for $($POLS.Count) state and empire profiles: a score from 0 to 10 at each turning point of a state's history, scaled to its own peak. They describe the shape of a state's rise and fall, not its absolute size.") +
+$ldCurves = '{"@type":"Dataset","@id":"' + $SITE + '/dataset#curves","name":"The Epoch Institute Power Curves","description":' + (Js "The Institute's interpretive power curves for $($POLS.Count) state and empire profiles: a score from 0 to 10 at each turning point of a state's history, scaled to its own peak. They describe the shape of a state's rise and fall, not its absolute size.") +
   ',"url":"' + $SITE + '/dataset","identifier":"' + $SITE + '/dataset#curves","keywords":["empires","rise and fall","historical power","world history"],"license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"creator":' + $ORG + ',"publisher":' + $ORG +
   ',"temporalCoverage":"' + (IsoYear $minP) + '/' + $YEAR + '","variableMeasured":["year","power score (0-10, scaled to the profile''s peak)"]' +
   ',"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"' + $SITE + '/epoch-institute-power-curves.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"' + $SITE + '/epoch-institute-power-curves.json"}]}'
-$odHtml = '<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DataCatalog","name":"The ePoch Institute Open Data","url":"' + $SITE + '/dataset","publisher":' + $ORG + ',"dataset":[{"@id":"' + $SITE + '/dataset#states"},{"@id":"' + $SITE + '/dataset#curves"}]},' + $ldStates + ',' + $ldCurves + ']}</script>' + "`n" +
+$odHtml = '<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DataCatalog","name":"The Epoch Institute Open Data","url":"' + $SITE + '/dataset","publisher":' + $ORG + ',"dataset":[{"@id":"' + $SITE + '/dataset#states"},{"@id":"' + $SITE + '/dataset#curves"}]},' + $ldStates + ',' + $ldCurves + ']}</script>' + "`n" +
   '<section class="od-set" id="states" aria-labelledby="od-states"><p class="od-kicker">Dataset 1</p><h2 class="od-title" id="od-states">The States Register</h2>' +
   '<p class="od-desc">Every state the Institute has recorded, from ' + (Hx (Yr $minY)) + ' to today: kingdoms, empires, principalities, republics and chiefdoms, with their years, type, region, capital, present-day countries and map position, and the dated relations between them: who succeeded, conquered, ruled or merged with whom.</p>' +
   '<ul class="od-facts"><li><b>' + $odNodes.Count.ToString('N0') + '</b> states</li><li><b>' + $nRel.ToString('N0') + '</b> relations</li><li><b>' + $nPlaced.ToString('N0') + '</b> placed at a capital or seat</li><li><b>' + $REGIONS.Count + '</b> regions</li></ul>' +
@@ -5204,7 +5204,7 @@ function WnTitle([string]$p) {   # a page's own title, from the file just writte
   $wt = [IO.File]::ReadAllText($f, $U8); $h = [regex]::Match($wt, '(?s)<h1[^>]*>(.*?)</h1>')   # the page's own heading first: a title carries its subtitle and section
   if ($h.Success) { $h1 = [regex]::Replace($h.Groups[1].Value, '<[^>]+>', '').Trim(); if ($h1) { return [Net.WebUtility]::HtmlDecode($h1) } }
   $m = [regex]::Match($wt, '<title>([^<]*)</title>'); if (-not $m.Success) { return $p }
-  [Net.WebUtility]::HtmlDecode($m.Groups[1].Value) -replace '\s+[—–-]\s+(The ePoch Institute|Encyclopedia|States|Songs in History|Year by Year)$', '' -replace '\s+[—–-]\s+(The ePoch Institute|Encyclopedia|States|Songs in History)$', ''
+  [Net.WebUtility]::HtmlDecode($m.Groups[1].Value) -replace '\s+[—–-]\s+(The Epoch Institute|Encyclopedia|States|Songs in History|Year by Year)$', '' -replace '\s+[—–-]\s+(The Epoch Institute|Encyclopedia|States|Songs in History)$', ''
 }
 function WnDate([string]$d) { ([datetime]::ParseExact($d, 'yyyy-MM-dd', $INV)).ToString('d MMMM yyyy', $INV) }
 $crumb = Crumbs @(@('Home', '/'), @("What's new", $null))
@@ -5238,11 +5238,11 @@ if (-not $wnTotal) { [void]$wb.Append('<p>The list starts with the next pages to
 # counts by section only (17 Nov 2026: single new pages are not announced one by one)
 if ($wnTotal) { [void]$wb.Append('<ul class="wn-counts">' + (($wnGrp.Keys | ForEach-Object { '<li><span class="n">' + $wnGrp[$_].Count.ToString('N0', $INV) + '</span> ' + (Hx $_) + '</li>' }) -join '') + '</ul>') }
 [void]$wb.Append("</section>`n</div>`n</main>`n")
-$wnDesc = 'What is new at The ePoch Institute: new features and major additions, newest first, with the smaller changes of each week in brief.'
-Emit '/new' (Page @{ title = "What's New — The ePoch Institute"; desc = $wnDesc; path = '/new'; type = 'website'; img = (Poster 'default'); imgW = 1200; imgH = 630; ld = ($crumb[1] + ',{"@type":"WebPage","name":"What' + "'" + 's new","description":' + (Js $wnDesc) + ',"url":' + (Js "$SITE/new") + '}'); nav = 'new'; body = $wb.ToString() })
+$wnDesc = 'What is new at The Epoch Institute: new features and major additions, newest first, with the smaller changes of each week in brief.'
+Emit '/new' (Page @{ title = "What's New — The Epoch Institute"; desc = $wnDesc; path = '/new'; type = 'website'; img = (Poster 'default'); imgW = 1200; imgH = 630; ld = ($crumb[1] + ',{"@type":"WebPage","name":"What' + "'" + 's new","description":' + (Js $wnDesc) + ',"url":' + (Js "$SITE/new") + '}'); nav = 'new'; body = $wb.ToString() })
 # whats-new.xml: the release notes as a feed (guid = the date and title)
 $wx = New-Object Text.StringBuilder
-[void]$wx.Append('<?xml version="1.0" encoding="UTF-8"?>' + "`n" + '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">' + "`n  <channel>`n    <title>The ePoch Institute — What's new</title>`n    <link>$SITE/new</link>`n    <description>What the Institute has added and changed.</description>`n    <language>en-gb</language>`n    <atom:link href=`"$SITE/whats-new.xml`" rel=`"self`" type=`"application/rss+xml`"/>`n")
+[void]$wx.Append('<?xml version="1.0" encoding="UTF-8"?>' + "`n" + '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">' + "`n  <channel>`n    <title>The Epoch Institute — What's new</title>`n    <link>$SITE/new</link>`n    <description>What the Institute has added and changed.</description>`n    <language>en-gb</language>`n    <atom:link href=`"$SITE/whats-new.xml`" rel=`"self`" type=`"application/rss+xml`"/>`n")
 foreach ($n in $wnNotes) {
   if ($n.k -ne 'feature') { continue }   # the feed carries the features only
   $first = @(($n.l -split ' ; ') | Where-Object { $_ -match '\|' } | ForEach-Object { ($_ -split '\|', 2)[1].Trim() })

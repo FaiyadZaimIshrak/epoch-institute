@@ -67,11 +67,11 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 const W = rd('weekly'), head = W.slice(0, W.indexOf('</head>'));
 const T = 'Discover', D = 'Look through history in pictures: empires, people, places, events, ideas and works, with a quick look at each before you read the full page.';
 const h = head
-  .replace(/<title>[^<]*<\/title>/, () => '<title>Discover History in Pictures — The ePoch Institute</title>')
+  .replace(/<title>[^<]*<\/title>/, () => '<title>Discover History in Pictures — The Epoch Institute</title>')
   .replace(/<meta name="description" content="[^"]*">/, () => '<meta name="description" content="' + esc(D) + '">')
   .replace(/<meta name="robots" content="[^"]*">/, () => '<meta name="robots" content="index, follow, max-image-preview:large">')
   .replace(/<link rel="canonical" href="[^"]*">/, () => '<link rel="canonical" href="https://the-epoch-institute.org/discover">')
-  .replace(/<meta property="og:title" content="[^"]*">/, () => '<meta property="og:title" content="Discover History in Pictures — The ePoch Institute">')
+  .replace(/<meta property="og:title" content="[^"]*">/, () => '<meta property="og:title" content="Discover History in Pictures — The Epoch Institute">')
   .replace(/<meta property="og:description" content="[^"]*">/, () => '<meta property="og:description" content="' + esc(D) + '">')
   .replace(/<meta property="og:url" content="[^"]*">/, () => '<meta property="og:url" content="https://the-epoch-institute.org/discover">')
   .replace('href="/css/weekly.css"', 'href="/css/discover.css"')

@@ -12,10 +12,10 @@ const DAYS = (index.match(/var DAYS_V\s*=\s*'([0-9a-f]*)'/) || [])[1], NOWV = (n
 if (!DAYS || !NOWV || !NOWJS) throw new Error('make-today.js: index has no DAYS_V or /now no versions (run make-now.js first)');
 const T = 'Today at the Institute', D = 'The day in one place: what happened on this day, who was born, the song of the day, the daily quiz and games with your results, and history in the news.';
 const h = head
-  .replace(/<title>[^<]*<\/title>/, '<title>' + T + ' — The ePoch Institute</title>')
+  .replace(/<title>[^<]*<\/title>/, '<title>' + T + ' — The Epoch Institute</title>')
   .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + D + '">')
   .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://the-epoch-institute.org/today">')
-  .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="' + T + ' — The ePoch Institute">')
+  .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="' + T + ' — The Epoch Institute">')
   .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + D + '">')
   .replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://the-epoch-institute.org/today">')
   .replace(/\/images\/og\/page-games\.jpg/g, '/images/og/default.jpg')

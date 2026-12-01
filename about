@@ -6,18 +6,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-<link rel="alternate" type="application/rss+xml" title="The ePoch Institute — Research Series" href="/feed.xml">
-<title>About the Institute: Mission and Method — The ePoch Institute</title>
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>About the Institute: Mission and Method — The Epoch Institute</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="What the ePoch Institute is, how its profiles, encyclopedia and data are researched and checked, who runs it and how to reach it.">
+<meta name="description" content="What the Epoch Institute is, how its profiles, encyclopedia and data are researched and checked, who runs it and how to reach it.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:title" content="About the Institute: Mission and Method — The ePoch Institute">
+<meta property="og:title" content="About the Institute: Mission and Method — The Epoch Institute">
 <meta property="og:description" content="Historical and societal research examining how states, empires, cultures and ideas rise, sustain themselves and decline across five millennia.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://the-epoch-institute.org/about">
-<meta property="og:site_name" content="The ePoch Institute">
+<meta property="og:site_name" content="The Epoch Institute">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
 <meta property="og:image:width" content="1200">
@@ -45,7 +45,7 @@
 .about-join-ctas .hero-cta { margin-top: 0; }
 @media (max-width: 760px) { .about-grid { grid-template-columns: 1fr !important; } }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"About the Institute"}]},{"@type":"AboutPage","name":"About the Institute","url":"https://the-epoch-institute.org/about","description":"What the ePoch Institute is, how its profiles, encyclopedia and data are researched and checked, who runs it and how to reach it.","inLanguage":"en-GB","about":{"@type":"Organization","@id":"https://the-epoch-institute.org/#org","name":"The ePoch Institute","url":"https://the-epoch-institute.org/","logo":"https://the-epoch-institute.org/logo.png"},"isPartOf":{"@type":"WebSite","name":"The ePoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"About the Institute"}]},{"@type":"AboutPage","name":"About the Institute","url":"https://the-epoch-institute.org/about","description":"What the Epoch Institute is, how its profiles, encyclopedia and data are researched and checked, who runs it and how to reach it.","inLanguage":"en-GB","about":{"@type":"Organization","@id":"https://the-epoch-institute.org/#org","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":"https://the-epoch-institute.org/logo.png"},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
 <!-- Google tag (gtag.js) -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
 </head>
@@ -56,7 +56,7 @@
   <span class="hero-ornament"></span>
   <h1 class="research-title">About the Institute</h1>
   <p class="research-subtitle">Who we are, how we work, and how to reach us.</p>
-  <p class="about-lede">The ePoch Institute researches human civilisation with objectivity and curiosity: the rise and fall of states, empires and cultures, the present-day echoes of historical events, and the ways the past shapes modern society. We aim to make the story of humanity both informative and compelling. History is not a closed book; it is the foundation of everything around us.</p>
+  <p class="about-lede">The Epoch Institute researches human civilisation with objectivity and curiosity: the rise and fall of states, empires and cultures, the present-day echoes of historical events, and the ways the past shapes modern society. We aim to make the story of humanity both informative and compelling. History is not a closed book; it is the foundation of everything around us.</p>
   <div class="research-grid about-grid">
 
     <div class="research-card" id="methodology">
@@ -81,18 +81,6 @@
       <a class="research-card-cta" href="/contact">Contact the Institute &rarr;</a>
     </div>
 
-  </div>
-</section>
-
-<section class="about-name" id="name" aria-labelledby="name-title">
-  <h2 class="team-section-title" id="name-title">Why a small e</h2>
-  <p class="team-section-sub">The Institute writes its name The ePoch Institute. The small letter is a number.</p>
-  <div class="about-name-body">
-    <p>In mathematics, <i>e</i> is the number 2.71828&hellip;, the base of the natural logarithm. It turns up wherever something changes in proportion to its own size: a sum growing at compound interest, a population with room to grow, a radioactive element fading at a steady rate. Nobody chose it; it is simply the number such processes run on.</p>
-    <p>In 1377 the historian <a href="/life/ibn-khaldun">Ibn Khaldun</a> proposed in the <a href="/work/muqaddimah">Muqaddimah</a> that states, too, rise and fade in a regular way. A group held together by solidarity takes power, settled life wears that solidarity away, and a dynasty rarely outlasts about 120 years. He asked that such claims be tested before they are believed.</p>
-    <p>The Institute&#8217;s register of states lets his be tested. Of the 2,303 monarchies in it that have ended, 67.6 per cent were still standing after a century and 30.4 per cent after three; the curve of <i>e</i> for a steady rate of endings gives 67.0 and 30.1. The share that outlived the average life is 38.3 per cent, and one divided by <i>e</i> is 36.8. States in the register do not age as he thought: an old one was in no more danger than a new one. But his larger claim holds, that the history of states has a pattern which can be measured.</p>
-    <p>So the small <i>e</i> stands for the pattern that appears when thousands of histories are set side by side, and the capital that follows for the rest of the word: an epoch is a stretch of time with a character of its own, and every state, people and life here is told as one. The curve describes the crowd and never the fate of a single state. The Institute&#8217;s work is to keep both in view.</p>
-    <p><a class="research-card-cta" href="/essays/the-number-in-the-name">Read the essay: The Number in the Name &rarr;</a></p>
   </div>
 </section>
 

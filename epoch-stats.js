@@ -1,5 +1,5 @@
 // epoch-stats.js — Empire Historical Analysis: stats data + SVG radar renderer
-// The ePoch Institute
+// The Epoch Institute
 
 var STAT_DIMENSIONS = [
   { key: 'militaryPower',                shortLabel: 'Military'  },

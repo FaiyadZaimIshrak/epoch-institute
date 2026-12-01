@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
-<title>Today at the Institute — The ePoch Institute</title>
+<title>Today at the Institute — The Epoch Institute</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -14,10 +14,10 @@
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://the-epoch-institute.org/today">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Today at the Institute — The ePoch Institute">
+<meta property="og:title" content="Today at the Institute — The Epoch Institute">
 <meta property="og:description" content="The day in one place: what happened on this day, who was born, the song of the day, the daily quiz and games with your results, and history in the news.">
 <meta property="og:url" content="https://the-epoch-institute.org/today">
-<meta property="og:site_name" content="The ePoch Institute">
+<meta property="og:site_name" content="The Epoch Institute">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -85,8 +85,8 @@
 
 <script src="/shared-nav.js"></script>
 <script>initNav('today');</script>
-<script>var TODAY_DAYS_V = '01514b6385', NOW_SRC = '/data/now.json?v=2fa3fca8bf';</script>
-<script src="/today.js?v=5e697ab5fb"></script>
+<script>var TODAY_DAYS_V = '01514b6385', NOW_SRC = '/data/now.json?v=60b90e58e7';</script>
+<script src="/today.js?v=fb886d11f8"></script>
 <script src="/now.js?v=c2dd4fc8be"></script>
 </body>
 </html>

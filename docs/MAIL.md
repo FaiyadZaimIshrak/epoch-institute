@@ -12,7 +12,7 @@ No outside service is involved.
 | outreach@the-epoch-institute.org | Press and partnerships |
 | info@the-epoch-institute.org | Opinions for the Community page, newsletter sign-ups, other messages |
 
-Every message comes from **ePoch Institute website**. Its subject says what it is, for example:
+Every message comes from **Epoch Institute website**. Its subject says what it is, for example:
 - "Correction: /encyclopedia/battle-of-hastings"
 - "Article submission: The Mughal Mints"
 - "Opinion for the Community page: Reader's name"

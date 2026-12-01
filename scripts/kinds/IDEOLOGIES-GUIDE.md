@@ -1,4 +1,4 @@
-# Writing an ideology profile for The ePoch Institute
+# Writing an ideology profile for The Epoch Institute
 
 An ideology profile is about a body of political or economic ideas and the movements and states it shaped: liberalism,
 fascism, Legalism, Kemalism. You write one JSON file per ideology, ONLY from the source you are given: its saved English

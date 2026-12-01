@@ -1,4 +1,4 @@
-# Writing a religion profile and its faith map for The ePoch Institute
+# Writing a religion profile and its faith map for The Epoch Institute
 
 You write two files per religion, ONLY from the sources you are given: its saved English Wikipedia article
 (`wp/<file>.txt`; the first line is the URL). Do NOT use the web or your memory for historical facts. Every claim will be

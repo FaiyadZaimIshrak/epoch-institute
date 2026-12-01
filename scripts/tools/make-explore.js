@@ -54,7 +54,7 @@ for (const [s, [h, title, lede]] of Object.entries(SUBJECTS)) {
   const url = SITE + '/explore/' + s;
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Explore Everything', item: SITE + '/research' }, { '@type': 'ListItem', position: 3, name: h, item: url }] },
-    { '@type': 'CollectionPage', name: title, description, url, isPartOf: { '@type': 'WebSite', name: 'The ePoch Institute', url: SITE + '/' } }] };
+    { '@type': 'CollectionPage', name: title, description, url, isPartOf: { '@type': 'WebSite', name: 'The Epoch Institute', url: SITE + '/' } }] };
   let head = head0.split(oldTitle).join(esc(title)).split(oldDesc).join(esc(description));
   if (oldOg && oldOg !== oldTitle) head = head.split(oldOg).join(esc(title));
   head = head.split(SITE + '/research"').join(url + '"')

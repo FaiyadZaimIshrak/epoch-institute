@@ -1,4 +1,4 @@
-# Writing a social ladder for The ePoch Institute's "Social ladders" (/societies/)
+# Writing a social ladder for The Epoch Institute's "Social ladders" (/societies/)
 
 You draft one file per society: the rank order of its people, from the ruler to the enslaved, for one period. Every
 fact will be checked by an editor against your sources, so write only what they say. Your sources are the saved

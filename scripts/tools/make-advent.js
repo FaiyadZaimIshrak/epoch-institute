@@ -19,11 +19,11 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 const W = fs.readFileSync(path.join(R, 'weekly'), 'utf8'), head = W.slice(0, W.indexOf('</head>'));
 const T = 'An Advent Calendar of History', D = 'Twenty-four doors for the days of December: behind each a festival, a carol or something that happened on that day in history.';
 let h = head
-  .replace(/<title>[^<]*<\/title>/, '<title>' + T + ' — The ePoch Institute</title>')
+  .replace(/<title>[^<]*<\/title>/, '<title>' + T + ' — The Epoch Institute</title>')
   .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(D) + '">')
   .replace('<meta name="robots" content="noindex, follow">', '<meta name="robots" content="index, follow, max-image-preview:large">')
   .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://the-epoch-institute.org/advent">')
-  .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="' + T + ' — The ePoch Institute">')
+  .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="' + T + ' — The Epoch Institute">')
   .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + esc(D) + '">')
   .replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://the-epoch-institute.org/advent">')
   .replace(/\/images\/og\/page-games\.jpg/g, '/images/og/default.jpg')
