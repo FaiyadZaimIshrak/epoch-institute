@@ -21,9 +21,15 @@
     every age, and about 18 per cent end in each fifty years whatever their age. Khaldun's 120 years is close; his
     ageing mechanism is not what the register shows; a state is not a dynasty; the curve describes the crowd, never
     one state. Never write that history "follows" e or that the curve forecasts anything.
-  - 16 and 17 (figures: scripts/tools/essay-numbers-5.js 16|17): the ages of conqueror and conquered at the register's
-    2,159 usable conquests, and the generations of the ruling houses (parent-child birth gaps, reigns, the houses'
-    family trees). The first idea for 16, the steppe frontier, was dropped: the register's mode field (nomadic,
+  - 16, Young Conquerors, and 17, Three Generations (figures: scripts/tools/essay-numbers-5.js 16|17). 16: at the
+    register's 2,159 usable conquests the conqueror is the younger state in 62.6 per cent (median ages 70 and 177),
+    and 62.4 per cent are made in the conqueror's first 120 years; but the share of states conquered in each fifty
+    years does not rise with age, and among the 677 conquests with firm years on both sides the age gap disappears
+    (the essay says so). 17: father-to-child birth gaps average 32.9 years (median 31), reigns 24.5; the houses with
+    three or more dated members span a median 246 years (a biased sample, said in the essay); the 94 ended empires
+    take a median 118 years to their peak and 42 from the peak to half strength, which is where Khaldun's three
+    generations of forty do fit. The three generations' characters in 17 are from the editor's knowledge of the
+    Muqaddimah (noted in scripts/essays/notes/17-sources.md). The first idea for 16, the steppe frontier, was dropped: the register's mode field (nomadic,
     tribal, bureaucratic …) is empty for the 94 empires, the main conquerors, so it cannot say who was nomadic.
   - The facts about e were read in Wikipedia's "E (mathematical constant)"; Khaldun's three generations of about 40
     years in its "Asabiyyah"; the rest of Khaldun from the site's own profile and entries.
