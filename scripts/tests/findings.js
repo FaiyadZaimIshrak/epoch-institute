@@ -9,12 +9,12 @@ const read = f => fs.readFileSync(path.join(R, f), 'utf8');
   const chk = cp.spawnSync(process.execPath, [path.join(R, 'scripts/tools/make-charts.js'), '--check'], { encoding: 'utf8' });
   ok('the charts are up to date with the data', chk.status === 0, (chk.stdout + chk.stderr).trim().split('\n').pop());
   const page = read('findings');
-  ok('five charts on /findings, each with its table', (page.match(/<figure class="dchart"/g) || []).length === 5 && (page.match(/<details class="dchart-data">/g) || []).length === 5);
+  ok('six charts on /findings, each with its table', (page.match(/<figure class="dchart"/g) || []).length === 6 && (page.match(/<details class="dchart-data">/g) || []).length === 6);
   ok('served, deployed, styled, searchable, in the footer', /\|findings\)/.test(read('.htaccess')) && /\bfindings\)/.test(read('scripts/deploy.sh')) && fs.existsSync(path.join(R, 'css/findings.css')) &&
     read('search-pages.js').includes('/findings') && read('shared-nav.js').includes("['/findings', 'What the Data Shows']"));
-  const e15 = read('essays/the-number-in-the-name'), e16 = read('essays/young-conquerors'), e17 = read('essays/three-generations');
-  ok('each essay carries its charts', /id="dc-survival"/.test(e15) && /id="dc-thirds"/.test(e16) && /id="dc-hazard"/.test(e16) && /id="dc-gaps"/.test(e17));
-  ok('the charts show the essays\' figures', /67\.6%/.test(e15) && /41\.7%/.test(e16) && /4\.7%/.test(e16) && /The mean is 32\.9 years and the median 31/.test(e17));
+  const e15 = read('essays/the-number-in-the-name'), e16 = read('essays/young-conquerors'), e17 = read('essays/three-generations'), e18 = read('essays/how-states-end');
+  ok('each essay carries its charts', /id="dc-survival"/.test(e15) && /id="dc-thirds"/.test(e16) && /id="dc-hazard"/.test(e16) && /id="dc-gaps"/.test(e17) && /id="dc-endings"/.test(e18));
+  ok('the charts show the essays\' figures', /67\.6%/.test(e15) && /41\.7%/.test(e16) && /4\.7%/.test(e16) && /The mean is 32\.9 years and the median 31/.test(e17) && /<td>51\.7%<\/td>/.test(e18) && /<td>19\.1%<\/td>/.test(e18));
   const srv = await serve(8876), b = await edge();
   for (const [w, url] of [[1280, '/findings'], [390, '/findings'], [390, '/essays/young-conquerors']]) {
     const ctx = await b.newContext({ viewport: { width: w, height: 900 } }), p = await ctx.newPage(), errs = [];

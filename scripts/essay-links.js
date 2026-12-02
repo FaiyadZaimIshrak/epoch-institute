@@ -7,7 +7,7 @@ var ESSAY_LINKS = {
 "Mughal Empire":[["/essays/the-architecture-of-power","The Architecture of Power"],["/essays/trade-and-territory","Trade and Territory"],["/essays/cross-cultural-exchange","Cross-Cultural Exchange"],["/essays/the-military-revolution","The Military Revolution"],["/essays/faiths-on-the-move","Faiths on the Move"]],
 "Mongol Empire":[["/essays/trade-and-territory","Trade and Territory"],["/essays/the-collapse-problem","The Collapse Problem"],["/essays/who-should-rule","Who Should Rule?"],["/essays/young-conquerors","Young Conquerors"]],
 "Byzantine Empire":[["/essays/the-collapse-problem","The Collapse Problem"]],
-"Aztec Empire":[["/essays/the-collapse-problem","The Collapse Problem"],["/essays/from-ruler-to-enslaved","From Ruler to Enslaved"]],
+"Aztec Empire":[["/essays/the-collapse-problem","The Collapse Problem"],["/essays/from-ruler-to-enslaved","From Ruler to Enslaved"],["/essays/how-states-end","How States End"]],
 "Inca Empire":[["/essays/the-collapse-problem","The Collapse Problem"],["/essays/the-written-word","The Written Word"],["/essays/midwinter","Midwinter"]],
 "Assyrian Empire":[["/essays/the-collapse-problem","The Collapse Problem"],["/essays/the-written-word","The Written Word"]],
 "Hittite Empire":[["/essays/the-collapse-problem","The Collapse Problem"]],
@@ -64,7 +64,7 @@ var ESSAY_LINKS = {
 "Denmark-Norway":[["/essays/who-should-rule","Who Should Rule?"]],
 "Constitutional monarchy":[["/essays/who-should-rule","Who Should Rule?"]],
 "Elective monarchy":[["/essays/who-should-rule","Who Should Rule?"]],
-"Holy Roman Empire":[["/essays/who-should-rule","Who Should Rule?"],["/essays/christmas-day-in-history","Christmas Day in History"]],
+"Holy Roman Empire":[["/essays/who-should-rule","Who Should Rule?"],["/essays/christmas-day-in-history","Christmas Day in History"],["/essays/how-states-end","How States End"]],
 "Polish-Lithuanian Commonwealth":[["/essays/who-should-rule","Who Should Rule?"],["/essays/how-songs-travel","How Songs Travel"]],
 "Theocracy":[["/essays/who-should-rule","Who Should Rule?"]],
 "Papal States":[["/essays/who-should-rule","Who Should Rule?"]],
@@ -216,5 +216,7 @@ var ESSAY_LINKS = {
 "Rashidun Caliphate":[["/essays/young-conquerors","Young Conquerors"]],
 "Seljuk Empire":[["/essays/young-conquerors","Young Conquerors"]],
 "Emirate of Granada":[["/essays/three-generations","Three Generations"]],
-"Kievan Rus'":[["/essays/three-generations","Three Generations"]]
+"Kievan Rus'":[["/essays/three-generations","Three Generations"]],
+"Benin Empire":[["/essays/how-states-end","How States End"]],
+"Neo-Inca State":[["/essays/how-states-end","How States End"]]
 };

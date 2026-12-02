@@ -1125,7 +1125,7 @@ html[data-kids="1"] .page-useful { display: none; }
 .dc-guide { stroke: var(--muted); stroke-width: 1; opacity: 0; }
 .dc-dot { fill: var(--cat-0); stroke: var(--bg); stroke-width: 2; opacity: 0; }
 .dchart.is-hover .dc-guide, .dchart.is-hover .dc-dot { opacity: 1; }
-.dchart-tip { position: absolute; z-index: 5; pointer-events: none; transform: translate(-50%, calc(-100% - 10px)); max-width: 260px; padding: 7px 11px; border: 1px solid var(--border); border-radius: 6px;
+.dchart-tip { position: absolute; z-index: 5; pointer-events: none; transform: translate(-50%, calc(-100% - 10px)); width: max-content; max-width: 260px; padding: 7px 11px; border: 1px solid var(--border); border-radius: 6px;
   background: var(--surface); color: var(--text); font: 14px/1.35 var(--font-ui); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); }
 @media print {
 .dchart-tip { display: none; }

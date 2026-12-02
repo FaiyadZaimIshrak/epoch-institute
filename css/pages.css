@@ -2387,6 +2387,15 @@ p.soc-term { font-size: 15px; line-height: 1.4; }
 .dc-annl { stroke: var(--gold); stroke-width: 1.5; stroke-dasharray: 2 4; }
 .dc-s0 { fill: none; stroke: var(--cat-0); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
 .dc-ref { fill: none; stroke: var(--muted); stroke-width: 2; stroke-dasharray: 7 5; }
+.dc-s2 { fill: none; stroke: var(--cat-2); stroke-width: 2.5; stroke-linejoin: round; }
+.dc-s3 { fill: none; stroke: var(--cat-3); stroke-width: 2.5; stroke-linejoin: round; }
+.dc-mk { stroke: var(--bg); stroke-width: 2; }
+.dc-s0m { fill: var(--cat-0); }
+.dc-s2m { fill: var(--cat-2); }
+.dc-s3m { fill: var(--cat-3); }
+.dc-key i.dc-s0k { border-top-color: var(--cat-0); }
+.dc-key i.dc-s2k { border-top-color: var(--cat-2); }
+.dc-key i.dc-s3k { border-top-color: var(--cat-3); }
 .dc-bar { fill: var(--cat-0); cursor: default; }
 .dc-bar:hover, .dc-bar:focus-visible { fill-opacity: 0.78; outline: none; }
 .dc-bar:focus-visible { stroke: var(--text); stroke-width: 2; }
@@ -2397,10 +2406,10 @@ p.soc-term { font-size: 15px; line-height: 1.4; }
 .dc-key { display: flex; flex-wrap: wrap; gap: 6px 22px; list-style: none; margin: 0 0 6px; padding: 0; font-family: var(--font-ui); font-size: 14px; color: var(--text); }
 .dc-key i { display: inline-block; width: 24px; border-top: 3px solid var(--cat-0); vertical-align: middle; margin-right: 8px; }
 .dc-key i.dc-key-ref { border-top: 2px dashed var(--muted); }
-.dchart-note { font-family: var(--font-ui); font-size: 14px; color: var(--muted); margin: 6px 0 4px; }
+.dchart .dchart-note { font-family: var(--font-ui); font-size: 14px; line-height: 1.5; color: var(--muted); margin: 6px 0 4px; }
 .dchart-data summary { cursor: pointer; font-family: var(--font-ui); font-size: 14px; color: var(--gold); padding: 6px 0; }
 .dchart-data .essay-table-wrap { margin-top: 4px; }
-.dchart-tip { position: absolute; z-index: 5; pointer-events: none; transform: translate(-50%, calc(-100% - 10px)); max-width: 260px; padding: 7px 11px; border: 1px solid var(--border); border-radius: 6px;
+.dchart-tip { position: absolute; z-index: 5; pointer-events: none; transform: translate(-50%, calc(-100% - 10px)); width: max-content; max-width: 260px; padding: 7px 11px; border: 1px solid var(--border); border-radius: 6px;
   background: var(--surface); color: var(--text); font: 14px/1.35 var(--font-ui); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); }
 @media print {
 .dchart-tip { display: none; }

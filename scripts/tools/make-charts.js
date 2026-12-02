@@ -149,8 +149,41 @@ CH.kinds = figure('kinds', 'The median life of the register\'s ended states, by 
   '', tbl(['Kind of state', 'Ended states', 'Median life in years'], kinds.map(([k, m, n]) => [k, fmt(n), String(m)])),
   'The register begins a new state at each change of regime, so a republic proclaimed in a revolution and ended a year or two later counts as one: that is why republics stand last.');
 
+{ // how states ended, by the age of the end (essay 18; the rule is essay-numbers-6.js ending()), the two great waves of
+  // consolidation left out (the princely states of India; the mergers of 1802-1806 in the Holy Roman Empire)
+  const { ending } = require('./essay-numbers-6.js');
+  const wave = n => n.t === 'princely-state' || (n.e >= 1802 && n.e <= 1806 && ending(n) === 'merged');
+  const EN = P.nodes.filter(n => typeof n.e === 'number' && n.e < 2025 && n.e >= n.s && !wave(n));
+  const PER = [['Before 500', -4000, 500], ['500–999', 500, 1000], ['1000–1499', 1000, 1500], ['1500–1799', 1500, 1800], ['1800–1899', 1800, 1900], ['1900 on', 1900, 2025]];
+  const SER = [['conquered', 'Conquered', 'dc-s0'], ['merged', 'Merged into another state', 'dc-s2'], ['succeeded', 'Followed by one successor', 'dc-s3']];
+  const rows = PER.map(([k, a, b]) => { const S = EN.filter(n => n.e >= a && n.e < b), c = {}; S.forEach(n => { const x = ending(n); c[x] = (c[x] || 0) + 1; });
+    return [k, S.length, SER.map(([key]) => 100 * (c[key] || 0) / S.length), 100 * (c['broke apart'] || 0) / S.length, 100 * (c.none || 0) / S.length]; });
+  const H = 320, L = 52, Rm = 150, T = 18, Bm = 52, pw = W - L - Rm, ph = H - T - Bm, slot = pw / (PER.length - 1), X = i => L + i * slot, Y = v => T + ph - v / 60 * ph;
+  let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg">';
+  for (const v of [0, 20, 40, 60]) s += '<line class="dc-grid" x1="' + L + '" x2="' + (L + pw) + '" y1="' + num(Y(v)) + '" y2="' + num(Y(v)) + '"/><text class="dc-t" x="' + (L - 8) + '" y="' + num(Y(v) + 4) + '" text-anchor="end">' + v + '%</text>';
+  PER.forEach(([k], i) => { s += '<text class="dc-t" x="' + num(X(i)) + '" y="' + (T + ph + 20) + '" text-anchor="middle">' + esc(k) + '</text>'; });
+  s += '<line class="dc-axis" x1="' + L + '" x2="' + (L + pw) + '" y1="' + (T + ph) + '" y2="' + (T + ph) + '"/>';
+  s += '<text class="dc-t" x="' + num(L + pw / 2) + '" y="' + (H - 8) + '" text-anchor="middle">When the state ended</text>';
+  s += '<line class="dc-guide" x1="0" x2="0" y1="' + T + '" y2="' + (T + ph) + '"/>';
+  // direct labels at the right end, moved apart where two lines end close together
+  const ends = SER.map(([, nm], j) => ({ nm, y: Y(rows[rows.length - 1][2][j]) })).sort((a, b) => a.y - b.y);
+  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 18) ends[i].y = ends[i - 1].y + 18;
+  SER.forEach(([, nm, cls], j) => {
+    s += '<path class="' + cls + '" d="' + rows.map((r, i) => (i ? 'L' : 'M') + num(X(i)) + ' ' + num(Y(r[2][j]))).join('') + '"/>';
+    rows.forEach((r, i) => { s += '<circle class="dc-mk ' + cls + 'm" r="4.5" cx="' + num(X(i)) + '" cy="' + num(Y(r[2][j])) + '"/>'; });
+    const e = ends.find(x => x.nm === nm); s += '<text class="dc-v" x="' + num(X(PER.length - 1) + 10) + '" y="' + num(e.y + 4) + '">' + esc(nm.split(' ')[0] === 'Followed' ? 'Successor' : nm.split(' ')[0]) + ' ' + p1(rows[rows.length - 1][2][j]) + '%</text>';
+  });
+  rows.forEach((r, i) => { s += '<rect class="dc-hit" x="' + num(X(i) - slot / 2) + '" y="' + T + '" width="' + num(slot) + '" height="' + ph + '" data-gx="' + num(X(i)) + '" data-gy="' + num(Y(r[2][0])) + '" data-tip="' +
+    esc(r[0] + ', ' + fmt(r[1]) + ' states: conquered ' + p1(r[2][0]) + '%, merged ' + p1(r[2][1]) + '%, followed by one successor ' + p1(r[2][2]) + '%, broke apart ' + p1(r[3]) + '%, nothing recorded ' + p1(r[4]) + '%') + '"/>'; });
+  s += '<circle class="dc-dot" r="5" cx="0" cy="0"/></svg>';
+  const key = '<ul class="dc-key">' + SER.map(([, nm, cls]) => '<li><i class="' + cls + 'k"></i>' + esc(nm) + '</li>').join('') + '</ul>\n';
+  CH.endings = figure('endings', 'How the register\'s ended states came to their end, by when they ended (' + fmt(EN.length) + ' states)', s, key,
+    tbl(['When the state ended', 'States', 'Conquered', 'Merged', 'One successor', 'Broke apart', 'Nothing recorded'], rows.map(r => [r[0], fmt(r[1]), p1(r[2][0]) + '%', p1(r[2][1]) + '%', p1(r[2][2]) + '%', p1(r[3]) + '%', p1(r[4]) + '%'])),
+    'Left out: the ' + fmt(P.nodes.filter(n => typeof n.e === 'number' && n.e < 2025 && n.e >= n.s && wave(n)).length) + ' states of two great waves of consolidation, the princely states of India and the states merged in the Holy Roman Empire in 1802–1806, which would otherwise make mergers look far more common after 1800.');
+}
+
 // ── the essays ───────────────────────────────────────────────────────────────
-const ESSAYS = { 'scripts/essays/15-the-number-in-the-name.html': ['survival'], 'scripts/essays/16-young-conquerors.html': ['thirds', 'hazard'], 'scripts/essays/17-three-generations.html': ['gaps'] };
+const ESSAYS = { 'scripts/essays/15-the-number-in-the-name.html': ['survival'], 'scripts/essays/16-young-conquerors.html': ['thirds', 'hazard'], 'scripts/essays/17-three-generations.html': ['gaps'], 'scripts/essays/18-how-states-end.html': ['endings'] };
 const writes = [];
 for (const [f, names] of Object.entries(ESSAYS)) {
   let t = rd(f), t0 = t;
@@ -165,7 +198,7 @@ for (const [f, names] of Object.entries(ESSAYS)) {
 // ── /findings ────────────────────────────────────────────────────────────────
 const Pv = rd('privacy'), head0 = Pv.slice(0, Pv.indexOf('</head>')), foot = Pv.slice(Pv.indexOf('</main>'));
 const url = 'https://the-epoch-institute.org/findings', title = 'What the Data Shows: Findings from the Register of States', name = 'What the Data Shows';
-const desc = 'How long states last, who conquers whom and how long a generation is: findings from ' + fmt(P.nodes.length) + ' recorded states, with charts and the open data behind them.';
+const desc = 'How long states last, how they end, who conquers whom and how long a generation is: findings from ' + fmt(P.nodes.length) + ' states, with charts and the data behind them.';
 if (desc.length > 160) throw new Error('description over 160: ' + desc.length);
 const head = head0
   .replace(/<title>[^<]*<\/title>/, () => '<title>' + esc(title) + ' — The Epoch Institute</title>')
@@ -195,6 +228,7 @@ const main = '<main id="main" class="fd-page ref-page legal-page">\n<div class="
   sec('steady', 'States end at a steady rate', '<p>A state that has lasted three centuries is in no more danger of ending than one founded last year. Across the register\'s ended monarchies the share still standing falls along the curve of the number e, the curve of anything that ends at a constant rate, to within a percentage point at every age. Ibn Khaldun\'s 120 years for a dynasty is close to the common case; his idea that dynasties age is not what the record shows.</p>' + CH.survival + ESS(['the-number-in-the-name', 'The Number in the Name'])) +
   sec('conquest', 'Conquerors are young; the old are not easier prey', '<p>States conquer early in their lives: most of a conqueror\'s recorded conquests fall in the first third of its life, and in most conquests the conqueror is the younger state. But a state that has reached an old age is conquered no more often in the next fifty years than a young one.</p>' + CH.thirds + CH.hazard + ESS(['young-conquerors', 'Young Conquerors'])) +
   sec('generation', 'A generation is about thirty-one years', '<p>Ibn Khaldun counted a dynasty in three generations of forty years. Among the fathers and children of the encyclopedia, most of them rulers and their kin, the gap between births is about thirty-one years, and it has hardly changed in three thousand years. Ruling houses commonly outlast three generations by far; the rise of an empire to its peak is where his 120 years fits best.</p>' + CH.gaps + ESS(['three-generations', 'Three Generations'])) +
+  sec('ending', 'How states end: less often by conquest', '<p>Before 500 about half of the states whose end the register records were conquered; since 1900 about a fifth. More and more states end by turning into another: a revolution, a new constitution or independence, with a successor recorded in the same years. How a state ended is also tied to what it was: chiefdoms, emirates and khanates were mostly conquered, counties, prince-bishoprics and free cities mostly merged into larger states.</p>' + CH.endings + ESS(['how-states-end', 'How States End'])) +
   sec('kinds', 'How long kinds of state last', '<p>Not every kind of state lasts alike. Small, rooted polities that a larger order protected, the prince-bishoprics and free cities of the Holy Roman Empire and the city-states, outlast kingdoms and empires; colonies and protectorates, made and unmade by others, last least.</p>' + CH.kinds) +
   sec('data', 'The data behind the findings', '<p>Every figure here is computed from the Institute\'s own data, which anyone may download and check: the <a href="/dataset">register of states and their connections, and the power curves</a>, under CC BY 4.0. The register is a record of states as the sources name them, and its years are often conventions; where a finding depends on that, its essay says so. A pattern across thousands of states describes the crowd and never the fate of one: each state\'s own history is on its page.</p>' +
   '<p>The findings are discussed in the <a href="/research-series">Research Series</a>, where three essays put the claims of <a href="/life/ibn-khaldun">Ibn Khaldun</a> to this data.</p>') +
