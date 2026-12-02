@@ -137,6 +137,12 @@ AddType font/woff2 .woff2
     Header set Cache-Control "no-cache"
     Header unset Expires
   </FilesMatch>
+  # the site's icons a day, checked behind for a week: until 2 Dec 2026 the .ico was kept a year and the others a month,
+  # so browsers that had seen the small-e icon of 30 Nov - 1 Dec kept it after the rollback
+  <FilesMatch "^(favicon\.svg|favicon\.ico|favicon-192\.png|apple-touch-icon\.png|logo\.png)$">
+    Header set Cache-Control "max-age=86400"
+    Header unset Expires
+  </FilesMatch>
   <FilesMatch "^manifest\.json$">
     Header set Cache-Control "public, max-age=3600"
     Header unset Expires

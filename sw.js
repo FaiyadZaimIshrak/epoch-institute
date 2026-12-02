@@ -14,7 +14,10 @@
 // Never: other sites, anything but GET, /send.php, /feeds/, search addresses with a query. To retire it, deploy a sw.js
 // that unregisters itself (self.registration.unregister() in activate) - a browser checks this file at least daily.
 'use strict';
-const VERSION = '2026-11-15a';
+const VERSION = '2026-12-02a';
+// the site's icons, fetched again past the browser's cache when this version activates: browsers that saw the small-e
+// icon of 30 Nov - 1 Dec 2026 had it cached for a month or a year (the .htaccess rule that kept it so is gone)
+const ICONS = ['/favicon.ico', '/favicon.svg', '/favicon-192.png', '/apple-touch-icon.png', '/logo.png'];
 const PAGES = 'pages-' + VERSION, FILES = 'files-' + VERSION, OFFLINE = '/offline.html';
 const MAX_PAGES = 200, MAX_FILES = 600;
 
@@ -22,7 +25,9 @@ self.addEventListener('install', e => {
   e.waitUntil(caches.open(PAGES).then(c => c.add(new Request(OFFLINE, { cache: 'reload' }))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== PAGES && k !== FILES).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== PAGES && k !== FILES).map(k => caches.delete(k))))
+    .then(() => Promise.all(ICONS.map(u => fetch(new Request(u, { cache: 'reload' })).catch(() => null))))
+    .then(() => self.clients.claim()));
 });
 
 async function trim(name, max) {
