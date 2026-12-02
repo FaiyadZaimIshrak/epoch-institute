@@ -52,6 +52,6 @@ const KINDS = ['/', '/profiles', '/empire/roman-empire', '/culture/nok-culture',
   '/atlas', '/timeline', '/explorer', '/connections', '/quiz', '/games', '/flashcards', '/race', '/inventions', '/governance', '/faiths',
   '/write', '/kids', '/passport', '/start', '/search?q=rome', '/about', '/research', '/dataset', '/community', '/contributors', '/contact',
   '/life/akbar', '/city/baghdad', '/battle/battle-of-hastings', '/work/angkor-wat', '/ideology/anarchism', '/language/akkadian', '/movement/abolitionism', '/today', '/now', '/advent',
-  '/weekly', '/new', '/compare', '/method', '/corrections', '/support', '/privacy', '/encyclopedia/wars', '/encyclopedia/quotations',
+  '/weekly', '/new', '/compare', '/method', '/corrections', '/findings', '/support', '/privacy', '/encyclopedia/wars', '/encyclopedia/quotations',
   '/encyclopedia/dynasties', '/today-in-history/november', '/people/europe', '/teachers/century-10th-century'];
 module.exports = { serve, edge, pw, ROOT, KINDS };

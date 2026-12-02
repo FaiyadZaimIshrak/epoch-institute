@@ -31,6 +31,18 @@
     generations of forty do fit. The three generations' characters in 17 are from the editor's knowledge of the
     Muqaddimah (noted in scripts/essays/notes/17-sources.md). The first idea for 16, the steppe frontier, was dropped: the register's mode field (nomadic,
     tribal, bureaucratic …) is empty for the 94 empires, the main conquerors, so it cannot say who was nomadic.
+  - **Charts and /findings (2 Dec 2026; "What the Data Shows"):** scripts/tools/make-charts.js [--check] computes five
+    charts from the data by the essays' own rules (survival of ended monarchies against the e-curve; the share conquered
+    in each fifty years by age reached; conquests by third of the conqueror's life; father-child birth gaps; median
+    life by kind of state) as inline SVG (classes dc-*, block .dchart in shared.css: --cat-0 for the data, --muted for
+    a model line, --gold for Ibn Khaldun's figure; validated with the dataviz validator: the light --cat-1 gold fails
+    3:1 against the surface, so it is not used for data), each with "The numbers" table. It rewrites the blocks
+    between <!-- chart:<name> --> and <!-- /chart --> in the essays' sources and writes the hand page /findings from
+    /privacy's head (as make-method.js; nav key series; .htaccess, deploy.sh PAGES, split-css HAND, the sitemap list,
+    SEARCH_PAGES, the footer's Read column via FOOT_MORE, links from /research-series and /dataset, llms.txt).
+    shared-nav.js initCharts shows the tooltip of any [data-tip] mark (hover, tap, focus; a guide line and dot on the
+    survival chart's hit bands). Re-run the tool and build after the register changes; scripts/tests/findings.js
+    fails while it is out of date. A new data essay adds its chart here and a section to /findings.
   - The facts about e were read in Wikipedia's "E (mathematical constant)"; Khaldun's three generations of about 40
     years in its "Asabiyyah"; the rest of Khaldun from the site's own profile and entries.
 

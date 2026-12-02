@@ -30,6 +30,7 @@ var SEARCH_PAGES = [
 ["Faiths Side by Side","/religions","page","religions compared|compare religions|world religions|faiths side by side|founders of religions|scriptures|holy books|sacred texts"],
 ["How the Institute Works","/method","page","method|methodology|sources|editorial policy|how we work|fact checking|reliability|ai"],
 ["Corrections","/corrections","page","corrections|errata|mistakes|errors|fact check"],
+["What the Data Shows","/findings","page","findings|data findings|statistics|how long do states last|lifespan of states|how long empires last|ibn khaldun data|charts"],
 ["Social Ladders","/societies/","page","social ladders|social hierarchy|social hierarchies|social classes|social class|social structure|class system|caste system|feudal system|feudal pyramid|born into history|order the ranks"],
 ["Flashcards","/flashcards","page","flashcards|flash cards|cards|memorise|memorize|revision|revise|spaced repetition"],
 ["History Games","/games","page","games|play|crossword|word hunt|emblem pairs|globe hunt|which came first|guess the year|daily ten|picture puzzle|connections game|order the ages"],

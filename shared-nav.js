@@ -531,7 +531,7 @@ function searchThumb(r) {
   return '';
 }
 var SEARCH_INDEX_SRC = '/search-index.js?v=71cec0b266';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
-var SEARCH_PAGES_SRC = '/search-pages.js?v=0e82a8927b';
+var SEARCH_PAGES_SRC = '/search-pages.js?v=f46a9ba8c9';
 var SEARCH_PROFILES_SRC = '/search-profiles.js?v=2';   // the profiles of every kind, for pages without shared-data.js
 // everything the search needs, loaded once; then cb()
 var searchLoading = null, searchReady = false;
@@ -640,6 +640,34 @@ function initSiteSearch() {
 
 // ── Encyclopedia previews: hover/focus (or first tap on touch) a gold link → small card ─
 // Data: /data/enc-preview/<first char of slug>.json, fetched on demand and cached.
+// The charts of the data findings (figure.dchart, drawn by scripts/tools/make-charts.js): a tooltip for every mark that
+// carries data-tip, on hover, focus or a tap; on a line chart's hit bands (data-gx, data-gy) also a guide line and a dot.
+function initCharts() {
+  var figs = document.querySelectorAll('figure.dchart'); if (!figs.length) return;
+  Array.prototype.forEach.call(figs, function (fig) {
+    var box = fig.querySelector('.dchart-plot'), svg = box && box.querySelector('svg'); if (!svg) return;
+    var tip = document.createElement('div'); tip.className = 'dchart-tip'; tip.hidden = true; tip.setAttribute('aria-hidden', 'true'); box.appendChild(tip);
+    var guide = svg.querySelector('.dc-guide'), dot = svg.querySelector('.dc-dot'), cur = null;
+    function show(el) {
+      var t = el && el.getAttribute('data-tip'); if (!t) return; cur = el; tip.textContent = t; tip.hidden = false;
+      var gx = el.getAttribute('data-gx'), gy = el.getAttribute('data-gy'), vb = svg.viewBox.baseVal, sr = svg.getBoundingClientRect(), br = box.getBoundingClientRect(), x, y;
+      if (gx != null && guide && dot) {
+        guide.setAttribute('x1', gx); guide.setAttribute('x2', gx); dot.setAttribute('cx', gx); dot.setAttribute('cy', gy); fig.classList.add('is-hover');
+        x = sr.left - br.left + box.scrollLeft + gx * sr.width / vb.width; y = sr.top - br.top + gy * sr.height / vb.height;
+      } else { var r = el.getBoundingClientRect(); x = r.left + r.width / 2 - br.left + box.scrollLeft; y = r.top - br.top; }
+      var half = Math.min(130, tip.offsetWidth / 2), lo = box.scrollLeft + half + 4, hi = box.scrollLeft + box.clientWidth - half - 4;
+      tip.style.left = Math.max(lo, Math.min(hi, x)) + 'px'; tip.style.top = Math.max(tip.offsetHeight + 12, y) + 'px';
+    }
+    function hide() { cur = null; tip.hidden = true; fig.classList.remove('is-hover'); }
+    svg.addEventListener('pointerover', function (e) { var el = e.target.closest && e.target.closest('[data-tip]'); if (el) show(el); });
+    svg.addEventListener('pointerdown', function (e) { var el = e.target.closest && e.target.closest('[data-tip]'); if (el) show(el); });
+    svg.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hide(); });
+    svg.addEventListener('focusin', function (e) { var el = e.target.closest && e.target.closest('[data-tip]'); if (el) show(el); });
+    svg.addEventListener('focusout', hide);
+    document.addEventListener('pointerdown', function (e) { if (cur && !svg.contains(e.target)) hide(); });
+  });
+}
+
 function initEncPreviews() {
   var cache = {}, card = null, showTimer = null, hideTimer = null, current = null;
   var touch = window.matchMedia && window.matchMedia('(hover: none)').matches;
@@ -809,7 +837,7 @@ ${MENUS.map(menuHtml).join('')}
   // the footer follows the menus: a column for each subject, then what to read and the Institute; pages that are in no
   // menu (the games' week and archive, the birthday picker, article submissions) stand at the foot of their column
   const FOOT_MORE = { events: [['/today-in-history/#birthday', 'Your Birthday in History']], play: [['/race', 'Rise and Fall Race'], ['/advent', 'Advent Calendar'], ['/weekly', 'My Week of Games'], ['/past-games', 'Past Games']],
-    'The Institute': [['/community#submit', 'Submit an Article']] };
+    Read: [['/findings', 'What the Data Shows']], 'The Institute': [['/community#submit', 'Submit an Article']] };
   const footCol = (title, links, key) => { const seen = {}; return `<div class="footer-col"><span class="footer-col-title">${title}</span>${links.concat(FOOT_MORE[key] || []).filter(x => x[0].charAt(0) !== '/' || x[0].charAt(1) !== '#').filter(x => seen[x[0]] ? 0 : (seen[x[0]] = 1))
     .map(x => `<a class="footer-link" href="${x[0]}"${x[0] === '/support' ? ' data-ga="support_click" data-ga-src="footer"' : ''}>${x[1]}</a>`).join('')}</div>`; };
   const footCols = MENUS.map(m => m[0] === 'more'
@@ -879,6 +907,7 @@ ${MENUS.map(menuHtml).join('')}
   document.body.insertAdjacentHTML('beforeend', footerHtml + searchHtml);
   initSiteSearch();
   initEncPreviews();
+  initCharts();
   // a link pointed at with a mouse for a moment is fetched before the click, in browsers that take speculation rules
   // (Chrome, Edge; the others ignore it): same-site pages only, never the contact form, feeds or data files. Not on
   // touch screens: matching the rules against every link cost a phone up to 200 ms on long lists (the glossary),

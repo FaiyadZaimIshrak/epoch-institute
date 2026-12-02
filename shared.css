@@ -5029,6 +5029,44 @@ p.soc-term { font-size: 15px; line-height: 1.4; }
 .essay-body > h2:first-child + p::first-letter { float: left; font-family: var(--font-display); font-size: 3.4em; line-height: 0.86; color: var(--gold); padding: 6px 10px 0 0; }
 .essay-body a { color: var(--gold); text-decoration: underline; text-decoration-color: rgba(var(--gold-rgb), 0.45); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .essay-body a:hover, .essay-body a:focus-visible { color: var(--gold-light); text-decoration-color: currentColor; }
+/* Charts of the data findings (scripts/tools/make-charts.js; the tooltip: shared-nav.js initCharts). The data in --cat-0,
+   a model or reference line in --muted, Ibn Khaldun's own figure in --gold; text in the text inks. */
+.dchart { margin: 10px 0 30px; }
+.dchart figcaption { font-family: var(--font-text); font-size: 16px; font-style: italic; color: var(--muted); margin: 0 0 8px; }
+.dchart-plot { position: relative; overflow-x: auto; }
+.dchart svg { display: block; width: 100%; min-width: 520px; height: auto; overflow: visible; }
+.dc-grid { stroke: var(--border); stroke-width: 1; }
+.dc-axis { stroke: var(--muted); stroke-width: 1; }
+.dc-t { fill: var(--muted); font-family: var(--font-ui); font-size: 13px; }
+.dc-v { fill: var(--text); font-family: var(--font-ui); font-size: 13px; font-weight: 600; }
+.dc-ann { fill: var(--gold); font-family: var(--font-ui); font-size: 13px; font-weight: 600; }
+.dc-annl { stroke: var(--gold); stroke-width: 1.5; stroke-dasharray: 2 4; }
+.dc-s0 { fill: none; stroke: var(--cat-0); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.dc-ref { fill: none; stroke: var(--muted); stroke-width: 2; stroke-dasharray: 7 5; }
+.dc-bar { fill: var(--cat-0); cursor: default; }
+.dc-bar:hover, .dc-bar:focus-visible { fill-opacity: 0.78; outline: none; }
+.dc-bar:focus-visible { stroke: var(--text); stroke-width: 2; }
+.dc-hit { fill: transparent; }
+.dc-guide { stroke: var(--muted); stroke-width: 1; opacity: 0; }
+.dc-dot { fill: var(--cat-0); stroke: var(--bg); stroke-width: 2; opacity: 0; }
+.dchart.is-hover .dc-guide, .dchart.is-hover .dc-dot { opacity: 1; }
+.dc-key { display: flex; flex-wrap: wrap; gap: 6px 22px; list-style: none; margin: 0 0 6px; padding: 0; font-family: var(--font-ui); font-size: 14px; color: var(--text); }
+.dc-key i { display: inline-block; width: 24px; border-top: 3px solid var(--cat-0); vertical-align: middle; margin-right: 8px; }
+.dc-key i.dc-key-ref { border-top: 2px dashed var(--muted); }
+.dchart-note { font-family: var(--font-ui); font-size: 14px; color: var(--muted); margin: 6px 0 4px; }
+.dchart-data summary { cursor: pointer; font-family: var(--font-ui); font-size: 14px; color: var(--gold); padding: 6px 0; }
+.dchart-data .essay-table-wrap { margin-top: 4px; }
+.dchart-tip { position: absolute; z-index: 5; pointer-events: none; transform: translate(-50%, calc(-100% - 10px)); max-width: 260px; padding: 7px 11px; border: 1px solid var(--border); border-radius: 6px;
+  background: var(--surface); color: var(--text); font: 14px/1.35 var(--font-ui); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); }
+.fd-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 8px 0 34px; }
+.fd-tile { border: 1px solid var(--border); border-radius: 8px; padding: 16px 18px; background: var(--surface); }
+.fd-n { font-family: var(--font-display); font-size: 30px; color: var(--gold); margin: 0 0 6px; line-height: 1.1; }
+.fd-t { font-family: var(--font-ui); font-size: 14px; color: var(--text); margin: 0; line-height: 1.45; }
+.fd-sec { margin: 0 0 40px; }
+.fd-more { font-family: var(--font-ui); font-size: 15px; margin: 4px 0 0; }
+.fd-sec p a, .fd-more a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
+.fd-sec p a:hover, .fd-more a:hover { color: var(--gold-light); }
+@media print { .dchart-tip { display: none; } .dchart-data { display: none; } }
 .essay-table-wrap { overflow-x: auto; margin: 8px 0 26px; }
 .essay-table { width: 100%; min-width: 460px; border-collapse: collapse; font-family: var(--font-ui); font-size: 15px; }
 .essay-table caption { caption-side: top; text-align: left; padding-bottom: 8px; font-family: var(--font-text); font-size: 16px; font-style: italic; color: var(--muted); }

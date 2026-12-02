@@ -26,7 +26,7 @@ let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n
     await p.goto(base + '/games'); await p.waitForTimeout(800); await p.click('.gm-lc[href="#whose"]'); await p.waitForTimeout(1500);
     let s = await st(); const name = s.s.name;
     ok(V + 'the card opens the game: one clue, ten lives in order of name', s.tab === 'tab-whose' && s.s.num >= 1 && s.clues.length === 1 && s.opts.length === 10 && s.opts.some(o => o[0] === s.s.answer) && s.opts.map(o => o[1]).join('|') === s.opts.map(o => o[1]).sort().join('|') && s.wide <= 0, [s.s.num, s.opts.length, s.wide]);
-    ok(V + 'the first clue does not name the life', fold(s.clues[0]).indexOf(fold(name).split(/[ ,]/)[0]) < 0 && /^Clue 1/.test(s.clues[0]), s.clues[0].slice(0, 80));
+    ok(V + 'the first clue does not name the life', /^Clue 1/.test(s.clues[0]) && fold(name).split(' of ')[0].split(/[ ,]+/).filter(w => w.length > 2 && !STOP.has(w)).every(w => !fold(s.clues[0]).split(/[^a-z]+/).includes(w)), s.clues[0].slice(0, 80));
     await p.waitForTimeout(600); s = await st(); ok(V + 'every life has its emblem', s.imgs === 0, s.imgs);
     await p.screenshot({ path: path.join(out, 'whose-' + vp.width + '-ask.png'), fullPage: phone });
     const wrong = s.opts.filter(o => o[0] !== s.s.answer).map(o => o[0]);
