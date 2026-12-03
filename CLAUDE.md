@@ -4216,7 +4216,38 @@ refs.js, the scans and contact sheets).
   `alt`, another name the profile itself uses and readers search for, goes into the title where it fits 70 characters
   ("Chaldean Empire (Neo-Babylonian Empire, 626–539 BCE): History"; Kingdom of Kongo, Asante Empire, Chagatai Khanate, First
   Turkic Khaganate). A new empire profile needs its line here, or it falls back to the teaser. The 413 state profiles
-  still use their teasers (about 150 cut with "…"): the same treatment would suit them.
+  still use their teasers (about 150 cut with "…"): the same treatment would suit them. The work is in scripts/kinds/meta1
+  (write-meta.js scripts/kinds/meta1 rewrites profile-meta.js from the writers' files and the editor's EDIT).
+- **Profiles for the thinnest regions (wave thin1; 1,346 profiles; scripts/kinds/thin1/):** counted by region and age,
+  Oceania had 25 profiles, Egypt and North Africa 18 between 500 and 1800, Sub-Saharan Africa 17 before 1000, the Americas
+  32 before 1000 (Europe 443). Ten states from rank-states.tsv (the Tulunid emirate, the Rustamid imamate, the Hammadid
+  emirate, the Zayyanid Kingdom of Tlemcen, the Wattasid Sultanate, Ottoman Egypt, Yaxchilan, Dos Pilas, the Kingdom of
+  Kaan (Calakmul), Sicán) and seven lives (Te Rauparaha, Hongi Hika, Seru Epenisa Cakobau, Muhammad Ali of Egypt, Emir
+  Abdelkader, K'inich Janaab Pakal, Yusuf ibn Tashfin). One Sonnet writer each (JOB-STATE.md, JOB-LIFE.md); the short
+  articles joined to the French edition ("=== The French Wikipedia article", quoted in French).
+  - **Skipped** as too thin even with the French (skipped/): the Kingdom of Zazzau, the Sultanate of Shewa (never drafted),
+    Tupaia, Ahmad al-Mansur (also: the two articles disagree on Tondibi), Ezana, Amanirenas, Lady Six Sky.
+  - **The editor's read** (edits/edit1.js and pairs in the session): where an article (or the two editions) give two
+    years or two versions, the profile prints neither: Hammama's attack on Qaid (1038/1039), Qatr al-Nada's wedding
+    (892/895), the Zayyanid occupation of Tunis (1325/1329), Safi (1481/1488), the last Rustamid imam fled or executed
+    (the text gives both accounts, attributed), Abbas I nephew or grandson. Two drafts went back to their writers: Cakobau's
+    said "the French Wikipedia says" and had corrected a name from memory; Yusuf ibn Tashfin's hedged everything "by one
+    telling" (a fact only one edition gives is stated plainly; only contradictions are left out).
+  - **Entries** for the eight without (make-entries.js, kindEntry thin1): the Rustamid imamate, Hammadid emirate,
+    Wattasid Sultanate, Ottoman Egypt, Yaxchilan, Sicán, Te Rauparaha, Hongi Hika; pictures by eye (the dynasties' maps,
+    the ruins, a Sicán tumi, the 19th-century portraits; not the invented dynasty flags). The others' own entries in
+    self.tsv (the Kingdom of Kaan's is calakmul, the Zayyanids' zayyanid-dynasty).
+  - **Links:** 23 exclusions (edits/excl1-3.tsv): "Abu Abd Allah" as Allah, Nuun Ujol Chaak as the rain god, "Abd
+    al-Aziz" as the Fatimid caliph, "El Peru" as Peru, "Ras el-Tin" as tin, Auckland University Press, the deity Yajaw Maan
+    as the Jordanian town, the Chiik Naab murals, the Salihiyya madrasa as the Sufi order, Cezayirli Hasan Pasha as Hasan
+    Pasha of Baghdad, a 1620s governor Kara Mustafa Pasha as the vizier of 1683, Ibn Rustam as the hero Rostam, the rabbi
+    Abraham Lévy-Bacrat as Abraham, El Purgatorio (Túcume) as Dante's poem, Léon Roches as Hoffmann-La Roche, Zubayda
+    (Muhammad Ali's sister) as Harun's wife, Fatima bint Syr as the Prophet's daughter, a Wattasid vizier Ali ibn Yusuf as
+    the Almoravid. 13 older profiles that name the new entries rescanned.
+  - **Emblems:** monograms for the states; the lives' own entry pictures (Yusuf's dinar, Pakal's drawing after the Oval
+    Palace Tablet). 43 section pictures; none fit the Rustamid imamate. References from each article's book list
+    (edits/refs-apply.js, refs-picks2.tsv through refs-from-wikitext.js); none for the Hammadids, Rustamids keep the two
+    their writer copied. Muhammad Ali's "Did you know?" no longer names him ("into ▢▢▢ 's army" in Whose Life?).
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

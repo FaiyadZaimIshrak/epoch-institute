@@ -34633,7 +34633,15 @@ var SEARCH_INDEX = [
 [0,"Kartini","person","",1,1],
 [0,"Sacagawea","person","",0],
 [0,"Taytu Betul","person","",5,1],
-[0,"Wangari Maathai","person","",3,1]
+[0,"Wangari Maathai","person","",3,1],
+[0,"Hammadid emirate","polity","",1,1],
+[0,"Hongi Hika","person","",3,1],
+[0,"Ottoman Egypt","polity","",3],
+[0,"Rustamid imamate","polity","",3,1],
+[0,"Sicán","polity","",4,1],
+[0,"Te Rauparaha","person","",3,1],
+[0,"Wattasid Sultanate","polity","",4],
+[0,"Yaxchilan","polity","",6,1]
 ];
 (function () { for (var i = 0, r; i < SEARCH_INDEX.length; i++) { r = SEARCH_INDEX[i]; if (r[0] === 0) r[0] = r[1].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); } })();   // packed by scripts/build-pages.ps1: a slug written 0 is made from its name
 // states (register, /state/<id>): [id, name, type, aliases, 1 if it has a picture]. Generated from data/polities.json.

@@ -1,0 +1,188 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Sicán (750–1375): History, Rise and Fall — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="A theocratic state of the north coast of Peru, centred on the La Leche and Lambayeque valleys, known for its arsenical copper and gold metalwork, its…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Sicán (750–1375): History, Rise and Fall — The Epoch Institute">
+<meta property="og:description" content="A theocratic state of the north coast of Peru, centred on the La Leche and Lambayeque valleys, known for its arsenical copper and gold metalwork, its…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/empire/sican">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/sican.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/sican.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/empire/sican">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Americas","item":"https://the-epoch-institute.org/profiles?region=Americas"},{"@type":"ListItem","position":4,"name":"Sicán"}]},{"@type":"Article","headline":"Sicán","description":"A theocratic state of the north coast of Peru, centred on the La Leche and Lambayeque valleys, known for its arsenical copper and gold metalwork, its…","url":"https://the-epoch-institute.org/empire/sican","mainEntityOfPage":"https://the-epoch-institute.org/empire/sican","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Country","name":"Sicán"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/sican.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?region=Americas">Americas</a></li><li aria-current="page">Sicán</li></ol></nav>
+    <span class="empire-nav-acts"><a href="/explorer#//Sic%C3%A1n" class="empire-view-explorer">View on Explorer →</a><a href="/race?p=sican" class="empire-view-explorer">Race its rivals →</a></span>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Sic%C3%A1n.png" alt="Sicán" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Americas</p>
+        <h1 class="profile-detail-name">Sicán</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Peak</span><span class="info-stat-val">1020 CE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Duration</span><span class="info-stat-val">625 yrs</span></div>
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">750 CE – 1375 CE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Capital</span><span class="info-stat-val">Poma, at <a class="enc-link" href="/encyclopedia/batan-grande">Batán Grande</a> in the La Leche Valley (the Sicán Precinct, from c. 800); <a class="enc-link" href="/encyclopedia/tucume">Túcume</a>, at the junction of the La Leche and Lambayeque valleys (after the abandonment of Batán Grande)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Founder</span><span class="info-stat-val">not known; in the legend first recorded by <a class="enc-link" href="/encyclopedia/miguel-cabello-de-balboa">Miguel Cabello de Balboa</a>, Naylamp founded the first dynasty of kings</span></div>
+          <div class="info-stat"><span class="info-stat-label">Preceded by</span><span class="info-stat-val">The Moche culture, of which the Sicán were probably descendants</span></div>
+          <div class="info-stat"><span class="info-stat-label">Succeeded by</span><span class="info-stat-val">The Chimú kingdom of Chimor, which conquered the Lambayeque region c. 1375</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Sicán, whose name Izumi Shimada took to mean &quot;temple of the Moon&quot;, lived on the north coast of <a class="enc-link" href="/encyclopedia/peru">Peru</a> between about 750 and 1375 and are also called the Lambayeque culture.</li><li>Middle Sicán metalworkers smelted arsenical <a class="enc-link" href="/encyclopedia/copper">copper</a> on a large scale, and only the social elite had access to precious-metal objects.</li><li>After a drought of about 30 years from around 1020, the temples of <a class="enc-link" href="/encyclopedia/batan-grande">Batán Grande</a> were burned and abandoned between 1050 and 1100, and <a class="enc-link" href="/encyclopedia/tucume">Túcume</a> became the new capital.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The principal personage of the East Tomb at <a class="enc-link" href="/encyclopedia/huaca-loro">Huaca Loro</a> wore a mask identical to the Sicán Deity, and the tomb held over a ton of grave goods, more than two-thirds of them objects of metal.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#empire-stats-panel">Historical analysis</a></li><li><a href="#timeline">Rise &amp; fall</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#socioeconomy">Socioeconomy</a></li><li><a href="#military">Military</a></li><li><a href="#governance">Governance &amp; Law</a></li><li><a href="#impact">Global &amp; Regional Impact</a></li><li><a href="#decline">Decline &amp; Fall</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <div id="empire-stats-panel" data-empire="Sicán"></div>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Rise &amp; Fall</h2>
+      <figure class="rf-chart"><svg viewBox="0 0 760 206" role="img" aria-label="Relative power of the Sicán over time, peaking in 1020 CE"><line class="rf-base" x1="20" x2="740" y1="160" y2="160"/><path class="rf-area" d="M20.0 133.2 L77.6 119.8 L135.2 106.4 L192.8 52.8 L331.0 26.0 L365.6 79.6 L423.2 106.4 L740.0 146.6 L740.0 160 L20.0 160 Z"/><path class="rf-line" d="M20.0 133.2 L77.6 119.8 L135.2 106.4 L192.8 52.8 L331.0 26.0 L365.6 79.6 L423.2 106.4 L740.0 146.6"/><circle class="rf-peak" cx="331.0" cy="26.0" r="5"/><text class="rf-peak-label" x="331.0" y="16.0" text-anchor="middle">Peak 1020 CE</text><g class="rf-ev"><line x1="20.0" x2="20.0" y1="160" y2="166"/><circle cx="20.0" cy="160" r="8"/><text x="20.0" y="164" text-anchor="middle">1</text><title>c. 750: The Early Sican period begins on the north coast of Peru, after the Moche.</title></g><g class="rf-ev"><line x1="77.6" x2="77.6" y1="160" y2="166"/><circle cx="77.6" cy="160" r="8"/><text x="77.6" y="164" text-anchor="middle">2</text><title>c. 800: The Sican found the city of Poma at Batán Grande, in the La Leche Valley.</title></g><g class="rf-ev"><line x1="192.8" x2="192.8" y1="160" y2="166"/><circle cx="192.8" cy="160" r="8"/><text x="192.8" y="164" text-anchor="middle">3</text><title>900–1100: The Middle Sican period, the culture's florescence, sees the rise of its distinctive art, metallurgy and burial customs.</title></g><g class="rf-ev"><line x1="192.8" x2="192.8" y1="160" y2="166"/><circle cx="192.8" cy="160" r="8"/><text x="192.8" y="164" text-anchor="middle">4</text><title>c. 900–1050: The monumental mounds of the Sicán Precinct, among them Huaca Loro, are built.</title></g><g class="rf-ev"><line x1="331.0" x2="331.0" y1="160" y2="166"/><circle cx="331.0" cy="160" r="8"/><text x="331.0" y="164" text-anchor="middle">5</text><title>c. 1020: A drought lasting 30 years strikes Sican.</title></g><g class="rf-ev"><line x1="365.6" x2="365.6" y1="160" y2="166"/><circle cx="365.6" cy="160" r="8"/><text x="365.6" y="164" text-anchor="middle">6</text><title>1050–1100: The temples of Batán Grande are burned and abandoned.</title></g><g class="rf-ev"><line x1="423.2" x2="423.2" y1="160" y2="166"/><circle cx="423.2" cy="160" r="8"/><text x="423.2" y="164" text-anchor="middle">7</text><title>c. 1100: El Niño floods add to the damage at Sican; the Late Sican period begins, with Túcume as its capital.</title></g><g class="rf-ev"><line x1="740.0" x2="740.0" y1="160" y2="166"/><circle cx="740.0" cy="160" r="8"/><text x="740.0" y="164" text-anchor="middle">8</text><title>c. 1375: The Chimú kingdom of Chimor conquers the Lambayeque region.</title></g><text class="rf-axis" x="20" y="200">750 CE</text><text class="rf-axis" x="740" y="200" text-anchor="end">1375 CE</text></svg><figcaption>Relative power on the Institute's 0–10 scale (each profile scaled to its own peak). Numbers mark the key events below.</figcaption></figure><ol class="rf-events"><li><span class="rf-year">c. 750</span><span class="rf-text">The Early Sican period begins on the north coast of <a class="enc-link" href="/encyclopedia/peru">Peru</a>, after the Moche.</span></li><li><span class="rf-year">c. 800</span><span class="rf-text">The Sican found the city of Poma at <a class="enc-link" href="/encyclopedia/batan-grande">Batán Grande</a>, in the La Leche Valley.</span></li><li><span class="rf-year">900–1100</span><span class="rf-text">The Middle Sican period, the culture's florescence, sees the rise of its distinctive art, metallurgy and burial customs.</span></li><li><span class="rf-year">c. 900–1050</span><span class="rf-text">The monumental mounds of the Sicán Precinct, among them <a class="enc-link" href="/encyclopedia/huaca-loro">Huaca Loro</a>, are built.</span></li><li><span class="rf-year">c. 1020</span><span class="rf-text">A drought lasting 30 years strikes Sican.</span></li><li><span class="rf-year">1050–1100</span><span class="rf-text">The temples of <a class="enc-link" href="/encyclopedia/batan-grande">Batán Grande</a> are burned and abandoned.</span></li><li><span class="rf-year">c. 1100</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/el-nino">El Niño</a> floods add to the damage at Sican; the Late Sican period begins, with <a class="enc-link" href="/encyclopedia/tucume">Túcume</a> as its capital.</span></li><li><span class="rf-year">c. 1375</span><span class="rf-text">The Chimú kingdom of Chimor conquers the Lambayeque region.</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="foundation">
+        <h2 class="profile-section-title">Foundation</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/batan-grande"><img src="/images/encyclopedia/batan-grande.jpg" alt="Batán Grande" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/batan-grande">Batán Grande</a><span class="profile-section-fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Bosque_de_P%C3%B3mac_en_Ferre%C3%B1afe,_Lambayeque,_Per%C3%BA_-_P%C3%B3mac_forest.jpg" target="_blank" rel="noopener">MI PERÚ, Public domain</a></span></figcaption></figure>
+        <div class="profile-section-body"><p>The Sican culture is the name that the archaeologist Izumi Shimada, founder of the Sican Archaeological Project, gave to the people who lived on the north coast of <a class="enc-link" href="/encyclopedia/peru">Peru</a> between about 750 and 1375. It is also called the Lambayeque culture, after the region. They followed the Moche and preceded Chimor and the <a class="enc-link" href="/encyclopedia/inca-empire">Inca Empire</a>. Archaeologists still dispute whether the Sican and the Moche were separate cultures; the Sican were probably descendants of the Moche, whose culture fell around 800.</p><p>Their territory lay near the La Leche and Lambayeque rivers, with sites across the Motupe, La Leche, Lambayeque and Zaña valleys near the modern city of Chiclayo, and many at <a class="enc-link" href="/encyclopedia/batan-grande">Batán Grande</a> in the La Leche Valley. Around 800 the Sican created the city of Poma at Batán Grande. In the Early Sican period, from about 750 to 900, they kept the highly polished black ceramics of the Moche, notably single-spout bottles with a bird-like face that appears to foreshadow the Sican Deity. By the late Early Sican, changes in art, iconography, funerary practice and organization had come together: the Sican built monumental adobe structures and began large-scale <a class="enc-link" href="/encyclopedia/copper">copper</a>-alloy smelting, as at the Huaca del Pueblo site of about 850 to 900. In the Middle Sican period, from 900 to 1100, the decline of the Wari Empire and the Middle <a class="enc-link" href="/encyclopedia/cajamarca">Cajamarca</a> polity allowed a resurgence of local political and religious identity and autonomy.</p></div>
+      </div>
+      <div class="profile-section-block" id="socioeconomy">
+        <h2 class="profile-section-title">Socioeconomy</h2>
+        <div class="profile-section-body"><p>The Middle Sican economy was highly productive, with clear social differentiation. <a class="enc-link" href="/encyclopedia/batan-grande">Batán Grande</a> held many skilled artisans, and workshops such as the one at Huaca Sialupe, west of Batán Grande, likely combined pottery and metalworking. Potters made storage and cooking vessels, architectural ornaments and sculptures of the Deity or of animals, and black monochrome pottery became popular across the region. The greatest achievement of Middle Sican metallurgy was the large-scale smelting and varied use of arsenical <a class="enc-link" href="/encyclopedia/copper">copper</a>, which is more ductile and corrosion-resistant than pure copper. Artisans also hammered and embossed <a class="enc-link" href="/encyclopedia/silver">silver</a> beakers for elite ritual. Ore deposits, forests for <a class="enc-link" href="/encyclopedia/charcoal">charcoal</a>, efficient kilns and elite demand lay behind it, though by modern standards their smelting was inefficient.</p><p>Metal marked rank. Tumbaga, a thin sheet of low-karat gold alloy, wrapped the ceramic vessels of the lower elites, the upper elites had high-karat gold alloys and common labourers had only arsenical copper objects. The Sican imported spondylus shell, emeralds, feathers and other materials, mostly from the northern Andes, and possibly traded as far as Tiwanaku in the south and the <a class="enc-link" href="/encyclopedia/maranon-river">Marañón River</a> in the east. Shimada suggests that the canals at <a class="enc-link" href="/encyclopedia/adikavi-pampa">Pampa</a> de Chaparri formed part of an agro-industrial complex of mining, smelting, settlement growth and expanded agriculture; irrigation produced the surplus that fed artisans and labourers.</p></div>
+      </div>
+      <div class="profile-section-block" id="military">
+        <h2 class="profile-section-title">Military</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/huaca-loro"><img src="/images/encyclopedia/huaca-loro.jpg" alt="Huaca Loro" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/huaca-loro">Huaca Loro</a><span class="profile-section-fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Grantocadolambayeque.jpg" target="_blank" rel="noopener">Sican123, CC BY-SA 4.0</a></span></figcaption></figure>
+        <div class="profile-section-body"><p>The Sican arose when the Wari Empire and the Middle <a class="enc-link" href="/encyclopedia/cajamarca">Cajamarca</a> polity declined, which let local political and religious identity and autonomy revive. Middle Sican iconography shows the Sican Deity with tumi knives and trophy heads, which may indicate his control over both human life and the celestial world.</p><p>A study of the West Tomb at <a class="enc-link" href="/encyclopedia/huaca-loro">Huaca Loro</a> used mitochondrial DNA and inherited dental traits to compare the women buried there. Those in the south part were maternally related to the principal personage and to each other, and their ceramics were of typical Middle Sican style; those in the north part were unrelated to him and to each other, and their ceramics were of a Mochica style. The researchers suggest that these women were perhaps descendants of the Moche, who had been integrated into Sican society under political domination, although the relationships are not proved definitively.</p><p>Sican control over its people rested on labour. The Sican elite's building of the monumental mounds required considerable materials, labour and time, and marks on the adobe bricks indicate that patrons donated materials or labour to the temples. The Sican state ended by conquest: around 1375 the Chimú kingdom of Chimor conquered the Lambayeque region. By then the Late Sican capital <a class="enc-link" href="/encyclopedia/tucume">Túcume</a> had 26 major mounds and enclosures.</p></div>
+      </div>
+      <div class="profile-section-block" id="governance">
+        <h2 class="profile-section-title">Governance &amp; Law</h2>
+        <div class="profile-section-body"><p>The Middle Sican state was theocratic, and its religious ideology underpinned its structure. The elite mediated between the common people and the Sican Deity, who in turn mediated between nature and the people; the ceremonies and the temples on which they were performed were supposed to ensure an abundance of nature. Sican iconography is dominated by the Sican Deity, usually shown with a mask face and upturned eyes. Human figures are rare in Middle Sican art, the exception being the Sican Lord, a male elite personage shown in natural settings without avian features, who was probably meant as the Deity's earthly alter ego.</p><p>The Sican Precinct, the T-shaped religious capital of the Middle Sican, was defined by the mounds of <a class="enc-link" href="/encyclopedia/huaca-loro">Huaca Loro</a>, El Moscón, Las Ventanas, La Merced and Abejas, built between about 900 and 1050. The mounds served as burial sites for the elite and as places of worship, and their size signalled the power, wealth and permanence of the elite. Burial practice shows the hierarchy. Commoners lay in simple, shallow graves on the edges of the mounds, while the elite were buried in deep shaft tombs beneath them. Bodies of the High Elite were always buried seated. The funerary practices suggest an elite lineage that used the new Sican religion to demonstrate and maintain its power, in an attempt, in Shimada's words, to preserve the status quo of inherited rights.</p></div>
+      </div>
+      <div class="profile-section-block" id="impact">
+        <h2 class="profile-section-title">Global &amp; Regional Impact</h2>
+        <div class="profile-section-body"><p>Sican art took the motifs and conventions of the Wari and the Moche and reconfigured them into an overall new style. References to the old ways would have given prestige and legitimacy to the new Sican religion. Naylamp, the key figure of Sican mythology, was first mentioned by the Spanish chronicler Miguel Cabello Valboa, in his Miscelánea Antártica of 1586. In the Legend of Naylamp, as Cabello de Balboa recorded it in the 16th century, Naylamp reached the Lambayeque shores on a balsa raft, founded a large city, and was the founder of the first dynasty of kings in the La Leche and Lambayeque valleys. The twelve sons of his eldest son each founded a new city. When he died, he sprouted wings and flew to another world.</p><p>Sican trade networks appear unprecedented in range and goods, and helped to spread the Sican religion and polity beyond the Lambayeque and La Leche valleys. The Sican may also have controlled the transport of goods, using llamas, which had been bred and herded on the north coast since Moche times. Metallurgy is one of the Sican's greatest legacies and lasted nearly 600 years at <a class="enc-link" href="/encyclopedia/batan-grande">Batán Grande</a>. The Sican also left the mounds and tombs at Batán Grande and <a class="enc-link" href="/encyclopedia/tucume">Túcume</a>, which remain the main evidence for their religion, society and craft.</p></div>
+      </div>
+      <div class="profile-section-block" id="decline">
+        <h2 class="profile-section-title">Decline &amp; Fall</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/tucume"><img src="/images/encyclopedia/tucume.jpg" alt="Túcume" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/tucume">Túcume</a><span class="profile-section-fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Site_of_T%C3%BAcume_02.jpg" target="_blank" rel="noopener">Bernard Gagnon, CC BY-SA 3.0</a></span></figcaption></figure>
+        <div class="profile-section-body"><p>Around 1020 a major drought lasting 30 years struck Sican, at a time when the Sican Deity, closely tied to the ocean and to water, stood at the centre of the religion. The drought was linked to the Deity's failure to mediate nature for the people. After 30 years of uncertainty, the temples that were the centre of Middle Sican religion and elite power were burned and abandoned between 1050 and 1100. Perhaps the ancestor cult and the aggrandizing of the elites caused too much resentment; the drought, which surely weakened agriculture, may have lowered the tolerance of the common population, forcing out the political and religious leadership. Little or nothing was repaired, and <a class="enc-link" href="/encyclopedia/el-nino">El Niño</a> floods around 1100 did further damage.</p><p>A new capital was needed, and <a class="enc-link" href="/encyclopedia/tucume">Túcume</a>, or El Purgatorio, was built at the junction of the La Leche and Lambayeque valleys as the Late Sican capital. The Sican Deity and Sican Lord vanished from art, and icons such as felines, fish and birds, secondary to the Deity before, gained prominence. Ceramics, metallurgy, agriculture and irrigation seem to have continued without severe change, and <a class="enc-link" href="/encyclopedia/adikavi-pampa">Pampa</a> de Chaparri and the large hillside settlements were not affected by the shift of power. Túcume grew enormously over its 250 years of Late Sican occupation, on 220 hectares around La Raya Mountain. It is seen as the reorganization and reunification of the Sican elite and population until the Chimú conquest of about 1375.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Sicán, or Lambayeque culture, held the north coast of <a class="enc-link" href="/encyclopedia/peru">Peru</a> from about 750 to 1375. A theocratic state of temple mounds, arsenical <a class="enc-link" href="/encyclopedia/copper">copper</a> and gold metalwork, it lost <a class="enc-link" href="/encyclopedia/batan-grande">Batán Grande</a> to fire and abandonment after a drought, moved to <a class="enc-link" href="/encyclopedia/tucume">Túcume</a> and fell to the Chimú.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Colleen Sharpe, Ancient Peru Unearthed: Golden Treasures of a Lost Civilization (Nickle Arts Museum, 2006)</li>
+      </ul>
+    </div>
+
+    <section class="mini-connections" id="connections" aria-labelledby="mini-cx-title" hidden>
+      <p class="profile-references-title" id="mini-cx-title">Connections</p>
+      <div class="cx-map" id="mini-cx" data-id="sican"></div>
+      <a class="mini-connections-more" href="/connections#sican">Open the full connections map →</a>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Related states and empires</p>
+      <div class="related-grid"><a class="related-card" href="/empire/muisca-confederation"><img src="/logos/thumbs/Muisca%20Confederation.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Muisca Confederation</span><span class="related-card-dates">800 CE – 1540 CE</span></a><a class="related-card" href="/empire/kingdom-of-chimor"><img src="/logos/thumbs/Kingdom%20of%20Chimor.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kingdom of Chimor</span><span class="related-card-dates">900 CE – 1470 CE</span></a><a class="related-card" href="/empire/cahokia"><img src="/logos/thumbs/Cahokia.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Cahokia</span><span class="related-card-dates">1050 CE – 1350 CE</span></a><a class="related-card" href="/empire/wari-empire"><img src="/logos/thumbs/Wari%20Empire.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Wari Empire</span><span class="related-card-dates">600 CE – 1000 CE</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/empire/pala-empire"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Pala%20Empire.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Pala Empire</span><span class="related-card-dates">750 CE – 1161 CE</span></a><a class="related-card" href="/empire/rashtrakuta-dynasty"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Rashtrakuta%20dynasty.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Rashtrakuta dynasty</span><span class="related-card-dates">753 CE – 982 CE</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script src="/epoch-stats.js?v=4"></script>
+<script src="/connections-map.js?v=15" defer></script>
+<script>window.addEventListener("load",function(){var el=document.getElementById("mini-cx"),sec=document.getElementById("connections");if(!el||!window.ConnectionsMap||!("IntersectionObserver" in window))return;sec.hidden=false;var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();ConnectionsMap.load().then(function(){if(!ConnectionsMap.degree(el.dataset.id)){sec.hidden=true;return;}ConnectionsMap.render(el,el.dataset.id,{compact:true,onSelect:function(id){location.href="/connections#"+id;}});});},{rootMargin:"600px"});io.observe(sec);});</script>
+<script>
+(function(){
+  var name="Sicán",slug="sican",url="https://the-epoch-institute.org/empire/sican";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Sicán on The Epoch Institute — detailed civilisational history and power trajectory data. https://the-epoch-institute.org/empire/sican #history #empires #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/empire/sican"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Sicán",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Sicán",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

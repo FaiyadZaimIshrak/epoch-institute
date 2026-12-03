@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Hongi Hika: Life, Deeds and Legacy — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Hongi Hika (c. 1772–1828) was a Māori rangatira and war leader of Ngāpuhi who protected the first missions in New Zealand, helped put the Māori language…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Hongi Hika: Life, Deeds and Legacy — The Epoch Institute">
+<meta property="og:description" content="Hongi Hika (c. 1772–1828) was a Māori rangatira and war leader of Ngāpuhi who protected the first missions in New Zealand, helped put the Māori language…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/life/hongi-hika">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/hongi-hika.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/hongi-hika.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/life/hongi-hika">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Great lives","item":"https://the-epoch-institute.org/profiles?kind=life"},{"@type":"ListItem","position":4,"name":"Hongi Hika"}]},{"@type":"Article","headline":"Hongi Hika","description":"Hongi Hika (c. 1772–1828) was a Māori rangatira and war leader of Ngāpuhi who protected the first missions in New Zealand, helped put the Māori language…","url":"https://the-epoch-institute.org/life/hongi-hika","mainEntityOfPage":"https://the-epoch-institute.org/life/hongi-hika","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Hongi Hika"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/hongi-hika.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=life">Great lives</a></li><li aria-current="page">Hongi Hika</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Hongi%20Hika.png" alt="Hongi Hika" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Life · Oceania</p>
+        <h1 class="profile-detail-name">Hongi Hika</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 1772 CE – 1828 CE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Born</span><span class="info-stat-val">c. 1772 (he said he was born in the year Marion du Fresne was killed; some earlier sources place his birth around 1780) near Kaikohe; son of Te Hōtete of the Te Uri o Hua hapū of Ngāpuhi and his second wife Tuhikura, a Ngāti Rēhia woman</span></div>
+          <div class="info-stat"><span class="info-stat-label">Died</span><span class="info-stat-val">6 March 1828 at Whangaroa, of an infection, some 14 months after being shot in the chest in the Hokianga; his burial place was kept a closely guarded secret</span></div>
+          <div class="info-stat"><span class="info-stat-label">Who they were</span><span class="info-stat-val">Rangatira and war leader of Ngāpuhi; ariki of Ngāpuhi from 1815; protector of the first missions in the Bay of Islands</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">the early use of <a class="enc-link" href="/encyclopedia/musket">muskets</a> in the Musket Wars; the campaigns against Ngāti Pāoa, Ngāti Maru, Ngāti Whātua and Te Arawa; protecting the first Church Missionary Society missions; his journey to <a class="enc-link" href="/encyclopedia/england">England</a> in 1820 and his meeting with George IV; helping to write the Māori language down</span></div>
+        </div>
+        <p class="empire-meta">7 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Hongi Hika was present at the Battle of Moremonui in 1808, the first use of <a class="enc-link" href="/encyclopedia/musket">muskets</a> in action by Māori, where Ngāpuhi were defeated, and he went on to make the musket central to Ngāpuhi warfare.</li><li>He protected the first missions in the Bay of Islands, traded land for axes, travelled to <a class="enc-link" href="/encyclopedia/england">England</a> in 1820 and assisted Professor Samuel Lee, and never converted to <a class="enc-link" href="/encyclopedia/christianity">Christianity</a> himself.</li><li>His campaigns from 1817 to 1825 killed many and took thousands as slaves, caused a large redistribution of population, and led other northern tribes to arm themselves with <a class="enc-link" href="/encyclopedia/musket">muskets</a>.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In <a class="enc-link" href="/encyclopedia/england">England</a> in 1820 Hongi Hika helped Professor Samuel Lee with the first Māori–English dictionary, and the sound usually pronounced &quot;f&quot; in Māori is written &quot;wh&quot; because of his soft aspirated northern dialect.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">c. 1772</span><span class="rf-text">Born near Kaikohe into the Te Uri o Hua hapū of Ngāpuhi</span></li><li><span class="rf-year">1808</span><span class="rf-text">Present at the Battle of Moremonui, the first use of <a class="enc-link" href="/encyclopedia/musket">muskets</a> in action by Māori, where Ngāpuhi were defeated</span></li><li><span class="rf-year">1814</span><span class="rf-text">Visits <a class="enc-link" href="/encyclopedia/sydney-nova-scotia">Sydney</a> with his nephew Ruatara and Thomas Kendall and meets Samuel Marsden, whom they invite to found a mission</span></li><li><span class="rf-year">1817</span><span class="rf-text">Leads a war party to Thames and attacks the Ngāti Maru stronghold of Te Totara</span></li><li><span class="rf-year">1820</span><span class="rf-text">Travels to <a class="enc-link" href="/encyclopedia/england">England</a> and meets King George IV, who gives him a suit of armour</span></li><li><span class="rf-year">1821</span><span class="rf-text">Returns to the Bay of Islands and leads some 2,000 warriors against Ngāti Pāoa on the Tamaki River</span></li><li><span class="rf-year">1824</span><span class="rf-text">Attacks Ngāti Whātua at Te Ika a Ranganui and loses 70 men, among them his eldest son Hāre Hongi</span></li><li><span class="rf-year">1828</span><span class="rf-text">Dies at Whangaroa of an infection, 14 months after being shot in the chest</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="early">
+        <h2 class="profile-section-title">Early Life</h2>
+        <div class="profile-section-body"><p>Hongi Hika was born near Kaikohe into a powerful family of the Te Uri o Hua hapū (subtribe) of Ngāpuhi. His mother, Tuhikura, a Ngāti Rēhia woman, was the second wife of his father Te Hōtete, son of Auha, who with his brother Whakaaria had expanded Ngāpuhi's territory from the Kaikohe area into the Bay of Islands area. Hongi said later in life that he had been born in the year the explorer Marion du Fresne was killed by Māori, 1772, and this is generally now accepted as his birth year, although some earlier sources place his birth around 1780.</p><p>He rose to prominence as a military leader in the Ngāpuhi campaign, led by Pokaia, the uncle of Hōne Heke, against the Te Roroa hapū of Ngāti Whātua in 1806–1808. In the more than 150 years since Māori first made sporadic contact with Europeans, firearms had not entered widespread use. Ngāpuhi fought with small numbers of them in 1808, and Hongi was present later that year on the first occasion that <a class="enc-link" href="/encyclopedia/musket">muskets</a> were used in action by Māori, at the Battle of Moremonui. Ngāpuhi were defeated there, overrun by Ngāti Whātua while reloading. Two of Hongi's brothers and Pokaia were killed, and Hongi and other survivors escaped only by hiding in a swamp until Ngāti Whātua called off the pursuit to avoid provoking utu.</p></div>
+      </div>
+      <div class="profile-section-block" id="rise">
+        <h2 class="profile-section-title">Rise</h2>
+        <div class="profile-section-body"><p>After the death of Pokaia, Hongi became the war leader of the Ngāpuhi. His warriors included Te Ruki Kawiti, Moka Te Kainga-mataa, Rewa and Ruatara. In 1812 he led a large taua (war party) to the Hokianga against Ngāti Pou. Despite the defeat at Moremonui, he recognised the potential value of <a class="enc-link" href="/encyclopedia/musket">muskets</a> in warfare if they were used tactically and by warriors with proper training.</p><p>Ngāpuhi controlled the Bay of Islands, the first point of contact for most Europeans visiting <a class="enc-link" href="/encyclopedia/new-zealand">New Zealand</a> in the early nineteenth century, and Hongi protected early missionaries and European seamen and settlers, arguing the benefits of trade. He befriended Thomas Kendall, one of three lay preachers sent by the Church Missionary Society, who wrote that when he first met Hongi in 1814 Hongi already had 10 muskets of his own. The death in 1815 of his older half-brother Kāingaroa, an important chief, led to Hongi becoming the ariki of Ngāpuhi. Around this time he married Turikatuku, an important military advisor to him, who went blind early in their marriage; he never travelled or fought without her.</p><p>In 1814 Hongi and his nephew Ruatara, himself a Ngāpuhi chief, visited <a class="enc-link" href="/encyclopedia/sydney-nova-scotia">Sydney</a> with Kendall and met Samuel Marsden, the local head of the Church Missionary Society. Ruatara and Hongi invited Marsden to establish the first Anglican mission to New Zealand in Ngāpuhi territory. Ruatara died the following year, leaving Hongi as protector of the mission at Rangihoua Bay.</p></div>
+      </div>
+      <div class="profile-section-block" id="deeds">
+        <h2 class="profile-section-title">What They Did</h2>
+        <div class="profile-section-body"><p>Other missions were established under Hongi's protection at Kerikeri and Waimate North. In <a class="enc-link" href="/encyclopedia/australia">Australia</a> he had studied European military and agricultural techniques and bought <a class="enc-link" href="/encyclopedia/musket">muskets</a> and ammunition. He was keenest to trade for muskets, but the missionaries, particularly Marsden, were often unwilling to supply them. This caused friction, but he continued to protect them, on the basis that a safe harbour in the Bay of Islands was more important. He traded for iron agricultural implements and grew crops, with the assistance of slave labour, that could be bartered for muskets. On 4 July 1819 he granted 13,000 acres at Kerikeri to the Church Missionary Society in return for 48 felling axes. He encouraged the missions but never converted to <a class="enc-link" href="/encyclopedia/christianity">Christianity</a>; virtually no Māori did for a decade, and large-scale conversion of northern Māori came only after his death.</p><p>In 1820 Hongi, his nephew <a class="enc-link" href="/encyclopedia/waikato">Waikato</a> and Kendall travelled to <a class="enc-link" href="/encyclopedia/england">England</a>, where he spent five months in <a class="enc-link" href="/encyclopedia/london">London</a> and <a class="enc-link" href="/encyclopedia/cambridge">Cambridge</a> and his facial moko made him something of a sensation. He met King George IV, who presented him with a suit of armour. He assisted Professor Samuel Lee, who was writing the first Māori–English dictionary, A Grammar and Vocabulary of the Language of <a class="enc-link" href="/encyclopedia/new-zealand">New Zealand</a>. Written Māori keeps a northern feel as a result: the sound usually pronounced "f" is written "wh" because of Hongi's soft aspirated northern dialect. He had also helped the missionaries develop a written form of the language.</p></div>
+      </div>
+      <div class="profile-section-block" id="opponents">
+        <h2 class="profile-section-title">Opponents &amp; Critics</h2>
+        <div class="profile-section-body"><p>Hongi's campaigns were fought with <a class="enc-link" href="/encyclopedia/musket">muskets</a> and cost many lives. In 1817 he led a war party to Thames and attacked the Ngāti Maru stronghold of Te Totara, killing 60 and taking 2,000 prisoners. In 1818 he led one of two Ngāpuhi taua against the East Cape and Bay of Plenty iwi Ngāti Porou and Ngaiterangi; some fifty villages were destroyed and the taua returned in 1819 with nearly 2,000 captured slaves.</p><p>After his return from <a class="enc-link" href="/encyclopedia/england">England</a> in 1821 he reportedly exchanged many of his presents for muskets in New <a class="enc-link" href="/encyclopedia/south-wales">South Wales</a>, to the dismay of the missionaries. Within months he led about 2,000 warriors, over 1,000 of them armed with muskets, against the Ngāti Pāoa chief Te Hinaki at Mokoia and Mauinaina pā on the Tamaki River, in revenge for a defeat of about 1795. Hinaki and hundreds, if not thousands, of Ngāti Paoa men, women and children died. At Te Tōtara he and his warriors pretended interest in peace and attacked at night; hundreds were killed and as many as 2,000 were taken to the Bay of Islands as slaves. In 1822 he was defeated by Te Wherowhero on the <a class="enc-link" href="/encyclopedia/waikato">Waikato</a> River, and in 1823 he invaded Te Arawa territory at Rotorua.</p><p>In 1824 he attacked Ngāti Whātua again and lost 70 men, including his eldest son Hāre Hongi, at Te Ika a Ranganui; by some accounts Ngāti Whātua lost 1,000 men, while Hongi himself put the number at 100. The survivors left the Tāmaki Makaurau isthmus, which he left almost uninhabited. In later life, exasperated with teachings of humility and non-violence, he described <a class="enc-link" href="/encyclopedia/christianity">Christianity</a> as a religion fit only for slaves.</p></div>
+      </div>
+      <div class="profile-section-block" id="last">
+        <h2 class="profile-section-title">Last Years</h2>
+        <div class="profile-section-body"><p>In 1825 Hongi avenged the defeat of Moremonui in the battle of Te Ika-a-Ranganui, although both sides suffered heavy losses. In 1826 he moved from Waimate to conquer Whangaroa and found a new settlement. In part this was to punish Ngāti Uru and Ngāti Pou for having harassed Europeans at Wesleydale, the Wesleyan mission at Kāeo. On 10 January 1827 a party of his warriors, without his knowledge, ransacked Wesleydale and it was abandoned.</p><p>In January 1827 Hongi was shot in the chest by the warrior Maratea during a minor engagement in the Hokianga. On his return to Whangaroa a few days later he found that his wife Turikatuku had died. He lingered for 14 months, and at times it was thought that he might survive; he continued to plan, inviting missionaries to stay at Whangaroa, planning a <a class="enc-link" href="/encyclopedia/waikato">Waikato</a> expedition and scheming to capture the anchorage at Kororāreka (Russell). He died of an infection on 6 March 1828 at Whangaroa, survived by five of his children, and his final burial place was a closely guarded secret.</p><p>Frederick Edward Maning, a Pākehā Māori who lived at Hokianga from 1833, wrote that on his deathbed Hongi warned that if "red coat" soldiers should land in Aotearoa, "when you see them make war against them". The missionary James Stack recorded a conversation of 12 March 1828 in which Hongi's dying words were said to be "kia toa, kia toa" (be brave, be brave).</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/declaration-of-the-independence-of-new-zealand"><img src="/images/encyclopedia/declaration-of-the-independence-of-new-zealand.jpg" alt="Declaration of the Independence of New Zealand" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/declaration-of-the-independence-of-new-zealand">Declaration of the Independence of New Zealand</a><span class="profile-section-fig-credit"><a href="https://commons.wikimedia.org/wiki/File:He_Whakaputanga_o_te_Rangatiratanga_o_Nu_Tireni_(known_as_The_Declaration_of_Independence)_(Page_1_of_3),_1835_(10430000633).jpg" target="_blank" rel="noopener">Archives New Zealand from New Zealand, CC BY-SA 2.0</a></span></figcaption></figure>
+        <div class="profile-section-body"><p>Hongi's death appears to have been a turning point in Māori society. Contrary to the traditional conduct after the death of an important rangatira, no muru was made against Ngāpuhi by neighbouring tribes. Settlers under his protection feared an attack, but nothing came of it, and Wesleyan missionaries returned to the region and set up the Māngungu Mission near Horeke.</p><p>Some historians have attributed his military success to his acquisition of <a class="enc-link" href="/encyclopedia/musket">muskets</a>, comparing his skills poorly with those of the other major war leader of the period, <a class="enc-link" href="/encyclopedia/te-rauparaha">Te Rauparaha</a>; others say he should be credited as a talented general. He evolved the design of the Māori war pā and Māori tactics, which surprised British and colonial forces during Hōne Heke's Rebellion in 1845–46. His campaigns caused social upheaval and altered the balance of power in the Waitematā, Bay of Plenty, Tauranga, <a class="enc-link" href="/encyclopedia/coromandel-coast">Coromandel</a>, Rotorua and <a class="enc-link" href="/encyclopedia/waikato">Waikato</a>. Other northern tribes armed themselves with muskets for self-defence and then used them to attack southern tribes. The migrations, claims and counter claims that followed complicated disputes over land in the <a class="enc-link" href="/encyclopedia/waitangi-tribunal">Waitangi Tribunal</a> in the late twentieth century, among them Ngāti Whātua's occupation of Bastion Point in 1977–78.</p><p>He never attempted to establish long-term government over the iwi he conquered and rarely tried to occupy territory permanently; his aims were likely opportunistic, based on increasing his mana as a warrior. He is said to have stated in <a class="enc-link" href="/encyclopedia/england">England</a>, "There is only one king in England, there shall be only one king in <a class="enc-link" href="/encyclopedia/new-zealand">New Zealand</a>", but no such ambition was realised. His second son, Hāre Hongi Hika, signed the <a class="enc-link" href="/encyclopedia/declaration-of-the-independence-of-new-zealand">Declaration of the Independence of New Zealand</a> in 1835 and died in 1885.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Hongi Hika (c. 1772–1828) was a Ngāpuhi rangatira and war leader who protected the first missions in <a class="enc-link" href="/encyclopedia/new-zealand">New Zealand</a>, travelled to <a class="enc-link" href="/encyclopedia/england">England</a> and helped put Māori into writing. He used <a class="enc-link" href="/encyclopedia/musket">muskets</a> to conquer widely in the Musket Wars, killing many and taking thousands as slaves.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">4 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="hongi-hika"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Dies at Whangaroa of an infection, 14 months after being shot in the chest","o":["1820","1828","1817","1814"],"a":1,"w":"1828: Dies at Whangaroa of an infection, 14 months after being shot in the chest."},{"p":"Which came first?","q":"","o":["Dies at Whangaroa of an infection, 14 months after being shot in the chest","Present at the Battle of Moremonui, the first use of muskets in action by Māori, where Ngāpuhi were defeated"],"a":1,"w":"1828: Dies at Whangaroa of an infection, 14 months after being shot in the chest · 1808: Present at the Battle of Moremonui, the first use of muskets in action by Māori, where Ngāpuhi were defeated."},{"p":"In which year?","q":"Attacks Ngāti Whātua at Te Ika a Ranganui and loses 70 men, among them his eldest son Hāre Hongi","o":["1820","1821","1824","1817"],"a":2,"w":"1824: Attacks Ngāti Whātua at Te Ika a Ranganui and loses 70 men, among them his eldest son Hāre Hongi."},{"p":"In which year?","q":"Visits Sydney with his nephew Ruatara and Thomas Kendall and meets Samuel Marsden, whom they invite to found a mission","o":["1808","1814","1820","1824"],"a":1,"w":"1814: Visits Sydney with his nephew Ruatara and Thomas Kendall and meets Samuel Marsden, whom they invite to found a mission."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>John Butler, Earliest New Zealand: The Journals and Correspondence of the Rev. John Butler (Palamontain &amp; Petherick, 1927)</li>
+        <li>Augustus Earle, A Narrative of Nine Months' Residence in New Zealand in 1827 (Longman, Rees, Orme, Brown, Green &amp; Longman, 1832)</li>
+        <li>John Liddiard Nicholas, Narrative of a Voyage to New Zealand, Performed in the Years 1814 and 1815 in Company with the Rev. Samuel Marsden, Volume I (James Black &amp; Son, 1817)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other lifes</p>
+      <div class="related-grid"><a class="related-card" href="/life/ludwig-van-beethoven"><img src="/logos/thumbs/Ludwig%20van%20Beethoven.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ludwig van Beethoven</span><span class="related-card-dates">1770 CE – 1827 CE</span></a><a class="related-card" href="/life/muhammad-ali-of-egypt"><img src="/logos/thumbs/Muhammad%20Ali%20of%20Egypt.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Muhammad Ali of Egypt</span><span class="related-card-dates">1769 CE – 1849 CE</span></a><a class="related-card" href="/life/napoleon"><img src="/logos/thumbs/Napoleon.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon</span><span class="related-card-dates">1769 CE – 1821 CE</span></a><a class="related-card" href="/life/jose-de-san-martin"><img src="/logos/thumbs/Jos%C3%A9%20de%20San%20Mart%C3%ADn.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">José de San Martín</span><span class="related-card-dates">c. 1778 CE – 1850 CE</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/life/ludwig-van-beethoven"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Ludwig%20van%20Beethoven.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ludwig van Beethoven</span><span class="related-card-dates">1770 CE – 1827 CE</span></a><a class="related-card" href="/life/jose-de-san-martin"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Jos%C3%A9%20de%20San%20Mart%C3%ADn.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">José de San Martín</span><span class="related-card-dates">c. 1778 CE – 1850 CE</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Hongi Hika",slug="hongi-hika",url="https://the-epoch-institute.org/life/hongi-hika";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Hongi Hika on The Epoch Institute — life, deeds and legacy. https://the-epoch-institute.org/life/hongi-hika #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/life/hongi-hika"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Hongi Hika",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Hongi Hika",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

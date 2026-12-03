@@ -1,0 +1,729 @@
+1	Tulunid emirate	foundation	caliphate	Caliphate	institution
+2	Tulunid emirate	foundation	bukhara	Bukhara	city
+3	Tulunid emirate	foundation	al-mamun	al-Ma'mun	person
+4	Tulunid emirate	foundation	baghdad	Baghdad	city
+5	Tulunid emirate	foundation	byzantine-empire	Byzantine Empire	polity
+6	Tulunid emirate	foundation	egypt	Egypt	region
+7	Tulunid emirate	foundation	vizier	Vizier	institution
+8	Tulunid emirate	socioeconomy	egypt	Egypt	region
+9	Tulunid emirate	socioeconomy	natron	Natron	term
+10	Tulunid emirate	socioeconomy	mediterranean	Mediterranean	sea
+11	Tulunid emirate	socioeconomy	alexandria	Alexandria	city
+12	Tulunid emirate	socioeconomy	akhmim	Akhmim	city
+13	Tulunid emirate	socioeconomy	baghdad	Baghdad	city
+14	Tulunid emirate	socioeconomy	fustat	Fustat	city
+15	Tulunid emirate	socioeconomy	nubians	Nubians	group
+16	Tulunid emirate	socioeconomy	roman-empire	Roman Empire	polity
+17	Tulunid emirate	socioeconomy	khumarawayh	Khumarawayh	person
+18	Tulunid emirate	military	caliphate	Caliphate	institution
+19	Tulunid emirate	military	baghdad	Baghdad	city
+20	Tulunid emirate	military	roman-empire	Roman Empire	polity
+21	Tulunid emirate	military	khumarawayh	Khumarawayh	person
+22	Tulunid emirate	military	egypt	Egypt	region
+23	Tulunid emirate	military	levant	Levant	region
+24	Tulunid emirate	military	syria	Syria	region
+25	Tulunid emirate	military	damascus	Damascus	city
+26	Tulunid emirate	military	homs	Homs	city
+27	Tulunid emirate	military	hama	Hama	city
+28	Tulunid emirate	military	aleppo	Aleppo	city
+29	Tulunid emirate	military	antioch	Antioch	city
+30	Tulunid emirate	military	adana	Adana	city
+31	Tulunid emirate	military	raqqa	Raqqa	city
+32	Tulunid emirate	governance	caliphate	Caliphate	institution
+33	Tulunid emirate	governance	egypt	Egypt	region
+34	Tulunid emirate	governance	khumarawayh	Khumarawayh	person
+35	Tulunid emirate	governance	baghdad	Baghdad	city
+36	Tulunid emirate	governance	syria	Syria	region
+37	Tulunid emirate	governance	al-mutadid	al-Mu'tadid	person
+38	Tulunid emirate	governance	vassal	Vassal	institution
+39	Tulunid emirate	governance	islam	Islam	religion
+40	Tulunid emirate	governance	sunni-islam	Sunni Islam	religion
+41	Tulunid emirate	governance	levant	Levant	region
+42	Tulunid emirate	impact	egypt	Egypt	region
+43	Tulunid emirate	impact	near-east	Near East	region
+44	Tulunid emirate	impact	baghdad	Baghdad	city
+45	Tulunid emirate	impact	khumarawayh	Khumarawayh	person
+46	Tulunid emirate	impact	euphrates	Euphrates	river
+47	Tulunid emirate	impact	anatolia	Anatolia	region
+48	Tulunid emirate	impact	nubia	Nubia	region
+49	Tulunid emirate	impact	caliphate	Caliphate	institution
+50	Tulunid emirate	impact	armenia	Armenia	region
+51	Tulunid emirate	impact	byzantine-empire	Byzantine Empire	polity
+52	Tulunid emirate	impact	syria	Syria	region
+53	Tulunid emirate	impact	aegean	Aegean	sea
+54	Tulunid emirate	impact	abbasid-caliphate	Abbasid Caliphate	polity
+55	Tulunid emirate	impact	al-mutadid	al-Mu'tadid	person
+56	Tulunid emirate	impact	ramadan	Ramadan	religion
+57	Tulunid emirate	impact	cairo	Cairo	city
+58	Tulunid emirate	impact	samarra	Samarra	city
+59	Tulunid emirate	impact	maliki-school	Maliki school	religion
+60	Tulunid emirate	impact	hanafi-school	Hanafi school	religion
+61	Tulunid emirate	decline	khumarawayh	Khumarawayh	person
+62	Tulunid emirate	decline	damascus	Damascus	city
+63	Tulunid emirate	decline	syria	Syria	region
+64	Tulunid emirate	decline	al-mutadid	al-Mu'tadid	person
+65	Tulunid emirate	decline	caliphate	Caliphate	institution
+66	Tulunid emirate	decline	aleppo	Aleppo	city
+67	Tulunid emirate	decline	qarmatians	Qarmatians	group
+68	Tulunid emirate	decline	egypt	Egypt	region
+69	Tulunid emirate	decline	fustat	Fustat	city
+70	Tulunid emirate	decline	baghdad	Baghdad	city
+71	Rustamid imamate	foundation	tiaret	Tiaret	city
+72	Rustamid imamate	foundation	fatimid-caliphate	Fatimid Caliphate	polity
+73	Rustamid imamate	foundation	north-africa	North Africa	region
+74	Rustamid imamate	foundation	basra	Basra	city
+75	Rustamid imamate	foundation	kairouan	Kairouan	city
+76	Rustamid imamate	foundation	berbers	Berbers	group
+77	Rustamid imamate	foundation	tripoli	Tripoli	city
+78	Rustamid imamate	foundation	nafusa-mountains	Nafusa Mountains	mountain
+79	Rustamid imamate	foundation	abbasid-caliphate	Abbasid Caliphate	polity
+80	Rustamid imamate	foundation	imam	Imam	institution
+81	Rustamid imamate	foundation	sasanian-empire	Sasanian Empire	polity
+82	Rustamid imamate	foundation	caliphate	Caliphate	institution
+83	Rustamid imamate	socioeconomy	tunisia	Tunisia	region
+84	Rustamid imamate	socioeconomy	tiaret	Tiaret	city
+85	Rustamid imamate	socioeconomy	imam	Imam	institution
+86	Rustamid imamate	socioeconomy	near-east	Near East	region
+87	Rustamid imamate	socioeconomy	sudan	Sudan	region
+88	Rustamid imamate	socioeconomy	ghana	Ghana	region
+89	Rustamid imamate	socioeconomy	islam	Islam	religion
+90	Rustamid imamate	military	tiaret	Tiaret	city
+91	Rustamid imamate	military	imam	Imam	institution
+92	Rustamid imamate	military	maghreb	Maghreb	region
+93	Rustamid imamate	military	tlemcen	Tlemcen	city
+94	Rustamid imamate	military	tripoli	Tripoli	city
+95	Rustamid imamate	military	aghlabid-dynasty	Aghlabid dynasty	group
+96	Rustamid imamate	military	fez	Fez	city
+97	Rustamid imamate	military	sijilmasa	Sijilmasa	city
+98	Rustamid imamate	military	umayyad-caliphate	Umayyad Caliphate	polity
+99	Rustamid imamate	military	cordoba	Córdoba	city
+100	Rustamid imamate	military	nafusa-mountains	Nafusa Mountains	mountain
+101	Rustamid imamate	military	fatimid-caliphate	Fatimid Caliphate	polity
+102	Rustamid imamate	governance	imam	Imam	institution
+103	Rustamid imamate	governance	caliphate	Caliphate	institution
+104	Rustamid imamate	governance	berbers	Berbers	group
+105	Rustamid imamate	governance	rostam	Rostam	person
+106	Rustamid imamate	governance	sovereignty	Sovereignty	concept
+107	Rustamid imamate	governance	umayyad-caliphate	Umayyad Caliphate	polity
+108	Rustamid imamate	impact	imam	Imam	institution
+109	Rustamid imamate	impact	aures-mountains	Aurès Mountains	mountain
+110	Rustamid imamate	impact	nafusa-mountains	Nafusa Mountains	mountain
+111	Rustamid imamate	impact	tunisia	Tunisia	region
+112	Rustamid imamate	impact	djerba	Djerba	island
+113	Rustamid imamate	impact	sijilmasa	Sijilmasa	city
+114	Rustamid imamate	impact	ghana	Ghana	region
+115	Rustamid imamate	impact	sudan	Sudan	region
+116	Rustamid imamate	impact	tiaret	Tiaret	city
+117	Rustamid imamate	impact	algeria	Algeria	region
+118	Rustamid imamate	impact	maghreb	Maghreb	region
+119	Rustamid imamate	decline	imam	Imam	institution
+120	Rustamid imamate	decline	ifriqiya	Ifriqiya	region
+121	Rustamid imamate	decline	fatimid-caliphate	Fatimid Caliphate	polity
+122	Rustamid imamate	decline	tiaret	Tiaret	city
+123	Rustamid imamate	decline	kairouan	Kairouan	city
+124	Rustamid imamate	decline	el-atteuf	El Atteuf	city
+125	Hammadid emirate	foundation	hodna-mountains	Hodna Mountains	mountain
+126	Hammadid emirate	foundation	maghreb	Maghreb	region
+127	Hammadid emirate	foundation	tiaret	Tiaret	city
+128	Hammadid emirate	foundation	caliphate	Caliphate	institution
+129	Hammadid emirate	foundation	sunni-islam	Sunni Islam	religion
+130	Hammadid emirate	foundation	baghdad	Baghdad	city
+131	Hammadid emirate	socioeconomy	maghreb	Maghreb	region
+132	Hammadid emirate	socioeconomy	iraq	Iraq	region
+133	Hammadid emirate	socioeconomy	syria	Syria	region
+134	Hammadid emirate	socioeconomy	egypt	Egypt	region
+135	Hammadid emirate	socioeconomy	hejaz	Hejaz	region
+136	Hammadid emirate	socioeconomy	ibn-khaldun	Ibn Khaldun	person
+137	Hammadid emirate	socioeconomy	caravanserai	Caravanserai	term
+138	Hammadid emirate	socioeconomy	banu-hilal	Banu Hilal	group
+139	Hammadid emirate	socioeconomy	bejaia	Béjaïa	city
+140	Hammadid emirate	socioeconomy	tenes	Ténès	city
+141	Hammadid emirate	socioeconomy	pope-gregory-vii	Pope Gregory VII	person
+142	Hammadid emirate	socioeconomy	fibonacci	Fibonacci	person
+143	Hammadid emirate	socioeconomy	algebra	Algebra	concept
+144	Hammadid emirate	socioeconomy	al-khwarizmi	al-Khwarizmi	person
+145	Hammadid emirate	military	tlemcen	Tlemcen	city
+146	Hammadid emirate	military	morocco	Morocco	region
+147	Hammadid emirate	military	fez	Fez	city
+148	Hammadid emirate	military	almoravid-empire	Almoravid Empire	polity
+149	Hammadid emirate	military	algiers	Algiers	city
+150	Hammadid emirate	military	banu-hilal	Banu Hilal	group
+151	Hammadid emirate	military	sicily	Sicily	region
+152	Hammadid emirate	military	tunisia	Tunisia	region
+153	Hammadid emirate	military	algeria	Algeria	region
+154	Hammadid emirate	military	bejaia	Béjaïa	city
+155	Hammadid emirate	military	djerba	Djerba	island
+156	Hammadid emirate	governance	absolute-monarchy	Absolute monarchy	government
+157	Hammadid emirate	governance	emir	Emir	institution
+158	Hammadid emirate	governance	fatimid-caliphate	Fatimid Caliphate	polity
+159	Hammadid emirate	governance	banu-hilal	Banu Hilal	group
+160	Hammadid emirate	governance	abbasid-caliphate	Abbasid Caliphate	polity
+161	Hammadid emirate	governance	caliphate	Caliphate	institution
+162	Hammadid emirate	governance	maliki-school	Maliki school	religion
+163	Hammadid emirate	governance	vizier	Vizier	institution
+164	Hammadid emirate	governance	diwan	Diwan	institution
+165	Hammadid emirate	governance	algiers	Algiers	city
+166	Hammadid emirate	governance	tunis	Tunis	city
+167	Hammadid emirate	governance	sfax	Sfax	city
+168	Hammadid emirate	impact	north-africa	North Africa	region
+169	Hammadid emirate	impact	almohad-caliphate	Almohad Caliphate	polity
+170	Hammadid emirate	impact	muqarnas	Muqarnas	term
+171	Hammadid emirate	impact	bejaia	Béjaïa	city
+172	Hammadid emirate	impact	al-andalus	al-Andalus	region
+173	Hammadid emirate	impact	morocco	Morocco	region
+174	Hammadid emirate	impact	europe	Europe	region
+175	Hammadid emirate	impact	fibonacci	Fibonacci	person
+176	Hammadid emirate	impact	almoravid-empire	Almoravid Empire	polity
+177	Hammadid emirate	decline	bedouin	Bedouin	group
+178	Hammadid emirate	decline	berbers	Berbers	group
+179	Hammadid emirate	decline	bejaia	Béjaïa	city
+180	Hammadid emirate	decline	sicily	Sicily	region
+181	Hammadid emirate	decline	tunis	Tunis	city
+182	Hammadid emirate	decline	fatimid-caliphate	Fatimid Caliphate	polity
+183	Hammadid emirate	decline	abbasid-caliphate	Abbasid Caliphate	polity
+184	Hammadid emirate	decline	almoravid-empire	Almoravid Empire	polity
+185	Hammadid emirate	decline	almohad-caliphate	Almohad Caliphate	polity
+186	Hammadid emirate	decline	abd-al-mumin	Abd al-Mu'min	person
+187	Hammadid emirate	decline	tlemcen	Tlemcen	city
+188	Hammadid emirate	decline	oran	Oran	city
+189	Hammadid emirate	decline	algiers	Algiers	city
+190	Hammadid emirate	decline	sale	Salé	city
+191	Zayyanid Kingdom of Tlemcen	foundation	berbers	Berbers	group
+192	Zayyanid Kingdom of Tlemcen	foundation	maghreb	Maghreb	region
+193	Zayyanid Kingdom of Tlemcen	foundation	tlemcen	Tlemcen	city
+194	Zayyanid Kingdom of Tlemcen	foundation	roman-empire	Roman Empire	polity
+195	Zayyanid Kingdom of Tlemcen	foundation	almoravid-empire	Almoravid Empire	polity
+196	Zayyanid Kingdom of Tlemcen	foundation	almohad-caliphate	Almohad Caliphate	polity
+197	Zayyanid Kingdom of Tlemcen	foundation	atlas-mountains	Atlas Mountains	mountain
+198	Zayyanid Kingdom of Tlemcen	foundation	algiers	Algiers	city
+199	Zayyanid Kingdom of Tlemcen	foundation	sijilmasa	Sijilmasa	city
+200	Zayyanid Kingdom of Tlemcen	foundation	moulouya-river	Moulouya River	river
+201	Zayyanid Kingdom of Tlemcen	socioeconomy	tlemcen	Tlemcen	city
+202	Zayyanid Kingdom of Tlemcen	socioeconomy	tiaret	Tiaret	city
+203	Zayyanid Kingdom of Tlemcen	socioeconomy	maghreb	Maghreb	region
+204	Zayyanid Kingdom of Tlemcen	socioeconomy	fez	Fez	city
+205	Zayyanid Kingdom of Tlemcen	socioeconomy	ifriqiya	Ifriqiya	region
+206	Zayyanid Kingdom of Tlemcen	socioeconomy	oran	Oran	city
+207	Zayyanid Kingdom of Tlemcen	socioeconomy	sahara	Sahara	region
+208	Zayyanid Kingdom of Tlemcen	socioeconomy	western-sudan	Western Sudan	region
+209	Zayyanid Kingdom of Tlemcen	socioeconomy	sijilmasa	Sijilmasa	city
+210	Zayyanid Kingdom of Tlemcen	socioeconomy	atlas-mountains	Atlas Mountains	mountain
+211	Zayyanid Kingdom of Tlemcen	socioeconomy	europe	Europe	region
+212	Zayyanid Kingdom of Tlemcen	socioeconomy	leather	Leather	term
+213	Zayyanid Kingdom of Tlemcen	socioeconomy	mediterranean	Mediterranean	sea
+214	Zayyanid Kingdom of Tlemcen	socioeconomy	mali	Mali	region
+215	Zayyanid Kingdom of Tlemcen	socioeconomy	sudan	Sudan	region
+216	Zayyanid Kingdom of Tlemcen	socioeconomy	spain	Spain	region
+217	Zayyanid Kingdom of Tlemcen	socioeconomy	abraham	Abraham	person
+218	Zayyanid Kingdom of Tlemcen	military	emir	Emir	institution
+219	Zayyanid Kingdom of Tlemcen	military	granada	Granada	city
+220	Zayyanid Kingdom of Tlemcen	military	alfonso-x-of-castile	Alfonso X of Castile	person
+221	Zayyanid Kingdom of Tlemcen	military	almohad-caliphate	Almohad Caliphate	polity
+222	Zayyanid Kingdom of Tlemcen	military	caliphate	Caliphate	institution
+223	Zayyanid Kingdom of Tlemcen	military	oujda	Oujda	city
+224	Zayyanid Kingdom of Tlemcen	military	sijilmasa	Sijilmasa	city
+225	Zayyanid Kingdom of Tlemcen	military	marinid-dynasty	Marinid dynasty	polity
+226	Zayyanid Kingdom of Tlemcen	military	tlemcen	Tlemcen	city
+227	Zayyanid Kingdom of Tlemcen	military	eunuch	Eunuch	term
+228	Zayyanid Kingdom of Tlemcen	military	bejaia	Béjaïa	city
+229	Zayyanid Kingdom of Tlemcen	military	tunis	Tunis	city
+230	Zayyanid Kingdom of Tlemcen	military	fez	Fez	city
+231	Zayyanid Kingdom of Tlemcen	governance	tlemcen	Tlemcen	city
+232	Zayyanid Kingdom of Tlemcen	governance	berbers	Berbers	group
+233	Zayyanid Kingdom of Tlemcen	governance	ibn-khaldun	Ibn Khaldun	person
+234	Zayyanid Kingdom of Tlemcen	governance	marinid-dynasty	Marinid dynasty	polity
+235	Zayyanid Kingdom of Tlemcen	governance	almoravid-empire	Almoravid Empire	polity
+236	Zayyanid Kingdom of Tlemcen	governance	abu-hammu-musa-ii	Abu Hammu Musa II	person
+237	Zayyanid Kingdom of Tlemcen	governance	algiers	Algiers	city
+238	Zayyanid Kingdom of Tlemcen	governance	kingdom-of-aragon	Kingdom of Aragon	polity
+239	Zayyanid Kingdom of Tlemcen	governance	emir	Emir	institution
+240	Zayyanid Kingdom of Tlemcen	impact	tlemcen	Tlemcen	city
+241	Zayyanid Kingdom of Tlemcen	impact	maghreb	Maghreb	region
+242	Zayyanid Kingdom of Tlemcen	impact	madrasa	Madrasa	institution
+243	Zayyanid Kingdom of Tlemcen	impact	ibn-khaldun	Ibn Khaldun	person
+244	Zayyanid Kingdom of Tlemcen	impact	abu-hammu-musa-ii	Abu Hammu Musa II	person
+245	Zayyanid Kingdom of Tlemcen	impact	marinid-dynasty	Marinid dynasty	polity
+246	Zayyanid Kingdom of Tlemcen	impact	agadir	Agadir	city
+247	Zayyanid Kingdom of Tlemcen	impact	great-mosque-of-tlemcen	Great Mosque of Tlemcen	monument
+248	Zayyanid Kingdom of Tlemcen	impact	spain	Spain	region
+249	Zayyanid Kingdom of Tlemcen	impact	europe	Europe	region
+250	Zayyanid Kingdom of Tlemcen	decline	vassal	Vassal	institution
+251	Zayyanid Kingdom of Tlemcen	decline	tunisia	Tunisia	region
+252	Zayyanid Kingdom of Tlemcen	decline	morocco	Morocco	region
+253	Zayyanid Kingdom of Tlemcen	decline	kingdom-of-aragon	Kingdom of Aragon	polity
+254	Zayyanid Kingdom of Tlemcen	decline	marinid-dynasty	Marinid dynasty	polity
+255	Zayyanid Kingdom of Tlemcen	decline	fez	Fez	city
+256	Zayyanid Kingdom of Tlemcen	decline	tlemcen	Tlemcen	city
+257	Zayyanid Kingdom of Tlemcen	decline	spain	Spain	region
+258	Zayyanid Kingdom of Tlemcen	decline	oran	Oran	city
+259	Zayyanid Kingdom of Tlemcen	decline	ottoman-empire	Ottoman Empire	polity
+260	Zayyanid Kingdom of Tlemcen	decline	algiers	Algiers	city
+261	Zayyanid Kingdom of Tlemcen	decline	algeria	Algeria	region
+262	Wattasid Sultanate	foundation	morocco	Morocco	region
+263	Wattasid Sultanate	foundation	marinid-dynasty	Marinid dynasty	polity
+264	Wattasid Sultanate	foundation	berbers	Berbers	group
+265	Wattasid Sultanate	foundation	vizier	Vizier	institution
+266	Wattasid Sultanate	foundation	fez	Fez	city
+267	Wattasid Sultanate	socioeconomy	morocco	Morocco	region
+268	Wattasid Sultanate	socioeconomy	silver	Silver	term
+269	Wattasid Sultanate	socioeconomy	dirham	Dirham	currency
+270	Wattasid Sultanate	socioeconomy	almohad-caliphate	Almohad Caliphate	polity
+271	Wattasid Sultanate	socioeconomy	granada	Granada	city
+272	Wattasid Sultanate	socioeconomy	spain	Spain	region
+273	Wattasid Sultanate	socioeconomy	sous	Sous	region
+274	Wattasid Sultanate	military	el-jadida	El Jadida	city
+275	Wattasid Sultanate	military	agadir	Agadir	city
+276	Wattasid Sultanate	military	essaouira	Essaouira	city
+277	Wattasid Sultanate	military	spain	Spain	region
+278	Wattasid Sultanate	military	melilla	Melilla	city
+279	Wattasid Sultanate	military	granada	Granada	city
+280	Wattasid Sultanate	military	morocco	Morocco	region
+281	Wattasid Sultanate	military	asilah	Asilah	city
+282	Wattasid Sultanate	military	tangier	Tangier	city
+283	Wattasid Sultanate	military	rabat	Rabat	city
+284	Wattasid Sultanate	military	marrakesh	Marrakesh	city
+285	Wattasid Sultanate	military	fez	Fez	city
+286	Wattasid Sultanate	military	algiers	Algiers	city
+287	Wattasid Sultanate	governance	fez	Fez	city
+288	Wattasid Sultanate	governance	vizier	Vizier	institution
+289	Wattasid Sultanate	governance	morocco	Morocco	region
+290	Wattasid Sultanate	impact	morocco	Morocco	region
+291	Wattasid Sultanate	impact	reconquista	Reconquista	war
+292	Wattasid Sultanate	impact	tangier	Tangier	city
+293	Wattasid Sultanate	impact	ceuta	Ceuta	city
+294	Wattasid Sultanate	impact	el-jadida	El Jadida	city
+295	Wattasid Sultanate	impact	granada	Granada	city
+296	Wattasid Sultanate	impact	fez	Fez	city
+297	Wattasid Sultanate	impact	spain	Spain	region
+298	Wattasid Sultanate	impact	marinid-dynasty	Marinid dynasty	polity
+299	Wattasid Sultanate	impact	almoravid-empire	Almoravid Empire	polity
+300	Wattasid Sultanate	impact	almohad-caliphate	Almohad Caliphate	polity
+301	Wattasid Sultanate	decline	morocco	Morocco	region
+302	Wattasid Sultanate	decline	marrakesh	Marrakesh	city
+303	Wattasid Sultanate	decline	agadir	Agadir	city
+304	Wattasid Sultanate	decline	fez	Fez	city
+305	Wattasid Sultanate	decline	tangier	Tangier	city
+306	Wattasid Sultanate	decline	ceuta	Ceuta	city
+307	Wattasid Sultanate	decline	el-jadida	El Jadida	city
+308	Wattasid Sultanate	decline	ali-abu-hassun	Ali Abu Hassun	person
+309	Wattasid Sultanate	decline	piracy	Piracy	term
+310	Wattasid Sultanate	decline	algiers	Algiers	city
+311	Wattasid Sultanate	decline	reconquista	Reconquista	war
+312	Ottoman Egypt	foundation	ottoman-empire	Ottoman Empire	polity
+313	Ottoman Egypt	foundation	mamluk	Mamluk	institution
+314	Ottoman Egypt	foundation	egypt	Egypt	region
+315	Ottoman Egypt	foundation	selim-i	Selim I	person
+316	Ottoman Egypt	foundation	aleppo	Aleppo	city
+317	Ottoman Egypt	foundation	battle-of-marj-dabiq	Battle of Marj Dabiq	battle
+318	Ottoman Egypt	foundation	fief	Fief	term
+319	Ottoman Egypt	foundation	emir	Emir	institution
+320	Ottoman Egypt	foundation	suleiman-the-magnificent	Suleiman the Magnificent	person
+321	Ottoman Egypt	foundation	circassians	Circassians	group
+322	Ottoman Egypt	foundation	divan	Divan	institution
+323	Ottoman Egypt	socioeconomy	egypt	Egypt	region
+324	Ottoman Egypt	socioeconomy	ottoman-empire	Ottoman Empire	polity
+325	Ottoman Egypt	socioeconomy	fief	Fief	term
+326	Ottoman Egypt	socioeconomy	mamluk	Mamluk	institution
+327	Ottoman Egypt	military	egypt	Egypt	region
+328	Ottoman Egypt	military	bedouin	Bedouin	group
+329	Ottoman Egypt	military	cairo	Cairo	city
+330	Ottoman Egypt	military	persia	Persia	region
+331	Ottoman Egypt	military	mamluk	Mamluk	institution
+332	Ottoman Egypt	military	russo-turkish-war-1768-1774	Russo-Turkish War (1768–1774)	war
+333	Ottoman Egypt	military	syria	Syria	region
+334	Ottoman Egypt	military	yemen	Yemen	region
+335	Ottoman Egypt	military	upper-egypt	Upper Egypt	region
+336	Ottoman Egypt	governance	sublime-porte	Sublime Porte	institution
+337	Ottoman Egypt	governance	egypt	Egypt	region
+338	Ottoman Egypt	governance	constantinople	Constantinople	city
+339	Ottoman Egypt	governance	kara-mustafa-pasha	Kara Mustafa Pasha	person
+340	Ottoman Egypt	governance	mamluk	Mamluk	institution
+341	Ottoman Egypt	governance	hajj	Hajj	term
+342	Ottoman Egypt	impact	egypt	Egypt	region
+343	Ottoman Egypt	impact	mamluk	Mamluk	institution
+344	Ottoman Egypt	impact	napoleon	Napoleon	person
+345	Ottoman Egypt	impact	russo-turkish-war-1768-1774	Russo-Turkish War (1768–1774)	war
+346	Ottoman Egypt	impact	sultan	Sultan	institution
+347	Ottoman Egypt	impact	sharif-of-mecca	Sharif of Mecca	title
+348	Ottoman Egypt	impact	muhammad-ali-of-egypt	Muhammad Ali of Egypt	person
+349	Ottoman Egypt	decline	mamluk	Mamluk	institution
+350	Ottoman Egypt	decline	syria	Syria	region
+351	Ottoman Egypt	decline	cairo	Cairo	city
+352	Ottoman Egypt	decline	madrasa	Madrasa	institution
+353	Ottoman Egypt	decline	egypt	Egypt	region
+354	Ottoman Egypt	decline	battle-of-the-pyramids	Battle of the Pyramids	battle
+355	Ottoman Egypt	decline	alexandria	Alexandria	city
+356	Ottoman Egypt	decline	ottoman-empire	Ottoman Empire	polity
+357	Ottoman Egypt	decline	albanians	Albanians	group
+358	Ottoman Egypt	decline	muhammad-ali-of-egypt	Muhammad Ali of Egypt	person
+359	Yaxchilan	foundation	usumacinta-river	Usumacinta River	river
+360	Yaxchilan	foundation	chiapas	Chiapas	region
+361	Yaxchilan	foundation	mexico	Mexico	region
+362	Yaxchilan	foundation	yaxuun-bahlam-iv	Yaxuun B'ahlam IV	person
+363	Yaxchilan	military	vassal	Vassal	institution
+364	Yaxchilan	military	calakmul	Calakmul	site
+365	Yaxchilan	military	palenque	Palenque	site
+366	Yaxchilan	governance	yaxuun-bahlam-iv	Yaxuun B'ahlam IV	person
+367	Yaxchilan	impact	usumacinta-river	Usumacinta River	river
+368	Yaxchilan	impact	palenque	Palenque	site
+369	Yaxchilan	impact	tlaloc	Tlaloc	deity
+370	Yaxchilan	impact	valley-of-mexico	Valley of Mexico	region
+371	Yaxchilan	impact	tatiana-proskouriakoff	Tatiana Proskouriakoff	person
+372	Yaxchilan	impact	maya-script	Maya script	script
+373	Yaxchilan	decline	palenque	Palenque	site
+374	Yaxchilan	decline	yaxuun-bahlam-iv	Yaxuun B'ahlam IV	person
+375	Yaxchilan	decline	british-museum	British Museum	site
+376	Yaxchilan	decline	lacandon-maya	Lacandon Maya	group
+377	Dos Pilas	foundation	petexbatun	Petexbatún	region
+378	Dos Pilas	foundation	peten	Petén	region
+379	Dos Pilas	foundation	guatemala	Guatemala	region
+380	Dos Pilas	foundation	pasion-river	Pasión River	river
+381	Dos Pilas	socioeconomy	pasion-river	Pasión River	river
+382	Dos Pilas	socioeconomy	lady-six-sky	Lady Six Sky	person
+383	Dos Pilas	socioeconomy	naranjo	Naranjo	site
+384	Dos Pilas	military	calakmul	Calakmul	site
+385	Dos Pilas	military	vassal	Vassal	institution
+386	Dos Pilas	military	yaxchilan	Yaxchilan	city-state
+387	Dos Pilas	governance	calakmul	Calakmul	site
+388	Dos Pilas	impact	petexbatun	Petexbatún	region
+389	Dos Pilas	impact	calakmul	Calakmul	site
+390	Dos Pilas	impact	vassal	Vassal	institution
+391	Dos Pilas	impact	pasion-river	Pasión River	river
+392	Dos Pilas	impact	naranjo	Naranjo	site
+393	Dos Pilas	impact	peten	Petén	region
+394	Dos Pilas	decline	calakmul	Calakmul	site
+395	Dos Pilas	decline	petexbatun	Petexbatún	region
+396	Kingdom of Kaan	foundation	campeche	Campeche	region
+397	Kingdom of Kaan	foundation	peten	Petén	region
+398	Kingdom of Kaan	foundation	yucatan-peninsula	Yucatán Peninsula	region
+399	Kingdom of Kaan	foundation	el-mirador	El Mirador	site
+400	Kingdom of Kaan	foundation	nakbe	Nakbe	site
+401	Kingdom of Kaan	foundation	mirador-basin	Mirador Basin	region
+402	Kingdom of Kaan	foundation	dzibanche	Dzibanche	site
+403	Kingdom of Kaan	socioeconomy	reservoir	Reservoir	term
+404	Kingdom of Kaan	socioeconomy	el-mirador	El Mirador	site
+405	Kingdom of Kaan	socioeconomy	el-tintal	El Tintal	site
+406	Kingdom of Kaan	socioeconomy	nakbe	Nakbe	site
+407	Kingdom of Kaan	military	palenque	Palenque	site
+408	Kingdom of Kaan	military	naranjo	Naranjo	site
+409	Kingdom of Kaan	military	dos-pilas	Dos Pilas	site
+410	Kingdom of Kaan	military	vassal	Vassal	institution
+411	Kingdom of Kaan	military	jasaw-chan-kawiil-i	Jasaw Chan K'awiil I	person
+412	Kingdom of Kaan	governance	naranjo	Naranjo	site
+413	Kingdom of Kaan	governance	vassal	Vassal	institution
+414	Kingdom of Kaan	impact	el-mirador	El Mirador	site
+415	Kingdom of Kaan	impact	lake-peten-itza	Lake Petén Itzá	region
+416	Kingdom of Kaan	impact	vassal	Vassal	institution
+417	Kingdom of Kaan	impact	tabasco	Tabasco	region
+418	Kingdom of Kaan	impact	kak-tiliw-chan-yopaat	K'ak' Tiliw Chan Yopaat	person
+419	Kingdom of Kaan	impact	quirigua	Quiriguá	site
+420	Kingdom of Kaan	impact	copan	Copán	site
+421	Kingdom of Kaan	impact	waxaklajuun-ubaah-kawiil	Waxaklajuun Ub'aah K'awiil	person
+422	Kingdom of Kaan	decline	naranjo	Naranjo	site
+423	Kingdom of Kaan	decline	vassal	Vassal	institution
+424	Sicán	foundation	peru	Peru	region
+425	Sicán	foundation	inca-empire	Inca Empire	polity
+426	Sicán	foundation	batan-grande	Batán Grande	site
+427	Sicán	foundation	copper	Copper	term
+428	Sicán	foundation	cajamarca	Cajamarca	city
+429	Sicán	socioeconomy	batan-grande	Batán Grande	site
+430	Sicán	socioeconomy	copper	Copper	term
+431	Sicán	socioeconomy	silver	Silver	term
+432	Sicán	socioeconomy	charcoal	Charcoal	term
+433	Sicán	socioeconomy	maranon-river	Marañón River	river
+434	Sicán	military	cajamarca	Cajamarca	city
+435	Sicán	military	huaca-loro	Huaca Loro	site
+436	Sicán	military	tucume	Túcume	site
+437	Sicán	governance	huaca-loro	Huaca Loro	site
+438	Sicán	impact	batan-grande	Batán Grande	site
+439	Sicán	impact	tucume	Túcume	site
+440	Sicán	decline	el-nino	El Niño	term
+441	Sicán	decline	tucume	Túcume	site
+442	Sicán	decline	purgatorio	Purgatorio	text
+443	Te Rauparaha	early	waikato	Waikato	region
+444	Te Rauparaha	early	james-cook	James Cook	person
+445	Te Rauparaha	early	new-zealand	New Zealand	region
+446	Te Rauparaha	rise	waikato	Waikato	region
+447	Te Rauparaha	deeds	wellington	Wellington	city
+448	Te Rauparaha	deeds	musket	Musket	weapon
+449	Te Rauparaha	deeds	ngai-tahu	Ngāi Tahu	group
+450	Te Rauparaha	opponents	waikato	Waikato	region
+451	Te Rauparaha	opponents	ngai-tahu	Ngāi Tahu	group
+452	Te Rauparaha	opponents	measles	Measles	term
+453	Te Rauparaha	opponents	otago	Otago	region
+454	Te Rauparaha	opponents	cannon	Cannon	weapon
+455	Te Rauparaha	opponents	new-zealand	New Zealand	region
+456	Te Rauparaha	last	new-zealand	New Zealand	region
+457	Te Rauparaha	last	treaty-of-waitangi	Treaty of Waitangi	treaty
+458	Te Rauparaha	last	george-grey	George Grey	person
+459	Te Rauparaha	legacy	new-zealand	New Zealand	region
+460	Te Rauparaha	legacy	napoleon	Napoleon	person
+461	Te Rauparaha	legacy	england	England	region
+462	Te Rauparaha	legacy	queen-victoria	Queen Victoria	person
+463	Hongi Hika	early	musket	Musket	weapon
+464	Hongi Hika	rise	musket	Musket	weapon
+465	Hongi Hika	rise	new-zealand	New Zealand	region
+466	Hongi Hika	rise	sydney-nova-scotia	Sydney, Nova Scotia	city
+467	Hongi Hika	deeds	australia	Australia	region
+468	Hongi Hika	deeds	musket	Musket	weapon
+469	Hongi Hika	deeds	christianity	Christianity	religion
+470	Hongi Hika	deeds	waikato	Waikato	region
+471	Hongi Hika	deeds	england	England	region
+472	Hongi Hika	deeds	london	London	city
+473	Hongi Hika	deeds	cambridge	Cambridge	city
+474	Hongi Hika	deeds	new-zealand	New Zealand	region
+475	Hongi Hika	opponents	musket	Musket	weapon
+476	Hongi Hika	opponents	england	England	region
+477	Hongi Hika	opponents	south-wales	South Wales	region
+478	Hongi Hika	opponents	waikato	Waikato	region
+479	Hongi Hika	opponents	christianity	Christianity	religion
+480	Hongi Hika	last	waikato	Waikato	region
+481	Hongi Hika	legacy	musket	Musket	weapon
+482	Hongi Hika	legacy	te-rauparaha	Te Rauparaha	chief
+483	Hongi Hika	legacy	coromandel-coast	Coromandel Coast	region
+484	Hongi Hika	legacy	waikato	Waikato	region
+485	Hongi Hika	legacy	england	England	region
+486	Hongi Hika	legacy	new-zealand	New Zealand	region
+487	Hongi Hika	legacy	declaration-of-the-independence-of-new-zealand	Declaration of the Independence of New Zealand	text
+488	Seru Epenisa Cakobau	early	tanoa-visawaqa	Tanoa Visawaqa	person
+489	Seru Epenisa Cakobau	early	christianity	Christianity	religion
+490	Seru Epenisa Cakobau	early	lydia	Lydia	polity
+491	Seru Epenisa Cakobau	rise	christianity	Christianity	religion
+492	Seru Epenisa Cakobau	rise	fiji	Fiji	island
+493	Seru Epenisa Cakobau	rise	tonga	Tonga	island
+494	Seru Epenisa Cakobau	deeds	levuka	Levuka	city
+495	Seru Epenisa Cakobau	deeds	constitutional-monarchy	Constitutional monarchy	term
+496	Seru Epenisa Cakobau	deeds	american-civil-war	American Civil War	war
+497	Seru Epenisa Cakobau	deeds	cotton	Cotton	term
+498	Seru Epenisa Cakobau	deeds	australia	Australia	region
+499	Seru Epenisa Cakobau	deeds	new-zealand	New Zealand	region
+500	Seru Epenisa Cakobau	deeds	hebrides	Hebrides	island
+501	Seru Epenisa Cakobau	deeds	enele-maafu	Enele Maʻafu	person
+502	Seru Epenisa Cakobau	deeds	britain	Britain	region
+503	Seru Epenisa Cakobau	deeds	fiji	Fiji	island
+504	Seru Epenisa Cakobau	opponents	fiji	Fiji	island
+505	Seru Epenisa Cakobau	opponents	united-states	United States	region
+506	Seru Epenisa Cakobau	opponents	enele-maafu	Enele Maʻafu	person
+507	Seru Epenisa Cakobau	opponents	britain	Britain	region
+508	Seru Epenisa Cakobau	opponents	london	London	city
+509	Seru Epenisa Cakobau	last	london	London	city
+510	Seru Epenisa Cakobau	last	south-wales	South Wales	region
+511	Seru Epenisa Cakobau	last	enele-maafu	Enele Maʻafu	person
+512	Seru Epenisa Cakobau	last	queen-victoria	Queen Victoria	person
+513	Seru Epenisa Cakobau	last	sydney-nova-scotia	Sydney, Nova Scotia	city
+514	Seru Epenisa Cakobau	last	measles	Measles	term
+515	Seru Epenisa Cakobau	last	fiji	Fiji	island
+516	Seru Epenisa Cakobau	last	arthur-hamilton-gordon-1st-baron-stanmore	Arthur Hamilton-Gordon, 1st Baron Stanmore	person
+517	Seru Epenisa Cakobau	legacy	elizabeth-ii	Elizabeth II	person
+518	Seru Epenisa Cakobau	legacy	george-v	George V	person
+519	Seru Epenisa Cakobau	legacy	fiji	Fiji	island
+520	Seru Epenisa Cakobau	legacy	indirect-rule	Indirect rule	concept
+521	Muhammad Ali of Egypt	early	albania	Albania	region
+522	Muhammad Ali of Egypt	early	ottoman-empire	Ottoman Empire	polity
+523	Muhammad Ali of Egypt	early	korce	Korçë	city
+524	Muhammad Ali of Egypt	early	mercenary	Mercenary	term
+525	Muhammad Ali of Egypt	early	egypt	Egypt	region
+526	Muhammad Ali of Egypt	early	mamluk	Mamluk	institution
+527	Muhammad Ali of Egypt	rise	mamluk	Mamluk	institution
+528	Muhammad Ali of Egypt	rise	egypt	Egypt	region
+529	Muhammad Ali of Egypt	rise	imam	Imam	institution
+530	Muhammad Ali of Egypt	rise	ulama	Ulama	group
+531	Muhammad Ali of Egypt	rise	ottoman-empire	Ottoman Empire	polity
+532	Muhammad Ali of Egypt	rise	sultan	Sultan	institution
+533	Muhammad Ali of Egypt	rise	selim-iii	Selim III	person
+534	Muhammad Ali of Egypt	deeds	mamluk	Mamluk	institution
+535	Muhammad Ali of Egypt	deeds	cairo-citadel	Cairo Citadel	monument
+536	Muhammad Ali of Egypt	deeds	arabian-peninsula	Arabian Peninsula	region
+537	Muhammad Ali of Egypt	deeds	egypt	Egypt	region
+538	Muhammad Ali of Egypt	deeds	cotton	Cotton	term
+539	Muhammad Ali of Egypt	deeds	corvee-labour	Corvée labour	term
+540	Muhammad Ali of Egypt	deeds	cairo	Cairo	city
+541	Muhammad Ali of Egypt	deeds	alexandria	Alexandria	city
+542	Muhammad Ali of Egypt	deeds	musket	Musket	weapon
+543	Muhammad Ali of Egypt	deeds	europe	Europe	region
+544	Muhammad Ali of Egypt	opponents	corvee-labour	Corvée labour	term
+545	Muhammad Ali of Egypt	opponents	syria	Syria	region
+546	Muhammad Ali of Egypt	opponents	acre	Acre	city
+547	Muhammad Ali of Egypt	opponents	egypt	Egypt	region
+548	Muhammad Ali of Egypt	opponents	sudan	Sudan	region
+549	Muhammad Ali of Egypt	opponents	nuba-mountains	Nuba Mountains	mountain
+550	Muhammad Ali of Egypt	opponents	mahdi	Mahdi	concept
+551	Muhammad Ali of Egypt	opponents	muhammad-ahmad	Muhammad Ahmad	person
+552	Muhammad Ali of Egypt	last	arabian-peninsula	Arabian Peninsula	region
+553	Muhammad Ali of Egypt	last	hejaz	Hejaz	region
+554	Muhammad Ali of Egypt	last	abdullah-ibn-saud	Abdullah ibn Saud	person
+555	Muhammad Ali of Egypt	last	constantinople	Constantinople	city
+556	Muhammad Ali of Egypt	last	greece	Greece	region
+557	Muhammad Ali of Egypt	last	crete	Crete	region
+558	Muhammad Ali of Egypt	last	sultan	Sultan	institution
+559	Muhammad Ali of Egypt	last	mahmud-ii	Mahmud II	person
+560	Muhammad Ali of Egypt	last	battle-of-navarino	Battle of Navarino	battle
+561	Muhammad Ali of Egypt	last	syria	Syria	region
+562	Muhammad Ali of Egypt	last	acre	Acre	city
+563	Muhammad Ali of Egypt	last	konya	Konya	city
+564	Muhammad Ali of Egypt	last	kutahya	Kütahya	city
+565	Muhammad Ali of Egypt	last	britain	Britain	region
+566	Muhammad Ali of Egypt	last	austria	Austria	region
+567	Muhammad Ali of Egypt	last	kingdom-of-prussia	Kingdom of Prussia	polity
+568	Muhammad Ali of Egypt	last	russia	Russia	region
+569	Muhammad Ali of Egypt	last	london	London	city
+570	Muhammad Ali of Egypt	last	egypt	Egypt	region
+571	Muhammad Ali of Egypt	last	naval-blockade	Naval blockade	term
+572	Muhammad Ali of Egypt	last	sudan	Sudan	region
+573	Muhammad Ali of Egypt	last	silver	Silver	term
+574	Muhammad Ali of Egypt	legacy	egypt	Egypt	region
+575	Muhammad Ali of Egypt	legacy	farouk-of-egypt	Farouk of Egypt	person
+576	Muhammad Ali of Egypt	legacy	gamal-abdel-nasser	Gamal Abdel Nasser	person
+577	Muhammad Ali of Egypt	legacy	cotton	Cotton	term
+578	Emir Abdelkader	early	algiers	Algiers	city
+579	Emir Abdelkader	early	qadiriyya	Qadiriyya	religion
+580	Emir Abdelkader	early	islam	Islam	religion
+581	Emir Abdelkader	early	hadith	Hadith	concept
+582	Emir Abdelkader	early	quran	Quran	text
+583	Emir Abdelkader	early	oran	Oran	city
+584	Emir Abdelkader	early	hajj	Hajj	term
+585	Emir Abdelkader	early	medina	Medina	city
+586	Emir Abdelkader	early	damascus	Damascus	city
+587	Emir Abdelkader	early	baghdad	Baghdad	city
+588	Emir Abdelkader	early	ibn-arabi	Ibn Arabi	person
+589	Emir Abdelkader	early	muhammad-ali-of-egypt	Muhammad Ali of Egypt	person
+590	Emir Abdelkader	early	algeria	Algeria	region
+591	Emir Abdelkader	rise	algiers	Algiers	city
+592	Emir Abdelkader	rise	france	France	region
+593	Emir Abdelkader	rise	naval-blockade	Naval blockade	term
+594	Emir Abdelkader	rise	hussein-dey	Hussein Dey	person
+595	Emir Abdelkader	rise	oran	Oran	city
+596	Emir Abdelkader	rise	emir	Emir	institution
+597	Emir Abdelkader	rise	sultan	Sultan	institution
+598	Emir Abdelkader	rise	morocco	Morocco	region
+599	Emir Abdelkader	rise	tlemcen	Tlemcen	city
+600	Emir Abdelkader	rise	kouloughlis	Kouloughlis	group
+601	Emir Abdelkader	deeds	sovereignty	Sovereignty	concept
+602	Emir Abdelkader	deeds	oran	Oran	city
+603	Emir Abdelkader	deeds	mostaganem	Mostaganem	city
+604	Emir Abdelkader	deeds	medea	Médéa	city
+605	Emir Abdelkader	deeds	france	France	region
+606	Emir Abdelkader	deeds	tlemcen	Tlemcen	city
+607	Emir Abdelkader	deeds	treaty-of-tafna	Treaty of Tafna	treaty
+608	Emir Abdelkader	deeds	tagdemt	Tagdemt	site
+609	Emir Abdelkader	deeds	hoffmann-la-roche	Hoffmann-La Roche	institution
+610	Emir Abdelkader	deeds	cannon	Cannon	weapon
+611	Emir Abdelkader	deeds	qadi	Qadi	institution
+612	Emir Abdelkader	opponents	algeria	Algeria	region
+613	Emir Abdelkader	opponents	sultan	Sultan	institution
+614	Emir Abdelkader	opponents	morocco	Morocco	region
+615	Emir Abdelkader	opponents	france	France	region
+616	Emir Abdelkader	opponents	slavery	Slavery	term
+617	Emir Abdelkader	opponents	iron-gates	Iron Gates	river
+618	Emir Abdelkader	opponents	emir	Emir	institution
+619	Emir Abdelkader	last	morocco	Morocco	region
+620	Emir Abdelkader	last	france	France	region
+621	Emir Abdelkader	last	tangier	Tangier	city
+622	Emir Abdelkader	last	essaouira	Essaouira	city
+623	Emir Abdelkader	last	sultan	Sultan	institution
+624	Emir Abdelkader	last	alexandria	Alexandria	city
+625	Emir Abdelkader	last	acre	Acre	city
+626	Emir Abdelkader	last	toulon	Toulon	city
+627	Emir Abdelkader	last	victor-hugo	Victor Hugo	person
+628	Emir Abdelkader	last	derry	Derry	city
+629	Emir Abdelkader	last	napoleon	Napoleon	person
+630	Emir Abdelkader	last	algeria	Algeria	region
+631	Emir Abdelkader	last	bursa	Bursa	city
+632	Emir Abdelkader	last	damascus	Damascus	city
+633	Emir Abdelkader	legacy	damascus	Damascus	city
+634	Emir Abdelkader	legacy	france	France	region
+635	Emir Abdelkader	legacy	abraham-lincoln	Abraham Lincoln	person
+636	Emir Abdelkader	legacy	kingdom-of-great-britain	Kingdom of Great Britain	polity
+637	Emir Abdelkader	legacy	algiers	Algiers	city
+638	K'inich Janaab Pakal	early	palenque	Palenque	site
+639	K'inich Janaab Pakal	early	calakmul	Calakmul	site
+640	K'inich Janaab Pakal	rise	palenque	Palenque	site
+641	K'inich Janaab Pakal	deeds	palenque	Palenque	site
+642	K'inich Janaab Pakal	opponents	calakmul	Calakmul	site
+643	K'inich Janaab Pakal	opponents	palenque	Palenque	site
+644	K'inich Janaab Pakal	last	palenque	Palenque	site
+645	K'inich Janaab Pakal	last	temple-of-the-inscriptions	Temple of the Inscriptions	monument
+646	K'inich Janaab Pakal	legacy	palenque	Palenque	site
+647	K'inich Janaab Pakal	legacy	temple-of-the-inscriptions	Temple of the Inscriptions	monument
+648	K'inich Janaab Pakal	legacy	chariot	Chariot	weapon
+649	Yusuf ibn Tashfin	early	berbers	Berbers	group
+650	Yusuf ibn Tashfin	early	lamtuna	Lamtuna	group
+651	Yusuf ibn Tashfin	early	himyarite-kingdom	Himyarite Kingdom	polity
+652	Yusuf ibn Tashfin	early	yemen	Yemen	region
+653	Yusuf ibn Tashfin	early	sahara	Sahara	region
+654	Yusuf ibn Tashfin	early	maliki-school	Maliki school	religion
+655	Yusuf ibn Tashfin	early	abu-bakr-ibn-umar	Abu Bakr ibn Umar	person
+656	Yusuf ibn Tashfin	early	sous	Sous	region
+657	Yusuf ibn Tashfin	early	aghmat	Aghmat	city
+658	Yusuf ibn Tashfin	rise	sahara	Sahara	region
+659	Yusuf ibn Tashfin	rise	sous	Sous	region
+660	Yusuf ibn Tashfin	rise	aghmat	Aghmat	city
+661	Yusuf ibn Tashfin	rise	mercenary	Mercenary	term
+662	Yusuf ibn Tashfin	rise	lamtuna	Lamtuna	group
+663	Yusuf ibn Tashfin	rise	atlas-mountains	Atlas Mountains	mountain
+664	Yusuf ibn Tashfin	rise	morocco	Morocco	region
+665	Yusuf ibn Tashfin	rise	mediterranean	Mediterranean	sea
+666	Yusuf ibn Tashfin	rise	fez	Fez	city
+667	Yusuf ibn Tashfin	rise	maliki-school	Maliki school	religion
+668	Yusuf ibn Tashfin	rise	caliphate	Caliphate	institution
+669	Yusuf ibn Tashfin	rise	baghdad	Baghdad	city
+670	Yusuf ibn Tashfin	deeds	tangier	Tangier	city
+671	Yusuf ibn Tashfin	deeds	oujda	Oujda	city
+672	Yusuf ibn Tashfin	deeds	tlemcen	Tlemcen	city
+673	Yusuf ibn Tashfin	deeds	ceuta	Ceuta	city
+674	Yusuf ibn Tashfin	deeds	algiers	Algiers	city
+675	Yusuf ibn Tashfin	deeds	tenes	Ténès	city
+676	Yusuf ibn Tashfin	deeds	oran	Oran	city
+677	Yusuf ibn Tashfin	deeds	marrakesh	Marrakesh	city
+678	Yusuf ibn Tashfin	deeds	aghmat	Aghmat	city
+679	Yusuf ibn Tashfin	deeds	taifa	Taifa	institution
+680	Yusuf ibn Tashfin	deeds	al-andalus	al-Andalus	region
+681	Yusuf ibn Tashfin	deeds	caliphate	Caliphate	institution
+682	Yusuf ibn Tashfin	deeds	cordoba	Córdoba	city
+683	Yusuf ibn Tashfin	deeds	alfonso-vi-of-castile	Alfonso VI of Castile	person
+684	Yusuf ibn Tashfin	deeds	toledo	Toledo	city
+685	Yusuf ibn Tashfin	deeds	emir	Emir	institution
+686	Yusuf ibn Tashfin	deeds	seville	Seville	city
+687	Yusuf ibn Tashfin	deeds	battle-of-sagrajas	Battle of Sagrajas	battle
+688	Yusuf ibn Tashfin	deeds	africa	Africa	region
+689	Yusuf ibn Tashfin	deeds	granada	Granada	city
+690	Yusuf ibn Tashfin	deeds	iberia	Iberia	region
+691	Yusuf ibn Tashfin	deeds	zaragoza	Zaragoza	city
+692	Yusuf ibn Tashfin	deeds	morocco	Morocco	region
+693	Yusuf ibn Tashfin	deeds	baghdad	Baghdad	city
+694	Yusuf ibn Tashfin	opponents	al-andalus	al-Andalus	region
+695	Yusuf ibn Tashfin	opponents	valencia	Valencia	city
+696	Yusuf ibn Tashfin	opponents	el-cid	El Cid	person
+697	Yusuf ibn Tashfin	opponents	hajj	Hajj	term
+698	Yusuf ibn Tashfin	opponents	taifa	Taifa	institution
+699	Yusuf ibn Tashfin	opponents	emir	Emir	institution
+700	Yusuf ibn Tashfin	opponents	seville	Seville	city
+701	Yusuf ibn Tashfin	opponents	badajoz	Badajoz	city
+702	Yusuf ibn Tashfin	opponents	almeria	Almería	city
+703	Yusuf ibn Tashfin	opponents	granada	Granada	city
+704	Yusuf ibn Tashfin	opponents	fatwa	Fatwa	term
+705	Yusuf ibn Tashfin	opponents	almoravid-empire	Almoravid Empire	polity
+706	Yusuf ibn Tashfin	opponents	reconquista	Reconquista	war
+707	Yusuf ibn Tashfin	last	al-andalus	al-Andalus	region
+708	Yusuf ibn Tashfin	last	toledo	Toledo	city
+709	Yusuf ibn Tashfin	last	valencia	Valencia	city
+710	Yusuf ibn Tashfin	last	almoravid-empire	Almoravid Empire	polity
+711	Yusuf ibn Tashfin	last	el-cid	El Cid	person
+712	Yusuf ibn Tashfin	last	murcia	Murcia	city
+713	Yusuf ibn Tashfin	last	marrakesh	Marrakesh	city
+714	Yusuf ibn Tashfin	last	ali-ibn-yusuf	Ali ibn Yusuf	person
+715	Yusuf ibn Tashfin	last	koutoubia-mosque	Koutoubia Mosque	monument
+716	Yusuf ibn Tashfin	legacy	ebro-river	Ebro River	river
+717	Yusuf ibn Tashfin	legacy	senegal	Senegal	region
+718	Yusuf ibn Tashfin	legacy	morocco	Morocco	region
+719	Yusuf ibn Tashfin	legacy	al-andalus	al-Andalus	region
+720	Yusuf ibn Tashfin	legacy	sahara	Sahara	region
+721	Yusuf ibn Tashfin	legacy	cordoba	Córdoba	city
+722	Yusuf ibn Tashfin	legacy	almohad-caliphate	Almohad Caliphate	polity
+723	Yusuf ibn Tashfin	legacy	almoravid-empire	Almoravid Empire	polity
+724	Yusuf ibn Tashfin	legacy	ali-ibn-yusuf	Ali ibn Yusuf	person
+725	Yusuf ibn Tashfin	legacy	fez	Fez	city
+726	Yusuf ibn Tashfin	legacy	great-mosque-of-tlemcen	Great Mosque of Tlemcen	monument
+727	Yusuf ibn Tashfin	legacy	marrakesh	Marrakesh	city
+728	Yusuf ibn Tashfin	legacy	ibn-khaldun	Ibn Khaldun	person
+729	Yusuf ibn Tashfin	legacy	lamtuna	Lamtuna	group

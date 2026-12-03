@@ -1,0 +1,197 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Dos Pilas (629–810): History, Rise and Fall — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="A Late Classic Maya kingdom in the Petexbatún region of Guatemala, founded by an offshoot of Tikal's dynasty, allied with Calakmul and remembered for its…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Dos Pilas (629–810): History, Rise and Fall — The Epoch Institute">
+<meta property="og:description" content="A Late Classic Maya kingdom in the Petexbatún region of Guatemala, founded by an offshoot of Tikal's dynasty, allied with Calakmul and remembered for its…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/empire/dos-pilas">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/dos-pilas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/dos-pilas.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/empire/dos-pilas">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Americas","item":"https://the-epoch-institute.org/profiles?region=Americas"},{"@type":"ListItem","position":4,"name":"Dos Pilas"}]},{"@type":"Article","headline":"Dos Pilas","description":"A Late Classic Maya kingdom in the Petexbatún region of Guatemala, founded by an offshoot of Tikal's dynasty, allied with Calakmul and remembered for its…","url":"https://the-epoch-institute.org/empire/dos-pilas","mainEntityOfPage":"https://the-epoch-institute.org/empire/dos-pilas","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Country","name":"Dos Pilas"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/dos-pilas.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?region=Americas">Americas</a></li><li aria-current="page">Dos Pilas</li></ol></nav>
+    <span class="empire-nav-acts"><a href="/explorer#//Dos%20Pilas" class="empire-view-explorer">View on Explorer →</a><a href="/race?p=dos-pilas" class="empire-view-explorer">Race its rivals →</a></span>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Dos%20Pilas.png" alt="Dos Pilas" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Americas</p>
+        <h1 class="profile-detail-name">Dos Pilas</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Peak</span><span class="info-stat-val">745 CE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Duration</span><span class="info-stat-val">181 yrs</span></div>
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">629 CE – 810 CE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Capital</span><span class="info-stat-val">Dos Pilas, with Aguateca as a twin capital</span></div>
+          <div class="info-stat"><span class="info-stat-label">Founder</span><span class="info-stat-val">Bʼalaj Chan Kʼawiil, installed by his father, the Tikal king Kʼinich Muwaan Jol II</span></div>
+          <div class="info-stat"><span class="info-stat-label">Preceded by</span><span class="info-stat-val">An earlier Maya kingdom of the <a class="enc-link" href="/encyclopedia/petexbatun">Petexbatún</a> region centred on Tamarindito and Arroyo de Piedra; the Tikal dynasty</span></div>
+          <div class="info-stat"><span class="info-stat-label">Succeeded by</span><span class="info-stat-val">No single successor; Itzan, Cancuén and Machaquila grew stronger after its fall</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Dos Pilas was founded in 629 by a son of the Tikal king, yet in 648 it became a <a class="enc-link" href="/encyclopedia/vassal">vassal</a> of Tikal's enemy <a class="enc-link" href="/encyclopedia/calakmul">Calakmul</a>.</li><li>Under Itzamnaaj Kʼawiil it defeated Tikal in 705 and took tribute in labour and wealth, and under Uchaʼan Kʼin Bʼalam it captured the king of Seibal in 735.</li><li>In 761 the city was abandoned after Tamarindito and other <a class="enc-link" href="/encyclopedia/petexbatun">Petexbatún</a> centres rebelled against it, and a small group of refugees later lived behind walls built from its temples.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The last inhabitants of Dos Pilas tore down the palace of its founder and stripped stone from temples to build concentric defensive walls topped with a wooden palisade.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#empire-stats-panel">Historical analysis</a></li><li><a href="#timeline">Rise &amp; fall</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#socioeconomy">Socioeconomy</a></li><li><a href="#military">Military</a></li><li><a href="#governance">Governance &amp; Law</a></li><li><a href="#impact">Global &amp; Regional Impact</a></li><li><a href="#decline">Decline &amp; Fall</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <div id="empire-stats-panel" data-empire="Dos Pilas"></div>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Rise &amp; Fall</h2>
+      <figure class="rf-chart"><svg viewBox="0 0 760 206" role="img" aria-label="Relative power of the Dos Pilas over time, peaking in 745 CE"><line class="rf-base" x1="20" x2="740" y1="160" y2="160"/><path class="rf-area" d="M20.0 133.2 L95.6 119.8 L191.0 133.2 L210.9 106.4 L218.9 93.0 L282.5 79.6 L322.3 52.8 L409.8 52.8 L441.7 39.4 L481.4 26.0 L545.1 119.8 L740.0 146.6 L740.0 160 L20.0 160 Z"/><path class="rf-line" d="M20.0 133.2 L95.6 119.8 L191.0 133.2 L210.9 106.4 L218.9 93.0 L282.5 79.6 L322.3 52.8 L409.8 52.8 L441.7 39.4 L481.4 26.0 L545.1 119.8 L740.0 146.6"/><circle class="rf-peak" cx="481.4" cy="26.0" r="5"/><text class="rf-peak-label" x="481.4" y="16.0" text-anchor="middle">Peak 745 CE</text><g class="rf-ev"><line x1="20.0" x2="20.0" y1="160" y2="166"/><circle cx="20.0" cy="160" r="8"/><text x="20.0" y="164" text-anchor="middle">1</text><title>629: Kʼinich Muwaan Jol II of Tikal installs his son Bʼalaj Chan Kʼawiil, aged four, as ruler of Dos Pilas.</title></g><g class="rf-ev"><line x1="95.6" x2="95.6" y1="160" y2="166"/><circle cx="95.6" cy="160" r="8"/><text x="95.6" y="164" text-anchor="middle">2</text><title>648: Yuknoom Chʼeen II of Calakmul defeats Dos Pilas and reinstates Bʼalaj Chan Kʼawiil as his vassal.</title></g><g class="rf-ev"><line x1="191.0" x2="191.0" y1="160" y2="166"/><circle cx="191.0" cy="160" r="8"/><text x="191.0" y="164" text-anchor="middle">3</text><title>672: Nuun Ujol Chaak of Tikal captures Dos Pilas and drives Bʼalaj Chan Kʼawiil into a five-year exile.</title></g><g class="rf-ev"><line x1="218.9" x2="218.9" y1="160" y2="166"/><circle cx="218.9" cy="160" r="8"/><text x="218.9" y="164" text-anchor="middle">4</text><title>679: Dos Pilas defeats Tikal in battle, and its texts record pools of blood and piles of heads.</title></g><g class="rf-ev"><line x1="322.3" x2="322.3" y1="160" y2="166"/><circle cx="322.3" cy="160" r="8"/><text x="322.3" y="164" text-anchor="middle">5</text><title>705: Tikal is defeated again and its lord captured, under the general Uchaʼan Kʼin Bʼalam.</title></g><g class="rf-ev"><line x1="441.7" x2="441.7" y1="160" y2="166"/><circle cx="441.7" cy="160" r="8"/><text x="441.7" y="164" text-anchor="middle">6</text><title>735: Uchaʼan Kʼin Bʼalam attacks Seibal and captures its king, Yichʼaak Bʼalam.</title></g><g class="rf-ev"><line x1="481.4" x2="481.4" y1="160" y2="166"/><circle cx="481.4" cy="160" r="8"/><text x="481.4" y="164" text-anchor="middle">7</text><title>745: Kʼawiil Chan Kʼinich goes to war against Yaxchilán and Motul de San José.</title></g><g class="rf-ev"><line x1="545.1" x2="545.1" y1="160" y2="166"/><circle cx="545.1" cy="160" r="8"/><text x="545.1" y="164" text-anchor="middle">8</text><title>761: Tamarindito and other Petexbatún centres rebel, and the city is abandoned.</title></g><text class="rf-axis" x="20" y="200">629 CE</text><text class="rf-axis" x="740" y="200" text-anchor="end">810 CE</text></svg><figcaption>Relative power on the Institute's 0–10 scale (each profile scaled to its own peak). Numbers mark the key events below.</figcaption></figure><ol class="rf-events"><li><span class="rf-year">629</span><span class="rf-text">Kʼinich Muwaan Jol II of Tikal installs his son Bʼalaj Chan Kʼawiil, aged four, as ruler of Dos Pilas.</span></li><li><span class="rf-year">648</span><span class="rf-text">Yuknoom Chʼeen II of <a class="enc-link" href="/encyclopedia/calakmul">Calakmul</a> defeats Dos Pilas and reinstates Bʼalaj Chan Kʼawiil as his <a class="enc-link" href="/encyclopedia/vassal">vassal</a>.</span></li><li><span class="rf-year">672</span><span class="rf-text">Nuun Ujol Chaak of Tikal captures Dos Pilas and drives Bʼalaj Chan Kʼawiil into a five-year exile.</span></li><li><span class="rf-year">679</span><span class="rf-text">Dos Pilas defeats Tikal in battle, and its texts record pools of blood and piles of heads.</span></li><li><span class="rf-year">705</span><span class="rf-text">Tikal is defeated again and its lord captured, under the general Uchaʼan Kʼin Bʼalam.</span></li><li><span class="rf-year">735</span><span class="rf-text">Uchaʼan Kʼin Bʼalam attacks Seibal and captures its king, Yichʼaak Bʼalam.</span></li><li><span class="rf-year">745</span><span class="rf-text">Kʼawiil Chan Kʼinich goes to war against <a class="enc-link" href="/encyclopedia/yaxchilan">Yaxchilán</a> and Motul de San José.</span></li><li><span class="rf-year">761</span><span class="rf-text">Tamarindito and other <a class="enc-link" href="/encyclopedia/petexbatun">Petexbatún</a> centres rebel, and the city is abandoned.</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="foundation">
+        <h2 class="profile-section-title">Foundation</h2>
+        <div class="profile-section-body"><p>Dos Pilas lies in the <a class="enc-link" href="/encyclopedia/petexbatun">Petexbatún</a> region of the <a class="enc-link" href="/encyclopedia/peten">Petén Basin</a>, in what is now <a class="enc-link" href="/encyclopedia/guatemala">Guatemala</a>, between the Pasión and Salinas rivers, in a landscape of heavily forested ridges, wetlands, rivers and lakes with high annual rainfall. The early history of the site is unclear, and there are traces of an earlier indigenous dynasty. From the Early Classic the region had been dominated by a Maya kingdom centred on Tamarindito and Arroyo de Piedra, and Dos Pilas was founded within its territory, only 4 km from Arroyo de Piedra.</p><p>In 629 the Tikal king Kʼinich Muwaan Jol II installed his son Bʼalaj Chan Kʼawiil, aged four, as ruler of the new kingdom, which took Tikal's emblem glyph as its own. The aim was to control trade routes in the Petexbatún region, particularly the <a class="enc-link" href="/encyclopedia/pasion-river">Pasión River</a>. Bʼalaj Chan Kʼawiil was born on 15 October 625 and named a king of Tikal as his father on Dos Pilas Panel 6. For the next two decades he fought loyally for his brother and overlord at Tikal. Hieroglyphic Stairway 4, found in 1990 at the palace of the founder, tells the history of the founder and the founding of the dynasty.</p></div>
+      </div>
+      <div class="profile-section-block" id="socioeconomy">
+        <h2 class="profile-section-title">Socioeconomy</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/lady-six-sky"><img src="/images/encyclopedia/lady-six-sky.jpg" alt="Lady Six Sky" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/lady-six-sky">Lady Six Sky</a><span class="profile-section-fig-credit"><a href="https://commons.wikimedia.org/wiki/File:MA_D367_Maya_stela_24,_Naranjo,_Guatemala.jpg" target="_blank" rel="noopener">Unknown author, Public domain</a></span></figcaption></figure>
+        <div class="profile-section-body"><p>What survives of the kingdom's life is chiefly its buildings and inscriptions. Dos Pilas was founded to control trade routes along the <a class="enc-link" href="/encyclopedia/pasion-river">Pasión River</a>, and at its height the kingdom covered about 1,500 square miles (3,885 square km). The city itself was modest, covering about 1 square kilometre, laid out around three monumental complexes on an east–west axis. After the victory over Tikal in 705 it received tribute in labour and wealth, and the city expanded rapidly; Itzamnaaj Kʼawiil then ordered the El Duende group, built by enlarging and terracing a natural hill.</p><p>Marriage tied the ruling house to its neighbours. Bʼalaj Chan Kʼawiil took at least two wives, the main one a noblewoman from Itzan, and a daughter by a second wife, <a class="enc-link" href="/encyclopedia/lady-six-sky">Lady Six Sky</a>, was sent to <a class="enc-link" href="/encyclopedia/naranjo">Naranjo</a> to refound its obliterated dynasty. Uchaʼan Kʼin Bʼalam took a wife from Cancuén, which controlled the upper Pasión.</p><p>The builders aligned all the major architecture with cave systems that held Preclassic pottery. Of 22 caves near the city, five major ones were excavated. One of them, the Cave of Bats, pours water out in the wet season loudly enough to be heard in the main plaza 500 metres away.</p></div>
+      </div>
+      <div class="profile-section-block" id="military">
+        <h2 class="profile-section-title">Military</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/calakmul"><img src="/images/encyclopedia/calakmul.jpg" alt="Calakmul" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/calakmul">Calakmul</a><span class="profile-section-fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Pirámides_de_Calakmul.JPG" target="_blank" rel="noopener">PashiX, CC BY-SA 4.0</a></span></figcaption></figure>
+        <div class="profile-section-body"><p>Dos Pilas was a predator state from the beginning, conquering Itzan, Arroyo de Piedra and Tamarindito, and its history is bound up with the rivalry between the two Maya superpowers, Tikal and <a class="enc-link" href="/encyclopedia/calakmul">Calakmul</a>. In 648 Yuknoom Chʼeen II of Calakmul attacked it and captured Bʼalaj Chan Kʼawiil, who was reinstated as a <a class="enc-link" href="/encyclopedia/vassal">vassal</a>; at about the same time the king of Tikal was killed. The methods Calakmul used to induce him to switch sides are unknown. In 672 Nuun Ujol Chaak of Tikal captured Dos Pilas and drove him into exile, probably at Calakmul, until 677. In 679 Dos Pilas beat Tikal in a battle its texts describe as pools of blood and piles of heads, very probably with military aid from Calakmul.</p><p>After Tikal defeated Calakmul in 695, the war with Tikal went on, and in 705 Tikal was defeated and its lord captured, a victory overseen by the general Uchaʼan Kʼin Bʼalam. Victories over minor enemies are recorded for 717 and 721. In 735 Uchaʼan Kʼin Bʼalam, by then king, attacked Seibal, a much larger city, and took its king, Yichʼaak Bʼalam, who became a vassal rather than being executed. In 743 Kʼawiil Chan Kʼinich fought Ahkul and El Chorro, and in 745 <a class="enc-link" href="/encyclopedia/yaxchilan">Yaxchilán</a> and Motul de San José; Hieroglyphic Stairway 3 shows the captured lords.</p></div>
+      </div>
+      <div class="profile-section-block" id="governance">
+        <h2 class="profile-section-title">Governance &amp; Law</h2>
+        <div class="profile-section-body"><p>The kingdom was ruled by a succession of kings of one house, called Rulers 1 to 4 in the modern numbering. Bʼalaj Chan Kʼawiil (c. 648–692+) was succeeded by his son Itzamnaaj Bʼalam, who reigned only briefly around 697, and then by another son, Itzamnaaj Kʼawiil (698–726). Itzamnaaj Kʼawiil was born in 673, probably in <a class="enc-link" href="/encyclopedia/calakmul">Calakmul</a>, during his family's exile. His birth abroad seems to have caused embarrassment, and the discrepancies in the calendar dates on his monuments are likely to be attempts to show that he was born in Dos Pilas itself.</p><p>Uchaʼan Kʼin Bʼalam (727–741) seems not to have been a direct heir. He appears to have been a regent giving strong leadership while the heir, Kʼawiil Chan Kʼinich, was still a child, and he had been a prominent figure for twenty years and involved in the previous king's rituals. Kʼawiil Chan Kʼinich took the throne in June 741, 26 days after his predecessor's death in May, and presided over rituals at Seibal in 745–7.</p><p>From the time of Uchaʼan Kʼin Bʼalam the nearby site of Aguateca became a twin capital, with victory monuments raised in both cities at once. From 725 the political centre of Dos Pilas was the Bat Palace, an exclusive, closed elite compound.</p></div>
+      </div>
+      <div class="profile-section-block" id="impact">
+        <h2 class="profile-section-title">Global &amp; Regional Impact</h2>
+        <div class="profile-section-body"><p>Dos Pilas gives a view of the rivalries of the Late Classic in a level of detail almost unparalleled in the Maya area. Its kings tied the <a class="enc-link" href="/encyclopedia/petexbatun">Petexbatún</a> region to the contest between Tikal and <a class="enc-link" href="/encyclopedia/calakmul">Calakmul</a>, first as a <a class="enc-link" href="/encyclopedia/vassal">vassal</a> of Calakmul and then as the victor over Tikal in 705. The kingdom as a whole has been named the Petexbatun Kingdom, after Lake Petexbatún, which drains into the <a class="enc-link" href="/encyclopedia/pasion-river">Pasión River</a>. The break from Tikal, formerly seen as an internal affair, has been re-evaluated since eight new hieroglyphic steps were found in 2001–2002, which show the wider Maya politics involved.</p><p>The dynasty's reach went beyond the Pasión. A daughter of the founder refounded the dynasty of <a class="enc-link" href="/encyclopedia/naranjo">Naranjo</a>, and Dos Pilas kept Seibal under its control even after the death of Uchaʼan Kʼin Bʼalam. The hieroglyphic inscriptions are in the Chʼolan Maya language. The monuments of Ixlú in the central <a class="enc-link" href="/encyclopedia/peten">Petén</a> lakes region bear texts closely resembling those of Dos Pilas, which suggests that the lords of Ixlú may have been refugees from the collapse of the Petexbatún region.</p><p>The site was declared a National Monument on 12 June 1970, and excavations led by Arthur Demarest and Juan Antonio Valdés began in 1989.</p></div>
+      </div>
+      <div class="profile-section-block" id="decline">
+        <h2 class="profile-section-title">Decline &amp; Fall</h2>
+        <div class="profile-section-body"><p>The defeat of its patron <a class="enc-link" href="/encyclopedia/calakmul">Calakmul</a>, followed by long conflict in the Maya region, destabilised the whole area. In 761 Tamarindito and other <a class="enc-link" href="/encyclopedia/petexbatun">Petexbatún</a> centres rebelled against their Dos Pilas overlord, and the city was abandoned. A hieroglyphic stairway at Tamarindito mentions the enforced flight of Kʼawiil Chan Kʼinich, who is never mentioned again. The royal family probably moved to the more defensible Aguateca, 10 km to the southeast. The violent end is shown by the smashed royal throne recovered from the Bat Palace, and the conquerors blocked the entrances of sacred caves, including the Cueva de El Duende and the Cueva de Sangre, which James E. Brady reads as a termination ritual.</p><p>Warfare engulfed the whole Petexbatún region in the late 8th century, until almost all the settlements of the former kingdom were abandoned. A small group of refugees then occupied Dos Pilas, throwing up hastily built concentric rubble walls with a wooden palisade from stone stripped from the deserted temples and palaces, including the founder's palace. This village was overrun and abandoned in the early years of the 9th century, which ended the history of Dos Pilas as a settlement. Itzan, Cancuén and Machaquila grew stronger as the kingdom fell.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Dos Pilas was a Maya kingdom of the <a class="enc-link" href="/encyclopedia/petexbatun">Petexbatún</a> region, founded in 629 by a son of Tikal's king, a <a class="enc-link" href="/encyclopedia/vassal">vassal</a> of <a class="enc-link" href="/encyclopedia/calakmul">Calakmul</a> from 648, victor over Tikal in 705 and conqueror of Seibal in 735. Rebellion drove out its king in 761, and refugees held the ruined city until the early 9th century.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="dos-pilas"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Nuun Ujol Chaak of Tikal captures Dos Pilas and drives Bʼalaj Chan Kʼawiil into a five-year exile.","o":["679","705","761","672"],"a":3,"w":"672: Nuun Ujol Chaak of Tikal captures Dos Pilas and drives Bʼalaj Chan Kʼawiil into a five-year exile.."},{"p":"Which came first?","q":"","o":["Uchaʼan Kʼin Bʼalam attacks Seibal and captures its king, Yichʼaak Bʼalam.","Nuun Ujol Chaak of Tikal captures Dos Pilas and drives Bʼalaj Chan Kʼawiil into a five-year exile."],"a":1,"w":"735: Uchaʼan Kʼin Bʼalam attacks Seibal and captures its king, Yichʼaak Bʼalam. · 672: Nuun Ujol Chaak of Tikal captures Dos Pilas and drives Bʼalaj Chan Kʼawiil into a five-year exile.."},{"p":"Which city was a capital of Dos Pilas?","q":"","o":["Tikal","Dos Pilas","Tiwanaku","Calakmul"],"a":1,"w":"Capital: Dos Pilas, with Aguateca as a twin capital."},{"p":"Who founded Dos Pilas?","q":"","o":["Bʼalaj Chan Kʼawiil","Yopaat B'alam I","Yax Ehb Xook","Ce Acatl Topiltzin Quetzalcoatl"],"a":0,"w":"Founder: Bʼalaj Chan Kʼawiil, installed by his father, the Tikal king Kʼinich Muwaan Jol II."},{"p":"Which state came after Dos Pilas?","q":"","o":["Kingdom of Chimor","Itzan","Nadzca'an","Chanka Confederation"],"a":1,"w":"Succeeded by: No single successor; Itzan, Cancuén and Machaquila grew stronger after its fall."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Stephen D. Houston, Hieroglyphs and History at Dos Pilas: Dynastic Politics of the Classic Maya (University of Texas Press, 1993)</li>
+        <li>Arthur A. Demarest, The Petexbatun Regional Archaeological Project: A Multidisciplinary Study of the Maya Collapse (Vanderbilt University Press, 2006)</li>
+        <li>Simon Martin, Chronicle of the Maya Kings and Queens: Deciphering the Dynasties of the Ancient Maya (Thames &amp; Hudson, 2000)</li>
+      </ul>
+    </div>
+
+    <section class="mini-connections" id="connections" aria-labelledby="mini-cx-title" hidden>
+      <p class="profile-references-title" id="mini-cx-title">Connections</p>
+      <div class="cx-map" id="mini-cx" data-id="dos-pilas"></div>
+      <a class="mini-connections-more" href="/connections#dos-pilas">Open the full connections map →</a>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Related states and empires</p>
+      <div class="related-grid"><a class="related-card" href="/empire/wari-empire"><img src="/logos/thumbs/Wari%20Empire.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Wari Empire</span><span class="related-card-dates">600 CE – 1000 CE</span></a><a class="related-card" href="/empire/tiwanaku"><img src="/logos/thumbs/Tiwanaku.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Tiwanaku</span><span class="related-card-dates">500 CE – 1000 CE</span></a><a class="related-card" href="/empire/tikal"><img src="/logos/thumbs/Tikal.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Tikal</span><span class="related-card-dates">90 CE – 900 CE</span></a><a class="related-card" href="/empire/yaxchilan"><img src="/logos/thumbs/Yaxchilan.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Yaxchilan</span><span class="related-card-dates">359 CE – 810 CE</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/empire/tibetan-empire"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Tibetan%20Empire.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Tibetan Empire</span><span class="related-card-dates">618 CE – 842 CE</span></a><a class="related-card" href="/empire/rashidun-caliphate"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Rashidun%20Caliphate.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Rashidun Caliphate</span><span class="related-card-dates">632 CE – 661 CE</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script src="/epoch-stats.js?v=4"></script>
+<script src="/connections-map.js?v=15" defer></script>
+<script>window.addEventListener("load",function(){var el=document.getElementById("mini-cx"),sec=document.getElementById("connections");if(!el||!window.ConnectionsMap||!("IntersectionObserver" in window))return;sec.hidden=false;var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();ConnectionsMap.load().then(function(){if(!ConnectionsMap.degree(el.dataset.id)){sec.hidden=true;return;}ConnectionsMap.render(el,el.dataset.id,{compact:true,onSelect:function(id){location.href="/connections#"+id;}});});},{rootMargin:"600px"});io.observe(sec);});</script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Dos Pilas",slug="dos-pilas",url="https://the-epoch-institute.org/empire/dos-pilas";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Dos Pilas on The Epoch Institute — detailed civilisational history and power trajectory data. https://the-epoch-institute.org/empire/dos-pilas #history #empires #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/empire/dos-pilas"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Dos Pilas",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Dos Pilas",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

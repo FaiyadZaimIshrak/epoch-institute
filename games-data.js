@@ -1505,5 +1505,15 @@ var GAME_SPANS = [
 ["/empire/republic-of-vietnam","Republic of Vietnam",1955,1975,"/logos/Republic%20of%20Vietnam.png"],
 ["/empire/second-polish-republic","Second Polish Republic",1918,1939,"/logos/Second%20Polish%20Republic.png"],
 ["/empire/southern-xiongnu","Southern Xiongnu",48,216,"/logos/Southern%20Xiongnu.png"],
-["/empire/spanish-florida","Spanish Florida",1565,1821,"/logos/Spanish%20Florida.png"]
+["/empire/spanish-florida","Spanish Florida",1565,1821,"/logos/Spanish%20Florida.png"],
+["/empire/hammadid-emirate","Hammadid emirate",1008,1152,"/logos/Hammadid%20emirate.png"],
+["/empire/tulunid-emirate","Tulunid emirate",868,905,"/logos/Tulunid%20emirate.png"],
+["/empire/rustamid-imamate","Rustamid imamate",777,909,"/logos/Rustamid%20imamate.png"],
+["/empire/zayyanid-kingdom-of-tlemcen","Zayyanid Kingdom of Tlemcen",1235,1556,"/logos/Zayyanid%20Kingdom%20of%20Tlemcen.png"],
+["/empire/wattasid-sultanate","Wattasid Sultanate",1472,1554,"/logos/Wattasid%20Sultanate.png"],
+["/empire/ottoman-egypt","Ottoman Egypt",1517,1805,"/logos/Ottoman%20Egypt.png"],
+["/empire/yaxchilan","Yaxchilan",359,810,"/logos/Yaxchilan.png"],
+["/empire/dos-pilas","Dos Pilas",629,810,"/logos/Dos%20Pilas.png"],
+["/empire/kingdom-of-kaan","Kingdom of Kaan",400,900,"/logos/Kingdom%20of%20Kaan.png"],
+["/empire/sican","Sicán",750,1375,"/logos/Sic%C3%A1n.png"]
 ];

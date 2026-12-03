@@ -147,6 +147,7 @@ var SONG_LINKS = {
 "Susa":[["kesh-temple-hymn","Kesh Temple Hymn","c. 2600 BCE"]],
 "Sydney":[["arirang","Arirang","1756"],["wellerman","Soon May the Wellerman Come","date unknown"],["blow-the-man-down","Blow the Man Down","1867"],["advance-australia-fair","Advance Australia Fair","1878"],["waltzing-matilda","Waltzing Matilda","1895"],["rasa-sayang","Rasa Sayang","c. 1930"]],
 "Tanzania":[["nkosi-sikelel-iafrika","Nkosi Sikelel' iAfrika","1897"],["jambo-bwana","Jambo Bwana","1982"]],
+"Te Rauparaha":[["ka-mate","Ka Mate","1820"]],
 "Thebes":[["great-hymn-to-the-aten","Great Hymn to the Aten","c. 1350 BCE"]],
 "Theodora":[["hymn-of-kassiani","Hymn of Kassiani","c. 843"]],
 "Thessaloniki":[["lekha-dodi","Lekha Dodi","c. 1550"]],

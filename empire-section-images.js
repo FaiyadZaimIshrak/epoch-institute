@@ -8820,5 +8820,81 @@ var SECTION_IMAGES = {
   "Hildegard of Bingen": {
     early:{slug:"otto-of-bamberg",name:"Otto of Bamberg",img:"/images/encyclopedia/otto-of-bamberg.jpg",artist:"Wolfgang Sauber",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Pr%C3%BCfening_Klosterkirche_-_Romanische_Fresken_3b_Otto_von_Bamberg.jpg"},
     last:{slug:"suger",name:"Suger",img:"/images/encyclopedia/suger.jpg",artist:"Uploaded by Hedning to Swedish Wikipedia",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Abbot_Suger.jpg"}
+  },
+  "Tulunid emirate": {
+    socioeconomy:{slug:"khumarawayh",name:"Khumarawayh",img:"/images/encyclopedia/khumarawayh.jpg",artist:"Unknown, 9th-century mint masters",licence:"CC BY-SA 2.5",source:"https://commons.wikimedia.org/wiki/File:Gold_dinar_of_Khumarawayh_ibn_Ahmad.jpg"},
+    governance:{slug:"al-mutadid",name:"al-Mu'tadid",img:"/images/encyclopedia/al-mutadid.jpg",artist:"CNG Coins",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Dinar_of_al-Mu%27tadid,_AH_285.jpg"}
+  },
+  "Hammadid emirate": {
+    socioeconomy:{slug:"pope-gregory-vii",name:"Pope Gregory VII",img:"/images/encyclopedia/pope-gregory-vii.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Exultet_Rolls_of_Southern_Italy,_detail_of_Pope_Gregory_VII.jpg"}
+  },
+  "Zayyanid Kingdom of Tlemcen": {
+    military:{slug:"alfonso-x-of-castile",name:"Alfonso X of Castile",img:"/images/encyclopedia/alfonso-x-of-castile.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Alfonso_X_el_Sabio_en_El_libro_de_los_juegos.jpg"},
+    governance:{slug:"abu-hammu-musa-ii",name:"Abu Hammu Musa II",img:"/images/encyclopedia/abu-hammu-musa-ii.jpg",artist:"Stephen Album Rare Coins",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Zayyanid_Dinar_-_Abu_Hammu_II_(1359-1389).jpg"},
+    impact:{slug:"great-mosque-of-tlemcen",name:"Great Mosque of Tlemcen",img:"/images/encyclopedia/great-mosque-of-tlemcen.jpg",artist:"BRAHIM DJELLOUL Mustapha",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Grande_mosqu%C3%A9e_et_d%C3%A9pendance_Minaret_de_la_Mosqu%C3%A9e_003.jpg"}
+  },
+  "Wattasid Sultanate": {
+    impact:{slug:"reconquista",name:"Reconquista",img:"/images/encyclopedia/reconquista.jpg",artist:"Creator:Abdula",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cantigas_battle.jpg"}
+  },
+  "Ottoman Egypt": {
+    foundation:{slug:"selim-i",name:"Selim I",img:"/images/encyclopedia/selim-i.jpg",artist:"Naḳḳāş ʿOs̠mān",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nakka%C5%9F_Selim.jpg"},
+    military:{slug:"russo-turkish-war-1768-1774",name:"Russo-Turkish War (1768–1774)",img:"/images/encyclopedia/russo-turkish-war-1768-1774.jpg",artist:"Stefano Torelli",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Torelli2.jpg"},
+    impact:{slug:"napoleon",name:"Napoleon",img:"/images/encyclopedia/napoleon.jpg",artist:"Jacques-Louis David",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"},
+    decline:{slug:"battle-of-the-pyramids",name:"Battle of the Pyramids",img:"/images/encyclopedia/battle-of-the-pyramids.jpg",artist:"François-Louis-Joseph Watteau",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Francois-Louis-Joseph_Watteau_001.jpg"}
+  },
+  "Yaxchilan": {
+    governance:{slug:"yaxuun-bahlam-iv",name:"Yaxuun B'ahlam IV",img:"/images/encyclopedia/yaxuun-bahlam-iv.jpg",artist:"",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:British_Museum_Yaxchilan_lintel_16.jpg"},
+    military:{slug:"calakmul",name:"Calakmul",img:"/images/encyclopedia/calakmul.jpg",artist:"PashiX",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Pirámides_de_Calakmul.JPG"}
+  },
+  "Dos Pilas": {
+    socioeconomy:{slug:"lady-six-sky",name:"Lady Six Sky",img:"/images/encyclopedia/lady-six-sky.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:MA_D367_Maya_stela_24,_Naranjo,_Guatemala.jpg"},
+    military:{slug:"calakmul",name:"Calakmul",img:"/images/encyclopedia/calakmul.jpg",artist:"PashiX",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Pirámides_de_Calakmul.JPG"}
+  },
+  "Kingdom of Kaan": {
+    foundation:{slug:"dzibanche",name:"Dzibanche",img:"/images/encyclopedia/dzibanche.jpg",artist:"Dlegloire",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Dzibanche_estructura_2.jpg"},
+    socioeconomy:{slug:"el-mirador",name:"El Mirador",img:"/images/encyclopedia/el-mirador.jpg",artist:"Konjiki1",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Pirámide_de_la_Danta,_Petén.jpg"},
+    military:{slug:"jasaw-chan-kawiil-i",name:"Jasaw Chan K'awiil I",img:"/images/encyclopedia/jasaw-chan-kawiil-i.jpg",artist:"A.Skromnitsky (A.Skromnitsky)",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:MutalImage3.jpg"},
+    impact:{slug:"kak-tiliw-chan-yopaat",name:"K'ak' Tiliw Chan Yopaat",img:"/images/encyclopedia/kak-tiliw-chan-yopaat.jpg",artist:"Blervis",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:K%CA%BCak%CA%BC_Tiliw_Chan_Yopaat_on_Stela_E.jpg"},
+    decline:{slug:"naranjo",name:"Naranjo",img:"/images/encyclopedia/naranjo.jpg",artist:"Rudy Canales",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Sitio_el_naranjo_1.jpg"}
+  },
+  "Sicán": {
+    foundation:{slug:"batan-grande",name:"Batán Grande",img:"/images/encyclopedia/batan-grande.jpg",artist:"MI PERÚ",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Bosque_de_P%C3%B3mac_en_Ferre%C3%B1afe,_Lambayeque,_Per%C3%BA_-_P%C3%B3mac_forest.jpg"},
+    military:{slug:"huaca-loro",name:"Huaca Loro",img:"/images/encyclopedia/huaca-loro.jpg",artist:"Sican123",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Grantocadolambayeque.jpg"},
+    decline:{slug:"tucume",name:"Túcume",img:"/images/encyclopedia/tucume.jpg",artist:"Bernard Gagnon",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Site_of_T%C3%BAcume_02.jpg"}
+  },
+  "Te Rauparaha": {
+    early:{slug:"james-cook",name:"James Cook",img:"/images/encyclopedia/james-cook.jpg",artist:"Nathaniel Dance-Holland",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Captainjamescookportrait.jpg"},
+    last:{slug:"george-grey",name:"George Grey",img:"/images/encyclopedia/george-grey.jpg",artist:"Alais, William Wolfe :Sir George Grey [engraving from a photograph, ca 1861].",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:GeorgeEdwardGrey01.jpg"}
+  },
+  "Hongi Hika": {
+    legacy:{slug:"declaration-of-the-independence-of-new-zealand",name:"Declaration of the Independence of New Zealand",img:"/images/encyclopedia/declaration-of-the-independence-of-new-zealand.jpg",artist:"Archives New Zealand from New Zealand",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:He_Whakaputanga_o_te_Rangatiratanga_o_Nu_Tireni_(known_as_The_Declaration_of_Independence)_(Page_1_of_3),_1835_(10430000633).jpg"}
+  },
+  "Seru Epenisa Cakobau": {
+    early:{slug:"tanoa-visawaqa",name:"Tanoa Visawaqa",img:"/images/encyclopedia/tanoa-visawaqa.jpg",artist:"Alfred Thomas Agate",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ratu_Tanoa_Visawaqa.jpg"},
+    deeds:{slug:"enele-maafu",name:"Enele Maʻafu",img:"/images/encyclopedia/enele-maafu.jpg",artist:"Colonel Stewart",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ma%27afu,_the_Tongan_Chief,_photograph_by_late_Colonel_Stewart.jpg"},
+    last:{slug:"arthur-hamilton-gordon-1st-baron-stanmore",name:"Arthur Hamilton-Gordon, 1st Baron Stanmore",img:"/images/encyclopedia/arthur-hamilton-gordon-1st-baron-stanmore.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sir_Arthur_Hamilton_Gordon.jpg"}
+  },
+  "Muhammad Ali of Egypt": {
+    rise:{slug:"selim-iii",name:"Selim III",img:"/images/encyclopedia/selim-iii.jpg",artist:"Konstantin Kapıdağlı",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Konstantin_Kapidagli_002.jpg"},
+    deeds:{slug:"cairo-citadel",name:"Cairo Citadel",img:"/images/encyclopedia/cairo-citadel.jpg",artist:"Ahmed Al.Badawy from Cairo, Egypt",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_%D9%88%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_-_Cairo_-_Egypt_-_17_04_2010_(4).jpg"},
+    last:{slug:"battle-of-navarino",name:"Battle of Navarino",img:"/images/encyclopedia/battle-of-navarino.jpg",artist:"Ambroise Louis Garneray",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Navarino.jpg"}
+  },
+  "Emir Abdelkader": {
+    early:{slug:"ibn-arabi",name:"Ibn Arabi",img:"/images/encyclopedia/ibn-arabi.jpg",artist:"Omar.Hafez",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:%D9%82%D8%A8%D8%B1_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%85%D8%AD%D9%8A%D9%8A_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A8%D9%86_%D8%B9%D8%B1%D8%A8%D9%8A.jpg"},
+    rise:{slug:"hussein-dey",name:"Hussein Dey",img:"/images/encyclopedia/hussein-dey.jpg",artist:"German inscription",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Dey_Hussein_Pacha.jpg"},
+    last:{slug:"victor-hugo",name:"Victor Hugo",img:"/images/encyclopedia/victor-hugo.jpg",artist:"Étienne Carjat",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg"},
+    legacy:{slug:"abraham-lincoln",name:"Abraham Lincoln",img:"/images/encyclopedia/abraham-lincoln.jpg",artist:"Alexander Gardner",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"}
+  },
+  "K'inich Janaab Pakal": {
+    early:{slug:"calakmul",name:"Calakmul",img:"/images/encyclopedia/calakmul.jpg",artist:"PashiX",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Pirámides_de_Calakmul.JPG"},
+    deeds:{slug:"palenque",name:"Palenque",img:"/images/encyclopedia/palenque.jpg",artist:"Ljuba brank at Slovenian Wikipedia",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:055_Palenque_Pakal_Maji_(29).JPG"},
+    last:{slug:"temple-of-the-inscriptions",name:"Temple of the Inscriptions",img:"/images/encyclopedia/temple-of-the-inscriptions.jpg",artist:"Jan Harenburg",licence:"CC BY 4.0",source:"https://commons.wikimedia.org/wiki/File:Palenque_temple_1.jpg"}
+  },
+  "Yusuf ibn Tashfin": {
+    early:{slug:"abu-bakr-ibn-umar",name:"Abu Bakr ibn Umar",img:"/images/encyclopedia/abu-bakr-ibn-umar.jpg",artist:"alif",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Abu_Bakr_ibn_Omar.jpg"},
+    deeds:{slug:"alfonso-vi-of-castile",name:"Alfonso VI of Castile",img:"/images/encyclopedia/alfonso-vi-of-castile.jpg",artist:"Uploaded by MaiDireLollo",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:AlfonsoVI_of_Castile.jpg"},
+    opponents:{slug:"reconquista",name:"Reconquista",img:"/images/encyclopedia/reconquista.jpg",artist:"Creator:Abdula",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cantigas_battle.jpg"},
+    last:{slug:"ali-ibn-yusuf",name:"Ali ibn Yusuf",img:"/images/encyclopedia/ali-ibn-yusuf.jpg",artist:"LouisAragon (uploader)",licence:"CC BY-SA 2.5",source:"https://commons.wikimedia.org/wiki/File:Coin_of_Almoravid_ruler_Ali_ibn_Yusuf,_struck_at_the_Isbiliya_(Seville)_mint.jpg"},
+    legacy:{slug:"great-mosque-of-tlemcen",name:"Great Mosque of Tlemcen",img:"/images/encyclopedia/great-mosque-of-tlemcen.jpg",artist:"BRAHIM DJELLOUL Mustapha",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Grande_mosqu%C3%A9e_et_d%C3%A9pendance_Minaret_de_la_Mosqu%C3%A9e_003.jpg"}
   }
 };

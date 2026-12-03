@@ -1,0 +1,196 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Yaxchilan (359–810): History, Rise and Fall — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="A Maya city-state on the Usumacinta River in Chiapas that dominated the river's middle course in the Late Classic Period, fought Piedras Negras for a…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Yaxchilan (359–810): History, Rise and Fall — The Epoch Institute">
+<meta property="og:description" content="A Maya city-state on the Usumacinta River in Chiapas that dominated the river's middle course in the Late Classic Period, fought Piedras Negras for a…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/empire/yaxchilan">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/yaxchilan.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/yaxchilan.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/empire/yaxchilan">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Americas","item":"https://the-epoch-institute.org/profiles?region=Americas"},{"@type":"ListItem","position":4,"name":"Yaxchilan"}]},{"@type":"Article","headline":"Yaxchilan","description":"A Maya city-state on the Usumacinta River in Chiapas that dominated the river's middle course in the Late Classic Period, fought Piedras Negras for a…","url":"https://the-epoch-institute.org/empire/yaxchilan","mainEntityOfPage":"https://the-epoch-institute.org/empire/yaxchilan","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Country","name":"Yaxchilan"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/yaxchilan.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?region=Americas">Americas</a></li><li aria-current="page">Yaxchilan</li></ol></nav>
+    <span class="empire-nav-acts"><a href="/explorer#//Yaxchilan" class="empire-view-explorer">View on Explorer →</a><a href="/race?p=yaxchilan" class="empire-view-explorer">Race its rivals →</a></span>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Yaxchilan.png" alt="Yaxchilan" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Americas</p>
+        <h1 class="profile-detail-name">Yaxchilan</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Peak</span><span class="info-stat-val">759 CE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Duration</span><span class="info-stat-val">451 yrs</span></div>
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">359 CE – 810 CE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Capital</span><span class="info-stat-val">Yaxchilan, on the <a class="enc-link" href="/encyclopedia/usumacinta-river">Usumacinta River</a> (probably Pa' Chan, &quot;Cleft (or broken) Sky&quot;)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Founder</span><span class="info-stat-val">Yopaat B'alam I, enthroned most likely on 23 July 359</span></div>
+          <div class="info-stat"><span class="info-stat-label">Preceded by</span><span class="info-stat-val">not known</span></div>
+          <div class="info-stat"><span class="info-stat-label">Succeeded by</span><span class="info-stat-val">not known</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Yaxchilan's known history starts with the enthronement of Yopaat B'alam I, most likely on 23 July 359, when the city was still a minor site.</li><li>The city reached its greatest power under Itzamnaaj B'alam II, who was enthroned in October 681 and died in his 90s in 742, and his son <a class="enc-link" href="/encyclopedia/yaxuun-bahlam-iv">Bird Jaguar IV</a>.</li><li>Its carved lintels and stelae carry the hieroglyphic texts from which much of its dynastic history is known, and <a class="enc-link" href="/encyclopedia/tatiana-proskouriakoff">Tatiana Proskouriakoff</a> used them in her pioneering work on deciphering <a class="enc-link" href="/encyclopedia/maya-script">Maya writing</a>.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In 514 King Knot-eye Jaguar I was taken captive by Ruler C of Piedras Negras, who is shown on that city's Lintel 12 with the Yaxchilan king kneeling before him, his wrists bound.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#empire-stats-panel">Historical analysis</a></li><li><a href="#timeline">Rise &amp; fall</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#socioeconomy">Socioeconomy</a></li><li><a href="#military">Military</a></li><li><a href="#governance">Governance &amp; Law</a></li><li><a href="#impact">Global &amp; Regional Impact</a></li><li><a href="#decline">Decline &amp; Fall</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <div id="empire-stats-panel" data-empire="Yaxchilan"></div>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Rise &amp; Fall</h2>
+      <figure class="rf-chart"><svg viewBox="0 0 760 206" role="img" aria-label="Relative power of the Yaxchilan over time, peaking in 759 CE"><line class="rf-base" x1="20" x2="740" y1="160" y2="160"/><path class="rf-area" d="M20.0 133.2 L181.2 119.8 L267.5 119.8 L286.6 93.0 L347.3 106.4 L451.0 93.0 L534.1 66.2 L605.9 66.2 L631.4 39.4 L653.8 26.0 L658.6 26.0 L736.8 79.6 L740.0 93.0 L740.0 160 L20.0 160 Z"/><path class="rf-line" d="M20.0 133.2 L181.2 119.8 L267.5 119.8 L286.6 93.0 L347.3 106.4 L451.0 93.0 L534.1 66.2 L605.9 66.2 L631.4 39.4 L653.8 26.0 L658.6 26.0 L736.8 79.6 L740.0 93.0"/><circle class="rf-peak" cx="658.6" cy="26.0" r="5"/><text class="rf-peak-label" x="658.6" y="16.0" text-anchor="middle">Peak 759 CE</text><g class="rf-ev"><line x1="20.0" x2="20.0" y1="160" y2="166"/><circle cx="20.0" cy="160" r="8"/><text x="20.0" y="164" text-anchor="middle">1</text><title>359: Yopaat B'alam I is enthroned, most likely on 23 July, as the founder of a long dynasty.</title></g><g class="rf-ev"><line x1="181.2" x2="181.2" y1="160" y2="166"/><circle cx="181.2" cy="160" r="8"/><text x="181.2" y="164" text-anchor="middle">2</text><title>460: King Moon Skull is credited with a victory over Piedras Negras and with capturing its king, known only as Ruler A.</title></g><g class="rf-ev"><line x1="267.5" x2="267.5" y1="160" y2="166"/><circle cx="267.5" cy="160" r="8"/><text x="267.5" y="164" text-anchor="middle">3</text><title>514: Knot-eye Jaguar I is taken captive by Ruler C of Piedras Negras; Stela 27, the earliest known from Yaxchilan, dates to the same year.</title></g><g class="rf-ev"><line x1="286.6" x2="286.6" y1="160" y2="166"/><circle cx="286.6" cy="160" r="8"/><text x="286.6" y="164" text-anchor="middle">4</text><title>526: K'inich Tatb'u Skull II is enthroned on 11 February and later captures the lord of Calakmul.</title></g><g class="rf-ev"><line x1="451.0" x2="451.0" y1="160" y2="166"/><circle cx="451.0" cy="160" r="8"/><text x="451.0" y="164" text-anchor="middle">5</text><title>629: Bird Jaguar III is enthroned as king of Yaxchilan.</title></g><g class="rf-ev"><line x1="534.1" x2="534.1" y1="160" y2="166"/><circle cx="534.1" cy="160" r="8"/><text x="534.1" y="164" text-anchor="middle">6</text><title>681: Itzamnaaj B'alam II is enthroned in October and rules for more than sixty years.</title></g><g class="rf-ev"><line x1="605.9" x2="605.9" y1="160" y2="166"/><circle cx="605.9" cy="160" r="8"/><text x="605.9" y="164" text-anchor="middle">7</text><title>726: Yaxchilan is defeated by its rival Piedras Negras, an event described on Piedras Negras Stela 8.</title></g><g class="rf-ev"><line x1="736.8" x2="736.8" y1="160" y2="166"/><circle cx="736.8" cy="160" r="8"/><text x="736.8" y="164" text-anchor="middle">8</text><title>808: K'inich Tatb'u Skull III marks his capture of K'inich Yat Ahk II, the last king of Piedras Negras.</title></g><text class="rf-axis" x="20" y="200">359 CE</text><text class="rf-axis" x="740" y="200" text-anchor="end">810 CE</text></svg><figcaption>Relative power on the Institute's 0–10 scale (each profile scaled to its own peak). Numbers mark the key events below.</figcaption></figure><ol class="rf-events"><li><span class="rf-year">359</span><span class="rf-text">Yopaat B'alam I is enthroned, most likely on 23 July, as the founder of a long dynasty.</span></li><li><span class="rf-year">460</span><span class="rf-text">King Moon Skull is credited with a victory over Piedras Negras and with capturing its king, known only as Ruler A.</span></li><li><span class="rf-year">514</span><span class="rf-text">Knot-eye Jaguar I is taken captive by Ruler C of Piedras Negras; Stela 27, the earliest known from Yaxchilan, dates to the same year.</span></li><li><span class="rf-year">526</span><span class="rf-text">K'inich Tatb'u Skull II is enthroned on 11 February and later captures the lord of <a class="enc-link" href="/encyclopedia/calakmul">Calakmul</a>.</span></li><li><span class="rf-year">629</span><span class="rf-text">Bird Jaguar III is enthroned as king of Yaxchilan.</span></li><li><span class="rf-year">681</span><span class="rf-text">Itzamnaaj B'alam II is enthroned in October and rules for more than sixty years.</span></li><li><span class="rf-year">726</span><span class="rf-text">Yaxchilan is defeated by its rival Piedras Negras, an event described on Piedras Negras Stela 8.</span></li><li><span class="rf-year">808</span><span class="rf-text">K'inich Tatb'u Skull III marks his capture of <a class="enc-link" href="/encyclopedia/kinich-yat-ahk-ii">K'inich Yat Ahk II</a>, the last king of Piedras Negras.</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="foundation">
+        <h2 class="profile-section-title">Foundation</h2>
+        <div class="profile-section-body"><p>Yaxchilan stands on the south bank of the <a class="enc-link" href="/encyclopedia/usumacinta-river">Usumacinta River</a>, in what is now Ocosingo Municipality in the state of <a class="enc-link" href="/encyclopedia/chiapas">Chiapas</a>, <a class="enc-link" href="/encyclopedia/mexico">Mexico</a>, at the apex of a horseshoe-shaped meander. The loop defends the site on all sides except for a narrow land approach from the south. The city has its origins in the Preclassic Period, and epigraphers think its ancient name was probably the same as that of its realm, Pa' Chan, meaning "Cleft (or broken) Sky".</p><p>The known history of Yaxchilan starts with the enthronement of Yopaat B'alam I, most likely on 23 July 359, when the city was still a minor site. He was the founder of a long dynasty. Hieroglyphic inscriptions dating to the Late Classic describe a series of wars in the Early Classic between the city and its neighbours. K'inich Tatb'u Skull I, who ruled in the early 5th century, was the first Yaxchilan ruler recorded as taking a rival king as a war captive, King Bird Jaguar of Bonampak. A large part of what is known of the Classic Period history comes from the texts of the kings of the Late Classic apogee, and some retrospective inscriptions appear to have been used to rewrite the dynastic history to suit King <a class="enc-link" href="/encyclopedia/yaxuun-bahlam-iv">Bird Jaguar IV</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="socioeconomy">
+        <h2 class="profile-section-title">Socioeconomy</h2>
+        <div class="profile-section-body"><p>Control of the Usumacinta mattered to the city's rulers. Yaxchilan and its rival Piedras Negras were already struggling to dominate the Usumacinta trade route by the fifth century, and the great building programme that Itzamnaaj B'alam II began after 726 may indicate more lucrative control of riverine trade as well as greater political independence. Yaxchilan lies 40 kilometres upriver from Piedras Negras, 21 kilometres from Bonampak and 80 kilometres downriver from the Maya site Altar de Sacrificios.</p><p>The city was a large centre. Palaces and temples border a large plaza upon a terrace above the river, and the architectural remains extend across the higher terraces and the hills to the south. The major groups are the Central Acropolis, the West Acropolis and the South Acropolis, which occupies the highest part of the site. The site is aligned with the river, which at times gave major structures, such as the two ballcourts, unconventional orientations. Structure 33, probably dedicated in 756, overlooked the plaza and the river and would have been prominent to river traffic in the 8th century.</p><p>The city is known for the quantity of its sculpture: monolithic carved stelae and narrative stone reliefs on lintels spanning temple doorways. Over 120 inscriptions have been identified on its monuments. Lintel 24 retains traces of red and blue pigments.</p></div>
+      </div>
+      <div class="profile-section-block" id="military">
+        <h2 class="profile-section-title">Military</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/calakmul"><img src="/images/encyclopedia/calakmul.jpg" alt="Calakmul" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/calakmul">Calakmul</a><span class="profile-section-fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Pirámides_de_Calakmul.JPG" target="_blank" rel="noopener">PashiX, CC BY-SA 4.0</a></span></figcaption></figure>
+        <div class="profile-section-body"><p>Warfare runs through the city's recorded history, and most of it is known from texts carved on its own and its rivals' monuments. Yaxchilan kings took captives from Bonampak, Piedras Negras, Lakamtuun, Lacanha, Hix Witz and B'uktunn. Moon Skull was credited with a victory over Piedras Negras in 460 and the capture of its king, Ruler A. Bird Jaguar II captured a <a class="enc-link" href="/encyclopedia/vassal">vassal</a> of the king of Piedras Negras around 478, and Knot-eye Jaguar I captured nobles from Bonampak, Piedras Negras and Tikal before his own capture in 514.</p><p>K'inich Tatb'u Skull II, enthroned on 11 February 526, captured lords from Bonampak and Lakamtuun, the lord of <a class="enc-link" href="/encyclopedia/calakmul">Calakmul</a>, one of the two great Maya powers of the Classic Period, and won a success against Tikal, the second. Knot-eye Jaguar II captured the lord of Lacanha in 564. Bird Jaguar III captured a lord of Hix Witz in 646 or 647. Itzamnaaj B'alam II took Aj Sak Ichiy Pat in 689, Aj K'an Usja of B'uktunn in 713 and Aj Popol Chay of Lacanha in 729; stelae near Structure 41 described his campaigns. Piedras Negras defeated Yaxchilan in 726 and took a sajal of Itzamnaaj B'alam II; the loss is absent from the inscriptions at Yaxchilan, which nonetheless make no false claim of victory. Yaxchilan retaliated in 759. Yaxchilan also warred with <a class="enc-link" href="/encyclopedia/palenque">Palenque</a> in 654.</p></div>
+      </div>
+      <div class="profile-section-block" id="governance">
+        <h2 class="profile-section-title">Governance &amp; Law</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/yaxuun-bahlam-iv"><img src="/images/encyclopedia/yaxuun-bahlam-iv.jpg" alt="Yaxuun B'ahlam IV" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/yaxuun-bahlam-iv">Yaxuun B'ahlam IV</a><span class="profile-section-fig-credit"><a href="https://commons.wikimedia.org/wiki/File:British_Museum_Yaxchilan_lintel_16.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a></span></figcaption></figure>
+        <div class="profile-section-body"><p>Yaxchilan was ruled by a dynasty of kings, and its texts name them in order. K'inich Tatb'u Skull II commissioned a series of lintels, including a dynastic list that gives information on the early kings; the eight lintels of Structure 12 record nine generations of rulers. Succession often passed from father to son: Lintel 2 shows <a class="enc-link" href="/encyclopedia/yaxuun-bahlam-iv">Bird Jaguar IV</a> with his son and heir, Shield Jaguar II, and Bird Jaguar IV is shown emulating events carried out by his father Itzamnaaj B'alam II. The kings' wives appear on the monuments: <a class="enc-link" href="/encyclopedia/lady-kabal-xook">Lady K'ab'al Xook</a> on Lintel 24, Lady Xook on Lintel 25 invoking the Vision Serpent to commemorate her husband's accession, and Lady Wak Tuun and Lady B'alam Mut in bloodletting rituals under Bird Jaguar IV.</p><p>Subordinate lords, called sajal, served the kings. Yaxchilan extended its kingdom to include La Pasadita and El Chicozapote, and at times Lacanha and Bonampak appear to have been under its domination. The murals at Bonampak's Structure I commemorate Yaxchilan's appointment of Chan Muwaan I as a subordinate ruler, and around 790 Shield Jaguar III oversaw the installation of Chan Muwaan II there. The kingdom's own rank was not fixed: Piedras Negras Panel 3 records that Yopaat B'alam II attended a ceremony in 749 honouring Itzam K'an Ahk II of Piedras Negras, which would indicate subordination to that king if Yopaat B'alam II was then king of Yaxchilan.</p></div>
+      </div>
+      <div class="profile-section-block" id="impact">
+        <h2 class="profile-section-title">Global &amp; Regional Impact</h2>
+        <div class="profile-section-body"><p>Yaxchilan was the dominant power of the <a class="enc-link" href="/encyclopedia/usumacinta-river">Usumacinta River</a> area and one of the most powerful Maya states along the river in the Late Classic Period. It dominated smaller sites such as Bonampak and had a long rivalry with Piedras Negras and, at least for a time, with Tikal; it was also a rival of <a class="enc-link" href="/encyclopedia/palenque">Palenque</a>. Architectural styles in the subordinate sites of the Usumacinta region show differences that mark a boundary between the kingdoms of Yaxchilan and Piedras Negras. A number of its stelae resemble those of Chinkultic, with scenes of rulers and subordinates on one side and military scenes on the other.</p><p>Its monuments reached beyond the river. Lintel 25 shows the Vision Serpent with a head from which emerges <a class="enc-link" href="/encyclopedia/tlaloc">Tlaloc</a>, a water god of the distant metropolis of Teotihuacan in the <a class="enc-link" href="/encyclopedia/valley-of-mexico">Valley of Mexico</a>. The sculpted lintels and stelae and their hieroglyphic texts became a source for modern scholars. <a class="enc-link" href="/encyclopedia/tatiana-proskouriakoff">Tatiana Proskouriakoff</a> used the inscriptions of Yaxchilan in pioneering work on deciphering <a class="enc-link" href="/encyclopedia/maya-script">Maya writing</a> and identified the glyphs for death, capture and captor; Peter Mathews and others have since expanded on her work. Lintels 24 and 25 are among the finest relief sculpture surviving in the Maya region, and Lintel 24 is regarded as a masterpiece of Maya art.</p></div>
+      </div>
+      <div class="profile-section-block" id="decline">
+        <h2 class="profile-section-title">Decline &amp; Fall</h2>
+        <div class="profile-section-body"><p>Little is known of the city from 537 to 629, although four kings are known to have reigned in that period, and the lack of an inscribed history may mean that Yaxchilan had fallen under a more powerful neighbour such as Piedras Negras, <a class="enc-link" href="/encyclopedia/palenque">Palenque</a> or Toniná. Structure 23, built under Itzamnaaj B'alam II, was the first major construction after a lapse of 150 years. After the peak under Itzamnaaj B'alam II and <a class="enc-link" href="/encyclopedia/yaxuun-bahlam-iv">Bird Jaguar IV</a>, the record of the dynasty thins: no records of the reign of Yopaat B'alam II exist at Yaxchilan, which suggests that any records were later destroyed if he ruled there.</p><p>The dynasty lasted into the early 9th century. In 808 K'inich Tatb'u Skull III marked his capture of <a class="enc-link" href="/encyclopedia/kinich-yat-ahk-ii">K'inich Yat Ahk II</a>, the last king of Piedras Negras, an event that probably represented the final overthrow of Yaxchilan's long-running enemy, ending dynastic rule there and destroying that city as a capital. Lintel 10, dated 808, is the last known monument at Yaxchilan.</p><p>The first published mention of the ruins seems to be a brief one by Juan Galindo in 1833. Alfred Maudslay and Désiré Charnay arrived within days of each other in 1882, and the <a class="enc-link" href="/encyclopedia/british-museum">British Museum</a> acquired lintels removed from the site. Some <a class="enc-link" href="/encyclopedia/lacandon-maya">Lacandon Maya</a> still make pilgrimages to Yaxchilan to carry out rituals to the Maya gods.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Yaxchilan was a Maya <a class="enc-link" href="/encyclopedia/city-state">city-state</a> on the <a class="enc-link" href="/encyclopedia/usumacinta-river">Usumacinta River</a>, ruled from 359 by a long dynasty. It reached its greatest power under Itzamnaaj B'alam II and <a class="enc-link" href="/encyclopedia/yaxuun-bahlam-iv">Bird Jaguar IV</a>, dominated Bonampak and fought Piedras Negras for the river trade route, and left carved lintels and stelae that record its kings.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="yaxchilan"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"King Moon Skull is credited with a victory over Piedras Negras and with capturing its king, known only as Ruler A.","o":["460","526","808","681"],"a":0,"w":"460: King Moon Skull is credited with a victory over Piedras Negras and with capturing its king, known only as Ruler A.."},{"p":"Which came first?","q":"","o":["Itzamnaaj B'alam II is enthroned in October and rules for more than sixty years.","King Moon Skull is credited with a victory over Piedras Negras and with capturing its king, known only as Ruler A."],"a":1,"w":"681: Itzamnaaj B'alam II is enthroned in October and rules for more than sixty years. · 460: King Moon Skull is credited with a victory over Piedras Negras and with capturing its king, known only as Ruler A.."},{"p":"Which city was a capital of Yaxchilan?","q":"","o":["Yaxchilan","Huacas de Moche","Tikal","Waka'"],"a":0,"w":"Capital: Yaxchilan, on the Usumacinta River (probably Pa' Chan, \"Cleft (or broken) Sky\")."},{"p":"Who founded Yaxchilan?","q":"","o":["Bʼalaj Chan Kʼawiil","Yopaat B'alam I","Ce Acatl Topiltzin Quetzalcoatl","Yax Ehb Xook"],"a":1,"w":"Founder: Yopaat B'alam I, enthroned most likely on 23 July 359."},{"p":"In which year?","q":"Itzamnaaj B'alam II is enthroned in October and rules for more than sixty years.","o":["808","629","359","681"],"a":3,"w":"681: Itzamnaaj B'alam II is enthroned in October and rules for more than sixty years.."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Carolyn E. Tate, Yaxchilan: The Design of a Maya Ceremonial City (University of Texas Press, 1992)</li>
+        <li>Simon Martin, Chronicle of the Maya Kings and Queens: Deciphering the Dynasties of the Ancient Maya (Thames &amp; Hudson, 2000)</li>
+      </ul>
+    </div>
+
+    <section class="mini-connections" id="connections" aria-labelledby="mini-cx-title" hidden>
+      <p class="profile-references-title" id="mini-cx-title">Connections</p>
+      <div class="cx-map" id="mini-cx" data-id="yaxchilan"></div>
+      <a class="mini-connections-more" href="/connections#yaxchilan">Open the full connections map →</a>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Related states and empires</p>
+      <div class="related-grid"><a class="related-card" href="/empire/tikal"><img src="/logos/thumbs/Tikal.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Tikal</span><span class="related-card-dates">90 CE – 900 CE</span></a><a class="related-card" href="/empire/moche"><img src="/logos/thumbs/Moche.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Moche</span><span class="related-card-dates">100 CE – 800 CE</span></a><a class="related-card" href="/empire/el-peru-waka"><img src="/logos/thumbs/El%20Per%C3%BA-Waka'.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">El Perú-Waka'</span><span class="related-card-dates">350 CE – 800 CE</span></a><a class="related-card" href="/empire/kingdom-of-kaan"><img src="/logos/thumbs/Kingdom%20of%20Kaan.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kingdom of Kaan</span><span class="related-card-dates">400 CE – 900 CE</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/empire/el-peru-waka"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/El%20Per%C3%BA-Waka'.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">El Perú-Waka'</span><span class="related-card-dates">350 CE – 800 CE</span></a><a class="related-card" href="/empire/hunnic-empire"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Hunnic%20Empire.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hunnic Empire</span><span class="related-card-dates">370 CE – 469 CE</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script src="/epoch-stats.js?v=4"></script>
+<script src="/connections-map.js?v=15" defer></script>
+<script>window.addEventListener("load",function(){var el=document.getElementById("mini-cx"),sec=document.getElementById("connections");if(!el||!window.ConnectionsMap||!("IntersectionObserver" in window))return;sec.hidden=false;var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();ConnectionsMap.load().then(function(){if(!ConnectionsMap.degree(el.dataset.id)){sec.hidden=true;return;}ConnectionsMap.render(el,el.dataset.id,{compact:true,onSelect:function(id){location.href="/connections#"+id;}});});},{rootMargin:"600px"});io.observe(sec);});</script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Yaxchilan",slug="yaxchilan",url="https://the-epoch-institute.org/empire/yaxchilan";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Yaxchilan on The Epoch Institute — detailed civilisational history and power trajectory data. https://the-epoch-institute.org/empire/yaxchilan #history #empires #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/empire/yaxchilan"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Yaxchilan",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Yaxchilan",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

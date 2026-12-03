@@ -116,7 +116,7 @@
 initNav('today');
 
 var cachedDays    = {};     // day key -> data/days/<mm-dd>.json: { events, hero, pic, intl }
-var DAYS_V        = 'f249d747d0';    // stamped by scripts/build-pages.ps1
+var DAYS_V        = 'bcb9fcbed7';    // stamped by scripts/build-pages.ps1
 var dayHero       = -1;
 var dayPic        = null;
 var currentDay    = null;

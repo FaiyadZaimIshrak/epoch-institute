@@ -1125,7 +1125,27 @@ var EMPIRE_STATS_BY_NAME = {
   'Southern Xiongnu': { rank:480, overall:2.9, tags:['Nomadic','Tribal','Military'],
     stats:{ militaryPower:3, territorialReach:2, economicStrength:2, tradeNetworks:3, administrativeSophistication:3, culturalIntellectualOutput:1, institutionalLongevity:4, historicalInfluence:5 } },
   'Spanish Florida': { rank:362, overall:3.8, tags:['Colonial','Military','Religious'],
-    stats:{ militaryPower:3, territorialReach:4, economicStrength:2, tradeNetworks:3, administrativeSophistication:4, culturalIntellectualOutput:3, institutionalLongevity:6, historicalInfluence:5 } }
+    stats:{ militaryPower:3, territorialReach:4, economicStrength:2, tradeNetworks:3, administrativeSophistication:4, culturalIntellectualOutput:3, institutionalLongevity:6, historicalInfluence:5 } },
+  'Hammadid emirate': { rank:183, overall:4.8, tags:['Commercial','Dynastic','Military'],
+    stats:{ militaryPower:4, territorialReach:4, economicStrength:5, tradeNetworks:6, administrativeSophistication:5, culturalIntellectualOutput:6, institutionalLongevity:4, historicalInfluence:4 } },
+  'Tulunid emirate': { rank:283, overall:4.1, tags:['Military','Dynastic','River'],
+    stats:{ militaryPower:5, territorialReach:4, economicStrength:5, tradeNetworks:4, administrativeSophistication:5, culturalIntellectualOutput:5, institutionalLongevity:1, historicalInfluence:4 } },
+  'Rustamid imamate': { rank:444, overall:3.3, tags:['Religious','Theocratic','Trade'],
+    stats:{ militaryPower:2, territorialReach:3, economicStrength:4, tradeNetworks:5, administrativeSophistication:2, culturalIntellectualOutput:4, institutionalLongevity:3, historicalInfluence:3 } },
+  'Zayyanid Kingdom of Tlemcen': { rank:283, overall:4.1, tags:['Commercial','Caravan','Dynastic'],
+    stats:{ militaryPower:3, territorialReach:3, economicStrength:5, tradeNetworks:6, administrativeSophistication:3, culturalIntellectualOutput:5, institutionalLongevity:5, historicalInfluence:3 } },
+  'Wattasid Sultanate': { rank:519, overall:2.6, tags:['Dynastic','Tribal','Religious'],
+    stats:{ militaryPower:2, territorialReach:3, economicStrength:3, tradeNetworks:3, administrativeSophistication:3, culturalIntellectualOutput:2, institutionalLongevity:2, historicalInfluence:3 } },
+  'Ottoman Egypt': { rank:241, overall:4.4, tags:['Imperial','Military','Dynastic'],
+    stats:{ militaryPower:4, territorialReach:4, economicStrength:5, tradeNetworks:5, administrativeSophistication:4, culturalIntellectualOutput:4, institutionalLongevity:5, historicalInfluence:4 } },
+  'Yaxchilan': { rank:334, overall:3.9, tags:['Dynastic','River','Military'],
+    stats:{ militaryPower:4, territorialReach:3, economicStrength:3, tradeNetworks:3, administrativeSophistication:3, culturalIntellectualOutput:7, institutionalLongevity:4, historicalInfluence:4 } },
+  'Dos Pilas': { rank:461, overall:3.1, tags:['Military','Dynastic','River'],
+    stats:{ militaryPower:5, territorialReach:3, economicStrength:3, tradeNetworks:3, administrativeSophistication:3, culturalIntellectualOutput:4, institutionalLongevity:1, historicalInfluence:3 } },
+  'Kingdom of Kaan': { rank:108, overall:5.4, tags:['Dynastic','Military','Imperial'],
+    stats:{ militaryPower:7, territorialReach:5, economicStrength:5, tradeNetworks:5, administrativeSophistication:5, culturalIntellectualOutput:6, institutionalLongevity:4, historicalInfluence:6 } },
+  'Sicán': { rank:241, overall:4.4, tags:['Theocratic','Mining','Cultural'],
+    stats:{ militaryPower:3, territorialReach:3, economicStrength:5, tradeNetworks:6, administrativeSophistication:4, culturalIntellectualOutput:6, institutionalLongevity:5, historicalInfluence:3 } }
 };
 
 // ── Renderer ─────────────────────────────────────────────────────────────────

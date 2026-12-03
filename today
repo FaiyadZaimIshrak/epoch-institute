@@ -85,7 +85,7 @@
 
 <script src="/shared-nav.js"></script>
 <script>initNav('today');</script>
-<script>var TODAY_DAYS_V = 'f249d747d0', NOW_SRC = '/data/now.json?v=8da2d879c1';</script>
+<script>var TODAY_DAYS_V = 'bcb9fcbed7', NOW_SRC = '/data/now.json?v=2e337bebff';</script>
 <script src="/today.js?v=fb886d11f8"></script>
 <script src="/now.js?v=c2dd4fc8be"></script>
 </body>
