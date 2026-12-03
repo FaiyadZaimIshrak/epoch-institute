@@ -4162,6 +4162,38 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
   a book about them (Huế's only on the battle of 1968).
 - 235 unconfirmed well-known entries have no article of their own (the "factor" entries, broader articles, namesakes).
 
+## Great Lives of women (wave lives5, 2 Dec 2026; 152 lives, 1,329 profiles)
+The site check of 2 Dec found only about 19 of the 128 Great Lives were women. 24 more, weighted to the thin regions:
+Enheduanna, Nefertiti, Zenobia, Shajar al-Durr, Taytu Betul, Wangari Maathai, Funmilayo Ransome-Kuti, Seondeok of Silla,
+Li Qingzhao, Sorghaghtani Beki, Razia Sultan, Nur Jahan, Ahilyabai Holkar, Kartini, Indira Gandhi, Hürrem Sultan, Eleanor
+of Aquitaine, Hildegard of Bingen, Mary Wollstonecraft, Florence Nightingale, Sojourner Truth, Sacagawea, Eva Perón, Kate
+Sheppard. Files: scripts/kinds/lives5/ (list, out, wp, wpj, excl1.tsv, excl2.tsv, section-picks.json, l5-picks.js) and
+scripts/kinds/src/<slug>.json; the work folder %LOCALAPPDATA%\epoch-tools\lives5 (JOB-LIFE.md, fix-life1.js, fix-life2.js,
+refs.js, the scans and contact sheets).
+- **Written** as lives4 (one Sonnet writer, one saved article, check-drafts.js, the editor's read and exact pairs). Taytu
+  Betul and Li Qingzhao had thin English articles: written from the English joined to the French, Italian and German, or
+  the Chinese article (wpj/), and sent back once for speaking of their sources. Skipped as too thin: Ban Zhao, Sālote
+  Tupou III, Kaʻahumanu. Li Qingzhao's first poem is named "Ru meng ling" only: its English title "A Dream Song" linked
+  the Song dynasty.
+- **Entries:** five lives had none (make-work-entries.js, person): Taytu Betul, Wangari Maathai, Funmilayo Ransome-Kuti,
+  Kartini (with "pictures" rows) and Sacagawea (no likeness exists).
+- **Emblems:** the entry's portrait cropped (life-emblems.ps1; Sorghaghtani's from the Rashid al-Din miniature by a crop of
+  its own, the work folder's crop-emblems.ps1); the name in its own script where no likeness of the time exists (شجر الدر,
+  رضیه: Razia's entry picture is a miniature of about 1800; 善德, 李清照, अहिल्या); a letter for Indira Gandhi (no free
+  picture), Sacagawea and Eleanor (her Fontevraud effigy is too small and side-on to read as a seal).
+- **Links:** 37 exclusions (Frances as France, David Ruggles and Governor David Boyle as King David, Pope Eugenius III as the
+  emperor of 392, Fort Manuel Lisa as the fort at Kochi, the Salihiyya mamluks as the Sufi order, Feroze Gandhi as the
+  Mahatma, Raj Narain as the Raj, "Haseki Sultan" and the Mughal women's names as the sultan's title, Queen Maya of Silla as
+  the Buddha's mother, Mount Cadmus as the hero, the Pampas as Adikavi Pampa, the ship Matoaka as Pocahontas). Seven
+  profiles name the new entries; four were rescanned (Adwa, Addis Ababa, Menelik II, Mau Mau).
+- **Pictures:** 72 section pictures on 22 lives in three rounds (no logos, generic terms, later imagined portraits, present-day
+  leaders; the Mazar-e-Quaid offered for Debal); none fit Hildegard or Li Qingzhao. Home pictures for 20.
+- **Whose Life?** (make-whose-life.js): a whole name inside a longer one or given as a name is boxed ("the Sacagawea River",
+  "the Eva Perón Foundation", "the pharaoh Neferneferuaten", "art name Yi'an Jushi"), as is the second half of a joined name
+  (Ransome-Kuti); "with" is no name word (the Lady with the Lamp); Holkar is always boxed.
+- **profile-section-sources.js with profile names now keeps the other profiles** (a run for these 24 had written a file of
+  them alone; the committed rows were merged back).
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).

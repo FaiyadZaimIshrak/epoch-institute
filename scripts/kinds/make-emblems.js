@@ -110,6 +110,12 @@ const EMBLEMS = [
   // the profiles held back in the waves of 23 Nov 2026 and written from a second source (24 Nov): Juche the first syllable of
   // its own name in Hangul; letters for the two religions and for Adrianople, whose entry picture is a map
   ['Juche', '주', 'Batang, "Malgun Gothic", serif', 220], ['Inca religion', 'I'], ['Serer religion', 'S'], ['Battle of Adrianople', 'A'],
+  // lives of women (2 Dec 2026) with no likeness of their own time: the name in its own script (Shajar al-Durr's entry
+  // picture is two coins, Razia's a miniature of about 1800), else the initial (Sacagawea, Indira Gandhi: no free picture)
+  ['Shajar al-Durr', 'شجر الدر', '"Segoe UI", Tahoma, sans-serif', 96], ['Razia Sultan', 'رضیه', '"Segoe UI", Tahoma, sans-serif', 140],
+  ['Seondeok of Silla', '善德', 'serif-cjk', 170], ['Li Qingzhao', '李清照', 'serif-cjk', 120],
+  ['Ahilyabai Holkar', 'अहिल्या', 'Nirmala UI, Mangal, sans-serif', 110], ['Indira Gandhi', 'I'], ['Sacagawea', 'S'],
+  ['Eleanor of Aquitaine', 'E'],   // her entry picture, the Fontevraud effigy, is too small and side-on to read as a seal
 ];
 const argv = process.argv.slice(2), sheet = (argv.find(a => a.startsWith('--sheet=')) || '').slice(8);
 // --initial: a name not in EMBLEMS gets the monogram of its first distinctive word (the Kingdom of Kano: K), as the

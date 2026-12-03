@@ -118,7 +118,11 @@ async function wikitext(key, title) {
     rep.push(by + '\t' + e.name + '\t' + c.t + '\t' + Object.entries(res).map(([k, v]) => k + ':' + v.w.length).join(' '));
     if (nArt % 50 === 0) process.stderr.write(nArt + ' articles read\n');
   }
-  fs.writeFileSync(OUT, '// Written by scripts/tools/profile-section-sources.js: the works the Wikipedia article on a profile\'s subject cites in\n// the sections that match each section of the profile (scholarly publishers only)\nconst SECTION_SOURCES = ' + JSON.stringify(out).replace(/\},"/g, '},\n"') + ';\n');
+  // with profile names given, the others keep what the file holds (2 Dec 2026: a run for 24 new lives had wiped the rest)
+  let all = out;
+  if (names.length && fs.existsSync(OUT)) { const was = new Function(fs.readFileSync(OUT, 'utf8') + ';return SECTION_SOURCES')(); all = {};
+    for (const e of SD.EMPIRES) { if (names.includes(e.name)) { if (out[e.name]) all[e.name] = out[e.name]; } else if (was[e.name]) all[e.name] = was[e.name]; } }
+  fs.writeFileSync(OUT, '// Written by scripts/tools/profile-section-sources.js: the works the Wikipedia article on a profile\'s subject cites in\n// the sections that match each section of the profile (scholarly publishers only)\nconst SECTION_SOURCES = ' + JSON.stringify(all).replace(/\},"/g, '},\n"') + ';\n');
   if (process.argv.includes('--report')) console.log(rep.join('\n'));
   console.log(nArt + ' articles read (' + guessed + ' found by the profile\'s name, ' + refused + ' refused), ' + nProf + ' profiles with sources, ' + nSec + ' sections');
 })().catch(e => { console.error(e); process.exit(1); });

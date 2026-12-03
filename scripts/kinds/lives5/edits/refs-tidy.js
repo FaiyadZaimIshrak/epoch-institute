@@ -1,0 +1,4 @@
+// Tidies four reference slips that refs.js prints as the articles give them.
+const fs=require('fs'),path=require('path'),D=path.join(__dirname,'out');
+const P=[['Radical utu : critical ideas and ideals of Wangari Muta Maathai','Radical Utu: Critical Ideas and Ideals of Wangari Muta Maathai'],['(New York Basic Books, 2017)','(Basic Books, 2017)'],['(I. B. Tauris & Company, Limited., 2017)','(I. B. Tauris, 2017)'],['Indira: the life of Indira Nehru Gandhi','Indira: The Life of Indira Nehru Gandhi']];
+let n=0;for(const f of fs.readdirSync(D)){const p=path.join(D,f),j=JSON.parse(fs.readFileSync(p,'utf8'));let ch=0;j.references=(j.references||[]).map(r=>{for(const [a,b] of P)if(r.includes(a)){r=r.replace(a,b);ch++;}return r;});if(ch){n+=ch;fs.writeFileSync(p,JSON.stringify(j,null,1)+'\n');}}console.log(n+' tidied');

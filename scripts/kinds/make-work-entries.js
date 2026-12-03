@@ -42,6 +42,12 @@ const WORKS = {
   'Himeji Castle': ['himeji-castle', 'monument', '1333–1609', [['Himeji Castle', 0]]],
   // a great life without an entry (lives4): the fifth field makes the entry a person
   'Truganini': ['truganini', '', 'c. 1812–1876', [['Truganini', 0]], 'person'],
+  // lives5 (2 Dec 2026): five women of the fifth wave of great lives without an entry
+  'Taytu Betul': ['taytu-betul', '', 'c. 1851–1918', [['Taytu Betul', 0], ['Empress Taytu', 0], ['Taitu Betul', 0]], 'person'],
+  'Wangari Maathai': ['wangari-maathai', '', '1940–2011', [['Wangari Maathai', 0], ['Wangarĩ Maathai', 0]], 'person'],
+  'Funmilayo Ransome-Kuti': ['funmilayo-ransome-kuti', '', '1900–1978', [['Funmilayo Ransome-Kuti', 0], ['Funmilayo Ransome Kuti', 0]], 'person'],
+  'Kartini': ['kartini', '', '1879–1904', [['Kartini', 0]], 'person'],
+  'Sacagawea': ['sacagawea', '', 'c. 1788–c. 1812', [['Sacagawea', 0], ['Sakakawea', 0]], 'person'],
   'I Ching': ['i-ching', 'text', '10th–4th century BCE', [['I Ching', 0], ['Book of Changes', 0], ['Classic of Changes', 0], ['Zhou yi', 0], ['Zhouyi', 0]]],
 };
 function lede(t) {

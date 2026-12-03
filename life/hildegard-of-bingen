@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Hildegard of Bingen: Life, Deeds and Legacy — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Hildegard of Bingen (c. 1098–1179) was a German Benedictine abbess, writer and composer of the High Middle Ages who recorded her visions in works of…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Hildegard of Bingen: Life, Deeds and Legacy — The Epoch Institute">
+<meta property="og:description" content="Hildegard of Bingen (c. 1098–1179) was a German Benedictine abbess, writer and composer of the High Middle Ages who recorded her visions in works of…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/life/hildegard-of-bingen">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/hildegard-of-bingen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/hildegard-of-bingen.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/life/hildegard-of-bingen">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Great lives","item":"https://the-epoch-institute.org/profiles?kind=life"},{"@type":"ListItem","position":4,"name":"Hildegard of Bingen"}]},{"@type":"Article","headline":"Hildegard of Bingen","description":"Hildegard of Bingen (c. 1098–1179) was a German Benedictine abbess, writer and composer of the High Middle Ages who recorded her visions in works of…","url":"https://the-epoch-institute.org/life/hildegard-of-bingen","mainEntityOfPage":"https://the-epoch-institute.org/life/hildegard-of-bingen","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Hildegard of Bingen"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/hildegard-of-bingen.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=life">Great lives</a></li><li aria-current="page">Hildegard of Bingen</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Hildegard%20of%20Bingen.png" alt="Hildegard of Bingen" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Life · Europe</p>
+        <h1 class="profile-detail-name">Hildegard of Bingen</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 1098 CE – 1179 CE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Born</span><span class="info-stat-val">around 1098; daughter of Mechtild of Merxheim-Nahet and Hildebert of Bermersheim, a family of the free lower nobility in the service of Count Meginhard of Sponheim; traditionally considered the youngest of ten children, though records name only seven older siblings</span></div>
+          <div class="info-stat"><span class="info-stat-label">Died</span><span class="info-stat-val">17 September 1179, at Rupertsberg; her sisters said they saw two streams of light appear in the skies and cross over the room where she lay</span></div>
+          <div class="info-stat"><span class="info-stat-label">Who they were</span><span class="info-stat-val">Benedictine nun at Disibodenberg from 1112 (the date is debated); elected magistra of its women's community in 1136; founder of the monasteries of Rupertsberg (1150) and Eibingen (1165); named a Doctor of the Church by Pope Benedict XVI in 2012</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">her visionary theology in Scivias, Liber Vitae Meritorum and Liber Divinorum Operum; the Symphonia and the Ordo Virtutum; nearly 400 surviving letters; preaching tours in <a class="enc-link" href="/encyclopedia/germany">Germany</a>; the medical works Physica and Causae et Curae; the invented Lingua ignota</span></div>
+        </div>
+        <p class="empire-meta">7 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Offered as a child to the Benedictine monastery at Disibodenberg, Hildegard was elected magistra of its women's community in 1136 and, against her abbot's wishes, led her nuns to a new monastery at Rupertsberg in 1150.</li><li>She said she had seen a light from the age of three, and in 1141 received what she believed was God's instruction to write down her visions; Pope Eugenius III's commission at <a class="enc-link" href="/encyclopedia/trier">Trier</a> in 1148 found them authentic.</li><li>Her surviving work includes three volumes of visionary theology, more chants than any other composer of the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>, nearly 400 letters and two volumes on natural medicine.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>More chants survive by Hildegard than by any other composer of the entire <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>, and she is one of the few known composers to have written both the music and the words.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">c. 1098</span><span class="rf-text">Hildegard is born into a family of the free lower nobility in the service of Count Meginhard of Sponheim</span></li><li><span class="rf-year">1112</span><span class="rf-text">She receives her vows with Jutta from <a class="enc-link" href="/encyclopedia/bishop">Bishop</a> <a class="enc-link" href="/encyclopedia/otto-of-bamberg">Otto of Bamberg</a> on All Saints Day and is enclosed at Disibodenberg, although some scholars place her entry earlier</span></li><li><span class="rf-year">1136</span><span class="rf-text">She is elected magistra of the women's community at Disibodenberg after Jutta's death</span></li><li><span class="rf-year">1141</span><span class="rf-text">She receives a vision she believed to be an instruction from God to write down what she saw and heard</span></li><li><span class="rf-year">1148</span><span class="rf-text">Portions of Scivias are read to Pope Eugenius III at the Synod of <a class="enc-link" href="/encyclopedia/trier">Trier</a>, and he sends her his blessing</span></li><li><span class="rf-year">1150</span><span class="rf-text">She moves with about 20 nuns to the monastery of St. Rupertsberg</span></li><li><span class="rf-year">1165</span><span class="rf-text">She founds a second monastery for her nuns at Eibingen</span></li><li><span class="rf-year">1179</span><span class="rf-text">She dies at Rupertsberg on 17 September</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="early">
+        <h2 class="profile-section-title">Early Life</h2>
+        <div class="profile-section-body"><p>Hildegard was born around 1098. Her parents were Mechtild of Merxheim-Nahet and Hildebert of Bermersheim, a family of the free lower nobility in the service of Count Meginhard of Sponheim. Sickly from birth, she is traditionally considered their youngest and tenth child, though records show only seven older siblings. In her Vita she states that she experienced visions from a very young age; she said she first saw "The Shade of the Living Light" (umbra viventis lucis) at the age of three and by the age of five began to understand that these were visions.</p><p>Perhaps because of her visions, or as a method of political positioning, or both, her parents offered her as an oblate to the Benedictine monastery at Disibodenberg, recently reformed. Her Vita says she was eight when she was professed with Jutta, the daughter of Count Stephan II of Sponheim, who was about six years older. Jutta's enclosure is known to have been in 1112, when Hildegard would have been 14, and <a class="enc-link" href="/encyclopedia/bishop">Bishop</a> <a class="enc-link" href="/encyclopedia/otto-of-bamberg">Otto of Bamberg</a> received their vows on All Saints Day that year. Some scholars speculate that she was placed in Jutta's care at eight and the two enclosed together six years later; the date is debated.</p><p>They formed the core of a growing community of women attached to the monks' monastery, a female hermitage known as a Frauenklause. Hildegard states that Jutta taught her to read and write but was unlearned and could not teach her sound Biblical interpretation. She probably helped Jutta recite the psalms, work in the garden and tend the sick and Volmar, a visitor, may have taught her psalm notation.</p></div>
+      </div>
+      <div class="profile-section-block" id="rise">
+        <h2 class="profile-section-title">Rise</h2>
+        <div class="profile-section-body"><p>When Jutta died in 1136, Hildegard was unanimously elected magistra of the community by her fellow nuns. Abbot Kuno of Disibodenberg asked her to be prioress, which would have kept the nuns under his authority. Wanting more independence for herself and her nuns, she asked to move them to Rupertsberg, a move toward poverty from a stone complex to a temporary dwelling. When Kuno declined, she went over his head and received the approval of Archbishop Henry I of <a class="enc-link" href="/encyclopedia/mainz">Mainz</a>.</p><p>Kuno did not relent until Hildegard was stricken by an illness that left her paralysed and unable to leave her bed, which she attributed to God's unhappiness that she had not obeyed his orders to move her nuns. Only when the abbot himself could not move her did he grant the nuns their own monastery. She and about 20 nuns moved to St. Rupertsberg in 1150, with Volmar as provost, confessor and scribe. In 1165 she founded a second monastery for her nuns at Eibingen.</p><p>In 1141, at 42, she received a vision she believed to be an instruction from God to "write down that which you see and hear". She hesitated and became physically ill, and wrote in Scivias that she began only when laid low by sickness and urged by Richardis von <a class="enc-link" href="/encyclopedia/stade">Stade</a>. Between November 1147 and February 1148 Pope Eugenius heard of her writings at the synod in <a class="enc-link" href="/encyclopedia/trier">Trier</a>. A commission sent to Disibodenberg found the visions authentic, and portions of the unfinished Scivias were read to him, after which he sent her a letter with his blessing. This blessing was later construed as papal approval for all her wide-ranging theological activities.</p></div>
+      </div>
+      <div class="profile-section-block" id="deeds">
+        <h2 class="profile-section-title">What They Did</h2>
+        <div class="profile-section-body"><p>Hildegard's most significant works were three volumes of visionary theology, in each of which she first describes a vision and then interprets it in the words of the "voice of the Living Light". Scivias ("Know the Ways"), composed 1142 to 1151, records 26 visions in three parts: the order of creation, the order of redemption, and the history of salvation told again as a building adorned with virtues. Liber Vitae Meritorum (1158 to 1163) treats the moral life as confrontations between virtues and vices, and includes one of the earliest descriptions of purgatory. Liber Divinorum Operum, begun around 1163 or 1164 and finished around 1172 or 1174, has ten cosmic visions and reads as an extended explication of the prologue to the <a class="enc-link" href="/encyclopedia/gospel-of-john">Gospel of John</a>.</p><p>She also composed. Besides the Ordo Virtutum, 69 compositions with their own poetic texts survive, gathered in a cycle called the Symphonia armoniae celestium revelationum: antiphons, hymns, sequences and responsories. Her music is monophonic and highly melismatic, and scholars describe soaring melodies that can push the boundaries of traditional Gregorian chant. The Ordo Virtutum, a morality play with music, is thought to have been composed as early as 1151 and is the earliest known surviving musical drama not attached to a liturgy. It would have been performed by and for her community, in which female Virtues restore the fallen to the faithful, and the Devil's part, probably played by Volmar, is spoken or shouted, not sung.</p></div><details class="sec-src"><summary>Sources for this section</summary><p class="sec-src-n">Works that Wikipedia&#8217;s article &#8220;Hildegard of Bingen&#8221; cites where it covers Works, Visionary theology, Music, Scientific and medicinal writings:</p><ul><li>Sarah L. Higley, Hildegard of Bingen's Unknown Language: An Edition, Translation, and Discussion (Palgrave Macmillan, 2007)</li><li>Beverly Lomer, Music, Rhetoric and the Sacred Feminine (Verlag Dr. Müller, 2009)</li><li>Michael Embach, Die Schriften Hildegards von Bingen: Studien zu ihrer Überlieferung und Rezeption im Mittelalter und in der Frühen Neuzeit (Akademie Verlag, 2003)</li><li>Anna Silvas, Jutta and Hildegard: The Biographical Sources (The Pennsylvania State University Press, 1999)</li></ul></details>
+      </div>
+      <div class="profile-section-block" id="opponents">
+        <h2 class="profile-section-title">Opponents &amp; Critics</h2>
+        <div class="profile-section-body"><p>Hildegard met resistance within the church. Abbot Kuno refused for a long time to let her community leave Disibodenberg. In 1151 her close friend and assistant Richardis von <a class="enc-link" href="/encyclopedia/stade">Stade</a> was elected abbess of a distant convent, to Hildegard's displeasure; in letters to church officials, including the Pope, to Richardis' family and to Richardis herself, Hildegard pleaded for her to stay, insisting that parting them was "not God's will". Richardis was moved, and a year later her brother wrote that she had died and met "a good Christian end"; Hildegard grieved and said she had cherished her with "divine love". Before Hildegard's own death the clergy of <a class="enc-link" href="/encyclopedia/mainz">Mainz</a> wanted to remove from the ground at Rupertsberg the body of a man who had died excommunicated. She refused, saying that to do so was a sin and that he had been reconciled to the church at his death.</p><p>Scholars disagree on several points. Maddocks holds that she probably learned simple <a class="enc-link" href="/encyclopedia/latin">Latin</a> and the faith but not the Seven Liberal Arts. Feminist scholars note that she called herself an unlearned woman incapable of Biblical exegesis and argue that this made her claim of divine origin for her writings more believable and gave her authority to speak. Of her invented language, Barbara Newman believes she used it to increase solidarity among her nuns; Sarah Higley notes there is no evidence she taught it and suggests it was meant for the whole abbey and perhaps the wider monastic world. The neurologist Oliver Sacks concluded that, in his opinion, her visions were migrainous.</p></div>
+      </div>
+      <div class="profile-section-block" id="last">
+        <h2 class="profile-section-title">Last Years</h2>
+        <div class="profile-section-body"><p>In her later decades Hildegard's reach grew beyond the cloister. She wrote one of the largest bodies of letters to survive from the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>, nearly 400, to correspondents from popes and emperors to abbots and abbesses, among them Eugene III, Anastasius IV, <a class="enc-link" href="/encyclopedia/suger">Abbot Suger</a>, Frederick I Barbarossa and <a class="enc-link" href="/encyclopedia/bernard-of-clairvaux">Bernard of Clairvaux</a>. She also made four preaching tours through <a class="enc-link" href="/encyclopedia/germany">Germany</a>, speaking to clergy and laity in chapter houses and in public and mainly denouncing clerical corruption and calling for reform; she preached publicly in 1160. Guibert of Gembloux wrote to her often and became her secretary after Volmar died in 1173.</p><p>Towards the end of her life she commissioned a richly decorated <a class="enc-link" href="/encyclopedia/manuscript">manuscript</a> of Scivias, the Rupertsberg Codex. The original has been lost since its evacuation to <a class="enc-link" href="/encyclopedia/dresden">Dresden</a> for safekeeping in 1945, but its images survive in a hand-painted facsimile from the 1920s. At the end of her life, and probably under her guidance, all her works were edited and gathered into a single manuscript, the Riesenkodex.</p><p>She died on 17 September 1179. Her sisters said they saw two streams of light appear in the skies and cross over the room where she lay dying. Her hagiography, the Vita Sanctae Hildegardis, was compiled after her death by the monk Theoderic of Echternach, who built on the Libellus begun by Godfrey of Disibodenberg and on sources left by Guibert of Gembloux, who had been invited to finish it but returned to his monastery.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>Her medical and natural writings, Physica and Causae et Curae, neither claim to rest on her visions. They came from her work in the monastery's herbal garden and infirmary and from the <a class="enc-link" href="/encyclopedia/latin">Latin</a> texts she read, and they use the humoral theory, ancient in origin, in her own arrangement. Physica is thought to contain the first recorded reference to hops in beer as a preservative. Her invented Lingua ignota consisted of about 1,000 nouns, and many constructed-language enthusiasts look on her as a medieval precursor.</p><p>The process of her canonisation was complicated and four attempts were not completed, but she was included in the Roman Martyrology at the end of the 16th century and listed as Saint Hildegard with her feast on 17 September. On 10 May 2012 Pope Benedict XVI extended her veneration to the entire <a class="enc-link" href="/encyclopedia/catholic-church">Catholic Church</a> by "equivalent canonization", and on 7 October 2012 named her a Doctor of the Church, citing "her holiness of life and the originality of her teaching". Several Anglican churches also commemorate her. Her relics are in the pilgrimage church at Eibingen.</p><p>Later ages have read her in new ways. Feminist scholars have taken interest in her, and her medical writing inspired Gottfried Hertzka's "Hildegard-Medicine" and the contemporary New Age movement reveres her as a mystic. Scholars of queer medieval studies suspect that her relationship with Richardis von <a class="enc-link" href="/encyclopedia/stade">Stade</a> may have been more than platonic. Recordings of her music have gained popularity since 1979.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Hildegard of Bingen (c. 1098–1179) was a Benedictine abbess who founded the monasteries of Rupertsberg and Eibingen and recorded her visions, which she and her church held to come from God, in three volumes of theology. She also composed chant, wrote letters and medical works, and was named a Doctor of the Church in 2012.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="hildegard-of-bingen"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"She receives a vision she believed to be an instruction from God to write down what she saw and heard","o":["1165","1136","1141","1150"],"a":2,"w":"1141: She receives a vision she believed to be an instruction from God to write down what she saw and heard."},{"p":"Which came first?","q":"","o":["She receives a vision she believed to be an instruction from God to write down what she saw and heard","She receives her vows with Jutta from Bishop Otto of Bamberg on All Saints Day and is enclosed at Disibodenberg, although some scholars place her entry earlier"],"a":1,"w":"1141: She receives a vision she believed to be an instruction from God to write down what she saw and heard · 1112: She receives her vows with Jutta from Bishop Otto of Bamberg on All Saints Day and is enclosed at Disibodenberg, although some scholars place her entry earlier."},{"p":"In which year?","q":"She founds a second monastery for her nuns at Eibingen","o":["1165","1112","1179","1141"],"a":0,"w":"1165: She founds a second monastery for her nuns at Eibingen."},{"p":"Which came first?","q":"","o":["She receives her vows with Jutta from Bishop Otto of Bamberg on All Saints Day and is enclosed at Disibodenberg, although some scholars place her entry earlier","She founds a second monastery for her nuns at Eibingen"],"a":0,"w":"1112: She receives her vows with Jutta from Bishop Otto of Bamberg on All Saints Day and is enclosed at Disibodenberg, although some scholars place her entry earlier · 1165: She founds a second monastery for her nuns at Eibingen."},{"p":"In which year?","q":"She is elected magistra of the women's community at Disibodenberg after Jutta's death","o":["1150","1148","1136","1141"],"a":2,"w":"1136: She is elected magistra of the women's community at Disibodenberg after Jutta's death."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Sarah L. Higley, Hildegard of Bingen's Unknown Language: An Edition, Translation, and Discussion (Palgrave Macmillan, 2007)</li>
+        <li>Anna Silvas, Jutta and Hildegard: The Biographical Sources (The Pennsylvania State University Press, 1999)</li>
+        <li>Sabina Flanagan, Hildegard of Bingen, 1098–1179: A Visionary Life (Routledge, 1989)</li>
+        <li>Fiona Maddocks, Hildegard of Bingen: The Woman of Her Age (Doubleday, 2001)</li>
+        <li>Barbara Newman, Voice of the Living Light (University of California Press, 1998)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other lifes</p>
+      <div class="related-grid"><a class="related-card" href="/life/li-qingzhao"><img src="/logos/thumbs/Li%20Qingzhao.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Li Qingzhao</span><span class="related-card-dates">1084 CE – c. 1155 CE</span></a><a class="related-card" href="/life/eleanor-of-aquitaine"><img src="/logos/thumbs/Eleanor%20of%20Aquitaine.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Eleanor of Aquitaine</span><span class="related-card-dates">c. 1124 CE – 1204 CE</span></a><a class="related-card" href="/life/averroes"><img src="/logos/thumbs/Averroes.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Averroes</span><span class="related-card-dates">1126 CE – 1198 CE</span></a><a class="related-card" href="/life/saladin"><img src="/logos/thumbs/Saladin.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Saladin</span><span class="related-card-dates">c. 1137 CE – 1193 CE</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/life/li-qingzhao"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Li%20Qingzhao.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Li Qingzhao</span><span class="related-card-dates">1084 CE – c. 1155 CE</span></a><a class="related-card" href="/life/eleanor-of-aquitaine"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Eleanor%20of%20Aquitaine.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Eleanor of Aquitaine</span><span class="related-card-dates">c. 1124 CE – 1204 CE</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Hildegard of Bingen",slug="hildegard-of-bingen",url="https://the-epoch-institute.org/life/hildegard-of-bingen";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Hildegard of Bingen on The Epoch Institute — life, deeds and legacy. https://the-epoch-institute.org/life/hildegard-of-bingen #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/life/hildegard-of-bingen"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Hildegard of Bingen",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Hildegard of Bingen",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

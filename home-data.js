@@ -1225,7 +1225,27 @@ var HOME_PICS = {
   "Battle of the Somme": {"img":"/images/encyclopedia/battle-of-the-somme.jpg","name":"Battle of the Somme","slug":"battle-of-the-somme","credit":"Ivor Castle, Public domain"},
   "Battle of Kulikovo": {"img":"/images/encyclopedia/battle-of-kulikovo.jpg","name":"Battle of Kulikovo","slug":"battle-of-kulikovo","credit":"Adolphe Yvon, Public domain"},
   "Battle of Chacabuco": {"img":"/images/encyclopedia/battle-of-chacabuco.jpg","name":"Battle of Chacabuco","slug":"battle-of-chacabuco","credit":"Pedro Subercaseaux, Public domain"},
-  "Battle of the Kalka River": {"img":"/images/encyclopedia/battle-of-the-kalka-river.jpg","name":"Battle of the Kalka River","slug":"battle-of-the-kalka-river","credit":"Sayf al-Vâhidî. Hérât. Afghanistan, Public domain"}
+  "Battle of the Kalka River": {"img":"/images/encyclopedia/battle-of-the-kalka-river.jpg","name":"Battle of the Kalka River","slug":"battle-of-the-kalka-river","credit":"Sayf al-Vâhidî. Hérât. Afghanistan, Public domain"},
+  "Taytu Betul": {"img":"/images/encyclopedia/taytu-betul.jpg","name":"Taytu Betul","slug":"taytu-betul","credit":"Unknown author Unknown author, Public domain"},
+  "Wangari Maathai": {"img":"/images/encyclopedia/wangari-maathai.jpg","name":"Wangari Maathai","slug":"wangari-maathai","credit":"Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"},
+  "Funmilayo Ransome-Kuti": {"img":"/images/encyclopedia/funmilayo-ransome-kuti.jpg","name":"Funmilayo Ransome-Kuti","slug":"funmilayo-ransome-kuti","credit":"UNESCO, CC BY-SA 3.0"},
+  "Nefertiti": {"img":"/images/encyclopedia/nefertiti.jpg","name":"Nefertiti","slug":"nefertiti","credit":"Philip Pikart, CC BY-SA 3.0"},
+  "Shajar al-Durr": {"img":"/images/encyclopedia/shajar-al-durr.jpg","name":"Shajar al-Durr","slug":"shajar-al-durr","credit":"Stanley Lane Poole, Public domain"},
+  "Enheduanna": {"img":"/images/encyclopedia/enheduanna.jpg","name":"Enheduanna","slug":"enheduanna","credit":"Mefman00, CC0"},
+  "Zenobia": {"img":"/images/encyclopedia/zenobia.jpg","name":"Zenobia","slug":"zenobia","credit":"CNG, CC BY-SA 2.5"},
+  "Hürrem Sultan": {"img":"/images/encyclopedia/hurrem-sultan.jpg","name":"Hürrem Sultan","slug":"hurrem-sultan","credit":"Workshop of Titian, Public domain"},
+  "Sorghaghtani Beki": {"img":"/images/encyclopedia/sorghaghtani-beki.jpg","name":"Sorghaghtani Beki","slug":"sorghaghtani-beki","credit":"Rashid al-Din, Public domain"},
+  "Seondeok of Silla": {"img":"/images/encyclopedia/cheomseongdae.jpg","name":"Cheomseongdae","slug":"cheomseongdae","credit":"Basile Morin, CC BY-SA 4.0"},
+  "Razia Sultan": {"img":"/images/encyclopedia/iltutmish.jpg","name":"Iltutmish","slug":"iltutmish","credit":"CNG Coins, CC BY-SA 3.0"},
+  "Nur Jahan": {"img":"/images/encyclopedia/nur-jahan.jpg","name":"Nur Jahan","slug":"nur-jahan","credit":"Unknown author, Public domain"},
+  "Kartini": {"img":"/images/encyclopedia/kartini.jpg","name":"Kartini","slug":"kartini","credit":"fotografer tidak diketahui., CC BY-SA 3.0"},
+  "Sojourner Truth": {"img":"/images/encyclopedia/sojourner-truth.jpg","name":"Sojourner Truth","slug":"sojourner-truth","credit":"Sojourner Truth, Public domain"},
+  "Eva Perón": {"img":"/images/encyclopedia/eva-peron.jpg","name":"Eva Perón","slug":"eva-peron","credit":"Pinélides Fusco, Public domain"},
+  "Hildegard of Bingen": {"img":"/images/encyclopedia/hildegard-of-bingen.jpg","name":"Hildegard of Bingen","slug":"hildegard-of-bingen","credit":"Unknown author, Public domain"},
+  "Eleanor of Aquitaine": {"img":"/images/encyclopedia/eleanor-of-aquitaine.jpg","name":"Eleanor of Aquitaine","slug":"eleanor-of-aquitaine","credit":"Adam Bishop, CC BY-SA 3.0"},
+  "Mary Wollstonecraft": {"img":"/images/encyclopedia/mary-wollstonecraft.jpg","name":"Mary Wollstonecraft","slug":"mary-wollstonecraft","credit":"John Opie, Public domain"},
+  "Florence Nightingale": {"img":"/images/encyclopedia/florence-nightingale.jpg","name":"Florence Nightingale","slug":"florence-nightingale","credit":"Henry Hering (1814-1893), Public domain"},
+  "Kate Sheppard": {"img":"/images/encyclopedia/kate-sheppard.jpg","name":"Kate Sheppard","slug":"kate-sheppard","credit":"H. H. Clifford, Public domain"}
 };
 
 var HOME_ENTRIES = [

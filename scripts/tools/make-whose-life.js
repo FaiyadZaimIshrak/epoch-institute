@@ -21,13 +21,13 @@ const SELF = new Function(read('encyclopedia-links.js') + ';return ENC_LINKS')()
 const ed = read('encyclopedia-data.js');
 const entry = slug => { const m = ed.match(new RegExp('^  \\{slug:"' + slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '",name:("(?:[^"\\\\]|\\\\.)*")(?:,type:"[^"]*")?(?:,subtype:"[^"]*")?(?:,aka:(\\[[^\\]]*\\]))?', 'm')); return m ? [JSON.parse(m[1])].concat(m[2] ? JSON.parse(m[2]) : []) : []; };
 const fold = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[ʻʼ’‘']/g, "'");
-const STOP = new Set(('the of and ibn abi bint bin al el de da di von van mother father son great magnificent conqueror saint st king queen emperor empress apostle prophet lord lady sir mansa khan shi huang virgin blessed holy guru pope sultan caliph prince tsar shah president general chairman elder younger ' +
+const STOP = new Set(('the of and ibn abi bint bin al el de da di von van mother father son great magnificent conqueror saint st king queen emperor empress apostle prophet lord lady sir mansa khan shi huang virgin blessed holy guru pope sultan caliph prince tsar shah president general chairman elder younger with ' +
   'i ii iii iv v vi vii viii ix x xi xii').split(' '));
 // words of a name that are a state or a house on their own ("king of Qin", "the Tokugawa shogunate"): always boxed
-const BOX = { 'Qin Shi Huang': ['qin'], 'Tokugawa Ieyasu': ['tokugawa'], 'Sun Yat-sen': ['sun'], 'Ho Chi Minh': ['ho', 'chi', 'minh'] };
+const BOX = { 'Qin Shi Huang': ['qin'], 'Tokugawa Ieyasu': ['tokugawa'], 'Sun Yat-sen': ['sun'], 'Ho Chi Minh': ['ho', 'chi', 'minh'], 'Ahilyabai Holkar': ['holkar'] };
 // words a life's name hides although the rules above would not: a surname that is also a title word reads "this person"
 // (ALSO), a place after the name's "of" that gives the answer away is boxed (ALSOBOX)
-const ALSO = { 'Martin Luther King Jr.': ['king'] }, ALSOBOX = { 'Rani of Jhansi': ['jhansi'] };
+const ALSO = { 'Martin Luther King Jr.': ['king'] }, ALSOBOX = { 'Rani of Jhansi': ['jhansi'], 'Ahilyabai Holkar': ['holkar'] };
 const lives = SD.EMPIRES.filter(e => e.kind === 'life');
 function tokens(e) {
   // a name's words up to its "of": "Elizabeth I of England" and "Mary, mother of Jesus" must not hide England or Jesus
@@ -54,6 +54,11 @@ function mask(text, tk) {
   for (let [a, b, kind] of spans) { const poss = /'s$|s'$/i.test(f.slice(a, b)); const start = a === 0 || /[.!?:]["”’)]?\s+$/.test(t.slice(0, a));
     // one word of the name inside another name ("Abu Talib", "President Lincoln", "Lincoln Memorial") or spoken of as a
     // word ("the title Buddha") is boxed, not read as the person
+    // the whole name inside a longer name ("the Sacagawea River", "the Eva Perón Foundation", "Umm-Khalil Shajar al-Durr") or
+    // given as a name ("the pharaoh Neferneferuaten", "art name Yi'an Jushi") is boxed too (2 Dec 2026)
+    if (kind === 'P') { const m = f.slice(0, a).match(/([\p{L}'-]+)\s+$/u), pv = m ? m[1] : '', pvStart = m && /(^|[.!?:;]["”’)]?\s+)$/.test(f.slice(0, a - m[0].length));
+      if ((/^\p{Lu}/u.test(pv) && !pvStart) || /^(name|title|called|named|pharaoh)$/i.test(pv) || /^\s+\p{Lu}/u.test(f.slice(b))) kind = 'W'; }
+    if (/^[pP]$/.test(kind) && f[a - 1] === '-') kind = 'W';   // "Israel Oludotun Ransome-Kuti": the second half of a joined name
     if (kind === 'p') { const pv = (f.slice(0, a).match(/([\p{L}'-]+)\s+$/u) || [])[1] || ''; kind = /^\p{Lu}/u.test(pv) || /^(word|name|title|called|named|of|the)$/i.test(pv) || /^\s+(\p{Lu}|(dynasty|shogunate|armies|army|state|empire|era|period|code|wars|clan|family|court|government|regime)\b)/u.test(f.slice(b)) ? 'W' : 'P'; }
     t = t.slice(0, a) + (kind === 'P' ? (start ? 'This person' : 'this person') + (poss ? "'s" : '') : '▢▢▢' + (poss ? "'s" : '')) + t.slice(b); }
   return t.replace(/this person (I{1,3}|IV|V|VI{0,3})\b/g, 'this person').replace(/(▢▢▢[ -]?){2,}/g, '▢▢▢ ').replace(/\s+([,.;:])/g, '$1').trim();

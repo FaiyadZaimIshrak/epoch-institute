@@ -8674,5 +8674,121 @@ var SECTION_IMAGES = {
     aftermath:{slug:"vasilko-konstantinovich",name:"Vasilko Konstantinovich",img:"/images/encyclopedia/vasilko-konstantinovich.jpg",artist:"Anonymous Russian manuscript illuminators, 1560-1570s …",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%BA%D0%BE_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%B8%D0%B4%D1%91%D1%82_%D0%BA_%D0%9A%D0%B0%D0%BB%D0%BA%D0%B5,_1223_%D0%B3.png"},
     sources:{slug:"novgorod-first-chronicle",name:"Novgorod First Chronicle",img:"/images/encyclopedia/novgorod-first-chronicle.jpg",artist:"Nikolay Omonov",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Novgorod_First_Chronicle,_Synod_manuscript_01.jpg"},
     legacy:{slug:"batu-khan",name:"Batu Khan",img:"/images/encyclopedia/batu-khan.jpg",artist:"Rashid al-Din Hamadani",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Batu_Khan_on_the_Throne_by_Rashid_al-Din_(cropped).jpg"}
+  },
+  "Taytu Betul": {
+    early:{slug:"wube-haile-maryam",name:"Wube Haile Maryam",img:"/images/encyclopedia/wube-haile-maryam.jpg",artist:"Alphonse-Marie-Adolphe de Neuville",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ras_Wub%C3%A9_of_Tigre.png"},
+    rise:{slug:"yohannes-iv",name:"Yohannes IV",img:"/images/encyclopedia/yohannes-iv.jpg",artist:"Unknown but obviously dided 70 years ago",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Yohannes_IV_-_4.jpg"},
+    deeds:{slug:"battle-of-adwa",name:"Battle of Adwa",img:"/images/encyclopedia/battle-of-adwa.jpg",artist:"Franko Khoury.",licence:"PDM-owner",source:"https://commons.wikimedia.org/wiki/File:Battle_of_Adwa.png"},
+    opponents:{slug:"iyasu-v",name:"Iyasu V",img:"/images/encyclopedia/iyasu-v.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Lidj_Iyasu.jpg"}
+  },
+  "Wangari Maathai": {
+    early:{slug:"mau-mau-rebellion",name:"Mau Mau rebellion",img:"/images/encyclopedia/mau-mau-rebellion.jpg",artist:"Ministry of Defence POST-1945 OFFICIAL COLLECTION",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:KAR_Mau_Mau.jpg"},
+    rise:{slug:"john-f-kennedy",name:"John F. Kennedy",img:"/images/encyclopedia/john-f-kennedy.jpg",artist:"Cecil W. Stoughton",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg"},
+    deeds:{slug:"nobel-peace-prize",name:"Nobel Peace Prize",img:"/images/encyclopedia/nobel-peace-prize.jpg",artist:"Adam Jones from Kelowna, BC, Canada",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:President_Jimmy_Carter%27s_2002_Nobel_Peace_Prize_-_Bronze_Medal_-_At_Visitor%27s_Center_-_Plains_-_Georgia_-_USA_(34208881752).jpg"}
+  },
+  "Nefertiti": {
+    early:{slug:"akhenaten",name:"Akhenaten",img:"/images/encyclopedia/akhenaten.jpg",artist:"",licence:"CC BY-SA 2.5",source:"https://commons.wikimedia.org/wiki/File:GD-EG-Caire-Mus%C3%A9e061.JPG"},
+    rise:{slug:"karnak",name:"Karnak",img:"/images/encyclopedia/karnak.jpg",artist:"René Hourdry",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Temple_de_Louxor_68.jpg"},
+    opponents:{slug:"tutankhamun",name:"Tutankhamun",img:"/images/encyclopedia/tutankhamun.jpg",artist:"MykReeve",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Tutanchamun_Maske.jpg"},
+    last:{slug:"hatshepsut",name:"Hatshepsut",img:"/images/encyclopedia/hatshepsut.jpg",artist:"",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Seated_Statue_of_Hatshepsut_MET_Hatshepsut2012_(cropped).jpg"},
+    legacy:{slug:"tiye",name:"Tiye",img:"/images/encyclopedia/tiye.jpg",artist:"Einsamer Schütze",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Ägyptisches_Museum_Berlin_027_detail_01.jpg"}
+  },
+  "Shajar al-Durr": {
+    early:{slug:"baybars",name:"Baybars",img:"/images/encyclopedia/baybars.jpg",artist:"14th century artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Baybars,_Medallion_IV,_Baptist%C3%A8re_de_Saint-Louis.jpg"},
+    rise:{slug:"turanshah",name:"Turanshah",img:"/images/encyclopedia/turanshah.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:AssassinationOfTuranShah.jpg"},
+    opponents:{slug:"al-mustasim",name:"al-Musta'sim",img:"/images/encyclopedia/al-mustasim.jpg",artist:"DrFO.Jr.Tn",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Dinar_Abbasside_-_al-Musta%27sim_bi-llah_-_641_AH_(cropped).jpg"},
+    last:{slug:"aybak",name:"Aybak",img:"/images/encyclopedia/aybak.jpg",artist:"American Numismatic Society",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Silver_dirham_of_Aybak.jpg"}
+  },
+  "Enheduanna": {
+    early:{slug:"sargon-of-akkad",name:"Sargon of Akkad",img:"/images/encyclopedia/sargon-of-akkad.jpg",artist:"ALFGRN",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Sargon_of_Akkad_on_his_victory_stele.jpg"},
+    deeds:{slug:"leonard-woolley",name:"Leonard Woolley",img:"/images/encyclopedia/leonard-woolley.jpg",artist:"Hulton-Deutsch Collection",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Leonard_Woolley_Getty.jpg"},
+    opponents:{slug:"naram-sin",name:"Naram-Sin",img:"/images/encyclopedia/naram-sin.jpg",artist:"Unknown artist Unknown artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Stele_Naram_Sim_Louvre_Sb4.jpg"},
+    last:{slug:"manishtushu",name:"Manishtushu",img:"/images/encyclopedia/manishtushu.jpg",artist:"Shonagon",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Statue_de_Manishtusu_-_Sb_47_-_Antiquit%C3%A9s_orientales_du_Louvre.jpg"}
+  },
+  "Zenobia": {
+    early:{slug:"odaenathus",name:"Odaenathus",img:"/images/encyclopedia/odaenathus.jpg",artist:"Harald Ingholt, Henri Seyrig and Jean Starcky, followed by linguistic remarks by André Caquot.",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Tessera_from_Palmyra.png"},
+    rise:{slug:"valerian",name:"Valerian",img:"/images/encyclopedia/valerian.jpg",artist:"Cmx",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:AV_Antgoninianus_Valerianus.JPG"},
+    deeds:{slug:"vaballathus",name:"Vaballathus",img:"/images/encyclopedia/vaballathus.jpg",artist:"CNG",licence:"CC BY-SA 2.5",source:"https://commons.wikimedia.org/wiki/File:Aurelian-with-vabalathus_(reverse).jpg"},
+    opponents:{slug:"gallienus",name:"Gallienus",img:"/images/encyclopedia/gallienus.jpg",artist:"Sailko",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:Ritratto_di_gallieno_dalla_casa_delle_vestali.jpg"},
+    legacy:{slug:"catherine-the-great",name:"Catherine the Great",img:"/images/encyclopedia/catherine-the-great.jpg",artist:"After Alexander Roslin",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg"}
+  },
+  "Hürrem Sultan": {
+    early:{slug:"selim-i",name:"Selim I",img:"/images/encyclopedia/selim-i.jpg",artist:"Naḳḳāş ʿOs̠mān",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nakka%C5%9F_Selim.jpg"},
+    rise:{slug:"topkapi-palace",name:"Topkapı Palace",img:"/images/encyclopedia/topkapi-palace.jpg",artist:"Carlos Delgado",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg"},
+    deeds:{slug:"tahmasp-i",name:"Tahmasp I",img:"/images/encyclopedia/tahmasp-i.jpg",artist:"Artist circa 1575",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Shah_Tahmasp_I_(1514-1576)_in_a_landscape_(painted_circa_1575).jpg"},
+    last:{slug:"suleymaniye-mosque",name:"Süleymaniye Mosque",img:"/images/encyclopedia/suleymaniye-mosque.jpg",artist:"Hunanuk",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniyeMosqueIstanbul_(cropped).jpg"},
+    legacy:{slug:"selim-ii",name:"Selim II",img:"/images/encyclopedia/selim-ii.jpg",artist:"Nakkaş Osman, Şemâ'ilnâme, 1579, Istanbul, Topkapı Sarayı Müzesi, Н. 1563.",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Selim_II_by_Nakkaş_Osman,_Şemâ'ilnâme,_1579,_Istanbul,_Topkapı_Sarayı_Müzesi,_Н._1563.jpg"}
+  },
+  "Sorghaghtani Beki": {
+    early:{slug:"ong-khan",name:"Ong Khan",img:"/images/encyclopedia/ong-khan.jpg",artist:"Maître d'Egerton",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:WangKhan.JPG"},
+    rise:{slug:"ogedei-khan",name:"Ögedei Khan",img:"/images/encyclopedia/ogedei-khan.jpg",artist:"Anonymous Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumOgedeiPortrait.jpg"},
+    opponents:{slug:"genghis-khan",name:"Genghis Khan",img:"/images/encyclopedia/genghis-khan.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg"},
+    last:{slug:"mongke",name:"Möngke",img:"/images/encyclopedia/mongke.jpg",artist:"1438 artist, Shiraz",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:M%C3%B6ngke_enthroned._Tarikh-i_Jahangushay-i_Juvaini,_1438,_Shiraz.jpg"}
+  },
+  "Seondeok of Silla": {
+    early:{slug:"samguk-sagi",name:"Samguk sagi",img:"/images/encyclopedia/samguk-sagi.jpg",artist:"Gomanari",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Samguk.JPG"},
+    deeds:{slug:"cheomseongdae",name:"Cheomseongdae",img:"/images/encyclopedia/cheomseongdae.jpg",artist:"Basile Morin",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg"},
+    last:{slug:"samguk-yusa",name:"Samguk yusa",img:"/images/encyclopedia/samguk-yusa.jpg",artist:"Salamander724",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Memorabilia_of_the_Three_Kingdoms_in_museum.jpg"}
+  },
+  "Li Qingzhao": {
+    early:{slug:"emperor-shenzong-of-song",name:"Emperor Shenzong of Song",img:"/images/encyclopedia/emperor-shenzong-of-song.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Shenzong.jpg"}
+  },
+  "Razia Sultan": {
+    early:{slug:"iltutmish",name:"Iltutmish",img:"/images/encyclopedia/iltutmish.jpg",artist:"CNG Coins",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Islamic_Sultanates._Delhi._Shams_al-D%C4%ABn_Iltutmish._AH_607-633_AD_1210-1235._AR_Tanka_(25mm,_11.07_g,_6h)._Sind_type.jpg"}
+  },
+  "Ahilyabai Holkar": {
+    early:{slug:"malhar-rao-holkar",name:"Malhar Rao Holkar",img:"/images/encyclopedia/malhar-rao-holkar.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Malhar_Rao_Holkar_contemporary.jpg"},
+    rise:{slug:"suraj-mal",name:"Suraj Mal",img:"/images/encyclopedia/suraj-mal.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Raja_Surajmal_of_Bharatpur_(1707%E2%80%931763).jpg"},
+    opponents:{slug:"mahadji-scindia",name:"Mahadji Scindia",img:"/images/encyclopedia/mahadji-scindia.jpg",artist:"James Wales",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Mahadaji_Sindhia.jpg"}
+  },
+  "Nur Jahan": {
+    early:{slug:"tahmasp-i",name:"Tahmasp I",img:"/images/encyclopedia/tahmasp-i.jpg",artist:"Artist circa 1575",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Shah_Tahmasp_I_(1514-1576)_in_a_landscape_(painted_circa_1575).jpg"},
+    rise:{slug:"akbar",name:"Akbar",img:"/images/encyclopedia/akbar.jpg",artist:"Govardhan / Mir Ali Heravi",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Govardhan._Akbar_With_Lion_and_Calf_ca._1630,_Metmuseum_(cropped).jpg"},
+    deeds:{slug:"jahangir",name:"Jahangir",img:"/images/encyclopedia/jahangir.jpg",artist:"Abu al-Hasan",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jahangircrop.jpeg"},
+    opponents:{slug:"shah-jahan",name:"Shah Jahan",img:"/images/encyclopedia/shah-jahan.jpg",artist:"Bichitr",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:%27Jujhar_Singh_Bundela_Kneels_in_Submission_to_Shah_Jahan%27,_painted_by_Bichitr,_c._1630,_Chester_Beatty_Library_(cropped2).jpg"},
+    legacy:{slug:"taj-mahal",name:"Taj Mahal",img:"/images/encyclopedia/taj-mahal.jpg",artist:"Yann; edited by Jim Carter",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"}
+  },
+  "Indira Gandhi": {
+    early:{slug:"jawaharlal-nehru",name:"Jawaharlal Nehru",img:"/images/encyclopedia/jawaharlal-nehru.jpg",artist:"Harry Pot",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Nehru_in_the_Netherlands,_1957.jpg"},
+    deeds:{slug:"zulfikar-ali-bhutto",name:"Zulfikar Ali Bhutto",img:"/images/encyclopedia/zulfikar-ali-bhutto.jpg",artist:"Unknown photographer. Office of President Zulfikar Ali Bhutto.",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Z_A_Bhutto_(President_of_Pakistan).jpg"},
+    opponents:{slug:"golden-temple",name:"Golden Temple",img:"/images/encyclopedia/golden-temple.jpg",artist:"Shagil Kannur",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg"},
+    last:{slug:"rajiv-gandhi",name:"Rajiv Gandhi",img:"/images/encyclopedia/rajiv-gandhi.jpg",artist:"Bart Molendijk / Anefo",licence:"CC BY-SA 3.0 nl",source:"https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_(1987).jpg"}
+  },
+  "Kartini": {
+    rise:{slug:"pandita-ramabai",name:"Pandita Ramabai",img:"/images/encyclopedia/pandita-ramabai.jpg",artist:"Ramabai Sarasvati, Pandita, 1858-1922",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Pandita_Ramabai_Sarasvati_1858-1922_front-page-portrait.jpg"},
+    opponents:{slug:"sukarno",name:"Sukarno",img:"/images/encyclopedia/sukarno.jpg",artist:"Onbekend/Anonymous",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Presiden_Sukarno.jpg"}
+  },
+  "Sacagawea": {
+    deeds:{slug:"thomas-jefferson",name:"Thomas Jefferson",img:"/images/encyclopedia/thomas-jefferson.jpg",artist:"Rembrandt Peale",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg"}
+  },
+  "Sojourner Truth": {
+    deeds:{slug:"william-lloyd-garrison",name:"William Lloyd Garrison",img:"/images/encyclopedia/william-lloyd-garrison.jpg",artist:"Liljenquist Family Collection of Civil War Photographs",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:William_Lloyd_Garrison,_abolitionist,_journalist,_and_editor_of_The_Liberator_LCCN2017660623_(cropped).jpg"},
+    opponents:{slug:"lucretia-mott",name:"Lucretia Mott",img:"/images/encyclopedia/lucretia-mott.jpg",artist:"Frederick Gutekunst / Adam Cuerden",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Lucretia_Mott,_signed_photo,_by_F._Gutekunst.jpg"},
+    last:{slug:"ulysses-s-grant",name:"Ulysses S. Grant",img:"/images/encyclopedia/ulysses-s-grant.jpg",artist:"Brady-Handy Photograph Collection, Library of Congress",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_1870-1880_(cropped).jpg"},
+    legacy:{slug:"elizabeth-cady-stanton",name:"Elizabeth Cady Stanton",img:"/images/encyclopedia/elizabeth-cady-stanton.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Elizabeth_Stanton.jpg"}
+  },
+  "Eva Perón": {
+    rise:{slug:"juan-peron",name:"Juan Perón",img:"/images/encyclopedia/juan-peron.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Juan_Domingo_Per%C3%B3n_(cropped).jpg"},
+    deeds:{slug:"francisco-franco",name:"Francisco Franco",img:"/images/encyclopedia/francisco-franco.jpg",artist:"Unknown author",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Francisco_Franco_posed_portrait_photograph.jpg"}
+  },
+  "Eleanor of Aquitaine": {
+    early:{slug:"louis-vi-of-france",name:"Louis VI of France",img:"/images/encyclopedia/louis-vi-of-france.jpg",artist:"Natalis de Wailly (1805-1886)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Louis_VI_of_France.jpg"},
+    rise:{slug:"suger",name:"Suger",img:"/images/encyclopedia/suger.jpg",artist:"Uploaded by Hedning to Swedish Wikipedia",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Abbot_Suger.jpg"},
+    deeds:{slug:"richard-i-of-england",name:"Richard I of England",img:"/images/encyclopedia/richard-i-of-england.jpg",artist:"Adam Bishop",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Church_of_Fontevraud_Abbey_Richard_I_effigy.jpg"},
+    last:{slug:"eleanor-of-castile",name:"Eleanor of Castile",img:"/images/encyclopedia/eleanor-of-castile.jpg",artist:"History England Westminster abbey Souvenir book",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Eleonora_by_Torel.jpg"},
+    legacy:{slug:"henry-iii-of-england",name:"Henry III of England",img:"/images/encyclopedia/henry-iii-of-england.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:HenryIII.jpg"}
+  },
+  "Mary Wollstonecraft": {
+    rise:{slug:"jacques-necker",name:"Jacques Necker",img:"/images/encyclopedia/jacques-necker.jpg",artist:"After Joseph-Siffred Duplessis",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Necker,_Jacques_-_Duplessis.jpg"},
+    deeds:{slug:"edmund-burke",name:"Edmund Burke",img:"/images/encyclopedia/edmund-burke.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland_(cropped).jpg"},
+    opponents:{slug:"jean-jacques-rousseau",name:"Jean-Jacques Rousseau",img:"/images/encyclopedia/jean-jacques-rousseau.jpg",artist:"Maurice Quentin de La Tour (Life time: 1788)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg"},
+    legacy:{slug:"lucretia-mott",name:"Lucretia Mott",img:"/images/encyclopedia/lucretia-mott.jpg",artist:"Frederick Gutekunst / Adam Cuerden",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Lucretia_Mott,_signed_photo,_by_F._Gutekunst.jpg"}
+  },
+  "Florence Nightingale": {
+    last:{slug:"westminster-abbey",name:"Westminster Abbey",img:"/images/encyclopedia/westminster-abbey.jpg",artist:"Antiquary",licence:"CC BY 4.0",source:"https://commons.wikimedia.org/wiki/File:Westminster_Abbey,_Westminster.jpg"},
+    legacy:{slug:"henry-wadsworth-longfellow",name:"Henry Wadsworth Longfellow",img:"/images/encyclopedia/henry-wadsworth-longfellow.jpg",artist:"Julia Margaret Cameron",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Henry_Wadsworth_Longfellow,_photographed_by_Julia_Margaret_Cameron_in_1868.jpg"}
+  },
+  "Kate Sheppard": {
+    last:{slug:"carrie-chapman-catt",name:"Carrie Chapman Catt",img:"/images/encyclopedia/carrie-chapman-catt.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Carrie_Chapman_Catt.jpg"}
   }
 };

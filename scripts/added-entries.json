@@ -49908,6 +49908,120 @@
     "licence": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:MkII_07.JPG"
    }
+  },
+  {
+   "slug": "taytu-betul",
+   "name": "Taytu Betul",
+   "type": "person",
+   "dates": "c. 1851–1918",
+   "desc": "Taytu Betul (c. 1851–1918), a noblewoman of Semien, married the ruler of Shewa in 1883 and was empress of Ethiopia with Menelik II from 1889. She opposed Italian claims over Ethiopia, went north with the army to Adwa in 1896, and was forced from power in 1910.",
+   "links": [
+    [
+     "Taytu Betul",
+     0
+    ],
+    [
+     "Empress Taytu",
+     0
+    ],
+    [
+     "Taitu Betul",
+     0
+    ]
+   ],
+   "work": true,
+   "img": "/images/encyclopedia/taytu-betul.jpg",
+   "credit": {
+    "artist": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Taicron.gif"
+   }
+  },
+  {
+   "slug": "wangari-maathai",
+   "name": "Wangari Maathai",
+   "type": "person",
+   "dates": "1940–2011",
+   "desc": "Wangarĩ Maathai (1940–2011) was a Kenyan anatomist who founded the Green Belt Movement in 1977 and campaigned for forests, public land and democracy against the Moi government, suffering arrest and beating.",
+   "links": [
+    [
+     "Wangari Maathai",
+     0
+    ],
+    [
+     "Wangarĩ Maathai",
+     0
+    ]
+   ],
+   "work": true,
+   "img": "/images/encyclopedia/wangari-maathai.jpg",
+   "credit": {
+    "artist": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wangari_Maathai_in_2001.jpg"
+   }
+  },
+  {
+   "slug": "funmilayo-ransome-kuti",
+   "name": "Funmilayo Ransome-Kuti",
+   "type": "person",
+   "dates": "1900–1978",
+   "desc": "Funmilayo Ransome-Kuti (1900–1978) taught, then led the Abeokuta Women's Union against taxes on market women, founded national women's bodies and joined the independence movement.",
+   "links": [
+    [
+     "Funmilayo Ransome-Kuti",
+     0
+    ],
+    [
+     "Funmilayo Ransome Kuti",
+     0
+    ]
+   ],
+   "work": true,
+   "img": "/images/encyclopedia/funmilayo-ransome-kuti.jpg",
+   "credit": {
+    "artist": "UNESCO",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:70_year_old_Funmilayo_Ransome-Kuti_on_her_birthday.png"
+   }
+  },
+  {
+   "slug": "kartini",
+   "name": "Kartini",
+   "type": "person",
+   "dates": "1879–1904",
+   "desc": "Kartini (1879–1904) was born into a Javanese aristocratic family in the Dutch East Indies and, barred from higher education, taught herself and wrote letters in Dutch on education and marriage.",
+   "links": [
+    [
+     "Kartini",
+     0
+    ]
+   ],
+   "work": true,
+   "img": "/images/encyclopedia/kartini.jpg",
+   "credit": {
+    "artist": "fotografer tidak diketahui.",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Portret_van_Raden_Ajeng_Kartini_TMnr_10018776.jpg"
+   }
+  },
+  {
+   "slug": "sacagawea",
+   "name": "Sacagawea",
+   "type": "person",
+   "dates": "c. 1788–c. 1812",
+   "desc": "Sacagawea (born c. 1788) was a Lemhi Shoshone or Hidatsa woman who travelled with the Lewis and Clark Expedition from Fort Mandan to the Pacific and back in 1804-06, interpreting and advising on routes.",
+   "links": [
+    [
+     "Sacagawea",
+     0
+    ],
+    [
+     "Sakakawea",
+     0
+    ]
+   ],
+   "work": true
   }
  ],
  "patterns": [
@@ -55431,7 +55545,31 @@
   ["absolute-monarchy","Hyacinthe Rigaud","Public domain","https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg"],
   ["marxism","Photo of Karl Marx by Friedrich Karl Wunder Photo of Friedrich Engels by George Lester","Public domain","https://commons.wikimedia.org/wiki/File:Marx_and_Engels.jpg"],
   ["direct-democracy","Adrian Sulc","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Landsgemeinde_Glarus_2006.jpg"],
-  ["imperialism","Edward Linley Sambourne","Public domain","https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png"]
+  ["imperialism","Edward Linley Sambourne","Public domain","https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png"],
+  [
+   "taytu-betul",
+   "Unknown author Unknown author",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Taicron.gif"
+  ],
+  [
+   "wangari-maathai",
+   "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+   "CC BY-SA 2.0",
+   "https://commons.wikimedia.org/wiki/File:Wangari_Maathai_in_2001.jpg"
+  ],
+  [
+   "funmilayo-ransome-kuti",
+   "UNESCO",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:70_year_old_Funmilayo_Ransome-Kuti_on_her_birthday.png"
+  ],
+  [
+   "kartini",
+   "fotografer tidak diketahui.",
+   "CC BY-SA 3.0",
+   "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Portret_van_Raden_Ajeng_Kartini_TMnr_10018776.jpg"
+  ]
  ],
  "fixes": [
   [
