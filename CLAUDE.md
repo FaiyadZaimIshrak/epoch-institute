@@ -4252,6 +4252,24 @@ refs.js, the scans and contact sheets).
     Palace Tablet). 43 section pictures; none fit the Rustamid imamate. References from each article's book list
     (edits/refs-apply.js, refs-picks2.tsv through refs-from-wikitext.js); none for the Hammadids, Rustamids keep the two
     their writer copied. Muhammad Ali's "Did you know?" no longer names him ("into ▢▢▢ 's army" in Whose Life?).
+- **Peoples of Africa and Oceania (wave peoples1; 1,356 profiles, 91 cultures; scripts/kinds/peoples1/):** the living
+  peoples the culture kind lacked: the Yoruba, Akan, Hausa, Igbo, Fula, Zulu and Maasai, the Samoans, Native Hawaiians
+  and Torres Strait Islanders. One Sonnet writer each with JOB-CULTURE.md and CULTURES-GUIDE.md from one saved article
+  (wp/). Skipped as thin or a broad grouping: the Polynesians, Fijians, Swahili people and Tongans (skipped/).
+  - **The editor's read:** where an article gives two dates, the profile prints neither (edit-nh.js: Hawaii's
+    settlement, "1000–1200 CE" in the lede and other dates in the body, is "disputed"); peoples whose origins the
+    article does not date take `span` "origins undated; a living people" (Maasai, Torres Strait Islanders), their start
+    only placing them on timelines. Event labels never start with a month.
+  - **Entries:** Zulu people and Samoans (make-entries.js; the Zulu Kingdom keeps "Zulu" and "Zulus"); the others had
+    one (self.tsv: Yoruba → yoruba, Fula → fula, Hausa → hausa, Akan → akan). Emblems: the initial. References from the
+    articles' book lists (refs-set.js; edits/refs-picks.tsv through refs-from-wikitext.js); Torres Strait Islanders keeps
+    the two its writer copied.
+  - **Links:** 21 exclusions (edits/excl1-2.tsv): Isaiah Shembe, Abraham Fornander, Efua Sutherland, Kofi Annan as
+    Cuffy, Nana as Nanaya, Ohio University, Bernice Pauahi Bishop, Sanford Dole as the French town, the Agudas as the Jin
+    emperor Aguda, the African Great Lakes, Kenya's National Assembly, Cape York, Saibai Island as Shivaji's wife.
+  - **Pictures:** 22 section pictures on eight (pic-picks.txt); none fit the Maasai or the Torres Strait Islanders
+    (the London Missionary Society's lantern slide shows a gathering elsewhere). The Fante entry's picture is a
+    present-day cardinal: seen, left.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

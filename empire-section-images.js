@@ -8896,5 +8896,43 @@ var SECTION_IMAGES = {
     opponents:{slug:"reconquista",name:"Reconquista",img:"/images/encyclopedia/reconquista.jpg",artist:"Creator:Abdula",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cantigas_battle.jpg"},
     last:{slug:"ali-ibn-yusuf",name:"Ali ibn Yusuf",img:"/images/encyclopedia/ali-ibn-yusuf.jpg",artist:"LouisAragon (uploader)",licence:"CC BY-SA 2.5",source:"https://commons.wikimedia.org/wiki/File:Coin_of_Almoravid_ruler_Ali_ibn_Yusuf,_struck_at_the_Isbiliya_(Seville)_mint.jpg"},
     legacy:{slug:"great-mosque-of-tlemcen",name:"Great Mosque of Tlemcen",img:"/images/encyclopedia/great-mosque-of-tlemcen.jpg",artist:"BRAHIM DJELLOUL Mustapha",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Grande_mosqu%C3%A9e_et_d%C3%A9pendance_Minaret_de_la_Mosqu%C3%A9e_003.jpg"}
+  },
+  "Yoruba people": {
+    origins:{slug:"yorubaland",name:"Yorubaland",img:"/images/encyclopedia/yorubaland.jpg",artist:"Oramfe",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Yorubaland_Cultural_Area_of_West_Africa.jpg"},
+    beliefs:{slug:"ifa",name:"Ifá",img:"/images/encyclopedia/ifa.jpg",artist:"Toluaye",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jogo_de_Ikin_Orossi.JPG"},
+    exchange:{slug:"atlantic-slave-trade",name:"Atlantic slave trade",img:"/images/encyclopedia/atlantic-slave-trade.jpg",artist:"Plymouth Chapter of the Society for Effecting the Abolition of the Slave Trade",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Slaveshipposter.jpg"},
+    legacy:{slug:"candomble",name:"Candomblé",img:"/images/encyclopedia/candomble.jpg",artist:"André Koehne",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Caetit%C3%A9_baianas.jpg"}
+  },
+  "Akan people": {
+    beliefs:{slug:"golden-stool",name:"Golden Stool",img:"/images/encyclopedia/golden-stool.jpg",artist:"UK gov",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Golden_stool_31_January_1935.jpg"},
+    arts:{slug:"kente-cloth",name:"Kente cloth",img:"/images/encyclopedia/kente-cloth.jpg",artist:"Bottracker",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Kent_wove.jpg"},
+    exchange:{slug:"musket",name:"Musket",img:"/images/encyclopedia/musket.jpg",artist:"Matti Östling",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Flintl%C3%A5sstudsare,_Flintl%C3%A5sstudsarfragment_-_Livrustkammaren_-_86495.tif"},
+    legacy:{slug:"prempeh-i",name:"Prempeh I",img:"/images/encyclopedia/prempeh-i.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:King_Prempeh_of_Ashanti_and_followers_(Political_Prisoners)_Mah%C3%A9,_Seychelles.jpeg"}
+  },
+  "Hausa people": {
+    origins:{slug:"hausa-bakwai",name:"Hausa Bakwai",img:"/images/encyclopedia/hausa-bakwai.jpg",artist:"Zykasaa",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:AFRhausalandas.PNG"},
+    arts:{slug:"gobarau-minaret",name:"Gobarau Minaret",img:"/images/encyclopedia/gobarau-minaret.jpg",artist:"Derric Evans",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Gobarau_Minaret_Katsina.JPG"},
+    exchange:{slug:"gidan-rumfa",name:"Gidan Rumfa",img:"/images/encyclopedia/gidan-rumfa.jpg",artist:"Jonathan Riddell; Flickr jriddell; jriddell (Flickr)",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Gate_to_the_Gidan_Rumfa_(2009)_in_Kano,_Nigeria..jpg"},
+    legacy:{slug:"ahmadu-bello",name:"Ahmadu Bello",img:"/images/encyclopedia/ahmadu-bello.jpg",artist:"Eliot Elisofon",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sir_Ahmadu_Bello_(1959).jpg"}
+  },
+  "Zulu people": {
+    exchange:{slug:"cetshwayo",name:"Cetshwayo",img:"/images/encyclopedia/cetshwayo.jpg",artist:"Alexander Bassano",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cetshwayo_ka_Mpande,_cropped.jpg"}
+  },
+  "Fula people": {
+    origins:{slug:"pulaar",name:"Pulaar",img:"/images/encyclopedia/pulaar.jpg",artist:"Noahedits",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Fula_language_map.svg"},
+    society:{slug:"griots",name:"Griots",img:"/images/encyclopedia/griots.jpg",artist:"Jeanniot (grav.)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:GriotF%C3%AAte.jpg"},
+    exchange:{slug:"usman-dan-fodio",name:"Usman dan Fodio",img:"/images/encyclopedia/usman-dan-fodio.jpg",artist:"Anasskoko",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Usman_Ibn_Fodio_Calligraphy_02.png"}
+  },
+  "Igbo people": {
+    origins:{slug:"igbo-ukwu",name:"Igbo-Ukwu",img:"/images/encyclopedia/igbo-ukwu.jpg",artist:"Ochiwar",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Bronze_ornamental_staff_head,_9th_century,_Igbo-Ukwu.JPG"},
+    society:{slug:"olaudah-equiano",name:"Olaudah Equiano",img:"/images/encyclopedia/olaudah-equiano.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Olaudah_Equiano_-_Project_Gutenberg_eText_15399.png"},
+    legacy:{slug:"nnamdi-azikiwe",name:"Nnamdi Azikiwe",img:"/images/encyclopedia/nnamdi-azikiwe.jpg",artist:"Kambai Akau",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Nnamdi_Azikiwe_1.jpg"}
+  },
+  "Samoans": {
+    origins:{slug:"samoan-islands",name:"Samoan Islands",img:"/images/encyclopedia/samoan-islands.jpg",artist:"Angela K. Kepler",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Olosega_Aerial_AKK.jpg"}
+  },
+  "Native Hawaiians": {
+    society:{slug:"kamehameha-i",name:"Kamehameha I",img:"/images/encyclopedia/kamehameha-i.jpg",artist:"Louis Choris",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Louis_Choris_(1795-1828)_-_Kamehameha,_King_of_the_Sandwich_Islands_by_Louis_Choris,_(Russian),_pen_and_watercolor.jpg"},
+    exchange:{slug:"lili-uokalani",name:"Liliʻuokalani",img:"/images/encyclopedia/lili-uokalani.jpg",artist:"James J. Williams / Adam Cuerden",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Liliuokalani,_c._1891.jpg"}
   }
 };

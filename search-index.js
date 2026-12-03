@@ -3754,7 +3754,7 @@ var SEARCH_INDEX = [
 [0,"Treaty of Paris (1814)","event","",4],
 [0,"Treaty of Paris (1815)","event","",3,1],
 [0,"Treaty of Paris (1898)","event","",5,1],
-[0,"Bundelkhand Agency","institution","",6],
+[0,"Bundelkhand Agency","institution","",6,1],
 [0,"Lake Constance","place","Bodensee",7,1],
 [0,"Shalmaneser III","person","",8,1],
 [0,"Karl Theodor von Dalberg","person","Carl von Dalberg",6,1],
@@ -4325,7 +4325,7 @@ var SEARCH_INDEX = [
 [0,"Chen Gongbo","person","",3,1],
 [0,"Chitpavan Brahmins","group","",4,1],
 [0,"Christian IV of Denmark","person","",3,1],
-[0,"Classic Maya collapse","event","",5],
+[0,"Classic Maya collapse","event","",5,1],
 [0,"Claude Maxwell MacDonald","person","",3,1],
 [0,"Clemens Wenceslaus of Saxony","person","",3,1],
 [0,"Cleomenes III","person","",6,1],
@@ -15198,7 +15198,7 @@ var SEARCH_INDEX = [
 [0,"Huasteca","place","",3,1],
 [0,"San Luis Potosí","place","",5,1],
 [0,"Tamaulipas","place","",4,1],
-[0,"Chichimeca","group","Chichimecs",5],
+[0,"Chichimeca","group","Chichimecs",5,1],
 [0,"Nahuas","group","Nahua",7,1],
 [0,"Nyaneka","group","Nyaneka-Nkhumbi",2],
 [0,"Aster Revolution","event","",3,1],
@@ -34641,7 +34641,9 @@ var SEARCH_INDEX = [
 [0,"Sicán","polity","",4,1],
 [0,"Te Rauparaha","person","",3,1],
 [0,"Wattasid Sultanate","polity","",4],
-[0,"Yaxchilan","polity","",6,1]
+[0,"Yaxchilan","polity","",6,1],
+[0,"Samoans","group","",3],
+[0,"Zulu people","group","",0]
 ];
 (function () { for (var i = 0, r; i < SEARCH_INDEX.length; i++) { r = SEARCH_INDEX[i]; if (r[0] === 0) r[0] = r[1].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); } })();   // packed by scripts/build-pages.ps1: a slug written 0 is made from its name
 // states (register, /state/<id>): [id, name, type, aliases, 1 if it has a picture]. Generated from data/polities.json.

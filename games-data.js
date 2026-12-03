@@ -1035,7 +1035,17 @@ var GAME_IDEAS = [
 ["/religion/korean-shamanism","Korean shamanism","Religion",1100,"c. 1100 CE","/images/encyclopedia/samguk-sagi.jpg","Gomanari · Public domain","https://commons.wikimedia.org/wiki/File:Samguk.JPG",1],
 ["/religion/ajivika","Ājīvika","Religion",-500,"c. 500 BCE","/images/encyclopedia/ajivika.jpg","Daderot · CC0","https://commons.wikimedia.org/wiki/File:Four_Scenes_from_the_Life_of_the_Buddha_-_Parinirvana_-_Kushan_dynasty,_late_2nd_to_early_3rd_century_AD,_Gandhara,_schist_-_Freer_Gallery_of_Art_-_DSC05119.JPG",1],
 ["/work/potala-palace","Potala Palace","Great work",1645,"1645 CE","/images/encyclopedia/potala-palace.jpg","Lhasa Government · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Potala_Palace_HQ.jpg",1],
-["/religion/inca-religion","Inca religion","Religion",1200,"c. 1200 CE","/images/encyclopedia/coricancha.jpg","Diego Delso · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Coricancha,_Cusco,_Per%C3%BA,_2015-07-31,_DD_68.JPG",1]
+["/religion/inca-religion","Inca religion","Religion",1200,"c. 1200 CE","/images/encyclopedia/coricancha.jpg","Diego Delso · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Coricancha,_Cusco,_Per%C3%BA,_2015-07-31,_DD_68.JPG",1],
+["/culture/yoruba-people","Yoruba people","Culture",-500,"c. 500 BCE","/images/encyclopedia/ifa.jpg","Toluaye · Public domain","https://commons.wikimedia.org/wiki/File:Jogo_de_Ikin_Orossi.JPG",1],
+["/culture/akan-people","Akan people","Culture",393,"c. 393 CE","/images/encyclopedia/kente-cloth.jpg","Bottracker · CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Kent_wove.jpg",1],
+["/culture/hausa-people","Hausa people","Culture",700,"c. 700 CE","/images/encyclopedia/gidan-rumfa.jpg","Jonathan Riddell; Flickr jriddell; jriddell (Flickr) · CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Gate_to_the_Gidan_Rumfa_(2009)_in_Kano,_Nigeria..jpg",1],
+["/culture/zulu-people","Zulu people","Culture",1574,"c. 1574 CE","/images/encyclopedia/cetshwayo.jpg","Alexander Bassano · Public domain","https://commons.wikimedia.org/wiki/File:Cetshwayo_ka_Mpande,_cropped.jpg",1],
+["/culture/maasai-people","Maasai people","Culture",1850,"c. 1850 CE","/images/encyclopedia/maasai-people.jpg","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Maasai_tribe.jpg",1],
+["/culture/fula-people","Fula people","Culture",-700,"c. 700 BCE","/images/encyclopedia/fula.jpg","Arquivo Científico Tropical · Public domain","https://commons.wikimedia.org/wiki/File:ACTD004807_-_Fulas.jpg",1],
+["/culture/igbo-people","Igbo people","Culture",900,"c. 900 CE","/images/encyclopedia/igbo-ukwu.jpg","Ochiwar · CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Bronze_ornamental_staff_head,_9th_century,_Igbo-Ukwu.JPG",1],
+["/culture/samoans","Samoans","Culture",-1500,"c. 1500 BCE","/images/encyclopedia/samoan-islands.jpg","Angela K. Kepler · Public domain","https://commons.wikimedia.org/wiki/File:Olosega_Aerial_AKK.jpg",1],
+["/culture/native-hawaiians","Native Hawaiians","Culture",1000,"c. 1000 CE","/images/encyclopedia/native-hawaiians.jpg","Ron Ardis · CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg",1],
+["/culture/torres-strait-islanders","Torres Strait Islanders","Culture",1836,"c. 1836 CE","/images/encyclopedia/torres-strait-islanders.jpg","Kelisi at English Wikipedia · CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:TorresStraitIslandsMap.png",1]
 ];
 var GAME_SPANS = [
 ["/empire/elamite-confederation","Elamite Confederation",-2700,-539,"/logos/Elamite%20Confederation.png"],

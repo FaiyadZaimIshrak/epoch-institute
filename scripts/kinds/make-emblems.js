@@ -116,6 +116,9 @@ const EMBLEMS = [
   ['Seondeok of Silla', '善德', 'serif-cjk', 170], ['Li Qingzhao', '李清照', 'serif-cjk', 120],
   ['Ahilyabai Holkar', 'अहिल्या', 'Nirmala UI, Mangal, sans-serif', 110], ['Indira Gandhi', 'I'], ['Sacagawea', 'S'],
   ['Eleanor of Aquitaine', 'E'],   // her entry picture, the Fontevraud effigy, is too small and side-on to read as a seal
+  // peoples of Africa and Oceania (wave peoples1, 3 Dec 2026): the initial of the people's own name (Hawaiians: H)
+  ['Yoruba people', 'Y'], ['Akan people', 'A'], ['Hausa people', 'H'], ['Zulu people', 'Z'], ['Maasai people', 'M'], ['Fula people', 'F'],
+  ['Igbo people', 'I'], ['Samoans', 'S'], ['Native Hawaiians', 'H'], ['Torres Strait Islanders', 'T'],
 ];
 const argv = process.argv.slice(2), sheet = (argv.find(a => a.startsWith('--sheet=')) || '').slice(8);
 // --initial: a name not in EMBLEMS gets the monogram of its first distinctive word (the Kingdom of Kano: K), as the

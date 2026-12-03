@@ -1259,7 +1259,17 @@ var HOME_PICS = {
   "Muhammad Ali of Egypt": {"img":"/images/encyclopedia/muhammad-ali-of-egypt.jpg","name":"Muhammad Ali of Egypt","slug":"muhammad-ali-of-egypt","credit":"Auguste Couder, Public domain"},
   "Emir Abdelkader": {"img":"/images/encyclopedia/emir-abdelkader.jpg","name":"Emir Abdelkader","slug":"emir-abdelkader","credit":"Ange Tissier, Public domain"},
   "K'inich Janaab Pakal": {"img":"/images/encyclopedia/kinich-janaab-pakal.jpg","name":"K'inich Janaab Pakal","slug":"kinich-janaab-pakal","credit":"Sergio; derivative work by TastyCakes, Public domain"},
-  "Yusuf ibn Tashfin": {"img":"/images/encyclopedia/yusuf-ibn-tashfin.jpg","name":"Yusuf ibn Tashfin","slug":"yusuf-ibn-tashfin","credit":"Numismática Pliego, CC BY-SA 3.0"}
+  "Yusuf ibn Tashfin": {"img":"/images/encyclopedia/yusuf-ibn-tashfin.jpg","name":"Yusuf ibn Tashfin","slug":"yusuf-ibn-tashfin","credit":"Numismática Pliego, CC BY-SA 3.0"},
+  "Yoruba people": {"img":"/images/encyclopedia/ifa.jpg","name":"Ifá","slug":"ifa","credit":"Toluaye, Public domain"},
+  "Akan people": {"img":"/images/encyclopedia/kente-cloth.jpg","name":"Kente cloth","slug":"kente-cloth","credit":"Bottracker, CC BY-SA 3.0"},
+  "Hausa people": {"img":"/images/encyclopedia/gidan-rumfa.jpg","name":"Gidan Rumfa","slug":"gidan-rumfa","credit":"Jonathan Riddell; Flickr jriddell; jriddell (Flickr), CC BY-SA 2.0"},
+  "Zulu people": {"img":"/images/encyclopedia/cetshwayo.jpg","name":"Cetshwayo","slug":"cetshwayo","credit":"Alexander Bassano, Public domain"},
+  "Maasai people": {"img":"/images/encyclopedia/maasai-people.jpg","name":"Maasai people","slug":"maasai-people","credit":"CC BY-SA 3.0"},
+  "Fula people": {"img":"/images/encyclopedia/fula.jpg","name":"Fula","slug":"fula","credit":"Arquivo Científico Tropical, Public domain"},
+  "Igbo people": {"img":"/images/encyclopedia/igbo-ukwu.jpg","name":"Igbo-Ukwu","slug":"igbo-ukwu","credit":"Ochiwar, CC BY-SA 3.0"},
+  "Samoans": {"img":"/images/encyclopedia/samoan-islands.jpg","name":"Samoan Islands","slug":"samoan-islands","credit":"Angela K. Kepler, Public domain"},
+  "Native Hawaiians": {"img":"/images/encyclopedia/native-hawaiians.jpg","name":"Native Hawaiians","slug":"native-hawaiians","credit":"Ron Ardis, CC BY-SA 2.0"},
+  "Torres Strait Islanders": {"img":"/images/encyclopedia/torres-strait-islanders.jpg","name":"Torres Strait Islanders","slug":"torres-strait-islanders","credit":"Kelisi at English Wikipedia, CC BY-SA 3.0"}
 };
 
 var HOME_ENTRIES = [
