@@ -8790,5 +8790,35 @@ var SECTION_IMAGES = {
   },
   "Kate Sheppard": {
     last:{slug:"carrie-chapman-catt",name:"Carrie Chapman Catt",img:"/images/encyclopedia/carrie-chapman-catt.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Carrie_Chapman_Catt.jpg"}
+  },
+  "Battle of Karbala": {
+    background:{slug:"abd-allah-ibn-al-zubayr",name:"Abd Allah ibn al-Zubayr",img:"/images/encyclopedia/abd-allah-ibn-al-zubayr.jpg",artist:"Not credited",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Silver_dirham_of_Abd_Allah_ibn_al-Zubayr_690-91.jpg"},
+    forces:{slug:"ubayd-allah-ibn-ziyad",name:"Ubayd Allah ibn Ziyad",img:"/images/encyclopedia/ubayd-allah-ibn-ziyad.jpg",artist:"Cplakidas (uploader)",licence:"CC BY-SA 2.5",source:"https://commons.wikimedia.org/wiki/File:Arab-Sasanian_Dirham_in_the_name_of_Ubayd_Allah_ibn_Ziyad.jpg"}
+  },
+  "Battle of Sagrajas": {
+    background:{slug:"al-mutamid-ibn-abbad",name:"Al-Mutamid ibn Abbad",img:"/images/encyclopedia/al-mutamid-ibn-abbad.jpg",artist:"CNG",licence:"CC BY-SA 2.5",source:"https://commons.wikimedia.org/wiki/File:Al_Andalus_Dirham_602105.jpg"},
+    forces:{slug:"yusuf-ibn-tashfin",name:"Yusuf ibn Tashfin",img:"/images/encyclopedia/yusuf-ibn-tashfin.jpg",artist:"Numismática Pliego",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Yusuf_Ben_Tasfin_dinar_22562.jpg"},
+    course:{slug:"alfonso-vi-of-castile",name:"Alfonso VI of Castile",img:"/images/encyclopedia/alfonso-vi-of-castile.jpg",artist:"Uploaded by MaiDireLollo",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:AlfonsoVI_of_Castile.jpg"},
+    legacy:{slug:"reconquista",name:"Reconquista",img:"/images/encyclopedia/reconquista.jpg",artist:"Creator:Abdula",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cantigas_battle.jpg"}
+  },
+  "Battle of Uhud": {
+    sources:{slug:"hadith",name:"Hadith",img:"/images/encyclopedia/hadith.jpg",artist:"Bakkouz at Arabic Wikipedia",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Hadith_Books.jpg"}
+  },
+  "Anuradhapura": {
+    rulers:{slug:"rajaraja-i",name:"Rajaraja I",img:"/images/encyclopedia/rajaraja-i.jpg",artist:"Venu62",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Raraja_detail.png"}
+  },
+  "Serer religion": {
+    spread:{slug:"battle-of-fandane-thiouthioune",name:"Battle of Fandane-Thiouthioune",img:"/images/encyclopedia/battle-of-fandane-thiouthioune.jpg",artist:"Tamsier",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:Serer_Royal_War_Drum_(Jung-Jung)._19th_Century._Jung-Jung_From_The_Kingdom_of_Sine_(in_modern_day_Senegal).jpg"}
+  },
+  "Ahmadiyya": {
+    community:{slug:"partition-of-india",name:"Partition of India",img:"/images/encyclopedia/partition-of-india.jpg",artist:"Photo Division, Government of India",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:A_refugee_special_train_at_Ambala_Station_during_partition_of_India.jpg"}
+  },
+  "Juche": {
+    origins:{slug:"kim-il-sung",name:"Kim Il Sung",img:"/images/encyclopedia/kim-il-sung.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Kim_Il-sung_in_1950_(cropped).jpg"},
+    power:{slug:"korean-war",name:"Korean War",img:"/images/encyclopedia/korean-war.jpg",artist:"Photo by Corporal Peter McDonald, USMC",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Chosin.jpg"}
+  },
+  "Hildegard of Bingen": {
+    early:{slug:"otto-of-bamberg",name:"Otto of Bamberg",img:"/images/encyclopedia/otto-of-bamberg.jpg",artist:"Wolfgang Sauber",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Pr%C3%BCfening_Klosterkirche_-_Romanische_Fresken_3b_Otto_von_Bamberg.jpg"},
+    last:{slug:"suger",name:"Suger",img:"/images/encyclopedia/suger.jpg",artist:"Uploaded by Hedning to Swedish Wikipedia",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Abbot_Suger.jpg"}
   }
 };

@@ -4194,6 +4194,30 @@ refs.js, the scans and contact sheets).
 - **profile-section-sources.js with profile names now keeps the other profiles** (a run for these 24 had written a file of
   them alone; the committed rows were merged back).
 
+## The gap report's last items (3 Dec 2026)
+- **Section pictures for the profiles without** (pick.txt "3 Dec 2026" block): every pictured entry their sections link
+  (link-scan.js --report, then a sheet of only persons, texts, monuments, sites, deities, battles, institutions: the
+  regions, rivers, flags and terms are what had been refused before). 14 pictures on 8 profiles: the commanders' coins at
+  Karbala and Sagrajas, Alfonso VI's Tumbo A miniature, a Cantigas battle, Rajaraja I for Anuradhapura's rulers, a
+  19th-century Serer war drum, the 1947 refugee trains for the Ahmadiyya's move to Rabwah, Kim Il Sung and the Korean War
+  for Juche, Otto of Bamberg and Suger for Hildegard. Still none (only maps, flags, modern views or figures a faith only
+  names): Hongshan, Apache, Linear Pottery, Tlingit, Vinča, Göbekli Tepe, Jehovah's Witnesses, Tenrikyo, Santería, the
+  Native American Church, Funmilayo Ransome-Kuti.
+- **References for the eight women's lives without** (refs-from-wikitext.js; Wollstonecraft's and Sacagawea's articles
+  through --second, as they were not cached): Johnson-Odim's biography of Ransome-Kuti, Ruggles's Tree of Pearls,
+  Broadbridge on the Mongol women, Egan's Li Qingzhao, Flexner, Wardle, Gordon and Taylor on Wollstonecraft … The seven older
+  profiles without (Samarkand, Kathmandu, Huế, Seoul, Chan Chan, Santo Domingo, the Potala) stay so: their articles name
+  no book about them.
+- **The 94 empires' search lines** (scripts/profile-meta.js PROFILE_META {name: {d, alt}}, read by generator.html): until
+  then the meta description was the teaser's first sentences, and 47 of 94 ended cut with "…". Four writers wrote each a
+  line of 100-115 characters from the profile's own words (work folder %LOCALAPPDATA%\epoch-tools\gaps3\desc: pack.js,
+  JOB-DESC.md, check.js: every number and capitalised word must be in the profile), so the offer "Its rise and fall, key
+  events and a timeline." fits 160 and "Its" reads as the empire's: the empire is the subject of the last sentence.
+  `alt`, another name the profile itself uses and readers search for, goes into the title where it fits 70 characters
+  ("Chaldean Empire (Neo-Babylonian Empire, 626–539 BCE): History"; Kingdom of Kongo, Asante Empire, Chagatai Khanate, First
+  Turkic Khaganate). A new empire profile needs its line here, or it falls back to the teaser. The 413 state profiles
+  still use their teasers (about 150 cut with "…"): the same treatment would suit them.
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).

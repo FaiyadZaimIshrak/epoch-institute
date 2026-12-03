@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -119,6 +119,14 @@
       <div class="ty" data-ty="sacagawea"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Charles Eastman, hired by the Bureau of Indian Affairs, concludes that the Shoshone woman Porivo was Sacagawea","o":["1925","1806","1805","1800"],"a":0,"w":"1925: Charles Eastman, hired by the Bureau of Indian Affairs, concludes that the Shoshone woman Porivo was Sacagawea."},{"p":"Which came first?","q":"","o":["Charles Eastman, hired by the Bureau of Indian Affairs, concludes that the Shoshone woman Porivo was Sacagawea","At about 12 she is taken captive in a Hidatsa raid in which several Shoshone are killed, and is held near present-day Washburn, North Dakota"],"a":1,"w":"1925: Charles Eastman, hired by the Bureau of Indian Affairs, concludes that the Shoshone woman Porivo was Sacagawea · 1800: At about 12 she is taken captive in a Hidatsa raid in which several Shoshone are killed, and is held near present-day Washburn, North Dakota."},{"p":"In which year?","q":"Lewis and Clark hire Charbonneau and one of his wives, who speaks Shoshone, at Fort Mandan","o":["1806","1805","1800","1804"],"a":3,"w":"1804: Lewis and Clark hire Charbonneau and one of his wives, who speaks Shoshone, at Fort Mandan."},{"p":"Which came first?","q":"","o":["Charles Eastman, hired by the Bureau of Indian Affairs, concludes that the Shoshone woman Porivo was Sacagawea","She gives birth to Jean Baptiste Charbonneau on 11 February, and in April carries him on her back as the expedition leaves Fort Mandan"],"a":1,"w":"1925: Charles Eastman, hired by the Bureau of Indian Affairs, concludes that the Shoshone woman Porivo was Sacagawea · 1805: She gives birth to Jean Baptiste Charbonneau on 11 February, and in April carries him on her back as the expedition leaves Fort Mandan."},{"p":"In which year?","q":"On 13 July she advises Clark to cross into the Yellowstone basin at what is now Bozeman Pass","o":["1805","1925","1804","1806"],"a":3,"w":"1806: On 13 July she advises Clark to cross into the Yellowstone basin at what is now Bozeman Pass."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Ella E. Clark, Sacagawea of the Lewis and Clark Expedition (University of California Press, 1983)</li>
+        <li>Kris Fresonke, Lewis &amp; Clark: Legacies, Memories, and New Perspectives (University of California Press, 2004)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other lifes</p>

@@ -55,6 +55,7 @@
 <script src="scripts/essay-links.js"></script>
 <script src="scripts/kids-stories.js"></script>
 <script src="scripts/profile-sameas.js"></script>
+<script src="scripts/profile-meta.js"></script>
 <script>
 // ── Encyclopedia links: gold, clickable mentions of encyclopedia entries ──────
 // Wikipedia convention: link the first mention of each entry per section, never inside tags,
@@ -440,8 +441,10 @@ function buildPage(emp) {
   var living   = isPolity ? !!emp.id && endY >= 2025 : emp.end == null;
   var period   = isPolity ? formatYear(startY) + ' – ' + (living ? 'present' : formatYear(endY)) : profileSpanText(emp);
 
-  // meta description: whole sentences of the teaser up to 155 characters (else cut at a word)
-  var metaDesc = (function (s, max) {
+  // meta description: the profile's own search line (scripts/profile-meta.js, the 94 empires since 3 Dec 2026), else whole
+  // sentences of the teaser up to 155 characters (else cut at a word)
+  var pMeta = (typeof PROFILE_META !== 'undefined' && PROFILE_META[name]) || null;
+  var metaDesc = pMeta && pMeta.d ? pMeta.d : (function (s, max) {
     s = String(s || '').replace(/\s+/g, ' ').trim(); if (s.length <= max) return s;
     var parts = s.split(/(?<=[.!?])\s+(?=[A-Z"“(])/), out = '';
     for (var i = 0; i < parts.length; i++) { if ((out ? out.length + 1 : 0) + parts[i].length > max) break; out += (out ? ' ' : '') + parts[i]; }
@@ -526,6 +529,13 @@ function buildPage(emp) {
                    : A < 0 && B < 0 ? Math.abs(A) + '–' + Math.abs(B) + ' BCE' : A < 0 ? Math.abs(A) + ' BCE – ' + B + ' CE' : A + '–' + B;
   var pageTitle    = name + (isPolity ? ' (' + titleSpan + '): History' + (living ? '' : ', Rise and Fall') : ': ' + (kind.title || 'Profile')) + ' — The Epoch Institute';
   if (pageTitle.length > 70) pageTitle = pageTitle.replace(/ — The Epoch Institute$/, '');
+  // the other name readers search for (profile-meta.js alt: "Chaldean Empire (Neo-Babylonian Empire, 626–539 BCE)"), where
+  // the title still fits 70 characters, if need be without ", Rise and Fall"
+  if (pMeta && pMeta.alt && isPolity) {
+    var altT = name + ' (' + pMeta.alt + ', ' + titleSpan + '): History' + (living ? '' : ', Rise and Fall');
+    if (altT.length > 70) altT = altT.replace(/, Rise and Fall$/, '');
+    if (altT.length <= 70) pageTitle = altT;
+  }
   // the breadcrumb's third step: the region for states and empires, the kind (Religions & faiths, Languages) for the rest
   var regionUrl    = isPolity ? '/profiles?region=' + encodeURIComponent(region) : '/profiles?kind=' + profileKind(emp);
   var crumbName    = isPolity ? region : kind.label;

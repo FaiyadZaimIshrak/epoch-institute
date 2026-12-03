@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#early">Early Life</a></li><li><a href="#rise">Rise</a></li><li><a href="#deeds">What They Did</a></li><li><a href="#opponents">Opponents &amp; Critics</a></li><li><a href="#last">Last Years</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,13 @@
       <div class="ty" data-ty="kartini"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"She writes the report Educate the Javanese Now, marries the Regent of Rembang and opens a school for girls","o":["1911","1903","1900","1879"],"a":1,"w":"1903: She writes the report Educate the Javanese Now, marries the Regent of Rembang and opens a school for girls."},{"p":"Which came first?","q":"","o":["She bears a son and dies four days later","Kartini is born in Mayong, Java, the fifth child of a family of eleven including half-siblings"],"a":1,"w":"1904: She bears a son and dies four days later · 1879: Kartini is born in Mayong, Java, the fifth child of a family of eleven including half-siblings."},{"p":"In which year?","q":"After Dutch primary school she enters the seclusion expected of a young noblewoman, which lasts until 1895","o":["1902","1904","1896","1891"],"a":3,"w":"1891: After Dutch primary school she enters the seclusion expected of a young noblewoman, which lasts until 1895."},{"p":"Which came first?","q":"","o":["She begins corresponding with Estelle Zeehandelaar, and meets J.H. Abendanon, whose wife she also writes to","Kartini is born in Mayong, Java, the fifth child of a family of eleven including half-siblings"],"a":1,"w":"1900: She begins corresponding with Estelle Zeehandelaar, and meets J.H. Abendanon, whose wife she also writes to · 1879: Kartini is born in Mayong, Java, the fifth child of a family of eleven including half-siblings."},{"p":"In which year?","q":"Abendanon publishes her letters as Door Duisternis tot Licht","o":["1900","1911","1879","1903"],"a":1,"w":"1911: Abendanon publishes her letters as Door Duisternis tot Licht."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Raden Adjeng Kartini, Kartini: the complete writings 1898–1904 (Monash University Publishing, 2014)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other lifes</p>
