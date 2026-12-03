@@ -1,5 +1,6 @@
-// profile-meta.js - search descriptions (and, for a few, the other name readers search for) of the 94 empire profiles,
-// written from each profile's own words (3 Dec 2026). Read by generator.html; not deployed.
+// profile-meta.js - search descriptions (and, for a few, the other name readers search for) of the 94 empire profiles
+// (scripts/kinds/meta1) and of the 160 state profiles whose teaser ran over the length a search engine shows
+// (scripts/kinds/meta2), written from each profile's own words (3 Dec 2026). Read by generator.html; not deployed.
 var PROFILE_META = {
   "Elamite Confederation": {
    "d": "The Elamite Confederation ruled southwestern Iran from Susa and Anshan for two millennia and sacked Babylon."
@@ -287,5 +288,488 @@ var PROFILE_META = {
   },
   "Aztec Empire": {
    "d": "The Aztec Empire ruled central Mexico from Tenochtitlan, a city of 200,000 or more, until its fall in 1521."
+  },
+  "Suriname": {
+   "d": "Suriname, a Dutch plantation colony on the Guiana coast taken from the English in 1667, became independent in 1975."
+  },
+  "Xianbei": {
+   "d": "The Xianbei, a nomadic confederation that replaced the Xiongnu on the steppe, founded the Northern Wei."
+  },
+  "Goryeo": {
+   "d": "Goryeo, the Korean dynasty founded in 918, reunified the peninsula in 936 and gave way to Joseon in 1392."
+  },
+  "French Algeria": {
+   "d": "French Algeria was France's largest settler colony, conquered from 1830 and independent in 1962 after a long war."
+  },
+  "Roman Republic": {
+   "d": "The Roman Republic, 509–27 BCE, grew from a city in Latium to master of the Mediterranean, then fell to civil war."
+  },
+  "Duchy of Aquitaine": {
+   "d": "The Duchy of Aquitaine, founded in 893 in south-western France, passed to the English crown through Eleanor."
+  },
+  "Republic of Genoa": {
+   "d": "The Republic of Genoa was a Ligurian maritime republic whose fleets and bankers dominated Mediterranean trade."
+  },
+  "Second Bulgarian Empire": {
+   "d": "The Second Bulgarian Empire, ruled from Tarnovo from 1185, destroyed the Latin crusaders at Adrianople."
+  },
+  "Habsburg Monarchy": {
+   "d": "The Habsburg Monarchy joined Austria, Bohemia and Hungary in 1526 and halted Ottoman expansion at Vienna."
+  },
+  "Dutch Republic": {
+   "d": "The Dutch Republic, a federation of seven provinces born of revolt against Spain, led trade in the 17th century."
+  },
+  "Kingdom of Great Britain": {
+   "d": "The Kingdom of Great Britain, formed by the union of England and Scotland in 1707, merged with Ireland in 1801."
+  },
+  "Grand Duchy of Luxembourg": {
+   "d": "The Grand Duchy of Luxembourg, created at the Congress of Vienna in 1815, lost its western half to Belgium in 1839."
+  },
+  "Kingdom of Iberia": {
+   "d": "The Kingdom of Iberia, or Kartli, in eastern Georgia balanced between Rome and Persia and adopted Christianity."
+  },
+  "Circassia": {
+   "d": "Circassia was the north-western Caucasus homeland of the Adyghe peoples, and Russian conquest ended it in 1864."
+  },
+  "Hoysala Empire": {
+   "d": "The Hoysala Empire of Karnataka, which ended in 1343, is known for its soapstone temples at Belur and Halebidu."
+  },
+  "Vijayanagara Empire": {
+   "d": "The Vijayanagara Empire, founded around 1336, ruled southern India from Hampi until its defeat at Talikota in 1565."
+  },
+  "Rapa Nui": {
+   "d": "Rapa Nui, the Polynesian chiefdom of Easter Island, carved giant moai and was annexed by Chile in 1888."
+  },
+  "Tlaxcala": {
+   "d": "Tlaxcala, a confederation of four Nahua city-states, resisted the Aztecs and allied with Hernán Cortés in 1519."
+  },
+  "Cahokia": {
+   "d": "Cahokia, the largest Mississippian centre, was built from about 1050 and largely abandoned by about 1350."
+  },
+  "Republic of Paraguay": {
+   "d": "The Republic of Paraguay, independent since 1811, fought the War of the Triple Alliance and later the Chaco War."
+  },
+  "Kingdom of Kano": {
+   "d": "The Kingdom of Kano, a Hausa kingdom around a walled market city, traded indigo-dyed cloth until 1805."
+  },
+  "Hungary": {
+   "d": "Hungary has been a parliamentary republic since 1989 and joined NATO in 1999 and the European Union in 2004."
+  },
+  "Federal Republic of Germany": {
+   "d": "The Federal Republic of Germany, formed in 1949 from the three western zones, took in the eastern states in 1990."
+  },
+  "Hellenic Republic": {
+   "d": "The Hellenic Republic restored democracy in Greece after the junta fell in 1974 and joined the European Communities in 1981."
+  },
+  "Republic of Austria": {
+   "d": "The Second Austrian Republic, declared in 1945, neutral since 1955 and a European Union member from 1995."
+  },
+  "Republic of Turkey": {
+   "d": "The Turkish nation state proclaimed in 1923 on the Ottoman Empire's heartland, a NATO member since 1952."
+  },
+  "Saudi Arabia": {
+   "d": "The kingdom Abdulaziz Ibn Saud unified in 1932, an absolute monarchy and guardian of Mecca and Medina."
+  },
+  "Lebanese Republic": {
+   "d": "The republic proclaimed in 1926 and independent from 1943, governed by a pact among its religious communities."
+  },
+  "Syrian Arab Republic": {
+   "d": "The republic resumed in 1961 when Syria left the United Arab Republic, ruled by the Assads until 2024."
+  },
+  "Azerbaijan": {
+   "d": "The Caspian republic independent since 1991, an oil and gas exporter ruled by the Aliyev family since 1993."
+  },
+  "Armenia": {
+   "d": "The Republic of Armenia, independent since 1991 in the South Caucasus, shaped by the Nagorno-Karabakh wars."
+  },
+  "Georgia": {
+   "d": "Georgia, independent since 1991, a Black Sea republic marked by the Rose Revolution of 2003 and the 2008 war."
+  },
+  "Uzbekistan": {
+   "d": "Uzbekistan, independent since 1991, is Central Asia's most populous state, ruled by Islam Karimov for 25 years."
+  },
+  "Republic of Egypt": {
+   "d": "The Republic of Egypt, declared in 1953 after the Free Officers' coup, is the most populous Arab state."
+  },
+  "Kingdom of Morocco": {
+   "d": "The Kingdom of Morocco, ruled by the Alawi dynasty, became a kingdom in 1957 after independence from France."
+  },
+  "Islamic Republic of Pakistan": {
+   "d": "Pakistan, proclaimed an Islamic republic in 1956, lost East Pakistan in 1971 and tested nuclear weapons in 1998."
+  },
+  "Singapore": {
+   "d": "Singapore, an island city-state independent since 1965, led by Lee Kuan Yew and the People's Action Party."
+  },
+  "Kingdom of Bhutan": {
+   "d": "The Himalayan Buddhist kingdom ruled by the Wangchuck dynasty since 1907, a constitutional democracy since 2008."
+  },
+  "East Timor": {
+   "d": "East Timor, independent on 20 May 2002 after Portuguese rule and Indonesian occupation, a UN-run transition."
+  },
+  "Rwanda": {
+   "d": "Rwanda, independent from Belgium in 1962, site of the 1994 genocide of the Tutsi and led by Paul Kagame since 2000."
+  },
+  "Republic of Haiti": {
+   "d": "Haiti's republic, restored in 1859, heir of the only state born of a slave revolt, occupied by the US 1915–1934."
+  },
+  "Oriental Republic of Uruguay": {
+   "d": "Uruguay, created in 1828 as a buffer between Argentina and Brazil, later a welfare state under Batlle y Ordóñez."
+  },
+  "Principality of Monaco": {
+   "d": "The Principality of Monaco, ruled by the House of Grimaldi since 1297, a city-state on the Mediterranean."
+  },
+  "Western Xia": {
+   "d": "The Tangut empire of the Hexi Corridor, founded in 1038, with its own script, destroyed by the Mongols in 1227."
+  },
+  "Northern Wei": {
+   "d": "The Tuoba Xianbei dynasty that unified northern China in 439 and carved the Yungang and Longmen grottoes."
+  },
+  "Qin dynasty": {
+   "d": "The first imperial dynasty of China, founded in 221 BCE by Qin Shi Huang and ended fourteen years later."
+  },
+  "Hunnic Empire": {
+   "d": "The Hunnic Empire was a steppe confederation that drove the Goths into the Roman Empire and invaded Gaul and Italy."
+  },
+  "Hephthalite Empire": {
+   "d": "The Hephthalite Empire of Tokharistan killed the Sasanian king Peroz I in 484 and took tribute from Persia.",
+   "alt": "White Huns"
+  },
+  "Uyghur Khaganate": {
+   "d": "The Uyghur Khaganate replaced the Göktürks in Mongolia, saved the Tang from An Lushan and adopted Manichaeism."
+  },
+  "Qara Khitai": {
+   "d": "Qara Khitai, the Western Liao, was founded by the Khitan Yelü Dashi and crushed the Seljuks at Qatwan in 1141.",
+   "alt": "Western Liao"
+  },
+  "Durrani Empire": {
+   "d": "The Durrani Empire was an Afghan state founded by Ahmad Shah in 1747 that defeated the Marathas at Panipat in 1761."
+  },
+  "Sui Dynasty": {
+   "d": "The Sui dynasty reunified China in 589, built the Grand Canal and fell to revolt after failed Goguryeo wars."
+  },
+  "Manchukuo": {
+   "d": "Manchukuo was the puppet state Japan set up in Manchuria in 1932 under Puyi, ended by the Soviet invasion of 1945."
+  },
+  "Ur": {
+   "d": "Ur was a Sumerian city-state of the moon god Nanna, known for its Royal Cemetery and Ur-Nammu's Third Dynasty."
+  },
+  "Lagash": {
+   "d": "Lagash was a Sumerian city-state of Eannatum and Gudea, with the Stele of the Vultures and Gudea cylinders."
+  },
+  "Sidon": {
+   "d": "Sidon was a Phoenician port with two harbours, famed for glass and purple dye, whose fleet served Persia."
+  },
+  "Kingdom of Phrygia": {
+   "d": "The Kingdom of Phrygia ruled central Anatolia from Gordium under Midas until the Cimmerians sacked its capital."
+  },
+  "Kingdom of Armenia (Artaxiad)": {
+   "d": "The Artaxiad kingdom of Armenia, founded in 189 BCE, ruled from the Caucasus to Syria under Tigranes the Great."
+  },
+  "Kingdom of Colchis": {
+   "d": "Colchis was the Georgian Egrisi on the eastern Black Sea, land of the Golden Fleece, exporting gold and iron."
+  },
+  "Old Kingdom of Egypt": {
+   "d": "The Old Kingdom of Egypt was ruled from Memphis by god-kings who raised the Step Pyramid and the pyramids of Giza."
+  },
+  "Marinid Sultanate": {
+   "d": "The Marinid Sultanate, a Zenata Berber dynasty, replaced the Almohads in Morocco and ruled from Fez until 1465."
+  },
+  "Vandal Kingdom": {
+   "d": "The Vandal Kingdom, founded by Gaiseric in Roman Africa, took Carthage in 439, sacked Rome in 455 and fell in 534."
+  },
+  "Aghlabid emirate": {
+   "d": "The Aghlabid emirate ruled Ifriqiya from Kairouan, conquered Sicily and Malta and fell to the Fatimids in 909."
+  },
+  "Idrisid dynasty": {
+   "d": "The Idrisid dynasty ruled most of Morocco from 788, founded Fez and lost power to the Umayyads in 974."
+  },
+  "Alodia": {
+   "d": "Alodia was the Christian Nubian kingdom ruled from Soba, baptised in 580 and judged stronger than Makuria."
+  },
+  "Kingdom of Macedon": {
+   "d": "The Kingdom of Macedon, ruled from Aigai and Pella, won mastery of Greece under Philip II in 338 BCE."
+  },
+  "Etruscan League": {
+   "d": "The Etruscan League was a loose religious confederation of twelve city-states that Rome ended in 264 BCE."
+  },
+  "Socialist Federal Republic of Yugoslavia": {
+   "d": "Yugoslavia was Tito's federation of six republics, which broke with Stalin in 1948 and dissolved by 1992."
+  },
+  "Visigothic Kingdom": {
+   "d": "The Visigothic Kingdom, settled at Toulouse in 418 and ruled from Toledo, held Hispania until the invasion of 711."
+  },
+  "Principality of Wallachia": {
+   "d": "A Romanian principality between the Danube and the Carpathians that kept its own princes under Ottoman suzerainty."
+  },
+  "Great Moravia": {
+   "d": "The first major West Slavic state, on the Morava River, where Cyril and Methodius brought the Glagolitic alphabet."
+  },
+  "Cossack Hetmanate": {
+   "d": "The Cossack state of Dnieper Ukraine, born of Khmelnytsky's uprising against Poland and ruled by elected hetmans."
+  },
+  "Kingdom of the Two Sicilies": {
+   "d": "The Bourbon kingdom of Naples and Sicily, the largest state in Italy before unification, ended in 1861."
+  },
+  "Mandatory Palestine": {
+   "d": "The British mandate over Palestine from 1920 to 1948, ended by partition, civil war and the State of Israel."
+  },
+  "Qara Qoyunlu": {
+   "d": "A Turkoman dynasty ruling from Tabriz over Azerbaijan, Armenia, western Iran and Iraq from 1374 to 1468."
+  },
+  "Armenian Kingdom of Cilicia": {
+   "d": "An Armenian state founded in Cilicia by refugees from the Seljuk conquest, a kingdom from 1198 to 1375."
+  },
+  "Zengid dynasty": {
+   "d": "A Turkoman Sunni dynasty of Mosul and Aleppo that took Edessa from the Crusaders and united Syria under Nur ad-Din."
+  },
+  "Champa": {
+   "d": "A confederation of Cham principalities on the coast of present-day central and southern Vietnam, annexed in 1832."
+  },
+  "Indo-Greek Kingdom": {
+   "d": "The Greek kingdoms of the northwestern Indian subcontinent, founded about 200 BCE and greatest under Menander I."
+  },
+  "Travancore": {
+   "d": "A princely state at the southern tip of India, built from Venad by Marthanda Varma and merged into India in 1949."
+  },
+  "Malacca Sultanate": {
+   "d": "A Malay Muslim sultanate founded about 1400 by Parameswara, whose port was the entrepôt of the Strait of Malacca."
+  },
+  "Chenla": {
+   "d": "The Chinese name for the Khmer principalities of pre-Angkorian Cambodia, which absorbed Funan before 802."
+  },
+  "Funan": {
+   "d": "The earliest kingdom of Southeast Asia, a network of Indianised polities in the Mekong Delta, with the port Óc Eo."
+  },
+  "Medang Kingdom": {
+   "d": "A Javanese Hindu-Buddhist kingdom founded by Sanjaya in 732, whose kings built Borobudur and Prambanan."
+  },
+  "Pyu city-states": {
+   "d": "Walled Tibeto-Burman city-states of the Irrawaddy basin, among them Beikthano, Halin and Sri Ksetra."
+  },
+  "Rhodesia": {
+   "d": "An unrecognised state of white minority rule in Southern Africa, declared independent by Ian Smith in 1965."
+  },
+  "Gold Coast Colony": {
+   "d": "The British Crown colony on the Gulf of Guinea, grown from forts taken in 1821, independent as Ghana in 1957."
+  },
+  "Ibadan": {
+   "d": "A Yoruba military republic that began in 1829 as a war camp and ruled much of Yorubaland until 1893."
+  },
+  "Malindi": {
+   "d": "A Swahili city-state ruled by its patrician elders, which received Zheng He in 1414 and Vasco da Gama in 1498."
+  },
+  "Kingdom of Ife": {
+   "d": "The Yoruba holy city of Ilé-Ifẹ̀, ruled by the Ooni, known for its bronze, stone and terracotta sculpture."
+  },
+  "Derg": {
+   "d": "The military junta that deposed Haile Selassie in 1974 and ruled Ethiopia under Mengistu Haile Mariam."
+  },
+  "Sultanate of Ifat": {
+   "d": "A Sunni Muslim sultanate of the Walashma dynasty in eastern Shewa that fought Ethiopia's Christian emperors."
+  },
+  "Kingdom of Dagbon": {
+   "d": "The Dagomba kingdom of northern Ghana, founded by Naa Gbewaa and ruled from Yendi until German conquest in 1896."
+  },
+  "Kingdom of Loango": {
+   "d": "A Kongo-speaking kingdom of the Vili on the Atlantic coast, founded about 1565 and known for cloth and copper."
+  },
+  "Republic of Cuba (1902-1959)": {
+   "d": "The Cuban republic between American occupation and Castro's revolution, a sugar-exporting client state."
+  },
+  "Confederate States of America": {
+   "d": "The republic of eleven seceded Southern states, formed in 1861 to safeguard slavery and ended in 1865."
+  },
+  "Colonial Brazil": {
+   "d": "Portugal's colony from 1500 to 1815, built on brazilwood, sugar and gold, worked by enslaved people."
+  },
+  "Saint-Domingue": {
+   "d": "France's colony on Hispaniola, the richest in the world by 1789, where enslaved Africans revolted and made Haiti."
+  },
+  "United Provinces of the Río de la Plata": {
+   "d": "Born of the May Revolution of 1810, the United Provinces of the Río de la Plata declared independence in 1816."
+  },
+  "El Perú-Waka'": {
+   "d": "A Classic Maya kingdom west of Tikal, which received Teotihuacan's war leader in 378 and was destroyed by Tikal."
+  },
+  "Republic of Texas": {
+   "d": "A slaveholding republic declared by Anglo-American settlers in 1836 and annexed by the United States in 1845."
+  },
+  "New Netherland": {
+   "d": "The Dutch West India Company's fur-trading colony on the Hudson, held until England took it in 1664."
+  },
+  "Ashikaga shogunate": {
+   "d": "The military government of Japan, ruled from Kyoto by the Ashikaga clan and ended by Oda Nobunaga in 1573."
+  },
+  "Awadh State": {
+   "d": "A Mughal province in North India that its nawabs made an independent kingdom, annexed by the Company in 1856.",
+   "alt": "Oudh"
+  },
+  "Chola Empire": {
+   "d": "The Tamil empire founded by Vijayalaya in 848, which under Rajaraja I and Rajendra I ruled southern India."
+  },
+  "Company rule in India": {
+   "d": "The British East India Company's government of much of the subcontinent from Plassey in 1757 to 1858."
+  },
+  "Congress Poland": {
+   "d": "The Kingdom of Poland of 1815 under the Russian tsar, ruled directly after the uprisings of 1830 and 1863."
+  },
+  "Delian League": {
+   "d": "A confederacy of Greek city-states under Athens, founded in 478 BCE against Persia and dissolved in 404 BCE."
+  },
+  "Duchy of Prussia": {
+   "d": "The Lutheran duchy made in 1525 from the Teutonic Order's lands under Albert as a Polish fief, a kingdom in 1701."
+  },
+  "Emirate of Sicily": {
+   "d": "The Islamic state of Sicily, conquered by the Aghlabids from 827, ruled from Palermo and lost to the Normans."
+  },
+  "Free State of Prussia": {
+   "d": "The largest state of Weimar Germany, a democracy led by Otto Braun, abolished by the Allies in 1947."
+  },
+  "French Third Republic": {
+   "d": "The republic that governed France from 1870 to 1940, built a colonial empire and won the First World War."
+  },
+  "Greco-Bactrian Kingdom": {
+   "d": "A Hellenistic Greek kingdom in Central Asia, founded by Diodotus I, which invaded India and ended about 120 BCE."
+  },
+  "Gujarat Sultanate": {
+   "d": "A sultanate of western India ruled from Ahmedabad by the Muzaffarid dynasty until Akbar annexed it in 1573."
+  },
+  "Independent State of Croatia": {
+   "d": "An Axis puppet state in occupied Yugoslavia, ruled by Ante Pavelić's Ustaše in 1941–1945, which committed genocide."
+  },
+  "Kamakura shogunate": {
+   "d": "Japan's first feudal military government, founded by Minamoto no Yoritomo and run by Hōjō regents from 1203."
+  },
+  "Khanate of Kazan": {
+   "d": "A Tatar successor state of the Golden Horde on the Middle Volga, ruled from Kazan until Russia took it in 1552."
+  },
+  "Kingdom of Croatia (1102-1526)": {
+   "d": "The Kingdom of Croatia and Dalmatia, united with Hungary from 1102 to 1526 with its own Sabor, ban and nobility."
+  },
+  "Kingdom of Romania": {
+   "d": "A Hohenzollern-Sigmaringen monarchy from 1881 to 1947 that more than doubled in size after the First World War."
+  },
+  "Kingdom of Serbia": {
+   "d": "A Balkan monarchy proclaimed in 1882 that nearly doubled in the Balkan Wars and merged into a new kingdom in 1918."
+  },
+  "Latin Empire": {
+   "d": "A feudal Crusader state set up in Constantinople after the sack of 1204 and held until Nicaea retook it in 1261."
+  },
+  "Liu Song": {
+   "d": "The first of the Southern dynasties of China, founded by the general Liu Yu in 420 and ended in 479."
+  },
+  "Republic of Lithuania (1918-1940)": {
+   "d": "The Lithuanian republic declared on 16 February 1918, governed from Kaunas and annexed by the Soviet Union in 1940."
+  },
+  "Royal Prussia": {
+   "d": "A province of the Polish Crown formed from Teutonic Order lands in 1466 and annexed by Prussia in 1772."
+  },
+  "Serbian Empire": {
+   "d": "An Orthodox empire proclaimed by Stefan Dušan in 1346, from the Danube to the Gulf of Corinth, that ended in 1371."
+  },
+  "Southern Song": {
+   "d": "The Song dynasty after 1127, ruled from Lin'an once the Jin took the north, until Kublai Khan won in 1279."
+  },
+  "Thebes": {
+   "d": "The leading city of the Boeotian League, victor at Leuctra in 371 BCE and destroyed by Alexander in 335 BCE."
+  },
+  "Tibet (1912-1951)": {
+   "d": "A de facto independent state under the Dalai Lamas from the Qing fall in 1912 to the 1951 agreement with China."
+  },
+  "Ukrainian SSR": {
+   "d": "A founding republic of the Soviet Union in 1922, ruled by the Communist Party and independent from 1991."
+  },
+  "Vichy France": {
+   "d": "The authoritarian French State under Marshal Pétain from 1940 to 1944, which collaborated with Nazi Germany."
+  },
+  "Weimar Republic": {
+   "d": "Germany's first constitutional republic, proclaimed on 9 November 1918 and ended in effect by the Enabling Act."
+  },
+  "Armenian SSR": {
+   "d": "The Soviet republic of Armenia, capital Yerevan, created in 1920 and independent when the Soviet Union dissolved."
+  },
+  "Democratic Republic of Vietnam": {
+   "d": "The state Hồ Chí Minh proclaimed in Hanoi in 1945, which ruled the North from 1954 and absorbed the South."
+  },
+  "Edom": {
+   "d": "An Iron Age kingdom east of the Arabah in present-day Jordan, with copper mines at Faynan, that fell to Babylon."
+  },
+  "Federal Republic of Yugoslavia": {
+   "d": "The federation of Serbia and Montenegro formed in 1992, marked by sanctions, hyperinflation and the Kosovo War."
+  },
+  "Francoist Spain": {
+   "d": "The Spanish State ruled by Francisco Franco as a single-party dictatorship from 1936 until his death in 1975."
+  },
+  "French First Republic": {
+   "d": "The republic founded in 1792 by the National Convention, which abolished the monarchy and ended in 1804."
+  },
+  "German East Africa": {
+   "d": "The German colony founded in 1885 on the African Great Lakes, divided among three powers after the First World War."
+  },
+  "Kingdom of Cambodia (1953-1970)": {
+   "d": "The Kingdom of Cambodia of 1953–1970 was Norodom Sihanouk's first rule, from independence to the 1970 coup."
+  },
+  "Kingdom of Galicia": {
+   "d": "The Kingdom of Galicia, formed in 910 in north-west Iberia, centred on Santiago de Compostela and ended in 1833."
+  },
+  "Kingdom of Hungary (1920-1946)": {
+   "d": "The Kingdom of Hungary of 1920 to 1946 was a monarchy without a king, ruled by the Regent Miklós Horthy."
+  },
+  "Korea under Japanese rule": {
+   "d": "Korea under Japanese rule was the colony of Chōsen, governed from Keijō from the annexation of 1910 to 1945."
+  },
+  "Marcomanni": {
+   "d": "The Marcomanni were a Suebian Germanic people of Bohemia under Maroboduus, known for the Marcomannic Wars."
+  },
+  "Northern Rhodesia": {
+   "d": "Northern Rhodesia was the British protectorate north of the Zambezi, with Copperbelt mines, until Zambia in 1964."
+  },
+  "Pechenegs": {
+   "d": "The Pechenegs were a semi-nomadic Turkic people who dominated the steppes north of the Black Sea until 1091."
+  },
+  "Portuguese Angola": {
+   "d": "Portuguese Angola was a colony founded at Luanda in 1575, long a slave-trading colony tied to Brazil."
+  },
+  "Republic of Vietnam": {
+   "d": "The Republic of Vietnam was the anti-communist state of the South from 1955 to the fall of Saigon in 1975."
+  },
+  "Second Polish Republic": {
+   "d": "The Second Polish Republic was the Polish state of 1918 to 1939, reborn after the partitions and destroyed in 1939."
+  },
+  "Second Spanish Republic": {
+   "d": "The Second Spanish Republic governed Spain from 1931 to 1939 and fell to Franco's Nationalists in the civil war."
+  },
+  "Southern Xiongnu": {
+   "d": "The Southern Xiongnu were eight tribes that broke from the chanyu Punu in 48 and became tributaries of Han China."
+  },
+  "Hammadid emirate": {
+   "d": "The Hammadid emirate was a Berber dynasty that ruled the central Maghreb from Qal'at Bani Hammad from 1008 to 1152."
+  },
+  "Tulunid emirate": {
+   "d": "The Tulunid emirate was a dynasty of Turkic mamluk origin that held Egypt from 868 to 905 for the Abbasid caliphs."
+  },
+  "Rustamid imamate": {
+   "d": "The Rustamid imamate was an Ibadi theocracy of the central Maghreb, ruled from Tahert from 777 to 909."
+  },
+  "Zayyanid Kingdom of Tlemcen": {
+   "d": "The Zayyanid Kingdom of Tlemcen was a Berber state in north-western Algeria that lasted from 1235 to 1556."
+  },
+  "Wattasid Sultanate": {
+   "d": "The Wattasid Sultanate was a Zenata Berber dynasty that ruled the north of Morocco from Fez from 1472 to 1554."
+  },
+  "Ottoman Egypt": {
+   "d": "Ottoman Egypt was the province made of Mamluk Egypt after 1517, until Muhammad Ali Pasha seized power in 1805."
+  },
+  "Yaxchilan": {
+   "d": "Yaxchilan was a Maya city-state on the Usumacinta River, ruled from 359, known for its carved lintels."
+  },
+  "Dos Pilas": {
+   "d": "Dos Pilas was a Maya kingdom of the Petexbatún region, founded in 629 and abandoned after a rebellion in 761."
+  },
+  "Kingdom of Kaan": {
+   "d": "The Kingdom of Kaan was the Classic Maya state of the Snake kings, ruled from Calakmul, until its collapse in 744."
+  },
+  "Sicán": {
+   "d": "The Sicán held the north coast of Peru from about 750 to 1375, known for arsenical copper and gold metalwork."
   }
 };

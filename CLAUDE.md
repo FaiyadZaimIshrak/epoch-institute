@@ -4215,9 +4215,13 @@ refs.js, the scans and contact sheets).
   events and a timeline." fits 160 and "Its" reads as the empire's: the empire is the subject of the last sentence.
   `alt`, another name the profile itself uses and readers search for, goes into the title where it fits 70 characters
   ("Chaldean Empire (Neo-Babylonian Empire, 626–539 BCE): History"; Kingdom of Kongo, Asante Empire, Chagatai Khanate, First
-  Turkic Khaganate). A new empire profile needs its line here, or it falls back to the teaser. The 413 state profiles
-  still use their teasers (about 150 cut with "…"): the same treatment would suit them. The work is in scripts/kinds/meta1
-  (write-meta.js scripts/kinds/meta1 rewrites profile-meta.js from the writers' files and the editor's EDIT).
+  Turkic Khaganate). A new empire profile needs its line here, or it falls back to the teaser. The work is in
+  scripts/kinds/meta1 (write-meta.js scripts/kinds/meta1 rewrites profile-meta.js from the writers' files and the
+  editor's EDIT). The same day the 160 state profiles whose teaser was cut with "…" got theirs (scripts/kinds/meta2:
+  seven writers; run meta2/write-meta.js scripts/kinds/meta2 AFTER meta1's, as it adds to the file; the editor mended
+  four lines and dropped "Kartli"; alts White Huns, Western Liao, Oudh). The 305 state profiles whose teaser fits keep
+  it. Many present-day states' lines are noun phrases ("The Turkish nation state proclaimed in 1923 …"), as the
+  teasers were: left so.
 - **Profiles for the thinnest regions (wave thin1; 1,346 profiles; scripts/kinds/thin1/):** counted by region and age,
   Oceania had 25 profiles, Egypt and North Africa 18 between 500 and 1800, Sub-Saharan Africa 17 before 1000, the Americas
   32 before 1000 (Europe 443). Ten states from rank-states.tsv (the Tulunid emirate, the Rustamid imamate, the Hammadid
