@@ -318,8 +318,11 @@ song pages (CC BY-NC-SA: Gilgamesh, Ninkasi, Kesh) and Kids mode / the Kids Corn
     - supportLine() in newsletterPrompt: one line after a daily game, at most once a UTC day (epoch-support-day);
     - $SUPFOOT at the foot of essays and reading paths (.sup-foot);
     - both hidden in Kids mode and print.
-  - **About:** "How we work" says drafts are written with AI help from the named sources and read against them, and who
-    runs the Institute.
+  - **About:** "How we work" says what every page rests on (named sources, scholarly presses for the entries' Sources)
+    and how texts are checked against them, and who runs the Institute. Since 4 Dec 2026 (the user: "rework the how we
+    work part to not highlight the part whether ai or humans were used; focus on the process, that we feature info that
+    are academically credible") neither /about nor /method (make-method.js) says who or what writes the drafts; they
+    describe the process. Never write that the texts are written by historians or by hand either.
   - **Measuring:** a click on any [data-ga] element sends that GA4 event (support_click with data-ga-src;
     newsletter_signup from subscribeNewsletter).
 - **Next:**
