@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -74,7 +74,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>A <a class="enc-link" href="/encyclopedia/lozi-people">Lozi</a> kingdom on the upper <a class="enc-link" href="/encyclopedia/zambezi">Zambezi</a> floodplain, ruled by the <a class="enc-link" href="/encyclopedia/litunga">Litunga</a> with a princess-chief governing the south from <a class="enc-link" href="/encyclopedia/nalolo">Nalolo</a>.</li><li>Kololo invaders from the south ruled the floodplain for a generation until the <a class="enc-link" href="/encyclopedia/lozi-people">Lozi</a> restored their kingdom in 1864.</li><li><a class="enc-link" href="/encyclopedia/lewanika">Lewanika</a>’s treaties with <a class="enc-link" href="/encyclopedia/rhodes">Rhodes</a>’s company kept Barotseland’s king and councils alive under British rule until 1964.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Silozi, the language of the <a class="enc-link" href="/encyclopedia/lozi-people">Lozi</a> kingdom, is mainly derived from <a class="enc-link" href="/encyclopedia/sotho-people">Sotho</a>, the speech of the Kololo who ruled the floodplain for only about 25 years.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/kuomboka"><img src="/images/encyclopedia/kuomboka.jpg" alt="Kuomboka" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/kuomboka">Kuomboka</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Nalikwanda.jpg" target="_blank" rel="noopener">Dietmar Hatzenbichler, CC BY-SA 3.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>Silozi, the language of the <a class="enc-link" href="/encyclopedia/lozi-people">Lozi</a> kingdom, is mainly derived from <a class="enc-link" href="/encyclopedia/sotho-people">Sotho</a>, the speech of the Kololo who ruled the floodplain for only about 25 years.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

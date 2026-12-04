@@ -1275,6 +1275,17 @@ body.has-tab-bar .consent-bar { bottom: calc(68px + env(safe-area-inset-bottom, 
 .start-tag { display: inline-block; margin-left: 8px; vertical-align: 2px; font-family: var(--font-ui); font-size: 10px; font-weight: 700;
   font-style: normal; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1; padding: 3px 6px; border-radius: 3px;
   color: var(--gold); border: 1px solid var(--gold); }
+.enc-link { color: inherit; text-decoration-line: underline; text-decoration-style: solid; text-decoration-color: rgba(var(--gold-rgb), 0.6);
+  text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color 0.2s, text-decoration-color 0.2s; }
+.enc-link:hover, .enc-link:focus-visible { color: var(--gold-light); text-decoration-color: currentColor; text-decoration-style: solid; }
+.tih-tag.enc-link { color: var(--gold); text-decoration: none; }
+.profile-section-title, h2.profile-section-title { font-family: var(--font-text); font-size: 28px; font-weight: 600; letter-spacing: 0;
+  text-transform: none; line-height: 1.2; color: var(--gold-light); border-bottom: 0; padding: 14px 0 0; margin: 0 0 12px; position: relative; }
+.profile-section-title::before { content: ''; position: absolute; left: 0; top: 0; width: 36px; height: 2px; background: var(--gold); }
+.profile-section-body { line-height: 1.72; }
+header h1, .hero-title, .research-title { text-shadow: none; }
+.research-title { letter-spacing: 0.06em; }
+.hero-ornament { display: none; }
 :root[data-skin="winter"]:not([data-kids="1"]) {
   --bg: #0a1320; --surface: #101c2c; --border: #24384e; --field-border: #5f7a94; --text: #e6edf3; --muted: #94a6b8;
   --gold: #d4b55c; --gold-light: #efd48c; --gold-rgb: 212,181,92; --gold-light-rgb: 239,212,140;

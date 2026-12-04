@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -74,7 +74,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Created when <a class="enc-link" href="/encyclopedia/ferdinand-i-of-leon">Ferdinand I</a> divided his realms in 1065, Castile was ruled together with León for most of its history.</li><li><a class="enc-link" href="/encyclopedia/alfonso-vi-of-castile">Alfonso VI</a>'s capture of <a class="enc-link" href="/encyclopedia/toledo">Toledo</a> in 1085 made Castile the leading Christian power and a centre of translation from Arabic.</li><li>Victory at <a class="enc-link" href="/encyclopedia/battle-of-las-navas-de-tolosa">Las Navas de Tolosa</a> in 1212 opened <a class="enc-link" href="/encyclopedia/al-andalus">al-Andalus</a>, and union with León in 1230 created the Crown of Castile.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Henry I of Castile, king at ten, died in 1217 aged thirteen after being struck on the head by a roof tile while playing with other boys at the <a class="enc-link" href="/encyclopedia/bishop">bishop</a>'s palace in <a class="enc-link" href="/encyclopedia/palencia">Palencia</a>.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/alfonso-x-of-castile"><img src="/images/encyclopedia/alfonso-x-of-castile.jpg" alt="Alfonso X of Castile" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/alfonso-x-of-castile">Alfonso X of Castile</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Alfonso_X_el_Sabio_en_El_libro_de_los_juegos.jpg" target="_blank" rel="noopener">Unknown author, Public domain</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>Henry I of Castile, king at ten, died in 1217 aged thirteen after being struck on the head by a roof tile while playing with other boys at the <a class="enc-link" href="/encyclopedia/bishop">bishop</a>'s palace in <a class="enc-link" href="/encyclopedia/palencia">Palencia</a>.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

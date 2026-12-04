@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -71,7 +71,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Little is known of Zoroaster beyond a few early texts, and by modern standards of historiography nothing can place him in a fixed period.</li><li>According to Zoroastrian tradition, he received a revelation at about 30, taught the choice between asha and druj, and gained the patronage of King <a class="enc-link" href="/encyclopedia/vishtaspa">Vishtaspa</a>.</li><li>His teaching stresses free will and ethical responsibility, and <a class="enc-link" href="/encyclopedia/zoroastrianism">Zoroastrianism</a> later became the most prominent religion of Greater <a class="enc-link" href="/encyclopedia/iran">Iran</a>.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Greek writers placed Zoroaster thousands of years before <a class="enc-link" href="/encyclopedia/xerxes-i">Xerxes I</a>'s <a class="enc-link" href="/encyclopedia/second-persian-invasion-of-greece">invasion of Greece</a> in 480 BCE, while <a class="enc-link" href="/encyclopedia/pliny-the-elder">Pliny the Elder</a> wrote that there had been two Zoroasters.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/xerxes-i"><img src="/images/encyclopedia/xerxes-i.jpg" alt="Xerxes I" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/xerxes-i">Xerxes I</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:National_Museum_of_Iran_Darafsh_(785).JPG" target="_blank" rel="noopener">Darafsh, CC BY 3.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>Greek writers placed Zoroaster thousands of years before <a class="enc-link" href="/encyclopedia/xerxes-i">Xerxes I</a>'s <a class="enc-link" href="/encyclopedia/second-persian-invasion-of-greece">invasion of Greece</a> in 480 BCE, while <a class="enc-link" href="/encyclopedia/pliny-the-elder">Pliny the Elder</a> wrote that there had been two Zoroasters.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

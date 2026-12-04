@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -74,7 +74,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Neo-Babylonian Empire rose on <a class="enc-link" href="/encyclopedia/assyrian-empire">Assyria</a>'s ruins and, under <a class="enc-link" href="/encyclopedia/nebuchadnezzar-ii">Nebuchadnezzar II</a>, dominated the <a class="enc-link" href="/encyclopedia/near-east">Near East</a>.</li><li>Its destruction of <a class="enc-link" href="/encyclopedia/jerusalem">Jerusalem</a> and the <a class="enc-link" href="/encyclopedia/babylonian-captivity">Babylonian captivity</a> reshaped <a class="enc-link" href="/encyclopedia/judaism">Judaism</a> into a portable, text-centred faith.</li><li>Weak successors and a king who neglected <a class="enc-link" href="/encyclopedia/marduk">Marduk</a> let <a class="enc-link" href="/encyclopedia/cyrus-the-great">Cyrus the Great</a> take <a class="enc-link" href="/encyclopedia/babylon">Babylon</a> almost unopposed in 539 BCE.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Babylonian sky-watching was so well known that 'Chaldean' became a byword for astronomer and astrologer in the Greek and Roman worlds.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/ishtar-gate"><img src="/images/encyclopedia/ishtar-gate.jpg" alt="Ishtar Gate" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/ishtar-gate">Ishtar Gate</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Berl%C3%ADn,_Museo_de_P%C3%A9rgamo_05.jpg" target="_blank" rel="noopener">LBM1948, CC BY-SA 4.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>Babylonian sky-watching was so well known that 'Chaldean' became a byword for astronomer and astrologer in the Greek and Roman worlds.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

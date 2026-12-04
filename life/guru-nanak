@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -71,7 +71,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Nanak was born into a <a class="enc-link" href="/encyclopedia/hinduism">Hindu</a> Khatri family in <a class="enc-link" href="/encyclopedia/punjab">Punjab</a>, worked in the state stores at Sultanpur, and, according to <a class="enc-link" href="/encyclopedia/sikhism">Sikh</a> belief, received a divine call in about 1496 after vanishing into the Bein river.</li><li>He taught one God, Ik Onkar, the equality of people regardless of gender, <a class="enc-link" href="/encyclopedia/caste">caste</a> or religion, and a householder's life of honest work, sharing and remembrance of the divine name.</li><li>He settled at Kartarpur, where his community practised communal eating and singing, and he passed the guruship to <a class="enc-link" href="/encyclopedia/guru-angad">Bhai Lehna</a>, who became Guru Angad, not to his sons.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/guru-arjan">Guru Arjan</a> included 974 hymns by Nanak in the Ādi Granth in 1604, and the Japji forms the opening of the work.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/guru-arjan"><img src="/images/encyclopedia/guru-arjan.jpg" alt="Guru Arjan" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/guru-arjan">Guru Arjan</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Guru_Arjan.jpg" target="_blank" rel="noopener">Family workshop of Purkhu of Kangra, Public domain</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/guru-arjan">Guru Arjan</a> included 974 hymns by Nanak in the Ādi Granth in 1604, and the Japji forms the opening of the work.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

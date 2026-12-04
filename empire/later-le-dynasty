@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -74,7 +74,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Founded by <a class="enc-link" href="/encyclopedia/le-loi">Lê Lợi</a>, who ended twenty years of Ming occupation in 1428, it was <a class="enc-link" href="/encyclopedia/vietnam">Vietnam</a>'s longest-reigning dynasty.</li><li>Under <a class="enc-link" href="/encyclopedia/le-thanh-tong">Lê Thánh Tông</a> (1460–1497) it became a Confucian bureaucratic state and conquered the <a class="enc-link" href="/encyclopedia/cham">Cham</a> capital Vijaya in 1471.</li><li>From the 1530s the emperors were figureheads while the Trịnh lords ruled the north and the <a class="enc-link" href="/encyclopedia/nguyen-lords">Nguyễn lords</a> the south.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The names of Lê-era doctoral graduates were carved on stone stelae resting on turtles at <a class="enc-link" href="/encyclopedia/hanoi">Hanoi</a>'s <a class="enc-link" href="/encyclopedia/temple-of-literature-hanoi">Temple of Literature</a> from 1484; dozens of these stelae still stand there.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/temple-of-literature-hanoi"><img src="/images/encyclopedia/temple-of-literature-hanoi.jpg" alt="Temple of Literature, Hanoi" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/temple-of-literature-hanoi">Temple of Literature, Hanoi</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Hanoi_Temple_of_Literature_(cropped).jpg" target="_blank" rel="noopener">The original uploader was Chuoibk at English Wikipedia., CC BY-SA 3.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>The names of Lê-era doctoral graduates were carved on stone stelae resting on turtles at <a class="enc-link" href="/encyclopedia/hanoi">Hanoi</a>'s <a class="enc-link" href="/encyclopedia/temple-of-literature-hanoi">Temple of Literature</a> from 1484; dozens of these stelae still stand there.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

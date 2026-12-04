@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -71,7 +71,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Beijing began as the walled city of Ji, a frontier seat on the northern edge of <a class="enc-link" href="/encyclopedia/china">China</a> proper, and was a provincial town for about a thousand years.</li><li>It became a capital under the Jin in 1153, the Mongol Yuan from 1271 and the Ming from 1421, which gave it the plan and monuments it still has.</li><li>It was named Ji, <a class="enc-link" href="/encyclopedia/youzhou">Youzhou</a>, Nanjing, <a class="enc-link" href="/encyclopedia/zhongdu">Zhongdu</a>, <a class="enc-link" href="/encyclopedia/dadu">Dadu</a>, Beiping and Beijing, and its name and standing changed again in 1928, 1937 and 1949.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Beijing, the Northern Capital, took its name in 1403 to distinguish it from Nanjing, the Southern Capital. It lost the name in 1928, regained it under Japanese occupation in 1937, lost it again in 1945 and recovered it in 1949.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/forbidden-city"><img src="/images/encyclopedia/forbidden-city.jpg" alt="Forbidden City" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/forbidden-city">Forbidden City</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_(20241127120000).jpg" target="_blank" rel="noopener">N509FZ, CC BY-SA 4.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>Beijing, the Northern Capital, took its name in 1403 to distinguish it from Nanjing, the Southern Capital. It lost the name in 1928, regained it under Japanese occupation in 1937, lost it again in 1945 and recovered it in 1949.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

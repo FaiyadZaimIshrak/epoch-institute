@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -74,7 +74,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>A dynasty from western <a class="enc-link" href="/encyclopedia/india">India</a> that ruled northern India from <a class="enc-link" href="/encyclopedia/kannauj">Kannauj</a> between the early 9th and early 10th centuries.</li><li>Its cavalry checked Arab expansion beyond <a class="enc-link" href="/encyclopedia/sindh">Sindh</a> and <a class="enc-link" href="/encyclopedia/multan">Multan</a>, and Arab writers thought its king the most hostile to them in <a class="enc-link" href="/encyclopedia/india">India</a>.</li><li>It fought the Palas and Rashtrakutas for <a class="enc-link" href="/encyclopedia/kannauj">Kannauj</a>, and its feudatories became the later <a class="enc-link" href="/encyclopedia/rajputs">Rajput</a> kingdoms.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>An inscription of 876 at the Chaturbhuj temple in <a class="enc-link" href="/encyclopedia/gwalior-fort">Gwalior Fort</a>, set up under <a class="enc-link" href="/encyclopedia/mihira-bhoja">Mihira Bhoja</a>, contains one of the earliest known inscribed zeros in <a class="enc-link" href="/encyclopedia/india">India</a>.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/gwalior-fort"><img src="/images/encyclopedia/gwalior-fort.jpg" alt="Gwalior Fort" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/gwalior-fort">Gwalior Fort</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Gwalior_Fort_front.jpg" target="_blank" rel="noopener">Anuppyr007, CC BY-SA 4.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>An inscription of 876 at the Chaturbhuj temple in <a class="enc-link" href="/encyclopedia/gwalior-fort">Gwalior Fort</a>, set up under <a class="enc-link" href="/encyclopedia/mihira-bhoja">Mihira Bhoja</a>, contains one of the earliest known inscribed zeros in <a class="enc-link" href="/encyclopedia/india">India</a>.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

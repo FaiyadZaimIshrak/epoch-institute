@@ -4271,6 +4271,38 @@ refs.js, the scans and contact sheets).
     (the London Missionary Society's lantern slide shows a gathering elsewhere). The Fante entry's picture is a
     present-day cardinal: seen, left.
 
+## Presentation round (4 Dec 2026; the user: "the website aesthetics and presentation needs to be improved")
+A before-and-after preview of a few pages was shown first (work folder %LOCALAPPDATA%\epoch-tools\look1: snapview.js,
+compare.js, preview.css); the user chose "Refine": keep the dark-and-gold identity, change these.
+- **The "Presentation round" block of shared.css** (just before Looks, so the looks and Kids mode still override it):
+  - text links (.enc-link) take the text's colour with a thin gold underline and turn gold on hover; a paragraph full of
+    names had read as a spotted page. Chips (.tih-tag.enc-link) keep their gold. link-colour-audit.js accepts a link
+    of its text's colour when it is underlined;
+  - profile section headings and the entries' longer-text headings are the text face, sentence case, 28 and 25 px,
+    with a short gold rule above (they were 14 px spaced capitals in Cinzel, read as labels);
+  - page titles without the glow, the ornament line above index titles hidden, the home page's door cards and the
+    glance boxes rounded with a raised surface, the encyclopedia's filter chips in sentence case as pills, the home
+    page's season box as wide as the sections under it.
+- **Profile buttons** ("View on Explorer", "Race its rivals"): generator.html's inline style, sentence case, pills.
+- **A picture in every "Did you know?" box that has a fitting one** (scripts/tools/make-dyk-pics.js, writing
+  scripts/dyk-pics.js; generator.html dykFigure, figure.dyk-pic before the box's title, linked to its entry with the
+  credit): the first entry the fact links, read from the built profile page, whose picture is not already on the page
+  (a section picture, the profile's own entry) and is of a fitting kind (a person with a known death, a work, a site,
+  an event, a deity: never a city, region, river, people or term, whose pictures are present-day views, maps or generic
+  objects) and no map, flag, arms or logo by its Commons file name; else the profile's home picture under the same
+  rules, never a hidden one. The home pictures themselves mostly stand in the sections already (428 of 566 states), so
+  using them would have shown one picture twice on a page. 441 picks were read by eye on contact sheets; 93 refused in
+  scripts/dyk-pics-refuse.tsv (profile TAB entry; the tool then tries the fact's next entry): modern statues and
+  reconstructed busts (Timur, Qutuz, Omar Khayyam, Faxian), maps and satellite views, generic objects (a CT scanner, a
+  postage stamp, a Bible), Nazi and fascist leaders, the Soweto photograph, Jesus icons on other faiths' pages, things
+  unrelated to the profile (a Shakespeare title page on Tanzania). 365 profiles have a picture; the rest have none that
+  fits. scripts/dyk-pics-manual.tsv (profile TAB slug, or "-") is the editor's and wins. Run the tool after profiles or
+  their facts change, read the new picks (only those that differ from the last run), then regenerate the profiles.
+- **Home page "Look Around":** make-discover.js leaves out pictures whose Commons file name shows a map, flag, arms,
+  satellite view or coordinates, and geographic places (regions, seas, rivers, mountains, islands): India's flag and a
+  satellite view of the Mediterranean had stood among the twelve.
+- The doubled cookie bar seen on a phone sheet of /games was the full-page screenshot's artefact (one bar on the page).
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).

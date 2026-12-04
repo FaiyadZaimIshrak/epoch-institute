@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -71,7 +71,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>According to tradition Rome was founded in 753 BCE, while the archaeology shows villages on its hills joining into a city in the mid-8th century BCE.</li><li>It was capital of a kingdom, a republic and an empire, and then lost people and standing through the <a class="enc-link" href="/encyclopedia/gothic-war-535-554">Gothic Wars</a> and the centuries of the <a class="enc-link" href="/encyclopedia/avignon">Avignon</a> <a class="enc-link" href="/encyclopedia/papacy">Papacy</a>.</li><li>The popes made it the centre of the Papal States and of the <a class="enc-link" href="/encyclopedia/renaissance">Renaissance</a>, and it became the capital of the <a class="enc-link" href="/encyclopedia/kingdom-of-italy">Kingdom of Italy</a> in 1871.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Because Rome shrank so far in the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>, very significant ancient Roman remains survived in its centre, and <a class="enc-link" href="/encyclopedia/phocas">Phocas</a>'s gift of the Pantheon to the Pope probably saved it from destruction.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/phocas"><img src="/images/encyclopedia/phocas.jpg" alt="Phocas" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/phocas">Phocas</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Phocas,_British_Museum.jpg" target="_blank" rel="noopener">British Museum, CC BY 4.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>Because Rome shrank so far in the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>, very significant ancient Roman remains survived in its centre, and <a class="enc-link" href="/encyclopedia/phocas">Phocas</a>'s gift of the Pantheon to the Pope probably saved it from destruction.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

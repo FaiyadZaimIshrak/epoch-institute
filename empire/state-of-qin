@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -74,7 +74,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>A western frontier fief of the Zhou kings that took over the old Zhou heartland in the <a class="enc-link" href="/encyclopedia/wei-river-shandong">Wei River</a> valley.</li><li><a class="enc-link" href="/encyclopedia/shang-yang">Shang Yang</a>'s reforms from 356 BCE built a state of registered farmers, ranks earned in war and appointed officials.</li><li>King Zheng conquered the six rival states between 230 and 221 BCE and became <a class="enc-link" href="/encyclopedia/china">China</a>'s First Emperor.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The <a class="enc-link" href="/encyclopedia/records-of-the-grand-historian">Shiji</a> records that 177 people followed <a class="enc-link" href="/encyclopedia/duke-mu-of-qin">Duke Mu of Qin</a> into death in 621 BCE; a poem in the <a class="enc-link" href="/encyclopedia/classic-of-poetry">Book of Songs</a>, 'Yellow Bird', laments three brothers among them.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/duke-mu-of-qin"><img src="/images/encyclopedia/duke-mu-of-qin.jpg" alt="Duke Mu of Qin" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/duke-mu-of-qin">Duke Mu of Qin</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E7%A9%86%E5%85%AC_%E7%B9%A1%E5%83%8F%E6%9D%B1%E5%91%A8%E5%88%97%E5%9C%8B%E5%85%A8%E5%BF%97.jpg" target="_blank" rel="noopener">馮夢龍, Public domain</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>The <a class="enc-link" href="/encyclopedia/records-of-the-grand-historian">Shiji</a> records that 177 people followed <a class="enc-link" href="/encyclopedia/duke-mu-of-qin">Duke Mu of Qin</a> into death in 621 BCE; a poem in the <a class="enc-link" href="/encyclopedia/classic-of-poetry">Book of Songs</a>, 'Yellow Bird', laments three brothers among them.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

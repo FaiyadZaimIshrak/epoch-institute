@@ -133,7 +133,13 @@ if (!fs.existsSync(pf) || rd('discover') !== page) fs.writeFileSync(pf, page);
 {
   const kg = new Function(/function kidsGentle\(title, desc\) \{[\s\S]*?\n\}/.exec(rd('shared-nav.js'))[0] + ';return kidsGentle')();
   const LBL = { people: 'Person', places: 'Place', events: 'Event', states: 'State or empire', ideas: 'Culture or idea', works: 'Work' };
-  const byCat = {}; for (const c of items) if (LBL[c[0]] && /^\/images\//.test(c[2]) && kg(c[1], c[3])) (byCat[c[0]] = byCat[c[0]] || []).push(c);
+  // no flags, maps, arms or satellite views on the home page (4 Dec 2026: India's flag and a satellite view of the Mediterranean
+  // stood among the twelve); judged by the Commons file name of the entry's picture
+  const BADPIC = new Set(ENC.filter(e => e.img && /map|flag|coat[_ %-]?of[_ %-]?arms|locator|location|orthographic|satellite|terra|blue[_ ]marble|relief|topograph|logo|\d+\.\d+[EW]_\d+\.\d+[NS]|\.svg|_svg/i
+    .test(decodeURIComponent(((e.credit && e.credit.source) || '').replace(/^.*\/File:/, '')))).map(e => e.img));
+  for (const e of ENC) if (e.img && /^(event|conflict)$/.test(e.type) && !/\.jpe?g$/i.test(((e.credit && e.credit.source) || ''))) BADPIC.add(e.img);
+  for (const e of ENC) if (e.img && e.type === 'place' && /^(region|sea|river|mountain|lake|island|country|continent|ocean|gulf|strait|plain|desert|peninsula|valley|)$/.test(e.subtype || '')) BADPIC.add(e.img);
+  const byCat = {}; for (const c of items) if (LBL[c[0]] && /^\/images\//.test(c[2]) && !BADPIC.has(c[2]) && kg(c[1], c[3])) (byCat[c[0]] = byCat[c[0]] || []).push(c);
   const order = ['people', 'places', 'states', 'events', 'works', 'ideas'], pool = [];
   for (let i = 0; pool.length < 84 && i < 200; i++) for (const k of order) { const c = (byCat[k] || [])[i]; if (c && pool.length < 84) pool.push([c[1], c[2], c[4], LBL[k]]); }
   const cardH = c => '<li><a class="hdc-card" href="' + esc(c[2]) + '"><span class="hdc-pic"><img src="' + esc(c[1]) + '" alt="" loading="lazy" decoding="async"></span><span class="hdc-cap"><i>' + esc(c[3]) + '</i><b>' + esc(c[0]) + '</b></span></a></li>';

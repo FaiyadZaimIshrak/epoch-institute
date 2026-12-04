@@ -56,6 +56,7 @@
 <script src="scripts/kids-stories.js"></script>
 <script src="scripts/profile-sameas.js"></script>
 <script src="scripts/profile-meta.js"></script>
+<script src="scripts/dyk-pics.js"></script>
 <script>
 // ── Encyclopedia links: gold, clickable mentions of encyclopedia entries ──────
 // Wikipedia convention: link the first mention of each entry per section, never inside tags,
@@ -248,7 +249,7 @@ function glanceHtml(name) {
   return '<section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">\n' +
     '      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul>' +
     g.t.map(function (t) { return '<li>' + linkify(esc(t), name) + '</li>'; }).join('') + '</ul></div>\n' +
-    '      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>' + linkify(esc(g.dyk), name) + '</p></aside>\n' +
+    '      <aside class="empire-dyk">' + dykFigure(name) + '<p class="empire-dyk-title">Did you know?</p><p>' + linkify(esc(g.dyk), name) + '</p></aside>\n' +
     '    </section>';
 }
 // "c. 1250 BCE" -> -1250, "330" -> 330, "13th century" -> 1250, "Mid-13th century BCE" -> -1250; null if no number
@@ -406,6 +407,18 @@ function testHtml(emp) {
     '      <div class="ty" data-ty="' + toSlug(emp.name) + '"><p class="ty-loading">The questions open here once the page has loaded.</p></div>\n' +
     '      <script type="application/json" class="ty-data">' + JSON.stringify(qs).replace(/</g, '\\u003c') + '\x3C/script>\n' +
     '    </section>';
+}
+
+// The picture of the "Did you know?" box (scripts/dyk-pics.js, written by scripts/tools/make-dyk-pics.js): an entry the
+// fact names, never one already on the page; linked to its entry, with credit.
+function dykFigure(empireName) {
+  var f = typeof DYK_PICS !== 'undefined' && DYK_PICS[empireName];
+  if (!f) return '';
+  var credit = [f.artist, f.licence].filter(Boolean).map(function (s) { var t = document.createElement('textarea'); t.innerHTML = s; return esc(t.value); }).join(', ');
+  return '<figure class="dyk-pic"><a href="/encyclopedia/' + f.slug + '"><img src="' + esc(f.img) + '" alt="' + esc(f.name) + '" loading="lazy" width="320" height="240"></a>' +
+    '<figcaption><a href="/encyclopedia/' + f.slug + '">' + esc(f.name) + '</a>' +
+    (credit ? '<span class="dyk-cr">' + (f.source ? '<a href="' + esc(f.source) + '" target="_blank" rel="noopener">' + credit + '</a>' : credit) + '</span>' : '') +
+    '</figcaption></figure>';
 }
 
 // One picture per profile section (empire-section-images.js), linked to its encyclopedia entry, with credit.
@@ -578,7 +591,7 @@ function buildPage(emp) {
 '.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}\n' +
 '.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }\n' +
 '.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }\n' +
-'.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}\n' +
+'.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}\n' +
 '.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }\n' +
 '.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }\n' +
 '.empire-nav-row .ref-crumbs { margin:0; }\n' +

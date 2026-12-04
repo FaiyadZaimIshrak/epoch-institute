@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -71,7 +71,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Feminism holds that modern societies are patriarchal, and since the late 18th century its movements have campaigned for women’s right to vote, hold office, work, earn equal pay, own property and receive education.</li><li>Its Western history is told in waves: suffrage movements in the 19th and early 20th centuries, the women’s liberation movement from the 1960s, a third wave from about 1992 and a fourth, of social media, from about 2012.</li><li>Liberal, socialist and radical feminism, the “Big Three”, have been joined by Black, postcolonial, intersectional and other feminisms, born largely of the criticism that the movement spoke for white, middle-class women.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The word began as a term of disapproval: “féminisme” first appeared in an 1871 French medical thesis on men with tuberculosis who had developed feminine traits, and in 1872 <a class="enc-link" href="/encyclopedia/alexandre-dumas">Alexandre Dumas</a> fils coined “féministe” for men who supported women’s rights.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/alexandre-dumas"><img src="/images/encyclopedia/alexandre-dumas.jpg" alt="Alexandre Dumas" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/alexandre-dumas">Alexandre Dumas</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Nadar_-_Alexander_Dumas_père_(1802-1870)_-_Google_Art_Project_2.jpg" target="_blank" rel="noopener">Nadar, Public domain</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>The word began as a term of disapproval: “féminisme” first appeared in an 1871 French medical thesis on men with tuberculosis who had developed feminine traits, and in 1872 <a class="enc-link" href="/encyclopedia/alexandre-dumas">Alexandre Dumas</a> fils coined “féministe” for men who supported women’s rights.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

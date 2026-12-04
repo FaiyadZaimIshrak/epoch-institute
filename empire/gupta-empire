@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -74,7 +74,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>A north Indian empire built from the <a class="enc-link" href="/encyclopedia/ganges-plain">Ganges plain</a> by <a class="enc-link" href="/encyclopedia/chandragupta-i">Chandragupta I</a> and <a class="enc-link" href="/encyclopedia/samudragupta">Samudragupta</a> from around 320 CE.</li><li>Its age saw <a class="enc-link" href="/encyclopedia/aryabhata">Aryabhata</a>'s mathematics, <a class="enc-link" href="/encyclopedia/kalidasa">Kalidasa</a>'s poetry and art that shaped <a class="enc-link" href="/encyclopedia/southeast-asia">Southeast Asia</a>, earning it the name <a class="enc-link" href="/encyclopedia/golden-age-of-india">Golden Age of India</a>.</li><li><a class="enc-link" href="/encyclopedia/huna-people">Huna</a> invasions and feudatories who broke away dissolved it into regional kingdoms by the mid-sixth century.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/aryabhata">Aryabhata</a>, whose <a class="enc-link" href="/encyclopedia/aryabhatiya">Aryabhatiya</a> dates to 499 CE, approximated pi to four decimal places and proposed that the earth rotates on its axis.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/aryabhatiya"><img src="/images/encyclopedia/aryabhatiya.jpg" alt="Aryabhatiya" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/aryabhatiya">Aryabhatiya</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Description_of_Kuttaka_in_Aryabhatiya.jpg" target="_blank" rel="noopener">Krishnachandranvn, CC BY-SA 3.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/aryabhata">Aryabhata</a>, whose <a class="enc-link" href="/encyclopedia/aryabhatiya">Aryabhatiya</a> dates to 499 CE, approximated pi to four decimal places and proposed that the earth rotates on its axis.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

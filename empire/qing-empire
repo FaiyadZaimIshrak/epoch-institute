@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -74,7 +74,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Qing was a Manchu dynasty that conquered Ming <a class="enc-link" href="/encyclopedia/china">China</a> in 1644 and ruled the world's most populous empire.</li><li>It reached its greatest extent in the 18th century, setting the territorial framework of modern <a class="enc-link" href="/encyclopedia/china">China</a>.</li><li>Rebellion, defeat in the <a class="enc-link" href="/encyclopedia/opium-wars">Opium Wars</a> and by <a class="enc-link" href="/encyclopedia/japan">Japan</a>, and failed reform led to revolution and <a class="enc-link" href="/encyclopedia/puyi">Puyi</a>'s abdication in 1912.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/nurhaci">Nurhaci</a>'s Banner system organised the entire <a class="enc-link" href="/encyclopedia/jurchens">Jurchen</a> population into colour-coded units that were at once army formations, <a class="enc-link" href="/encyclopedia/census">census</a> registers and social structures.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/kangxi-emperor"><img src="/images/encyclopedia/kangxi-emperor.jpg" alt="Kangxi Emperor" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/kangxi-emperor">Kangxi Emperor</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:%E6%B8%85%E5%9C%A3%E7%A5%96%E5%BA%B7%E7%86%99%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F.jpg" target="_blank" rel="noopener">Unknown author Qing Dynasty Court Painter, Public domain</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/nurhaci">Nurhaci</a>'s Banner system organised the entire <a class="enc-link" href="/encyclopedia/jurchens">Jurchen</a> population into colour-coded units that were at once army formations, <a class="enc-link" href="/encyclopedia/census">census</a> registers and social structures.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

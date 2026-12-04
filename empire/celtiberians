@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -72,7 +72,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Celtiberians were a group of Celtic-speaking peoples, including the <a class="enc-link" href="/encyclopedia/arevaci">Arevaci</a> and Belli, living in fortified towns on the plateau of central <a class="enc-link" href="/encyclopedia/spain">Spain</a>.</li><li>Famed as warriors and sword-makers, they served as <a class="enc-link" href="/encyclopedia/mercenary">mercenaries</a> and resisted <a class="enc-link" href="/encyclopedia/rome">Rome</a> in a series of wars from 181 to 133 BCE.</li><li>The fall of <a class="enc-link" href="/encyclopedia/numantia">Numantia</a> in 133 BCE broke their independence, and after the Sertorian War they were absorbed into <a class="enc-link" href="/encyclopedia/hispania">Roman Spain</a>.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The poet <a class="enc-link" href="/encyclopedia/catullus">Catullus</a> mocked a Celtiberian named Egnatius for brushing his teeth with urine, a custom that the historian <a class="enc-link" href="/encyclopedia/diodorus-siculus">Diodorus Siculus</a> also reported among the Celtiberians.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/numantia"><img src="/images/encyclopedia/numantia.jpg" alt="Numantia" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/numantia">Numantia</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Numancia_(2).jpg" target="_blank" rel="noopener">dr_zoidberg, CC BY-SA 2.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>The poet <a class="enc-link" href="/encyclopedia/catullus">Catullus</a> mocked a Celtiberian named Egnatius for brushing his teeth with urine, a custom that the historian <a class="enc-link" href="/encyclopedia/diodorus-siculus">Diodorus Siculus</a> also reported among the Celtiberians.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

@@ -6946,6 +6946,39 @@ html.dc-ql-on { overflow: hidden; }
 @media (max-width: 600px) { .bf-cap { min-height: 11.5em; } .bf-btn { padding: 6px 12px; } .bf-scrub { flex-basis: 100%; order: 5; } }
 @media print { .bf-box { display: none; } .bf-on .bf-phases { display: block; } }
 
+/* ── Presentation round (4 Dec 2026; the user: "the website aesthetics and presentation needs to be improved") ─────────
+   Links in running text take the text's colour with a thin gold underline (gold on hover), so a paragraph full of names
+   no longer reads as a spotted page; chips keep their gold. Section headings read as headings: the text face, sentence
+   case, larger, a short gold rule above. Titles without the glow, cards and buttons rounded and quieter. */
+.enc-link { color: inherit; text-decoration-line: underline; text-decoration-style: solid; text-decoration-color: rgba(var(--gold-rgb), 0.6);
+  text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color 0.2s, text-decoration-color 0.2s; }
+.enc-link:hover, .enc-link:focus-visible { color: var(--gold-light); text-decoration-color: currentColor; text-decoration-style: solid; }
+.tih-tag.enc-link { color: var(--gold); text-decoration: none; }
+.profile-section-title, h2.profile-section-title { font-family: var(--font-text); font-size: 28px; font-weight: 600; letter-spacing: 0;
+  text-transform: none; line-height: 1.2; color: var(--gold-light); border-bottom: 0; padding: 14px 0 0; margin: 0 0 12px; position: relative; }
+.profile-section-title::before { content: ''; position: absolute; left: 0; top: 0; width: 36px; height: 2px; background: var(--gold); }
+.enc-more-h { font-family: var(--font-text); font-size: 25px; font-weight: 600; letter-spacing: 0; color: var(--gold-light); line-height: 1.25; }
+.profile-section-body { line-height: 1.72; }
+header h1, .hero-title, .research-title { text-shadow: none; }
+.research-title { letter-spacing: 0.06em; }
+.hero-ornament { display: none; }
+.hero-doors li { border-color: var(--border); background: var(--surface); border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.16), 0 8px 20px -14px rgba(0, 0, 0, 0.45); transition: border-color 0.2s, transform 0.2s; }
+.hero-doors li:hover { border-color: rgba(var(--gold-rgb), 0.7); transform: translateY(-2px); }
+.empire-glance-main { border-radius: 12px; }
+.empire-dyk { border-radius: 0 12px 12px 0; }
+.enc-chip { text-transform: none; letter-spacing: 0; font-size: 13.5px; border-radius: 999px; padding: 6px 13px; }
+#home-season { max-width: 1052px; margin-left: auto; margin-right: auto; border-radius: 12px; }
+/* the picture of the "Did you know?" box: an entry the fact names (scripts/dyk-pics.js, generator.html) */
+.dyk-pic { margin: -4px -4px 14px; }
+.dyk-pic a { display: block; border-radius: 8px; overflow: hidden; }
+.dyk-pic img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 25%; }
+.dyk-pic figcaption { font-family: var(--font-ui); font-size: 12px; line-height: 1.4; color: var(--muted); padding: 6px 2px 0; }
+.dyk-pic figcaption a { display: inline; color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.dyk-pic .dyk-cr { display: block; font-size: 11px; }
+@media (max-width: 820px) { .dyk-pic img { aspect-ratio: 16 / 9; } }
+@media print { .dyk-pic { display: none; } }
+
 /* ── Looks (html[data-skin], Nov 2026): a second attribute beside data-theme that only redefines the colour tokens, so
    every look has a dark and a light side and every [data-theme] rule keeps working. Set before first paint by the head
    snippet from localStorage epoch-skin; with nothing stored the look is seasonal: "winter" from 1 December to 6 January

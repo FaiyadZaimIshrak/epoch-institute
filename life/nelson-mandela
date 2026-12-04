@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -71,7 +71,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Mandela joined the <a class="enc-link" href="/encyclopedia/african-national-congress">African National Congress</a> in 1943, moved from non-violent protest to co-founding the armed group <a class="enc-link" href="/encyclopedia/umkhonto-we-sizwe">Umkhonto we Sizwe</a> in 1961, and was sentenced to life imprisonment in 1964.</li><li>Released in 1990 after 27 years, he negotiated an end to apartheid with President <a class="enc-link" href="/encyclopedia/f-w-de-klerk">F. W. de Klerk</a> and led the ANC to victory in the multiracial election of 1994.</li><li>As president he made reconciliation between the country's racial groups his primary task, while critics on the left and right, and later he himself, faulted parts of his record.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>While a student at the University of Fort Hare, Mandela performed in a drama society play about <a class="enc-link" href="/encyclopedia/abraham-lincoln">Abraham Lincoln</a>. He left the university without a degree after being suspended for joining a boycott over the quality of the food.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/abraham-lincoln"><img src="/images/encyclopedia/abraham-lincoln.jpg" alt="Abraham Lincoln" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/abraham-lincoln">Abraham Lincoln</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg" target="_blank" rel="noopener">Alexander Gardner, Public domain</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>While a student at the University of Fort Hare, Mandela performed in a drama society play about <a class="enc-link" href="/encyclopedia/abraham-lincoln">Abraham Lincoln</a>. He left the university without a degree after being suspended for joining a boycott over the quality of the food.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

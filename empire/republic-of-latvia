@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -73,7 +73,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li><a class="enc-link" href="/encyclopedia/latvia">Latvia</a> was proclaimed in Riga on 18 November 1918 and won its independence in a war against several enemies.</li><li>The <a class="enc-link" href="/encyclopedia/soviet-union">Soviet Union</a> occupied and annexed it in 1940, and Nazi <a class="enc-link" href="/encyclopedia/germany">Germany</a> occupied it from 1941 to 1944.</li><li>Independence was restored in 1990–1991; <a class="enc-link" href="/encyclopedia/latvia">Latvia</a> joined the EU and <a class="enc-link" href="/encyclopedia/nato">NATO</a> in 2004 and the eurozone in 2014.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The <a class="enc-link" href="/encyclopedia/minox">Minox</a>, a famous miniature spy camera, was first made in 1938 at the state-owned VEF electrical works in Riga.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/minox"><img src="/images/encyclopedia/minox.jpg" alt="Minox" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/minox">Minox</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Tele_Minox.JPG" target="_blank" rel="noopener">Gisling, CC BY 3.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>The <a class="enc-link" href="/encyclopedia/minox">Minox</a>, a famous miniature spy camera, was first made in 1938 at the state-owned VEF electrical works in Riga.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

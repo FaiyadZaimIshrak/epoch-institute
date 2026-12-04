@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -71,7 +71,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Celtic settlement of Medhelanon was taken by the <a class="enc-link" href="/encyclopedia/roman-empire">Romans</a> in 222 BCE; as Mediolanum it became an imperial seat under <a class="enc-link" href="/encyclopedia/maximian">Maximian</a>, and the <a class="enc-link" href="/encyclopedia/edict-of-milan">Edict of Milan</a> was issued from it in 313.</li><li>After the destruction of 1162 and a long struggle between the della Torre and the Visconti, the Visconti became dukes in 1395 and the Sforza took the city in 1450, before Spanish, Austrian and French rule.</li><li>The Five Days of 1848 and the defeat of the Austrians in 1859 brought Milan into the <a class="enc-link" href="/encyclopedia/kingdom-of-italy">Kingdom of Italy</a>, and in the 19th and 20th centuries it became the country’s industrial and financial centre.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Under the cathedral lie the ruins of the ancient church of Saint Tecla and the baptistery where <a class="enc-link" href="/encyclopedia/augustine-of-hippo">Augustine of Hippo</a> was baptised.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/augustine-of-hippo"><img src="/images/encyclopedia/augustine-of-hippo.jpg" alt="Augustine of Hippo" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/augustine-of-hippo">Augustine of Hippo</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg" target="_blank" rel="noopener">Philippe de Champaigne, Public domain</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>Under the cathedral lie the ruins of the ancient church of Saint Tecla and the baptistery where <a class="enc-link" href="/encyclopedia/augustine-of-hippo">Augustine of Hippo</a> was baptised.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

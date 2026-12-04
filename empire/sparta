@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -74,7 +74,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>A Dorian <a class="enc-link" href="/encyclopedia/city-state">city-state</a> of the <a class="enc-link" href="/encyclopedia/eurotas">Eurotas</a> valley that conquered Messenia and lived off the labour of state-owned serfs, the <a class="enc-link" href="/encyclopedia/helots">helots</a>.</li><li>With two kings, five <a class="enc-link" href="/encyclopedia/ephor">ephors</a> and a citizen army trained from childhood, it was the leading land power of <a class="enc-link" href="/encyclopedia/classical-greece">Classical Greece</a>.</li><li>Sparta led <a class="enc-link" href="/encyclopedia/greece">Greece</a> against <a class="enc-link" href="/encyclopedia/persia">Persia</a>, defeated <a class="enc-link" href="/encyclopedia/athens">Athens</a> in 404 BCE, and lost its power for good at <a class="enc-link" href="/encyclopedia/battle-of-leuctra">Leuctra</a> in 371 BCE.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Classical Sparta had no city walls; for centuries it relied on its army alone and was fortified only in the <a class="enc-link" href="/encyclopedia/hellenistic-period">Hellenistic period</a>.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/leonidas-i"><img src="/images/encyclopedia/leonidas-i.jpg" alt="Leonidas I" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/leonidas-i">Leonidas I</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Helmed_Hoplite_Sparta.JPG" target="_blank" rel="noopener">de:Benutzer:Ticinese, CC BY-SA 3.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>Classical Sparta had no city walls; for centuries it relied on its army alone and was fortified only in the <a class="enc-link" href="/encyclopedia/hellenistic-period">Hellenistic period</a>.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

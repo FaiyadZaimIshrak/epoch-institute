@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -74,7 +74,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Formed on 1 January 1801 by the union of <a class="enc-link" href="/encyclopedia/kingdom-of-great-britain">Great Britain</a> and Ireland, with a single Parliament at Westminster.</li><li>The first industrial nation, it led world trade and finance and ruled the largest empire in history.</li><li>Irish grievances, deepened by the <a class="enc-link" href="/encyclopedia/great-famine-ireland">Great Famine</a>, led to the Easter Rising, a war of independence and the Irish Free State in 1922.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Ireland’s population fell from about 8.2 million in 1841 to about 4.4 million in 1911 through famine deaths and emigration, while <a class="enc-link" href="/encyclopedia/kingdom-of-great-britain">Great Britain</a>’s more than doubled.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/palace-of-westminster"><img src="/images/encyclopedia/palace-of-westminster.jpg" alt="Palace of Westminster" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/palace-of-westminster">Palace of Westminster</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg" target="_blank" rel="noopener">ThatsTheBoss, CC0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>Ireland’s population fell from about 8.2 million in 1841 to about 4.4 million in 1911 through famine deaths and emigration, while <a class="enc-link" href="/encyclopedia/kingdom-of-great-britain">Great Britain</a>’s more than doubled.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

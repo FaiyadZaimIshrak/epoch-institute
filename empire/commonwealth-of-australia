@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -73,7 +73,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Six British colonies federated by popular referendum on 1 January 1901, with <a class="enc-link" href="/encyclopedia/edmund-barton">Edmund Barton</a> as first prime minister.</li><li>Its constitution blends Westminster responsible government with an American-style Senate, federalism and a High Court.</li><li>A British dominion became an independent, multicultural nation by gradual steps, ending in the <a class="enc-link" href="/encyclopedia/australia-act-1986">Australia Act</a> of 1986.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The plan for <a class="enc-link" href="/encyclopedia/canberra">Canberra</a> came from an international competition won in 1912 by the American architect <a class="enc-link" href="/encyclopedia/walter-burley-griffin">Walter Burley Griffin</a>, with drawings by his wife and partner <a class="enc-link" href="/encyclopedia/marion-mahony-griffin">Marion Mahony Griffin</a>.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/walter-burley-griffin"><img src="/images/encyclopedia/walter-burley-griffin.jpg" alt="Walter Burley Griffin" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/walter-burley-griffin">Walter Burley Griffin</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Walter_Burley_Griffin_1912.jpg" target="_blank" rel="noopener">Unknown author, Public domain</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>The plan for <a class="enc-link" href="/encyclopedia/canberra">Canberra</a> came from an international competition won in 1912 by the American architect <a class="enc-link" href="/encyclopedia/walter-burley-griffin">Walter Burley Griffin</a>, with drawings by his wife and partner <a class="enc-link" href="/encyclopedia/marion-mahony-griffin">Marion Mahony Griffin</a>.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

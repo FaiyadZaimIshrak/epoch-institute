@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -73,7 +73,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>A planned city in the <a class="enc-link" href="/encyclopedia/valley-of-mexico">Valley of Mexico</a> that grew to perhaps 100,000 people, among the largest in the world in the 3rd–6th centuries CE.</li><li>Its pyramids, obsidian, art and talud-tablero architecture influenced <a class="enc-link" href="/encyclopedia/mesoamerica">Mesoamerica</a> as far as the Maya cities of Tikal and <a class="enc-link" href="/encyclopedia/copan">Copán</a>.</li><li>No ruler is named in its art; around 550 its centre was burned, probably in a revolt, and the <a class="enc-link" href="/encyclopedia/aztec-empire">Aztecs</a> later revered its ruins.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In 2003 archaeologists found a sealed tunnel about 100 metres long beneath the <a class="enc-link" href="/encyclopedia/temple-of-the-feathered-serpent">Feathered Serpent Pyramid</a>, from which they later recovered tens of thousands of offerings and traces of liquid mercury.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/temple-of-the-feathered-serpent"><img src="/images/encyclopedia/temple-of-the-feathered-serpent.jpg" alt="Temple of the Feathered Serpent" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/temple-of-the-feathered-serpent">Temple of the Feathered Serpent</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:ASb146-Teotihuacan-Templo_Del_Quetzalcoatl.jpg" target="_blank" rel="noopener">Wojciech Kocot, CC BY-SA 4.0</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>In 2003 archaeologists found a sealed tunnel about 100 metres long beneath the <a class="enc-link" href="/encyclopedia/temple-of-the-feathered-serpent">Feathered Serpent Pyramid</a>, from which they later recovered tens of thousands of offerings and traces of liquid mercury.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">

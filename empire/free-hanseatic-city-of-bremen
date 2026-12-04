@@ -35,7 +35,7 @@
 .info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
 .info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
-.empire-view-explorer { font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); text-decoration:none; border:0.5px solid var(--border); padding:7px 14px; border-radius:2px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
 .empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
 .empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
 .empire-nav-row .ref-crumbs { margin:0; }
@@ -73,7 +73,7 @@
 
     <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
       <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>A <a class="enc-link" href="/encyclopedia/weser">Weser</a> port that won self-government from its archbishops after <a class="enc-link" href="/encyclopedia/frederick-barbarossa">Frederick Barbarossa</a>'s privilege of 1186.</li><li>A Hanseatic city and free imperial city, it resisted Swedish claims and survived the end of the <a class="enc-link" href="/encyclopedia/holy-roman-empire">Holy Roman Empire</a> in 1806.</li><li>Through <a class="enc-link" href="/encyclopedia/bremerhaven">Bremerhaven</a> it became a great emigration port, and it is now the smallest state of the Federal Republic of <a class="enc-link" href="/encyclopedia/germany">Germany</a>.</li></ul></div>
-      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The <a class="enc-link" href="/encyclopedia/bremen-ratskeller">Ratskeller</a> wine cellar beneath <a class="enc-link" href="/encyclopedia/bremen">Bremen</a>'s town hall, in use since the early fifteenth century, still keeps a cask of <a class="enc-link" href="/encyclopedia/rudesheim-am-rhein">Rüdesheim</a> wine from 1653.</p></aside>
+      <aside class="empire-dyk"><figure class="dyk-pic"><a href="/encyclopedia/bremen-ratskeller"><img src="/images/encyclopedia/bremen-ratskeller.jpg" alt="Bremen Ratskeller" loading="lazy" width="320" height="240"></a><figcaption><a href="/encyclopedia/bremen-ratskeller">Bremen Ratskeller</a><span class="dyk-cr"><a href="https://commons.wikimedia.org/wiki/File:Bremen_Ratskeller_um_1900.jpg" target="_blank" rel="noopener">Unknown author, Public domain</a></span></figcaption></figure><p class="empire-dyk-title">Did you know?</p><p>The <a class="enc-link" href="/encyclopedia/bremen-ratskeller">Ratskeller</a> wine cellar beneath <a class="enc-link" href="/encyclopedia/bremen">Bremen</a>'s town hall, in use since the early fifteenth century, still keeps a cask of <a class="enc-link" href="/encyclopedia/rudesheim-am-rhein">Rüdesheim</a> wine from 1653.</p></aside>
     </section>
 
     <nav class="empire-toc" aria-label="On this page">
