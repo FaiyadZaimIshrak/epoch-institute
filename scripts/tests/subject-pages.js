@@ -28,7 +28,7 @@ for (const s of subj) { const f = 'explore/' + s; if (!fs.existsSync(path.join(R
 ok('each subject page: its group\'s cards, a pick of the day from profiles that exist, Surprise me', !sb.length, sb);
 const nav = read('shared-nav.js'), ht = read('.htaccess'), sm = read('sitemaps/pages.xml') + read('sitemaps/profiles.xml');
 ok('the menus lead to them', subj.every(s => true) && nav.includes('href="/explore/${m[0]}"') && ["'/city/'", "'/battle/'", "'/life/'", "'/work/'", "'/empire/'", "'/culture/'", "'/movement/'", "'/ideology/'"].every(a => nav.includes(a)) && !/profiles\?kind=[a-z]+'/.test(nav));
-ok('served and deployed', fs.existsSync(path.join(R, 'explore', '.htaccess')) && /songs\|empire\|religion/.test(ht) && /\^explore\/\?\$ \/research/.test(ht) && !/profiles\?kind=\$1/.test(ht) && /songs explore\)/.test(read('scripts/deploy.sh')));
+ok('served and deployed', fs.existsSync(path.join(R, 'explore', '.htaccess')) && /\|songs\|(?:[a-z]+\|)*empire\|religion/.test(ht) && /\^explore\/\?\$ \/research/.test(ht) && !/profiles\?kind=\$1/.test(ht) && /songs explore[ )]/.test(read('scripts/deploy.sh')));
 ok('in the sitemaps, and no index file listed as a profile', subj.every(s => sm.includes('/explore/' + s + '<')) && kinds.every(k => sm.includes('org/' + SD.PROFILE_KINDS[k].path + '/<')) && !/\/index</.test(sm));
 const node = process.execPath, chk = t => { try { cp.execFileSync(node, [path.join(R, 'scripts', 'tools', t), '--check'], { stdio: 'pipe' }); return true; } catch (e) { return false; } };
 ok('both sets of pages are up to date with the data', chk('make-kind-indexes.js') && chk('make-explore.js'));

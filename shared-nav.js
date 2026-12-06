@@ -531,7 +531,7 @@ function searchThumb(r) {
   return '';
 }
 var SEARCH_INDEX_SRC = '/search-index.js?v=c17435be0e';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
-var SEARCH_PAGES_SRC = '/search-pages.js?v=cd43c77e8b';
+var SEARCH_PAGES_SRC = '/search-pages.js?v=7d25eb3496';
 var SEARCH_PROFILES_SRC = '/search-profiles.js?v=2';   // the profiles of every kind, for pages without shared-data.js
 // everything the search needs, loaded once; then cb()
 var searchLoading = null, searchReady = false;
@@ -844,6 +844,11 @@ ${MENUS.map(menuHtml).join('')}
     ? m[2].map(c => footCol(c[0], (c[0] === 'Read' ? [['/discover', 'Discover'], ['/encyclopedia/', 'Encyclopedia']] : []).concat(c[1].map(x => [x[1], x[2]])), c[0])).join('\n      ')
     : footCol(m[1], m[2].reduce((l, c) => l.concat(c[1].map(x => [x[1], x[2]])), []), m[0])).join('\n      ');
 
+  // "Picture credits": the credits page of this page's own picture on an entry or state page (6 Dec 2026), else the index
+  const creditsHref = () => { try { const m = location.pathname.match(/^\/(encyclopedia|state)\/([a-z0-9][^\/]*)$/);
+    if (m && document.querySelector(m[1] === 'state' ? '.st-fig' : '.enc-fig')) { const c = m[2].charAt(0); return '/credits/' + (c >= 'a' && c <= 'z' ? c : 'other') + '#' + (m[1] === 'state' ? 's-' : 'e-') + m[2]; } } catch (e) {}
+    return '/credits/'; };
+
   const footerHtml = `
 <footer id="site-footer">
   ${fixHtml}
@@ -883,7 +888,7 @@ ${MENUS.map(menuHtml).join('')}
   </div>
   <div class="footer-bottom">
     <span data-i18n="footer_copy">© ${new Date().getFullYear()} The Epoch Institute</span>
-    <span class="footer-legal"><a href="/method">How we work</a> · <a href="/corrections">Corrections</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms and licences</a> · <button type="button" class="footer-cookies" data-consent-open>Cookie settings</button></span>
+    <span class="footer-legal"><a href="/method">How we work</a> · <a href="/corrections">Corrections</a> · <a href="${creditsHref()}">Picture credits</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms and licences</a> · <button type="button" class="footer-cookies" data-consent-open>Cookie settings</button></span>
     <button type="button" class="footer-quote-btn" id="footer-quote-btn" aria-expanded="false" aria-label="A word from the past" title="A word from the past">✦</button>
   </div>
   <p class="footer-quote" id="footer-quote" hidden></p>

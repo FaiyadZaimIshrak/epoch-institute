@@ -4306,6 +4306,33 @@ compare.js, preview.css); the user chose "Refine": keep the dark-and-gold identi
   satellite view of the Mediterranean had stood among the twelve.
 - The doubled cookie bar seen on a phone sheet of /games was the full-page screenshot's artefact (one bar on the page).
 
+## Picture credits in one place (6 Dec 2026; the user: "Remove CC0 or any credit symbols explicitly. Generally credit them somewhere else"; of three options they chose "One credits page")
+No page prints a picture credit or a licence label any more. This replaces what the sections above say of credits "under
+each picture" (entries, states, profiles' sections, "Did you know?", ladders, essays, games, Discover, Kids stories, History Now).
+- **Taken off:** the figcaptions of entry and state pictures (build-pages.ps1), .soc-credit and .soc-pic-cr (ladders), .essay-credit,
+  generator.html's .profile-section-fig-credit, .dyk-cr and .kid-tale-cr, games.js credit() and rkCredits (games.js?v=26), the
+  quick look's caption on /discover, History Now's "picture <publisher>", the atlas's "Positions … (CC0)" line, and "(CC0)",
+  "(public domain)", "CC BY 4.0" in the prose of /about, /method, /dataset, the hub card of Open Data and the Kids corner's note.
+  Song texts and speeches still name and link their edition and translator ("Text from Wikisource"), without the licence;
+  a speech in copyright still says "Quoted in part, for comment." The song facts keep "Public domain" / "In copyright" (what
+  the page may print), without the ETCSL texts' licence. The licences themselves stay on /terms. JSON-LD keeps every
+  picture's creditText and license (machine data, not shown). Posters (images/og) still carry their credit line: not redrawn.
+- **/credits/** (scripts/tools/make-credits.js [--check], run by build-pages.ps1 after make-explore.js; head and foot from the
+  built /encyclopedia/wars; noindex, in no sitemap; folder registered in .htaccess (redirect and credits/.htaccess), deploy.sh
+  GENERATED, split-css GENERATED, check-site FOLDERS, crawl-static; nav key about; styles cr-* before Looks in shared.css):
+  - /credits/ what comes from where: Commons, maps (Natural Earth, Wikidata), Wikipedia, Unihan, fonts (OFL), d3, emblems,
+    posters, headlines;
+  - /credits/a … /z and /credits/other: every encyclopedia picture (li#e-<slug>) and state picture (li#s-<id>) by the first
+    letter of its address, with author, licence (linked where Creative Commons) and its Commons page (about 28,000 lines);
+  - /credits/ladders: the rank pictures of scripts/society-pictures.tsv (li#r-<society>-<rank>);
+  - /credits/texts: the editions, translators and licences of the speeches, the song texts and the quotations.
+  Every other picture on the site is an entry's picture and is found under the entry's name.
+- **The footer** (shared-nav.js footer-legal): "Picture credits", which creditsHref() points at the page's own picture on an
+  entry (/credits/<letter>#e-<slug>) or state page (#s-<id>), else /credits/. In the site search as "Picture Credits".
+- A new kind of picture that is not an entry's or a state's needs its own list in make-credits.js. scripts/tests/credits.js. A
+  credits page jumps to its line at once (html:has(main.cr-page) scroll-behavior auto: the site's smooth scrolling took
+  over a second to cross 25,000 px of /credits/s).
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).

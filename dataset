@@ -11,10 +11,10 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="Download the Institute's states register (every recorded state with years, capital, map position and relations) and its power curves. Free under CC BY 4.0.">
+<meta name="description" content="Download the Institute's states register (every recorded state with years, capital, map position and relations) and its power curves, free to reuse with credit.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:title" content="Open Data: the States Register and Power Curves — The Epoch Institute">
-<meta property="og:description" content="Every state the Institute has recorded, with years, capitals, map positions and relations, plus the power curves: free under CC BY 4.0.">
+<meta property="og:description" content="Every state the Institute has recorded, with years, capitals, map positions and relations, plus the power curves, free to reuse with credit.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://the-epoch-institute.org/dataset">
 <meta property="og:site_name" content="The Epoch Institute">
@@ -39,7 +39,7 @@
 <header class="ref-head">
   <span class="hero-ornament"></span>
   <h1 class="research-title">Open Data</h1>
-  <p class="ref-lede">The Institute&#8217;s data, free to reuse in research, teaching and journalism under a Creative Commons Attribution licence (CC BY 4.0). Download it, cite it, build on it. <a href="/findings">What the Data Shows</a> gathers the Institute&#8217;s own findings from it.</p>
+  <p class="ref-lede">The Institute&#8217;s data, free to reuse in research, teaching and journalism with credit to the Institute (<a href="/terms">Terms and licences</a>). Download it, cite it, build on it. <a href="/findings">What the Data Shows</a> gathers the Institute&#8217;s own findings from it.</p>
 </header>
 
 <!-- build:open-data -->
@@ -61,8 +61,8 @@
   <div class="od-cite-row"><p class="od-cite-text">The Epoch Institute (2026). <i>Power Curves</i> [Data set]. The Epoch Institute. https://the-epoch-institute.org/dataset</p><button type="button" class="ct-copy" data-copy>Copy</button></div>
   <h2 class="od-title">Licence and sources</h2>
   <ul class="od-notes">
-    <li>Both datasets are released under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>: share and adapt them for any purpose, with credit to The Epoch Institute.</li>
-    <li>The register is compiled by the Institute. Positions come from <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (CC0): a state&#8217;s capital where known, else its recorded location; states without either are placed at the centre of their present-day country and marked as approximate.</li>
+    <li>Both datasets are free to share and adapt them for any purpose, with credit to The Epoch Institute.</li>
+    <li>The register is compiled by the Institute. Positions come from <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>: a state&#8217;s capital where known, else its recorded location; states without either are placed at the centre of their present-day country and marked as approximate.</li>
     <li>Early dates are often uncertain; rows marked approximate_dates have no firmer date in our sources.</li>
     <li>The pictures on the site are not part of these datasets: each carries its own licence, shown under it.</li>
     <li>Found an error in the data? <a href="/contact?topic=correction&amp;page=/dataset">Tell us</a>.</li>

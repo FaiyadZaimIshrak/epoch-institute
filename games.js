@@ -77,8 +77,7 @@ initNav('games');
   });
   function fmtYear(y) { y = Math.round(y); var a = Math.abs(y) || 1, s = a >= 10000 ? a.toLocaleString('en-GB') : String(a); return s + (y < 0 ? ' BCE' : ' CE'); }
   function credit(c) {
-    if (!c || (!c.credit && !c.src)) return '';
-    return 'Picture: ' + escHtml(c.credit || 'Wikimedia Commons') + (c.src ? ' &middot; <a href="' + escHtml(c.src) + '" target="_blank" rel="noopener">Wikimedia Commons</a>' : '');
+    return '';   // pictures are credited on /credits/ (6 Dec 2026)
   }
   function entryLink(c, text) { return '<a href="' + (c.url ? escHtml(c.url) : '/encyclopedia/' + encodeURIComponent(c.slug)) + '">' + (text || escHtml(c.name)) + '</a>'; }
 
@@ -482,7 +481,7 @@ initNav('games');
   // the pictures' credits (ranks-data.js: author and licence, the Commons page), one line a rank
   function rkCredits(items) {
     var l = items.filter(function (t) { return t[7]; }).map(function (t) { return '<b>' + escHtml(t[0]) + '</b>: ' + escHtml(t[7]) + (t[8] ? ' &middot; <a href="' + escHtml(t[8]) + '" target="_blank" rel="noopener">Wikimedia Commons</a>' : ''); });
-    return l.length ? '<p class="gm-credit gm-rk-cr">Pictures: ' + l.join('<br>') + '</p>' : '';
+    return '';   // credited on /credits/ladders
   }
   function ranksWin() {
     var so = RK.soc, n = R.items.length, s = R.checks === 1 ? 3 : R.checks === 2 ? 2 : 1, b = best('ranks' + n), isBest = !b || R.checks < b;
@@ -914,7 +913,7 @@ initNav('games');
       var why = '<p class="gm-fc-v">' + (ok ? 'Right!' : 'Not this time.') + ' <span>' + (lasted()
         ? entryLink(a) + ' lasted ' + a.dur.toLocaleString('en-GB') + ' years, ' + d.toLocaleString('en-GB') + ' more than ' + entryLink(c) + ' (' + c.dur.toLocaleString('en-GB') + ').'
         : entryLink(a) + born(a) + ' came ' + d.toLocaleString('en-GB') + ' year' + (d === 1 ? '' : 's') + ' before ' + entryLink(c) + born(c) + '.') + '</span></p>' +
-        '<p class="gm-credit">' + [credit(pr[0]), credit(pr[1])].filter(function (x) { return x; }).join('<br>') + '</p>';
+        '';
       if (F.daily) {   // no lives: every answer counts, saved at once
         F.daily.m += ok ? '1' : '0'; setBest('daily-' + DDAY, { m: F.daily.m });
         if (ok) { F.streak++; $('first-streak').textContent = F.streak; bump($('first-streak')); }

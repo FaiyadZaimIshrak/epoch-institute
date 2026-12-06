@@ -239,7 +239,7 @@ function kidTaleHtml(name) {
   return '<section class="kid-tale" aria-labelledby="kid-tale-title">\n' +
     '      <h2 class="kid-tale-title" id="kid-tale-title">' + esc(s.title) + '</h2>\n' +
     '      <ol class="kid-tale-pages">' + s.pages.map(function (p) {
-      return '<li' + (p.img ? '' : ' class="kid-tale-np"') + '>' + (p.img ? '<figure><img src="' + esc(p.img) + '" alt="' + esc(p.alt) + '" loading="lazy" width="320" height="220"><figcaption>' + esc(p.alt) + (p.credit ? ' <span class="kid-tale-cr">' + esc(p.credit) + '</span>' : '') + '</figcaption></figure>' : '') +
+      return '<li' + (p.img ? '' : ' class="kid-tale-np"') + '>' + (p.img ? '<figure><img src="' + esc(p.img) + '" alt="' + esc(p.alt) + '" loading="lazy" width="320" height="220"><figcaption>' + esc(p.alt) + '</figcaption></figure>' : '') +
         p.text.map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') + '</li>';
     }).join('') + '</ol>\n' +
     '    </section>';
@@ -410,26 +410,21 @@ function testHtml(emp) {
 }
 
 // The picture of the "Did you know?" box (scripts/dyk-pics.js, written by scripts/tools/make-dyk-pics.js): an entry the
-// fact names, never one already on the page; linked to its entry, with credit.
+// fact names, never one already on the page; linked to its entry (its credit is on /credits/).
 function dykFigure(empireName) {
   var f = typeof DYK_PICS !== 'undefined' && DYK_PICS[empireName];
   if (!f) return '';
-  var credit = [f.artist, f.licence].filter(Boolean).map(function (s) { var t = document.createElement('textarea'); t.innerHTML = s; return esc(t.value); }).join(', ');
   return '<figure class="dyk-pic"><a href="/encyclopedia/' + f.slug + '"><img src="' + esc(f.img) + '" alt="' + esc(f.name) + '" loading="lazy" width="320" height="240"></a>' +
     '<figcaption><a href="/encyclopedia/' + f.slug + '">' + esc(f.name) + '</a>' +
-    (credit ? '<span class="dyk-cr">' + (f.source ? '<a href="' + esc(f.source) + '" target="_blank" rel="noopener">' + credit + '</a>' : credit) + '</span>' : '') +
     '</figcaption></figure>';
 }
 
-// One picture per profile section (empire-section-images.js), linked to its encyclopedia entry, with credit.
+// One picture per profile section (empire-section-images.js), linked to its encyclopedia entry (credited on /credits/).
 function sectionFigure(empireName, key) {
   var f = typeof SECTION_IMAGES !== 'undefined' && SECTION_IMAGES[empireName] && SECTION_IMAGES[empireName][key];
   if (!f) return '';
-  // a credit is plain text: decoded first, so escaping it can never show "&amp;amp;" (scripts/clean-credits.ps1)
-  var credit = [f.artist, f.licence].filter(Boolean).map(function (s) { var t = document.createElement('textarea'); t.innerHTML = s; return esc(t.value); }).join(', ');
   return '<figure class="profile-section-fig"><a href="/encyclopedia/' + f.slug + '"><img src="' + esc(f.img) + '" alt="' + esc(f.name) + '" loading="lazy" width="240"></a>' +
     '<figcaption><a href="/encyclopedia/' + f.slug + '">' + esc(f.name) + '</a>' +
-    (credit ? '<span class="profile-section-fig-credit">' + (f.source ? '<a href="' + esc(f.source) + '" target="_blank" rel="noopener">' + credit + '</a>' : credit) + '</span>' : '') +
     '</figcaption></figure>\n        ';
 }
 

@@ -18,7 +18,7 @@ const fs = require('fs'), path = require('path'), zlib = require('zlib');
 const R = path.resolve(__dirname, '..'), CHECK = process.argv.includes('--check');
 const HAND = ['index', 'research', 'research-series', 'about', 'contributors', 'dataset', 'explorer', 'profiles', 'community', 'connections', 'atlas', 'quiz',
   'contact', 'start', 'games', 'kids', 'search', 'timeline', 'passport', 'weekly', 'past-games', 'discover', 'advent', 'now', 'today', 'write', 'faiths', 'flashcards', 'race', 'inventions', 'governance', 'religions', 'journeys', 'compare', 'privacy', 'terms', 'method', 'corrections', 'findings', 'support', '404.html'];
-const GENERATED = ['encyclopedia', 'state', 'today-in-history', 'countries', 'centuries', 'paths', 'speeches', 'years', 'people', 'essays', 'articles', 'teachers', 'societies', 'songs'];
+const GENERATED = ['encyclopedia', 'state', 'today-in-history', 'countries', 'centuries', 'paths', 'speeches', 'years', 'people', 'essays', 'articles', 'teachers', 'societies', 'songs', 'credits'];
 // generated pages at the root (build-pages.ps1 writes them like the folders' pages; they link css/pages.css)
 const GENERATED_ROOT = ['new'];
 const PROFILES = ['empire', 'religion', 'language', 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle'];

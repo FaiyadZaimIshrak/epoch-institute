@@ -107,7 +107,7 @@ const page = h + `</head>
 <div class="dc-ql" id="dc-ql" role="dialog" aria-modal="true" aria-labelledby="dc-ql-t" hidden>
   <div class="dc-ql-card">
     <button type="button" class="dc-ql-x" id="dc-ql-x" aria-label="Close">&times;</button>
-    <figure class="dc-ql-fig"><img id="dc-ql-img" alt=""><figcaption id="dc-ql-cr"></figcaption></figure>
+    <figure class="dc-ql-fig"><img id="dc-ql-img" alt=""></figure>
     <div class="dc-ql-body">
       <p class="dc-ql-k" id="dc-ql-k"></p>
       <h2 class="dc-ql-t" id="dc-ql-t"></h2>

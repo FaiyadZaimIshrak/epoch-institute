@@ -1426,8 +1426,7 @@ foreach ($e in $ENT) {
     $sz = ImgSize $e.img; $artist = if ($e.cr) { [string]$e.cr['artist'] } else { '' }; $lic = if ($e.cr) { [string]$e.cr['licence'] } else { '' }; $src = if ($e.cr) { [string]$e.cr['source'] } else { '' }
     $cap = (@($(if ($artist) { Hx $artist }), $(if ($lic) { Hx $lic })) | Where-Object { $_ }) -join ' · '
     $dim = if ($sz) { ' width="' + $sz[0] + '" height="' + $sz[1] + '"' } else { ' width="320"' }
-    $fig = '<figure class="enc-fig"><img src="' + $e.img + '" alt="' + (Hx $e.name) + '"' + $dim + ' fetchpriority="high"><figcaption>' + $(if ($cap) { 'Image: ' + $cap + ' · ' } else { '' }) +
-      $(if ($src) { '<a href="' + (Hx $src) + '" target="_blank" rel="noopener">Wikimedia Commons</a>' } else { '' }) + '</figcaption></figure>'
+    $fig = '<figure class="enc-fig"><img src="' + $e.img + '" alt="' + (Hx $e.name) + '"' + $dim + ' fetchpriority="high"></figure>'   # its credit is on /credits/ (6 Dec 2026)
     $imgLd = ImageLd $e.img $(if ($sz) { $sz[0] }) $(if ($sz) { $sz[1] }) $artist $lic $src
   }
   $body = New-Object Text.StringBuilder(6000)
@@ -1716,8 +1715,7 @@ foreach ($n in $POL['nodes']) {
   $img = [string]$d['img']; $sz = $null; $imgLd = $null
   if ($img -and (Test-Path (Join-Path $Repo ($img.TrimStart('/') -replace '/', '\')))) {
     $sz = ImgSize $img; $cr = $d['cr']; $a = if ($cr) { [Net.WebUtility]::HtmlDecode([string]$cr['a']) } else { '' }; $lic = if ($cr) { [string]$cr['l'] } else { '' }; $src = if ($cr) { [string]$cr['s'] } else { '' }
-    $fig = '<figure class="st-fig"><img src="' + $img + '" alt="' + (Hx $name) + '"' + $(if ($sz) { ' width="' + $sz[0] + '" height="' + $sz[1] + '"' } else { ' width="320"' }) + '><figcaption>' +
-      ((@(('Image: ' + $(if ($a) { Hx $a } else { 'Wikimedia Commons' })), $(if ($lic) { Hx $lic })) | Where-Object { $_ }) -join ' · ') + $(if ($src) { ' · <a href="' + (Hx $src) + '" target="_blank" rel="noopener">source</a>' } else { '' }) + '</figcaption></figure>'
+    $fig = '<figure class="st-fig"><img src="' + $img + '" alt="' + (Hx $name) + '"' + $(if ($sz) { ' width="' + $sz[0] + '" height="' + $sz[1] + '"' } else { ' width="320"' }) + '></figure>'   # its credit is on /credits/
     $imgLd = ImageLd $img $(if ($sz) { $sz[0] }) $(if ($sz) { $sz[1] }) $a $lic $src
   } else {
     $img = ''; $lo = -3000; $hi = 2025; $s0 = if ($null -eq $n['s']) { $lo } else { [Math]::Max($lo, [double]$n['s']) }; $e0 = if ($null -eq $n['e']) { $hi } else { [Math]::Min($hi, [double]$n['e']) }
@@ -2630,7 +2628,7 @@ for ($si = 0; $si -lt $SPS.Count; $si++) {
     $ftBody = '<div class="sp-ft-body"' + $ftLang + '>' + $ftb.ToString() + '</div>'
     [void]$sb.Append('<section class="sp-sec sp-ft" id="full-text"><h2>' + $ftH + '</h2>' +
       $(if ($ftw -le 600) { $ftBody } else { '<details class="sp-ft-fold"><summary><span class="sp-ft-open">' + $ftRead + '</span><span class="sp-ft-meta">' + $ftw.ToString('N0') + ' words · about ' + $ftm + ' minutes</span></summary>' + $ftBody + '</details>' }) +
-      '<p class="sp-ft-credit">Text: <a href="' + (Hx ([string]$ft['url'])) + '" target="_blank" rel="noopener">' + (Hx ([string]$ft['source'])) + '</a>' + $(if ($ft['credit']) { ', ' + (Hx ([string]$ft['credit'])) } else { '' }) + '. ' + (Hx ([string]$ft['licence'])) + "</p></section>`n")
+      '<p class="sp-ft-credit">Text: <a href="' + (Hx ([string]$ft['url'])) + '" target="_blank" rel="noopener">' + (Hx ([string]$ft['source'])) + '</a>' + $(if ($ft['credit']) { ', ' + (Hx ([string]$ft['credit'])) } else { '' }) + '.' + $(if ([string]$ft['licence'] -match '^Quoted in part') { ' Quoted in part, for comment.' } else { '' }) + "</p></section>`n")
   }
   [void]$sb.Append('<section class="sp-sec"><h2>What followed</h2><p>' + (Hx ([string]$s['after'])) + '</p>' +
     $(if ($led.Length) { '<div class="sp-led"><h3 class="sp-led-k">What it led to</h3><div class="tih-tags">' + $led.ToString() + '</div></div>' } else { '' }) + "</section>`n")
@@ -2852,7 +2850,7 @@ function SocCredit($e) {   # "Author · licence" of a rank's picture (an entry's
 }
 function SocPicCredit($e) {   # the credit line of a picture that is no entry's (an entry's credit is on its own page)
   if (-not $e -or -not $e.gen) { return '' }
-  return '<p class="soc-pic-cr">Picture: ' + (Hx $e.name) + ' · ' + (Hx (SocCredit $e)) + ' · <a href="' + (Hx ([string]$e.cr['source'])) + '" rel="noopener">Wikimedia Commons</a></p>'
+  return ''   # its credit is on /credits/ladders (6 Dec 2026)
 }
 function SocJson($s) {   # data/societies/<slug>.json: what Born into history and Compare need
   $ts = foreach ($t in $s.tiers) {
@@ -2916,7 +2914,7 @@ for ($socI = 0; $socI -lt $SOCS.Count; $socI++) {
   if ($so.pic -and $so.pic.img) {
     $socCr = $so.pic.cr; $socLic = if ($socCr) { [string]$socCr['licence'] } else { '' }
     $socFig = '<figure class="soc-fig"><a href="/encyclopedia/' + $so.pic.slug + '"><img src="' + $so.pic.img + '" alt="' + (Hx $so.pic.name) + '"></a><figcaption><a href="/encyclopedia/' + $so.pic.slug + '">' + (Hx $so.pic.name) + '</a>' +
-      $(if ($socCr -and $socCr['artist']) { '<span class="soc-credit">' + (Hx ([string]$socCr['artist'])) + $(if ($socLic) { ' · ' + (Hx $socLic) } else { '' }) + '</span>' } else { '' }) + '</figcaption></figure>'
+      '</figcaption></figure>'
   }
   $socPopTxt = if ($so.popLo -ge 1e6) { (Hx $(if ($so.popLo -eq $so.popHi) { ($so.popLo / 1e6).ToString('0.#', $INV) } else { ($so.popLo / 1e6).ToString('0.#', $INV) + '–' + ($so.popHi / 1e6).ToString('0.#', $INV) })) + ' million' } else { (Hx $(if ($so.popLo -eq $so.popHi) { $so.popLo.ToString('N0', $INV) } else { $so.popLo.ToString('N0', $INV) + '–' + $so.popHi.ToString('N0', $INV) })) }
   if ($so.popEst) { $socPopTxt = 'c. ' + $socPopTxt + ' (est.)' }
@@ -3103,7 +3101,7 @@ function SongWords($sg) {
       # a text gathered from several pages (Martí's poems, the Llibre Vermell's songs) names each page
       $also = @($p['also'] | Where-Object { $_ })
       $src = if ($also.Count) { (SongSrcName ([string]$p['source'])) + ' (' + ((@(@{ url = $p['url']; page = $p['page'] }) + $also | Group-Object { [string]$_['url'] } | ForEach-Object { $_.Group[0] } | ForEach-Object { '<a href="' + (Hx ([string]$_['url'])) + '" target="_blank" rel="noopener">' + (Hx ([string]$_['page'])) + '</a>' }) -join ', ') + ')' } else { '<a href="' + (Hx ([string]$p['url'])) + '" target="_blank" rel="noopener">' + (SongSrcName ([string]$p['source'])) + '</a>' }
-      $cr.Add($(if ($k -eq 'orig') { $(if ($isEn) { 'Words' } else { 'Original' }) } elseif ($k -eq 'en') { 'English' } else { 'Romanized' }) + ': ' + (Hx ([string]$p['credit'])) + '. Text from ' + $src + '; ' + $(if ([string]$p['licence'] -match '^CC') { 'licensed ' + (Hx ([string]$p['licence'])) + ', for non-commercial use with credit' } elseif ([string]$sg['status'] -match 'United States') { 'in the public domain in the United States' } else { 'public domain' }) + '.')
+      $cr.Add($(if ($k -eq 'orig') { $(if ($isEn) { 'Words' } else { 'Original' }) } elseif ($k -eq 'en') { 'English' } else { 'Romanized' }) + ': ' + (Hx ([string]$p['credit'])) + '. Text from ' + $src + '.')
     }
   }
   if ($tx['tentative']) { $cr.Add('The original is hard to read in places, and our translation of those lines is tentative.') }
@@ -3146,7 +3144,8 @@ for ($songI = 0; $songI -lt $SONGS.Count; $songI++) {
   # where it comes from
   $langs = (@($sg['langs']) | ForEach-Object { [string]$_['name'] }) -join ', '
   $facts = @(@('Words', [string]$sg['lyricist']), @('Music', [string]$sg['composer']), @('Culture', [string]$sg['culture']), @('Language', $langs), @('Place', [string]$sg['place']), @('Date', [string]$sg['date']))
-  $stat = if ($sg['pd']) { 'Public domain (' + [string]$sg['status'] + ')' } else { 'In copyright (' + [string]$sg['status'] + ')' }
+  $sgSt = [string]$sg['status'] -replace ',\s*licensed CC [^;]*$', ''
+  $stat = if ($sg['pd']) { 'Public domain (' + $sgSt + ')' } else { 'In copyright (' + $sgSt + ')' }
   [void]$sb.Append('<dl class="sg-facts">' + ((@($facts | Where-Object { $_[1] -and $_[1] -notmatch '^(?i)not known$' }) | ForEach-Object { '<div><dt>' + $_[0] + '</dt><dd>' + (Hx $_[1]) + '</dd></div>' }) -join '') +
     '<div><dt>Type</dt><dd>' + (Hx (SongTypes $sg)) + '</dd></div><div><dt>The words</dt><dd>' + (Hx $stat) + "</dd></div></dl>`n")
   if (-not $sg['kids']) {
@@ -3355,7 +3354,7 @@ for ($ei = 0; $ei -lt $ESSAYS.Count; $ei++) {
     $pic = if (Test-Path "$Repo\images\games\$($pp[0]).jpg") { "/images/games/$($pp[0]).jpg" } else { $o.img }
     $sz = ImgSize $pic; $artist = if ($o.cr) { [string]$o.cr['artist'] } else { '' }; $lic = if ($o.cr) { [string]$o.cr['licence'] } else { '' }; $src = if ($o.cr) { [string]$o.cr['source'] } else { '' }
     $fig = '<figure class="essay-fig"><img src="' + $pic + '" alt="' + (Hx $o.name) + '"' + $(if ($sz) { ' width="' + $sz[0] + '" height="' + $sz[1] + '"' } else { ' width="320"' }) + ' fetchpriority="high"><figcaption>' + (Hx $pp[1]) +
-      ' <span class="essay-credit">Image: ' + ((@($(if ($artist) { Hx $artist }), $(if ($lic) { Hx $lic })) | Where-Object { $_ }) -join ' · ') + $(if ($src) { ' · <a href="' + (Hx $src) + '" target="_blank" rel="noopener">Wikimedia Commons</a>' } else { '' }) + '</span></figcaption></figure>'
+      '</figcaption></figure>'
     $imgLd = ImageLd $pic $(if ($sz) { $sz[0] }) $(if ($sz) { $sz[1] }) $artist $lic $src; $cardImg = $pic
     if (-not $ogImg) { $ogImg = $pic; $ogW = $(if ($sz) { $sz[0] }); $ogH = $(if ($sz) { $sz[1] }) }
   } elseif ($hd['cover']) {
@@ -3702,7 +3701,7 @@ $sb = New-Object Text.StringBuilder(40000)
   '<dt><a href="/research-series">Research Series</a> and <a href="/speeches/">Great Speeches</a></dt><dd>For older students: essays that compare empires across five thousand years, and speeches with their setting and, where it is free, the full text.</dd>' +
   "</dl></section>`n")
 [void]$sb.Append('<section class="ws-guide-sec"><h2 class="ref-sec-title">Ages and levels</h2><p>The worksheets suit pupils of about eleven to sixteen. For younger classes, use Kids mode and the <a href="/kids">Kids Corner</a>; older students can follow the references at the end of each profile and the works listed in the essays.</p></section>' + "`n")
-[void]$sb.Append('<section class="ws-guide-sec"><h2 class="ref-sec-title">Citing the Institute and using its pictures</h2><p>Every page offers a ready-made citation (APA, MLA, Chicago and Harvard) under <b>Cite this page</b>. The pictures come from Wikimedia Commons under free licences, with the author and licence under each one: keep that credit when you reuse a picture. The states register and the power curves are free to download from <a href="/dataset">Open Data</a> for projects of your own.</p><p>Spotted a mistake, or have an idea for a worksheet? <a href="/contact?topic=suggest&amp;page=/teachers/">Tell us</a>.</p></section>' + "`n")
+[void]$sb.Append('<section class="ws-guide-sec"><h2 class="ref-sec-title">Citing the Institute and using its pictures</h2><p>Every page offers a ready-made citation (APA, MLA, Chicago and Harvard) under <b>Cite this page</b>. The pictures come from Wikimedia Commons under free licences; their authors and licences are listed under <a href="/credits/">Picture credits</a>: give that credit when you reuse a picture. The states register and the power curves are free to download from <a href="/dataset">Open Data</a> for projects of your own.</p><p>Spotted a mistake, or have an idea for a worksheet? <a href="/contact?topic=suggest&amp;page=/teachers/">Tell us</a>.</p></section>' + "`n")
 [void]$sb.Append("</div>`n</main>`n")
 $title = "Teachers' Corner: Free History Worksheets and Classroom Ideas — The Epoch Institute"
 $desc = 'Free printable world history worksheets with answer keys on the reading paths and the centuries, and ideas for teaching with the atlas, timeline and games.'
@@ -4728,7 +4727,7 @@ $SECTIONS = [ordered]@{
   discover     = @{ t = 'Discover'; h = '/discover'; k = 'Look around'; d = 'Pictures first: a wall of people, places, works and events to look through before you read.'; pic = @('machu-picchu', 'great-wall-of-china', 'angkor-wat') }
   todayinst    = @{ t = 'Today at the Institute'; h = '/today'; k = 'Every day'; d = 'The day in one place: its anniversary, the people born on it, the song of the day and the daily games.'; pic = @('book-of-hours', 'astrolabe', 'sundial') }
   now          = @{ t = 'History Now'; h = '/now'; k = 'In the news'; d = 'History in the news with its background on the site, the anniversaries coming up, and what is new here.'; pic = @('rosetta-stone', 'antikythera-mechanism') }
-  dataset      = @{ t = 'Open Data'; h = '/dataset'; k = 'CC BY 4.0'; d = "The states register ($($POL['nodes'].Count.ToString('N0')) states, $($POL['links'].Count.ToString('N0')) relations) and the power curves, free to reuse."; pic = @('rhind-mathematical-papyrus', 'moscow-mathematical-papyrus', 'domesday-book') }
+  dataset      = @{ t = 'Open Data'; h = '/dataset'; k = 'Free data'; d = "The states register ($($POL['nodes'].Count.ToString('N0')) states, $($POL['links'].Count.ToString('N0')) relations) and the power curves, free to reuse."; pic = @('rhind-mathematical-papyrus', 'moscow-mathematical-papyrus', 'domesday-book') }
 }
 # ════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
 # Forms of government (/governance, Release C, 31 Oct 2026): the hub of the 20 government profiles. Script-level names
@@ -5020,6 +5019,7 @@ $HANDP = @(@('World Atlas', '/atlas', 'atlas|map|maps|world map|globe|historical
   @('Support the Institute', '/support', 'support|support the institute|donate|donation|ko-fi|friends of the institute|help the institute'),
   @('Privacy', '/privacy', 'privacy|cookies|cookie settings|data|gdpr|analytics'),
   @('Terms and Licences', '/terms', 'terms|licence|license|licences|copyright|reuse|cc by-sa|attribution'),
+  @('Picture Credits', '/credits/', 'picture credits|image credits|photo credits|credits|wikimedia commons|attribution'),
   @('Journeys on the Globe', '/journeys', 'journeys|voyages|travels|routes|expeditions|ibn battuta travels|marco polo route|magellan voyage|zheng he voyages|silk road journey|hijra route|voyage of the beagle|lewis and clark route|long march route'),
   @('Faiths Side by Side', '/religions', 'religions compared|compare religions|world religions|faiths side by side|founders of religions|scriptures|holy books|sacred texts'),
   @('How the Institute Works', '/method', 'method|methodology|sources|editorial policy|how we work|fact checking|reliability|ai'),
@@ -5281,6 +5281,9 @@ foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-kind-indexes.js")) { Say 
 if ($LASTEXITCODE) { throw 'Kind index pages: scripts/tools/make-kind-indexes.js failed (above)' }
 foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-explore.js")) { Say $kiL }
 if ($LASTEXITCODE) { throw 'Subject hub pages: scripts/tools/make-explore.js failed (above)' }
+# the picture credits (/credits/, 6 Dec 2026): no page credits its pictures under them; these pages list every one
+foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-credits.js")) { Say $kiL }
+if ($LASTEXITCODE) { throw 'Picture credits: scripts/tools/make-credits.js failed (above)' }
 
 # sitemaps: hand-written pages and profiles too (lastmod from their content)
 foreach ($p in @('/', '/discover', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/encyclopedia/', '/state/', '/today-in-history/')) {

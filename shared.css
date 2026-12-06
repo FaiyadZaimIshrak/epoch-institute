@@ -6979,6 +6979,18 @@ header h1, .hero-title, .research-title { text-shadow: none; }
 @media (max-width: 820px) { .dyk-pic img { aspect-ratio: 16 / 9; } }
 @media print { .dyk-pic { display: none; } }
 
+/* ── Picture credits (/credits/, 6 Dec 2026; scripts/tools/make-credits.js): credits stand here, not under the pictures */
+.cr-list { list-style: none; margin: 0; padding: 0; font-family: var(--font-ui); font-size: 14px; line-height: 1.5; }
+.cr-list li { padding: 7px 0; border-bottom: 0.5px solid var(--border); overflow-wrap: anywhere; color: var(--muted); }
+.cr-list li > a:first-child, .cr-list li > b { font-family: var(--font-text); font-size: 16px; font-weight: 600; color: var(--text); margin-right: 6px; }
+.cr-list a { color: var(--gold-light); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.cr-list li:target { background: rgba(var(--gold-rgb), 0.12); outline: 1px solid var(--gold); outline-offset: 2px; }
+.cr-list li { scroll-margin-top: 110px; }
+html:has(main.cr-page) { scroll-behavior: auto; }
+.cr-letters span[aria-current] { opacity: 1; color: var(--text); border-color: var(--gold); }
+.cr-more { font-family: var(--font-text); font-size: 17px; line-height: 1.6; padding-left: 20px; }
+.cr-more a, .cr-page .ref-group > p a, .cr-page .ref-note a { color: var(--gold-light); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
 /* ── Looks (html[data-skin], Nov 2026): a second attribute beside data-theme that only redefines the colour tokens, so
    every look has a dark and a light side and every [data-theme] rule keeps working. Set before first paint by the head
    snippet from localStorage epoch-skin; with nothing stored the look is seasonal: "winter" from 1 December to 6 January

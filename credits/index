@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Picture Credits and Licences — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Who made the pictures, maps, fonts and code the Institute uses, under which licences, and where the texts it prints come from.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://the-epoch-institute.org/credits/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Picture Credits and Licences — The Epoch Institute">
+<meta property="og:description" content="Who made the pictures, maps, fonts and code the Institute uses, under which licences, and where the texts it prints come from.">
+<meta property="og:url" content="https://the-epoch-institute.org/credits/">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Picture credits","item":"https://the-epoch-institute.org/credits/"}]},{"@type":"WebPage","name":"Picture Credits and Licences — The Epoch Institute","description":"Who made the pictures, maps, fonts and code the Institute uses, under which licences, and where the texts it prints come from.","url":"https://the-epoch-institute.org/credits/","isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body data-nav="about">
+
+
+<main id="main" class="enc-page ref-page cr-page" data-no-toc>
+<div class="enc-wrap">
+<nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Picture credits</li></ol></nav>
+<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">Picture credits</h1><p class="ref-lede">The pictures on this site are not credited under each one: their authors, licences and sources are all here. Every one of the 28,531 pictures comes from <a href="https://commons.wikimedia.org/" rel="noopener">Wikimedia Commons</a> under a free licence or in the public domain. To reuse one, follow its licence and give its credit. The Institute’s own texts and data are under the licences set out in <a href="/terms">Terms and licences</a>.</p></header>
+<section class="ref-group" id="pictures"><h2>Pictures</h2><p>The encyclopedia’s pictures and the state pages’ pictures, by the first letter of their address. A picture shown anywhere else on the site (in a profile, a game, a reading path, the home page or a Kids story) is the picture of the encyclopedia entry of the same name: its picture is linked to that entry. On an entry or state page, “Picture credits” at the foot of the page goes to that page’s own picture.</p><nav class="ref-letters cr-letters" aria-label="Pictures by letter"><a href="/credits/a">A</a><a href="/credits/b">B</a><a href="/credits/c">C</a><a href="/credits/d">D</a><a href="/credits/e">E</a><a href="/credits/f">F</a><a href="/credits/g">G</a><a href="/credits/h">H</a><a href="/credits/i">I</a><a href="/credits/j">J</a><a href="/credits/k">K</a><a href="/credits/l">L</a><a href="/credits/m">M</a><a href="/credits/n">N</a><a href="/credits/o">O</a><a href="/credits/p">P</a><a href="/credits/q">Q</a><a href="/credits/r">R</a><a href="/credits/s">S</a><a href="/credits/t">T</a><a href="/credits/u">U</a><a href="/credits/v">V</a><a href="/credits/w">W</a><a href="/credits/x">X</a><a href="/credits/y">Y</a><a href="/credits/z">Z</a><a href="/credits/other">0–9</a></nav>
+<ul class="cr-more"><li><a href="/credits/ladders">The social ladders</a>: the 237 rank pictures that are no entry’s</li><li><a href="/credits/texts">Speeches, songs and quotations</a>: the editions their words come from</li></ul></section>
+<section class="ref-group" id="emblems"><h2>Emblems and posters</h2><p>The profiles’ emblems are drawn by the Institute, or cut from a picture listed here (a portrait or a flag from the entry or state page of the same name). The share posters are drawn by the Institute from the pictures listed here.</p></section>
+<section class="ref-group" id="maps"><h2>Maps and data</h2><ul class="cr-more"><li>Outlines of the land and the countries: <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>, public domain.</li><li>Positions of states and places, birthplaces, families, dates checked against it: <a href="https://www.wikidata.org/" rel="noopener">Wikidata</a>, CC0.</li><li>Encyclopedia entries are adapted from Wikipedia articles, under <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>; each entry names its article under “Sources”.</li><li>Chinese characters and their readings: the Unicode Consortium’s Unihan database, under the Unicode licence.</li></ul></section>
+<section class="ref-group" id="fonts"><h2>Fonts and code</h2><ul class="cr-more"><li>Crimson Pro, Cinzel, Source Sans 3, Nunito, Baloo 2 and the Noto Sans fonts of the ancient scripts, under the <a href="https://openfontlicense.org/" rel="noopener">SIL Open Font License 1.1</a> (the licence texts are in /fonts).</li><li>The globes are drawn with d3-array and d3-geo, and the Power Curves with d3, by Mike Bostock and contributors, under the ISC licence.</li></ul></section>
+<section class="ref-group" id="news"><h2>Headlines</h2><p>The headlines and thumbnails of History Now belong to the publishers named with each headline.</p></section>
+</div>
+</main>
+
+<script src="/shared-nav.js" defer></script>
+<script src="/enc-page.js" defer></script>
+</body>
+</html>

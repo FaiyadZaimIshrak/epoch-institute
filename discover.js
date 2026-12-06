@@ -52,7 +52,7 @@
   function open(i, push) {
     var c = list[i]; if (!c) return; cur = i;
     qlImg.src = c[2]; qlImg.alt = c[1];
-    document.getElementById('dc-ql-cr').textContent = c[8] ? 'Picture: ' + c[8] : '';
+    /* pictures are credited on /credits/ */
     document.getElementById('dc-ql-k').textContent = CATS[c[0]] || '';
     document.getElementById('dc-ql-t').textContent = c[1];
     document.getElementById('dc-ql-y').textContent = c[7] || '';
