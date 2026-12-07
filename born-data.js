@@ -383,7 +383,7 @@ var BORN = [
 ["Pope Sixtus IV","1414–1484",44.34,8.55,"Europe","Celle Ligure","pope-sixtus-iv"],
 ["Prince Henry the Navigator","1394–1460",41.15,-8.61,"Europe","Porto","prince-henry-the-navigator"],
 ["Prithvi Narayan Shah","1723–1775",28.28,84.68,"South & Southeast Asia","Gorkha District","prithvi-narayan-shah"],
-["Procopius","c. 500–c. 570",32.5,34.89,"Ancient Near East","Caesarea Maritima","procopius"],
+["Procopius","c. 500–c. 570",32.5,34.89,"Europe","Caesarea Maritima","procopius"],
 ["Pulakeshin II","r. c. 610–642",15,76,"South & Southeast Asia","Karnataka","pulakeshin-ii"],
 ["Qin Shi Huang","259–210 BCE",36.61,114.49,"Central & East Asia","Handan","qin-shi-huang"],
 ["Queen Victoria","1819–1901",51.51,-0.19,"Europe","Kensington Palace","queen-victoria"],

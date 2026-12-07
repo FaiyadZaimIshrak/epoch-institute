@@ -8934,5 +8934,12 @@ var SECTION_IMAGES = {
   "Native Hawaiians": {
     society:{slug:"kamehameha-i",name:"Kamehameha I",img:"/images/encyclopedia/kamehameha-i.jpg",artist:"Louis Choris",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Louis_Choris_(1795-1828)_-_Kamehameha,_King_of_the_Sandwich_Islands_by_Louis_Choris,_(Russian),_pen_and_watercolor.jpg"},
     exchange:{slug:"lili-uokalani",name:"Liliʻuokalani",img:"/images/encyclopedia/lili-uokalani.jpg",artist:"James J. Williams / Adam Cuerden",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Liliuokalani,_c._1891.jpg"}
+  },
+  "Ostrogothic Kingdom": {
+    foundation:{slug:"odoacer",name:"Odoacer",img:"/images/encyclopedia/odoacer.jpg",artist:"British Museum (photo)",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Coin_of_Odoacer_at_the_British_Museum_(obverse).png"},
+    military:{slug:"totila",name:"Totila",img:"/images/encyclopedia/totila.jpg",artist:"6th-century",licence:"CC BY-SA 2.5",source:"https://commons.wikimedia.org/wiki/File:Tremissis_of_Baduila.jpg"},
+    governance:{slug:"cassiodorus",name:"Cassiodorus",img:"/images/encyclopedia/cassiodorus.jpg",artist:"Fulda workshop",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Gesta_Theodorici_-_Flavius_Magnus_Aurelius_Cassiodorus_(c_485_-_c_580).jpg"},
+    impact:{slug:"santapollinare-nuovo",name:"Sant'Apollinare Nuovo",img:"/images/encyclopedia/santapollinare-nuovo.jpg",artist:"Sailko",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Ravenna,_sant%27apollinare_nuovo,_ext._01.JPG"},
+    decline:{slug:"justinian-i",name:"Justinian I",img:"/images/encyclopedia/justinian-i.jpg",artist:"Petar Milošević",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg"}
   }
 };

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Worlds of History: 8 Civilisations, Peoples and Powers</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Each World of History gathers one civilisation, people or power: its profiles, rulers and ruling houses, its states on a globe and its encyclopedia entries.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://the-epoch-institute.org/worlds/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Worlds of History: 8 Civilisations, Peoples and Powers">
+<meta property="og:description" content="Each World of History gathers one civilisation, people or power: its profiles, rulers and ruling houses, its states on a globe and its encyclopedia entries.">
+<meta property="og:url" content="https://the-epoch-institute.org/worlds/">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Worlds of History","item":"https://the-epoch-institute.org/worlds/"}]},{"@type":"CollectionPage","name":"Worlds of History: 8 Civilisations, Peoples and Powers","description":"Each World of History gathers one civilisation, people or power: its profiles, rulers and ruling houses, its states on a globe and its encyclopedia entries.","url":"https://the-epoch-institute.org/worlds/","isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body data-nav="worlds">
+
+
+<main id="main" class="enc-page ref-page wd-page wd-index">
+<div class="enc-wrap">
+<nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Worlds of History</li></ol></nav>
+<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">Worlds of History</h1><p class="ref-lede">Each world gathers what the Institute holds on one civilisation, people or power: its profiles of every kind, its rulers and ruling houses, its states on the globe and through time, the entries that belong to it, and the paths, essays, songs and games that touch it. The names are the groupings historians use, not fixed borders: a page can belong to more than one world.</p></header>
+<section class="ref-group" id="sub-saharan-africa"><h2>Sub-Saharan Africa <span class="n">1</span></h2><ul class="wd-cards"><li><a class="wd-card" href="/worlds/sahel"><img src="/images/encyclopedia/mansa-musa.jpg" alt="" loading="lazy" width="320" height="200"><span class="wd-card-t">The Sahel Empires</span><span class="wd-card-m">A pilgrim king who dazzled Cairo with gold</span><span class="tp">300 to 1600 · 11 profiles · 103 entries</span></a></li></ul></section>
+<section class="ref-group" id="europe"><h2>Europe <span class="n">5</span></h2><ul class="wd-cards"><li><a class="wd-card" href="/worlds/frankish"><img src="/images/encyclopedia/childeric-i.jpg" alt="" loading="lazy" width="320" height="200"><span class="wd-card-t">The Frankish World</span><span class="wd-card-m">From Rhine warbands to an emperor crowned in Rome</span><span class="tp">250 to 987 · 8 profiles · 255 entries</span></a></li><li><a class="wd-card" href="/worlds/gallic"><img src="/images/encyclopedia/battersea-shield.jpg" alt="" loading="lazy" width="320" height="200"><span class="wd-card-t">The Gallic World</span><span class="wd-card-m">All Gaul is divided into three parts</span><span class="tp">800 BCE to 486 · 7 profiles · 143 entries</span></a></li><li><a class="wd-card" href="/worlds/anglo-saxon"><img src="/images/encyclopedia/pastoral-care.jpg" alt="" loading="lazy" width="320" height="200"><span class="wd-card-t">The Anglo-Saxon World</span><span class="wd-card-m">Monks, Vikings and the making of England</span><span class="tp">410 to 1066 · 10 profiles · 221 entries</span></a></li><li><a class="wd-card" href="/worlds/gothic"><img src="/images/encyclopedia/visigoths.jpg" alt="" loading="lazy" width="320" height="200"><span class="wd-card-t">The Gothic World</span><span class="wd-card-m">They sacked Rome, then ruled Spain</span><span class="tp">200 to 721 · 7 profiles · 63 entries</span></a></li><li><a class="wd-card" href="/worlds/papal"><img src="/images/encyclopedia/sistine-chapel.jpg" alt="" loading="lazy" width="320" height="200"><span class="wd-card-t">The Papal World</span><span class="wd-card-m">Bishops of Rome who crowned emperors and ruled a state</span><span class="tp">30 to today · 7 profiles · 103 entries</span></a></li></ul></section>
+<section class="ref-group" id="central-and-east-asia"><h2>Central &amp; East Asia <span class="n">1</span></h2><ul class="wd-cards"><li><a class="wd-card" href="/worlds/korean"><img src="/images/encyclopedia/bulguksa.jpg" alt="" loading="lazy" width="320" height="200"><span class="wd-card-t">The Korean World</span><span class="wd-card-m">Three kingdoms, one peninsula, an alphabet of its own</span><span class="tp">1500 BCE to 1945 · 15 profiles · 385 entries</span></a></li></ul></section>
+<section class="ref-group" id="americas"><h2>Americas <span class="n">1</span></h2><ul class="wd-cards"><li><a class="wd-card" href="/worlds/maya"><img src="/images/encyclopedia/temple-of-the-inscriptions.jpg" alt="" loading="lazy" width="320" height="200"><span class="wd-card-t">The Maya World</span><span class="wd-card-m">They carved their kings in stone and charted Venus</span><span class="tp">2000 BCE to 1697 · 15 profiles · 136 entries</span></a></li></ul></section>
+</div>
+</main>
+
+<script src="/shared-nav.js" defer></script>
+<script src="/enc-page.js" defer></script>
+</body>
+</html>

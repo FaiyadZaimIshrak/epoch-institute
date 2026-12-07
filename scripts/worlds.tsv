@@ -1,0 +1,106 @@
+# Worlds of History (/worlds/<slug>, Dec 2026): one page per civilisation, people or power, gathering what the site holds
+# on it. Written into pages by scripts/tools/make-worlds.js (read its head for the rules). One block per world:
+#   @<slug> TAB title TAB region (as REGIONS) TAB Kids corner theme key or -
+#   motto   the world's line: a slogan in the Institute's words (at most 60 characters, every fact on a page the world
+#           links), or a real motto or phrase of its time when "source" names where it is recorded
+#   source  where a real motto is recorded (empty for a slogan)
+#   pic     an entry whose picture heads the world's card on /worlds/ (else the first profile's home picture)
+#   intro   two or three sentences, every fact on a page the world links
+#   label   what the name covers, and that it is a grouping
+#   span    first and last year of the world (BCE negative); entries and states wholly outside it, by 50 years, are left out
+#   d       profiles whose own entries join the world (an entry mostly these profiles link), | between
+#   p       other profiles shown in the world (their entries do not join by themselves), | between
+#   h       ruling-house entries (entry-houses.tsv): the house and its members join
+#   k       a pattern: entries whose name, other names or first sentence match it join
+#   kn      a pattern: entries whose name or other names match it join
+#   r       register ids whose lineage is gathered (besides the states of the d profiles)
+#   +       entries that join, | between;   -  entries kept out, | between
+# Lines may repeat; "#" lines are comments. Add worlds at the end; the editor reads --show=<slug> before a world ships.
+
+@frankish	The Frankish World	Europe	-
+motto	From Rhine warbands to an emperor crowned in Rome
+source
+intro	The Franks took shape on the lower Rhine in the 3rd century as a confederation of Germanic peoples. Under Clovis their kings conquered Gaul and founded the most lasting of the kingdoms that followed Rome in the West, and under Charlemagne the Carolingian Empire united much of Western Europe for the first time since Rome. France and Germany both grew from their realm.
+label	Here the Frankish world runs from the first Franks on the Rhine to the last Carolingian kings of the 10th century: the peoples, kingdoms, rulers and works of those centuries, gathered as historians group them.
+span	250	987
+d	Franks|Kingdom of the Franks|Carolingian Empire|Charlemagne
+p	Saxons|Alemanni|Duchy of Bavaria|Papal States
+h	merovingian-dynasty|carolingian-dynasty
+k	\bFrank(s|ish)\b|Merovingian|Carolingian|Neustria|Austrasia|\bFrancia\b
+
+@gallic	The Gallic World	Europe	celts
+motto	All Gaul is divided into three parts
+source	Julius Caesar, The Gallic War, book 1, tr. W. A. McDevitte and W. S. Bohn (1848)
+intro	Gaul was the land of western Europe inhabited by Celtic peoples, roughly present-day France, Belgium, Luxembourg and parts of Switzerland, the Netherlands, Germany and northern Italy. The La Tène culture, known for its curving metalwork and its walled towns, the oppida, was centred there until Julius Caesar's campaigns of 58 to 50 BCE brought the whole of Gaul west of the Rhine under Roman rule. Its Latin-speaking provinces were divided from the 5th century among Visigoths, Burgundians and Franks.
+label	Here the Gallic world runs from the Iron Age Gauls to the end of Roman Gaul: the peoples, chiefs, towns, gods and wars of the land Caesar called Gallia, gathered as historians group them.
+span	-800	486
+d	La Tène culture
+p	Celts|Hallstatt culture|Celtic religion|Julius Caesar|Battle of Alesia
+k	\bGauls?\b|\bGallic\b|\bGallia\b|Gallo-Roman|\bAedui\b|\bArverni\b|\bBelgae\b|Helvetii
++	vercingetorix
+
+@anglo-saxon	The Anglo-Saxon World	Europe	-
+motto	Monks, Vikings and the making of England
+source
+intro	The Anglo-Saxons were the Germanic-speaking peoples, chiefly Angles, Saxons and Jutes, who settled in Britain from the 5th century after the end of Roman rule. They founded kingdoms such as Wessex, Mercia, Northumbria and Kent and converted to Christianity from 597. Wessex survived the Viking onslaught under Alfred the Great, and in the 10th century its kings united the others as the kingdom of England, which lasted until the Norman Conquest of 1066.
+label	"Anglo-Saxon" is the name long given to the English before 1066, and historians also speak of early medieval England. Here it covers the kingdoms, people and works from the settlements of the 5th century to the Norman Conquest.
+span	410	1066
+d	Kingdom of Wessex|Kingdom of Mercia|Kingdom of Northumbria|Old English|Beowulf
+p	Saxons|Roman Britain|Kingdom of England|Battle of Hastings|Vikings
+-	mstislav-i-of-kiev
+k	Anglo-Saxon|\bWessex\b|\bMercia|Northumbria|East Anglia|Kingdom of Kent|Kingdom of Sussex|Kingdom of Essex|Heptarchy|\bOld English\b|\bWest Saxon
+
+@gothic	The Gothic World	Europe	-
+motto	They sacked Rome, then ruled Spain
+source
+intro	The Goths were a Germanic people who by the 3rd century lived north of the Black Sea and the lower Danube, from where they raided the Roman Empire. Divided into Visigoths and Ostrogoths, they destroyed a Roman army at Adrianople in 378 and sacked Rome under Alaric in 410, then founded kingdoms: the Visigoths in Gaul and Spain, ruled from Toledo after 507, and the Ostrogoths in Italy. Their bishop Ulfilas translated the Bible into Gothic in the 4th century.
+label	Here the Gothic world runs from the Goths north of the Black Sea to the end of the Visigothic kingdom in Spain: the peoples, kings, wars and texts of those centuries. It has nothing to do with the later Gothic style of building, named after them centuries afterwards.
+span	200	721
+d	Visigothic Kingdom|Gothic|Ostrogothic Kingdom
+p	Battle of Adrianople|Battle of the Catalaunian Plains|Hunnic Empire|Vandal Kingdom
+k	\bGoths?\b|\bGothic (War|language|Bible|kingdom|king)|Visigoth|Ostrogoth|Greuthung|Tervingi
+
+@papal	The Papal World	Europe	-
+motto	Bishops of Rome who crowned emperors and ruled a state
+source
+intro	The papacy is the office of the pope, the bishop of Rome and head of the Catholic Church. Allied with the Carolingians, it crowned Charlemagne in 800 and later the Holy Roman emperors. From Pepin's donation of 754 until the capture of Rome in 1870 the popes also ruled the Papal States in central Italy as temporal sovereigns.
+label	Here the Papal world gathers the popes and antipopes, the Papal States and the quarrels, councils and buildings of the papacy, from the early bishops of Rome to the present: an institution, not a people.
+span	30	2025
+d	Papal States
+p	Rome|St. Peter's Basilica|Sistine Chapel ceiling|Counter-Reformation|Charlemagne|Holy Roman Empire
+kn	^(Pope|Antipope) |\bPapa(l|cy)\b|Holy See|\bVatican\b|Investiture Controversy|Avignon Papacy|Western Schism
+k	\b(was|is) (the )?(pope|antipope|bishop of Rome)\b
+
+@korean	The Korean World	Central & East Asia	-
+motto	Three kingdoms, one peninsula, an alphabet of its own
+source
+intro	Korea's Three Kingdoms, Goguryeo, Baekje and Silla, competed for the peninsula and southern Manchuria from about the 1st century BCE until Silla, allied with Tang China, destroyed Baekje in 660 and Goguryeo in 668. Goryeo reunified the peninsula in 936 and gave Korea its Western name. Joseon, Korea's last and longest-ruling dynasty, made Neo-Confucianism the basis of state and society and created the Hangul alphabet.
+label	Here the Korean world runs from the first farming villages of the peninsula to the end of Japanese rule in 1945: its kingdoms, dynasties, people, faiths and works.
+span	-1500	1945
+d	Silla|Goguryeo|Baekje|Goryeo|Joseon|Balhae|Korea under Japanese rule|Korean shamanism|Mumun culture|Sejong the Great|Seondeok of Silla|Seoul|Gyeongju
+p	March First Movement|Donghak Peasant Revolution
+-	chirmiri|manendragarh|korea-state|samsung|four-asian-tigers|battle-of-tsushima
+k	\bKorea|Joseon|Goryeo|\bSilla\b|Baekje|Goguryeo|Balhae|\bGaya confederacy|Gojoseon
+
+@sahel	The Sahel Empires	Sub-Saharan Africa	africa
+motto	A pilgrim king who dazzled Cairo with gold
+pic	mansa-musa
+source
+intro	In the West African Sahel, on the southern edge of the Sahara, empires grew rich on the trans-Saharan trade in gold and salt. Ghana, often regarded as the first great empire of West Africa, was followed by Mali, whose king Mansa Musa made his pilgrimage to Mecca in 1324, and by Songhai, ruled from Gao while Timbuktu flourished as a centre of trade and Islamic learning.
+label	Here the Sahel empires are Ghana, Mali and Songhai, with Kanem-Bornu around Lake Chad and the cities and scholars of the trade routes, from the rise of Ghana to the fall of Songhai.
+span	300	1600
+d	Ghana Empire|Mali Empire|Songhai Empire|Mansa Musa|Sundiata Keita|Timbuktu|Gao|Djenné|Great Mosque of Djenné
+p	Kanem-Bornu Empire|Ibn Battuta
+k	\bMali Empire\b|\bSonghai\b|\bGhana Empire\b|Timbuktu|\bDjenn[eé]|\bWagadou|\bAskia\b|\bMansa\b|\bKanem\b
+-	mansa-state|sho-en
+
+@maya	The Maya World	Americas	americas
+motto	They carved their kings in stone and charted Venus
+source
+intro	The Maya peoples of southern Mexico and northern Central America built kingdoms, temple cities, writing and calendars that flourished for more than two thousand years before the Spanish conquest. Classic kingdoms such as Tikal and Calakmul, the Kingdom of Kaan, fought long rivalries, and the tables of the Dresden Codex follow the cycle of Venus and predict eclipses.
+label	Here the Maya world runs from the first Maya villages to the fall of the last independent Maya kingdom in 1697: its kingdoms, rulers, cities, gods and books.
+span	-2000	1697
+d	Maya civilisation|Tikal|Kingdom of Kaan|Yaxchilan|Dos Pilas|El Perú-Waka'|League of Mayapan|Maya religion|K'inich Janaab Pakal|Popol Vuh|Dresden Codex|Chichen Itza|Copán|Palenque
+p	Mesoamerican religion
+k	\bMaya\b|\bMayan\b|\bK'iche'|\bKaqchikel|\bItza\b|\bYucatec
+-	maya-mother-of-the-buddha

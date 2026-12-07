@@ -50250,6 +50250,25 @@
     ]
    ],
    "kindEntry": "peoples1"
+  },
+  {
+   "slug": "ostrogothic-kingdom",
+   "name": "Ostrogothic Kingdom",
+   "type": "polity",
+   "subtype": "kingdom",
+   "dates": "493–553",
+   "desc": "The Ostrogothic Kingdom ruled Italy and neighbouring lands from 493 to 553. Founded by Theodoric the Great, it preserved the Roman administration while keeping the army in Gothic hands, and it was destroyed by Justinian I's Gothic War, which left Italy devastated and depopulated.",
+   "links": [
+    [
+     "Ostrogothic Kingdom",
+     2
+    ],
+    [
+     "Kingdom of the Ostrogoths",
+     2
+    ]
+   ],
+   "kindEntry": "worlds1"
   }
  ],
  "patterns": [
@@ -50800,6 +50819,7 @@
   ]
  ],
  "pictures": [
+  ["ostrogothic-kingdom","Unknown author","CC BY 3.0","https://commons.wikimedia.org/wiki/File:Teodorico_re_dei_Goti_(493-526).png"],
   ["oil-lamp","Combirom2","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Group_of_ancient_hellenistic_an_roan_oil_lamps.jpg"],
   ["candle","LA2","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg"],
   ["gas-lighting","Aw58","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Wrocław,_kościół_pw._śś._Piotra_i_Pawła_DSCF0144.jpg"],

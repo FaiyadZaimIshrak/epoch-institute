@@ -1193,7 +1193,7 @@ rows:[
 ["rai-dynasty","Rai dynasty",489,632,6811,1420,0,0,18,68.98,27.65],
 ["later-guptas","Later Guptas",490,750,7253,1492,0,0,18,85.14,25.61],
 ["kingdom-of-the-heruli","Kingdom of the Heruli",490,508,5330,768,2,0,4,14.13,47.52,null,"austria|czech-republic|slovakia"],
-["ostrogothic-kingdom","Ostrogothic Kingdom",493,553,5292,863,0,0,3,12.2,44.42],
+["ostrogothic-kingdom","Ostrogothic Kingdom",493,553,5292,863,1,0,3,12.2,44.42,"/empire/ostrogothic-kingdom"],
 ["eastern-ganga-dynasty","Eastern Ganga dynasty",498,1434,7313,1677,0,0,18,85.87,20.45],
 ["kingdom-of-capsus","Kingdom of Capsus",500,548,5231,1204,2,0,13,9.05,33.92,null,"tunisia"],
 ["cenel-ngabrain","Cenel nGabrain",500,850,4881,524,0,0,0,-5.48,56.09],

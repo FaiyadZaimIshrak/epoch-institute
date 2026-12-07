@@ -1198,6 +1198,11 @@ function LifeChart($rows, [string]$caption) {
 $WDDESC = @{}
 if (Test-Path "$Repo\scripts\entry-wddesc.tsv") { foreach ($l in [IO.File]::ReadAllLines("$Repo\scripts\entry-wddesc.tsv", $U8)) { if ($l -and $l[0] -ne '#') { $i = $l.IndexOf("`t"); if ($i -gt 0) { $WDDESC[$l.Substring(0, $i)] = $l.Substring($i + 1) } } } }
 # ruling houses (Nov 2026): the people of the encyclopedia whose Wikidata item names the house's item as their family (P53),
+# the Worlds of History each entry belongs to (scripts/world-entries.tsv, written by scripts/tools/make-worlds.js at the end of
+# the previous build: a new world reaches the entries' meta lines one build later) and the worlds' titles (scripts/worlds.tsv)
+$WORLDOF = @{}; $WORLDT = @{}
+if (Test-Path "$Repo\scripts\worlds.tsv") { foreach ($l in [IO.File]::ReadAllLines("$Repo\scripts\worlds.tsv", $U8)) { if ($l.StartsWith('@')) { $p = $l.Split("`t"); $WORLDT[$p[0].Substring(1)] = $p[1] } } }
+if (Test-Path "$Repo\scripts\world-entries.tsv") { foreach ($l in [IO.File]::ReadAllLines("$Repo\scripts\world-entries.tsv", $U8)) { if ($l -and -not $l.StartsWith('#')) { $p = $l.Split("`t"); $WORLDOF[$p[0]] = @($p[1].Split('|') | Where-Object { $WORLDT.ContainsKey($_) }) } } }
 # scripts/entry-houses.tsv (scripts/tools/entry-wd-claims.js); "Rulers and members" on the house's entry page, oldest first
 $HOUSE = @{}; $HOUSEOF = @{}
 if (Test-Path "$Repo\scripts\entry-houses.tsv") {
@@ -1420,6 +1425,7 @@ foreach ($e in $ENT) {
   if ($e.aka.Count) { $meta += 'Also known as ' + (($e.aka | ForEach-Object { Hx ([string]$_) }) -join ', ') }
   if ($e.war -and $BY.ContainsKey($e.war)) { $meta += 'Part of the <a class="enc-link" href="/encyclopedia/' + $e.war + '">' + (Hx $BY[$e.war].name) + '</a>' }
   if (($e.tags -contains 'war' -and $e.dates) -or ($e.war -and $BY.ContainsKey($e.war))) { $meta += '<a href="/encyclopedia/wars">All wars</a>' }
+  if ($WORLDOF.ContainsKey($e.slug) -and $WORLDOF[$e.slug].Count) { $meta += 'In ' + (($WORLDOF[$e.slug] | ForEach-Object { '<a href="/worlds/' + $_ + '">' + (Hx ($WORLDT[$_] -replace '^The ', 'the ')) + '</a>' }) -join ' and ') }
   if ($HOUSEOF.ContainsKey($e.slug)) { $meta += 'Of the ' + (($HOUSEOF[$e.slug] | ForEach-Object { '<a class="enc-link" href="/encyclopedia/' + $_ + '">' + (Hx $BY[$_].name) + '</a>' }) -join ' and the ') }
   $fig = ''; $imgLd = $null; $sz = $null
   if ($e.img) {
@@ -4720,6 +4726,7 @@ $SECTIONS = [ordered]@{
   works        = @{ t = 'Great Works'; h = '/work/'; k = "$(@($EMPS | Where-Object { [string]$_['kind'] -eq 'work' }).Count) works"; d = 'Texts and monuments in full: how each was made, what it holds, how it was received and how it survived.'; pic = @('parthenon', 'taj-mahal', 'great-pyramid-of-giza') }
   ideologies   = @{ t = 'Ideologies'; h = '/ideology/'; k = "$(@($EMPS | Where-Object { [string]$_['kind'] -eq 'ideology' }).Count) ideologies"; d = 'From liberalism to Legalism: where each set of ideas came from, what it holds, its record in power and what its critics say.'; pic = @('karl-marx', 'john-locke', 'adam-smith') }
   movements    = @{ t = 'Movements'; h = '/movement/'; k = "$(@($EMPS | Where-Object { [string]$_['kind'] -eq 'movement' }).Count) movements"; d = 'Causes that changed their world: their background and aims, the people who led them, what they won and what they left.'; pic = @('frederick-douglass', 'mary-wollstonecraft', 'martin-luther') }
+  worlds       = @{ t = 'Worlds of History'; h = '/worlds/'; k = 'One world at a time'; d = 'The Frankish, Anglo-Saxon, Gothic and Papal worlds, Korea, the Sahel empires and the Maya: each gathers its profiles, rulers, states and entries in one place.'; pic = @('charlemagne', 'theodoric-the-great', 'mansa-musa') }
   journeys     = @{ t = 'Journeys on the Globe'; h = '/journeys'; k = 'Stop by stop'; d = 'Great journeys on a turning globe, one stop at a time: Alexander, Xuanzang, Ibn Battuta, Zheng He, Magellan and more.'; pic = @('ibn-battuta', 'marco-polo', 'zheng-he') }
   dynasties    = @{ t = 'Ruling Houses'; h = '/encyclopedia/dynasties'; k = 'Dynasties'; d = 'The ruling houses of the encyclopedia, region by region, with their members and family trees.'; pic = @('louis-xiv', 'elizabeth-i', 'akbar') }
   quotations   = @{ t = 'Quotations'; h = '/encyclopedia/quotations'; k = 'In their words'; d = 'What people of the past said and wrote, each quotation with its work, its translator and how the words reach us.'; pic = @('socrates', 'confucius', 'cicero') }
@@ -4818,7 +4825,7 @@ function HubCard($s, [string]$cls) {
 SetBlock "$Repo\atlas" 'atlas-presets' (($PRESETS | ForEach-Object { '<button type="button">' + (Hx $_[0]) + '</button>' }) -join '')   # in the page, so the map does not move when atlas.js runs
 SetBlock "$Repo\atlas" 'atlas-centuries' ('<ul class="cty-chips atl-cents">' + (($CENTPAGES | ForEach-Object { '<li><a href="/centuries/' + (CenturySlug $_) + '">' + (Hx (CentTitle $_)) + '</a></li>' }) -join '') + '</ul>')
 # the hub by the menus' subjects (23 Nov 2026): each group has an id (#hub-people …) that its menu links
-$HUBGROUPS = @(@('People', @('lives', 'people', 'dynasties', 'cultures', 'societies', 'quotations', 'speeches')), @('Places', @('atlas', 'cities', 'countries', 'states', 'journeys', 'connections', 'explorer')),
+$HUBGROUPS = @(@('People', @('lives', 'people', 'dynasties', 'cultures', 'societies', 'quotations', 'speeches')), @('Places', @('atlas', 'worlds', 'cities', 'countries', 'states', 'journeys', 'connections', 'explorer')),
   @('Events', @('today', 'battles', 'wars', 'timeline', 'centuries', 'years', 'now')), @('Ideas', @('religions', 'faiths', 'governance', 'ideologies', 'movements', 'works', 'inventions', 'songs')),
   @('Play', @('games', 'quiz', 'todayinst', 'flashcards', 'write', 'race', 'kids', 'passport')), @('Read', @('discover', 'encyclopedia', 'profiles', 'paths', 'series', 'glossary', 'compare', 'start')),
   @('The Institute', @('new', 'teachers', 'dataset', 'community', 'contributors')))
@@ -5019,6 +5026,7 @@ $HANDP = @(@('World Atlas', '/atlas', 'atlas|map|maps|world map|globe|historical
   @('Support the Institute', '/support', 'support|support the institute|donate|donation|ko-fi|friends of the institute|help the institute'),
   @('Privacy', '/privacy', 'privacy|cookies|cookie settings|data|gdpr|analytics'),
   @('Terms and Licences', '/terms', 'terms|licence|license|licences|copyright|reuse|cc by-sa|attribution'),
+  @('Worlds of History', '/worlds/', 'worlds of history|civilisations|civilizations|peoples|frankish|anglo-saxon|gothic|papal|gallic|korean|maya|sahel'),
   @('Picture Credits', '/credits/', 'picture credits|image credits|photo credits|credits|wikimedia commons|attribution'),
   @('Journeys on the Globe', '/journeys', 'journeys|voyages|travels|routes|expeditions|ibn battuta travels|marco polo route|magellan voyage|zheng he voyages|silk road journey|hijra route|voyage of the beagle|lewis and clark route|long march route'),
   @('Faiths Side by Side', '/religions', 'religions compared|compare religions|world religions|faiths side by side|founders of religions|scriptures|holy books|sacred texts'),
@@ -5037,6 +5045,8 @@ $HANDP = @(@('World Atlas', '/atlas', 'atlas|map|maps|world map|globe|historical
   @('Community', '/community', 'community|articles by readers'), @('About the Institute', '/about', 'about|mission|who we are'),
   @('Write for the Institute', '/contributors', 'write for us|contributors|contribute'), @('Contact', '/contact', 'contact|email|suggest a correction'))
 foreach ($hp in $HANDP) { SgRow $hp[0] $hp[1] 'page' $hp[2] }
+# the Worlds of History (scripts/worlds.tsv "@slug TAB title" lines): found by their title and the people's name
+foreach ($wtsvL in [IO.File]::ReadAllLines("$PSScriptRoot\worlds.tsv", $U8)) { if ($wtsvL.StartsWith('@')) { $wtsvP = $wtsvL.Split("`t"); $wtsvN = $wtsvP[1] -replace '^The ', '' -replace ' World$', ''; SgRow $wtsvP[1] ('/worlds/' + $wtsvP[0].Substring(1)) 'page' ($wtsvN.ToLower() + ' history|' + $wtsvN.ToLower() + ' world|' + $wtsvN.ToLower() + ' civilisation') } }
 foreach ($m in ($CPAGE.Keys | Sort-Object)) { SgRow $m ('/countries/' + $CPAGE[$m]) 'country' ('history of ' + $m) }
 foreach ($c in $CENTPAGES) {   # "15th century": also "fifteenth century" and "1400s"
   $cm = [regex]::Match($c, '^(\d+)[a-z]{2} century( BCE)?$'); $al = ''
@@ -5284,12 +5294,17 @@ if ($LASTEXITCODE) { throw 'Subject hub pages: scripts/tools/make-explore.js fai
 # the picture credits (/credits/, 6 Dec 2026): no page credits its pictures under them; these pages list every one
 foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-credits.js")) { Say $kiL }
 if ($LASTEXITCODE) { throw 'Picture credits: scripts/tools/make-credits.js failed (above)' }
+# Worlds of History (/worlds/, Dec 2026): one page per civilisation, people or power, from scripts/worlds.tsv
+foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-worlds.js")) { Say $kiL }
+if ($LASTEXITCODE) { throw 'Worlds of History: scripts/tools/make-worlds.js failed (above)' }
 
 # sitemaps: hand-written pages and profiles too (lastmod from their content)
-foreach ($p in @('/', '/discover', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/encyclopedia/', '/state/', '/today-in-history/')) {
+foreach ($p in @('/', '/discover', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/worlds/', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/encyclopedia/', '/state/', '/today-in-history/')) {
   $file = if ($p -eq '/') { "$Repo\index" } elseif ($p.EndsWith('/')) { Join-Path $Repo ($p.Trim('/') + '\index') } else { Join-Path $Repo $p.TrimStart('/') }
   [void](Stamp $p ([IO.File]::ReadAllText($file, $U8)))
 }
+# the world pages (/worlds/<slug>, Dec 2026), written by make-worlds.js above
+foreach ($wf in (Get-ChildItem "$Repo\worlds" -File | Where-Object { $_.Name -ne 'index' -and $_.Name -ne '.htaccess' } | Sort-Object Name)) { [void](Stamp ('/worlds/' + $wf.Name) ([IO.File]::ReadAllText($wf.FullName, $U8))) }
 $PROF = @(); foreach ($dir in 'empire', 'religion', 'language', 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle') { foreach ($f in Get-ChildItem "$Repo\$dir" -File -ErrorAction SilentlyContinue | Where-Object { -not $_.Extension -and $_.Name -ne 'index' }) { $p = "/$dir/" + $f.Name; [void](Stamp $p ([IO.File]::ReadAllText($f.FullName, $U8))); $PROF += $p } }
 function UrlXml([string]$p, [string]$imgPath) {
   '<url><loc>' + (Hx ($SITE + $p)) + '</loc><lastmod>' + $SMNEW[$p][1] + '</lastmod>' + $(if ($imgPath) { '<image:image><image:loc>' + (Hx ($SITE + $imgPath)) + '</image:loc></image:image>' } else { '' }) + '</url>'

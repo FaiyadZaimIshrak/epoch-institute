@@ -1525,5 +1525,6 @@ var GAME_SPANS = [
 ["/empire/yaxchilan","Yaxchilan",359,810,"/logos/Yaxchilan.png"],
 ["/empire/dos-pilas","Dos Pilas",629,810,"/logos/Dos%20Pilas.png"],
 ["/empire/kingdom-of-kaan","Kingdom of Kaan",400,900,"/logos/Kingdom%20of%20Kaan.png"],
-["/empire/sican","Sicán",750,1375,"/logos/Sic%C3%A1n.png"]
+["/empire/sican","Sicán",750,1375,"/logos/Sic%C3%A1n.png"],
+["/empire/ostrogothic-kingdom","Ostrogothic Kingdom",493,553,"/logos/Ostrogothic%20Kingdom.png"]
 ];

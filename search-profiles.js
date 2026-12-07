@@ -1356,4 +1356,5 @@ const SEARCH_PROFILES=[
 ["Samoans","/culture/samoans","Culture"],
 ["Native Hawaiians","/culture/native-hawaiians","Culture"],
 ["Torres Strait Islanders","/culture/torres-strait-islanders","Culture"],
+["Ostrogothic Kingdom","/empire/ostrogothic-kingdom","Kingdom"],
 ];

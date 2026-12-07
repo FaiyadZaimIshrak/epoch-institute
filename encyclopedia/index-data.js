@@ -23568,6 +23568,7 @@ rows:[
 ["ostrava-karvina-coal-basin","Ostrava-Karviná Coal Basin",3,"","",0,"Ostrava-Karviná coalfield"],
 ["ostrich-feather","Ostrich feather",7,"","",1,"ostrich feathers"],
 ["ostringen","Östringen",3,"","",1,""],
+["ostrogothic-kingdom","Ostrogothic Kingdom",4,"493–553","",1,""],
 ["ostrogoths","Ostrogoths",5,"","",1,"Ostrogoth"],
 ["ostrogozhsk","Ostrogozhsk",3,"","",0,""],
 ["ostsiedlung","Ostsiedlung",2,"12th–14th century","",1,"East settlement"],

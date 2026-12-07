@@ -50,6 +50,7 @@
 <script src="scripts/state-rulers.js"></script>
 <script src="scripts/life-family.js"></script>
 <script src="scripts/journey-links.js"></script>
+<script src="scripts/world-links.js"></script>
 <script src="scripts/battle-maps.js"></script>
 <script src="scripts/profile-section-sources.js"></script>
 <script src="scripts/essay-links.js"></script>
@@ -505,6 +506,9 @@ function buildPage(emp) {
       // the journeys its subject made (scripts/journey-links.js, written by scripts/tools/make-journeys.js), after the last section
       var journey = key === sectionKeys[sectionKeys.length - 1][0] && typeof JOURNEY_LINKS !== 'undefined' && JOURNEY_LINKS[name]
         ? '<div class="profile-inv"><p class="profile-inv-k">On the globe, stop by stop</p><p class="profile-inv-l">' + JOURNEY_LINKS[name].map(function (l) { return '<a href="/journeys?j=' + l[0] + '">' + esc(l[1]) + '<span>Journey</span></a>'; }).join('') + '</p></div>' : '';
+      // the Worlds of History it belongs to (scripts/world-links.js, written by scripts/tools/make-worlds.js), after the last section
+      if (key === sectionKeys[sectionKeys.length - 1][0] && typeof WORLD_LINKS !== 'undefined' && WORLD_LINKS[name])
+        journey += '<div class="profile-inv"><p class="profile-inv-k">Part of</p><p class="profile-inv-l">' + WORLD_LINKS[name].map(function (l) { return '<a href="/worlds/' + l[0] + '">' + esc(l[1]) + '<span>' + esc(l[2]) + '</span></a>'; }).join('') + '</p></div>';
       return '<div class="profile-section-block" id="'+key+'">\n        <h2 class="profile-section-title">'+label+'</h2>\n        '+sectionFigure(name, key)+'<div class="profile-section-body">'+body+'</div>' + secSrc + family + journey + ladder + rulers + inv + songs + essays + '\n      </div>';
     }).join('\n      ');
   }

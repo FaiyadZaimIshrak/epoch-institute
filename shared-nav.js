@@ -530,8 +530,8 @@ function searchThumb(r) {
   if (r.src === 's' && SEARCH_STATES[r.i][4]) return '/images/states/thumbs/' + SEARCH_STATES[r.i][0] + '.jpg';
   return '';
 }
-var SEARCH_INDEX_SRC = '/search-index.js?v=c17435be0e';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
-var SEARCH_PAGES_SRC = '/search-pages.js?v=7d25eb3496';
+var SEARCH_INDEX_SRC = '/search-index.js?v=d565c902d7';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
+var SEARCH_PAGES_SRC = '/search-pages.js?v=f52aae9e02';
 var SEARCH_PROFILES_SRC = '/search-profiles.js?v=2';   // the profiles of every kind, for pages without shared-data.js
 // everything the search needs, loaded once; then cb()
 var searchLoading = null, searchReady = false;
@@ -763,7 +763,7 @@ function initNav(activePage) {
     ['places', 'Places', [
       ['', [['atlas', '/atlas', 'Atlas', 'The world in any year', 1], ['', '/city/', 'Cities', 'Great cities through time'], ['countries', '/countries/', 'Country Histories', 'Each land through time'],
         ['', '/empire/', 'Empires and States', 'The great powers in full'], ['states', '/state/', 'States Register', 'Every state on record'],
-        ['journeys', '/journeys', 'Journeys on the Globe', 'Great journeys, stop by stop'], ['connections', '/connections', 'Connections', 'The states as a network'],
+        ['journeys', '/journeys', 'Journeys on the Globe', 'Great journeys, stop by stop'], ['worlds', '/worlds/', 'Worlds of History', 'The Franks, the Maya, Korea: each world in one place'],
         ['explorer', '/explorer', 'Power Curves', 'Rise and fall compared']]]]],
     ['events', 'Events', [
       ['', [['today', '/today-in-history/', 'Today in History', 'What happened on this day', 1], ['', '/battle/', 'Battles', 'The field in motion, phase by phase'],
@@ -791,7 +791,7 @@ function initNav(activePage) {
         ['contributors', '/contributors', 'Write for Us', 'Take part in the Institute'], ['', '/#newsletter-section', 'Newsletter', 'A weekly letter of history'],
         ['support', '/support', 'Support the Institute', 'Keep the Institute free'], ['contact', '/contact', 'Contact', 'Corrections, ideas and questions']]]]]];
   // New tags in the menus (Nov 2026): address -> the day the tag comes off. A release adds a line here.
-  const NEW_UNTIL = { '/inventions': '2026-12-17', '/city/': '2026-12-23', '/battle/': '2026-12-23', '/journeys': '2026-12-23', '/religions': '2026-12-22', '/discover': '2026-12-21', '/past-games': '2026-12-16', '/life/': '2026-12-23', '/work/': '2026-12-23', '/encyclopedia/quotations': '2026-12-12', '/today': '2026-12-12', '/now': '2026-12-10', '/advent': '2026-12-08', '/today-in-history/#birthday': '2026-12-01' };
+  const NEW_UNTIL = { '/worlds/': '2027-01-07', '/inventions': '2026-12-17', '/city/': '2026-12-23', '/battle/': '2026-12-23', '/journeys': '2026-12-23', '/religions': '2026-12-22', '/discover': '2026-12-21', '/past-games': '2026-12-16', '/life/': '2026-12-23', '/work/': '2026-12-23', '/encyclopedia/quotations': '2026-12-12', '/today': '2026-12-12', '/now': '2026-12-10', '/advent': '2026-12-08', '/today-in-history/#birthday': '2026-12-01' };
   const newTag = h => NEW_UNTIL[h] && Date.now() < Date.parse(NEW_UNTIL[h]) ? '<i class="new-tag">New</i>' : '';
   const inMenu = m => m[2].some(c => c[1].some(x => x[0] === activePage));
   const navItem = (x, cls) => `<a href="${x[1]}"${cls ? ` class="${cls}"` : ''}${x[0] ? activeStyle(x[0]) : ''}>${x[2]}${newTag(x[1])}</a>`;
@@ -836,7 +836,7 @@ ${MENUS.map(menuHtml).join('')}
 
   // the footer follows the menus: a column for each subject, then what to read and the Institute; pages that are in no
   // menu (the games' week and archive, the birthday picker, article submissions) stand at the foot of their column
-  const FOOT_MORE = { events: [['/today-in-history/#birthday', 'Your Birthday in History']], play: [['/race', 'Rise and Fall Race'], ['/advent', 'Advent Calendar'], ['/weekly', 'My Week of Games'], ['/past-games', 'Past Games']],
+  const FOOT_MORE = { places: [['/connections', 'Connections']], events: [['/today-in-history/#birthday', 'Your Birthday in History']], play: [['/race', 'Rise and Fall Race'], ['/advent', 'Advent Calendar'], ['/weekly', 'My Week of Games'], ['/past-games', 'Past Games']],
     Read: [['/findings', 'What the Data Shows']], 'The Institute': [['/community#submit', 'Submit an Article']] };
   const footCol = (title, links, key) => { const seen = {}; return `<div class="footer-col"><span class="footer-col-title">${title}</span>${links.concat(FOOT_MORE[key] || []).filter(x => x[0].charAt(0) !== '/' || x[0].charAt(1) !== '#').filter(x => seen[x[0]] ? 0 : (seen[x[0]] = 1))
     .map(x => `<a class="footer-link" href="${x[0]}"${x[0] === '/support' ? ' data-ga="support_click" data-ga-src="footer"' : ''}>${x[1]}</a>`).join('')}</div>`; };

@@ -1145,7 +1145,9 @@ var EMPIRE_STATS_BY_NAME = {
   'Kingdom of Kaan': { rank:108, overall:5.4, tags:['Dynastic','Military','Imperial'],
     stats:{ militaryPower:7, territorialReach:5, economicStrength:5, tradeNetworks:5, administrativeSophistication:5, culturalIntellectualOutput:6, institutionalLongevity:4, historicalInfluence:6 } },
   'Sicán': { rank:241, overall:4.4, tags:['Theocratic','Mining','Cultural'],
-    stats:{ militaryPower:3, territorialReach:3, economicStrength:5, tradeNetworks:6, administrativeSophistication:4, culturalIntellectualOutput:6, institutionalLongevity:5, historicalInfluence:3 } }
+    stats:{ militaryPower:3, territorialReach:3, economicStrength:5, tradeNetworks:6, administrativeSophistication:4, culturalIntellectualOutput:6, institutionalLongevity:5, historicalInfluence:3 } },
+  'Ostrogothic Kingdom': { rank:184, overall:4.8, tags:['Military','Dynastic','Imperial'],
+    stats:{ militaryPower:6, territorialReach:5, economicStrength:4, tradeNetworks:4, administrativeSophistication:6, culturalIntellectualOutput:6, institutionalLongevity:2, historicalInfluence:5 } }
 };
 
 // ── Renderer ─────────────────────────────────────────────────────────────────

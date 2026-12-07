@@ -4333,6 +4333,47 @@ each picture" (entries, states, profiles' sections, "Did you know?", ladders, es
   credits page jumps to its line at once (html:has(main.cr-page) scroll-behavior auto: the site's smooth scrolling took
   over a second to cross 25,000 px of /credits/s).
 
+## Worlds of History (/worlds/, 7 Dec 2026; the user asked for "corners" by civilisation: the Frankish, Gallic, Anglo-Saxon, Gothic, Papal …)
+One page per civilisation, people or power, gathering what the site already holds; nothing is retold. Called "worlds", not
+"corners" (the Kids Corner and Teachers' Corner are audiences). The user approved the plan with two wishes: an attractive
+line under each title (a motto or slogan), and slogans that are interesting. Pilot of eight: frankish, gallic, anglo-saxon,
+gothic, papal, korean, sahel, maya. About sixty were measured as viable (the plan file lists them by region with counts);
+the rest follow in waves by region, each world read with --show before it ships.
+- **scripts/worlds.tsv** (the editor's; its head gives the fields): per world the title, region, Kids theme, the line
+  (`motto`: a slogan in the Institute's words, at most 60 characters, one concrete image or fact that a page of the world
+  states, no praise words, no invented quotation; or a real phrase of its time when `source` names where it is recorded:
+  Caesar's "All Gaul is divided into three parts", in data/quotes.json), `pic` (the card's picture), the introduction
+  (every fact on a page it links), the `label` line (what the name covers; that it is a grouping: "Anglo-Saxon" is debated,
+  the Gothic world is not the Gothic style), `span`, `d` profiles (their own entries join), `p` profiles shown only, `h`
+  ruling houses, `k`/`kn` patterns (name, other names and first sentence / name and other names), `r` register ids, `+`/`-`.
+- **scripts/tools/make-worlds.js** [--check] [--show=<slug>] (run by build-pages.ps1 after make-credits.js; head and foot
+  from the built /encyclopedia/wars): an entry joins when the world's d profiles are half or more of the profiles naming
+  it, when a pattern matches, as a house member or a ruler of a d state (STATE_RULERS), or by `+`; one of the first two whose
+  years lie wholly before the span by 50 years or after its end is left out (house members too). A life or battle whose
+  own entry joined, beginning inside the span, joins as a profile. The register: the d states, `r` ids and the states tied
+  to them (any relation but conquered-by) within the span, and states whose name matches a pattern; `-` takes out entries
+  and register ids. Read, listen and play: paths with two or more stops in the world, the d profiles' essays, ladders,
+  songs, journeys and inventions, speeches of its people or d states within the span, quotations of its people, the Kids
+  theme and its Word Hunt. A world needs three profiles and forty entries or the tool stops. It writes worlds/<slug>,
+  worlds/index, worlds/.htaccess, scripts/world-links.js (WORLD_LINKS: generator.html's "Part of" line after a profile's
+  last section: regenerate the profiles after the worlds change) and scripts/world-entries.tsv (the entries' meta line "In
+  the Frankish World": build-pages.ps1 reads the file the PREVIOUS build wrote, so a new world reaches the entries one
+  build later). Kids mode hides a world's wars and battles (li.wd-rough). Styles wd-* in the "Worlds of History" block
+  before Looks.
+- **What --show taught:** a pattern on the first sentence catches namesakes and later things: "Korea" is also a district
+  of India (Chirmiri, Manendragarh, the Korea State of the register), "Gothic" the style of building (patterns name the
+  Gothic War, language, Bible, kingdom, king), "Kanem" is inside "Kanemaru", "Mansa" a princely state. Read the list for
+  such names and the states line for strays; most of what it shows is right.
+- **Wiring:** .htaccess (/worlds → /worlds/), deploy.sh GENERATED, split-css GENERATED, check-site FOLDERS, crawl-static,
+  lib.js KINDS, the pages sitemap (the index and every world), SEARCH_PAGES (the index and a row per world from worlds.tsv),
+  llms.txt, a card in the Places group of Explore Everything, the Places menu ("Worlds of History" took the place of
+  Connections, which the footer's Places column keeps through FOOT_MORE), nav key worlds. scripts/tests/worlds.js.
+- **The Ostrogothic Kingdom** (493–553) was profiled for the Gothic world (scripts/kinds/src/ostrogothic-kingdom.json, one
+  saved article; the work folder %LOCALAPPDATA%\epoch-tools\worlds1): its event of 506 no longer puts Vouillé in that
+  year (the article: Clovis attacked in 506 and had subdued Aquitania by 507); its entry (scripts/kinds/worlds1/make-entries.js) and emblem are
+  Theodoric's gold medallion; three link exclusions (Theodoric Strabo as the geographer, "Goths and Romans" as the Roman
+  Empire, Alanic populations as the language).
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).

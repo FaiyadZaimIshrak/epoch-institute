@@ -8792,5 +8792,17 @@ const POINT_DESCS = {
   "Sicán|1020": "A major drought lasting 30 years begins at Sican, while the Sican Deity, tied to water, is at the centre of the religion.",
   "Sicán|1050": "The temples at the centre of Middle Sican religion and elite power are burned and abandoned, between 1050 and 1100.",
   "Sicán|1100": "El Niño floods around 1100 further damage Sican; the Late Sican period begins and Túcume becomes the new capital.",
-  "Sicán|1375": "The Chimú kingdom of Chimor conquers the Lambayeque region, by which time Túcume has 26 major mounds and enclosures."
+  "Sicán|1375": "The Chimú kingdom of Chimor conquers the Lambayeque region, by which time Túcume has 26 major mounds and enclosures.",
+  "Ostrogothic Kingdom|493": "Theodoric kills Odoacer at a banquet on 15 March, after an agreement of 25 February to divide Italy, and he and his Goths become masters of Italy.",
+  "Ostrogothic Kingdom|497": "The Emperor Anastasius recognises Theodoric as his viceroy for Italy.",
+  "Ostrogothic Kingdom|504": "Theodoric's forces recover Pannonia and Sirmium from the Gepids and defeat imperial troops in a brief conflict; he settles the Alemanni in northern Italy and Raetia.",
+  "Ostrogothic Kingdom|507": "The Franks kill Alaric II at Vouillé and subdue Aquitania; from 508 Theodoric's generals save Septimania for the Visigoths and extend his rule into Provence.",
+  "Ostrogothic Kingdom|510": "Theodoric restores the praetorian prefecture of Gaul and shares a border with the Visigothic kingdom, where he rules as regent for his grandson Amalaric. The kingdom reaches from Southern France to Western Serbia.",
+  "Ostrogothic Kingdom|523": "The Franks invade Burgundy; Theodoric expands into Provence up to the Isère. Eutharic, his designated successor, dies.",
+  "Ostrogothic Kingdom|524": "Boethius and Symmachus are executed after letters between senators and Constantinople are intercepted, and relations between Goths and the Roman elite break down.",
+  "Ostrogothic Kingdom|526": "Theodoric dies on 30 August; his infant grandson Athalaric succeeds under Amalasuntha, and the network of alliances disintegrates as the Franks expand.",
+  "Ostrogothic Kingdom|534": "Athalaric dies on 2 October; Amalasuntha crowns Theodahad, who deposes and imprisons her.",
+  "Ostrogothic Kingdom|535": "Amalasuntha is executed in early May and Justinian I invades; the Gothic War begins.",
+  "Ostrogothic Kingdom|540": "Ravenna falls and Byzantine rule over Italy appears restored; Pavia becomes the capital and the centre of continued Gothic resistance.",
+  "Ostrogothic Kingdom|553": "The second phase of the war, begun under Totila, ends with the kingdom under its last king, Teia."
 };

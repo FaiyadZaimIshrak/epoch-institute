@@ -26,7 +26,7 @@ const read = f => fs.readFileSync(path.join(R, f), 'utf8');
   ok('the index names maps, data, fonts and code, and is noindex', /Natural Earth/.test(idx) && /Wikidata/.test(idx) && /Open Font License/.test(idx) && /d3-geo/.test(idx) && /noindex, follow/.test(idx));
   ok('the texts page lists speeches, songs and quotations', (tx.match(/href="\/speeches\//g) || []).length > 100 && (tx.match(/href="\/songs\//g) || []).length > 200 && /id="quotations"/.test(tx));
   ok('the ladders page lists the rank pictures', (lad.match(/<li id="r-/g) || []).length > 200);
-  ok('served and deployed', /\|credits\|/.test(read('.htaccess')) && /\bcredits\)/.test(read('scripts/deploy.sh')) && /ForceType text\/html/.test(read('credits/.htaccess')) && read('scripts/check-site.ps1').includes("'credits'"));
+  ok('served and deployed', /\|credits\|/.test(read('.htaccess')) && /\bcredits\b[^)\n]*\)/.test(read('scripts/deploy.sh')) && /ForceType text\/html/.test(read('credits/.htaccess')) && read('scripts/check-site.ps1').includes("'credits'"));
   // the footer link, in a browser
   const srv = await serve(8877), b = await edge();
   const ctx = await b.newContext({ viewport: { width: 1280, height: 900 } }), p = await ctx.newPage(), errs = [];
