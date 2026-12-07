@@ -104,3 +104,211 @@ d	Maya civilisation|Tikal|Kingdom of Kaan|Yaxchilan|Dos Pilas|El Perú-Waka'|Lea
 p	Mesoamerican religion
 k	\bMaya\b|\bMayan\b|\bK'iche'|\bKaqchikel|\bItza\b|\bYucatec
 -	maya-mother-of-the-buddha
+
+@roman	The Roman World	Europe	rome
+motto	A city on the Tiber that came to rule the Mediterranean
+source
+intro	Rome grew from a city in Latium, by tradition founded in 753 BCE, to master of the Mediterranean under its Republic, which collapsed in civil war. Augustus made it an empire that at its peak spanned some five million square kilometres and an estimated 50 to 70 million people. Its western half ended in 476; Roman law, the Latin language and Roman engineering shaped Europe for two millennia.
+label	Here the Roman world runs from the founding of the city to the end of the empire in the West: its peoples, provinces, rulers, wars, gods and works. The empire's eastern half lived on as the Byzantine Empire, which has a world of its own.
+span	-753	476
+d	Roman Republic|Roman Empire|Roman religion|Augustus|Marcus Aurelius|Constantine the Great|Colosseum|Pantheon|Aeneid|Hadrian's Wall|Roman Britain|Pompeii|Lusitania|Hispania Tarraconensis
+p	Rome|Latin|Julius Caesar|Mithraism|Battle of the Trebia|Battle of Lake Trasimene|Battle of Cannae|Battle of Pydna|Battle of Alesia|Battle of Actium|Battle of the Teutoburg Forest|Battle of Adrianople
+h	julio-claudian-dynasty|nerva-antonine-dynasty|severan-dynasty
+k	(?<!Holy )\bRomans?\b(?! Catholic)
+-	kaiser|romansh|roman-dutch-law|new-roman-empire|easter|colonna-family|byzantine-empire|anglo-saxons|odysseus|civil-law
+
+@greek	The Ancient Greek World	Europe	greece
+motto	City-states of hoplites, philosophers and democracy
+source
+intro	Ancient Greece was a world of independent city-states around the Aegean and far beyond it. Athens created democracy, led the Delian League and produced the drama, philosophy and architecture central to Classical Greek culture, while militarised Sparta was the dominant land power and defeated Athens in 404 BCE. Together the cities turned back Persia at Marathon and Salamis; in the 4th century BCE they fell under Macedon.
+label	Here the Greek world runs from the age of Homer to the Roman conquest of Greece in 146 BCE: the cities, leagues, gods, thinkers, wars and works of those centuries. What followed Alexander has a world of its own, the Hellenistic.
+span	-800	-146
+d	Athens|Sparta|Thebes|Delphi|Miletus|Samos|Chios|Ephesus|Boeotian League|Delian League|Achaean League|Ancient Greek religion|Iliad|Odyssey|Parthenon|Pericles|Socrates|Aristotle|Histories of Herodotus|The Republic
+p	Ancient Greek|Mycenaean civilisation|Rhodes|Direct democracy|Battle of Marathon|Battle of Thermopylae|Battle of Salamis|Battle of Plataea|Battle of Leuctra|Kingdom of Macedon
+h	alcmaeonidae|agiad-dynasty
+k	\bGreeks?\b|\bHellenes\b|\bAthenians?\b|\bSpartans?\b|\bhoplites?\b|\bpolis\b
+-	greek-fire|minerva
+
+@hellenistic	The Hellenistic World	Europe	-
+motto	Alexander's generals carved up the world he won
+source
+intro	Alexander the Great's eleven-year campaign created one of the largest empires of antiquity and spread Greek culture from Egypt to India. After his death in 323 BCE his generals, the Diadochi, fought over it and divided it into kingdoms: the Ptolemies in Egypt, the Seleucids in Asia, the Antigonids in Macedonia, and later Greek kingdoms in Bactria and India. Rome absorbed them one by one.
+label	Here the Hellenistic world runs from Alexander's accession to the end of Ptolemaic Egypt in 30 BCE: the kingdoms, cities, rulers, battles and learning of the Greek-ruled lands from the Adriatic to the Indus.
+span	-336	-30
+d	Macedonian Empire|Antigonid Kingdom of Macedonia|Alexander the Great|Seleucid Empire|Ptolemaic Empire|Greco-Bactrian Kingdom|Indo-Greek Kingdom
+p	Kingdom of Macedon|Bosporan Kingdom|Rhodes|Battle of Pydna|Battle of Actium
+h	argead-dynasty|antigonid-dynasty
+k	Hellenistic|Seleucid|Ptolemaic|\bDiadoch|Antigonid|Attalid|\bPergam(on|um)\b|Greco-Bactrian|Indo-Greek
+
+@phoenician	The Phoenician World	Ancient Near East	-
+motto	The traders who gave the Greeks their alphabet
+source
+intro	The Phoenicians were the seafaring people of Tyre, Sidon, Byblos and their sister cities on the Lebanese coast. From about 1200 BCE they traded across the Mediterranean, founded colonies such as Carthage and spread the alphabet from which Greek and Latin descend. Carthage became the capital of the Punic Empire of the western Mediterranean, which fought three Punic Wars with Rome and was destroyed in 146 BCE.
+label	Here the Phoenician world runs from the cities of the Levant coast to the fall of Carthage: the cities, colonies, rulers, gods and wars of the Phoenicians and of Punic Carthage.
+span	-1200	-146
+d	Phoenicians|Phoenician|Byblos|Sidon|Punic Empire
+p	Canaanite religion|Tartessos|Battle of the Trebia|Battle of Lake Trasimene|Battle of Cannae|Roman Republic
+h	magonid-dynasty|barcid-family
+k	Phoenicia|\bPunic\b|Carthag|\bTyre\b|\bTyrian|\bSidon|\bByblos\b
+-	second-dynasty-of-egypt|book-of-deuteronomy|crucifixion|salammbo
+
+@etruscan	The Etruscan World	Europe	-
+motto	Painted tombs, and kings who once ruled Rome
+source
+intro	The Etruscans were the people of ancient Etruria in central Italy, whose city-states, painted tombs, bronzes and seaborne trade flourished from about 900 BCE. They wrote in an alphabet adapted from the Greek, and by Roman tradition Etruscan kings ruled Rome from Tarquinius Priscus to Tarquinius Superbus. Rome captured Veii in 396 BCE and absorbed the other cities over the following centuries.
+label	Here the Etruscan world runs from the Villanovan culture of the early Iron Age to the Roman Etruria of Augustus: the cities, people, gods and works of the Etruscans.
+span	-900	-27
+d	Etruscans|Etruscan League|Etruscan religion
+p	Roman Republic|Rome|Roman religion
+k	Etrusc|Etruria|Tarquin|Villanovan
+
+@byzantine	The Byzantine World	Europe	byzantium
+motto	The Roman Empire that outlived Rome by a thousand years
+source
+intro	The Byzantine Empire was the continuation of the Roman Empire in the eastern Mediterranean, ruled from Constantinople from the 4th century until the city fell to the Ottomans in 1453. Greek in language and Orthodox Christian in religion, it preserved Roman law and classical learning; under Justinian and Theodora it built the Hagia Sophia. Crusaders took Constantinople in 1204 and set up a Latin Empire, before the Byzantines won the city back.
+label	Here the Byzantine world runs from the founding of Constantinople to its fall: the emperors and empresses, churches, wars and works of the Eastern Roman Empire. "Byzantine" is a later name; its people called themselves Romans.
+span	330	1453
+d	Byzantine Empire|Constantinople|Hagia Sophia|Justinian I|Theodora|Fall of Constantinople
+p	Byzantium|Latin Empire|Principality of Achaea|Roman Empire|Battle of Adrianople
+h	macedonian-dynasty|komnenian-dynasty|angelos-dynasty|palaiologos-dynasty
+k	Byzantin|Eastern Roman
+-	serbia|kazasker
+
+@norse	The Norse World	Europe	vikings
+motto	Longships from Newfoundland to the Caspian Sea
+source
+intro	The Vikings were seafaring Scandinavians who from the late 8th to the 11th century raided, traded and settled from Newfoundland to the Caspian Sea. They spoke Old Norse and kept the Norse gods; settlers took land in Iceland and Greenland, founded Dublin and won Normandy, and by tradition Rurik began to rule the Rus' at Novgorod. At home the kingdoms of Denmark, Norway and Sweden took shape.
+label	Here the Norse world runs from the first Viking raids to the Christian kingdoms of Scandinavia: the peoples, kings, gods, voyages and settlements of those centuries. "Viking" properly names those who went raiding, not every Scandinavian.
+span	700	1300
+d	Vikings|Old Norse|Norse religion
+p	Kingdom of Norway|Kingdom of Denmark|Kingdom of Sweden|Duchy of Normandy|Kievan Rus'|Dublin|Battle of Hastings
+h	ynglings
+k	\bVikings?\b|\bNorse(men)?\b|Varangian|Danelaw|Great Heathen Army
+-	bayreuth
+
+@norman	The Norman World	Europe	knights
+motto	Viking settlers who became kings of England and Sicily
+source
+intro	Normandy began in 911, when Charles the Simple granted the Viking leader Rollo lands around Rouen, and grew into one of Europe's best-run principalities. In 1066 Duke William defeated Harold Godwinson at Hastings and became king of England, an event recorded in the Bayeux Tapestry. Other Normans won southern Italy and Sicily and founded a kingdom famed for its Arab, Byzantine and Latin court culture.
+label	Here the Norman world runs from Rollo's settlement to the French conquest of Normandy in 1204: the dukes, kings, knights, castles and churches of the Normans in France, England, Italy and Sicily.
+span	900	1204
+d	Duchy of Normandy|Battle of Hastings|Bayeux Tapestry|Domesday Book
+p	Kingdom of Sicily|Emirate of Sicily|Kingdom of England|Vikings
+k	\bNormans?\b|Hauteville|\bRollo\b
+
+@holy-roman	The Holy Roman World	Europe	-
+motto	Emperors elected in Germany and crowned in Rome
+source
+intro	The Holy Roman Empire was a patchwork of mainly German states that shaped central European politics for over eight centuries. Otto I was crowned emperor by Pope John XII in 962, and Charles IV's Golden Bull of 1356 fixed the election of the emperor by seven electors. The Reformation began within it at Wittenberg in 1517, and Francis II dissolved it in 1806.
+label	Here the Holy Roman world runs from Charlemagne's coronation in 800 to the empire's end in 1806: its emperors, princes, electorates, cities and wars. Voltaire quipped that it was "neither holy, nor Roman, nor an empire".
+span	800	1806
+d	Holy Roman Empire|Duchy of Saxony|Electorate of Saxony|Electoral Palatinate|Margraviate of Brandenburg
+p	Charlemagne|Kingdom of Bohemia|Duchy of Bavaria|Habsburg Monarchy|Hanseatic League|Old Swiss Confederacy|Protestant Reformation|Martin Luther|Papal States
+h	ottonian-dynasty|salian-dynasty|hohenstaufen|house-of-luxembourg|house-of-wettin
+k	Holy Roman|[Pp]rince-elector|Imperial Diet|Imperial Free City|Golden Bull
+-	pennsylvania-dutch
+
+@habsburg	The Habsburg World	Europe	-
+motto	From a Swabian castle to thrones across Europe
+source
+intro	The House of Habsburg took its name from Habsburg Castle, a Swabian fortress in present-day Switzerland. Rudolph was elected King of the Romans in 1273 and moved the family's power to Vienna, where it ruled until 1918; the Habsburgs held the imperial throne from 1440 to 1740 and again from 1765 to 1806. After Charles V abdicated in 1556 the family split into Spanish and Austrian branches.
+label	Here the Habsburg world runs from Rudolph's election to the end of Austria-Hungary in 1918: the dynasty's lands in Austria, Spain, Bohemia and Hungary, its rulers, sieges and wars. It is a family's world, not a people's.
+span	1273	1918
+d	Habsburg Monarchy|Habsburg Spain|Austrian Empire|Austro-Hungarian Empire
+p	Holy Roman Empire|Spanish Empire|Vienna|Kingdom of Bohemia|Kingdom of Hungary (1301-1526)|Battle of Mohács|Battle of Vienna (1683)|Battle of Königgrätz|Republic of Austria
+h	house-of-habsburg|house-of-habsburg-lorraine
+k	Habsburg
+
+@iberian	The Christian Kingdoms of Iberia	Europe	knights
+motto	From Covadonga's mountains to the fall of Granada
+source
+intro	After the Muslim conquest of 711 the first Christian kingdom of Iberia, Asturias, was born at Covadonga. León, Castile, Navarre, Aragon and Portugal grew in the north and pushed south in the centuries of campaigns later called the Reconquista; Castile took Toledo and crushed the Almohads at Las Navas de Tolosa. Isabella of Castile and Ferdinand of Aragon joined their crowns, and Granada fell in 1492.
+label	Here the world of the Christian kingdoms of Iberia runs from Covadonga to the union of Castile and Aragon: the kingdoms, counties, kings, battles and works of those centuries. "Reconquista" is a later name for a long and uneven series of wars.
+span	718	1516
+d	Kingdom of Asturias|Kingdom of León|Kingdom of Castile|Kingdom of Aragon|Crown of Castile|Crown of Aragon|Kingdom of Navarre|Kingdom of Galicia|Principality of Catalonia|Kingdom of Portugal|Isabella I of Castile
+p	Emirate of Granada|Almohad Caliphate|Battle of Sagrajas|Battle of Alarcos|Spanish Empire
+h	jimenez-dynasty|house-of-trastamara|house-of-barcelona|house-of-lara|portuguese-house-of-burgundy|house-of-aviz
+k	Reconquista|\bCastil(e|ian)\b|\bAragon(ese)?\b|\bAsturia|\bNavarr|Kingdom of León|Kings? of León
+-	tartus
+
+@al-andalus	Al-Andalus	Europe	islamic
+motto	When Córdoba was the largest city in western Europe
+source
+intro	Al-Andalus was the name given to the parts of the Iberian Peninsula under Muslim rule from 711 until 1492. A refugee Umayyad prince founded the emirate of Córdoba in 756 and began its Great Mosque, and under the caliphate Córdoba became the largest city in western Europe and a centre of learning. After its collapse in 1031 came the taifa kingdoms, the Almoravids and the Almohads, and the Nasrids of Granada, who built the Alhambra.
+label	Here al-Andalus runs from the conquest of 711 to the fall of Granada in 1492: its emirs, caliphs, kingdoms, scholars, cities and buildings.
+span	711	1492
+d	Emirate of Córdoba|Caliphate of Córdoba|Emirate of Granada|Mosque–Cathedral of Córdoba|Alhambra
+p	Umayyad Caliphate|Almoravid Empire|Almohad Caliphate|Granada|Seville|Battle of Sagrajas|Battle of Alarcos
+h	nasrid-dynasty|abbadid-dynasty|banu-hud
+k	al-Andalus|\bAndalusis?\b|\btaifa\b|Córdoba|Mozarab|Nasrid
+
+@italian	The Italian City-States	Europe	renaissance
+motto	Bankers, doges and the painters of the Renaissance
+source
+intro	The self-governing cities of medieval and Renaissance Italy grew into states of their own. Venice ruled a maritime empire across the Adriatic and Aegean and Genoa rivalled it at sea, while Florence, a republic of bankers and wool merchants, minted the florin and nurtured Dante, Giotto, Brunelleschi and the Renaissance. Milan was ruled by the Visconti and then the Sforza dukes.
+label	Here the world of the Italian city-states runs from the communes of the 11th century to the end of Venice and Genoa in 1797: the republics and duchies, their families, artists and works.
+span	1000	1797
+d	Republic of Venice|Republic of Genoa|Republic of Florence|Duchy of Milan|Venice|Florence|Renaissance humanism
+p	Milan|Papal States|Grand Duchy of Tuscany|Republic of Ragusa|Leonardo da Vinci|Michelangelo|Divine Comedy|The Prince|Mona Lisa
+h	house-of-medici|house-of-sforza|house-of-este|house-of-gonzaga|scaliger|malatesta-family|doria-family
+k	\b[Dd]oge\b|Guelph|Ghibelline|Medici|Visconti|Sforza|condottier
+-	tartus|sovereign-default
+
+@hanseatic	The Hanseatic World	Europe	-
+motto	Merchant towns that went to war with a king
+source
+intro	The Hanseatic League was an association of merchant guilds and towns in northern Europe, led by cities such as Lübeck, Hamburg and Bremen, that dominated trade in the Baltic and North Sea. Its first general diet met in Lübeck in 1356, and its war with Valdemar IV of Denmark ended in the Peace of Stralsund of 1370. It kept offices from London's Steelyard to Novgorod; its last diet met in 1669.
+label	Here the Hanseatic world runs from the refounding of Lübeck to the last diet of the League: its towns, merchants, offices and wars, and the Baltic powers around them.
+span	1150	1669
+d	Hanseatic League|Free and Hanseatic City of Hamburg|Free Hanseatic City of Bremen|Reval
+p	State of the Teutonic Order|Novgorod Republic|Duchy of Pomerania|Kingdom of Denmark|Kingdom of Sweden|Kingdom of Norway|Holy Roman Empire
+k	Hanseatic|\bHansa\b|\bHanse\b|Lübeck|\bVisby\b|Steelyard
+-	u-boat|blue-riband|flag-of-denmark
+
+@celtic	Celtic Britain and Ireland	Europe	celts
+motto	Pictish symbol stones and the Book of Kells
+source
+intro	After Rome, Celtic-speaking peoples, Britons, Picts and Gaels, kept kingdoms of their own in Britain and Ireland. In Scotland the Picts, known for their carved symbol stones, merged with the Gaelic kingdom of Dál Riata in the 9th century to form Alba; in Wales the princes of Gwynedd led resistance until Edward I's conquest in 1283. Irish monks made illuminated books such as the Book of Kells.
+label	Here the world of Celtic Britain and Ireland runs from the end of Roman rule to the conquest of Wales: the kingdoms, saints, kings and works of the Britons, Picts and Gaels. "Celtic" is a modern name, taken from their languages.
+span	400	1300
+d	Kingdom of the Picts|Dal Riata|Kingdom of Gwynedd|Kingdom of Powys|Picts|Book of Kells
+p	Celts|Roman Britain|Kingdom of Scotland|Kingdom of Ireland|Dublin|Vikings
+h	obrien-dynasty
+k	\bPict(s|ish)\b|D[áa]l Riata|Gwynedd|\bPowys\b|Deheubarth|High King of Ireland|\bGaels?\b|\bAlba\b(?!\s+(Iulia|Helviorum|Longa|Fucens))|Uí Néill
+-	alba-helviorum
+
+@tsars	Russia of the Tsars	Europe	-
+motto	From Moscow's princes to tsars who reached the Pacific
+source
+intro	Muscovy, the small principality that gathered the Russian lands, threw off Tatar overlordship in 1480 and became the core of the Russian state; Ivan IV was crowned tsar in 1547. From Ivan the Terrible to Peter the Great Russia expanded from the Volga to the Pacific, and Peter built Saint Petersburg as a new capital. As the Russian Empire it lasted until the revolution of 1917.
+label	Here the world of the tsars runs from Moscow's first princes to the fall of the Russian Empire: its rulers, cities, wars, rebels and works. Kievan Rus', from which Russia, Ukraine and Belarus all claim descent, stands beside it.
+span	1263	1917
+d	Grand Duchy of Moscow|Tsardom of Russia|Russian Empire|Peter the Great|Catherine the Great|Moscow|Saint Petersburg
+p	Kievan Rus'|Novgorod Republic|Vladimir-Suzdal|Crimean Khanate|Cossack Hetmanate|Battle of Kulikovo|Battle of Poltava|Decembrist revolt|Soviet Union
+h	rurik-dynasty|house-of-romanov
+k	Muscov|Romanov|\bRussian\b
+-	black-river-honduras
+
+@polish-lithuanian	The Polish-Lithuanian World	Europe	-
+motto	A commonwealth whose nobles elected their kings
+source
+intro	The Kingdom of Poland and the Grand Duchy of Lithuania were joined by a long personal union under the Jagiellonian dynasty, and in 1569 the Union of Lublin made them the Polish-Lithuanian Commonwealth, one of Europe's largest states. From 1573 its nobles, the szlachta, elected their kings and ruled through the Sejm. Russia, Prussia and Austria partitioned it, the third time in 1795.
+label	Here the Polish-Lithuanian world runs from the first Piast rulers to the Third Partition: the kingdom, the grand duchy and the Commonwealth, their rulers, cities, battles and works.
+span	966	1795
+d	Polish-Lithuanian Commonwealth|Grand Duchy of Lithuania|Kraków|Warsaw|Royal Prussia|Battle of Grunwald
+p	State of the Teutonic Order|Duchy of Prussia|Battle of Vienna (1683)|Congress Poland|Kingdom of Bohemia
+h	piast-dynasty|jagiellonian-dynasty|gediminids
+k	\bPol(and|ish)\b|Lithuania|\bSejm\b|szlachta|Jagiellon|\bPiast
+-	polish-corridor|lodz|reform-judaism
+
+@balkans	The Medieval Balkans	Europe	-
+motto	Where the Cyrillic alphabet was first written
+source
+intro	The First Bulgarian Empire, founded by Asparuh's Bulgars, adopted Christianity and rivalled Byzantium for three centuries; at its school of Preslav scholars developed the Cyrillic alphabet. Restored under the Asen tsars of Tarnovo, Bulgaria crushed the Latin crusaders, and Serbia under Stefan Dušan was proclaimed an empire in 1346 reaching from the Danube to the Gulf of Corinth. The Ottomans conquered both.
+label	Here the medieval Balkans run from the founding of Bulgaria to the Ottoman conquest: the Bulgarian, Serbian and Croatian realms, their tsars, kings, churches, letters and battles.
+span	681	1459
+d	First Bulgarian Empire|Second Bulgarian Empire|Serbian Empire|Old Church Slavonic|Battle of Kosovo|Kingdom of Croatia (1102-1526)
+p	Byzantine Empire|Great Moravia|Republic of Ragusa|Principality of Wallachia|Battle of Nicopolis|Kingdom of Serbia
+h	dulo-clan|nemanjic-dynasty|trpimirovic-dynasty|balsic-noble-family
+k	(?<!Volga )\bBulgar|\bSerbi|\bCroat|\bBosnia|Cyrillic|Glagolitic
+-	yugoslavia|bor-serbia

@@ -33,7 +33,7 @@ const QUOTES = JSON.parse(read('data/quotes.json')).concat(fs.existsSync(path.jo
 const SPAN = {}; for (const f of fs.readdirSync(path.join(R, 'data', 'spans'))) Object.assign(SPAN, JSON.parse(read('data/spans/' + f)));
 const HOUSES = {}; for (const l of read('scripts/entry-houses.tsv').split(/\r?\n/)) { if (!l || l[0] === '#') continue; const p = l.split('\t'); HOUSES[p[0]] = p[1].split('|'); }
 const TREES = new Set(read('scripts/family-trees.tsv').split(/\r?\n/).filter(l => l && l[0] !== '#').map(l => l.split('\t')[0]));
-const KIDS = { celts: 'The Celts', africa: 'Africa’s Great Kingdoms', americas: 'Aztecs, Maya and Inca', vikings: 'Vikings', rome: 'Ancient Rome', greece: 'Ancient Greece', egypt: 'Ancient Egypt', china: 'Ancient China', japan: 'Samurai and Old Japan', india: 'India’s Golden Ages', islamic: 'The Islamic Golden Age', mesopotamia: 'Ancient Mesopotamia', mongols: 'The Mongol Empire', persia: 'Ancient Persia', byzantium: 'The Byzantine Empire', ottomans: 'The Ottoman Empire', knights: 'Knights and Castles', pacific: 'Islands and Ocean Voyagers', 'silk-road': 'The Silk Road' };
+const KIDS = { celts: 'The Celts', africa: 'Africa’s Great Kingdoms', americas: 'Aztecs, Maya and Inca', vikings: 'Vikings', rome: 'Ancient Rome', greece: 'Ancient Greece', egypt: 'Ancient Egypt', china: 'Ancient China', japan: 'Samurai and Old Japan', india: 'India’s Golden Ages', islamic: 'The Islamic Golden Age', mesopotamia: 'Ancient Mesopotamia', mongols: 'The Mongol Empire', persia: 'Ancient Persia', byzantium: 'The Byzantine Empire', ottomans: 'The Ottoman Empire', knights: 'Knights and Castles', pacific: 'Islands and Ocean Voyagers', 'silk-road': 'The Silk Road', renaissance: 'The Renaissance', industrial: 'The Industrial Revolution' };
 const BY = {}; for (const e of ENC) BY[e.slug] = e;
 const W8 = {}; for (const r of IDX) W8[r[0]] = [+r[4] || 0, +r[5] || 0];
 const PROF = {}; for (const e of SD.EMPIRES) PROF[e.name] = e;
@@ -79,16 +79,19 @@ if (new Set(WORLDS.map(w => w.slug)).size !== WORLDS.length) throw new Error('wo
 
 // ---- members
 const inSpan = (s, w) => { const sp = SPAN[s]; if (!sp || typeof sp[0] !== 'number') return true; const a = sp[0], b = typeof sp[1] === 'number' ? sp[1] : sp[0]; return b >= w.span[0] - 50 && a <= w.span[1]; };
+const dated = s => SPAN[s] && typeof SPAN[s][0] === 'number';
 function gather(w) {
-  const D = new Set(w.d), why = {}, add = (s, r) => { if (BY[s] && !why[s]) why[s] = r; };
+  const D = new Set(w.d), DP = new Set(w.d.concat(w.p)), why = {}, add = (s, r) => { if (BY[s] && !why[s]) why[s] = r; };
   for (const e of ENC) {
     const em = e.empires || [], ms = em.filter(m => D.has(m.name)).length;
     if (ms && ms * 2 >= em.length && inSpan(e.slug, w)) add(e.slug, 'profiles');
-    const names = [e.name].concat(e.aka || []);
-    if ((w.kn.some(re => names.some(n => re.test(n))) || w.k.some(re => names.some(n => re.test(n)) || re.test(first(e.desc)))) && inSpan(e.slug, w)) add(e.slug, 'name');
+    const names = [e.name].concat(e.aka || []), byName = w.kn.concat(w.k).some(re => names.some(n => re.test(n)));
+    // a match in the first sentence alone ("a town in Poland") takes an undated entry only when a profile of the world names it
+    const bySent = !byName && w.k.some(re => re.test(first(e.desc))) && (dated(e.slug) || em.some(m => DP.has(m.name)));
+    if ((byName || bySent) && inSpan(e.slug, w)) add(e.slug, 'name');
   }
   for (const h of w.h) { add(h, 'house'); for (const s of HOUSES[h]) if (inSpan(s, w)) add(s, 'house'); }
-  for (const n of w.d) for (const r of RULERS[n] || []) add(r[0], 'ruler');
+  for (const n of w.d) for (const r of RULERS[n] || []) if (inSpan(r[0], w)) add(r[0], 'ruler');
   for (const s of w.add) add(s, 'added');
   for (const s of w.del) delete why[s];
   // the profiles: d and p, then those whose own entry joined (any kind), each once
@@ -211,7 +214,8 @@ for (const w of WORLDS) {
   const KL = { polity: 'States and empires', culture: 'Peoples and cultures', life: 'Great lives', city: 'Cities', battle: 'Battles', work: 'Great works', religion: 'Faiths', language: 'Languages', movement: 'Movements', ideology: 'Ideologies', government: 'Forms of government' };
   body += '<section class="wd-sec" id="profiles"><h2>Profiles</h2>' + Object.keys(KL).filter(k => kinds[k]).map(k => '<h3>' + esc(KL[k]) + ' <span class="n">' + kinds[k].length + '</span></h3><ul class="enc-seealso">' + kinds[k].sort((a, b) => SD.profileSpan(a)[0] - SD.profileSpan(b)[0]).map(profLi).join('') + '</ul>').join('') + '</section>\n';
   // rulers and houses
-  const rul = w.d.filter(n => (RULERS[n] || []).length).map(n => '<h3><a href="' + SD.profileUrl(PROF[n]) + '">' + esc(n) + '</a></h3><ul class="wd-chips">' + RULERS[n].filter(r => BY[r[0]]).map(r => '<li><a href="/encyclopedia/' + r[0] + '">' + esc(BY[r[0]].name) + (r[2] ? ' <span class="tp">' + esc(r[2]) + '</span>' : '') + '</a></li>').join('') + '</ul>');
+  const rulOf = n => (RULERS[n] || []).filter(r => BY[r[0]] && inSpan(r[0], w));
+  const rul = w.d.filter(n => rulOf(n).length).map(n => '<h3><a href="' + SD.profileUrl(PROF[n]) + '">' + esc(n) + '</a></h3><ul class="wd-chips">' + rulOf(n).map(r => '<li><a href="/encyclopedia/' + r[0] + '">' + esc(BY[r[0]].name) + (r[2] ? ' <span class="tp">' + esc(r[2]) + '</span>' : '') + '</a></li>').join('') + '</ul>');
   const hs = w.h.map(h => '<li><a href="/encyclopedia/' + h + (TREES.has(h) ? '#family-tree' : '') + '">' + esc(BY[h].name) + ' <span class="tp">' + HOUSES[h].length + ' members' + (TREES.has(h) ? ', family tree' : '') + '</span></a></li>');
   if (rul.length || hs.length) body += '<section class="wd-sec" id="rulers"><h2>Rulers and ruling houses</h2>' + (hs.length ? '<ul class="wd-chips wd-houses">' + hs.join('') + '</ul>' : '') + rul.join('') + '<p class="ref-note">The rulers the encyclopedia holds, not complete lists of kings.</p></section>\n';
   // entries by group

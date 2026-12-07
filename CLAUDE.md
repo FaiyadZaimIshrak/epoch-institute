@@ -4364,6 +4364,20 @@ the rest follow in waves by region, each world read with --show before it ships.
   of India (Chirmiri, Manendragarh, the Korea State of the register), "Gothic" the style of building (patterns name the
   Gothic War, language, Bible, kingdom, king), "Kanem" is inside "Kanemaru", "Mansa" a princely state. Read the list for
   such names and the states line for strays; most of what it shows is right.
+- **Wave 1, Europe and the Mediterranean (7 Dec 2026; 26 worlds):** roman, greek, hellenistic, phoenician, etruscan,
+  byzantine, norse, norman, holy-roman, habsburg, iberian (the Christian kingdoms), al-andalus, italian (city-states),
+  hanseatic, celtic (Britain and Ireland), tsars ("Russia of the Tsars": never "the Russian World", a present-day political
+  term), polish-lithuanian, balkans (the medieval Balkans). What its read taught, now rules of the tool:
+  - an undated entry that matches a pattern only in its first sentence joins only when a d or p profile names it: "a town
+    in Poland", "a city in Russia" had brought in Gdynia, Łódź, Vladivostok and the Polish Corridor (dated entries are
+    held by the span; a match in the entry's own names still counts);
+  - rulers of a d state are held by the span too (a long-lived kingdom would bring its present-day monarchs);
+  - patterns need lookarounds for the obvious collisions: `(?<!Holy )\bRomans?\b(?! Catholic)`, `\bAlba\b(?!\s+(Iulia|…))`,
+    `\bAndalusis?\b` (not modern Andalusia), `(?<!Volga )\bBulgar`;
+  - a city or state profile that lives to the present brings undated modern things through the profiles rule (the U-boat
+    and the Blue Riband through Hamburg, Bayreuth through Norse religion): read the undated list of every world and put
+    them in `-`;
+  - the Kids themes are a fixed list in the tool (KIDS): add a theme there before a world names it.
 - **Wiring:** .htaccess (/worlds → /worlds/), deploy.sh GENERATED, split-css GENERATED, check-site FOLDERS, crawl-static,
   lib.js KINDS, the pages sitemap (the index and every world), SEARCH_PAGES (the index and a row per world from worlds.tsv),
   llms.txt, a card in the Places group of Explore Everything, the Places menu ("Worlds of History" took the place of
