@@ -3270,6 +3270,7 @@ html:has(main.cr-page) { scroll-behavior: auto; }
 .wd-card { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--surface); color: var(--text); text-decoration: none; }
 .wd-card:hover, .wd-card:focus-visible { border-color: var(--gold); }
 .wd-card img { width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center 25%; display: block; }
+.wd-card img.wd-card-emb { object-fit: contain; object-position: center; padding: 14px; box-sizing: border-box; background: color-mix(in srgb, var(--gold) 8%, var(--bg)); border-bottom: 1px solid var(--border); }
 .wd-card-t { font-family: var(--font-display); font-size: 20px; padding: 12px 14px 2px; }
 .wd-card-m { font-family: var(--font-text); font-style: italic; font-size: 16px; line-height: 1.4; color: var(--gold-light); padding: 0 14px 6px; }
 .wd-card .tp { font-family: var(--font-ui); font-size: 12px; color: var(--muted); padding: 0 14px 12px; margin-top: auto; }

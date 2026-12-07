@@ -71,7 +71,8 @@ for (const w of WORLDS) {
   for (const n of w.d.concat(w.p)) if (!PROF[n]) fault(w, 'no profile ' + n);
   for (const s of w.h) if (!HOUSES[s] || !BY[s]) fault(w, 'no ruling house ' + s);
   for (const s of w.add) if (!BY[s]) fault(w, 'no entry ' + s);
-  if (w.pic && !(BY[w.pic] && BY[w.pic].img)) fault(w, 'no picture of the entry ' + w.pic);
+  if (w.pic && /^logo:/.test(w.pic)) { const n = w.pic.slice(5); if (!PROF[n] || !fs.existsSync(path.join(R, 'logos', n + '.png'))) fault(w, 'no profile emblem ' + n); }
+  else if (w.pic && !(BY[w.pic] && BY[w.pic].img && fs.existsSync(path.join(R, BY[w.pic].img.replace(/^\//, ''))))) fault(w, 'no picture of the entry ' + w.pic);
   for (const s of w.del) if (!BY[s] && !POL.nodes.some(n => n.id === s)) fault(w, 'no entry or register state ' + s);
   for (const id of w.r) if (!POL.nodes.some(n => n.id === id)) fault(w, 'no register state ' + id);
 }
@@ -232,8 +233,12 @@ for (const w of WORLDS) {
   pages['worlds/' + w.slug] = headOf(title, description, url, [['Home', '/'], ['Worlds of History', '/worlds/'], [w.title, '/worlds/' + w.slug]], 'CollectionPage') + '</head>\n<body data-nav="worlds">\n\n\n' + main + tail;
   for (const e of profs) (LINKSOUT[e.name] = LINKSOUT[e.name] || []).push([w.slug, w.title, w.motto]);
   for (const e of members) (ENTRYOUT[e.slug] = ENTRYOUT[e.slug] || []).push(w.slug);
-  const pic = w.pic ? BY[w.pic].img : HOME[main0.name] && !HOME[main0.name].hide && HOME[main0.name].img;
-  CARDS.push([w, '<li><a class="wd-card" href="/worlds/' + w.slug + '">' + (pic ? '<img src="' + pic + '" alt="" loading="lazy" width="320" height="200">' : '') + '<span class="wd-card-t">' + esc(w.title) + '</span><span class="wd-card-m">' + esc(w.motto) + '</span><span class="tp">' + esc(yrs) + ' · ' + profs.length + ' profiles · ' + members.length + ' entries</span></a></li>']);
+  // the card's picture, chosen by eye (worlds.tsv "pic"): an entry's picture, cropped as the card crops it, or a profile's
+  // emblem ("logo:<profile name>": a flag, arms, coin or map, shown whole on the card's surface); else the main profile's
+  // home picture
+  const emb = /^logo:/.test(w.pic || '');
+  const pic = emb ? '/logos/' + encodeURIComponent(w.pic.slice(5)).replace(/'/g, '%27') + '.png' : w.pic ? '/' + BY[w.pic].img.replace(/^\//, '') : HOME[main0.name] && !HOME[main0.name].hide && HOME[main0.name].img;
+  CARDS.push([w, '<li><a class="wd-card" href="/worlds/' + w.slug + '">' + (pic ? '<img' + (emb ? ' class="wd-card-emb"' : '') + ' src="' + pic + '" alt="" loading="lazy" width="320" height="200">' : '') + '<span class="wd-card-t">' + esc(w.title) + '</span><span class="wd-card-m">' + esc(w.motto) + '</span><span class="tp">' + esc(yrs) + ' · ' + profs.length + ' profiles · ' + members.length + ' entries</span></a></li>']);
 }
 // the index
 {

@@ -20,6 +20,7 @@
 @frankish	The Frankish World	Europe	-
 motto	From Rhine warbands to an emperor crowned in Rome
 source
+pic	charles-the-bald
 intro	The Franks took shape on the lower Rhine in the 3rd century as a confederation of Germanic peoples. Under Clovis their kings conquered Gaul and founded the most lasting of the kingdoms that followed Rome in the West, and under Charlemagne the Carolingian Empire united much of Western Europe for the first time since Rome. France and Germany both grew from their realm.
 label	Here the Frankish world runs from the first Franks on the Rhine to the last Carolingian kings of the 10th century: the peoples, kingdoms, rulers and works of those centuries, gathered as historians group them.
 span	250	987
@@ -31,6 +32,7 @@ k	\bFrank(s|ish)\b|Merovingian|Carolingian|Neustria|Austrasia|\bFrancia\b
 @gallic	The Gallic World	Europe	celts
 motto	All Gaul is divided into three parts
 source	Julius Caesar, The Gallic War, book 1, tr. W. A. McDevitte and W. S. Bohn (1848)
+pic	vercingetorix
 intro	Gaul was the land of western Europe inhabited by Celtic peoples, roughly present-day France, Belgium, Luxembourg and parts of Switzerland, the Netherlands, Germany and northern Italy. The La Tène culture, known for its curving metalwork and its walled towns, the oppida, was centred there until Julius Caesar's campaigns of 58 to 50 BCE brought the whole of Gaul west of the Rhine under Roman rule. Its Latin-speaking provinces were divided from the 5th century among Visigoths, Burgundians and Franks.
 label	Here the Gallic world runs from the Iron Age Gauls to the end of Roman Gaul: the peoples, chiefs, towns, gods and wars of the land Caesar called Gallia, gathered as historians group them.
 span	-800	486
@@ -42,6 +44,7 @@ k	\bGauls?\b|\bGallic\b|\bGallia\b|Gallo-Roman|\bAedui\b|\bArverni\b|\bBelgae\b|
 @anglo-saxon	The Anglo-Saxon World	Europe	-
 motto	Monks, Vikings and the making of England
 source
+pic	aethelstan
 intro	The Anglo-Saxons were the Germanic-speaking peoples, chiefly Angles, Saxons and Jutes, who settled in Britain from the 5th century after the end of Roman rule. They founded kingdoms such as Wessex, Mercia, Northumbria and Kent and converted to Christianity from 597. Wessex survived the Viking onslaught under Alfred the Great, and in the 10th century its kings united the others as the kingdom of England, which lasted until the Norman Conquest of 1066.
 label	"Anglo-Saxon" is the name long given to the English before 1066, and historians also speak of early medieval England. Here it covers the kingdoms, people and works from the settlements of the 5th century to the Norman Conquest.
 span	410	1066
@@ -53,6 +56,7 @@ k	Anglo-Saxon|\bWessex\b|\bMercia|Northumbria|East Anglia|Kingdom of Kent|Kingdo
 @gothic	The Gothic World	Europe	-
 motto	They sacked Rome, then ruled Spain
 source
+pic	visigoths
 intro	The Goths were a Germanic people who by the 3rd century lived north of the Black Sea and the lower Danube, from where they raided the Roman Empire. Divided into Visigoths and Ostrogoths, they destroyed a Roman army at Adrianople in 378 and sacked Rome under Alaric in 410, then founded kingdoms: the Visigoths in Gaul and Spain, ruled from Toledo after 507, and the Ostrogoths in Italy. Their bishop Ulfilas translated the Bible into Gothic in the 4th century.
 label	Here the Gothic world runs from the Goths north of the Black Sea to the end of the Visigothic kingdom in Spain: the peoples, kings, wars and texts of those centuries. It has nothing to do with the later Gothic style of building, named after them centuries afterwards.
 span	200	721
@@ -63,6 +67,7 @@ k	\bGoths?\b|\bGothic (War|language|Bible|kingdom|king)|Visigoth|Ostrogoth|Greut
 @papal	The Papal World	Europe	-
 motto	Bishops of Rome who crowned emperors and ruled a state
 source
+pic	pope-innocent-iii
 intro	The papacy is the office of the pope, the bishop of Rome and head of the Catholic Church. Allied with the Carolingians, it crowned Charlemagne in 800 and later the Holy Roman emperors. From Pepin's donation of 754 until the capture of Rome in 1870 the popes also ruled the Papal States in central Italy as temporal sovereigns.
 label	Here the Papal world gathers the popes and antipopes, the Papal States and the quarrels, councils and buildings of the papacy, from the early bishops of Rome to the present: an institution, not a people.
 span	30	2025
@@ -74,6 +79,7 @@ k	\b(was|is) (the )?(pope|antipope|bishop of Rome)\b
 @korean	The Korean World	Central & East Asia	-
 motto	Three kingdoms, one peninsula, an alphabet of its own
 source
+pic	taejo-of-joseon
 intro	Korea's Three Kingdoms, Goguryeo, Baekje and Silla, competed for the peninsula and southern Manchuria from about the 1st century BCE until Silla, allied with Tang China, destroyed Baekje in 660 and Goguryeo in 668. Goryeo reunified the peninsula in 936 and gave Korea its Western name. Joseon, Korea's last and longest-ruling dynasty, made Neo-Confucianism the basis of state and society and created the Hangul alphabet.
 label	Here the Korean world runs from the first farming villages of the peninsula to the end of Japanese rule in 1945: its kingdoms, dynasties, people, faiths and works.
 span	-1500	1945
@@ -84,8 +90,8 @@ k	\bKorea|Joseon|Goryeo|\bSilla\b|Baekje|Goguryeo|Balhae|\bGaya confederacy|Gojo
 
 @sahel	The Sahel Empires	Sub-Saharan Africa	africa
 motto	A pilgrim king who dazzled Cairo with gold
-pic	mansa-musa
 source
+pic	mansa-musa
 intro	In the West African Sahel, on the southern edge of the Sahara, empires grew rich on the trans-Saharan trade in gold and salt. Ghana, often regarded as the first great empire of West Africa, was followed by Mali, whose king Mansa Musa made his pilgrimage to Mecca in 1324, and by Songhai, ruled from Gao while Timbuktu flourished as a centre of trade and Islamic learning.
 label	Here the Sahel empires are Ghana, Mali and Songhai, with Kanem-Bornu around Lake Chad and the cities and scholars of the trade routes, from the rise of Ghana to the fall of Songhai.
 span	300	1600
@@ -97,6 +103,7 @@ k	\bMali Empire\b|\bSonghai\b|\bGhana Empire\b|Timbuktu|\bDjenn[eé]|\bWagadou|\
 @maya	The Maya World	Americas	americas
 motto	They carved their kings in stone and charted Venus
 source
+pic	dresden-codex
 intro	The Maya peoples of southern Mexico and northern Central America built kingdoms, temple cities, writing and calendars that flourished for more than two thousand years before the Spanish conquest. Classic kingdoms such as Tikal and Calakmul, the Kingdom of Kaan, fought long rivalries, and the tables of the Dresden Codex follow the cycle of Venus and predict eclipses.
 label	Here the Maya world runs from the first Maya villages to the fall of the last independent Maya kingdom in 1697: its kingdoms, rulers, cities, gods and books.
 span	-2000	1697
@@ -108,6 +115,7 @@ k	\bMaya\b|\bMayan\b|\bK'iche'|\bKaqchikel|\bItza\b|\bYucatec
 @roman	The Roman World	Europe	rome
 motto	A city on the Tiber that came to rule the Mediterranean
 source
+pic	roman-senate
 intro	Rome grew from a city in Latium, by tradition founded in 753 BCE, to master of the Mediterranean under its Republic, which collapsed in civil war. Augustus made it an empire that at its peak spanned some five million square kilometres and an estimated 50 to 70 million people. Its western half ended in 476; Roman law, the Latin language and Roman engineering shaped Europe for two millennia.
 label	Here the Roman world runs from the founding of the city to the end of the empire in the West: its peoples, provinces, rulers, wars, gods and works. The empire's eastern half lived on as the Byzantine Empire, which has a world of its own.
 span	-753	476
@@ -120,6 +128,7 @@ k	(?<!Holy )\bRomans?\b(?! Catholic)
 @greek	The Ancient Greek World	Europe	greece
 motto	City-states of hoplites, philosophers and democracy
 source
+pic	pericles
 intro	Ancient Greece was a world of independent city-states around the Aegean and far beyond it. Athens created democracy, led the Delian League and produced the drama, philosophy and architecture central to Classical Greek culture, while militarised Sparta was the dominant land power and defeated Athens in 404 BCE. Together the cities turned back Persia at Marathon and Salamis; in the 4th century BCE they fell under Macedon.
 label	Here the Greek world runs from the age of Homer to the Roman conquest of Greece in 146 BCE: the cities, leagues, gods, thinkers, wars and works of those centuries. What followed Alexander has a world of its own, the Hellenistic.
 span	-800	-146
@@ -132,6 +141,7 @@ k	\bGreeks?\b|\bHellenes\b|\bAthenians?\b|\bSpartans?\b|\bhoplites?\b|\bpolis\b
 @hellenistic	The Hellenistic World	Europe	-
 motto	Alexander's generals carved up the world he won
 source
+pic	alexander-the-great
 intro	Alexander the Great's eleven-year campaign created one of the largest empires of antiquity and spread Greek culture from Egypt to India. After his death in 323 BCE his generals, the Diadochi, fought over it and divided it into kingdoms: the Ptolemies in Egypt, the Seleucids in Asia, the Antigonids in Macedonia, and later Greek kingdoms in Bactria and India. Rome absorbed them one by one.
 label	Here the Hellenistic world runs from Alexander's accession to the end of Ptolemaic Egypt in 30 BCE: the kingdoms, cities, rulers, battles and learning of the Greek-ruled lands from the Adriatic to the Indus.
 span	-336	-30
@@ -143,6 +153,7 @@ k	Hellenistic|Seleucid|Ptolemaic|\bDiadoch|Antigonid|Attalid|\bPergam(on|um)\b|G
 @phoenician	The Phoenician World	Ancient Near East	-
 motto	The traders who gave the Greeks their alphabet
 source
+pic	tennes
 intro	The Phoenicians were the seafaring people of Tyre, Sidon, Byblos and their sister cities on the Lebanese coast. From about 1200 BCE they traded across the Mediterranean, founded colonies such as Carthage and spread the alphabet from which Greek and Latin descend. Carthage became the capital of the Punic Empire of the western Mediterranean, which fought three Punic Wars with Rome and was destroyed in 146 BCE.
 label	Here the Phoenician world runs from the cities of the Levant coast to the fall of Carthage: the cities, colonies, rulers, gods and wars of the Phoenicians and of Punic Carthage.
 span	-1200	-146
@@ -155,6 +166,7 @@ k	Phoenicia|\bPunic\b|Carthag|\bTyre\b|\bTyrian|\bSidon|\bByblos\b
 @etruscan	The Etruscan World	Europe	-
 motto	Painted tombs, and kings who once ruled Rome
 source
+pic	sarcophagus-of-the-spouses
 intro	The Etruscans were the people of ancient Etruria in central Italy, whose city-states, painted tombs, bronzes and seaborne trade flourished from about 900 BCE. They wrote in an alphabet adapted from the Greek, and by Roman tradition Etruscan kings ruled Rome from Tarquinius Priscus to Tarquinius Superbus. Rome captured Veii in 396 BCE and absorbed the other cities over the following centuries.
 label	Here the Etruscan world runs from the Villanovan culture of the early Iron Age to the Roman Etruria of Augustus: the cities, people, gods and works of the Etruscans.
 span	-900	-27
@@ -165,6 +177,7 @@ k	Etrusc|Etruria|Tarquin|Villanovan
 @byzantine	The Byzantine World	Europe	byzantium
 motto	The Roman Empire that outlived Rome by a thousand years
 source
+pic	justinian-i
 intro	The Byzantine Empire was the continuation of the Roman Empire in the eastern Mediterranean, ruled from Constantinople from the 4th century until the city fell to the Ottomans in 1453. Greek in language and Orthodox Christian in religion, it preserved Roman law and classical learning; under Justinian and Theodora it built the Hagia Sophia. Crusaders took Constantinople in 1204 and set up a Latin Empire, before the Byzantines won the city back.
 label	Here the Byzantine world runs from the founding of Constantinople to its fall: the emperors and empresses, churches, wars and works of the Eastern Roman Empire. "Byzantine" is a later name; its people called themselves Romans.
 span	330	1453
@@ -177,6 +190,7 @@ k	Byzantin|Eastern Roman
 @norse	The Norse World	Europe	vikings
 motto	Longships from Newfoundland to the Caspian Sea
 source
+pic	vikings
 intro	The Vikings were seafaring Scandinavians who from the late 8th to the 11th century raided, traded and settled from Newfoundland to the Caspian Sea. They spoke Old Norse and kept the Norse gods; settlers took land in Iceland and Greenland, founded Dublin and won Normandy, and by tradition Rurik began to rule the Rus' at Novgorod. At home the kingdoms of Denmark, Norway and Sweden took shape.
 label	Here the Norse world runs from the first Viking raids to the Christian kingdoms of Scandinavia: the peoples, kings, gods, voyages and settlements of those centuries. "Viking" properly names those who went raiding, not every Scandinavian.
 span	700	1300
@@ -189,6 +203,7 @@ k	\bVikings?\b|\bNorse(men)?\b|Varangian|Danelaw|Great Heathen Army
 @norman	The Norman World	Europe	knights
 motto	Viking settlers who became kings of England and Sicily
 source
+pic	battle-of-hastings
 intro	Normandy began in 911, when Charles the Simple granted the Viking leader Rollo lands around Rouen, and grew into one of Europe's best-run principalities. In 1066 Duke William defeated Harold Godwinson at Hastings and became king of England, an event recorded in the Bayeux Tapestry. Other Normans won southern Italy and Sicily and founded a kingdom famed for its Arab, Byzantine and Latin court culture.
 label	Here the Norman world runs from Rollo's settlement to the French conquest of Normandy in 1204: the dukes, kings, knights, castles and churches of the Normans in France, England, Italy and Sicily.
 span	900	1204
@@ -199,6 +214,7 @@ k	\bNormans?\b|Hauteville|\bRollo\b
 @holy-roman	The Holy Roman World	Europe	-
 motto	Emperors elected in Germany and crowned in Rome
 source
+pic	frederick-barbarossa
 intro	The Holy Roman Empire was a patchwork of mainly German states that shaped central European politics for over eight centuries. Otto I was crowned emperor by Pope John XII in 962, and Charles IV's Golden Bull of 1356 fixed the election of the emperor by seven electors. The Reformation began within it at Wittenberg in 1517, and Francis II dissolved it in 1806.
 label	Here the Holy Roman world runs from Charlemagne's coronation in 800 to the empire's end in 1806: its emperors, princes, electorates, cities and wars. Voltaire quipped that it was "neither holy, nor Roman, nor an empire".
 span	800	1806
@@ -211,6 +227,7 @@ k	Holy Roman|[Pp]rince-elector|Imperial Diet|Imperial Free City|Golden Bull
 @habsburg	The Habsburg World	Europe	-
 motto	From a Swabian castle to thrones across Europe
 source
+pic	maria-theresa
 intro	The House of Habsburg took its name from Habsburg Castle, a Swabian fortress in present-day Switzerland. Rudolph was elected King of the Romans in 1273 and moved the family's power to Vienna, where it ruled until 1918; the Habsburgs held the imperial throne from 1440 to 1740 and again from 1765 to 1806. After Charles V abdicated in 1556 the family split into Spanish and Austrian branches.
 label	Here the Habsburg world runs from Rudolph's election to the end of Austria-Hungary in 1918: the dynasty's lands in Austria, Spain, Bohemia and Hungary, its rulers, sieges and wars. It is a family's world, not a people's.
 span	1273	1918
@@ -222,6 +239,7 @@ k	Habsburg
 @iberian	The Christian Kingdoms of Iberia	Europe	knights
 motto	From Covadonga's mountains to the fall of Granada
 source
+pic	alfonso-x-of-castile
 intro	After the Muslim conquest of 711 the first Christian kingdom of Iberia, Asturias, was born at Covadonga. León, Castile, Navarre, Aragon and Portugal grew in the north and pushed south in the centuries of campaigns later called the Reconquista; Castile took Toledo and crushed the Almohads at Las Navas de Tolosa. Isabella of Castile and Ferdinand of Aragon joined their crowns, and Granada fell in 1492.
 label	Here the world of the Christian kingdoms of Iberia runs from Covadonga to the union of Castile and Aragon: the kingdoms, counties, kings, battles and works of those centuries. "Reconquista" is a later name for a long and uneven series of wars.
 span	718	1516
@@ -234,6 +252,7 @@ k	Reconquista|\bCastil(e|ian)\b|\bAragon(ese)?\b|\bAsturia|\bNavarr|Kingdom of L
 @al-andalus	Al-Andalus	Europe	islamic
 motto	When Córdoba was the largest city in western Europe
 source
+pic	logo:Emirate of Córdoba
 intro	Al-Andalus was the name given to the parts of the Iberian Peninsula under Muslim rule from 711 until 1492. A refugee Umayyad prince founded the emirate of Córdoba in 756 and began its Great Mosque, and under the caliphate Córdoba became the largest city in western Europe and a centre of learning. After its collapse in 1031 came the taifa kingdoms, the Almoravids and the Almohads, and the Nasrids of Granada, who built the Alhambra.
 label	Here al-Andalus runs from the conquest of 711 to the fall of Granada in 1492: its emirs, caliphs, kingdoms, scholars, cities and buildings.
 span	711	1492
@@ -245,6 +264,7 @@ k	al-Andalus|\bAndalusis?\b|\btaifa\b|Córdoba|Mozarab|Nasrid
 @italian	The Italian City-States	Europe	renaissance
 motto	Bankers, doges and the painters of the Renaissance
 source
+pic	logo:Republic of Venice
 intro	The self-governing cities of medieval and Renaissance Italy grew into states of their own. Venice ruled a maritime empire across the Adriatic and Aegean and Genoa rivalled it at sea, while Florence, a republic of bankers and wool merchants, minted the florin and nurtured Dante, Giotto, Brunelleschi and the Renaissance. Milan was ruled by the Visconti and then the Sforza dukes.
 label	Here the world of the Italian city-states runs from the communes of the 11th century to the end of Venice and Genoa in 1797: the republics and duchies, their families, artists and works.
 span	1000	1797
@@ -257,6 +277,7 @@ k	\b[Dd]oge\b|Guelph|Ghibelline|Medici|Visconti|Sforza|condottier
 @hanseatic	The Hanseatic World	Europe	-
 motto	Merchant towns that went to war with a king
 source
+pic	logo:Hanseatic League
 intro	The Hanseatic League was an association of merchant guilds and towns in northern Europe, led by cities such as Lübeck, Hamburg and Bremen, that dominated trade in the Baltic and North Sea. Its first general diet met in Lübeck in 1356, and its war with Valdemar IV of Denmark ended in the Peace of Stralsund of 1370. It kept offices from London's Steelyard to Novgorod; its last diet met in 1669.
 label	Here the Hanseatic world runs from the refounding of Lübeck to the last diet of the League: its towns, merchants, offices and wars, and the Baltic powers around them.
 span	1150	1669
@@ -268,6 +289,7 @@ k	Hanseatic|\bHansa\b|\bHanse\b|Lübeck|\bVisby\b|Steelyard
 @celtic	Celtic Britain and Ireland	Europe	celts
 motto	Pictish symbol stones and the Book of Kells
 source
+pic	book-of-kells
 intro	After Rome, Celtic-speaking peoples, Britons, Picts and Gaels, kept kingdoms of their own in Britain and Ireland. In Scotland the Picts, known for their carved symbol stones, merged with the Gaelic kingdom of Dál Riata in the 9th century to form Alba; in Wales the princes of Gwynedd led resistance until Edward I's conquest in 1283. Irish monks made illuminated books such as the Book of Kells.
 label	Here the world of Celtic Britain and Ireland runs from the end of Roman rule to the conquest of Wales: the kingdoms, saints, kings and works of the Britons, Picts and Gaels. "Celtic" is a modern name, taken from their languages.
 span	400	1300
@@ -280,6 +302,7 @@ k	\bPict(s|ish)\b|D[áa]l Riata|Gwynedd|\bPowys\b|Deheubarth|High King of Irelan
 @tsars	Russia of the Tsars	Europe	-
 motto	From Moscow's princes to tsars who reached the Pacific
 source
+pic	peter-the-great
 intro	Muscovy, the small principality that gathered the Russian lands, threw off Tatar overlordship in 1480 and became the core of the Russian state; Ivan IV was crowned tsar in 1547. From Ivan the Terrible to Peter the Great Russia expanded from the Volga to the Pacific, and Peter built Saint Petersburg as a new capital. As the Russian Empire it lasted until the revolution of 1917.
 label	Here the world of the tsars runs from Moscow's first princes to the fall of the Russian Empire: its rulers, cities, wars, rebels and works. Kievan Rus', from which Russia, Ukraine and Belarus all claim descent, stands beside it.
 span	1263	1917
@@ -292,6 +315,7 @@ k	Muscov|Romanov|\bRussian\b
 @polish-lithuanian	The Polish-Lithuanian World	Europe	-
 motto	A commonwealth whose nobles elected their kings
 source
+pic	w-adys-aw-ii-jagie-o
 intro	The Kingdom of Poland and the Grand Duchy of Lithuania were joined by a long personal union under the Jagiellonian dynasty, and in 1569 the Union of Lublin made them the Polish-Lithuanian Commonwealth, one of Europe's largest states. From 1573 its nobles, the szlachta, elected their kings and ruled through the Sejm. Russia, Prussia and Austria partitioned it, the third time in 1795.
 label	Here the Polish-Lithuanian world runs from the first Piast rulers to the Third Partition: the kingdom, the grand duchy and the Commonwealth, their rulers, cities, battles and works.
 span	966	1795
@@ -304,6 +328,7 @@ k	\bPol(and|ish)\b|Lithuania|\bSejm\b|szlachta|Jagiellon|\bPiast
 @balkans	The Medieval Balkans	Europe	-
 motto	Where the Cyrillic alphabet was first written
 source
+pic	battle-of-kosovo
 intro	The First Bulgarian Empire, founded by Asparuh's Bulgars, adopted Christianity and rivalled Byzantium for three centuries; at its school of Preslav scholars developed the Cyrillic alphabet. Restored under the Asen tsars of Tarnovo, Bulgaria crushed the Latin crusaders, and Serbia under Stefan Dušan was proclaimed an empire in 1346 reaching from the Danube to the Gulf of Corinth. The Ottomans conquered both.
 label	Here the medieval Balkans run from the founding of Bulgaria to the Ottoman conquest: the Bulgarian, Serbian and Croatian realms, their tsars, kings, churches, letters and battles.
 span	681	1459
@@ -316,6 +341,7 @@ k	(?<!Volga )\bBulgar|\bSerbi|\bCroat|\bBosnia|Cyrillic|Glagolitic
 @mesopotamian	The Mesopotamian World	Ancient Near East	mesopotamia
 motto	Where some of the first writing was pressed into clay
 source
+pic	victory-stele-of-naram-sin
 intro	In the land between the Tigris and the Euphrates the cities of Sumer, among them Uruk and Ur, produced some of the earliest writing around 3300 BCE, the cuneiform script and the first literature. Sargon of Akkad brought the city-states under a single ruler around 2334 BCE, and Babylon and Assyria followed as the great powers of the region until Cyrus the Great took Babylon in 539 BCE.
 label	Here the Mesopotamian world runs from the first cities of Sumer to the fall of Babylon in 539 BCE: the city-states, empires, gods, texts and rulers of ancient Iraq and its neighbours, gathered as historians group them.
 span	-3500	-539
@@ -326,6 +352,7 @@ k	\bSumer(ian)?s?\b|\bAkkad(ian)?\b|\bAssyria(n)?s?\b|\bBabylon(ia|ian)?s?\b|\bc
 @hittite	The Hittite and Anatolian World	Ancient Near East	-
 motto	A peace treaty with Egypt, kept in both kings’ copies
 source
+pic	logo:Hittite Empire
 intro	From their capital Hattusa the Hittites were ancient Anatolia’s dominant power and early workers of iron. After their battle with Egypt at Kadesh in 1274 BCE the two rivals concluded, around 1259 BCE, the earliest peace treaty surviving in both sides’ versions. When the Hittite kingdom fell, Phrygia under King Midas and then Lydia, where the first coins were probably struck, ruled the west of the peninsula.
 label	Here the Hittite and Anatolian world runs from the Hittite Old Kingdom to the fall of Lydia to Persia: the kingdoms, gods, rulers and battles of Bronze and Iron Age Anatolia, gathered as historians group them.
 span	-1650	-546
@@ -336,6 +363,7 @@ k	\bHittites?\b|\bHattusa\b|\bLydia(n)?s?\b|\bPhrygia(n)?s?\b|\bLuwian\b|Neo-Hit
 @israel	Ancient Israel and Judah	Ancient Near East	-
 motto	The hill kingdoms where the Hebrew Bible took shape
 source
+pic	tel-dan-stele
 intro	The Bible remembers a united monarchy of Saul, David and Solomon, whose scale historians still debate. Two kingdoms followed: Israel in the north, ruled from Samaria and destroyed by Assyria in 722 BCE, and Judah in the south, ruled from Jerusalem by the House of David, whose fall and exile shaped the Hebrew Bible, the scriptures the Israelites composed and edited over several hundred years.
 label	Here the world of ancient Israel and Judah runs from the Israelites of the Iron Age to the end of the Jewish revolts against Rome in 135 CE: the kingdoms, rulers, prophets, texts and places of those centuries, gathered as historians group them. Later Jewish history belongs to other pages.
 span	-1200	135
@@ -347,6 +375,7 @@ k	\bIsraelites?\b|\bJudah\b|\bJudaea\b|\bJudea\b|\bHasmonean|\bMaccabe|\bSamaria
 @persian	Ancient Persia	Ancient Near East	persia
 motto	A king’s story carved in a cliff in three languages
 source
+pic	xerxes-i
 intro	The Medes, often called the first Iranian empire, helped bring down Assyria; Cyrus the Great then founded the Achaemenid Persian Empire, the largest the world had yet seen, stretching from the Balkans and Egypt to the Indus. After Alexander’s conquest the Parthians held the Silk Road between Rome and China, and the Sasanians, the last great pre-Islamic Persian empire, rivalled Rome and Byzantium for four centuries.
 label	Here ancient Persia runs from the Medes to the end of the Sasanian Empire in the 7th century: the empires, kings, faith, languages and monuments of pre-Islamic Iran, gathered as historians group them.
 span	-700	651
@@ -357,6 +386,7 @@ k	\bAchaemenids?\b|\bSasanians?\b|\bSassanids?\b|\bParthians?\b|\bArsacids?\b|\b
 @caliphates	The Arab Caliphates	Islamic Caliphates & Middle East	islamic
 motto	From Medina to the House of Wisdom in Baghdad
 source
+pic	logo:Baghdad
 intro	After Muhammad’s death in 632 the Rashidun caliphs conquered Syria, Egypt, Iraq and the Sasanian Empire in one of the fastest expansions in history. The Umayyads, ruling from Damascus, stretched the empire from Spain to the Indus and made Arabic the language of government; from 750 the Abbasids ruled from Baghdad, home of the House of Wisdom, where scholars built on Greek, Persian and Indian learning, until the Mongols took the city in 1258.
 label	Here the world of the Arab caliphates runs from Muhammad’s Medina to the Mongol sack of Baghdad in 1258: the caliphs, cities, battles, scholars and works of those centuries, gathered as historians group them.
 span	610	1258
@@ -367,6 +397,7 @@ k	\bUmayyads?\b|\bAbbasids?\b|\bRashidun\b
 @crusader	The Crusader States	Islamic Caliphates & Middle East	knights
 motto	Western knights who held Jerusalem for 88 years
 source
+pic	godfrey-of-bouillon
 intro	The Seljuk advance into Anatolia prompted the Byzantine appeal for help that launched the First Crusade, which took Jerusalem in 1099. The Kingdom of Jerusalem, the principal Crusader state, held the city until Saladin destroyed the crusaders’ army at Hattin in 1187 and took it back, and it ended when the Mamluks took Acre in 1291.
 label	Here the Crusader states run from the First Crusade to the fall of Acre in 1291: the kingdoms, orders, rulers, opponents and battles of the Levant in those years, and of the Latin states founded in Greece after 1204, gathered as historians group them.
 span	1095	1291
@@ -378,6 +409,7 @@ k	\b(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth) Crusade\b|\bCru
 @ottoman	The Ottoman World	Islamic Caliphates & Middle East	ottomans
 motto	Six centuries of sultans on three continents
 source
+pic	mehmed-ii
 intro	The Ottoman Empire lasted over six centuries, from about 1299 to 1922. Mehmed II took Constantinople in 1453, and under Suleiman the Magnificent the empire ruled across three continents, its civilisation ranging from Sinan’s mosques to a developed imperial administration. The reforms of the Tanzimat and the revolution of the Young Turks came in its last century.
 label	Here the Ottoman world runs from the first sultans in Anatolia to the end of the empire in 1922: the sultans, provinces, cities, wars, buildings and reforms of six centuries, gathered as historians group them.
 span	1299	1922
@@ -389,6 +421,7 @@ k	\bOttomans?\b|\bJanissar(y|ies)\b|\bSublime Porte\b
 @turkic	The Turkic World	Central & East Asia	-
 motto	Khagans who carved their deeds in runes on stone
 source
+pic	alp-arslan
 intro	The First Turkic Khaganate, founded in 552 when Bumin destroyed the Rouran, was the first state to use the word “Türk” as an identity. Its khagans left the earliest Turkic writing, carved in a runic alphabet on stone monuments in Mongolia. Uyghurs, Khazars and Karakhanids followed, and the Seljuk Turks took Baghdad in 1055, defeated the Byzantines at Manzikert in 1071 and advanced into Anatolia.
 label	Here the Turkic world runs from the First Turkic Khaganate to the end of the Seljuk Sultanate of Rum: the khaganates, sultanates, rulers and writings of the early Turkic peoples, gathered as historians group them.
 span	552	1308
@@ -399,6 +432,7 @@ k	\bGöktürks?\b|\bGokturks?\b|\bSeljuks?\b|\bSeljuq|\bUyghur|\bKhazars?\b|\bOg
 @steppe	The Peoples of the Steppe	Central & East Asia	-
 motto	Riders whose kings were buried in mounds of gold
 source
+pic	kul-oba
 intro	For more than a thousand years horse nomads ruled the grasslands from the Black Sea to Mongolia. The Scythians and the Saka, Iranian-speaking mounted archers, buried their kings in great mounds rich in gold; the Xiongnu raided Han China and took tribute from it; and the Huns drove the Goths into the Roman Empire from 370 and under Attila invaded Gaul and Italy.
 label	Here the peoples of the steppe run from the Scythians to the khaganates of the 6th century: the nomad peoples, confederations, rulers and burial mounds of the Eurasian grasslands, gathered as historians group them. The Turks and Mongols have worlds of their own.
 span	-900	600
@@ -409,6 +443,7 @@ k	\bScythians?\b|\bSarmatians?\b|\bXiongnu\b|\bHuns\b|\bHunnic\b|\bAttila\b|\bCi
 @mongol	The Mongol World	Central & East Asia	mongols
 motto	Riders of the steppe who built the largest land empire
 source
+pic	genghis-khan
 intro	Temüjin united the Mongol tribes by 1206 as Genghis Khan, and he and his heirs built the largest contiguous land empire in history. It divided into the Golden Horde, the Chagatai Khanate, the Ilkhanate of Persia and Kublai Khan’s Yuan dynasty in China, and its peace, the Pax Mongolica, allowed trade and exchange across Eurasia on a new scale.
 label	Here the Mongol world runs from Genghis Khan’s rise to the end of the Golden Horde: the khans, khanates, conquests, cities and writings of the Mongol empire and its heirs, gathered as historians group them.
 span	1206	1502
@@ -421,6 +456,7 @@ k	\bMongols?\b|\bGolden Horde\b|\bIlkhan|\bChagatai\b|\bJochid
 @egyptian	Ancient Egypt	Egypt & North Africa	egypt
 motto	Three thousand years of pharaohs on the Nile
 source
+pic	nefertiti
 intro	For more than three thousand years the religion of the pharaohs worshipped Ra, Osiris, Isis, Amun and hundreds of other gods and built pyramids, temples and tombs in the hope of eternal life. In the Old Kingdom god-kings ruling from Memphis raised the pyramids of Giza; in the New Kingdom warrior pharaohs such as Thutmose III and Ramesses II expanded into Nubia and the Levant. The Ptolemies, heirs of one of Alexander’s generals, were the last dynasty, ending with Cleopatra.
 label	Here ancient Egypt runs from the first dynasties to the death of Cleopatra in 30 BCE: the kingdoms, pharaohs, gods, monuments and texts of the Nile valley, gathered as historians group them.
 span	-3100	-30
@@ -433,6 +469,7 @@ k	[Dd]ynasty of Egypt\b|\b[Pp]haraohs?\b|\bPtolemaic\b|\bEgyptian hieroglyph
 @nubian	The Nubian World	Egypt & North Africa	-
 motto	Kings of Kush who ruled Egypt as pharaohs
 source
+pic	taharqa
 intro	Nubia, the Nile valley from southern Egypt to northern Sudan, was home to some of Africa’s earliest kingdoms. Kerma grew to rival Egypt from about 2500 BCE; the Kingdom of Kush outlasted Egypt’s own empire, its kings ruled Egypt as the 25th Dynasty for nearly a century, and its later capital, Meroë, became a centre of iron production. The Christian kingdom of Makuria halted the Arab advance up the Nile and flourished for some seven centuries.
 label	Here the Nubian world runs from the Kerma culture to the end of the Christian kingdoms of the Nile: the kingdoms, kings, towns and temples of ancient and medieval Nubia, gathered as historians group them.
 span	-2500	1504
@@ -445,6 +482,7 @@ k	\bNubians?\b|(?<!Hindu )\bKush(ite)?s?\b|\bMeroitic\b|\bNapata\b|\bMakuria\b|\
 @maghreb	The Berber Maghreb	Egypt & North Africa	-
 motto	Desert reformers who founded Marrakesh
 source
+pic	logo:Numidia
 intro	The Berber kingdom of Numidia, united under Masinissa, was Rome’s ally and then its enemy in North Africa. After the Arab conquest Berber dynasties ruled the Maghreb: the Almoravids, religious reformers from the Sahara who united the Maghreb and al-Andalus; the Almohads, whose court patronised Averroes; and from the 13th century the Marinids, Zayyanids and Hafsids, who divided their realm.
 label	Here the Berber Maghreb runs from Numidia to the Saadi sultans of Morocco: the kingdoms, dynasties, cities and scholars of North Africa west of Egypt, gathered as historians group them.
 span	-300	1659
@@ -457,6 +495,7 @@ k	\bBerbers?\b|\bAmazigh|\bAlmoravids?\b|\bAlmohads?\b|\bMarinids?\b|\bHafsids?\
 @ethiopian	The Ethiopian World	Sub-Saharan Africa	africa
 motto	Eleven churches carved whole from the rock at Lalibela
 source
+pic	logo:Kebra Nagast
 intro	Aksum controlled the Red Sea trade routes and was among the first states to adopt Christianity; several of its towering granite stelae still stand. In the highlands that followed, eleven churches were carved from the rock at Lalibela, the kings traced their line to Solomon, and Ge’ez was the language of the church. In 1896 the victory over Italy at Adwa made the Ethiopian Empire a symbol of African independence against colonialism.
 label	Here the Ethiopian world runs from Aksum to the end of the monarchy in 1974: the kingdoms, rulers, churches, texts and battles of the Ethiopian highlands, gathered as historians group them.
 span	100	1974
@@ -469,6 +508,7 @@ k	\bAksum(ite)?\b|\bAxum\b|\bEthiopian?s?\b|\bAbyssinia|\bZagwe\b
 @swahili	The Swahili Coast	Sub-Saharan Africa	-
 motto	Island towns grown rich on gold shipped through Sofala
 source
+pic	logo:Kilwa Sultanate
 intro	The merchant towns of the East African coast traded across the Indian Ocean, and their Bantu language, Swahili, was enriched by centuries of that trade. Kilwa led the southern coast, growing rich on gold shipped through Sofala until a Portuguese fleet sacked it in 1505; Mombasa and Malindi rose on the northern coast, and the Omani sultanate of Zanzibar became the commercial capital of East Africa and its greatest slave and clove market.
 label	Here the Swahili coast runs from the first merchant towns to the end of the Sultanate of Zanzibar: the towns, sultanates, traders and travellers of the coast from Somalia to Mozambique, gathered as historians group them.
 span	800	1964
@@ -480,6 +520,7 @@ k	\bSwahili\b|\bKilwa\b|\bZanzibar\b|\bMombasa\b|\bMalindi\b|\bLamu\b|\bSofala\b
 @great-lakes	The Great Lakes Kingdoms	Sub-Saharan Africa	-
 motto	Kingdoms of long-horned cattle and sacred kings
 source
+pic	logo:Kingdom of Buganda
 intro	In the hills between the great lakes of East Africa several kingdoms grew strong before colonial rule. Bunyoro-Kitara was once the dominant power and resisted British conquest under King Kabalega; Buganda, the largest and most centralised, gave its name to Uganda; Ankole was famous for its long-horned herds; and Rwanda and Burundi were sacred kingships ruled by the mwami.
 label	Here the Great Lakes kingdoms run from the earliest remembered kings to the end of the monarchies in the 1960s: the kingdoms, rulers and peoples of present-day Uganda, Rwanda and Burundi, gathered as historians group them.
 span	1300	1967
@@ -491,6 +532,7 @@ k	\bBuganda\b|\bBunyoro\b|\bAnkole\b|\bKabaka\b|\bmwami\b|\bBusoga\b|\bKitara\b
 @kongo	Kongo and Angola	Sub-Saharan Africa	africa
 motto	A queen who fought Portugal for three decades
 source
+pic	logo:Nzinga of Ndongo and Matamba
 intro	The Kingdom of Kongo was among Africa’s most developed states, with a royal bureaucracy, written records after Portuguese contact and diplomatic relations with the Vatican. To its south the Mbundu kingdom of Ndongo, whose royal title ngola gave Angola its name, fought Portuguese conquest for three decades under Queen Njinga; inland, the Luba and Lunda empires ruled the savanna.
 label	Here the world of Kongo and Angola runs from the Kingdom of Kongo to the end of the old kingdoms under colonial rule: the kingdoms, rulers, towns and wars of west-central Africa, gathered as historians group them.
 span	1390	1914
@@ -501,6 +543,7 @@ k	\bKongo\b|\bNdongo\b|\bMatamba\b|\bMbundu\b|\bLoango\b|\bLuba\b|\bLunda\b|\bIm
 @zimbabwe	The Zimbabwe Plateau	Sub-Saharan Africa	africa
 motto	A gold rhinoceros and the walls of Great Zimbabwe
 source
+pic	kingdom-of-zimbabwe
 intro	Mapungubwe, ruled from a hilltop above the Limpopo, is famed for the gold rhinoceros in its royal graves. The Shona kingdom that followed built Great Zimbabwe, the largest precolonial stone city in southern Africa, and grew rich on plateau gold traded to the coast. The Mutapa Empire, founded around 1430, and later the Rozvi controlled that trade with Swahili and then Portuguese merchants.
 label	Here the Zimbabwe plateau runs from Mapungubwe to the end of the Rozvi Empire: the kingdoms, stone towns, rulers and trade of the lands between the Limpopo and the Zambezi, gathered as historians group them.
 span	1075	1866
@@ -511,6 +554,7 @@ k	\bShona\b|\bMutapa\b|\bMonomotapa\b|\bRozvi\b|\bMapungubwe\b|\bGreat Zimbabwe\
 @yoruba	The Yoruba World	Sub-Saharan Africa	africa
 motto	The holy city of Ife and its lifelike bronze heads
 source
+pic	ifa
 intro	The Yoruba of Nigeria, Benin and Togo trace their origin to Ile-Ife, the holy city of the Ooni, whose naturalistic bronze, stone and terracotta sculptures of 1200 to 1400 made it the sacred and artistic centre of Yorubaland. The Oyo Empire became the dominant Yoruba state, with a constitutional system that could depose an unpopular ruler, and in the 19th century Ibadan grew from a war camp into the centre of an empire.
 label	Here the Yoruba world runs from Ife to the end of the Yoruba wars in the 19th century: the kingdoms, cities, rulers, gods and art of Yorubaland, gathered as historians group them.
 span	500	1900
@@ -522,6 +566,7 @@ k	\bYoruba\b|\bOyo\b|\bIfe\b|\bOoni\b|\borishas?\b|\bEgba\b|\bIjebu\b
 @akan	Akan and Asante	Sub-Saharan Africa	africa
 motto	A Golden Stool that held the soul of a nation
 source
+pic	kente-cloth
 intro	The Akan of Ghana and Ivory Coast, who trace descent through the mother’s line, built gold-trading states in the forest such as Bono, Adanse and Asante. From Kumasi the Ashanti Empire grew rich in gold and kept the sacred Golden Stool as the symbol of the nation’s soul; its resistance to British rule lasted most of the 19th century, and in 1900 Yaa Asantewaa led the War of the Golden Stool.
 label	Here the Akan world runs from the first forest states to the annexation of Asante and the colony that followed: the states, rulers, wars and arts of the Akan peoples, gathered as historians group them.
 span	1200	1957
@@ -533,6 +578,7 @@ k	\bAkan\b|\bAsante\b|\bAshanti\b|\bFante\b|\bAsantehene\b|\bDenkyira\b|\bkente\
 @hausa	Hausa and Sokoto	Sub-Saharan Africa	-
 motto	Indigo cloth of Kano and a reformer’s caliphate
 source
+pic	logo:Hausa kingdoms
 intro	For eight centuries the walled Hausa city-kingdoms between the Niger and Lake Chad dominated the crafts and trade of the central Sudan; Kano, the largest, traded its indigo-dyed cloth and leather across the Sahara. In the 19th century the reformer Usman dan Fodio founded the Sokoto Caliphate, one of Africa’s largest states of its time, spanning much of present-day Nigeria.
 label	Here the Hausa world runs from the first walled city-kingdoms to the British conquest of Sokoto in 1903: the kingdoms, cities, rulers and scholars of northern Nigeria and its neighbours, gathered as historians group them.
 span	1000	1903
@@ -544,6 +590,7 @@ k	\bHausa\b|\bSokoto\b|\bKano\b|\bKatsina\b|\bZaria\b|\bZazzau\b|\bGobir\b
 @ancient-india	Ancient India	South & Southeast Asia	india
 motto	After the Kalinga war, an emperor carved his edicts in stone
 source
+pic	ashoka
 intro	The Vedic civilisation of the northern subcontinent composed the Vedas, whose rituals, gods and social order became one of the main foundations of later Hindu traditions. From Magadha the Maurya Empire came to rule most of the subcontinent; Ashoka embraced Buddhism after the bloody Kalinga war and had his edicts inscribed across his lands, the earliest written and datable texts from India. The Gupta period, often called India’s classical age, saw Aryabhata’s astronomy and Kalidasa’s Sanskrit works.
 label	Here ancient India runs from the Vedic age to the end of the Gupta Empire: the kingdoms, rulers, scriptures, epics and monuments of the northern subcontinent, gathered as historians group them.
 span	-1500	550
@@ -555,6 +602,7 @@ k	\bMauryan?s?\b|\bGupta Empire\b|\bGuptas\b|\bVedic\b|\bMagadha\b|\bMahajanapad
 @tamil	The Tamil South	South & Southeast Asia	-
 motto	Chola fleets that raided across the sea to Srivijaya
 source
+pic	rajaraja-i
 intro	Sangam-age Tamilakam, the ancient Tamil country of southern India, was ruled by the Chera, Chola and Pandya dynasties and is known above all from the classical Tamil poems of the Sangam corpus. The Pallavas of Kanchipuram created the rock-cut temples of Mamallapuram, and the Imperial Cholas, founded in the Kaveri valley in 848, ruled southern India under Rajaraja I and Rajendra I and raided Srivijaya across the sea.
 label	Here the Tamil south runs from the Sangam age to the last Pandyan kings: the dynasties, poets, temples, cities and fleets of the Tamil-speaking lands, gathered as historians group them.
 span	-300	1650
@@ -566,6 +614,7 @@ k	\bTamils?\b|\bCholas?\b|\bPandyas?\b|\bPandyan\b|\bPallavas?\b|\bCheras?\b|\bS
 @deccan	The Deccan	South & Southeast Asia	-
 motto	Where Hampi rivalled the largest cities of its age
 source
+pic	logo:Satavahana dynasty
 intro	The Deccan plateau of peninsular India was the seat of a long line of empires. The Satavahanas linked the west-coast ports to the Bay of Bengal; the Chalukyas, the Rashtrakutas, who carved the Kailasa temple at Ellora, and the Hoysalas followed; and the Bahmani Sultanate fought a long rivalry with Vijayanagara, whose capital at Hampi was among the largest and richest cities of the 15th and 16th centuries.
 label	Here the Deccan runs from the Satavahanas to the fall of Mysore in 1799: the empires, sultanates, rulers, temples and cities of the plateau, gathered as historians group them.
 span	-200	1799
@@ -577,6 +626,7 @@ k	\bDeccan\b|\bChalukyas?\b|\bRashtrakutas?\b|\bHoysalas?\b|\bVijayanagara\b|\bB
 @mughal	The Mughal World	South & Southeast Asia	india
 motto	A prince from Fergana whose heirs built the Taj Mahal
 source
+pic	shah-jahan
 intro	Babur, a Timurid prince of Fergana who had lost his Central Asian lands, founded the Mughal Empire in northern India in 1526 and left a memoir, the Baburnama. At their height his successors ruled most of the Indian subcontinent with a syncretic culture; Akbar turned a fragile conquest into a stable empire, and Shah Jahan built the Taj Mahal. In 1858 the British exiled the last emperor, Bahadur Shah II.
 label	Here the Mughal world runs from Babur’s victory at Panipat in 1526 to the exile of the last emperor in 1858: the emperors, cities, buildings, battles and court of Mughal India, gathered as historians group them.
 span	1526	1858
@@ -588,6 +638,7 @@ k	\bMughals?\b|\bMoghuls?\b
 @armenian	The Armenian World	Islamic Caliphates & Middle East	-
 motto	An alphabet of its own, written since about 405
 source
+pic	mesrop-mashtots
 intro	Urartu, the mountain kingdom of Lake Van, was Assyria’s great northern rival; later the Artaxiad kings of Greater Armenia, under Tigranes the Great, briefly ruled from the Caucasus to Syria. Armenian, an Indo-European language forming a branch of its own, has been written since about 405 in Mesrop Mashtots’s alphabet, and in the Middle Ages the Armenian Kingdom of Cilicia ruled on the Mediterranean coast.
 label	Here the Armenian world runs from Urartu to the end of the Kingdom of Cilicia in 1375: the kingdoms, rulers, church, writings and places of the Armenian highlands and Cilicia, gathered as historians group them.
 span	-860	1375
@@ -600,6 +651,7 @@ k	\bArmenians?\b|\bUrartu|\bArtaxiad|\bCilician Armenia
 @caucasus	The Georgian Caucasus	Islamic Caliphates & Middle East	-
 motto	The land of the Golden Fleece
 source
+pic	argonauts
 intro	Colchis on the eastern Black Sea, land of Medea and the Golden Fleece to the Greeks, is reckoned the earliest Georgian state, and Kartli, the Iberia of the Greeks and Romans, adopted Christianity and laid the foundations of Georgian letters. Under David the Builder and Queen Tamar the united Kingdom of Georgia became the leading Christian power of the Caucasus; to the east Caucasian Albania and later the Shirvanshahs ruled on the Caspian side.
 label	Here the Georgian Caucasus runs from Colchis to the end of the Georgian kingdoms under Russia: the kingdoms, rulers, churches and peoples of the lands between the Black Sea and the Caspian, gathered as historians group them.
 span	-800	1810
@@ -612,6 +664,7 @@ k	\bKartli\b|\bKakheti\b|\bImereti\b|\bColchis\b|\bShirvan|\bCircassians?\b|\bLa
 @chinese	China of the Dynasties	Central & East Asia	china
 motto	Oracle bones, paper money and the Mandate of Heaven
 source
+pic	houmuwu-ding
 intro	The Shang, the first Chinese dynasty known from its own writing, divined with inscribed oracle bones, and the Zhou who overthrew them in 1046 BCE proclaimed the Mandate of Heaven. Qin Shi Huang unified the Warring States in 221 BCE and founded the imperial system, which the Han, Tang, Song, Ming and Qing carried on until the last emperor, Puyi, abdicated in 1912. The Song were the first to issue government paper money.
 label	Here China of the dynasties runs from the Shang kings to the end of the Qing in 1912: its dynasties, emperors, thinkers, cities, works and wars, gathered as historians group them. The steppe peoples and the Mongols have worlds of their own.
 span	-1600	1912
@@ -625,6 +678,7 @@ k	\b(Shang|Zhou|Qin|Han|Sui|Tang|Song|Ming|Qing) [Dd]ynasty\b|\bWarring States\b
 @japanese	The Japanese World	Central & East Asia	japan
 motto	From the oldest known pottery to the Tale of Genji
 source
+pic	murasaki-shikibu
 intro	Jōmon potters of the Japanese archipelago made the oldest known ceramics in the world, and the Yayoi brought wet-rice farming from about 300 BCE. From 794 the imperial court sat at Heian-kyō, today's Kyoto, where Murasaki Shikibu wrote The Tale of Genji; from the 12th century military governments ruled in the emperor's name, and the Tokugawa shoguns kept more than 250 years of internal peace until the Meiji Restoration of 1868.
 label	Here the Japanese world runs from the Jōmon culture to the end of the Empire of Japan in 1945, with the Ainu and the Ryukyu Kingdom: its courts, shogunates, warriors, faiths and works, gathered as historians group them.
 span	-14000	1945
@@ -639,6 +693,7 @@ kn	\bJapan(ese)?\b
 @tibetan	The Tibetan World	Central & East Asia	-
 motto	A peace with Tang China, carved on a pillar in Lhasa
 source
+pic	5th-dalai-lama
 intro	The Yarlung kings united the Tibetan plateau in the 7th century, Songtsen Gampo made Lhasa their capital, and their empire rivalled Tang China for the Silk Road and brought Buddhism and writing to Tibet. From the mid-17th century Lhasa was again the religious and administrative capital of Tibet, and the Dalai Lamas lived in the Potala Palace from 1649; after the fall of the Qing, Tibet was a de facto independent state until 1951.
 label	Here the Tibetan world runs from the Bon traditions of Zhangzhung to 1951: the kings, lamas, monasteries, texts and neighbours of the Tibetan plateau, gathered as historians group them.
 span	-100	1951
@@ -651,6 +706,7 @@ k	\bTibet(an)?s?\b|\bDalai Lamas?\b|\bPanchen Lama|\bLhasa\b|\bZhangzhung\b|\bGu
 @silk-road	The Silk Road	Central & East Asia	silk-road
 motto	Caravan passes written on slips of poplar wood
 source
+pic	afrasiab
 intro	The Han dynasty opened the Silk Road during its expansion into Central Asia. The Kushan Empire, a crossroads of Rome, China and India, carried Buddhism into Central Asia; Sogdian merchants from Samarkand and Bukhara dominated the trade with China from the 4th to the 8th century, and the Tocharians of oasis cities such as Kucha wrote out passes for the caravans on the road. Near Dunhuang the Buddhist cave temples of Mogao were begun in 366.
 label	Here the Silk Road is the Central Asian heart of the routes between China and the West, from the Greek kingdom of Bactria to Timur's Samarkand: its oasis cities, merchant peoples, kingdoms and faiths, gathered as historians group them. The steppe, the Turkic peoples and the Mongols have worlds of their own.
 span	-300	1500
@@ -663,6 +719,7 @@ k	\bSilk Road\b|\bSogdi|\bTarim Basin\b|\bKucha\b|\bKhotan\b|\bTurfan\b|\bDunhua
 @vietnamese	The Vietnamese World	South & Southeast Asia	-
 motto	Bronze drums of the Red River and an ascending dragon
 source
+pic	dong-son-drum
 intro	The Đông Sơn culture of the Red River Delta cast bronze drums that are found across Southeast Asia and southern China. The Lý dynasty made Thăng Long, "ascending dragon", today's Hanoi, its capital in 1010; the Later Lê, founded by Lê Lợi after he expelled the Ming, was Vietnam's longest-ruling dynasty, and the Nguyễn unified the country from Huế in 1802 and reigned under French protection until 1945.
 label	Here the Vietnamese world runs from the Đông Sơn culture to the end of the Vietnam War, with the Cham kingdoms of the coast: its kingdoms, dynasties, people, faiths and wars, gathered as historians group them.
 span	-1000	1976
@@ -676,6 +733,7 @@ k	\bVietnam(ese)?\b|\bĐại Việt\b|\bDai Viet\b|\bAnnam|\bTonkin\b|\bCochinch
 @thai-burmese	The Thai and Burmese Kingdoms	South & Southeast Asia	-
 motto	More than 10,000 Buddhist monuments on the plain of Bagan
 source
+pic	logo:Rattanakosin Kingdom
 intro	The Pyu city-states carried Buddhism, writing and the calendar into the Irrawaddy valley, and the Pagan Kingdom, the first to unite it, raised more than 10,000 Buddhist monuments on the plain of Bagan. Sukhothai, remembered as the birthplace of the Thai script, was followed by Ayutthaya, which for four centuries dominated the trade of mainland Southeast Asia, and by Siam under the Chakri kings, the one Southeast Asian state never colonised; Konbaung, the last Burmese dynasty, fell to British annexation in 1885.
 label	Here the Thai and Burmese kingdoms are those of the Irrawaddy and Chao Phraya valleys and the Lao lands, from the Pyu cities to the end of absolute monarchy in Siam in 1932, gathered as historians group them.
 span	-200	1932
@@ -689,6 +747,7 @@ k	\bSiam(ese)?\b|\bAyutthaya\b|\bSukhothai\b|\bBurm(a|ese)\b|\bPagan [Kk]ingdom\
 @khmer	The Khmer World	South & Southeast Asia	-
 motto	Temples and reservoirs spread over 1,000 square kilometres
 source
+pic	jayavarman-vii
 intro	Funan, the earliest kingdom of Southeast Asia, traded from its Mekong Delta port of Óc Eo with Rome, India and China until its vassal Chenla absorbed it in the 7th century. From 802 the Khmer Empire ruled a land of temples sustained by reservoirs and canals; its capital Angkor, founded under Yasovarman in 889, may have been the largest pre-industrial city in the world by area, and Suryavarman II built Angkor Wat there in the 12th century as a Hindu temple to Vishnu.
 label	Here the Khmer world runs from Funan to the sack of Angkor by Ayutthaya around 1431 and the generations after it: the kingdoms, kings, temples and faiths of ancient Cambodia, gathered as historians group them.
 span	50	1500
@@ -701,6 +760,7 @@ k	\bKhmer\b|\bAngkor\b|\bFunan\b|\bChenla\b|\bYasodharapura\b
 @malay-indonesian	The Malay and Indonesian World	South & Southeast Asia	-
 motto	Java's Borobudur, the largest Buddhist temple on Earth
 source
+pic	sailendra-dynasty
 intro	Srivijaya controlled the Strait of Malacca and the sea trade between India and China from the 7th century and was a centre of Buddhist learning. In Java the Medang kingdom built Borobudur and Prambanan, and Majapahit, the high point of Hindu-Buddhist Java, claimed much of the archipelago. The Malay Muslim sultanate of Malacca made its port the great entrepôt of the strait until the Portuguese took it in 1511; Aceh, Johor and Mataram were the powers of the centuries that followed.
 label	Here the Malay and Indonesian world is the island and peninsular Southeast Asia of the Malay and Javanese kingdoms and sultanates, from Srivijaya to the end of Dutch rule in 1945, gathered as historians group them.
 span	400	1945
@@ -713,6 +773,7 @@ k	\bJava(nese)?\b|\bSumatra|\bMalays?\b|\bMalacca\b|\bMelaka\b|\bSrivijaya|\bMaj
 @aztec	The Aztec World	Americas	americas
 motto	An island city in a lake, perhaps 200,000 strong
 source
+pic	logo:Moctezuma II
 intro	Teotihuacan, the largest city of the early Americas, shaped politics, trade and art across Mesoamerica, and the Toltecs of Tula were later revered by the Aztecs as the model of civilisation. From Tenochtitlan, founded on an island in Lake Texcoco in 1325, the Aztec Triple Alliance ruled much of central Mexico, until a Spanish force under Hernán Cortés and tens of thousands of Indigenous allies, above all Tlaxcalans, took the city in 1521.
 label	Here the Aztec world is central Mexico from Teotihuacan to the Spanish conquest and the first generations after it, when the Nahua and the friars wrote its history down, gathered as historians group them. The Maya have a world of their own.
 span	-100	1580
@@ -723,6 +784,7 @@ k	\bAztecs?\b|\bMexica\b|\bNahua(tl)?\b|\bTenochtitlan\b|\bTlaxcal|\bTexcoco\b|\
 @andean	The Andean World	Americas	americas
 motto	An empire run without money, its records on knotted cords
 source
+pic	logo:Inca Empire
 intro	Caral–Supe, on the north-central coast of Peru, is the oldest known civilisation of the Americas, and Chavín, Moche, Nazca, Wari, Tiwanaku and Chimor rose on the coast and in the highlands in the millennia after it. In the 15th century the Incas of Cusco built Tawantinsuyu, the largest empire of the pre-Columbian Americas, some 4,000 km along the Andes, until Francisco Pizarro's Spaniards captured and executed Atahualpa.
 label	Here the Andean world runs from Caral–Supe to the end of the Neo-Inca State: the cultures, kingdoms, rulers, cities and faiths of the Andes and the Pacific coast of South America, gathered as historians group them.
 span	-3000	1572
@@ -735,6 +797,7 @@ k	\bIncas?\b|\bQuechua\b|\bTawantinsuyu\b|\bCusco\b|\bCuzco\b|\bMoche\b|\bChim[u
 @native-north-america	Native North America	Americas	americas
 motto	From the mounds of Cahokia to the Great Law of Peace
 source
+pic	logo:Iroquois Confederacy
 intro	The peoples of North America built mound towns along the Mississippi, where Monks Mound at Cahokia is the largest prehistoric earthwork in the Americas, and the great houses of Chaco Canyon and the cliff dwellings of Mesa Verde in the South-West. In the north-east the Haudenosaunee were bound by the Great Law of Peace, and on the Plains the Comanche and the Lakota became horse-borne powers, until the United States forced nations from their lands, the Cherokee on the Trail of Tears among them.
 label	Here Native North America runs from the Clovis hunters to the Ghost Dance of 1890: the peoples, nations, leaders and wars of the continent north of Mexico, gathered as historians group them.
 span	-11100	1890
@@ -747,6 +810,7 @@ k	\bNative Americans?\b|\bIroquois\b|\bHaudenosaunee\b|\bMohawks?\b|\bCherokees?
 @caribbean	The Caribbean	Americas	-
 motto	Where enslaved people rose, ended slavery and made Haiti
 source
+pic	toussaint-louverture
 intro	The Taíno, the first people Columbus met in 1492, farmed the Greater Antilles, and the Kalinago long kept their independence in the Lesser Antilles. Santo Domingo, founded in 1496, is the oldest continuously inhabited European settlement in the Americas, and Havana became a port of the treasure fleets; in Saint-Domingue, France's richest colony, hundreds of thousands of enslaved Africans raised sugar and coffee until their revolution of 1791 to 1803 destroyed slavery and made the colony Haiti.
 label	Here the Caribbean runs from the Taíno and Kalinago to the Cuban republic of 1902 to 1959: the islands' peoples, colonies, revolutions, cities and faiths, gathered as historians group them.
 span	800	1959
@@ -759,6 +823,7 @@ k	\bCaribbean\b|\bAntilles\b|\bHispaniola\b|\bHaiti(an)?\b|\bJamaica(n)?\b|\bCub
 @polynesian	The Polynesian World	Oceania	pacific
 motto	Island statues that once gazed with eyes of coral
 source
+pic	moai
 intro	The seafaring Lapita people, known by their stamped pottery, were the first settlers of the islands beyond the Solomons and ancestors of the Polynesians. The sacred kings of the Tuʻi Tonga spread their power to ʻUvea, Samoa and eastern Fiji, the Rapa Nui carved the moai, and the ancestors of the Māori reached New Zealand by canoe around 1300; Kamehameha I united Hawaii into a kingdom that businessmen backed by US troops overthrew in 1893.
 label	Here the Polynesian world runs from the Lapita voyagers to the colonial age: the peoples, chiefdoms, kingdoms, gods and leaders of the islands from Tonga and Samoa to Hawaii, Rapa Nui and New Zealand, gathered as historians group them.
 span	-1500	1962
