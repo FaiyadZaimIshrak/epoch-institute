@@ -11,10 +11,13 @@
 //     (a 304 from Cloudflare), the kept copy only when the network fails or takes over 3 seconds. Until 15 Nov 2026
 //     the kept copy came first and was refreshed behind it: after every deploy a new page was drawn with the
 //     stylesheet and scripts of before it, the home page worst, and stayed so for two or three visits
-// Never: other sites, anything but GET, /send.php, /feeds/, search addresses with a query. To retire it, deploy a sw.js
-// that unregisters itself (self.registration.unregister() in activate) - a browser checks this file at least daily.
+// Never: other sites, anything but GET, /send.php, /feeds/, search addresses with a query, and a page whose address
+// carries sw=off: offline.html links that when the browser is online but the request failed, so the reader sees what
+// their network says (7 Dec 2026: a school's filter stopped every request to the site, and the readers saw "You are
+// offline", which made the Institute look like the one blocking them). To retire it, deploy a sw.js that unregisters
+// itself (self.registration.unregister() in activate) - a browser checks this file at least daily.
 'use strict';
-const VERSION = '2026-12-02a';
+const VERSION = '2026-12-07a';
 // the site's icons, fetched again past the browser's cache when this version activates: browsers that saw the small-e
 // icon of 30 Nov - 1 Dec 2026 had it cached for a month or a year (the .htaccess rule that kept it so is gone)
 const ICONS = ['/favicon.ico', '/favicon.svg', '/favicon-192.png', '/apple-touch-icon.png', '/logo.png'];
@@ -91,7 +94,7 @@ self.addEventListener('fetch', e => {
   const req = e.request; if (req.method !== 'GET') return;
   const u = new URL(req.url); if (u.origin !== self.location.origin) return;
   if (u.pathname === '/send.php' || u.pathname.startsWith('/feeds/') || u.pathname === '/sw.js') return;
-  if (req.mode === 'navigate') { if (u.pathname === '/search' && u.search) return; e.respondWith(page(req)); return; }
+  if (req.mode === 'navigate') { if ((u.pathname === '/search' && u.search) || u.searchParams.get('sw') === 'off') return; e.respondWith(page(req)); return; }
   const pic = /^\/(images|logos)\//.test(u.pathname) || /\.(png|jpe?g|svg|ico)$/.test(u.pathname);
   if (pic || u.pathname.startsWith('/data/')) { e.respondWith(staleWhileRevalidate(e, req)); return; }
   if (u.search.includes('v=') || u.pathname.startsWith('/fonts/') || /\.woff2$/.test(u.pathname)) { e.respondWith(cacheFirst(req)); return; }

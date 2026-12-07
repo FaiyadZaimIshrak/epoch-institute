@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="/css/404.css">
 <style>
 /* the page the service worker (sw.js) shows when a page cannot be fetched and no copy of it is kept */
-.off { max-width: 640px; margin: 0 auto; padding: 96px 24px 64px; }
+.off { max-width: 640px; margin: 0 auto; padding: 96px 24px 64px; font-family: Georgia, serif; }
 .off h1 { font-family: var(--font-display); color: var(--gold-light); font-size: clamp(28px, 5vw, 40px); margin: 0 0 12px; }
 .off p { font-family: var(--font-text); font-size: 18px; line-height: 1.6; color: var(--text); }
 .off-list { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 6px; }
@@ -25,13 +25,27 @@
 </head>
 <body>
 <main class="off">
-  <h1>You are offline</h1>
-  <p>This page could not be fetched, and it has not been read on this device before. The pages you have read here open without a connection; try again when you are back online.</p>
+  <h1 id="off-h">You are offline</h1>
+  <p id="off-p">This page could not be fetched, and it has not been read on this device before. The pages you have read here open without a connection; try again when you are back online.</p>
+  <p id="off-direct" hidden><a id="off-direct-a" href="/" style="color: var(--gold, #8a6a1f);">Load this page directly &rarr;</a></p>
   <p class="off-k" id="off-k" hidden>Pages you can read offline</p>
   <ul class="off-list" id="off-list"></ul>
   <p><a href="/" style="color: var(--gold);">Try the home page &rarr;</a></p>
 </main>
 <script>
+// Online, but the request failed: a school or office filter, a firewall or a dropped connection, not "offline". The page
+// is shown at the address asked for, so "Load this page directly" is that address with sw=off, which the service worker
+// leaves to the browser: the reader then sees what their network says (its block page, or the browser's own error).
+(function () {
+  if (navigator.onLine === false) return;
+  var u = new URL(location.href); if (u.pathname === '/offline.html') u.pathname = '/';
+  u.searchParams.set('sw', 'off');
+  document.title = 'Page not reached — The Epoch Institute';
+  document.getElementById('off-h').textContent = 'This page could not be reached';
+  document.getElementById('off-p').textContent = 'Your device is online, but the request for this page did not get through, and it has not been read on this device before. A school or office network filter, a firewall or a dropped connection can stop a request like this. Load the page directly to see the message your network gives, or try again in a moment.';
+  document.getElementById('off-direct-a').href = u.pathname + u.search;
+  document.getElementById('off-direct').hidden = false;
+})();
 // the pages the service worker keeps (sw.js, cache "pages-…"): their titles are not stored, so the address is read back
 // into words ("/encyclopedia/battle-of-hastings" -> "Battle of hastings · Encyclopedia")
 (function () {

@@ -44,7 +44,15 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; con
     await pg.goto(base + '/songs/arirang', { waitUntil: 'load' });
     ok(await pg.evaluate(() => getComputedStyle(document.body).outlineWidth === '7px'), 'a changed stylesheet shows on the next page load');
   } finally { fs.writeFileSync(cf, corig); }
-  await pg.evaluate(() => navigator.serviceWorker.getRegistrations().then(rs => Promise.all(rs.map(r => r.unregister()))));
+  // online, but every request fails (a school's filter or firewall; here the server stopped): the offline page must not
+  // say "offline", and its "Load this page directly" (sw=off) is left to the browser, which shows the network's own answer
+  srv.close(); await pg.waitForTimeout(300);
+  await pg.goto(base + '/encyclopedia/battle-of-actium', { waitUntil: 'domcontentloaded' });
+  ok((await pg.title()).startsWith('Page not reached'), 'online with the request failing, the page says it was not reached (title: ' + await pg.title() + ')');
+  const direct = await pg.evaluate(() => { const a = document.getElementById('off-direct-a'); return a && !document.getElementById('off-direct').hidden ? a.getAttribute('href') : ''; });
+  ok(direct === '/encyclopedia/battle-of-actium?sw=off', 'it offers the page directly: ' + direct);
+  let bypassed = false; try { await pg.goto(base + direct, { waitUntil: 'domcontentloaded' }); bypassed = !(await pg.title()).includes('The Epoch Institute'); } catch (e) { bypassed = true; }
+  ok(bypassed, 'an sw=off address is left to the browser (its own error, not the offline page)');
   console.log(pass + ' passed, ' + fail + ' failed');
-  await b.close(); srv.close(); process.exit(fail ? 1 : 0);
+  await b.close(); process.exit(fail ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(2); });

@@ -2495,7 +2495,13 @@ Institute and its register are still named where they are defined and credited (
   cache first for ?v= files, pictures, emblems and fonts; stale-while-revalidate for the unversioned shared files),
   offline.html (lists the kept pages; exempt from check-site's page rules like 404.html), manifest.json; shared-nav.js
   registers it after load and idle, on the live host only, and adds the manifest link. .htaccess: sw.js and offline.html
-  no-cache. Test: scripts/tools/sw-test.js (7 checks, localhost). To retire it, deploy a sw.js that unregisters itself.
+  no-cache. Test: scripts/tools/sw-test.js (11 checks, localhost). To retire it, deploy a sw.js that unregisters itself.
+  7 Dec 2026: a school's IT department asked us to "whitelist" their IP: their students saw "You are offline" on every
+  page, since their network (a filter or firewall) stopped every request to the domain and the service worker answered
+  with offline.html, so the site looked like the one blocking them. offline.html now says "You are offline" only when
+  navigator.onLine is false; online it says the page "could not be reached", names filters and firewalls, and links the
+  address with sw=off, which sw.js leaves to the browser, so the reader sees their network's own answer
+  (VERSION 2026-12-07a). Such a report is never an IP block of ours: the site has none.
 - Speed (R6): scripts/tools/live-speed.js (cold and warm visits, 4G and 4x CPU, TTFB/FCP/LCP/CLS/TBT/KB; --json). Baseline
   2 Nov 2026 before the service worker: first paint 1.6–3.0 s cold, 0.4–1.0 s warm; the largest file on every page is
   Analytics (178 KB, after idle); home-data.js 117 KB on the home page; /songs/ and /profiles block 0.9–1.2 s on a slow phone.
@@ -4387,9 +4393,16 @@ the rest follow in waves by region, each world read with --show before it ships.
   brings the Fourth Crusade's Latin states in Greece (the label says so) and the Northern crusades (named "First …
   Ninth Crusade" only); "Circassians" brought the Mamluk sultans; "Pemba" a town in Mozambique; and the undated
   "Africa" and "India" joined through the peoples' profiles: `-` them. A span reaching to the 1970s brings present-day
-  leaders (Isaias Afwerki, Samia Suluhu Hassan): read the people born after 1940. Left for wave 3: China, Japan, Tibet,
-  the Silk Road, Vietnam, Thai and Burmese, Khmer, Malay and Indonesian, Aztec, Andean, Native North America, Caribbean,
-  Polynesian; Rajput and Maratha are still too thin.
+  leaders (Isaias Afwerki, Samia Suluhu Hassan): read the people born after 1940. Rajput and Maratha are still too thin.
+- **Wave 3, East and Southeast Asia, the Americas and Oceania (7 Dec 2026; 66 worlds):** chinese ("China of the
+  Dynasties", -1600 to 1912), japanese, tibetan, silk-road, vietnamese, thai-burmese, khmer, malay-indonesian, aztec,
+  andean, native-north-america, caribbean, polynesian. What the read found: "Three Kingdoms" is also Korea's (and its
+  Later Three Kingdoms) and Britain's Wars of the Three Kingdoms (lookarounds); living leaders came in through spans
+  that reach the present (Hun Sen, Raúl Castro, Tupou VI, Helen Clark), and present-day historians through profiles
+  that name them (Ricklefs, Hugh Tinker). The lists also showed ten wrong links in the profiles, now in
+  link-exclusions.tsv (scripts/kinds/worlds1/excl-w3.tsv): Christian de Castries as the capital of Saint Lucia,
+  Joaquín Balaguer as the Catalan town, Angus C. Graham as the Scottish county, Cao Cao's fort at Boma as the
+  Congolese port, Kyoto's earthwork walls as the Walls of Benin …; a world's list is a link audit too.
 - **Wiring:** .htaccess (/worlds → /worlds/), deploy.sh GENERATED, split-css GENERATED, check-site FOLDERS, crawl-static,
   lib.js KINDS, the pages sitemap (the index and every world), SEARCH_PAGES (the index and a row per world from worlds.tsv),
   llms.txt, a card in the Places group of Explore Everything, the Places menu ("Worlds of History" took the place of

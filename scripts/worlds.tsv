@@ -608,3 +608,161 @@ p	Alans|Kingdom of Armenia (Artaxiad)|Empire of Trebizond|Georgia|Azerbaijan
 h	bagrationi-dynasty
 k	\bKartli\b|\bKakheti\b|\bImereti\b|\bColchis\b|\bShirvan|\bCircassians?\b|\bLazica\b
 -	barquq|qaitbay|ozdemir-pasha
+
+@chinese	China of the Dynasties	Central & East Asia	china
+motto	Oracle bones, paper money and the Mandate of Heaven
+source
+intro	The Shang, the first Chinese dynasty known from its own writing, divined with inscribed oracle bones, and the Zhou who overthrew them in 1046 BCE proclaimed the Mandate of Heaven. Qin Shi Huang unified the Warring States in 221 BCE and founded the imperial system, which the Han, Tang, Song, Ming and Qing carried on until the last emperor, Puyi, abdicated in 1912. The Song were the first to issue government paper money.
+label	Here China of the dynasties runs from the Shang kings to the end of the Qing in 1912: its dynasties, emperors, thinkers, cities, works and wars, gathered as historians group them. The steppe peoples and the Mongols have worlds of their own.
+span	-1600	1912
+d	Shang dynasty|Western Zhou|State of Qi|State of Chu|State of Qin|Qin dynasty|Han Dynasty|Eastern Jin|Liu Song|Sui Dynasty|Tang Dynasty|Song Dynasty|Southern Song|Ming Empire|Qing Empire|Confucius|Qin Shi Huang|Emperor Wu of Han|Wu Zetian|Li Qingzhao|Zheng He|Kangxi Emperor|Empress Dowager Cixi|Laozi|Confucianism|Daoism|Legalism|Mohism|Classical Chinese|Chinese folk religion|Analects|Tao Te Ching|I Ching|The Art of War|Records of the Grand Historian|Romance of the Three Kingdoms|Journey to the West|Dream of the Red Chamber|Great Wall of China|Terracotta Army|Grand Canal of China|Forbidden City|Chang'an|Luoyang|Kaifeng|Hangzhou|Nanjing|Battle of Guandu|Taiping Rebellion|Self-Strengthening Movement|Hundred Days' Reform
+p	Yangshao culture|Longshan culture|Erlitou culture|Sanxingdui culture|Liangzhu culture|Hongshan culture|Northern Wei|Liao dynasty|Western Xia|Jin dynasty (1115-1234)|Yuan Dynasty|Battle of Yamen|Mogao Caves|Beijing|Guangzhou|Buddhism
+h	zhou-dynasty|state-of-qin|southern-ming|house-of-aisin-gioro
+k	\b(Shang|Zhou|Qin|Han|Sui|Tang|Song|Ming|Qing) [Dd]ynasty\b|\bWarring States\b|\bSpring and Autumn\b|(?<!Wars of the )(?<!Later )\bThree Kingdoms\b(?! of Korea)|\b[Ee]mperor of China\b|\bChinese emperor
+-	samguk-sagi|samguk-yusa|himiko|sengoku-period|perth|angus|boma|galle|semarang|sri-jayawardenepura-kotte|taipei|sea-of-japan|druk-gyalpo|deflation|columbian-exchange|sejong-the-great
+
+
+@japanese	The Japanese World	Central & East Asia	japan
+motto	From the oldest known pottery to the Tale of Genji
+source
+intro	Jōmon potters of the Japanese archipelago made the oldest known ceramics in the world, and the Yayoi brought wet-rice farming from about 300 BCE. From 794 the imperial court sat at Heian-kyō, today's Kyoto, where Murasaki Shikibu wrote The Tale of Genji; from the 12th century military governments ruled in the emperor's name, and the Tokugawa shoguns kept more than 250 years of internal peace until the Meiji Restoration of 1868.
+label	Here the Japanese world runs from the Jōmon culture to the end of the Empire of Japan in 1945, with the Ainu and the Ryukyu Kingdom: its courts, shogunates, warriors, faiths and works, gathered as historians group them.
+span	-14000	1945
+d	Jōmon culture|Yayoi culture|Shinto|Kamakura shogunate|Ashikaga shogunate|Tokugawa Shogunate|Empire of Japan|Ryukyu Kingdom|Ainu|Tenrikyo|Kyoto|Murasaki Shikibu|Tokugawa Ieyasu|Toyotomi Hideyoshi|Emperor Meiji|Meiji Restoration|The Tale of Genji|Kojiki|Tōdai-ji|Himeji Castle|Battle of Sekigahara|Battle of Nagashino|Battle of Mikatagahara
+p	Buddhism|Lotus Sutra|Battle of Tsushima|Battle of Midway|Battle of Iwo Jima|Battle of Okinawa|Korea under Japanese rule|Manchukuo
+h	second-sho-dynasty|tsugaru-clan
+k	\bshōguns?\b|\bshoguns?\b|\bShōgun|\bShogun|\bsamurai\b|\bdaimy[oō]|\bHeian\b|\bKamakura\b|\bMuromachi\b|\bSengoku\b|\bEdo period\b|\bMeiji\b|\b[Ee]mperor of Japan\b|\bJapanese emperor|\bRyukyu
+kn	\bJapan(ese)?\b
+-	walls-of-benin|x-ray|aircraft-carrier|malayan-peoples-anti-japanese-army
+
+
+@tibetan	The Tibetan World	Central & East Asia	-
+motto	A peace with Tang China, carved on a pillar in Lhasa
+source
+intro	The Yarlung kings united the Tibetan plateau in the 7th century, Songtsen Gampo made Lhasa their capital, and their empire rivalled Tang China for the Silk Road and brought Buddhism and writing to Tibet. From the mid-17th century Lhasa was again the religious and administrative capital of Tibet, and the Dalai Lamas lived in the Potala Palace from 1649; after the fall of the Qing, Tibet was a de facto independent state until 1951.
+label	Here the Tibetan world runs from the Bon traditions of Zhangzhung to 1951: the kings, lamas, monasteries, texts and neighbours of the Tibetan plateau, gathered as historians group them.
+span	-100	1951
+d	Tibetan Empire|Tibet (1912-1951)|Bon|Lhasa|Potala Palace
+p	Buddhism|Mogao Caves|Qing Empire|Kingdom of Bhutan|Kingdom of Nepal|Mongol Empire
+k	\bTibet(an)?s?\b|\bDalai Lamas?\b|\bPanchen Lama|\bLhasa\b|\bZhangzhung\b|\bGuge\b|\bYarlung\b
+-	yangtze-river|brahmaputra|inner-asia|himalayas|nepal|bhutan|kathmandu|himachal-pradesh|mount-everest|newar-people|nayapala
+
+
+@silk-road	The Silk Road	Central & East Asia	silk-road
+motto	Caravan passes written on slips of poplar wood
+source
+intro	The Han dynasty opened the Silk Road during its expansion into Central Asia. The Kushan Empire, a crossroads of Rome, China and India, carried Buddhism into Central Asia; Sogdian merchants from Samarkand and Bukhara dominated the trade with China from the 4th to the 8th century, and the Tocharians of oasis cities such as Kucha wrote out passes for the caravans on the road. Near Dunhuang the Buddhist cave temples of Mogao were begun in 366.
+label	Here the Silk Road is the Central Asian heart of the routes between China and the West, from the Greek kingdom of Bactria to Timur's Samarkand: its oasis cities, merchant peoples, kingdoms and faiths, gathered as historians group them. The steppe, the Turkic peoples and the Mongols have worlds of their own.
+span	-300	1500
+d	Sogdians|Samarkand|Kushan Empire|Mogao Caves|Tocharians|Greco-Bactrian Kingdom|Yuezhi
+p	Han Dynasty|Tang Dynasty|Indo-Greek Kingdom|Hephthalite Empire|Uyghur Khaganate|Kara-Khanid Khanate|Qara Khitai|Timurid Empire|Timur|Buddhism
+k	\bSilk Road\b|\bSogdi|\bTarim Basin\b|\bKucha\b|\bKhotan\b|\bTurfan\b|\bDunhuang\b|\bBactria|\bTochari|\bTokhar|\bBukhara\b|\bKashgar\b
+-	didyma|kausambi|uzbekistan|central-asia
+
+
+@vietnamese	The Vietnamese World	South & Southeast Asia	-
+motto	Bronze drums of the Red River and an ascending dragon
+source
+intro	The Đông Sơn culture of the Red River Delta cast bronze drums that are found across Southeast Asia and southern China. The Lý dynasty made Thăng Long, "ascending dragon", today's Hanoi, its capital in 1010; the Later Lê, founded by Lê Lợi after he expelled the Ming, was Vietnam's longest-ruling dynasty, and the Nguyễn unified the country from Huế in 1802 and reigned under French protection until 1945.
+label	Here the Vietnamese world runs from the Đông Sơn culture to the end of the Vietnam War, with the Cham kingdoms of the coast: its kingdoms, dynasties, people, faiths and wars, gathered as historians group them.
+span	-1000	1976
+d	Dong Son culture|Champa|Later Le dynasty|Nguyen dynasty|Hanoi|Huế|French Indochina|Caodaism|Ho Chi Minh|Democratic Republic of Vietnam|Republic of Vietnam|Battle of Dien Bien Phu
+p	Socialist Republic of Vietnam|Funan|Khmer Empire|Buddhism
+h	tay-son-dynasty
+k	\bVietnam(ese)?\b|\bĐại Việt\b|\bDai Viet\b|\bAnnam|\bTonkin\b|\bCochinchina\b|\bChampa\b|\bCham people|\bViệt Minh\b|\bViet Minh\b
+-	hun-sen|heng-samrin|nguyen-phu-trong|nong-duc-manh|to-lam|do-muoi|le-kha-phieu|national-liberation-front-algeria|world-health-organization|yunnan|guangxi|kunming|castries
+
+
+@thai-burmese	The Thai and Burmese Kingdoms	South & Southeast Asia	-
+motto	More than 10,000 Buddhist monuments on the plain of Bagan
+source
+intro	The Pyu city-states carried Buddhism, writing and the calendar into the Irrawaddy valley, and the Pagan Kingdom, the first to unite it, raised more than 10,000 Buddhist monuments on the plain of Bagan. Sukhothai, remembered as the birthplace of the Thai script, was followed by Ayutthaya, which for four centuries dominated the trade of mainland Southeast Asia, and by Siam under the Chakri kings, the one Southeast Asian state never colonised; Konbaung, the last Burmese dynasty, fell to British annexation in 1885.
+label	Here the Thai and Burmese kingdoms are those of the Irrawaddy and Chao Phraya valleys and the Lao lands, from the Pyu cities to the end of absolute monarchy in Siam in 1932, gathered as historians group them.
+span	-200	1932
+d	Pyu city-states|Pagan Kingdom|Bagan|Restored Toungoo Kingdom|Konbaung dynasty|Sukhothai Kingdom|Ayutthaya Kingdom|Lan Na|Lan Xang|Rattanakosin Kingdom|Bangkok
+p	Buddhism|Pali|Khmer Empire|Myanmar
+h	toungoo-dynasty
+k	\bSiam(ese)?\b|\bAyutthaya\b|\bSukhothai\b|\bBurm(a|ese)\b|\bPagan [Kk]ingdom\b|\bPagan dynasty\b|\bToungoo\b|\bTaungoo\b|\bKonbaung\b|\bLan Na\b|\bLan Xang\b|\bChiang Mai\b|\bHanthawaddy\b|\bMrauk\b|\bPyu\b|\bChakri\b
+-	hugh-tinker|s-n-goenka|mahasi-sayadaw|u-thant|ne-win|sao-kya-seng|secretary-of-state-for-india
+
+
+@khmer	The Khmer World	South & Southeast Asia	-
+motto	Temples and reservoirs spread over 1,000 square kilometres
+source
+intro	Funan, the earliest kingdom of Southeast Asia, traded from its Mekong Delta port of Óc Eo with Rome, India and China until its vassal Chenla absorbed it in the 7th century. From 802 the Khmer Empire ruled a land of temples sustained by reservoirs and canals; its capital Angkor, founded under Yasovarman in 889, may have been the largest pre-industrial city in the world by area, and Suryavarman II built Angkor Wat there in the 12th century as a Hindu temple to Vishnu.
+label	Here the Khmer world runs from Funan to the sack of Angkor by Ayutthaya around 1431 and the generations after it: the kingdoms, kings, temples and faiths of ancient Cambodia, gathered as historians group them.
+span	50	1500
+d	Funan|Chenla|Khmer Empire|Angkor|Angkor Wat
+p	Champa|Ayutthaya Kingdom|Kingdom of Cambodia (1953-1970)|Hinduism|Buddhism|Sanskrit
+k	\bKhmer\b|\bAngkor\b|\bFunan\b|\bChenla\b|\bYasodharapura\b
+-	jetavana|new-book-of-tang
+
+
+@malay-indonesian	The Malay and Indonesian World	South & Southeast Asia	-
+motto	Java's Borobudur, the largest Buddhist temple on Earth
+source
+intro	Srivijaya controlled the Strait of Malacca and the sea trade between India and China from the 7th century and was a centre of Buddhist learning. In Java the Medang kingdom built Borobudur and Prambanan, and Majapahit, the high point of Hindu-Buddhist Java, claimed much of the archipelago. The Malay Muslim sultanate of Malacca made its port the great entrepôt of the strait until the Portuguese took it in 1511; Aceh, Johor and Mataram were the powers of the centuries that followed.
+label	Here the Malay and Indonesian world is the island and peninsular Southeast Asia of the Malay and Javanese kingdoms and sultanates, from Srivijaya to the end of Dutch rule in 1945, gathered as historians group them.
+span	400	1945
+d	Srivijaya Empire|Medang Kingdom|Sunda Kingdom|Majapahit Empire|Malacca Sultanate|Brunei Sultanate|Sulu Sultanate|Aceh Sultanate|Johor Sultanate|Mataram Sultanate|Dutch East Indies|Borobudur|Prambanan|Malay|Malacca|Kartini
+p	Indonesia|Malaysia|Singapore|Sukarno|Manila|José Rizal|Fall of Singapore|Buddhism|Hinduism
+k	\bJava(nese)?\b|\bSumatra|\bMalays?\b|\bMalacca\b|\bMelaka\b|\bSrivijaya|\bMajapahit\b|\bMataram\b|\bAceh|\bJohor\b|\bBorneo\b|\bMoluccas\b|\bBalinese\b|\bDutch East Indies\b
+-	afrikaans|vande-mataram|kwasi-boachi|nafusa-mountains|bay-of-bengal|stutterheim|kavirajamarga|lahad-datu|james-francis-warren|m-c-ricklefs
+
+
+@aztec	The Aztec World	Americas	americas
+motto	An island city in a lake, perhaps 200,000 strong
+source
+intro	Teotihuacan, the largest city of the early Americas, shaped politics, trade and art across Mesoamerica, and the Toltecs of Tula were later revered by the Aztecs as the model of civilisation. From Tenochtitlan, founded on an island in Lake Texcoco in 1325, the Aztec Triple Alliance ruled much of central Mexico, until a Spanish force under Hernán Cortés and tens of thousands of Indigenous allies, above all Tlaxcalans, took the city in 1521.
+label	Here the Aztec world is central Mexico from Teotihuacan to the Spanish conquest and the first generations after it, when the Nahua and the friars wrote its history down, gathered as historians group them. The Maya have a world of their own.
+span	-100	1580
+d	Aztec Empire|Tenochtitlan|Fall of Tenochtitlan|Moctezuma II|Nahuatl|Teotihuacan|Toltec state|Tlaxcala|Florentine Codex
+p	Mesoamerican religion|Olmecs|Zapotec civilisation|Purépecha Empire|New Spain|Mexico City|Juana Inés de la Cruz
+k	\bAztecs?\b|\bMexica\b|\bNahua(tl)?\b|\bTenochtitlan\b|\bTlaxcal|\bTexcoco\b|\bTlatelolco\b|\bTeotihuacan\b|\bToltecs?\b|\bHuitzilopochtli\b|\bQuetzalcoatl\b|\bTlaloc\b
+
+@andean	The Andean World	Americas	americas
+motto	An empire run without money, its records on knotted cords
+source
+intro	Caral–Supe, on the north-central coast of Peru, is the oldest known civilisation of the Americas, and Chavín, Moche, Nazca, Wari, Tiwanaku and Chimor rose on the coast and in the highlands in the millennia after it. In the 15th century the Incas of Cusco built Tawantinsuyu, the largest empire of the pre-Columbian Americas, some 4,000 km along the Andes, until Francisco Pizarro's Spaniards captured and executed Atahualpa.
+label	Here the Andean world runs from Caral–Supe to the end of the Neo-Inca State: the cultures, kingdoms, rulers, cities and faiths of the Andes and the Pacific coast of South America, gathered as historians group them.
+span	-3000	1572
+d	Caral–Supe civilisation|Chavín|Paracas culture|Nazca culture|Moche|Wari Empire|Tiwanaku|Kingdom of Chimor|Chan Chan|Sicán|Inca Empire|Neo-Inca State|Cusco|Machu Picchu|Sacsayhuamán|Nazca Lines|Pachacuti|Atahualpa|Quechua|Inca religion
+p	Muisca Confederation|Mapuche|Viceroyalty of Peru|Potosí|Lima
+k	\bIncas?\b|\bQuechua\b|\bTawantinsuyu\b|\bCusco\b|\bCuzco\b|\bMoche\b|\bChim[uú]\b|\bWari\b|\bTiwanaku\b|\bNazca\b|\bChav[ií]n\b|\bAymara\b|\bTiticaca\b
+-	west-yorkshire|ial|shawl
+
+
+@native-north-america	Native North America	Americas	americas
+motto	From the mounds of Cahokia to the Great Law of Peace
+source
+intro	The peoples of North America built mound towns along the Mississippi, where Monks Mound at Cahokia is the largest prehistoric earthwork in the Americas, and the great houses of Chaco Canyon and the cliff dwellings of Mesa Verde in the South-West. In the north-east the Haudenosaunee were bound by the Great Law of Peace, and on the Plains the Comanche and the Lakota became horse-borne powers, until the United States forced nations from their lands, the Cherokee on the Trail of Tears among them.
+label	Here Native North America runs from the Clovis hunters to the Ghost Dance of 1890: the peoples, nations, leaders and wars of the continent north of Mexico, gathered as historians group them.
+span	-11100	1890
+d	Clovis culture|Hopewell culture|Mississippian culture|Cahokia|Ancestral Puebloans|Thule people|Inuit|Tlingit|Iroquois Confederacy|Haudenosaunee|Powhatan Confederacy|Cherokee Nation|Comancheria|Lakota people|Navajo|Apache|Sitting Bull|Sacagawea|Battle of the Little Bighorn|Battle of Oriskany|Ghost Dance|Native American Church
+p	New France|Spanish Florida|United States|American Indian Movement|Battle of the Plains of Abraham
+k	\bNative Americans?\b|\bIroquois\b|\bHaudenosaunee\b|\bMohawks?\b|\bCherokees?\b|\bLakota\b|\bSioux\b|\bComanches?\b|\bApaches?\b|\bNavajos?\b|\bShawnees?\b|\bChoctaws?\b|\bSeminoles?\b|\bCheyenne\b|\bOjibwe\b|\bPowhatan\b|\bWampanoag\b|\bMississippian culture\b|\bHopewell\b|\bPueblo peoples?\b
+-	boston-tea-party|midwestern-united-states|spinning-wheel|upper-paleolithic
+
+
+@caribbean	The Caribbean	Americas	-
+motto	Where enslaved people rose, ended slavery and made Haiti
+source
+intro	The Taíno, the first people Columbus met in 1492, farmed the Greater Antilles, and the Kalinago long kept their independence in the Lesser Antilles. Santo Domingo, founded in 1496, is the oldest continuously inhabited European settlement in the Americas, and Havana became a port of the treasure fleets; in Saint-Domingue, France's richest colony, hundreds of thousands of enslaved Africans raised sugar and coffee until their revolution of 1791 to 1803 destroyed slavery and made the colony Haiti.
+label	Here the Caribbean runs from the Taíno and Kalinago to the Cuban republic of 1902 to 1959: the islands' peoples, colonies, revolutions, cities and faiths, gathered as historians group them.
+span	800	1959
+d	Taíno|Kalinago|Santo Domingo|Havana|Saint-Domingue|Toussaint Louverture|Republic of Haiti (1806-1849)|Haitian Vodou|Santería|Rastafari|Republic of Cuba (1902-1959)
+p	Republic of Haiti|New Spain|Spanish Florida|Candomblé
+k	\bCaribbean\b|\bAntilles\b|\bHispaniola\b|\bHaiti(an)?\b|\bJamaica(n)?\b|\bCuba(n)?\b|\bBarbados\b|\bTrinidad\b|\bPuerto Ric|\bMartinique\b|\bGuadeloupe\b|\bTaíno\b|\bArawak
+-	raul-castro|jean-bertrand-aristide|kamla-persad-bissessar|sandra-mason|sarah-wescot-williams|soria|faro|ibarra|balaguer|doubs|nicaragua|americas|north-america|colon-free-zone|minor-c-keith|robert-henry-clarence|wall-street-crash-of-1929
+
+
+@polynesian	The Polynesian World	Oceania	pacific
+motto	Island statues that once gazed with eyes of coral
+source
+intro	The seafaring Lapita people, known by their stamped pottery, were the first settlers of the islands beyond the Solomons and ancestors of the Polynesians. The sacred kings of the Tuʻi Tonga spread their power to ʻUvea, Samoa and eastern Fiji, the Rapa Nui carved the moai, and the ancestors of the Māori reached New Zealand by canoe around 1300; Kamehameha I united Hawaii into a kingdom that businessmen backed by US troops overthrew in 1893.
+label	Here the Polynesian world runs from the Lapita voyagers to the colonial age: the peoples, chiefdoms, kingdoms, gods and leaders of the islands from Tonga and Samoa to Hawaii, Rapa Nui and New Zealand, gathered as historians group them.
+span	-1500	1962
+d	Lapita culture|Tuʻi Tonga Empire|Kingdom of Tonga|Samoans|Kingdom of Tahiti|Rapa Nui|Moai|Kingdom of Hawaii|Native Hawaiians|Hawaiian|Hawaiian religion|Kamehameha I|Liliʻuokalani|Honolulu|Māori|Te Rauparaha|Hongi Hika|Māori King movement|Mau movement
+p	Seru Epenisa Cakobau|Saudeleur dynasty|Chamorro people|New Zealand
+k	\bPolynesia|\bMāori\b|\bMaori\b|\bHawaiian Kingdom\b|\bKingdom of Hawai|\bTongan?\b|\bSamoa|\bTahiti|\bRapa Nui\b|\bEaster Island\b|\bMarquesas\b|\bAotearoa\b
+-	tupou-vi|helen-clark|gaston-flosse|oscar-temaru|moruroa
