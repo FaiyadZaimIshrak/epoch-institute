@@ -312,3 +312,299 @@ p	Byzantine Empire|Great Moravia|Republic of Ragusa|Principality of Wallachia|Ba
 h	dulo-clan|nemanjic-dynasty|trpimirovic-dynasty|balsic-noble-family
 k	(?<!Volga )\bBulgar|\bSerbi|\bCroat|\bBosnia|Cyrillic|Glagolitic
 -	yugoslavia|bor-serbia
+
+@mesopotamian	The Mesopotamian World	Ancient Near East	mesopotamia
+motto	Where some of the first writing was pressed into clay
+source
+intro	In the land between the Tigris and the Euphrates the cities of Sumer, among them Uruk and Ur, produced some of the earliest writing around 3300 BCE, the cuneiform script and the first literature. Sargon of Akkad brought the city-states under a single ruler around 2334 BCE, and Babylon and Assyria followed as the great powers of the region until Cyrus the Great took Babylon in 539 BCE.
+label	Here the Mesopotamian world runs from the first cities of Sumer to the fall of Babylon in 539 BCE: the city-states, empires, gods, texts and rulers of ancient Iraq and its neighbours, gathered as historians group them.
+span	-3500	-539
+d	Akkadian Empire|Neo-Sumerian Empire|Assyrian Empire|Babylonian Empire|Chaldean Empire|Uruk|Ur|Lagash|Mari|Sumerian|Akkadian|Mesopotamian religion|Epic of Gilgamesh|Code of Hammurabi|Hammurabi|Babylon|Nineveh|Ishtar Gate|Nebuchadnezzar II|Enheduanna
+p	Ubaid culture|Ebla|Elamite Confederation|Mitanni Empire|Susa|Aramaic
+k	\bSumer(ian)?s?\b|\bAkkad(ian)?\b|\bAssyria(n)?s?\b|\bBabylon(ia|ian)?s?\b|\bcuneiform\b|\bziggurat\b|\bMesopotamia
+
+@hittite	The Hittite and Anatolian World	Ancient Near East	-
+motto	A peace treaty with Egypt, kept in both kings’ copies
+source
+intro	From their capital Hattusa the Hittites were ancient Anatolia’s dominant power and early workers of iron. After their battle with Egypt at Kadesh in 1274 BCE the two rivals concluded, around 1259 BCE, the earliest peace treaty surviving in both sides’ versions. When the Hittite kingdom fell, Phrygia under King Midas and then Lydia, where the first coins were probably struck, ruled the west of the peninsula.
+label	Here the Hittite and Anatolian world runs from the Hittite Old Kingdom to the fall of Lydia to Persia: the kingdoms, gods, rulers and battles of Bronze and Iron Age Anatolia, gathered as historians group them.
+span	-1650	-546
+d	Hittite Empire|Hittite religion|Kingdom of Lydia|Kingdom of Phrygia|Battle of Kadesh
+p	Mitanni Empire|Kingdom of Urartu|Kingdom of Ugarit|Assyrian Empire|Egyptian Empire New Kingdom
+k	\bHittites?\b|\bHattusa\b|\bLydia(n)?s?\b|\bPhrygia(n)?s?\b|\bLuwian\b|Neo-Hittite
+
+@israel	Ancient Israel and Judah	Ancient Near East	-
+motto	The hill kingdoms where the Hebrew Bible took shape
+source
+intro	The Bible remembers a united monarchy of Saul, David and Solomon, whose scale historians still debate. Two kingdoms followed: Israel in the north, ruled from Samaria and destroyed by Assyria in 722 BCE, and Judah in the south, ruled from Jerusalem by the House of David, whose fall and exile shaped the Hebrew Bible, the scriptures the Israelites composed and edited over several hundred years.
+label	Here the world of ancient Israel and Judah runs from the Israelites of the Iron Age to the end of the Jewish revolts against Rome in 135 CE: the kingdoms, rulers, prophets, texts and places of those centuries, gathered as historians group them. Later Jewish history belongs to other pages.
+span	-1200	135
+d	United Kingdom of Israel|Kingdom of Judah|Kingdom of Israel|Hebrew|Hebrew Bible|Dead Sea Scrolls
+p	Judaism|Abraham|Moses|Jerusalem|Edom|Samaritanism|Talmud
+h	house-of-david|hasmonean-dynasty
+k	\bIsraelites?\b|\bJudah\b|\bJudaea\b|\bJudea\b|\bHasmonean|\bMaccabe|\bSamaria\b|\bHebrew Bible\b
+
+@persian	Ancient Persia	Ancient Near East	persia
+motto	A king’s story carved in a cliff in three languages
+source
+intro	The Medes, often called the first Iranian empire, helped bring down Assyria; Cyrus the Great then founded the Achaemenid Persian Empire, the largest the world had yet seen, stretching from the Balkans and Egypt to the Indus. After Alexander’s conquest the Parthians held the Silk Road between Rome and China, and the Sasanians, the last great pre-Islamic Persian empire, rivalled Rome and Byzantium for four centuries.
+label	Here ancient Persia runs from the Medes to the end of the Sasanian Empire in the 7th century: the empires, kings, faith, languages and monuments of pre-Islamic Iran, gathered as historians group them.
+span	-700	651
+d	Median Empire|Achaemenid Empire|Parthian Empire|Sasanian Empire|Persian|Middle Persian|Zoroastrianism|Avesta|Zoroaster|Cyrus the Great|Darius the Great|Persepolis|Ctesiphon|Cyrus Cylinder|Behistun Inscription
+p	Susa|Elamite Confederation|Seleucid Empire|Manichaeism|Battle of Gaugamela|Battle of Carrhae|Battle of al-Qadisiyyah|Shahnameh
+k	\bAchaemenids?\b|\bSasanians?\b|\bSassanids?\b|\bParthians?\b|\bArsacids?\b|\bMedes\b|\bMedian\b
+
+@caliphates	The Arab Caliphates	Islamic Caliphates & Middle East	islamic
+motto	From Medina to the House of Wisdom in Baghdad
+source
+intro	After Muhammad’s death in 632 the Rashidun caliphs conquered Syria, Egypt, Iraq and the Sasanian Empire in one of the fastest expansions in history. The Umayyads, ruling from Damascus, stretched the empire from Spain to the Indus and made Arabic the language of government; from 750 the Abbasids ruled from Baghdad, home of the House of Wisdom, where scholars built on Greek, Persian and Indian learning, until the Mongols took the city in 1258.
+label	Here the world of the Arab caliphates runs from Muhammad’s Medina to the Mongol sack of Baghdad in 1258: the caliphs, cities, battles, scholars and works of those centuries, gathered as historians group them.
+span	610	1258
+d	Rashidun Caliphate|Umayyad Caliphate|Abbasid Caliphate|Muhammad|Ali ibn Abi Talib|Quran|Harun al-Rashid|One Thousand and One Nights|Baghdad|Battle of Badr|Battle of Uhud|Battle of the Yarmuk|Battle of al-Qadisiyyah|Battle of Karbala|Dome of the Rock|Siege of Baghdad (1258)
+p	Islam|Arabic|Mecca|Medina|Damascus|Fatimid Caliphate|Buyid dynasty|Aghlabid emirate|Tulunid emirate|Avicenna|The Canon of Medicine|Kairouan|Fustat
+k	\bUmayyads?\b|\bAbbasids?\b|\bRashidun\b
+
+@crusader	The Crusader States	Islamic Caliphates & Middle East	knights
+motto	Western knights who held Jerusalem for 88 years
+source
+intro	The Seljuk advance into Anatolia prompted the Byzantine appeal for help that launched the First Crusade, which took Jerusalem in 1099. The Kingdom of Jerusalem, the principal Crusader state, held the city until Saladin destroyed the crusaders’ army at Hattin in 1187 and took it back, and it ended when the Mamluks took Acre in 1291.
+label	Here the Crusader states run from the First Crusade to the fall of Acre in 1291: the kingdoms, orders, rulers, opponents and battles of the Levant in those years, and of the Latin states founded in Greece after 1204, gathered as historians group them.
+span	1095	1291
+d	Kingdom of Jerusalem|Siege of Jerusalem (1099)|Battle of Hattin
+p	Saladin|Ayyubid Empire|Zengid dynasty|Seljuk Empire|Mamluk Sultanate|Armenian Kingdom of Cilicia|Battle of Myriokephalon|Jerusalem
+k	\b(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth) Crusade\b|\bCrusader states?\b|\bKnights Templar\b|\bTemplars\b|\bKnights Hospitaller\b|\bCounty of Edessa\b|\bCounty of Tripoli\b|\bPrincipality of Antioch\b|\bOutremer\b
+-	wendish-crusade|order-of-calatrava
+
+@ottoman	The Ottoman World	Islamic Caliphates & Middle East	ottomans
+motto	Six centuries of sultans on three continents
+source
+intro	The Ottoman Empire lasted over six centuries, from about 1299 to 1922. Mehmed II took Constantinople in 1453, and under Suleiman the Magnificent the empire ruled across three continents, its civilisation ranging from Sinan’s mosques to a developed imperial administration. The reforms of the Tanzimat and the revolution of the Young Turks came in its last century.
+label	Here the Ottoman world runs from the first sultans in Anatolia to the end of the empire in 1922: the sultans, provinces, cities, wars, buildings and reforms of six centuries, gathered as historians group them.
+span	1299	1922
+d	Ottoman Empire|Ottoman Turkish|Suleiman the Magnificent|Mehmed II|Hürrem Sultan|Süleymaniye Mosque|Tanzimat|Young Turks|Ottoman Egypt
+p	Regency of Algiers|Sultanate of Rum|Mustafa Kemal Atatürk|Republic of Turkey
+h	ottoman-dynasty
+k	\bOttomans?\b|\bJanissar(y|ies)\b|\bSublime Porte\b
+
+@turkic	The Turkic World	Central & East Asia	-
+motto	Khagans who carved their deeds in runes on stone
+source
+intro	The First Turkic Khaganate, founded in 552 when Bumin destroyed the Rouran, was the first state to use the word “Türk” as an identity. Its khagans left the earliest Turkic writing, carved in a runic alphabet on stone monuments in Mongolia. Uyghurs, Khazars and Karakhanids followed, and the Seljuk Turks took Baghdad in 1055, defeated the Byzantines at Manzikert in 1071 and advanced into Anatolia.
+label	Here the Turkic world runs from the First Turkic Khaganate to the end of the Seljuk Sultanate of Rum: the khaganates, sultanates, rulers and writings of the early Turkic peoples, gathered as historians group them.
+span	552	1308
+d	Gokturk Empire|Old Turkic|Uyghur Khaganate|Khazar Khaganate|Kara-Khanid Khanate|Seljuk Empire|Sultanate of Rum|Battle of Manzikert
+p	Tengrism|Rouran Khaganate|Ghaznavid Empire|Khwarazmian Empire|Battle of Myriokephalon|Sogdians
+k	\bGöktürks?\b|\bGokturks?\b|\bSeljuks?\b|\bSeljuq|\bUyghur|\bKhazars?\b|\bOghuz\b|\bKarakhanid|\bKara-Khanid
+
+@steppe	The Peoples of the Steppe	Central & East Asia	-
+motto	Riders whose kings were buried in mounds of gold
+source
+intro	For more than a thousand years horse nomads ruled the grasslands from the Black Sea to Mongolia. The Scythians and the Saka, Iranian-speaking mounted archers, buried their kings in great mounds rich in gold; the Xiongnu raided Han China and took tribute from it; and the Huns drove the Goths into the Roman Empire from 370 and under Attila invaded Gaul and Italy.
+label	Here the peoples of the steppe run from the Scythians to the khaganates of the 6th century: the nomad peoples, confederations, rulers and burial mounds of the Eurasian grasslands, gathered as historians group them. The Turks and Mongols have worlds of their own.
+span	-900	600
+d	Scythians|Saka|Xiongnu Empire|Southern Xiongnu|Yuezhi|Hunnic Empire|Alans|Xianbei|Rouran Khaganate
+p	Nomadic confederation|Sogdians|Tocharians|Hephthalite Empire|Kushan Empire
+k	\bScythians?\b|\bSarmatians?\b|\bXiongnu\b|\bHuns\b|\bHunnic\b|\bAttila\b|\bCimmerians?\b|\bkurgans?\b
+
+@mongol	The Mongol World	Central & East Asia	mongols
+motto	Riders of the steppe who built the largest land empire
+source
+intro	Temüjin united the Mongol tribes by 1206 as Genghis Khan, and he and his heirs built the largest contiguous land empire in history. It divided into the Golden Horde, the Chagatai Khanate, the Ilkhanate of Persia and Kublai Khan’s Yuan dynasty in China, and its peace, the Pax Mongolica, allowed trade and exchange across Eurasia on a new scale.
+label	Here the Mongol world runs from Genghis Khan’s rise to the end of the Golden Horde: the khans, khanates, conquests, cities and writings of the Mongol empire and its heirs, gathered as historians group them.
+span	1206	1502
+d	Mongol Empire|Golden Horde|Ilkhanate|Chagatai Empire|Yuan Dynasty|Genghis Khan|Kublai Khan|Sorghaghtani Beki|Karakorum|Siege of Baghdad (1258)
+p	Mongolian|Battle of Ain Jalut|Battle of Yamen|Khwarazmian Empire|Timurid Empire|Timur|Tengrism
+h	borjigin
+k	\bMongols?\b|\bGolden Horde\b|\bIlkhan|\bChagatai\b|\bJochid
+-	majapahit-empire
+
+@egyptian	Ancient Egypt	Egypt & North Africa	egypt
+motto	Three thousand years of pharaohs on the Nile
+source
+intro	For more than three thousand years the religion of the pharaohs worshipped Ra, Osiris, Isis, Amun and hundreds of other gods and built pyramids, temples and tombs in the hope of eternal life. In the Old Kingdom god-kings ruling from Memphis raised the pyramids of Giza; in the New Kingdom warrior pharaohs such as Thutmose III and Ramesses II expanded into Nubia and the Levant. The Ptolemies, heirs of one of Alexander’s generals, were the last dynasty, ending with Cleopatra.
+label	Here ancient Egypt runs from the first dynasties to the death of Cleopatra in 30 BCE: the kingdoms, pharaohs, gods, monuments and texts of the Nile valley, gathered as historians group them.
+span	-3100	-30
+d	Old Kingdom of Egypt|Middle Kingdom of Egypt|Egyptian Empire New Kingdom|Ancient Egyptian|Ancient Egyptian religion|Great Pyramid of Giza|Great Sphinx of Giza|Book of the Dead|Ramesses II|Hatshepsut|Akhenaten|Nefertiti|Karnak|Abu Simbel|Tomb of Tutankhamun|Ptolemaic Empire|Cleopatra|Rosetta Stone
+p	Battle of Kadesh|Kushite Empire|Alexandria|Roman Egypt|Coptic
+h	eighteenth-dynasty-of-egypt
+k	[Dd]ynasty of Egypt\b|\b[Pp]haraohs?\b|\bPtolemaic\b|\bEgyptian hieroglyph
+-	maya-script|karabel-relief|cinekoy-inscription|earth-s-circumference
+
+@nubian	The Nubian World	Egypt & North Africa	-
+motto	Kings of Kush who ruled Egypt as pharaohs
+source
+intro	Nubia, the Nile valley from southern Egypt to northern Sudan, was home to some of Africa’s earliest kingdoms. Kerma grew to rival Egypt from about 2500 BCE; the Kingdom of Kush outlasted Egypt’s own empire, its kings ruled Egypt as the 25th Dynasty for nearly a century, and its later capital, Meroë, became a centre of iron production. The Christian kingdom of Makuria halted the Arab advance up the Nile and flourished for some seven centuries.
+label	Here the Nubian world runs from the Kerma culture to the end of the Christian kingdoms of the Nile: the kingdoms, kings, towns and temples of ancient and medieval Nubia, gathered as historians group them.
+span	-2500	1504
+d	Kerma culture|Kushite Empire|Nubians|Makuria|Alodia|Meroë
+p	Egyptian Empire New Kingdom|Funj Sultanate|Aksumite Empire|Coptic
+h	twenty-fifth-dynasty-of-egypt
+k	\bNubians?\b|(?<!Hindu )\bKush(ite)?s?\b|\bMeroitic\b|\bNapata\b|\bMakuria\b|\bAlodia\b|\bDongola\b
+-	africa
+
+@maghreb	The Berber Maghreb	Egypt & North Africa	-
+motto	Desert reformers who founded Marrakesh
+source
+intro	The Berber kingdom of Numidia, united under Masinissa, was Rome’s ally and then its enemy in North Africa. After the Arab conquest Berber dynasties ruled the Maghreb: the Almoravids, religious reformers from the Sahara who united the Maghreb and al-Andalus; the Almohads, whose court patronised Averroes; and from the 13th century the Marinids, Zayyanids and Hafsids, who divided their realm.
+label	Here the Berber Maghreb runs from Numidia to the Saadi sultans of Morocco: the kingdoms, dynasties, cities and scholars of North Africa west of Egypt, gathered as historians group them.
+span	-300	1659
+d	Numidia|Almoravid Empire|Almohad Caliphate|Marinid Sultanate|Hafsid Sultanate|Zayyanid Kingdom of Tlemcen|Idrisid dynasty|Rustamid imamate|Hammadid emirate|Wattasid Sultanate|Saadi Sultanate|Yusuf ibn Tashfin|Kairouan
+p	Ibn Khaldun|Averroes|Garamantian Empire|Tuareg|Aghlabid emirate|Fatimid Caliphate|Kingdom of Morocco
+h	marinid-dynasty|hafsid-dynasty
+k	\bBerbers?\b|\bAmazigh|\bAlmoravids?\b|\bAlmohads?\b|\bMarinids?\b|\bHafsids?\b|\bZayyanids?\b|\bNumidian?s?\b
+-	kingdom-of-aragon
+
+@ethiopian	The Ethiopian World	Sub-Saharan Africa	africa
+motto	Eleven churches carved whole from the rock at Lalibela
+source
+intro	Aksum controlled the Red Sea trade routes and was among the first states to adopt Christianity; several of its towering granite stelae still stand. In the highlands that followed, eleven churches were carved from the rock at Lalibela, the kings traced their line to Solomon, and Ge’ez was the language of the church. In 1896 the victory over Italy at Adwa made the Ethiopian Empire a symbol of African independence against colonialism.
+label	Here the Ethiopian world runs from Aksum to the end of the monarchy in 1974: the kingdoms, rulers, churches, texts and battles of the Ethiopian highlands, gathered as historians group them.
+span	100	1974
+d	Aksumite Empire|Ethiopian Empire|Ge'ez|Kebra Nagast|Rock-hewn churches of Lalibela|Gondar|Menelik II|Taytu Betul|Haile Selassie|Battle of Adwa|Addis Ababa
+p	Adal Sultanate|Sultanate of Ifat|Harar|Himyarite Kingdom|Kingdom of Saba
+h	solomonic-dynasty
+k	\bAksum(ite)?\b|\bAxum\b|\bEthiopian?s?\b|\bAbyssinia|\bZagwe\b
+-	isaias-afwerki|africa
+
+@swahili	The Swahili Coast	Sub-Saharan Africa	-
+motto	Island towns grown rich on gold shipped through Sofala
+source
+intro	The merchant towns of the East African coast traded across the Indian Ocean, and their Bantu language, Swahili, was enriched by centuries of that trade. Kilwa led the southern coast, growing rich on gold shipped through Sofala until a Portuguese fleet sacked it in 1505; Mombasa and Malindi rose on the northern coast, and the Omani sultanate of Zanzibar became the commercial capital of East Africa and its greatest slave and clove market.
+label	Here the Swahili coast runs from the first merchant towns to the end of the Sultanate of Zanzibar: the towns, sultanates, traders and travellers of the coast from Somalia to Mozambique, gathered as historians group them.
+span	800	1964
+d	Kilwa Sultanate|Mombasa|Malindi|Sultanate of Zanzibar|Swahili
+p	Ajuran Sultanate|Ibn Battuta|Zheng He|German East Africa
+k	\bSwahili\b|\bKilwa\b|\bZanzibar\b|\bMombasa\b|\bMalindi\b|\bLamu\b|\bSofala\b|\bPemba\b
+-	samia-suluhu-hassan|pemba-mozambique|east-africa
+
+@great-lakes	The Great Lakes Kingdoms	Sub-Saharan Africa	-
+motto	Kingdoms of long-horned cattle and sacred kings
+source
+intro	In the hills between the great lakes of East Africa several kingdoms grew strong before colonial rule. Bunyoro-Kitara was once the dominant power and resisted British conquest under King Kabalega; Buganda, the largest and most centralised, gave its name to Uganda; Ankole was famous for its long-horned herds; and Rwanda and Burundi were sacred kingships ruled by the mwami.
+label	Here the Great Lakes kingdoms run from the earliest remembered kings to the end of the monarchies in the 1960s: the kingdoms, rulers and peoples of present-day Uganda, Rwanda and Burundi, gathered as historians group them.
+span	1300	1967
+d	Kingdom of Buganda|Kingdom of Rwanda|Kingdom of Ankole|Kingdom of Bunyoro|Kingdom of Burundi
+p	Uganda|Rwanda|German East Africa
+k	\bBuganda\b|\bBunyoro\b|\bAnkole\b|\bKabaka\b|\bmwami\b|\bBusoga\b|\bKitara\b
+-	luwero-triangle|democratic-party-uganda
+
+@kongo	Kongo and Angola	Sub-Saharan Africa	africa
+motto	A queen who fought Portugal for three decades
+source
+intro	The Kingdom of Kongo was among Africa’s most developed states, with a royal bureaucracy, written records after Portuguese contact and diplomatic relations with the Vatican. To its south the Mbundu kingdom of Ndongo, whose royal title ngola gave Angola its name, fought Portuguese conquest for three decades under Queen Njinga; inland, the Luba and Lunda empires ruled the savanna.
+label	Here the world of Kongo and Angola runs from the Kingdom of Kongo to the end of the old kingdoms under colonial rule: the kingdoms, rulers, towns and wars of west-central Africa, gathered as historians group them.
+span	1390	1914
+d	Kongo Empire|Kingdom of Ndongo|Nzinga of Ndongo and Matamba|Kingdom of Loango|Portuguese Angola|Luba Empire|Lunda Empire
+p	Congo Free State
+k	\bKongo\b|\bNdongo\b|\bMatamba\b|\bMbundu\b|\bLoango\b|\bLuba\b|\bLunda\b|\bImbangala\b
+
+@zimbabwe	The Zimbabwe Plateau	Sub-Saharan Africa	africa
+motto	A gold rhinoceros and the walls of Great Zimbabwe
+source
+intro	Mapungubwe, ruled from a hilltop above the Limpopo, is famed for the gold rhinoceros in its royal graves. The Shona kingdom that followed built Great Zimbabwe, the largest precolonial stone city in southern Africa, and grew rich on plateau gold traded to the coast. The Mutapa Empire, founded around 1430, and later the Rozvi controlled that trade with Swahili and then Portuguese merchants.
+label	Here the Zimbabwe plateau runs from Mapungubwe to the end of the Rozvi Empire: the kingdoms, stone towns, rulers and trade of the lands between the Limpopo and the Zambezi, gathered as historians group them.
+span	1075	1866
+d	Kingdom of Mapungubwe|Kingdom of Zimbabwe|Great Zimbabwe|Mutapa Empire|Rozvi Empire
+k	\bShona\b|\bMutapa\b|\bMonomotapa\b|\bRozvi\b|\bMapungubwe\b|\bGreat Zimbabwe\b|\bTorwa\b|\bKhami\b
+-	bara-sona-mosque
+
+@yoruba	The Yoruba World	Sub-Saharan Africa	africa
+motto	The holy city of Ife and its lifelike bronze heads
+source
+intro	The Yoruba of Nigeria, Benin and Togo trace their origin to Ile-Ife, the holy city of the Ooni, whose naturalistic bronze, stone and terracotta sculptures of 1200 to 1400 made it the sacred and artistic centre of Yorubaland. The Oyo Empire became the dominant Yoruba state, with a constitutional system that could depose an unpopular ruler, and in the 19th century Ibadan grew from a war camp into the centre of an empire.
+label	Here the Yoruba world runs from Ife to the end of the Yoruba wars in the 19th century: the kingdoms, cities, rulers, gods and art of Yorubaland, gathered as historians group them.
+span	500	1900
+d	Yoruba people|Yoruba religion|Kingdom of Ife|Ife|Oyo Empire|Ibadan
+p	Benin Empire|Benin Bronzes|Kingdom of Dahomey
+k	\bYoruba\b|\bOyo\b|\bIfe\b|\bOoni\b|\borishas?\b|\bEgba\b|\bIjebu\b
+-	africa
+
+@akan	Akan and Asante	Sub-Saharan Africa	africa
+motto	A Golden Stool that held the soul of a nation
+source
+intro	The Akan of Ghana and Ivory Coast, who trace descent through the mother’s line, built gold-trading states in the forest such as Bono, Adanse and Asante. From Kumasi the Ashanti Empire grew rich in gold and kept the sacred Golden Stool as the symbol of the nation’s soul; its resistance to British rule lasted most of the 19th century, and in 1900 Yaa Asantewaa led the War of the Golden Stool.
+label	Here the Akan world runs from the first forest states to the annexation of Asante and the colony that followed: the states, rulers, wars and arts of the Akan peoples, gathered as historians group them.
+span	1200	1957
+d	Akan people|Ashanti Empire|Kumasi|Yaa Asantewaa
+p	Gold Coast Colony|Kingdom of Dagbon
+k	\bAkan\b|\bAsante\b|\bAshanti\b|\bFante\b|\bAsantehene\b|\bDenkyira\b|\bkente\b|\badinkra\b
+-	africa
+
+@hausa	Hausa and Sokoto	Sub-Saharan Africa	-
+motto	Indigo cloth of Kano and a reformer’s caliphate
+source
+intro	For eight centuries the walled Hausa city-kingdoms between the Niger and Lake Chad dominated the crafts and trade of the central Sudan; Kano, the largest, traded its indigo-dyed cloth and leather across the Sahara. In the 19th century the reformer Usman dan Fodio founded the Sokoto Caliphate, one of Africa’s largest states of its time, spanning much of present-day Nigeria.
+label	Here the Hausa world runs from the first walled city-kingdoms to the British conquest of Sokoto in 1903: the kingdoms, cities, rulers and scholars of northern Nigeria and its neighbours, gathered as historians group them.
+span	1000	1903
+d	Hausa kingdoms|Kingdom of Kano|Hausa people|Sokoto Caliphate|Usman dan Fodio
+p	Kanem-Bornu Empire|Fula people|Songhai Empire
+k	\bHausa\b|\bSokoto\b|\bKano\b|\bKatsina\b|\bZaria\b|\bZazzau\b|\bGobir\b
+-	kano-state
+
+@ancient-india	Ancient India	South & Southeast Asia	india
+motto	After the Kalinga war, an emperor carved his edicts in stone
+source
+intro	The Vedic civilisation of the northern subcontinent composed the Vedas, whose rituals, gods and social order became one of the main foundations of later Hindu traditions. From Magadha the Maurya Empire came to rule most of the subcontinent; Ashoka embraced Buddhism after the bloody Kalinga war and had his edicts inscribed across his lands, the earliest written and datable texts from India. The Gupta period, often called India’s classical age, saw Aryabhata’s astronomy and Kalidasa’s Sanskrit works.
+label	Here ancient India runs from the Vedic age to the end of the Gupta Empire: the kingdoms, rulers, scriptures, epics and monuments of the northern subcontinent, gathered as historians group them.
+span	-1500	550
+d	Vedic civilisation|Vedic religion|Kingdom of Magadha|Maurya Empire|Gupta Empire|Ashoka|Chandragupta Maurya|Edicts of Ashoka|Arthashastra|Pataliputra|Rigveda|Upanishads|Mahabharata|Ramayana|Sanchi
+p	Indus Valley Civilisation|Painted Grey Ware culture|The Buddha|Mahavira|Sanskrit|Taxila|Indo-Greek Kingdom|Kushan Empire|Satavahana dynasty|Battle of the Hydaspes|Ajanta Caves|Panchatantra
+k	\bMauryan?s?\b|\bGupta Empire\b|\bGuptas\b|\bVedic\b|\bMagadha\b|\bMahajanapadas?\b|\bNanda (dynasty|Empire)\b|\bShunga
+-	mauryas-of-konkan|india
+
+@tamil	The Tamil South	South & Southeast Asia	-
+motto	Chola fleets that raided across the sea to Srivijaya
+source
+intro	Sangam-age Tamilakam, the ancient Tamil country of southern India, was ruled by the Chera, Chola and Pandya dynasties and is known above all from the classical Tamil poems of the Sangam corpus. The Pallavas of Kanchipuram created the rock-cut temples of Mamallapuram, and the Imperial Cholas, founded in the Kaveri valley in 848, ruled southern India under Rajaraja I and Rajendra I and raided Srivijaya across the sea.
+label	Here the Tamil south runs from the Sangam age to the last Pandyan kings: the dynasties, poets, temples, cities and fleets of the Tamil-speaking lands, gathered as historians group them.
+span	-300	1650
+d	Sangam-age Tamilakam|Tamil|Pallava dynasty|Chola Empire|Later Pandyan Empire|Madurai|South Indian megalithic culture
+p	Vijayanagara Empire|Srivijaya Empire|Anuradhapura|Bhakti movement
+h	chola-dynasty
+k	\bTamils?\b|\bCholas?\b|\bPandyas?\b|\bPandyan\b|\bPallavas?\b|\bCheras?\b|\bSangam\b
+
+@deccan	The Deccan	South & Southeast Asia	-
+motto	Where Hampi rivalled the largest cities of its age
+source
+intro	The Deccan plateau of peninsular India was the seat of a long line of empires. The Satavahanas linked the west-coast ports to the Bay of Bengal; the Chalukyas, the Rashtrakutas, who carved the Kailasa temple at Ellora, and the Hoysalas followed; and the Bahmani Sultanate fought a long rivalry with Vijayanagara, whose capital at Hampi was among the largest and richest cities of the 15th and 16th centuries.
+label	Here the Deccan runs from the Satavahanas to the fall of Mysore in 1799: the empires, sultanates, rulers, temples and cities of the plateau, gathered as historians group them.
+span	-200	1799
+d	Satavahana dynasty|Chalukyas of Badami|Rashtrakuta dynasty|Western Chalukya Empire|Hoysala Empire|Vijayanagara Empire|Bahmani Sultanate|Bijapur Sultanate|Kingdom of Mysore (1399-1799)
+p	Maratha Empire|Shivaji|Hyderabad State|Ajanta Caves|Chola Empire
+h	chalukya-dynasty
+k	\bDeccan\b|\bChalukyas?\b|\bRashtrakutas?\b|\bHoysalas?\b|\bVijayanagara\b|\bBahmani\b|\bBijapur\b|\bGolconda\b|\bHampi\b|\bAdil Shahi?\b|\bQutb Shahi\b|\bNizam Shahi\b
+
+@mughal	The Mughal World	South & Southeast Asia	india
+motto	A prince from Fergana whose heirs built the Taj Mahal
+source
+intro	Babur, a Timurid prince of Fergana who had lost his Central Asian lands, founded the Mughal Empire in northern India in 1526 and left a memoir, the Baburnama. At their height his successors ruled most of the Indian subcontinent with a syncretic culture; Akbar turned a fragile conquest into a stable empire, and Shah Jahan built the Taj Mahal. In 1858 the British exiled the last emperor, Bahadur Shah II.
+label	Here the Mughal world runs from Babur’s victory at Panipat in 1526 to the exile of the last emperor in 1858: the emperors, cities, buildings, battles and court of Mughal India, gathered as historians group them.
+span	1526	1858
+d	Mughal Empire|Babur|Akbar|Nur Jahan|Taj Mahal|Agra|Second Battle of Panipat
+p	Delhi|Lahore|Delhi Sultanate|Timurid Empire|Sikh Empire|Maratha Empire|Third Battle of Panipat|Battle of Plassey
+k	\bMughals?\b|\bMoghuls?\b
+-	india
+
+@armenian	The Armenian World	Islamic Caliphates & Middle East	-
+motto	An alphabet of its own, written since about 405
+source
+intro	Urartu, the mountain kingdom of Lake Van, was Assyria’s great northern rival; later the Artaxiad kings of Greater Armenia, under Tigranes the Great, briefly ruled from the Caucasus to Syria. Armenian, an Indo-European language forming a branch of its own, has been written since about 405 in Mesrop Mashtots’s alphabet, and in the Middle Ages the Armenian Kingdom of Cilicia ruled on the Mediterranean coast.
+label	Here the Armenian world runs from Urartu to the end of the Kingdom of Cilicia in 1375: the kingdoms, rulers, church, writings and places of the Armenian highlands and Cilicia, gathered as historians group them.
+span	-860	1375
+d	Kingdom of Urartu|Kingdom of Armenia (Artaxiad)|Armenian|Armenian Kingdom of Cilicia
+p	Armenia|Kingdom of Georgia|Sasanian Empire|Parthian Empire
+h	bagratuni-dynasty
+k	\bArmenians?\b|\bUrartu|\bArtaxiad|\bCilician Armenia
+-	nagorno-karabakh
+
+@caucasus	The Georgian Caucasus	Islamic Caliphates & Middle East	-
+motto	The land of the Golden Fleece
+source
+intro	Colchis on the eastern Black Sea, land of Medea and the Golden Fleece to the Greeks, is reckoned the earliest Georgian state, and Kartli, the Iberia of the Greeks and Romans, adopted Christianity and laid the foundations of Georgian letters. Under David the Builder and Queen Tamar the united Kingdom of Georgia became the leading Christian power of the Caucasus; to the east Caucasian Albania and later the Shirvanshahs ruled on the Caspian side.
+label	Here the Georgian Caucasus runs from Colchis to the end of the Georgian kingdoms under Russia: the kingdoms, rulers, churches and peoples of the lands between the Black Sea and the Caspian, gathered as historians group them.
+span	-800	1810
+d	Kingdom of Colchis|Kingdom of Iberia|Kingdom of Georgia|Kingdom of Imereti|Georgian|Caucasian Albania|Shirvanshah State|Circassia
+p	Alans|Kingdom of Armenia (Artaxiad)|Empire of Trebizond|Georgia|Azerbaijan
+h	bagrationi-dynasty
+k	\bKartli\b|\bKakheti\b|\bImereti\b|\bColchis\b|\bShirvan|\bCircassians?\b|\bLazica\b
+-	barquq|qaitbay|ozdemir-pasha

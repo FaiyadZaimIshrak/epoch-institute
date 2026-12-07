@@ -4378,6 +4378,18 @@ the rest follow in waves by region, each world read with --show before it ships.
     and the Blue Riband through Hamburg, Bayreuth through Norse religion): read the undated list of every world and put
     them in `-`;
   - the Kids themes are a fixed list in the tool (KIDS): add a theme there before a world names it.
+- **Wave 2, the Near East, Africa and South Asia (7 Dec 2026; 53 worlds):** mesopotamian, hittite, israel ("Ancient Israel
+  and Judah", to 135 CE), persian (ancient, to 651), caliphates (to 1258), crusader, ottoman, turkic, steppe, mongol,
+  egyptian, nubian, maghreb, ethiopian, swahili, great-lakes, kongo, zimbabwe, yoruba, akan, hausa, ancient-india, tamil,
+  deccan, mughal, armenian, caucasus. Every line was checked against a profile's own teaser (the Ottomans ruled on THREE
+  continents; Njinga fought Portugal for three decades). What the read found: "Kush" also stands in "Hindu Kush"
+  (`(?<!Hindu )`); "hieroglyph" brought the Maya and Luwian scripts into Egypt (now "Egyptian hieroglyph"); "Crusade"
+  brings the Fourth Crusade's Latin states in Greece (the label says so) and the Northern crusades (named "First …
+  Ninth Crusade" only); "Circassians" brought the Mamluk sultans; "Pemba" a town in Mozambique; and the undated
+  "Africa" and "India" joined through the peoples' profiles: `-` them. A span reaching to the 1970s brings present-day
+  leaders (Isaias Afwerki, Samia Suluhu Hassan): read the people born after 1940. Left for wave 3: China, Japan, Tibet,
+  the Silk Road, Vietnam, Thai and Burmese, Khmer, Malay and Indonesian, Aztec, Andean, Native North America, Caribbean,
+  Polynesian; Rajput and Maratha are still too thin.
 - **Wiring:** .htaccess (/worlds → /worlds/), deploy.sh GENERATED, split-css GENERATED, check-site FOLDERS, crawl-static,
   lib.js KINDS, the pages sitemap (the index and every world), SEARCH_PAGES (the index and a row per world from worlds.tsv),
   llms.txt, a card in the Places group of Explore Everything, the Places menu ("Worlds of History" took the place of
