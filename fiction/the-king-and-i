@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The King and I (1951): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Rodgers and Hammerstein's 1951 musical of Anna Leonowens at the court of King Mongkut of Siam in the 1860s. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The King and I (1951): The Real History, Fact and Fiction">
+<meta property="og:description" content="Rodgers and Hammerstein's 1951 musical of Anna Leonowens at the court of King Mongkut of Siam in the 1860s. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/the-king-and-i">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-king-and-i.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-king-and-i.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/the-king-and-i">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"The King and I"}]},{"@type":"Article","headline":"The King and I","description":"Rodgers and Hammerstein's 1951 musical of Anna Leonowens at the court of King Mongkut of Siam in the 1860s. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/the-king-and-i","mainEntityOfPage":"https://the-epoch-institute.org/fiction/the-king-and-i","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The King and I"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-king-and-i.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">The King and I</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20King%20and%20I.png" alt="The King and I" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Musical · South &amp; Southeast Asia</p>
+        <h1 class="profile-detail-name">The King and I</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1951</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Richard Rodgers, composer; Oscar Hammerstein, who wrote the book and lyrics; <a class="enc-link" href="/encyclopedia/jerome">Jerome</a> Robbins, choreographer; John van Druten, director of the original production</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A two-act stage musical based on Margaret Landon's novel Anna and the King of Siam (1944); the original Broadway run lasted 1,246 performances</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/bangkok">Bangkok</a>, Siam, from 1862 until the death of the King</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The memoirs of Anna Leonowens, governess to the children of King <a class="enc-link" href="/encyclopedia/mongkut">Mongkut</a> of Siam, as retold in Landon's novel</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Getting to Know You; Hello, Young Lovers; Shall We Dance?; Something Wonderful; A Puzzlement; The Small House of Uncle Thomas; Yul Brynner's shaven-headed King; its ban in <a class="enc-link" href="/encyclopedia/thailand">Thailand</a></span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Rodgers and Hammerstein built the musical on Margaret Landon's novel of 1944, itself a fictionalised version of Anna Leonowens's memoirs of the Siamese court.</li><li>Its most radical change from the novel was to have the King die at the end, and it presents him more sympathetically than the novel or the 1946 film did.</li><li>It won the Tony Award for Best Musical and ran for 1,246 performances, but Thai officials banned it in 1956 as offensive to their monarchy.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Yul Brynner played the King for 4,625 performances between 1951 and 1985, the last on 30 June 1985. He died on 10 October 1985.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1862</span><span class="rf-text">Anna Leonowens accepts King <a class="enc-link" href="/encyclopedia/mongkut">Mongkut</a>'s offer to teach the wives and children of his court</span></li><li><span class="rf-year">1868</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/mongkut">Mongkut</a> dies on 1 October of malaria caught on an eclipse expedition, and the fifteen-year-old <a class="enc-link" href="/encyclopedia/chulalongkorn">Chulalongkorn</a> succeeds him</span></li><li><span class="rf-year">1870</span><span class="rf-text">Leonowens publishes The English Governess at the Siamese Court, the first of two memoirs</span></li><li><span class="rf-year">1944</span><span class="rf-text">Margaret Landon publishes the novel Anna and the King of Siam</span></li><li><span class="rf-year">1951</span><span class="rf-text">The King and I opens at the St. James <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> on Broadway on 29 March, after a tryout in New Haven</span></li><li><span class="rf-year">1956</span><span class="rf-text">The film version is released, and Thai officials ban both film and musical</span></li><li><span class="rf-year">2015</span><span class="rf-text">A Broadway revival directed by Bartlett Sher wins the Tony Award for Best Revival of a Musical</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/chulalongkorn"><img src="/images/encyclopedia/chulalongkorn.jpg" alt="Chulalongkorn" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/chulalongkorn">Chulalongkorn</a></figcaption></figure>
+        <div class="profile-section-body"><p>In 1862 Anna Leonowens, a widowed British schoolteacher, arrives in <a class="enc-link" href="/encyclopedia/bangkok">Bangkok</a> with her young son Louis at the request of the King of Siam, who wants her to teach his many children and wives as part of his plan to modernise the country. The Kralahome, the King's prime minister, takes her to live in the palace, although her contract promises a separate house, and she and the King quarrel over the house and over her lessons. The King will take her advice only when she "guesses". Tuptim, a young wife sent to the King by <a class="enc-link" href="/encyclopedia/burma">Burma</a>, loves the scholar Lun Tha and stages a play, The Small House of Uncle Thomas, based on <a class="enc-link" href="/encyclopedia/uncle-toms-cabin">Uncle Tom's Cabin</a>, a book Anna had lent her. A British envoy is received in European style. Tuptim tries to flee with Lun Tha; he is found dead, and she is dragged off, swearing to kill herself. The King and Anna dance together but never speak their love. Anna is about to leave when she is called to the dying King's bedside. His son <a class="enc-link" href="/encyclopedia/chulalongkorn">Chulalongkorn</a> orders an end to kowtowing, and the King dies as Anna kneels beside him.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/mongkut"><img src="/images/encyclopedia/mongkut.jpg" alt="Mongkut" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/mongkut">Mongkut</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/mongkut">Mongkut</a> was born in 1804 and became a Buddhist monk in 1824. He stayed in the monastery for 27 years, founding the reformist <a class="enc-link" href="/encyclopedia/dhammayuttika-nikaya">Thammayut order</a> and studying <a class="enc-link" href="/encyclopedia/latin">Latin</a>, English and astronomy, until he took the throne in 1851 at the age of 47. As king he signed the <a class="enc-link" href="/encyclopedia/bowring-treaty">Bowring Treaty</a> of 1855, which limited import tax to 3 per cent and gave British subjects extraterritorial rights, and similar treaties with other powers followed. He hired missionaries to teach English to the princes and urged a European-style education.</p><p>Anna Leonowens was born in Ahmednagar, <a class="enc-link" href="/encyclopedia/india">India</a>, in 1831, and in 1862 accepted an offer made by the consul in <a class="enc-link" href="/encyclopedia/singapore">Singapore</a>, Tan Kim Ching, to teach the wives and children of Mongkut. The king wished to give them a modern Western education on scientific, secular lines, which earlier missionaries' wives had not provided. She served at court until 1867, first as a teacher and later as the King's language secretary. Mongkut studied Western astronomy and predicted the total solar eclipse of 18 August 1868. He and his son <a class="enc-link" href="/encyclopedia/chulalongkorn">Chulalongkorn</a> caught malaria on the expedition to watch it, and the king died on 1 October 1868. Chulalongkorn, then fifteen, succeeded him. He freed slaves by stages, from a law of 1874 to the Slave Abolition Act of 1905, and Siam remained independent.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>Hammerstein's most radical change from the novel was to have the King die at the end. In the musical Anna reaches his bedside and they are reconciled. Historically <a class="enc-link" href="/encyclopedia/mongkut">Mongkut</a> died on 1 October 1868 of malaria, about six weeks after the eclipse expedition, and Leonowens was away from Siam in 1868 and did not return.</p><p>In the musical Tuptim is captured and dragged off, and nothing more is heard of her. Landon's novel and the 1946 film have her tortured and burned at the stake with her partner, which the musical omits. Leonowens's sequel Romance of the Harem (1873) told of the torture and execution of a concubine named Tuptim; the story lacks independent corroboration, and some critics dismiss it as out of character for the king. In 2001 a great-granddaughter of Mongkut, Princess Vudhichalerm Vudhijaya, said that Tuptim was her grandmother and had married <a class="enc-link" href="/encyclopedia/chulalongkorn">Chulalongkorn</a> as one of his minor wives.</p><p>The musical's Anna is a widowed schoolteacher. Leonowens claimed to be the genteel widow of an officer and Welsh by birth; she was in fact the Anglo-Indian daughter of an <a class="enc-link" href="/encyclopedia/indian-army">Indian Army</a> soldier and the widow of a clerk and hotel keeper, Thomas Owens. The deception had not come to light when the musical was written.</p><p>In the musical the crown prince orders the end of kowtowing at his father's bedside. Leonowens claimed credit for Chulalongkorn's abolition of prostration before the king, but many of those reforms were goals his father had already set.</p><p>The musical keeps close to the record in the main outline: Anna arrives in 1862 to teach the King's children, as Leonowens did. In the musical she is housed in the palace and has to demand her house; the historical account says she and Mongkut agreed on $100 a month and a residence near the palace, and the family moved into a brick house within walking distance.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/abraham-lincoln"><img src="/images/encyclopedia/abraham-lincoln.jpg" alt="Abraham Lincoln" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/abraham-lincoln">Abraham Lincoln</a></figcaption></figure>
+        <div class="profile-section-body"><p>In 1950 the attorney Fanny Holtzmann, looking for a vehicle for her client Gertrude Lawrence, received Landon's 1944 novel and approached Rodgers and Hammerstein, who agreed to write the musical. They had disliked the novel as a basis for a musical until they saw the 1946 film, whose screenplay united its episodes. Hammerstein found his way into the story in Landon's account of a slave in Siam writing about <a class="enc-link" href="/encyclopedia/abraham-lincoln">Abraham Lincoln</a>, which became the narrated dance The Small House of Uncle Thomas. He gave a secondary couple, Tuptim and Lun Tha, the love scenes that Anna and the King could not speak, and wrote the book himself.</p><p>Rodgers chose not to use actual Thai music, which American audiences might find inaccessible, and gave his score an exotic flavour with open fifths and chords in unusual keys. Irene Sharaff designed the costumes with <a class="enc-link" href="/encyclopedia/silk">silk</a> samples sent by Jim Thompson, and Jo Mielziner designed the sets. Yul Brynner, a television director, won the role of the King after Rex Harrison was unavailable. The tryout opened in New Haven on 27 February 1951 and ran nearly four hours, and songs were cut and added in <a class="enc-link" href="/encyclopedia/boston">Boston</a>, among them Getting to Know You.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The musical opened at the St. James <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> on 29 March 1951 and was an immediate hit. It won Tony Awards for Best Musical, Best Actress for Lawrence and Best Featured Actor for Brynner. Brooks Atkinson of The <a class="enc-link" href="/encyclopedia/new-york">New York</a> Times called it "a beautiful and lovable musical play". Lawrence died of liver cancer on 6 September 1952, and the run closed on 20 March 1954 after 1,246 performances, then the fourth longest for a Broadway musical. The <a class="enc-link" href="/encyclopedia/london">London</a> production opened on 8 October 1953 and ran for 946 performances.</p><p>Thai officials judged the 1956 film offensive to their monarchy and banned both film and musical. Visiting the <a class="enc-link" href="/encyclopedia/united-states">United States</a> in 1960, King Bhumibol, a great-grandson of <a class="enc-link" href="/encyclopedia/mongkut">Mongkut</a>, said that from the reviews of the musical the characterisation of Mongkut seemed "90 percent exaggerated" and that his great-grandfather had been "quite a mild and nice man". A Thai ambassador to the United States gave another reason: the musical's attitude, which he called ethnocentric, portrayed the Siamese as childish and inferior to the Westerners.</p><p>The director Christopher Renshaw said the musical suffered from 1950s attitudes in which Orientalism was used as exoticism. The composer Mohammed Fairouz argued that sensitive staging could not compensate for the portrayal of Mongkut as a childlike tyrant. Eileen Blumenthal answered that the script was more sensitive than most orientalist writing of its day.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>Brynner's shaven head, arms on hips and fierce expression became his trademark, and he came to dominate the musical, touring in the role for years. The 1956 film, with Brynner and Deborah Kerr, won five Academy Awards, including Best Actor for Brynner. A CBS television comedy of 1972 starring Brynner was cancelled after 13 episodes, and Margaret Landon sued its makers unsuccessfully over their "inaccurate and mutilated portrayals". An animated film appeared in 1999.</p><p>The musical's picture of <a class="enc-link" href="/encyclopedia/mongkut">Mongkut</a> as a dancing despot is condemned in <a class="enc-link" href="/encyclopedia/thailand">Thailand</a> as disrespectful, and the 1999 film Anna and the King, with Jodie Foster and Chow Yun-fat, was also banned there. A Thai critic complained that it made Mongkut appear like a cowboy. The musical has been revived often, among them Renshaw's production, which won the Tony Award for Best Revival in 1996, and Sher's in 2015, which won another. Community <a class="enc-link" href="/encyclopedia/theatre">theatres</a>, schools and universities still stage it regularly.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The King and I is Rodgers and Hammerstein's 1951 musical about Anna Leonowens, a British teacher at the court of King <a class="enc-link" href="/encyclopedia/mongkut">Mongkut</a> of Siam in the 1860s. It ran for 1,246 performances on Broadway and was banned in <a class="enc-link" href="/encyclopedia/thailand">Thailand</a>, whose officials and kings have disputed its picture of Mongkut.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-king-and-i"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The film version is released, and Thai officials ban both film and musical","o":["1862","1956","1951","1870"],"a":1,"w":"1956: The film version is released, and Thai officials ban both film and musical."},{"p":"Which came first?","q":"","o":["Margaret Landon publishes the novel Anna and the King of Siam","Leonowens publishes The English Governess at the Siamese Court, the first of two memoirs"],"a":1,"w":"1944: Margaret Landon publishes the novel Anna and the King of Siam · 1870: Leonowens publishes The English Governess at the Siamese Court, the first of two memoirs."},{"p":"In which year?","q":"Mongkut dies on 1 October of malaria caught on an eclipse expedition, and the fifteen-year-old Chulalongkorn succeeds him","o":["1951","1868","1862","1956"],"a":1,"w":"1868: Mongkut dies on 1 October of malaria caught on an eclipse expedition, and the fifteen-year-old Chulalongkorn succeeds him."},{"p":"Which came first?","q":"","o":["Mongkut dies on 1 October of malaria caught on an eclipse expedition, and the fifteen-year-old Chulalongkorn succeeds him","Margaret Landon publishes the novel Anna and the King of Siam"],"a":0,"w":"1868: Mongkut dies on 1 October of malaria caught on an eclipse expedition, and the fifteen-year-old Chulalongkorn succeeds him · 1944: Margaret Landon publishes the novel Anna and the King of Siam."},{"p":"In which year?","q":"Anna Leonowens accepts King Mongkut's offer to teach the wives and children of his court","o":["1956","1862","2015","1951"],"a":1,"w":"1862: Anna Leonowens accepts King Mongkut's offer to teach the wives and children of his court."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/ponniyin-selvan"><img src="/logos/thumbs/Ponniyin%20Selvan.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ponniyin Selvan</span><span class="related-card-dates">1950–1954</span></a><a class="related-card" href="/fiction/the-crucible"><img src="/logos/thumbs/The%20Crucible.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Crucible</span><span class="related-card-dates">1953</span></a><a class="related-card" href="/fiction/things-fall-apart"><img src="/logos/thumbs/Things%20Fall%20Apart.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Things Fall Apart</span><span class="related-card-dates">1958</span></a><a class="related-card" href="/fiction/asterix"><img src="/logos/thumbs/Asterix.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Asterix</span><span class="related-card-dates">1959 to the present</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/ponniyin-selvan"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Ponniyin%20Selvan.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ponniyin Selvan</span><span class="related-card-dates">1950–1954</span></a><a class="related-card" href="/fiction/the-crucible"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Crucible.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Crucible</span><span class="related-card-dates">1953</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The King and I",slug="the-king-and-i",url="https://the-epoch-institute.org/fiction/the-king-and-i";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The King and I on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/the-king-and-i #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/the-king-and-i"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The King and I",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The King and I",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

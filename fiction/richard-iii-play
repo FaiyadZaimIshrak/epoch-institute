@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Richard III (play, c. 1592–1594): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="William Shakespeare's play of about 1592 to 1594 on Richard III's rise and his death at Bosworth in 1485. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Richard III (play, c. 1592–1594): The Real History, Fact and Fiction">
+<meta property="og:description" content="William Shakespeare's play of about 1592 to 1594 on Richard III's rise and his death at Bosworth in 1485. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/richard-iii-play">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/richard-iii-play.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/richard-iii-play.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/richard-iii-play">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Richard III (play)"}]},{"@type":"Article","headline":"Richard III (play)","description":"William Shakespeare's play of about 1592 to 1594 on Richard III's rise and his death at Bosworth in 1485. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/richard-iii-play","mainEntityOfPage":"https://the-epoch-institute.org/fiction/richard-iii-play","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Richard III (play)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/richard-iii-play.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Richard III (play)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Richard%20III%20(play).png" alt="Richard III (play)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Play · Europe</p>
+        <h1 class="profile-detail-name">Richard III (play)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 1592–1594</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/william-shakespeare">William Shakespeare</a>, English playwright; it concludes his first tetralogy, with the three parts of Henry VI</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A play labelled a history in the First Folio and listed as a tragedy in the quarto; the second longest in the Shakespearean canon by word count and the longest of the First Folio</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/england">England</a>, from the Yorkist restoration of 1471 to the <a class="enc-link" href="/encyclopedia/battle-of-bosworth-field">Battle of Bosworth Field</a> in 1485</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III of England</a>, the <a class="enc-link" href="/encyclopedia/wars-of-the-roses">Wars of the Roses</a>, the Princes in the Tower and Bosworth; drawn from Holinshed's Chronicles and the writings of John Rous, Polydore <a class="enc-link" href="/encyclopedia/virgil">Vergil</a> and <a class="enc-link" href="/encyclopedia/thomas-more">Thomas More</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The opening line &quot;Now is the winter of our discontent&quot;; &quot;A horse, a horse, my kingdom for a horse&quot;; Richard's soliloquies to the audience; the wooing of Lady Anne; the curses of Queen Margaret; the ghosts before Bosworth; Colley Cibber's adaptation</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Shakespeare shows the last Yorkist king as a self-declared villain who murders his way to the throne, a picture that follows the Tudor chroniclers and <a class="enc-link" href="/encyclopedia/thomas-more">Thomas More</a>.</li><li>The play changes the record in many places: Queen Margaret is at the English court, Richard kills Henry VI and the princes, and Richmond kills him in combat at Bosworth.</li><li>Probably written c. 1592–1594, it was printed in six quartos before the First Folio of 1623, and Colley Cibber's rewrite held the stage for about a century and a half.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Colley Cibber's version of 1700 gave the stage &quot;Off with his head; so much for Buckingham&quot;, possibly the most famous Shakespearean line that Shakespeare did not write.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1478</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/glarentza">Clarence</a>, Richard's elder brother, is executed for treason on the order of Edward IV</span></li><li><span class="rf-year">1483</span><span class="rf-text">Edward IV dies; Richard becomes <a class="enc-link" href="/encyclopedia/lord-protector">Lord Protector</a>, then king, and the two sons of Edward IV disappear from the Tower of <a class="enc-link" href="/encyclopedia/london">London</a></span></li><li><span class="rf-year">1485</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/henry-vii-of-england">Henry Tudor</a> kills <a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a> at the <a class="enc-link" href="/encyclopedia/battle-of-bosworth-field">Battle of Bosworth Field</a> and becomes Henry VII</span></li><li><span class="rf-year">c. 1592</span><span class="rf-text">Shakespeare probably writes the play around this date</span></li><li><span class="rf-year">1597</span><span class="rf-text">The first quarto is printed, after the play is entered in the Stationers' Register</span></li><li><span class="rf-year">1633</span><span class="rf-text">The earliest certain performance, before Charles I and Queen Henrietta Maria</span></li><li><span class="rf-year">1700</span><span class="rf-text">Colley Cibber's adaptation opens at Drury Lane</span></li><li><span class="rf-year">1845</span><span class="rf-text">Shakespeare's own version returns to the stage at Sadler's <a class="enc-link" href="/encyclopedia/well">Wells</a> <a class="enc-link" href="/encyclopedia/theatre">Theatre</a></span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>The play opens with Richard of <a class="enc-link" href="/encyclopedia/gloucester">Gloucester</a>, youngest brother of Edward IV, speaking to the audience in a time of peace after the Yorkist victory. An ugly and unloved hunchback, he is "determined to prove a villain". He has his brother <a class="enc-link" href="/encyclopedia/glarentza">Clarence</a> arrested, helped by a prophecy that "G" will murder Edward's heirs, and has him killed in the Tower. He wins Lady Anne, widow of a man he killed, beside the corpse of Henry VI. After Edward IV dies, Richard becomes Protector and, assisted by his cousin Buckingham, has himself accepted as king, while the young Edward V and his brother are held in the Tower.</p><p>Richard has the princes killed, has Anne poisoned and turns to the young Elizabeth of <a class="enc-link" href="/encyclopedia/york">York</a>. The women of the court, Queen Margaret, Queen Elizabeth and Richard's own mother, curse him. Buckingham turns against him and is executed, and Richmond invades. Before Bosworth Field the ghosts of Richard's victims tell him to "Despair and die". Lord Stanley and his followers desert Richard in the battle, Richard is unhorsed and cries "A horse, a horse, my kingdom for a horse", and Richmond kills him and becomes Henry VII.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/henry-vii-of-england"><img src="/images/encyclopedia/henry-vii-of-england.jpg" alt="Henry VII of England" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/henry-vii-of-england">Henry VII of England</a></figcaption></figure>
+        <div class="profile-section-body"><p>Richard was born on 2 October 1452, the eleventh of twelve children of Richard, 3rd Duke of <a class="enc-link" href="/encyclopedia/york">York</a>, in the opening phase of the <a class="enc-link" href="/encyclopedia/wars-of-the-roses">Wars of the Roses</a> between the houses of Lancaster and York. His brother Edward IV defeated the Lancastrians at Tewkesbury on 4 May 1471, and Richard governed the north for him as the dominant <a class="enc-link" href="/encyclopedia/magnates">magnate</a>. Edward IV died on 9 April 1483 and Richard was named <a class="enc-link" href="/encyclopedia/lord-protector">Lord Protector</a> for the twelve-year-old Edward V. Edward V and his brother Prince Richard were lodged in the Tower of <a class="enc-link" href="/encyclopedia/london">London</a>, and Parliament declared them illegitimate, on the ground that Edward IV's marriage to Elizabeth Woodville was invalid because of an earlier pre-contract. Richard was crowned on 6 July 1483.</p><p>The princes were last recorded in the summer of 1483, and their fate is unknown. It is generally assumed that they were murdered, and many historians think Richard the likeliest culprit; others have named Buckingham or Henry VII, and some have argued that one or both survived. A rebellion nominally led by Buckingham failed in October 1483. In August 1485 <a class="enc-link" href="/encyclopedia/henry-vii-of-england">Henry Tudor</a> landed in <a class="enc-link" href="/encyclopedia/wales">Wales</a> with French troops, and on 22 August Richard was killed at Bosworth Field after the Stanleys came to Henry's aid. He was the last English king to die in battle, and Henry VII founded the <a class="enc-link" href="/encyclopedia/house-of-tudor">Tudor dynasty</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/thomas-more"><img src="/images/encyclopedia/thomas-more.jpg" alt="Thomas More" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/thomas-more">Thomas More</a></figcaption></figure>
+        <div class="profile-section-body"><p>Queen Margaret, widow of Henry VI, appears at Edward IV's court and curses the nobles. Historians note that she was not at court in the period the play covers: she became Edward IV's prisoner and returned to <a class="enc-link" href="/encyclopedia/france">France</a> in 1475. <a class="enc-link" href="/encyclopedia/glarentza">Clarence</a> is arrested because of a prophecy and murdered in the Tower on Richard's order, drowned in a butt of Malmsey wine. In the record Clarence was on bad terms with Richard but was imprisoned by Edward IV and executed for treason in 1478, when Richard was in the north of <a class="enc-link" href="/encyclopedia/england">England</a>.</p><p>Richard confesses to Lady Anne that he killed her husband and Henry VI. There is no evidence that he was responsible for the death of Edward of Westminster or of her father, the Earl of <a class="enc-link" href="/encyclopedia/warwick">Warwick</a>, although he took part in the battles in which they were killed, at the age of eighteen. Henry VI may have been murdered on the orders of Edward IV, though <a class="enc-link" href="/encyclopedia/thomas-more">Thomas More</a> says Richard did it. The play has Richard poison Anne; contemporary rumours of this appear baseless, and she is thought to have died of tuberculosis. It shows him planning to marry his niece Elizabeth of <a class="enc-link" href="/encyclopedia/york">York</a>, whereas no surviving evidence suggests this plan, though rumours circulated.</p><p>The play has Richard recruit an assassin who kills both princes; Shakespeare names Sir James Tyrrell as the culprit. The record says only that the princes disappeared after the summer of 1483, with no direct evidence of murder. At Bosworth there was no single combat: Richard led a cavalry charge at Richmond and was steered away by Sir Rhys ap Thomas, and the Stanleys then entered the fight. Richard fell when his horse lost its footing in marshy ground, and he was offered a new horse and declined. Further, the only contemporary reference to a deformity was that his right shoulder was slightly higher than his left; the remains found in 2012 show he might have been slightly hunched. The play stays close to the record in having Buckingham rebel and be executed, and Stanley's followers abandon Richard at Bosworth.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>The play is believed to have been written c. 1592–1594, soon after the three parts of Henry VI. It was entered in the Register of the Stationers' Company on 20 October 1597 by Andrew Wise, who published the first quarto that year. A second quarto followed in 1598 with an attribution to Shakespeare on its title page, and further quartos in 1602, 1605, 1612 and 1622. The First Folio version followed in 1623. The Folio is longer, with some fifty additional passages amounting to more than two hundred lines, while the quarto has about twenty-seven passages absent from the Folio. The quarto is now widely believed to have been produced by memorial reconstruction, by actors remembering their lines.</p><p>Shakespeare drew heavily on Sir <a class="enc-link" href="/encyclopedia/thomas-more">Thomas More</a>'s account of Richard as a criminal and tyrant, and on Holinshed's Chronicles, John Rous and Polydore <a class="enc-link" href="/encyclopedia/virgil">Vergil</a>. Shakespeare and the Tudor chroniclers had an interest in portraying the defeat of the House of <a class="enc-link" href="/encyclopedia/york">York</a> by the <a class="enc-link" href="/encyclopedia/house-of-tudor">House of Tudor</a> as good conquering evil, and that loyalty to the new regime required Richard to appear a villain. Some scholars see the character as the Vice of medieval morality plays.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The six quartos printed before the Folio attest to the play's popularity. The earliest certain performance was on 16 or 17 November 1633, when Charles I and Queen Henrietta Maria watched it on the Queen's birthday. The Parnassus plays, written between 1598 and 1602, show an actor auditioning with the opening monologue before Richard Burbage and Will Kemp.</p><p>Critics have read Richard in different ways. Janis Lull suggests the play endorses the belief that God punishes evil with evil, and Irving Ribner argued that Richard's evil path is a cleansing operation that restores the world to the goodness of the new rule of Henry VII. Others see him as a figure of the Machiavellian view of history as power politics. Victor Kiernan writes that Richard acts as if God determines his steps in order to circumvent the conscience of others. Critics also note comic material in the play, much of it from the gap between how Richard is known and how he tries to appear.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>Colley Cibber's adaptation, staged at Drury Lane from 1700, was the most successful of the Restoration adaptations, and Cibber played the role until 1739. His version stayed on the stage for the next century and a half, until Shakespeare's text returned at Sadler's <a class="enc-link" href="/encyclopedia/well">Wells</a> in 1845. The phrases "Now is the winter of our discontent" and "A horse, a horse, my kingdom for a horse" passed into common speech; John Steinbeck took the first for the title of a novel, and the British press later popularised "Winter of Discontent" for the strikes of 1978–79.</p><p>Films include Laurence Olivier's of 1955, Richard Loncraine's of 1995 with Ian McKellen, set in a fictional fascist <a class="enc-link" href="/encyclopedia/england">England</a> of the 1930s, and Al Pacino's Looking for Richard of 1996. A film of 1912 with Frederick Warde is considered the earliest surviving American feature film. Television versions include the BBC Television Shakespeare of 1983 and the Hollow Crown of 2016 with Benedict Cumberbatch. Confederate propaganda in <a class="enc-link" href="/encyclopedia/virginia">Virginia</a> compared <a class="enc-link" href="/encyclopedia/abraham-lincoln">Abraham Lincoln</a> to Richard, and that John Wilkes Booth, who assassinated Lincoln, was an actor known for playing both Richard and Richmond.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em><a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a> is Shakespeare's play of the rise and fall of the last Yorkist king, probably written c. 1592–1594. It follows the Tudor chroniclers in making Richard a murderer, and departs from the record in many details, from Queen Margaret's presence at court to the death at Bosworth.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="richard-iii-play"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Shakespeare's own version returns to the stage at Sadler's Wells Theatre","o":["1845","1597","1700","1478"],"a":0,"w":"1845: Shakespeare's own version returns to the stage at Sadler's Wells Theatre."},{"p":"Which came first?","q":"","o":["The first quarto is printed, after the play is entered in the Stationers' Register","Henry Tudor kills Richard III at the Battle of Bosworth Field and becomes Henry VII"],"a":1,"w":"1597: The first quarto is printed, after the play is entered in the Stationers' Register · 1485: Henry Tudor kills Richard III at the Battle of Bosworth Field and becomes Henry VII."},{"p":"In which year?","q":"The earliest certain performance, before Charles I and Queen Henrietta Maria","o":["1845","1633","1478","1700"],"a":1,"w":"1633: The earliest certain performance, before Charles I and Queen Henrietta Maria."},{"p":"Which came first?","q":"","o":["Clarence, Richard's elder brother, is executed for treason on the order of Edward IV","Shakespeare's own version returns to the stage at Sadler's Wells Theatre"],"a":0,"w":"1478: Clarence, Richard's elder brother, is executed for treason on the order of Edward IV · 1845: Shakespeare's own version returns to the stage at Sadler's Wells Theatre."},{"p":"In which year?","q":"The first quarto is printed, after the play is entered in the Stationers' Register","o":["1485","1483","1700","1597"],"a":3,"w":"1597: The first quarto is printed, after the play is entered in the Stationers' Register."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/henry-v-play"><img src="/logos/thumbs/Henry%20V%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Henry V (play)</span><span class="related-card-dates">c. 1599</span></a><a class="related-card" href="/fiction/julius-caesar-play"><img src="/logos/thumbs/Julius%20Caesar%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Julius Caesar (play)</span><span class="related-card-dates">c. 1599</span></a><a class="related-card" href="/fiction/macbeth"><img src="/logos/thumbs/Macbeth.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Macbeth</span><span class="related-card-dates">c. 1606</span></a><a class="related-card" href="/fiction/the-death-of-marat"><img src="/logos/thumbs/The%20Death%20of%20Marat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of Marat</span><span class="related-card-dates">1793</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/water-margin"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Water%20Margin.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Water Margin</span><span class="related-card-dates">c. 1380–1589</span></a><a class="related-card" href="/fiction/henry-v-play"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Henry%20V%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Henry V (play)</span><span class="related-card-dates">c. 1599</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Richard III (play)",slug="richard-iii-play",url="https://the-epoch-institute.org/fiction/richard-iii-play";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Richard III (play) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/richard-iii-play #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/richard-iii-play"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Richard III (play)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Richard III (play)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

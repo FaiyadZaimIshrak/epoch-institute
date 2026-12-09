@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Henry V (play, c. 1599): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="William Shakespeare's play of about 1599 on Henry V's invasion of France and his victory at Agincourt in 1415. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Henry V (play, c. 1599): The Real History, Fact and Fiction">
+<meta property="og:description" content="William Shakespeare's play of about 1599 on Henry V's invasion of France and his victory at Agincourt in 1415. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/henry-v-play">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/henry-v-play.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/henry-v-play.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/henry-v-play">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Henry V (play)"}]},{"@type":"Article","headline":"Henry V (play)","description":"William Shakespeare's play of about 1599 on Henry V's invasion of France and his victory at Agincourt in 1415. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/henry-v-play","mainEntityOfPage":"https://the-epoch-institute.org/fiction/henry-v-play","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Henry V (play)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/henry-v-play.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Henry V (play)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Henry%20V%20(play).png" alt="Henry V (play)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Play · Europe</p>
+        <h1 class="profile-detail-name">Henry V (play)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 1599</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/william-shakespeare">William Shakespeare</a>, English playwright, who drew chiefly on Raphael Holinshed's Chronicles</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A history play in five acts, each opened by a Chorus; the last part of a tetralogy after Richard II and the two parts of Henry IV</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/england">England</a> and <a class="enc-link" href="/encyclopedia/france">France</a>, 1415 to about 1420, from the invasion of France to the <a class="enc-link" href="/encyclopedia/treaty-of-troyes">Treaty of Troyes</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">Henry V's French campaign of 1415, the siege of Harfleur, the <a class="enc-link" href="/encyclopedia/battle-of-agincourt">Battle of Agincourt</a> and the <a class="enc-link" href="/encyclopedia/treaty-of-troyes">Treaty of Troyes</a>; Shakespeare's sources were Holinshed's Chronicles, Edward Hall's chronicle, and the earlier play The Famous Victories of Henry V</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The Chorus and its appeal to the audience's imagination; the speech at the breach of Harfleur; the St Crispin's Day speech; Henry's night in disguise among his soldiers; the comic soldiers Pistol, Nym and Bardolph; the wooing of Katharine; the film versions of 1944 and 1989</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Shakespeare's play tells of Henry V's invasion of <a class="enc-link" href="/encyclopedia/france">France</a> in 1415, the English victory at <a class="enc-link" href="/encyclopedia/battle-of-agincourt">Agincourt</a> and the peace of 1420, and it ends with the Chorus looking ahead to Henry's early death and the loss of France under his son.</li><li>The <a class="enc-link" href="/encyclopedia/battle-of-agincourt">Battle of Agincourt</a> is not shown on stage: the Chorus and the messenger Montjoy report it, and the play gives the French losses as 10,000 against a few dozen English dead, figures that are not historical.</li><li>Its views of war have been read in opposite ways, as patriotic glory and as a commentary on war's moral cost, and Laurence Olivier's film of 1944 and Kenneth Branagh's of 1989 drew different readings from it.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In Laurence Olivier's 1944 film the English dead at Agincourt are changed from &quot;five and twenty&quot; to &quot;five and twenty score&quot;, because historians believe the English toll was about 600.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1415</span><span class="rf-text">Henry V besieges Harfleur and defeats a French army at <a class="enc-link" href="/encyclopedia/battle-of-agincourt">Agincourt</a> on 25 October</span></li><li><span class="rf-year">1420</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/treaty-of-troyes">Treaty of Troyes</a> makes Henry heir to <a class="enc-link" href="/encyclopedia/charles-vi-of-france">Charles VI of France</a> and he marries Catherine of Valois</span></li><li><span class="rf-year">1422</span><span class="rf-text">Henry V dies at Vincennes on 31 August, seven weeks before Charles VI</span></li><li><span class="rf-year">c. 1599</span><span class="rf-text">Shakespeare writes Henry V, thought to date from early 1599 because of an apparent allusion to the Earl of Essex's mission to Ireland</span></li><li><span class="rf-year">1600</span><span class="rf-text">The first quarto, a shortened &quot;bad quarto&quot;, is published</span></li><li><span class="rf-year">1623</span><span class="rf-text">The fuller text is first printed in the First Folio</span></li><li><span class="rf-year">1944</span><span class="rf-text">Laurence Olivier directs and stars in the first film, made during the <a class="enc-link" href="/encyclopedia/second-world-war">Second World War</a></span></li><li><span class="rf-year">1989</span><span class="rf-text">Kenneth Branagh directs and stars in a film that stresses the horrors of war</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/battle-of-agincourt"><img src="/images/encyclopedia/battle-of-agincourt.jpg" alt="Battle of Agincourt" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/battle-of-agincourt">Battle of Agincourt</a></figcaption></figure>
+        <div class="profile-section-body"><p>A Chorus opens the play by asking the audience to use their "imaginary forces" to make up for the limits of the stage, and returns before each act to carry the story on. Henry decides to invade <a class="enc-link" href="/encyclopedia/france">France</a>, convinced that through his ancestry he is the rightful heir to its throne. The Dauphin answers his claim with an insulting gift of tennis balls. Henry uncovers a plot against his life at <a class="enc-link" href="/encyclopedia/southampton">Southampton</a> and treats the conspirators ruthlessly. In France he besieges Harfleur and urges his men on with the speech beginning "Once more unto the breach". Before the battle at <a class="enc-link" href="/encyclopedia/battle-of-agincourt">Agincourt</a> he walks disguised through the English camp, and on the morning he rallies his nobles with the St Crispin's Day speech. The fighting itself is not staged. Henry learns of his victory from the herald Montjoy, and the play gives lopsided casualty figures. Henry then woos the French princess Katharine, the <a class="enc-link" href="/encyclopedia/treaty-of-troyes">Treaty of Troyes</a> is made, and the Chorus looks ahead to his death and the lost France of his son's reign.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <div class="profile-section-body"><p>Henry V was born in 1386, became king of <a class="enc-link" href="/encyclopedia/england">England</a> on 20 March 1413 and was crowned on 9 April. He claimed the title of King of <a class="enc-link" href="/encyclopedia/france">France</a> through his great-grandfather Edward III, in the <a class="enc-link" href="/encyclopedia/hundred-years-war">Hundred Years' War</a> between the English and French crowns. In 1414 he offered to give up the claim if the French paid the 1.6 million crowns outstanding from the ransom of John II, conceded Anjou, Brittany, <a class="enc-link" href="/encyclopedia/flanders">Flanders</a>, Normandy, <a class="enc-link" href="/encyclopedia/touraine">Touraine</a> and Aquitaine, and gave him Charles VI's daughter Catherine in marriage with a dowry of 2 million crowns. The French offered a dowry of 600,000 crowns and an enlarged Aquitaine. The English held that the French had mocked their claims, and on 19 April 1415 the Great Council agreed to war.</p><p>Henry landed on 13 August 1415, and Harfleur surrendered on 22 September. His army, reduced by dysentery, set out for Calais on 8 October, was blocked by the French and fought them near Azincourt on 25 October, on a narrow muddy field between woods. Around 6,000 French fighting men were killed. Henry returned to England on 16 November. He conquered Normandy from 1417, and the Treaty of Troyes of 21 May 1420 made him regent and heir of Charles VI. He died on 31 August 1422, and when the <a class="enc-link" href="/encyclopedia/burgundians">Burgundians</a> left the English at <a class="enc-link" href="/encyclopedia/arras">Arras</a> in 1435 the settlement collapsed.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/treaty-of-troyes"><img src="/images/encyclopedia/treaty-of-troyes.jpg" alt="Treaty of Troyes" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/treaty-of-troyes">Treaty of Troyes</a></figcaption></figure>
+        <div class="profile-section-body"><p>The play states the French dead at <a class="enc-link" href="/encyclopedia/battle-of-agincourt">Agincourt</a> as 10,000, against English losses of a duke, an earl, a knight, a squire and "of all other, but five and twenty". About 6,000 French fighting men were killed. For the English, records identify at least 112 dead, while the chroniclers Monstrelet and Jean de Wavrin reported 600 and 1,600 of all ranks. Olivier's film changed the line to "five and twenty score", since historians believe the English toll was about 600.</p><p>The play presents Henry's army as greatly outnumbered, and the numbers of the real battle are disputed. Most contemporary accounts have the English outnumbered several times over. From administrative records Anne Curry argued for about 12,000 French and 9,000 English, while Juliet Barker, Jonathan Sumption and Clifford Rogers thought the English probably had about 6,000 and Barker held that they were outnumbered at least four to one.</p><p>The Henry IV plays show the young prince as a wild, undisciplined man, and the play says he has changed. There is little contemporary evidence for the riotous youth of Prince Hal.</p><p>Some points are close to the record. The play has Henry tell Montjoy that he will march up the coast to Calais, as he did in 1415. It ends with the French king adopting Henry as heir, which the <a class="enc-link" href="/encyclopedia/treaty-of-troyes">Treaty of Troyes</a> did in 1420, and its Chorus foresees the loss of <a class="enc-link" href="/encyclopedia/france">France</a> under Henry VI, which followed the collapse of the treaty's settlement.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Shakespeare's main source, as for most of his chronicle histories, was Raphael Holinshed's Chronicles, whose second edition of 1587 gives the earliest date for the play. Edward Hall's chronicle of the houses of Lancaster and <a class="enc-link" href="/encyclopedia/york">York</a> seems also to have been consulted, and an earlier play, The Famous Victories of Henry V, is generally believed to have been a model. It is the last part of a tetralogy with Richard II and the two parts of Henry IV, so its first audiences already knew the title character as the wild young prince.</p><p>The play is thought to date from early 1599, because the Chorus apparently alludes to the Earl of Essex's mission to put down <a class="enc-link" href="/encyclopedia/nine-years-war-ireland">Tyrone's Rebellion</a> in Ireland. That campaign began in late March and was ended by late June, which suggests a first performance in those three months. A tradition that it opened the new Globe <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> cannot be verified, and one scholar argues that the Lord Chamberlain's Men were still at the Curtain. The play was entered in the Register of the Stationers Company on 14 August 1600 and printed in a shortened first quarto that year. The fuller text appeared in the First Folio in 1623.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The first printed text says that the play had been acted "sundry times" by 1600. The earliest performance with a known date was at Whitehall Palace on 7 January 1605. <a class="enc-link" href="/encyclopedia/samuel-pepys">Samuel Pepys</a> saw a play of the name in 1664, but it was by Roger Boyle, Earl of Orrery. Shakespeare's play returned to the stage in 1723 in an adaptation by Aaron Hill. Charles Kean, Walter Hampden and others played it in later centuries.</p><p>Readers and audiences have taken the play's view of war in several ways. It seems to celebrate Henry's invasion and his military skill, but it can also be read as a comment on the moral and personal cost of war. The critic Norman Rabkin described it as a picture with two meanings and argued that it never settles on one view of war. Other commentators see the noble words of the Chorus and of Henry as undermined by Pistol, Bardolph and Nym. Michael Neill reads the play as part of <a class="enc-link" href="/encyclopedia/england">England</a>'s national self-definition. Scholars have debated whether Henry can be called a war criminal. Some call the question anachronistic, while Christopher N. Warren argues that it is historically appropriate.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The play has been staged in many forms, from Charles Kean's production of 1859 to the Royal National <a class="enc-link" href="/encyclopedia/theatre">Theatre</a>'s of 2003, which showed Henry as a modern war general and mocked the invasion of <a class="enc-link" href="/encyclopedia/iraq">Iraq</a>. Laurence Olivier's film of 1944, made in the <a class="enc-link" href="/encyclopedia/second-world-war">Second World War</a>, was intended as a patriotic rallying cry at the time of the invasion of Normandy and stressed the patriotic side. Kenneth Branagh's film of 1989 attempted a more realistic evocation of the period and put more weight on the horrors of war. The BBC televised the play in 2012 as part of The Hollow Crown, and the film The King (2019) drew on it with the two parts of Henry IV.</p><p>The play is one of the earliest written sources for the leek as a national symbol of <a class="enc-link" href="/encyclopedia/wales">Wales</a>. William Walton's score for Olivier's film was arranged as a suite in 1963. Shakespeare's version has shaped the popular image of Henry, and of <a class="enc-link" href="/encyclopedia/battle-of-agincourt">Agincourt</a>, remembered through the St Crispin's Day speech and its band of brothers. In March 2010 a mock trial in Washington, with Justices Samuel Alito and Ruth Bader Ginsburg as judges, tried Henry on his justification for war and the killing of prisoners, drawing on the historical record and the play.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Henry V is Shakespeare's history play of about 1599 on the English king's invasion of <a class="enc-link" href="/encyclopedia/france">France</a>, his victory at <a class="enc-link" href="/encyclopedia/battle-of-agincourt">Agincourt</a> in 1415 and the Treaty of Troyes. It does not stage the battle, and its views of war have been read as both patriotic and critical.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="henry-v-play"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Henry V besieges Harfleur and defeats a French army at Agincourt on 25 October","o":["1415","1420","1944","1623"],"a":0,"w":"1415: Henry V besieges Harfleur and defeats a French army at Agincourt on 25 October."},{"p":"Which came first?","q":"","o":["Laurence Olivier directs and stars in the first film, made during the Second World War","The Treaty of Troyes makes Henry heir to Charles VI of France and he marries Catherine of Valois"],"a":1,"w":"1944: Laurence Olivier directs and stars in the first film, made during the Second World War · 1420: The Treaty of Troyes makes Henry heir to Charles VI of France and he marries Catherine of Valois."},{"p":"In which year?","q":"The fuller text is first printed in the First Folio","o":["1623","1944","1420","1422"],"a":0,"w":"1623: The fuller text is first printed in the First Folio."},{"p":"Which came first?","q":"","o":["Kenneth Branagh directs and stars in a film that stresses the horrors of war","Henry V dies at Vincennes on 31 August, seven weeks before Charles VI"],"a":1,"w":"1989: Kenneth Branagh directs and stars in a film that stresses the horrors of war · 1422: Henry V dies at Vincennes on 31 August, seven weeks before Charles VI."},{"p":"In which year?","q":"The Treaty of Troyes makes Henry heir to Charles VI of France and he marries Catherine of Valois","o":["1420","1600","1422","1989"],"a":0,"w":"1420: The Treaty of Troyes makes Henry heir to Charles VI of France and he marries Catherine of Valois."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/julius-caesar-play"><img src="/logos/thumbs/Julius%20Caesar%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Julius Caesar (play)</span><span class="related-card-dates">c. 1599</span></a><a class="related-card" href="/fiction/macbeth"><img src="/logos/thumbs/Macbeth.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Macbeth</span><span class="related-card-dates">c. 1606</span></a><a class="related-card" href="/fiction/richard-iii-play"><img src="/logos/thumbs/Richard%20III%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Richard III (play)</span><span class="related-card-dates">c. 1592–1594</span></a><a class="related-card" href="/fiction/the-death-of-marat"><img src="/logos/thumbs/The%20Death%20of%20Marat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of Marat</span><span class="related-card-dates">1793</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/richard-iii-play"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Richard%20III%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Richard III (play)</span><span class="related-card-dates">c. 1592–1594</span></a><a class="related-card" href="/fiction/julius-caesar-play"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Julius%20Caesar%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Julius Caesar (play)</span><span class="related-card-dates">c. 1599</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Henry V (play)",slug="henry-v-play",url="https://the-epoch-institute.org/fiction/henry-v-play";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Henry V (play) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/henry-v-play #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/henry-v-play"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Henry V (play)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Henry V (play)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

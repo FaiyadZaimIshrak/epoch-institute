@@ -1191,6 +1191,13 @@ html[data-kids="1"] .page-useful { display: none; }
 @media (max-width: 560px) {
 .hub-group .hub-grid.hub-5 { grid-template-columns: minmax(0, 1fr); }
 }
+.hub-group .hub-grid.hub-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 980px) {
+.hub-group .hub-grid.hub-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+.hub-group .hub-grid.hub-6 { grid-template-columns: minmax(0, 1fr); }
+}
 @media print {
 @page { size: A4; margin: 13mm 13mm 14mm; }
 .ws-page .ref-crumbs, .ws-tools, .ws-key > summary, .ws-key:not([open]), .essay-page .page-share-row, .essay-toc, .essay-profs, .essay-view .ref-cite { display: none !important; }

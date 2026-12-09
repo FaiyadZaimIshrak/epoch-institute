@@ -1870,6 +1870,11 @@ html[data-kids="1"] .page-useful { display: none; }
 }
 .kx-sur { margin: 0 0 18px; }
 .kx-map a:hover .map-dot-p, .kx-map a:focus .map-dot-p { stroke: var(--gold-light); stroke-width: 11px; }
+.kx-forms { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
+.kx-forms button { font-family: var(--font-ui); font-size: 15px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--field-border, var(--border)); background: transparent; color: var(--text); cursor: pointer; min-height: 34px; }
+.kx-forms button[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--bg); }
+.kx-forms button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+[data-kids="1"] .kx-fic li[data-kids="0"] { display: none; }
 .home-map { margin: 0; }
 .home-map > a { display: block; border: 0.5px solid var(--border); border-radius: 3px; background: radial-gradient(ellipse at 50% 45%, rgba(var(--gold-rgb), 0.09), transparent 70%), var(--surface); transition: border-color 0.2s; }
 .home-map > a:hover { border-color: var(--gold); }

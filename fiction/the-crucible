@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Crucible (1953): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Arthur Miller's 1953 play on the Salem witch trials of 1692 to 1693, written as an allegory for McCarthyism. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Crucible (1953): The Real History, Fact and Fiction">
+<meta property="og:description" content="Arthur Miller's 1953 play on the Salem witch trials of 1692 to 1693, written as an allegory for McCarthyism. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/the-crucible">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-crucible.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-crucible.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/the-crucible">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"The Crucible"}]},{"@type":"Article","headline":"The Crucible","description":"Arthur Miller's 1953 play on the Salem witch trials of 1692 to 1693, written as an allegory for McCarthyism. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/the-crucible","mainEntityOfPage":"https://the-epoch-institute.org/fiction/the-crucible","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Crucible"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-crucible.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">The Crucible</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Crucible.png" alt="The Crucible" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Play · Americas</p>
+        <h1 class="profile-detail-name">The Crucible</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1953</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Arthur Miller, American playwright</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A play in four acts, first staged on Broadway and later adapted as films, an opera, ballets and television productions</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">Salem, in the Province of Massachusetts Bay, 1692 to 1693</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The <a class="enc-link" href="/encyclopedia/salem-witch-trials">Salem witch trials</a>; Miller wrote it as an allegory for <a class="enc-link" href="/encyclopedia/mccarthyism">McCarthyism</a>, and the Salem names in it are those of real people</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The <a class="enc-link" href="/encyclopedia/salem-witch-trials">Salem witch trials</a> on stage; the allegory for <a class="enc-link" href="/encyclopedia/mccarthyism">McCarthyism</a>; John Proctor's refusal to sign a false confession; Abigail Williams; the 1996 film with Daniel Day-Lewis and Winona Ryder; Robert Ward's opera</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Miller wrote the play as an allegory for <a class="enc-link" href="/encyclopedia/mccarthyism">McCarthyism</a>, the American persecution of people accused of being communists, and was himself later questioned by the House Committee on Un-American Activities.</li><li>Miller kept many real names but changed ages, merged judges and invented motives: Abigail Williams, aged 11 or 12 in 1692, is 17 in the play, and John Proctor, aged 60, is shown as much younger.</li><li>A first production in 1953 met hostile reviews, yet won the Tony Award for Best Play; a new production a year later made it a classic of American drama.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The German-Jewish writer Lion Feuchtwanger wrote a play about the Salem witch trials in 1947 as an allegory for the persecution of communists, six years before The Crucible; it premiered in <a class="enc-link" href="/encyclopedia/germany">Germany</a> in 1949.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1692</span><span class="rf-text">Betty Parris and Abigail Williams begin to have fits, and accusations of witchcraft spread through Salem Village</span></li><li><span class="rf-year">1692</span><span class="rf-text">A Court of Oyer and Terminer convenes in Salem Town under William Stoughton, and Giles Corey is pressed to death</span></li><li><span class="rf-year">1711</span><span class="rf-text">The colonial legislature annuls the convictions</span></li><li><span class="rf-year">1947</span><span class="rf-text">Lion Feuchtwanger writes a play on the Salem trials as an allegory for the persecution of communists</span></li><li><span class="rf-year">1953</span><span class="rf-text">The Crucible opens at the Martin Beck <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> on Broadway on 22 January</span></li><li><span class="rf-year">1954</span><span class="rf-text">A new production succeeds and the play becomes a classic</span></li><li><span class="rf-year">1996</span><span class="rf-text">A film with a screenplay by Arthur Miller is released, earning him an Academy Award nomination</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>In Salem in the Province of Massachusetts Bay, a Puritan community isolated and in constant conflict with Native Americans, the minister Samuel Parris finds his daughter Betty lying motionless after he saw her, other girls and his slave Tituba dancing in the forest. Rumours of witchcraft spread. Under the threat of a whipping Tituba confesses and names others, and Abigail Williams, Parris's niece, takes up the accusations to hide her past affair with the farmer John Proctor.</p><p>Arrests multiply. Proctor's wife Elizabeth is accused through a poppet, and in court Proctor tries to expose the girls, confesses his affair and is himself arrested. Deputy Governor Danforth refuses to postpone the hangings, and in the last act Proctor agrees to a false confession but, learning it will be displayed publicly, tears it up and goes to the gallows. Abigail steals Parris's savings and sails for <a class="enc-link" href="/encyclopedia/england">England</a>. Miller wrote the play as an allegory for <a class="enc-link" href="/encyclopedia/mccarthyism">McCarthyism</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/william-phips"><img src="/images/encyclopedia/william-phips.jpg" alt="William Phips" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/william-phips">William Phips</a></figcaption></figure>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/salem-witch-trials">Salem witch trials</a> were prosecutions for witchcraft in the Province of Massachusetts Bay in 1692 and 1693, centred on Salem Village and the town of Salem. <a class="enc-link" href="/encyclopedia/witchcraft">Witchcraft</a> had been a capital offence in the Massachusetts Body of Liberties since 1641, although the provision was repealed in 1684, and the colony was passing through constitutional turmoil after its 1629 charter was vacated in 1684. Salem Village was known for a fractious population that quarrelled over property lines, grazing rights and church privileges.</p><p>In February 1692 Betty Parris, aged nine, and her cousin Abigail Williams, aged eleven, the daughter and niece of the Reverend Samuel Parris, began to have fits. Local women were accused of harming them, and Sarah Cloyce and Elizabeth Proctor were arrested in April and examined by the magistrates John Hathorne and Jonathan Corwin. A Court of Oyer and Terminer convened on 2 June 1692 under William Stoughton. Much evidence was spectral: testimony that the afflicted saw the apparition of the accused. On 19 September 1692 Giles Corey refused to plead and was pressed to death. Accusations reached more than 200 people; nineteen were hanged and one pressed to death before Governor <a class="enc-link" href="/encyclopedia/william-phips">William Phips</a> halted the trials. A Superior Court of Judicature in January 1693 did not allow spectral evidence. In 1702 the General Court declared the trials unlawful, and in 1711 the legislature annulled the convictions.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>Miller wrote in 1953 that "No character is in the play who did not take a similar role in Salem, 1692." He also made changes that were likely meant to simplify the timeline, reduce the number of characters and fit his narrative.</p><p>Abigail Williams is 17 in the play; in 1692 she was 11 or 12, and the age was probably raised to lend credence to the affair with Proctor. John Proctor was 60 in 1692 but is portrayed as much younger. In the play he confesses and then tears up his confession; the real Proctor maintained his innocence throughout, and was hanged in August 1692.</p><p>Miller wrote that he symbolised the several judges in Hathorne and Danforth. Danforth is combined with William Stoughton, who ordered further deliberations after the jury initially acquitted Rebecca Nurse; the real Danforth did not sit on the Court of Oyer and Terminer and is recorded as critical of the trials. In the play Tituba's fate is unknown; in reality she was released without charge after a year in prison. The Putnams in the play have lost seven children, but the real Ann and Thomas Putnam were survived by ten of their twelve children. Giles Corey, pressed to death in the play for refusing to answer, was based on a real man of the same name who was also pressed when he would not plead.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Arthur Miller wrote The Crucible as an allegory for <a class="enc-link" href="/encyclopedia/mccarthyism">McCarthyism</a>, when the <a class="enc-link" href="/encyclopedia/united-states">United States</a> government persecuted people accused of being communists. He first called it Those Familiar Spirits before renaming it for the word crucible, a severe test or trial. Miller visited Salem and described the trip in a <a class="enc-link" href="/encyclopedia/new-york">New York</a> Times article, "Journey to The Crucible", in 1953.</p><p>Miller gave all his characters the same colloquialisms, such as "Goody" or "Goodwife", and drew on the rhythms and speech patterns of the <a class="enc-link" href="/encyclopedia/king-james-version">King James Bible</a> to achieve the sense of historical perspective he wanted, although the real settlers would have kept strong regional dialects from their home country. The play was directed by Jed Harris and produced by Kermit Bloomgarden for its first production. In June 1953 Miller recast the production, simplified the "pitiless sets of rude buildings" and added a scene.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The play was first performed at the Martin Beck <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> on Broadway on 22 January 1953, with E. G. Marshall, Beatrice Straight and Madeleine Sherwood. Miller felt that the production was too stylised and cold, and the reviews were largely hostile, although The <a class="enc-link" href="/encyclopedia/new-york">New York</a> Times noted "a powerful play [in a] driving performance". It won the 1953 Tony Award for Best Play. A year later a new production succeeded and the play became a classic; it is regarded as a central work in the canon of American drama.</p><p>Miller was later questioned by the House of Representatives' Committee on Un-American Activities in 1956 and convicted of contempt of Congress for refusing to identify others present at meetings he had attended. Revivals followed on Broadway in 2002, directed by Richard Eyre, and in 2016, directed by Ivo van Hove with a score by Philip Glass.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The play has been adapted many times. A Franco-East German film of 1957, directed by Raymond Rouleau, had a screenplay by <a class="enc-link" href="/encyclopedia/jean-paul-sartre">Jean-Paul Sartre</a>. Miller wrote the screenplay of the 1996 film, with Paul Scofield, Daniel Day-Lewis and Winona Ryder, which earned him his only Academy Award nomination. Robert Ward's opera of 1961 received the 1962 Pulitzer Prize for Music. Ballets were staged by William Tuckett for The Royal Ballet in 2000 and by Helen Pickett for the Scottish Ballet in 2019, and television productions include one of 1968 with George C. Scott and one by the Royal Shakespeare Company in 2006.</p><p>Lion Feuchtwanger had anticipated Miller's theme: his play Wahn oder der Teufel in <a class="enc-link" href="/encyclopedia/boston">Boston</a>, written in 1947, premiered in <a class="enc-link" href="/encyclopedia/germany">Germany</a> in 1949 and was performed in <a class="enc-link" href="/encyclopedia/los-angeles">Los Angeles</a> in 1953 as The Devil in Boston.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Crucible is Arthur Miller's 1953 play about the <a class="enc-link" href="/encyclopedia/salem-witch-trials">Salem witch trials</a> of 1692 to 1693, written as an allegory for <a class="enc-link" href="/encyclopedia/mccarthyism">McCarthyism</a>. It keeps many real names but changes ages, merges judges and invents motives, and became a central work of American drama.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-crucible"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Betty Parris and Abigail Williams begin to have fits, and accusations of witchcraft spread through Salem Village","o":["1996","1954","1692","1711"],"a":2,"w":"1692: Betty Parris and Abigail Williams begin to have fits, and accusations of witchcraft spread through Salem Village."},{"p":"Which came first?","q":"","o":["Lion Feuchtwanger writes a play on the Salem trials as an allegory for the persecution of communists","The colonial legislature annuls the convictions"],"a":1,"w":"1947: Lion Feuchtwanger writes a play on the Salem trials as an allegory for the persecution of communists · 1711: The colonial legislature annuls the convictions."},{"p":"In which year?","q":"Lion Feuchtwanger writes a play on the Salem trials as an allegory for the persecution of communists","o":["1954","1711","1947","1692"],"a":2,"w":"1947: Lion Feuchtwanger writes a play on the Salem trials as an allegory for the persecution of communists."},{"p":"Which came first?","q":"","o":["A film with a screenplay by Arthur Miller is released, earning him an Academy Award nomination","A Court of Oyer and Terminer convenes in Salem Town under William Stoughton, and Giles Corey is pressed to death"],"a":1,"w":"1996: A film with a screenplay by Arthur Miller is released, earning him an Academy Award nomination · 1692: A Court of Oyer and Terminer convenes in Salem Town under William Stoughton, and Giles Corey is pressed to death."},{"p":"In which year?","q":"A new production succeeds and the play becomes a classic","o":["1711","1953","1692","1954"],"a":3,"w":"1954: A new production succeeds and the play becomes a classic."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/the-king-and-i"><img src="/logos/thumbs/The%20King%20and%20I.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The King and I</span><span class="related-card-dates">1951</span></a><a class="related-card" href="/fiction/ponniyin-selvan"><img src="/logos/thumbs/Ponniyin%20Selvan.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ponniyin Selvan</span><span class="related-card-dates">1950–1954</span></a><a class="related-card" href="/fiction/things-fall-apart"><img src="/logos/thumbs/Things%20Fall%20Apart.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Things Fall Apart</span><span class="related-card-dates">1958</span></a><a class="related-card" href="/fiction/asterix"><img src="/logos/thumbs/Asterix.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Asterix</span><span class="related-card-dates">1959 to the present</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/the-king-and-i"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20King%20and%20I.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The King and I</span><span class="related-card-dates">1951</span></a><a class="related-card" href="/fiction/things-fall-apart"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Things%20Fall%20Apart.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Things Fall Apart</span><span class="related-card-dates">1958</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Crucible",slug="the-crucible",url="https://the-epoch-institute.org/fiction/the-crucible";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Crucible on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/the-crucible #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/the-crucible"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Crucible",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Crucible",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

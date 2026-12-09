@@ -4413,6 +4413,63 @@ the rest follow in waves by region, each world read with --show before it ships.
   Theodoric's gold medallion; three link exclusions (Theodoric Strabo as the geographer, "Goths and Romans" as the Roman
   Empire, Alanic populations as the language).
 
+## History in Fiction and Art (/fiction/, 9 Dec 2026; wave fiction1)
+The user asked whether, beside Songs in History, the site should feature books, plays, films and art "which have a rich
+historical context, or story", and chose the name History in Fiction and Art. A new kind of profile, `fiction`: novels,
+plays, films, series, operas, musicals, history paintings, comics and later epics that tell REAL history (not legends or
+invented pasts). Great Works holds works that are history themselves (the Iliad, Don Quixote); this kind holds later
+retellings. 65 works in wave 1, every region and form; Lagaan was a writer's skip (no source sets it beside the record).
+- **The kind** (PROFILE_KINDS fiction): sections story "The Story", history "The History Behind It", facts "Fact &amp;
+  Fiction", making "Making It", reception, legacy "How It Shaped the Picture"; facts by, form, set, based, known; title
+  "The Real History, Fact and Fiction". An EMPIRES row carries `span` (its years of making in words: a film its release
+  year), `form` (novel, play, film, series, opera, musical, painting, comic, epic), `setIn` [first, last] (the years it
+  tells) and `kids` (1 only for a work a parent would give a child of ten: Asterix). merge-kinds.js writes them.
+- **Fact & Fiction is the heart of every page** (scripts/kinds/FICTION-GUIDE.md): a point is either a difference the
+  work's article states (most film and novel articles have a "Historical accuracy" section), attributed, or the work's
+  version (from its article) set beside what happened (from the pack), ONE checkable fact each (a name, date, place,
+  number, who did what, how it ended). Never an interpretive link, never an argument from silence, never a verdict on the
+  work as art. A short section is right when the sources give little. The editor's read took out about 25 points that
+  broke these rules (scripts/kinds/fiction1/edits/batch1-5.js).
+- **The pack** (scripts/kinds/fiction-pack.js <list.tsv> <out> --wp2=<dir>): the Institute's own pages on the real
+  history (entries with their longer texts, profiles in full), named per work in scripts/kinds/fiction1/list.tsv
+  (entry slugs, "p:Profile", and "w:Title" for a central subject the site has no page on, whose Wikipedia article goes in
+  instead: Anne Boleyn, Borodino, Oskar Schindler, Kutuzov … about 60 such subjects: candidates for new entries).
+- **Writing:** one Sonnet writer per work with fiction1/JOB-FICTION.md (work folder %LOCALAPPDATA%\epoch-tools\fiction1:
+  wp/, wp2/, pack/, out/, helpers/); check-drafts.js fiction <out> <wp> --pack=<pack> checks names and numbers against
+  both sources. Writers share the folder: each helper script is named after its slug (one writer once ran another's).
+  Ranking: scripts/kinds/rank-fiction.js (50 titles a request; rank-cultures.js asks one at a time and Wikipedia's
+  throttle made that a minute a title).
+- **Pictures: never a film still, poster or cover.** The six public-domain paintings show themselves (their entry
+  picture, the emblem a crop of it); every other emblem is the title's initial, a letter of the Russian title or a
+  character of the original title (make-emblems.js, wave fiction1). Section pictures come from the real history's
+  entries. Entry pictures only from free files (first editions and title pages of old books, the paintings).
+- **Entries:** make-kind-entries.js fiction1/entries.json (it now takes "kind" and "type": fiction, work), 64 new (The
+  Battle of Algiers had one). Slugs never clash with a namesake (guernica-painting, macbeth-play, gladiator-2000-film).
+  Link patterns only for titles that mean the work alone: none for Gladiator, Lincoln, Gandhi, Hero, Zulu, Kingdom,
+  Persepolis, Wolf Hall (the house), Lion of the Desert and Lawrence of Arabia (both nicknames of the men).
+- **Links:** 118 exclusions from the link audit (fiction1/excl1.tsv): film-makers', actors' and critics' first names
+  (David Lean, Doris Kearns Goodwin, Sydney Pollack, Jayam Ravi), Rotten Tomatoes, the Odeon Leicester Square, newspapers.
+- **Wiring:** as city and battle (.htaccess, fiction/.htaccess, deploy.sh PROFILES, the builder's kind lists, check-site,
+  split-css, shared-nav, passport, crawl and audit tools, make-worlds KL, update-counts, llms.txt, generator.html OFFER).
+  /fiction/ (make-kind-indexes.js) is grouped by the age the work tells (setIn), with form buttons (.kx-forms) and Kids
+  mode hiding works not marked for children. generator.html: the title adds the years where the name has none
+  ("Braveheart (1995): The Real History, Fact and Fiction", "Julius Caesar (play, c. 1599): …"); main[data-kids-work="0"]
+  gives Kids mode its note (shared-nav.js); "In fiction and art" chips after a profile's legacy section from
+  scripts/fiction-links.js (scripts/tools/make-fiction-links.js: the editor's p: subjects and the profiles whose own entry a
+  work links; run it after link-scan, then regen-profiles.ps1). Menu Ideas: History in Fiction and Art beside Songs in
+  History; Faith Maps left the menu (footer Ideas column through FOOT_MORE, /religions, each religion). Hub card "fiction"
+  in the Ideas group; SEARCH_PAGES; .tl-k-fiction. scripts/tests/fiction.js.
+- **A profile's name never holds a colon:** its emblem is logos/<name>.png, and Windows cannot make that file (it made
+  an empty stub "Diriliş" holding a hidden stream), nor could the Windows check runner check it out. "Diriliş: Ertuğrul"
+  and "The Admiral: Roaring Currents" became "Diriliş Ertuğrul" and "The Admiral (Roaring Currents)" (same addresses;
+  their entries keep the real titles). A work whose name and years pass 70 characters is titled "<name>: The Real
+  History". The label above the title is the form ("Film · Europe": profileSubtype in shared-data.js).
+- **A full build now takes about an hour** (63 minutes on 9 Dec 2026, 45 of them the 34,000 entry pages); a change that
+  touches only profiles needs regen-profiles.ps1 and a -SkipEntries build (about ten minutes).
+- **Next waves:** books and films outside Europe were the harder to find with sources; references are empty in wave 1
+  (film articles name few books). Ideas kept: a daily game "Fact or Fiction?" from the Fact & Fiction sections; book
+  links (earning plan phase 2).
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).

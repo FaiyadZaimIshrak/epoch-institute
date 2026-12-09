@@ -47,6 +47,7 @@
 <script src="scripts/society-links.js"></script>
 <script src="scripts/invention-links.js"></script>
 <script src="scripts/song-links.js"></script>
+<script src="scripts/fiction-links.js"></script>
 <script src="scripts/state-rulers.js"></script>
 <script src="scripts/life-family.js"></script>
 <script src="scripts/journey-links.js"></script>
@@ -463,7 +464,7 @@ function buildPage(emp) {
   // then what the page holds, where it fits in 160 characters (Nov 2026: a search snippet that says what a click gives)
   var OFFER = { polity: 'Its rise and fall, key events and a timeline.', religion: 'Its history, beliefs and spread, with key events.',
     culture: 'Its history, society and legacy, with key events.', movement: 'Its aims, course and legacy, with key events.',
-    ideology: 'Its origins, ideas and legacy, with key events.', work: 'Its history, meaning and legacy, with key events.', life: 'The life, its deeds, critics and legacy, with key events.', city: 'The city through time: its rulers, its people, its sieges and its legacy, with key events.', battle: 'The two sides, the fighting, what followed and how we know, with key events.',
+    ideology: 'Its origins, ideas and legacy, with key events.', work: 'Its history, meaning and legacy, with key events.', life: 'The life, its deeds, critics and legacy, with key events.', city: 'The city through time: its rulers, its people, its sieges and its legacy, with key events.', fiction: 'The real history, and what the work changes.', battle: 'The two sides, the fighting, what followed and how we know, with key events.',
     government: 'How it works, its strengths and weaknesses, and examples.', language: 'Its script, speakers and spread, with key events.' };
   var offer = OFFER[isPolity ? 'polity' : emp.kind];
   if (offer && metaDesc.length + 1 + offer.length <= 160 && !/…$/.test(metaDesc)) metaDesc += ' ' + offer;
@@ -486,6 +487,10 @@ function buildPage(emp) {
       // the songs whose people, places or events name it (scripts/song-links.js, written by build-pages.ps1), with the inventions
       var songs = key === invKey && typeof SONG_LINKS !== 'undefined' && SONG_LINKS[name]
         ? '<div class="profile-inv"><p class="profile-inv-k">Songs in history</p><p class="profile-inv-l">' + SONG_LINKS[name].map(function (l) { return '<a href="/songs/' + l[0] + '">' + esc(l[1]) + '<span>' + esc(l[2]) + '</span></a>'; }).join('') + '</p></div>' : '';
+      // the novels, plays, films and paintings that tell its history (scripts/fiction-links.js, written by
+      // scripts/tools/make-fiction-links.js), with the songs
+      songs += key === invKey && typeof FICTION_LINKS !== 'undefined' && FICTION_LINKS[name]
+        ? '<div class="profile-inv"><p class="profile-inv-k">In fiction and art</p><p class="profile-inv-l">' + FICTION_LINKS[name].map(function (l) { return '<a href="/fiction/' + l[0] + '">' + esc(l[1]) + '<span>' + esc(l[2]) + '</span></a>'; }).join('') + '</p></div>' : '';
       // the Research Series essays that list or link it (scripts/essay-links.js, written by build-pages.ps1), with the songs
       var essays = key === invKey && typeof ESSAY_LINKS !== 'undefined' && ESSAY_LINKS[name]
         ? '<div class="profile-inv"><p class="profile-inv-k">In the Research Series</p><p class="profile-inv-l">' + ESSAY_LINKS[name].map(function (l) { return '<a href="' + l[0] + '">' + esc(l[1]) + '<span>Essay</span></a>'; }).join('') + '</p></div>' : '';
@@ -540,6 +545,14 @@ function buildPage(emp) {
   var titleSpan    = living ? (A < 0 ? Math.abs(A) + ' BCE – present' : A + '–present')
                    : A < 0 && B < 0 ? Math.abs(A) + '–' + Math.abs(B) + ' BCE' : A < 0 ? Math.abs(A) + ' BCE – ' + B + ' CE' : A + '–' + B;
   var pageTitle    = name + (isPolity ? ' (' + titleSpan + '): History' + (living ? '' : ', Rise and Fall') : ': ' + (kind.title || 'Profile')) + ' — The Epoch Institute';
+  // a work of History in Fiction and Art carries its years where its name has none ("Braveheart (1995)", "Julius Caesar
+  // (play, c. 1599)"), as readers search for a film or play with its year
+  if (profileKind(emp) === 'fiction' && emp.span && !/\d{3,4}/.test(name)) {
+    var ficT = (/\)$/.test(name) ? name.replace(/\)$/, ', ' + emp.span + ')') : name + ' (' + emp.span + ')') + ': ' + kind.title;
+    if (ficT.length <= 70) pageTitle = ficT + ' — The Epoch Institute';
+  }
+  // a long name ("Killers of the Flower Moon (2023 film)") keeps "The Real History" and drops ", Fact and Fiction"
+  if (profileKind(emp) === 'fiction' && pageTitle.replace(/ — The Epoch Institute$/, '').length > 70) pageTitle = name + ': The Real History';
   if (pageTitle.length > 70) pageTitle = pageTitle.replace(/ — The Epoch Institute$/, '');
   // the other name readers search for (profile-meta.js alt: "Chaldean Empire (Neo-Babylonian Empire, 626–539 BCE)"), where
   // the title still fits 70 characters, if need be without ", Rise and Fall"
@@ -600,7 +613,7 @@ function buildPage(emp) {
 '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g=\'denied\';try{if(localStorage.getItem(\'epoch-consent\')===\'yes\'&&document.documentElement.getAttribute(\'data-kids\')!==\'1\')g=\'granted\'}catch(e){}gtag(\'consent\',\'default\',{analytics_storage:g,ad_storage:\'denied\',ad_user_data:\'denied\',ad_personalization:\'denied\'})})();gtag(\'js\',new Date());gtag(\'config\',\'G-B163TLDMP4\');addEventListener(\'load\',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement(\'script\');s.async=true;s.src=\'https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4\';document.head.appendChild(s)},{timeout:4000})})\x3C/script>\n' +
 '</head>\n<body>\n\n' +
 '<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>\n' +
-'<main id="main" class="empire-page">\n' +
+'<main id="main" class="empire-page"' + (profileKind(emp) === 'fiction' && !emp.kids ? ' data-kids-work="0"' : '') + '>\n' +
 '  <div class="empire-nav-row">\n' +
 '    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="'+esc(regionUrl)+'">'+esc(crumbName)+'</a></li><li aria-current="page">'+esc(name)+'</li></ol></nav>\n' +
 (isPolity ? '    <span class="empire-nav-acts"><a href="/explorer#//'+encodedName+'" class="empire-view-explorer">View on Explorer →</a><a href="/race?p='+slug+'" class="empire-view-explorer">Race its rivals →</a></span>\n' : '') +
@@ -609,7 +622,7 @@ function buildPage(emp) {
 '    <div class="profile-detail-header">\n' +
 '      <img class="profile-detail-logo" id="detail-logo" src="/logos/'+encodedName+'.png" alt="'+esc(name)+'" width="100" height="100" onerror="this.style.display=\'none\'">\n' +
 '      <div>\n' +
-'        <p class="profile-detail-region">'+esc(isPolity ? region : kind.single + ' · ' + region)+'</p>\n' +
+'        <p class="profile-detail-region">'+esc(isPolity ? region : (profileKind(emp) === 'fiction' ? profileSubtype(emp) : kind.single) + ' · ' + region)+'</p>\n' +
 '        <h1 class="profile-detail-name">'+esc(name)+'</h1>\n' +
 '        <div class="info-stats" style="margin-top:10px;">\n' +
 (isPolity ? '          <div class="info-stat"><span class="info-stat-label">Peak</span><span class="info-stat-val">'+peakStr+'</span></div>\n' +

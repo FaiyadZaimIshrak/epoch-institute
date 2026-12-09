@@ -1,6 +1,7 @@
 // profile-meta.js - search descriptions (and, for a few, the other name readers search for) of the 94 empire profiles
 // (scripts/kinds/meta1) and of the 160 state profiles whose teaser ran over the length a search engine shows
 // (scripts/kinds/meta2), written from each profile's own words (3 Dec 2026). Read by generator.html; not deployed.
+// History in Fiction and Art (scripts/kinds/fiction1/meta, 9 Dec 2026): a line per work, the offer "The real history, and what the work changes." after it.
 var PROFILE_META = {
   "Elamite Confederation": {
    "d": "The Elamite Confederation ruled southwestern Iran from Susa and Anshan for two millennia and sacked Babylon."
@@ -771,5 +772,200 @@ var PROFILE_META = {
   },
   "Sicán": {
    "d": "The Sicán held the north coast of Peru from about 750 to 1375, known for arsenical copper and gold metalwork."
+  },
+  "12 Years a Slave (2013 film)": {
+   "d": "Steve McQueen's 2013 film of Solomon Northup's memoir, kidnapped in 1841 and enslaved in Louisiana."
+  },
+  "300 (film)": {
+   "d": "Zack Snyder's 2007 film of Frank Miller's comic on Leonidas and the Spartans at Thermopylae in 480 BCE."
+  },
+  "A Tale of Two Cities": {
+   "d": "Charles Dickens's 1859 novel of two families in London and Paris, set in the French Revolution and the Terror."
+  },
+  "Apocalypto": {
+   "d": "Mel Gibson's 2006 film of a hunter taken by Maya raiders for sacrifice in 1502, with dialogue in Yucatec Maya."
+  },
+  "Asterix": {
+   "d": "René Goscinny and Albert Uderzo's comic series of 1959 on a Gaulish village resisting Julius Caesar in 50 BCE."
+  },
+  "Bajirao Mastani": {
+   "d": "Sanjay Leela Bhansali's 2015 Hindi film of the Maratha Peshwa Bajirao I and his second wife Mastani."
+  },
+  "Boris Godunov (opera)": {
+   "d": "Modest Mussorgsky's opera of 1868 to 1873 on Tsar Boris Godunov, who ruled Russia from 1598 to 1605."
+  },
+  "Braveheart": {
+   "d": "Mel Gibson's 1995 film of William Wallace's rising against Edward I of England, drawn from Blind Harry's poem."
+  },
+  "Chernobyl (2019 miniseries)": {
+   "d": "Craig Mazin's 2019 HBO and Sky miniseries on the Chernobyl disaster of 26 April 1986 and its cleanup."
+  },
+  "Diriliş Ertuğrul": {
+   "d": "Turkish television series of 2014 to 2019 on Ertuğrul Bey, father of Osman I, founder of the Ottoman dynasty."
+  },
+  "Gallipoli (1981 film)": {
+   "d": "Peter Weir's 1981 Australian film of two sprinters at Gallipoli in 1915, ending with the charge at the Nek."
+  },
+  "Gandhi (1982 film)": {
+   "d": "Richard Attenborough's 1982 film of Mahatma Gandhi's life from Natal in 1893 to his funeral in 1948."
+  },
+  "Gladiator (2000 film)": {
+   "d": "Ridley Scott's 2000 film of a fictional general's revenge on Commodus, emperor of Rome from 180 CE."
+  },
+  "Gone with the Wind (novel)": {
+   "d": "Margaret Mitchell's 1936 novel of Scarlett O'Hara in Georgia during the Civil War and Reconstruction."
+  },
+  "Guernica": {
+   "d": "Pablo Picasso's 1937 painting of the bombing of the Basque town of Guernica in the Spanish Civil War."
+  },
+  "Half of a Yellow Sun": {
+   "d": "Chimamanda Ngozi Adichie's 2006 novel of the Nigerian Civil War and the Republic of Biafra in the 1960s."
+  },
+  "Hamilton (musical)": {
+   "d": "Lin-Manuel Miranda's 2015 musical on Alexander Hamilton, from the Revolution to his duel with Burr in 1804."
+  },
+  "Heneral Luna": {
+   "d": "Jerrold Tarog's 2015 film of General Antonio Luna and his murder in 1899 in the Philippine–American War."
+  },
+  "Henry V (play)": {
+   "d": "William Shakespeare's play of about 1599 on Henry V's invasion of France and his victory at Agincourt in 1415."
+  },
+  "Hero (2002 film)": {
+   "d": "Zhang Yimou's 2002 film of an assassin and the king of Qin before unification in 221 BCE, in rival versions."
+  },
+  "Hotel Rwanda": {
+   "d": "Terry George's 2004 film of Paul Rusesabagina, who sheltered refugees at a Kigali hotel in the genocide of 1994."
+  },
+  "Ivanhoe": {
+   "d": "Walter Scott's 1819 novel set in England in 1194, after Richard the Lionheart's return from the Third Crusade."
+  },
+  "Jodhaa Akbar": {
+   "d": "Ashutosh Gowariker's 2008 Hindi film of the marriage of the Mughal emperor Akbar and a Rajput princess of Amber."
+  },
+  "Julius Caesar (play)": {
+   "d": "William Shakespeare's play of about 1599 on the murder of Julius Caesar in 44 BCE and the battle of Philippi."
+  },
+  "Kagemusha": {
+   "d": "Akira Kurosawa's 1980 film of a thief made to impersonate the warlord Takeda Shingen before Nagashino in 1575."
+  },
+  "Killers of the Flower Moon (2023 film)": {
+   "d": "Martin Scorsese's 2023 film of the murders of Osage people over oil headrights in 1920s Oklahoma."
+  },
+  "Kingdom (manga)": {
+   "d": "Yasuhisa Hara's manga of 2006 to the present on Qin's wars to unify China in the Warring States period."
+  },
+  "Kingdom of Heaven (film)": {
+   "d": "Ridley Scott's 2005 film of Balian of Ibelin and the defence of Jerusalem against Saladin in 1187."
+  },
+  "Lawrence of Arabia (film)": {
+   "d": "David Lean's 1962 film of T. E. Lawrence in the Arab Revolt against the Ottoman Empire, from Aqaba to Damascus."
+  },
+  "Les Misérables": {
+   "d": "Victor Hugo's novel of 1862 on the ex-convict Jean Valjean, from Waterloo in 1815 to the Paris rising of 1832."
+  },
+  "Liberty Leading the People": {
+   "d": "Eugène Delacroix's painting of 1830 commemorating the July Revolution that overthrew Charles X of France."
+  },
+  "Lincoln (2012 film)": {
+   "d": "Steven Spielberg's 2012 film of Abraham Lincoln's effort to pass the Thirteenth Amendment in January 1865."
+  },
+  "Lion of the Desert": {
+   "d": "Moustapha Akkad's 1981 film of Omar al-Mukhtar's resistance to Italian rule in Libya until his hanging in 1931."
+  },
+  "Macbeth": {
+   "d": "William Shakespeare's tragedy of about 1606, drawn from Holinshed, on the eleventh-century king Macbeth."
+  },
+  "Nabucco": {
+   "d": "Giuseppe Verdi's opera of 1841 to 1842 on Nebuchadnezzar II, the fall of Jerusalem and the exile of the Jews."
+  },
+  "Napoleon Crossing the Alps": {
+   "d": "Jacques-Louis David's five portraits of 1801 to 1805 showing Napoleon at the Great St Bernard Pass in 1800."
+  },
+  "Persepolis (comics)": {
+   "d": "Marjane Satrapi's graphic novels of 2000 to 2003 on growing up in Iran during the Iranian Revolution."
+  },
+  "Pocahontas (1995 film)": {
+   "d": "Disney's 1995 animated film of Pocahontas, John Smith and the English settlement at Jamestown in 1607."
+  },
+  "Ponniyin Selvan": {
+   "d": "Kalki Krishnamurthy's Tamil novel of 1950 to 1954 on plots around the Chola throne before Rajaraja I."
+  },
+  "Rabbit-Proof Fence": {
+   "d": "Phillip Noyce's 2002 film of three Aboriginal girls taken from their families in 1931 who walked home."
+  },
+  "Red Cliff (2008 film)": {
+   "d": "John Woo's two-part film of 2008 and 2009 on the Battle of Red Cliffs of 208 at the end of the Han dynasty."
+  },
+  "Reply of the Zaporozhian Cossacks": {
+   "d": "Ilya Repin's painting of 1880 to 1891 of Cossacks writing an insulting reply to the Ottoman sultan in 1676."
+  },
+  "Richard III (play)": {
+   "d": "William Shakespeare's play of about 1592 to 1594 on Richard III's rise and his death at Bosworth in 1485."
+  },
+  "Saving Private Ryan": {
+   "d": "Steven Spielberg's 1998 film of soldiers sent to find one man in Normandy after the landings of 6 June 1944."
+  },
+  "Schindler's List": {
+   "d": "Steven Spielberg's 1993 film of Oskar Schindler, who saved more than a thousand Jews from the Holocaust."
+  },
+  "Shōgun (novel)": {
+   "d": "James Clavell's 1975 novel of an English pilot in Japan in 1600, based on William Adams and Tokugawa Ieyasu."
+  },
+  "Song of Roland": {
+   "d": "Old French epic of the 11th century on the death of Charlemagne's rear guard at Roncevaux Pass in 778."
+  },
+  "The Admiral (Roaring Currents)": {
+   "d": "Kim Han-min's 2014 Korean film of Admiral Yi Sun-sin and the Battle of Myeongnyang in 1597, with Choi Min-sik."
+  },
+  "The Battle of Algiers": {
+   "d": "Gillo Pontecorvo's 1966 film of the FLN campaign and the French paratroopers in Algiers in 1956 and 1957."
+  },
+  "The Crucible": {
+   "d": "Arthur Miller's 1953 play on the Salem witch trials of 1692 to 1693, written as an allegory for McCarthyism."
+  },
+  "The Death of Marat": {
+   "d": "Jacques-Louis David's 1793 painting of Jean-Paul Marat dead in his bath after Charlotte Corday stabbed him."
+  },
+  "The Killing Fields (film)": {
+   "d": "Roland Joffé's 1984 film of the Khmer Rouge takeover of Cambodia, told through Sydney Schanberg and Dith Pran."
+  },
+  "The King and I": {
+   "d": "Rodgers and Hammerstein's 1951 musical of Anna Leonowens at the court of King Mongkut of Siam in the 1860s."
+  },
+  "The Last Emperor": {
+   "d": "Bernardo Bertolucci's 1987 film of Puyi, the last emperor of China, from his enthronement in 1908 to 1967."
+  },
+  "The Mission (1986 film)": {
+   "d": "Roland Joffé's 1986 film of Jesuit missions among the Guaraní after the Treaty of Madrid in 1750."
+  },
+  "The Raft of the Medusa": {
+   "d": "Théodore Géricault's painting of 1818 to 1819 of the raft survivors of the frigate Méduse, wrecked in 1816."
+  },
+  "The Third of May 1808": {
+   "d": "Francisco Goya's painting of 1814 of French soldiers shooting Spanish captives in Madrid after the Dos de Mayo."
+  },
+  "The Three Musketeers": {
+   "d": "Alexandre Dumas's novel of 1844 of d'Artagnan in the France of Louis XIII and Richelieu, from 1625 to 1628."
+  },
+  "The Woman King": {
+   "d": "Gina Prince-Bythewood's 2022 film of the Agojie, the women's regiment of Dahomey, in 1823 under King Ghezo."
+  },
+  "Things Fall Apart": {
+   "d": "Chinua Achebe's 1958 novel of an Igbo warrior and the coming of missionaries and colonial rule to Igboland."
+  },
+  "Vinland Saga": {
+   "d": "Makoto Yukimura's manga of 2005 to 2025 of a young Icelander in the Viking wars and the Danish conquest of England."
+  },
+  "War and Peace": {
+   "d": "Leo Tolstoy's novel of 1869 on five Russian families in the Napoleonic Wars, from Austerlitz to 1812."
+  },
+  "Water Margin": {
+   "d": "Chinese novel of the Ming dynasty on 108 outlaws at Liangshan Marsh, drawn from the real rebel Song Jiang."
+  },
+  "Wolf Hall": {
+   "d": "Hilary Mantel's 2009 novel of Thomas Cromwell's rise at the court of Henry VIII, from 1500 to 1535."
+  },
+  "Zulu (1964 film)": {
+   "d": "Cy Endfield's 1964 film of the defence of Rorke's Drift against Zulu warriors on 22 and 23 January 1879."
   }
 };

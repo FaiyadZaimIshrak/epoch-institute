@@ -63,6 +63,7 @@ for (const s of srcs) {
   // shared-data.js: the EMPIRES row on line 3, then EMPIRE_INFO
   const row = { name: n, region: s.region, kind, start: s.start, end: s.end };
   if (s.circa) row.circa = true; if (s.endCirca) row.endCirca = true; if (s.span) row.span = s.span;   // the years in words, where they are a tradition (profileSpanText)
+  if (kind === 'fiction') { row.form = s.form; row.setIn = s.setIn; row.kids = s.kids ? 1 : 0; }   // its form, the years it tells, fit for Kids mode
   const rowS = '{' + Object.entries(row).map(([k, v]) => J(k) + ': ' + J(v)).join(', ') + '}';
   if (replace) files.sd = files.sd.replace(new RegExp('\\{"name": ' + J(n).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ', [^}]*\\}'), () => rowS);
   else { const i = files.sd.indexOf('];', files.sd.indexOf('const EMPIRES = [')); files.sd = files.sd.slice(0, i) + ', ' + rowS + files.sd.slice(i); }

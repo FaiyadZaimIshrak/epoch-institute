@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Hotel Rwanda (2004): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Terry George's 2004 film of Paul Rusesabagina, who sheltered refugees at a Kigali hotel in the genocide of 1994. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Hotel Rwanda (2004): The Real History, Fact and Fiction">
+<meta property="og:description" content="Terry George's 2004 film of Paul Rusesabagina, who sheltered refugees at a Kigali hotel in the genocide of 1994. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/hotel-rwanda">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/hotel-rwanda.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/hotel-rwanda.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/hotel-rwanda">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Hotel Rwanda"}]},{"@type":"Article","headline":"Hotel Rwanda","description":"Terry George's 2004 film of Paul Rusesabagina, who sheltered refugees at a Kigali hotel in the genocide of 1994. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/hotel-rwanda","mainEntityOfPage":"https://the-epoch-institute.org/fiction/hotel-rwanda","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Hotel Rwanda"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/hotel-rwanda.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Hotel Rwanda</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Hotel%20Rwanda.png" alt="Hotel Rwanda" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Film · Sub-Saharan Africa</p>
+        <h1 class="profile-detail-name">Hotel Rwanda</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">2004</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Terry George, co-writer and director, with the co-writer Keir Pearson; Don Cheadle as Paul Rusesabagina and Sophie Okonedo as his wife Tatiana; Rupert Gregson-Williams, Andrea Guerra and the Afro Celt Sound System, music</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A biographical historical drama film, a co-production of United Artists and Lions Gate Films</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/kigali">Kigali</a>, Rwanda, in the spring of 1994, at the Hôtel des Mille Collines</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The experience of the hotelier Paul Rusesabagina during the <a class="enc-link" href="/encyclopedia/rwandan-genocide">Rwandan genocide</a>; the writers worked in consultation with him; the character of Colonel Oliver is fictional and inspired by Roméo Dallaire</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Don Cheadle's Academy Award nomination; Paul Rusesabagina's sheltering of refugees; the fictional Colonel Oliver; the dispute over Rusesabagina's conduct; the portrayal of the UN's failure to intervene; the International Fund for Rwanda</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The film follows Paul Rusesabagina, manager of the Hôtel des Mille Collines in <a class="enc-link" href="/encyclopedia/kigali">Kigali</a>, who shelters refugees from the Interahamwe militia while the <a class="enc-link" href="/encyclopedia/rwandan-genocide">Rwandan genocide</a> of 1994 goes on around the hotel.</li><li>Survivors of the hotel and the UN commander Roméo Dallaire have disputed parts of the film's account, including Rusesabagina's role and the part played by UN peacekeepers.</li><li>Several of its details match the record: about twelve hundred people sheltered, the broadcasts of Radio Télévision Libre des Mille Collines, and the UN's limits on the use of force.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The real Hôtel des Mille Collines was not used for filming: a vacant hospital in <a class="enc-link" href="/encyclopedia/south-africa">South Africa</a> stood in for it, with further shooting in <a class="enc-link" href="/encyclopedia/kigali">Kigali</a>.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1990</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/rwandan-patriotic-front">Rwandan Patriotic Front</a>, a rebel group of mostly Tutsi exiles, invades Rwanda from Uganda</span></li><li><span class="rf-year">1994</span><span class="rf-text">President <a class="enc-link" href="/encyclopedia/juvenal-habyarimana">Juvénal Habyarimana</a>'s plane is shot down on 6 April and the <a class="enc-link" href="/encyclopedia/genocide">genocide</a> of the Tutsi begins; the <a class="enc-link" href="/encyclopedia/rwandan-patriotic-front">Rwandan Patriotic Front</a> ends it by capturing all government territory on 19 July</span></li><li><span class="rf-year">1999</span><span class="rf-text">The screenwriter Keir Pearson <a class="enc-link" href="/encyclopedia/telephone">telephones</a> Paul Rusesabagina and begins work on the script with Terry George</span></li><li><span class="rf-year">2004</span><span class="rf-text">Hotel Rwanda opens in limited release in the <a class="enc-link" href="/encyclopedia/united-states">United States</a> on 22 December</span></li><li><span class="rf-year">2005</span><span class="rf-text">Rusesabagina receives the Presidential Medal of Freedom on 9 November</span></li><li><span class="rf-year">2008</span><span class="rf-text">Alfred Ndahiro and Privat Rutazibwa publish a book criticising the film's portrayal of Rusesabagina</span></li><li><span class="rf-year">2011</span><span class="rf-text">Edouard Kayihura, a survivor of the hotel, publishes Inside the Hotel Rwanda with Kerry Zukus</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>In April 1994 Rwanda is in a civil war between the Hutu-controlled government and Tutsi rebels. In <a class="enc-link" href="/encyclopedia/kigali">Kigali</a>, Paul Rusesabagina manages the Belgian-owned Hôtel des Mille Collines and lives with his Tutsi wife Tatiana. When the <a class="enc-link" href="/encyclopedia/hutu">Hutu</a> president is assassinated, the <a class="enc-link" href="/encyclopedia/arusha">Arusha</a> Accords fail and massacres begin. Paul shelters his neighbours at the hotel, and the numbers grow as the Red Cross, orphanages and an overburdened UN camp send more people. The UN forces of the fictional Canadian Colonel Oliver are forbidden to intervene, and foreign nationals are evacuated while Rwandans are left behind.</p><p>Paul keeps the hotel running as a refuge by bribing and flattering the army general Augustin Bizimungu, while his receptionist Gregoire and the militia supplier Georges Rutaganda are threats to the refugees. An attempt to evacuate refugees, among them Paul's family, is betrayed to the Interahamwe. In the end a UN convoy takes the hotel's refugees across the front lines to safety behind Tutsi rebel lines, where Paul's family is reunited with his nieces. A text epilogue says Paul saved at least 1,200 people and moved to <a class="enc-link" href="/encyclopedia/belgium">Belgium</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/juvenal-habyarimana"><img src="/images/encyclopedia/juvenal-habyarimana.jpg" alt="Juvénal Habyarimana" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/juvenal-habyarimana">Juvénal Habyarimana</a></figcaption></figure>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/rwandan-genocide">Rwandan genocide</a> took place from 7 April to 19 July 1994, during the Rwandan Civil War. <a class="enc-link" href="/encyclopedia/hutu">Hutu</a> militias systematically killed Tutsi, along with some moderate Hutu and Twa. Most scholarly estimates put the Tutsi dead at between 500,000 and 662,000, with 250,000 to 500,000 cases of rape; the Rwandan Constitution states over one million. The roots lay in the colonial period, when Belgian identity cards fixed the labels Hutu and Tutsi, and in the Hutu revolution of 1959 to 1962, which sent many Tutsi into exile. In October 1990 the <a class="enc-link" href="/encyclopedia/rwandan-patriotic-front">Rwandan Patriotic Front</a> invaded from Uganda, and Hutu Power hardliners spread an anti-Tutsi agenda through the magazine Kangura and the radio station RTLM, which called the Tutsi inyenzi, cockroaches. The <a class="enc-link" href="/encyclopedia/arusha">Arusha</a> Accords of 1993 brought a tentative peace.</p><p>On 6 April 1994 the aircraft carrying President <a class="enc-link" href="/encyclopedia/juvenal-habyarimana">Juvénal Habyarimana</a> was shot down on approach to <a class="enc-link" href="/encyclopedia/kigali">Kigali</a>, and killing began within hours. Responsibility for the shooting is disputed: a French investigation in 2006 concluded that <a class="enc-link" href="/encyclopedia/paul-kagame">Paul Kagame</a> had ordered it, while a Rwandan inquiry in 2010 blamed Hutu extremists in the army. Roméo Dallaire, the UN commander, had warned of plans for extermination, but the UN refused his request to raid arms caches and his force could use force only in self-defence. The international community failed to intervene, and the Rwandan Patriotic Front ended the <a class="enc-link" href="/encyclopedia/genocide">genocide</a> by taking all government territory.</p><p>Paul Rusesabagina, born in 1954 to a Hutu father and a Tutsi mother, had worked for the Hôtel des Mille Collines since 1978. His wife Tatiana was Tutsi. During the genocide the hotel housed 1,268 Hutu and Tutsi refugees, and none of them were hurt or killed there.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The film's epilogue says Rusesabagina saved at least 1,200 people. The historical account has the hotel housing 1,268 refugees, none of whom were hurt or killed there. The film has RTLM broadcasts used against the convoy. Historically, on 3 May Tatiana and her children were targeted by RTLM messages while fleeing by truck, and they returned to the hotel. The film's Rutaganda calls the Tutsi 'rich cockroaches'; RTLM called the Tutsi inyenzi, meaning cockroaches. In the film Rusesabagina buys the army's protection with the contents of his safe; historically he bribed soldiers with money from the safe of the Hôtel Diplomates to secure his family's safe passage.</p><p>Where the film and its critics part is Rusesabagina himself. The books by Alfred Ndahiro and Privat Rutazibwa (2008, based on interviews with 74 people who had stayed in the hotel) and by Edouard Kayihura and Kerry Zukus (2011) allege that he extorted money from guests for rooms and food. It was also reported that the UN headquarters in <a class="enc-link" href="/encyclopedia/kigali">Kigali</a> received information that he had given an army commander a list of guests and their room numbers; UN observers changed the room numbers of those most threatened. Odette Nyiramilimo, a survivor who became a senator, said: 'I never saw him threaten to expel people from the hotel if they didn't pay up — never.'</p><p>The film's UN forces are held back from intervening. Roméo Dallaire, on whom the fictional Colonel Oliver was based, was not pleased with the portrayal, arguing that he and his men did far more to help survivors. Accounts of the hotel say that a strong UN presence was there, including the Senegalese military observer Mbaye Diagne, who brought threatened Tutsi into the hotel, and that Dallaire and his deputy Brent Beardsley were often present. At a conference in 2014 Dallaire said the film was 'not worth looking at'.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>In 1999 Paul Rusesabagina received a <a class="enc-link" href="/encyclopedia/telephone">telephone</a> call from the American screenwriter Keir Pearson. Pearson and his colleague Terry George wrote the script in consultation with Rusesabagina. Rusesabagina's account had been told earlier in Philip Gourevitch's 1998 book We Wish to Inform You That Tomorrow We Will Be Killed with Our Families, and he published his autobiography An Ordinary Man in 2006. George, who directed, said of the lack of international intervention: 'African lives are not seen as valuable as the lives of Europeans or Americans.' He also said it was important to craft the film for a mass-market audience, asking whether it was 'mainstream enough'.</p><p>Principal filming took place in <a class="enc-link" href="/encyclopedia/kigali">Kigali</a> and <a class="enc-link" href="/encyclopedia/johannesburg">Johannesburg</a>, and a vacant hospital in <a class="enc-link" href="/encyclopedia/south-africa">South Africa</a> served as the main location in place of the real hotel. Archive television footage shows <a class="enc-link" href="/encyclopedia/yoweri-museveni">Yoweri Museveni</a>, <a class="enc-link" href="/encyclopedia/juvenal-habyarimana">Juvénal Habyarimana</a> and <a class="enc-link" href="/encyclopedia/paul-kagame">Paul Kagame</a>. The producers partnered with the <a class="enc-link" href="/encyclopedia/united-nations">United Nations</a> Foundation to create the International Fund for Rwanda, which supported United Nations Development Programme work with Rwandan survivors. The film was a co-production of United Artists and Lions Gate Films, with music by Rupert Gregson-Williams, Andrea Guerra and the Afro Celt Sound System, and a soundtrack album came out on 11 January 2005. Newmarket Press published a tie-in book containing the screenplay.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>Hotel Rwanda opened in limited release in the <a class="enc-link" href="/encyclopedia/united-states">United States</a> on 22 December 2004 and in wide release on 4 February 2005, and took nearly $34 million worldwide. It was nominated for Academy Awards for Best Actor (Don Cheadle), Best Supporting Actress (Sophie Okonedo) and Best Original Screenplay. Critics' reviews were largely positive. Roger Ebert called it a 'riveting drama', and Mick LaSalle wrote that it shows 'how it can happen'; Ebert, LaSalle and Desson Thomson placed it on their lists of the year's ten best films. Claudia Puig of USA Today compared it to <a class="enc-link" href="/encyclopedia/schindlers-list">Schindler's List</a>.</p><p>There were dissenting critics. Lisa Schwarzbaum of Entertainment Weekly found it 'a strange history lesson' that leaves viewers 'more overlectured than properly overwhelmed', and Dave Sterrit of The Christian Science Monitor felt the film 'dilutes its impact with by-the-numbers filmmaking'. In Reel Power, Matthew Alford called it 'sensitive, humane and powerful' but wrote that it was 'striking how the history of bloodshed has been spun in line with Western interests'.</p><p>In Rwanda the film has been the subject of controversy. Some survivors criticised Rusesabagina. Terry George called the criticism a smear campaign, and the American Film Institute lists the film among its 100 most inspirational movies.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The film made Rusesabagina internationally known. After its release he became a public speaker, and he received the Presidential Medal of Freedom from George W. Bush on 9 November 2005 for 'remarkable courage and compassion in the face of genocidal terror'. The film shaped the public image of the <a class="enc-link" href="/encyclopedia/genocide">genocide</a> for many viewers outside Rwanda, and its portrayal of the UN's inaction and its fictional Colonel Oliver set the terms of a dispute with Roméo Dallaire, who gave his own account in his book Shake Hands with the Devil, later adapted for film.</p><p>The film also became tied to the later life of the man it portrays. Rusesabagina became a prominent critic of <a class="enc-link" href="/encyclopedia/paul-kagame">Paul Kagame</a> and the Rwandan government, and was arrested in <a class="enc-link" href="/encyclopedia/kigali">Kigali</a> on 31 August 2020 and convicted of terrorism-related charges in 2021. The UN Working Group on Arbitrary Detention found in 2022 that he had been illegally kidnapped, tortured and sentenced after an unfair trial. His sentence was commuted in March 2023. Don Cheadle and other cast members have called for his release.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Hotel Rwanda is Terry George's 2004 film about Paul Rusesabagina, who sheltered refugees at a <a class="enc-link" href="/encyclopedia/kigali">Kigali</a> hotel during the 1994 <a class="enc-link" href="/encyclopedia/genocide">genocide</a>. Its account of the hotel and of the UN's role has been disputed by survivors and by Roméo Dallaire.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">4 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="hotel-rwanda"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Alfred Ndahiro and Privat Rutazibwa publish a book criticising the film's portrayal of Rusesabagina","o":["2005","1990","1999","2008"],"a":3,"w":"2008: Alfred Ndahiro and Privat Rutazibwa publish a book criticising the film's portrayal of Rusesabagina."},{"p":"Which came first?","q":"","o":["The Rwandan Patriotic Front, a rebel group of mostly Tutsi exiles, invades Rwanda from Uganda","Edouard Kayihura, a survivor of the hotel, publishes Inside the Hotel Rwanda with Kerry Zukus"],"a":0,"w":"1990: The Rwandan Patriotic Front, a rebel group of mostly Tutsi exiles, invades Rwanda from Uganda · 2011: Edouard Kayihura, a survivor of the hotel, publishes Inside the Hotel Rwanda with Kerry Zukus."},{"p":"In which year?","q":"The screenwriter Keir Pearson telephones Paul Rusesabagina and begins work on the script with Terry George","o":["1999","1994","2011","1990"],"a":0,"w":"1999: The screenwriter Keir Pearson telephones Paul Rusesabagina and begins work on the script with Terry George."},{"p":"In which year?","q":"Edouard Kayihura, a survivor of the hotel, publishes Inside the Hotel Rwanda with Kerry Zukus","o":["1994","2008","1999","2011"],"a":3,"w":"2011: Edouard Kayihura, a survivor of the hotel, publishes Inside the Hotel Rwanda with Kerry Zukus."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/kingdom-of-heaven-film"><img src="/logos/thumbs/Kingdom%20of%20Heaven%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kingdom of Heaven (film)</span><span class="related-card-dates">2005</span></a><a class="related-card" href="/fiction/vinland-saga"><img src="/logos/thumbs/Vinland%20Saga.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Vinland Saga</span><span class="related-card-dates">2005–2025</span></a><a class="related-card" href="/fiction/apocalypto"><img src="/logos/thumbs/Apocalypto.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Apocalypto</span><span class="related-card-dates">2006</span></a><a class="related-card" href="/fiction/half-of-a-yellow-sun"><img src="/logos/thumbs/Half%20of%20a%20Yellow%20Sun.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Half of a Yellow Sun</span><span class="related-card-dates">2006</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/rabbit-proof-fence"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Rabbit-Proof%20Fence.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Rabbit-Proof Fence</span><span class="related-card-dates">2002</span></a><a class="related-card" href="/fiction/kingdom-of-heaven-film"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Kingdom%20of%20Heaven%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kingdom of Heaven (film)</span><span class="related-card-dates">2005</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Hotel Rwanda",slug="hotel-rwanda",url="https://the-epoch-institute.org/fiction/hotel-rwanda";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Hotel Rwanda on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/hotel-rwanda #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/hotel-rwanda"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Hotel Rwanda",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Hotel Rwanda",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

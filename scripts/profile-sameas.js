@@ -727,6 +727,7 @@ var PROFILE_SAMEAS = {
   "Tengrism": ["https://en.wikipedia.org/wiki/Tengrism", "https://www.wikidata.org/wiki/Q837605"],
   "Tenochtitlan": ["https://en.wikipedia.org/wiki/Tenochtitlan", "https://www.wikidata.org/wiki/Q13695"],
   "Terracotta Army": ["https://en.wikipedia.org/wiki/Terracotta_Army", "https://www.wikidata.org/wiki/Q47672"],
+  "The Battle of Algiers": ["https://en.wikipedia.org/wiki/The_Battle_of_Algiers", "https://www.wikidata.org/wiki/Q784812"],
   "The Buddha": ["https://en.wikipedia.org/wiki/The_Buddha", "https://www.wikidata.org/wiki/Q9441"],
   "The Canon of Medicine": ["https://en.wikipedia.org/wiki/The_Canon_of_Medicine", "https://www.wikidata.org/wiki/Q466060"],
   "The Canterbury Tales": ["https://en.wikipedia.org/wiki/The_Canterbury_Tales", "https://www.wikidata.org/wiki/Q191663"],

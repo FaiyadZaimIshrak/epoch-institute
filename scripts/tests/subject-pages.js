@@ -8,10 +8,11 @@ const read = f => fs.readFileSync(path.join(R, f), 'utf8');
 const SD = new Function(read('shared-data.js').replace(/^\s*const /gm, 'var ').replace(/\nif \(typeof module[\s\S]*$/, '') + '\n;return {EMPIRES, PROFILE_KINDS, profileUrl, profileSpan}')();
 const kinds = Object.keys(SD.PROFILE_KINDS), bad = [], order = [], heads = [], maps = {};
 for (const k of kinds) { const K = SD.PROFILE_KINDS[k], f = K.path + '/index'; if (!fs.existsSync(path.join(R, f))) { bad.push('no ' + f); continue; }
-  const p = read(f), list = SD.EMPIRES.filter(e => (e.kind || 'polity') === k), links = [...p.slice(p.indexOf('<main'), p.indexOf('</main>')).matchAll(/<li><a href="(\/[a-z]+\/[a-z0-9-]+)">/g)].map(m => m[1]);
+  const p = read(f), list = SD.EMPIRES.filter(e => (e.kind || 'polity') === k), links = [...p.slice(p.indexOf('<main'), p.indexOf('</main>')).matchAll(/<li[^>]*><a href="(\/[a-z]+\/[a-z0-9-]+)">/g)].map(m => m[1]);
   if (links.length !== list.length || new Set(links).size !== links.length || !list.every(e => links.includes(SD.profileUrl(e)))) bad.push(k + ': ' + links.length + ' listed, ' + list.length + ' profiles');
-  const by = Object.fromEntries(list.map(e => [SD.profileUrl(e), SD.profileSpan(e)[0]]));
-  for (const g of p.split('<section class="ref-group"').slice(1)) { const a = [...g.matchAll(/<li><a href="(\/[a-z]+\/[a-z0-9-]+)">/g)].map(m => by[m[1]]); if (!a.every((x, i) => !i || a[i - 1] <= x)) order.push(k); }
+  // History in Fiction and Art is grouped by the age a work tells (setIn), the other kinds by region and founding
+  const by = Object.fromEntries(list.map(e => [SD.profileUrl(e), k === 'fiction' ? e.setIn[0] : SD.profileSpan(e)[0]]));
+  for (const g of p.split(/<section class="ref-group[ "]/).slice(1)) { const a = [...g.matchAll(/<li[^>]*><a href="(\/[a-z]+\/[a-z0-9-]+)">/g)].map(m => by[m[1]]); if (!a.every((x, i) => !i || a[i - 1] <= x)) order.push(k); }
   const title = (p.match(/<title>([^<]*)<\/title>/) || [])[1] || '', desc = (p.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
   if (!title.includes(String(list.length)) || title.length > 70 || desc.length < 70 || desc.length > 160 || !p.includes('rel="canonical" href="https://the-epoch-institute.org/' + K.path + '/"') || (p.match(/<h1/g) || []).length !== 1 || !p.includes('/enc-page.js') || !p.includes('id="kx-surprise"')) heads.push(k);
   const dots = [...p.matchAll(/<a href="(\/[a-z]+\/[a-z0-9-]+)"><title>[^<]+<\/title><path class="map-dot-p" d="M(\d+) (\d+)h0"\/><\/a>/g)]; if (dots.length) maps[k] = [dots.length, dots.every(d => links.includes(d[1]) && Math.min(Math.hypot(+d[2] - 5000, +d[3] - 5000), Math.hypot(+d[2] - 15400, +d[3] - 5000)) <= 4905)]; }

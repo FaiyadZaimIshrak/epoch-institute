@@ -8,7 +8,7 @@
 // Read scripts/kinds/pattern-count.js <slugs> before they go live; self.tsv makes each profile's own entry claimed, not linked.
 const fs = require('fs'), path = require('path');
 const R = path.join(__dirname, '..', '..'), rd = f => fs.readFileSync(path.join(R, f), 'utf8');
-const { wave, rows } = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+const { wave, rows, kind: KIND, type: TYPE } = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));   // kind/type: History in Fiction and Art (fiction, work); default the subtype and idea
 const SD = new Function(rd('shared-data.js').replace(/^const /gm, 'var ') + ';return {EMPIRES, profileSpanText}')();
 const P = new Function(rd('empire-profiles.js').replace(/^\s*const /m, 'var ').replace(/\nif \(typeof module[\s\S]*$/, '') + ';return EMPIRE_PROFILES')();
 const ED = rd('encyclopedia-data.js');
@@ -19,10 +19,10 @@ function lede(t) {
 }
 const out = [];
 for (const [name, [slug, subtype, links]] of Object.entries(rows)) {
-  const e = SD.EMPIRES.find(x => x.name === name && x.kind === subtype); if (!e) throw new Error('no ' + subtype + ' profile ' + name);
+  const e = SD.EMPIRES.find(x => x.name === name && x.kind === (KIND || subtype)); if (!e) throw new Error('no ' + (KIND || subtype) + ' profile ' + name);
   const p = P[name]; if (!p || !p.summary) throw new Error('no summary ' + name);
   if (new RegExp('slug:\\s*"' + slug + '"').test(ED) && !JSON.parse(rd('scripts/added-entries.json')).entries.some(x => x.slug === slug)) throw new Error('the encyclopedia has an entry ' + slug);
-  out.push({ slug, name, type: 'idea', subtype, dates: SD.profileSpanText(e), desc: lede(String(p.summary).replace(/<[^>]+>/g, '')), links, kindEntry: wave });
+  out.push({ slug, name, type: TYPE || 'idea', subtype, dates: SD.profileSpanText(e), desc: lede(String(p.summary).replace(/<[^>]+>/g, '')), links, kindEntry: wave });
 }
 const AE = path.join(R, 'scripts', 'added-entries.json'); let txt = fs.readFileSync(AE, 'utf8'); const A = JSON.parse(txt), nl = txt.includes('\r\n') ? '\r\n' : '\n';
 const add = out.filter(o => !A.entries.some(x => x.slug === o.slug));

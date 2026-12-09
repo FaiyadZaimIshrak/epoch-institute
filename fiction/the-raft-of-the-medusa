@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Raft of the Medusa (1818–1819): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Théodore Géricault's painting of 1818 to 1819 of the raft survivors of the frigate Méduse, wrecked in 1816. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Raft of the Medusa (1818–1819): The Real History, Fact and Fiction">
+<meta property="og:description" content="Théodore Géricault's painting of 1818 to 1819 of the raft survivors of the frigate Méduse, wrecked in 1816. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/the-raft-of-the-medusa">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-raft-of-the-medusa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-raft-of-the-medusa.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/the-raft-of-the-medusa">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"The Raft of the Medusa"}]},{"@type":"Article","headline":"The Raft of the Medusa","description":"Théodore Géricault's painting of 1818 to 1819 of the raft survivors of the frigate Méduse, wrecked in 1816. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/the-raft-of-the-medusa","mainEntityOfPage":"https://the-epoch-institute.org/fiction/the-raft-of-the-medusa","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Raft of the Medusa"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-raft-of-the-medusa.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">The Raft of the Medusa</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Raft%20of%20the%20Medusa.png" alt="The Raft of the Medusa" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Painting · Europe</p>
+        <h1 class="profile-detail-name">The Raft of the Medusa</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1818–1819</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Théodore Géricault (1791–1824), French Romantic painter and lithographer, who made the work on his own initiative, without a commission</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">An oil painting on canvas of 491 by 716 cm, over life size, first shown as Scène de Naufrage (Shipwreck Scene)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">On a raft adrift off the coast of <a class="enc-link" href="/encyclopedia/west-africa">West Africa</a>, on the thirteenth day after the wreck of the Méduse in July 1816</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The wreck of the French frigate Méduse on 2 July 1816 and the fate of the raft; Géricault interviewed two survivors, Henri Savigny and Alexandre Corréard</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The moment of sighting the rescue ship Argus; its pyramid of living and dead bodies; the figure waving a handkerchief at the top; Géricault's studies of corpses; the 1819 Salon controversy; its break from the Neoclassical school</span></div>
+        </div>
+        <p class="empire-meta">7 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Géricault painted a disaster of his own day, the raft of the frigate Méduse, on a scale usually kept for history painting; of at least 146 people set adrift, 15 were alive when the Argus found the raft.</li><li>He did not paint the mutiny, the cannibalism or the rescue itself, but the moment the survivors first saw a ship on the horizon, and he made his figures muscular and healthy.</li><li>Shown at the <a class="enc-link" href="/encyclopedia/paris">Paris</a> Salon of 1819 as Scène de Naufrage, it divided critics, drew about 40,000 visitors in <a class="enc-link" href="/encyclopedia/london">London</a> in 1820 and was bought by the <a class="enc-link" href="/encyclopedia/louvre">Louvre</a> after Géricault's death.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>To study the colour of dead flesh, Géricault sketched bodies in the morgue of the Hospital Beaujon and for a fortnight drew a severed head, borrowed from a lunatic asylum and kept on his studio roof.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1816</span><span class="rf-text">The frigate Méduse runs aground on the Bank of Arguin on 2 July; on 5 July 146 men and one woman are set adrift on a raft</span></li><li><span class="rf-year">1816</span><span class="rf-text">The brig Argus finds the raft on 17 July with 15 men alive</span></li><li><span class="rf-year">1817</span><span class="rf-text">Captain de Chaumareys is court-martialled and Savigny and Corréard publish their account of the wreck</span></li><li><span class="rf-year">1818</span><span class="rf-text">Géricault meets Savigny and Corréard and begins his research for the painting</span></li><li><span class="rf-year">1819</span><span class="rf-text">The painting is shown at the <a class="enc-link" href="/encyclopedia/paris">Paris</a> Salon as Scène de Naufrage and wins a gold medal</span></li><li><span class="rf-year">1820</span><span class="rf-text">It is exhibited at the Egyptian Hall in <a class="enc-link" href="/encyclopedia/london">London</a> and seen by about 40,000 visitors</span></li><li><span class="rf-year">1824</span><span class="rf-text">Géricault dies at 32; the <a class="enc-link" href="/encyclopedia/louvre">Louvre</a> buys the painting from his heirs</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>The painting shows the moment when, after 13 days adrift, the remaining 15 survivors of a wrecked ship's raft see a vessel approaching in the distance. The raft is barely seaworthy on deep waves, and the men are broken and in despair. In the foreground an old man holds the body of his son at his knees, another tears at his hair, and bodies lie waiting to be swept away. Further up, the men in the middle have just seen the rescue ship: one points it out to another, and an African crew member, Jean Charles, stands on an empty barrel and waves a handkerchief to draw its attention.</p><p>The composition is built as a pyramid. A horizontal group of the dead and dying forms the base, and the survivors rise from it to the waving figure at the peak. Two further diagonals lead the eye, one along the mast and rigging towards a wave that threatens to engulf the raft, the other along the reaching figures to the small silhouette of the Argus. The figures are life size or larger, pushed close to the picture plane. The palette is mostly dark, with a bright light from the area of the rescue ship.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <div class="profile-section-body"><p>In June 1816 the frigate Méduse left Rochefort for Saint-Louis in <a class="enc-link" href="/encyclopedia/senegal">Senegal</a>, at the head of a convoy with the storeship <a class="enc-link" href="/encyclopedia/loire">Loire</a>, the brig Argus and the corvette Écho. Her mission was to receive the British handover of the port under the First Peace of <a class="enc-link" href="/encyclopedia/paris">Paris</a>. After the restoration of the monarchy in 1814, Hugues Duroy de Chaumareys, who had hardly sailed in twenty years, had been given command. The ship carried about 400 people, including 160 crew and marine infantry meant to garrison Saint-Louis. The Méduse outran the other ships and drifted more than 160 kilometres off course, and on 2 July 1816 she ran aground on the Bank of Arguin, off present-day <a class="enc-link" href="/encyclopedia/mauritania">Mauritania</a>.</p><p>The boats could not carry everyone, so a raft about 20 metres long and 7 metres wide was built. On 5 July, as a gale broke up the hull, the captain ordered evacuation at once, and 146 men and one woman were put on the raft, which the boats were to tow. The towing proved impractical and the tow line was cut after a few kilometres. On the raft, fights broke out, about 20 men were killed or died by suicide on the first night, and a storm swept more away. By the fourth day 67 were alive, some resorting to cannibalism, and on the eighth day the fittest threw the weak and wounded overboard. Fifteen men were left when the Argus came upon them by chance on 17 July.</p><p>Five of them, including Jean Charles, died within days at Saint-Louis. The surgeon Henri Savigny and the engineer Alexandre Corréard wrote an account that was published in 1817 and went through five editions by 1821. Chaumareys was court-martialled at Rochefort in 1817 and found guilty of incompetent navigation and of abandoning the ship before all were taken off. He was sentenced to three years in jail, a verdict widely thought a whitewash.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The painting keeps to the record on the number of survivors: it is described as showing the 15 men who were alive when the Argus found the raft on 17 July 1816. Rupert Christiansen points out, however, that it depicts more figures than were on the raft at the time of the rescue, including corpses that the rescuers did not record. He also notes that where the rescue was reported to have come on a sunny morning over calm water, Géricault painted a gathering storm and a dark, heaving sea, to reinforce the emotional gloom.</p><p>The moment shown is one a survivor recounted. They saw the Argus on the horizon and tried to signal, but the ship passed by; in a survivor's words, "From the delirium of joy, we fell into profound despondency and grief." The Argus reappeared two hours later and rescued those who remained. Géricault also considered painting the mutiny of the second day, the cannibalism and the rescue itself. An early watercolour study in the <a class="enc-link" href="/encyclopedia/louvre">Louvre</a> shows a figure gnawing the arm of a headless corpse.</p><p>Although the men had spent 13 days adrift and suffered hunger, disease and cannibalism, Géricault presents his figures as muscular and healthy. The art historian Richard Muther wrote that there is "still something academic in the figures, which do not seem to be sufficiently weakened by privation, disease, and the struggle with death."</p><p>The figure at the peak of the pyramid, waving a handkerchief, is Jean Charles. In the painting he stands atop the group; in the real history Jean Charles was among the five survivors who died within days of reaching Saint-Louis. Géricault used a Haitian model, Joseph, for this figure. The scholars Klaus Berger and Diane Chalmers Johnson argue that he made the figure the strongest and most perceptive of the survivors, the hero of the scene.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/eugene-delacroix"><img src="/images/encyclopedia/eugene-delacroix.jpg" alt="Eugène Delacroix" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/eugene-delacroix">Eugène Delacroix</a></figcaption></figure>
+        <div class="profile-section-body"><p>Géricault, who was 27 when he finished it, chose this large work, which no one had commissioned, to launch his career, using a subject that had already drawn wide public interest. In early 1818 he met two survivors, Henri Savigny and Alexandre Corréard, whose descriptions largely inspired the tone of the painting. He and the survivors, with the carpenter Lavillette, built an accurately detailed scale model of the raft, which was reproduced on the canvas. He also visited hospitals and morgues to see the colour and texture of the flesh of the dying and dead, went to Le Havre to study the sea and sky, and made many sketches while deciding which moment to paint.</p><p>From November 1818 to July 1819 he lived a disciplined, almost monastic life in his studio in the Faubourg du Roule with his 18-year-old assistant, Louis-Alexis Jamar. Friends posed as models: the painter <a class="enc-link" href="/encyclopedia/eugene-delacroix">Eugène Delacroix</a> for the figure in the foreground with the face turned downward, Jamar for the dead youth about to slip into the sea. Three figures were painted from life as Corréard, Savigny and Lavillette. Géricault finished each figure before moving to the next, not working over the whole canvas, and completed the painting in eight months; the whole project took 18 months. His heavy use of bitumen has since darkened large areas of the surface, so that details can hardly be seen.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The painting was first shown at the <a class="enc-link" href="/encyclopedia/paris">Paris</a> Salon of 1819 under the title Scène de Naufrage, though contemporary viewers would have recognised its subject. Le Journal de Paris wrote that it "strikes and attracts all eyes". <a class="enc-link" href="/encyclopedia/louis-xviii">Louis XVIII</a>, who visited three days before the opening, reportedly told Géricault that he had made a shipwreck that was no disaster for him. Critics were divided. Devotees of classicism disliked what they called a pile of corpses, and the painter Marie-Philippe Coupin de la Couperie wrote that the goal of painting is to speak to the soul and the eyes, not to repel. The critic Auguste Jal praised its political theme, its liberal position and its modernity, and the historian Jules Michelet later wrote that "our whole society is aboard the raft of the <a class="enc-link" href="/encyclopedia/medusa">Medusa</a>". The art critic Karen Wilkin described it as an indictment of the malfeasance of <a class="enc-link" href="/encyclopedia/france">France</a>'s post-Napoleonic officialdom.</p><p>The judges awarded it a gold medal but did not select it for the <a class="enc-link" href="/encyclopedia/louvre">Louvre</a>'s national collection. In 1820 Géricault exhibited it at William Bullock's Egyptian Hall in <a class="enc-link" href="/encyclopedia/london">London</a>, where about 40,000 people saw it and where reviews were more favourable than in Paris. His share of the fees came to close to 20,000 francs, more than the French government would have paid him. A <a class="enc-link" href="/encyclopedia/dublin">Dublin</a> showing in 1821 was far less successful. After Géricault's death in 1824 the Louvre's curator, the comte de Forbin, bought it from his heirs.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The painting is described as a landmark in the emerging Romantic movement in French painting, which "laid the foundations of an aesthetic revolution" against the prevailing Neoclassical style. <a class="enc-link" href="/encyclopedia/eugene-delacroix">Delacroix</a> said that seeing it unfinished in Géricault's studio left so tremendous an impression that he ran back to his room; its influence is seen in his The Barque of <a class="enc-link" href="/encyclopedia/dante-alighieri">Dante</a> of 1822, and Hubert <a class="enc-link" href="/encyclopedia/wellington">Wellington</a> wrote that Delacroix's <a class="enc-link" href="/encyclopedia/liberty-leading-the-people">Liberty Leading the People</a> springs from it. Writers also trace its influence in the work of <a class="enc-link" href="/encyclopedia/j-m-w-turner">J. M. W. Turner</a>, Gustave Courbet and <a class="enc-link" href="/encyclopedia/edouard-manet">Édouard Manet</a>, and the art historian Albert Elsen saw it as an encouragement to <a class="enc-link" href="/encyclopedia/auguste-rodin">Auguste Rodin</a>'s The Gates of Hell.</p><p>Its image has been reused many times. The American artist George Cooke made a smaller copy between 1826 and 1830 that was shown in <a class="enc-link" href="/encyclopedia/boston">Boston</a>, <a class="enc-link" href="/encyclopedia/philadelphia">Philadelphia</a>, <a class="enc-link" href="/encyclopedia/new-york">New York</a> and <a class="enc-link" href="/encyclopedia/washington-dc">Washington, D.C.</a>, and <a class="enc-link" href="/encyclopedia/london">London</a> saw two theatrical entertainments built on the raft story. Later works on the Méduse include Friedrich von Flotow's opera Le naufrage de la Méduse (1839), Georg <a class="enc-link" href="/encyclopedia/kaiser">Kaiser</a>'s play Das Floß der <a class="enc-link" href="/encyclopedia/medusa">Medusa</a>, Hans Werner Henze's oratorio of 1968, and Julian Barnes's chapter on the painting in A History of the World in 10½ Chapters. The scene is also parodied in the comic Astérix Légionnaire (1967), and the Pogues put it on the cover of their album Rum Sodomy & the Lash (1985). It hangs in the <a class="enc-link" href="/encyclopedia/louvre">Louvre</a>.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Raft of the Medusa is Géricault's huge oil painting of 1818–1819, showing the survivors of the raft of the wrecked French frigate Méduse as they first sight a rescue ship in July 1816. It divided critics at the 1819 Salon and is now in the <a class="enc-link" href="/encyclopedia/louvre">Louvre</a>.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">3 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-raft-of-the-medusa"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The brig Argus finds the raft on 17 July with 15 men alive","o":["1819","1816","1820","1824"],"a":1,"w":"1816: The brig Argus finds the raft on 17 July with 15 men alive."},{"p":"In which year?","q":"It is exhibited at the Egyptian Hall in London and seen by about 40,000 visitors","o":["1818","1817","1816","1820"],"a":3,"w":"1820: It is exhibited at the Egyptian Hall in London and seen by about 40,000 visitors."},{"p":"In which year?","q":"The painting is shown at the Paris Salon as Scène de Naufrage and wins a gold medal","o":["1824","1819","1816","1818"],"a":1,"w":"1819: The painting is shown at the Paris Salon as Scène de Naufrage and wins a gold medal."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/ivanhoe"><img src="/logos/thumbs/Ivanhoe.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ivanhoe</span><span class="related-card-dates">1819</span></a><a class="related-card" href="/fiction/the-third-of-may-1808"><img src="/logos/thumbs/The%20Third%20of%20May%201808.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Third of May 1808</span><span class="related-card-dates">1814</span></a><a class="related-card" href="/fiction/liberty-leading-the-people"><img src="/logos/thumbs/Liberty%20Leading%20the%20People.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Liberty Leading the People</span><span class="related-card-dates">1830</span></a><a class="related-card" href="/fiction/napoleon-crossing-the-alps"><img src="/logos/thumbs/Napoleon%20Crossing%20the%20Alps.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon Crossing the Alps</span><span class="related-card-dates">1801–1805</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/the-third-of-may-1808"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Third%20of%20May%201808.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Third of May 1808</span><span class="related-card-dates">1814</span></a><a class="related-card" href="/fiction/ivanhoe"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Ivanhoe.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ivanhoe</span><span class="related-card-dates">1819</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Raft of the Medusa",slug="the-raft-of-the-medusa",url="https://the-epoch-institute.org/fiction/the-raft-of-the-medusa";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Raft of the Medusa on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/the-raft-of-the-medusa #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/the-raft-of-the-medusa"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Raft of the Medusa",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Raft of the Medusa",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

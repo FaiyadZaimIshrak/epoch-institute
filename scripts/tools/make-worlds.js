@@ -212,7 +212,7 @@ for (const w of WORLDS) {
   body += globe(w, regs, profs) + timeline(w, profs);
   // profiles by kind
   const kinds = {}; for (const e of profs) (kinds[e.kind || 'polity'] = kinds[e.kind || 'polity'] || []).push(e);
-  const KL = { polity: 'States and empires', culture: 'Peoples and cultures', life: 'Great lives', city: 'Cities', battle: 'Battles', work: 'Great works', religion: 'Faiths', language: 'Languages', movement: 'Movements', ideology: 'Ideologies', government: 'Forms of government' };
+  const KL = { polity: 'States and empires', culture: 'Peoples and cultures', life: 'Great lives', city: 'Cities', battle: 'Battles', fiction: 'In fiction and art', work: 'Great works', religion: 'Faiths', language: 'Languages', movement: 'Movements', ideology: 'Ideologies', government: 'Forms of government' };
   body += '<section class="wd-sec" id="profiles"><h2>Profiles</h2>' + Object.keys(KL).filter(k => kinds[k]).map(k => '<h3>' + esc(KL[k]) + ' <span class="n">' + kinds[k].length + '</span></h3><ul class="enc-seealso">' + kinds[k].sort((a, b) => SD.profileSpan(a)[0] - SD.profileSpan(b)[0]).map(profLi).join('') + '</ul>').join('') + '</section>\n';
   // rulers and houses
   const rulOf = n => (RULERS[n] || []).filter(r => BY[r[0]] && inSpan(r[0], w));

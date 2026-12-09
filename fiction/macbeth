@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Macbeth (c. 1606): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="William Shakespeare's tragedy of about 1606, drawn from Holinshed, on the eleventh-century king Macbeth. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Macbeth (c. 1606): The Real History, Fact and Fiction">
+<meta property="og:description" content="William Shakespeare's tragedy of about 1606, drawn from Holinshed, on the eleventh-century king Macbeth. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/macbeth">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/macbeth.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/macbeth.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/macbeth">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Macbeth"}]},{"@type":"Article","headline":"Macbeth","description":"William Shakespeare's tragedy of about 1606, drawn from Holinshed, on the eleventh-century king Macbeth. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/macbeth","mainEntityOfPage":"https://the-epoch-institute.org/fiction/macbeth","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Macbeth"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/macbeth.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Macbeth</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Macbeth.png" alt="Macbeth" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Play · Europe</p>
+        <h1 class="profile-detail-name">Macbeth</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 1606</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/william-shakespeare">William Shakespeare</a>, playwright, whose company was patronised by King James I</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A tragedy in five acts, the shortest of Shakespeare's tragedies, first printed in the First Folio of 1623</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/scotland">Scotland</a>, with a scene in <a class="enc-link" href="/encyclopedia/england">England</a>, in the eleventh century</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/macbeth-king-of-scotland">Macbeth, King of Scotland</a>, Duncan and Macduff as told in Holinshed's Chronicles (1587), with the story of Donwald and King Duff from the same book</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The three witches; Banquo's ghost; the dagger before Macbeth; Lady Macbeth's sleepwalking; Birnam Wood coming to Dunsinane; the tomorrow, and tomorrow, and tomorrow speech; the superstition of The Scottish Play</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Shakespeare took the story from Holinshed's Chronicles of 1587, but the events in the play differ extensively from the history of the real Macbeth.</li><li>The historical Macbeth killed Duncan in battle in 1040 and reigned for about seventeen years; in the play he murders Duncan in his sleep and is killed by Macduff.</li><li>Scholars believe Macbeth contains more allusions to King James I than any other play Shakespeare wrote in James's reign.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>No medieval account mentions the Weird Sisters, Banquo or Lady Macbeth by those names: Banquo and the witches were first mentioned in 1527 by the historian Hector Boece, who wished to strengthen the Stuart claim to the Scottish throne.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1040</span><span class="rf-text">Macbeth, mormaer of Moray, kills King Duncan I in battle near Elgin and becomes king</span></li><li><span class="rf-year">1057</span><span class="rf-text">Macbeth is defeated and killed by Malcolm, Duncan's son, at Lumphanan</span></li><li><span class="rf-year">1527</span><span class="rf-text">Hector Boece's history first mentions Banquo, the Weird Sisters and Lady Macbeth</span></li><li><span class="rf-year">1587</span><span class="rf-text">Holinshed's Chronicles, Shakespeare's source, is published</span></li><li><span class="rf-year">c. 1606</span><span class="rf-text">Macbeth is estimated to be first performed</span></li><li><span class="rf-year">1623</span><span class="rf-text">The play is first printed in the First Folio</span></li><li><span class="rf-year">1847</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/giuseppe-verdi">Giuseppe Verdi</a>'s opera Macbeth is first staged</span></li><li><span class="rf-year">1957</span><span class="rf-text">Akira Kurosawa's Throne of Blood sets the story in feudal <a class="enc-link" href="/encyclopedia/japan">Japan</a></span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>Three witches tell the Scottish general Macbeth, <a class="enc-link" href="/encyclopedia/thane">Thane</a> of Glamis, that he will become Thane of Cawdor and then king, and tell his fellow general Banquo that he will father a line of kings. King Duncan names Macbeth Thane of Cawdor, and, urged on by his wife, Lady Macbeth, Macbeth murders Duncan in his sleep at his castle at <a class="enc-link" href="/encyclopedia/inverness">Inverness</a>. Duncan's sons Malcolm and Donalbain flee, and Macbeth takes the throne. Uneasy about the prophecy, he has Banquo killed, though Banquo's son Fleance escapes, and Banquo's ghost appears at a banquet. The witches then tell him that no man born of woman can harm him and that he is safe until Birnam Wood comes to Dunsinane Hill. He has the family of the thane Macduff killed. Lady Macbeth sleepwalks, trying to wash imaginary blood from her hands, and dies. Malcolm's army, with Macduff, cuts boughs in Birnam Wood to hide its numbers; Macduff, who was born by Caesarean section, kills Macbeth, and Malcolm invites all to see him crowned at Scone.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/annals-of-ulster"><img src="/images/encyclopedia/annals-of-ulster.jpg" alt="Annals of Ulster" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/annals-of-ulster">Annals of Ulster</a></figcaption></figure>
+        <div class="profile-section-body"><p>Macbeth, in Gaelic <a class="enc-link" href="/encyclopedia/macbeth-king-of-scotland">Mac Bethad mac Findlaích</a>, was the son of Findláech of Moray and became mormaer of Moray, a semi-autonomous province, in 1032. He married Gruoch, the widow of Gille Coemgáin, whose death he was probably responsible for. They had no children together, and Macbeth accepted her son <a class="enc-link" href="/encyclopedia/lulach">Lulach</a> as his heir. Duncan I, a young man by the evidence of the sources, was acclaimed king of Alba on 30 November 1034, apparently without opposition, and Macbeth is recorded as his dux, a war leader.</p><p>In 1039 Duncan led a large army to besiege Durham, and the expedition ended in disaster. The next year he led an army into Moray, apparently on a punitive expedition, and was killed in action at Bothnagowan, near Elgin, by the men of Moray under Macbeth. Macbeth became king, and no resistance to his accession is known. In 1045 Duncan's father Crínán was killed in a battle between two Scottish armies. Macbeth made a pilgrimage to <a class="enc-link" href="/encyclopedia/rome">Rome</a> in 1050. In 1054 <a class="enc-link" href="/encyclopedia/siward-earl-of-northumbria">Siward, Earl of Northumbria</a>, led a very large invasion, and the <a class="enc-link" href="/encyclopedia/annals-of-ulster">Annals of Ulster</a> report 3,000 Scots and 1,500 English dead in the battle at Dunsinane. Macbeth was defeated and mortally wounded or killed by Duncan's son, the future Malcolm III, at Lumphanan in 1057. His stepson Lulach was installed as king and was killed by Malcolm in 1058. No near-contemporary source calls Macbeth a tyrant.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The events of the play differ extensively from the history of the real Macbeth, and several points can be set side by side.</p><p>Duncan's death: in the play Macbeth stabs Duncan in his sleep at Macbeth's own castle at <a class="enc-link" href="/encyclopedia/inverness">Inverness</a>. Scholars note that no other version of the story has Macbeth kill the king in his own castle, and that Shakespeare took the detail of a king murdered while a guest from the story of Donwald and King Duff. Historically Duncan was killed in battle at Bothnagowan, near Elgin, in 1040.</p><p>Duncan's age: the play shows an aged king; the historical Duncan appears to have been a young man.</p><p>Macbeth's end: in the play Macduff kills Macbeth at Dunsinane. Historically a battle at Dunsinane was fought in 1054 against the invasion of Siward, and Macbeth died at Lumphanan in 1057, defeated by Malcolm.</p><p>The throne: in the play Malcolm is to be crowned after Macbeth's death. Historically Macbeth's stepson <a class="enc-link" href="/encyclopedia/lulach">Lulach</a> was installed as king and was killed by Malcolm in 1058.</p><p>Banquo and the witches: no medieval account mentions the Weird Sisters, Banquo or Lady Macbeth, and it is probable that, apart from Lady Macbeth, none of them existed. Macbeth did have a wife, Gruoch, who had a son, Lulach, by her first marriage. In the play Banquo was thought in Shakespeare's day to be an ancestor of King James I; in the 19th century it was established that Banquo is an unhistorical character.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Shakespeare's source was Holinshed's Chronicles (1587), a history of <a class="enc-link" href="/encyclopedia/england">England</a>, <a class="enc-link" href="/encyclopedia/scotland">Scotland</a> and Ireland familiar to him and his contemporaries. He combined two similar stories from it: that of Donwald, who with his wife's urging kills King Duff in his own house, and that of Macbeth, an eleventh-century Scottish king. In the Chronicles Banquo is an accomplice in Duncan's murder; Shakespeare made him a contrast to Macbeth, and critics have suggested that to portray the king's supposed ancestor as a murderer would have been risky. Some scholars think that George Buchanan's Rerum Scoticarum Historia matches the play more closely than Holinshed does. Holinshed in turn had accepted the version of Hector Boece, who in 1527 introduced Banquo, the witches and an ambitious wife.</p><p>The play is estimated to have been first performed in 1606. Most scholars hold that it was not written before 1603, and many connect it with the <a class="enc-link" href="/encyclopedia/gunpowder-plot">Gunpowder Plot</a> of 1605, citing the Porter's speech on an equivocator, a reference to the trial and execution of the <a class="enc-link" href="/encyclopedia/jesuits">Jesuit</a> Henry Garnet in 1606. It was first published in the Folio of 1623, possibly from a prompt book, and is Shakespeare's shortest tragedy. Some scholars think the Folio text was abridged, and that the character of <a class="enc-link" href="/encyclopedia/hecate">Hecate</a> was added by its editors, possibly written by Thomas Middleton.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The only eyewitness account from Shakespeare's lifetime was written by Simon Forman, who saw a performance at the Globe on 20 April 1610. After the Restoration <a class="enc-link" href="/encyclopedia/samuel-pepys">Samuel Pepys</a> saw the play many times and called it, on 19 April 1667, one of the best plays for a stage that he had ever seen. Sir William Davenant's adaptation, with an enlarged part for the witches, with songs and dances, dominated the stage for about eighty years until David Garrick revived the play in 1744. Sarah Siddons became a legend as Lady Macbeth, and Hazlitt said of her sleepwalking scene that she glided on and off the stage almost like an apparition.</p><p>Critics have long debated Macbeth himself. <a class="enc-link" href="/encyclopedia/samuel-johnson">Samuel Johnson</a> held that he, though esteemed for bravery, is wholly reviled by the reader, and A. C. Bradley stressed the imagination of a poet in his character. Laurence Olivier's Macbeth of 1955 was immediately acclaimed, while Peter Hall's 1967 production was, in Michael Billington's words, an acknowledged disaster. In 1849 rival productions by Edwin Forrest and William Charles Macready sparked the Astor Place riot in <a class="enc-link" href="/encyclopedia/manhattan">Manhattan</a>, in which 31 rioters were killed. Actors have long avoided saying the name inside a <a class="enc-link" href="/encyclopedia/theatre">theatre</a>, calling it The Scottish Play.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>Macbeth has been adapted to film, television, opera, novels, comics and other media. <a class="enc-link" href="/encyclopedia/giuseppe-verdi">Giuseppe Verdi</a>'s Italian opera Macbeth, with a libretto by Francesco Maria Piave, dates from 1847 and was revised in French in 1865; Ernest Bloch's opera premiered in <a class="enc-link" href="/encyclopedia/paris">Paris</a> in 1910. Akira Kurosawa's Throne of Blood of 1957 moves the story from medieval <a class="enc-link" href="/encyclopedia/scotland">Scotland</a> to feudal <a class="enc-link" href="/encyclopedia/japan">Japan</a>, with elements drawn from Noh drama. Orson Welles directed a Macbeth in 1936 for the Negro <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> Unit of the Federal Theatre Project in Harlem, set in <a class="enc-link" href="/encyclopedia/haiti">Haiti</a>, and filmed the play in 1948.</p><p>The play has been staged in many languages and traditions: Yukio Ninagawa's 1980 production set it in the 16th-century Japanese Civil War, Huang Zuolin's Kunju Macbeth was performed in 1986, B. V. Karanth adapted it to the Yakshagana tradition in 1979, and in 1977 Pavel Kohout made a 75-minute version for five actors to be carried in a suitcase to people's homes in Soviet-controlled <a class="enc-link" href="/encyclopedia/prague">Prague</a>.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Macbeth is Shakespeare's tragedy of a Scottish general who murders King Duncan and takes the throne, first performed around 1606. It draws on the eleventh-century king Macbeth through Holinshed's Chronicles, but its events differ extensively from the history of the real Macbeth.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="macbeth"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Macbeth, mormaer of Moray, kills King Duncan I in battle near Elgin and becomes king","o":["1957","1040","1623","1587"],"a":1,"w":"1040: Macbeth, mormaer of Moray, kills King Duncan I in battle near Elgin and becomes king."},{"p":"Which came first?","q":"","o":["Akira Kurosawa's Throne of Blood sets the story in feudal Japan","Holinshed's Chronicles, Shakespeare's source, is published"],"a":1,"w":"1957: Akira Kurosawa's Throne of Blood sets the story in feudal Japan · 1587: Holinshed's Chronicles, Shakespeare's source, is published."},{"p":"In which year?","q":"Hector Boece's history first mentions Banquo, the Weird Sisters and Lady Macbeth","o":["1527","1847","1040","1623"],"a":0,"w":"1527: Hector Boece's history first mentions Banquo, the Weird Sisters and Lady Macbeth."},{"p":"Which came first?","q":"","o":["Akira Kurosawa's Throne of Blood sets the story in feudal Japan","Hector Boece's history first mentions Banquo, the Weird Sisters and Lady Macbeth"],"a":1,"w":"1957: Akira Kurosawa's Throne of Blood sets the story in feudal Japan · 1527: Hector Boece's history first mentions Banquo, the Weird Sisters and Lady Macbeth."},{"p":"In which year?","q":"Macbeth is defeated and killed by Malcolm, Duncan's son, at Lumphanan","o":["1623","1847","1957","1057"],"a":3,"w":"1057: Macbeth is defeated and killed by Malcolm, Duncan's son, at Lumphanan."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/henry-v-play"><img src="/logos/thumbs/Henry%20V%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Henry V (play)</span><span class="related-card-dates">c. 1599</span></a><a class="related-card" href="/fiction/julius-caesar-play"><img src="/logos/thumbs/Julius%20Caesar%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Julius Caesar (play)</span><span class="related-card-dates">c. 1599</span></a><a class="related-card" href="/fiction/richard-iii-play"><img src="/logos/thumbs/Richard%20III%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Richard III (play)</span><span class="related-card-dates">c. 1592–1594</span></a><a class="related-card" href="/fiction/the-death-of-marat"><img src="/logos/thumbs/The%20Death%20of%20Marat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of Marat</span><span class="related-card-dates">1793</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/julius-caesar-play"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Julius%20Caesar%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Julius Caesar (play)</span><span class="related-card-dates">c. 1599</span></a><a class="related-card" href="/fiction/the-death-of-marat"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Death%20of%20Marat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of Marat</span><span class="related-card-dates">1793</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Macbeth",slug="macbeth",url="https://the-epoch-institute.org/fiction/macbeth";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Macbeth on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/macbeth #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/macbeth"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Macbeth",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Macbeth",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

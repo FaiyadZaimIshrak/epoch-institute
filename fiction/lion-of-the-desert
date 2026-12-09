@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Lion of the Desert (1981): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Moustapha Akkad's 1981 film of Omar al-Mukhtar's resistance to Italian rule in Libya until his hanging in 1931. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Lion of the Desert (1981): The Real History, Fact and Fiction">
+<meta property="og:description" content="Moustapha Akkad's 1981 film of Omar al-Mukhtar's resistance to Italian rule in Libya until his hanging in 1931. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/lion-of-the-desert">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/lion-of-the-desert.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/lion-of-the-desert.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/lion-of-the-desert">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Lion of the Desert"}]},{"@type":"Article","headline":"Lion of the Desert","description":"Moustapha Akkad's 1981 film of Omar al-Mukhtar's resistance to Italian rule in Libya until his hanging in 1931. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/lion-of-the-desert","mainEntityOfPage":"https://the-epoch-institute.org/fiction/lion-of-the-desert","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Lion of the Desert"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/lion-of-the-desert.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Lion of the Desert</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Lion%20of%20the%20Desert.png" alt="Lion of the Desert" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Film · Egypt &amp; North Africa</p>
+        <h1 class="profile-detail-name">Lion of the Desert</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1981</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Moustapha <a class="enc-link" href="/encyclopedia/akkad">Akkad</a>, Syrian-American director; Anthony Quinn as <a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a> and Oliver Reed as General <a class="enc-link" href="/encyclopedia/rodolfo-graziani">Rodolfo Graziani</a>; music by Maurice Jarre, performed by the <a class="enc-link" href="/encyclopedia/london">London</a> Symphony Orchestra</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">An epic war film released in May 1981, financed by the Libyan government under <a class="enc-link" href="/encyclopedia/muammar-gaddafi">Muammar Gaddafi</a> on a budget of US$35 million</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/libya">Libya</a>, from 1929 to the hanging of <a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a> in 1931, with scenes in <a class="enc-link" href="/encyclopedia/italy">Italy</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a>, <a class="enc-link" href="/encyclopedia/benito-mussolini">Benito Mussolini</a> and General <a class="enc-link" href="/encyclopedia/rodolfo-graziani">Rodolfo Graziani</a>, the Italian conquest of <a class="enc-link" href="/encyclopedia/libya">Libya</a> and the camps built for the people of <a class="enc-link" href="/encyclopedia/cyrenaica">Cyrenaica</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Anthony Quinn as <a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a>; Oliver Reed as Graziani; the desert battle scenes; the camps behind <a class="enc-link" href="/encyclopedia/barbed-wire">barbed wire</a>; the public hanging that ends the film; the ban in <a class="enc-link" href="/encyclopedia/italy">Italy</a> in 1982</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The film follows <a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a>, a teacher turned <a class="enc-link" href="/encyclopedia/guerrilla-warfare">guerrilla</a> leader, against the Italian army sent by <a class="enc-link" href="/encyclopedia/benito-mussolini">Mussolini</a> under General Graziani to end the rebellion in <a class="enc-link" href="/encyclopedia/libya">Libya</a>.</li><li>The historian Alex von Tunzelmann judged its depiction of Italian colonialism and Libyan resistance broadly accurate, while another critic found Graziani drawn as a caricature.</li><li><a class="enc-link" href="/encyclopedia/italy">Italy</a> banned it in 1982 as damaging to the honour of the army, and it was first broadcast there in 2009.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/italy">Italy</a> banned the film in 1982, and it reached Italian television only on 11 June 2009, during a visit by <a class="enc-link" href="/encyclopedia/muammar-gaddafi">Muammar Gaddafi</a>, whose government had paid for it.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1911</span><span class="rf-text">The Italian navy reaches the Libyan coast and bombards <a class="enc-link" href="/encyclopedia/tripoli">Tripoli</a> and Benghazi; <a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a> organises resistance in <a class="enc-link" href="/encyclopedia/cyrenaica">Cyrenaica</a></span></li><li><span class="rf-year">1930</span><span class="rf-text">Graziani takes command in <a class="enc-link" href="/encyclopedia/cyrenaica">Cyrenaica</a> in March, and the people of the Jebel Akhdar are moved to <a class="enc-link" href="/encyclopedia/concentration-camp">concentration camps</a></span></li><li><span class="rf-year">1931</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a> is captured on 11 September and hanged on 16 September</span></li><li><span class="rf-year">1932</span><span class="rf-text">In January <a class="enc-link" href="/encyclopedia/pietro-badoglio">Pietro Badoglio</a> proclaims the end of the campaign</span></li><li><span class="rf-year">1979</span><span class="rf-text">The film is shot in <a class="enc-link" href="/encyclopedia/libya">Libya</a> between March and October</span></li><li><span class="rf-year">1981</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Lion of the Desert</a> is released in May</span></li><li><span class="rf-year">1982</span><span class="rf-text">The film is banned in <a class="enc-link" href="/encyclopedia/italy">Italy</a></span></li><li><span class="rf-year">2009</span><span class="rf-text">Sky Italia broadcasts the film in <a class="enc-link" href="/encyclopedia/italy">Italy</a> on 11 June</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/rodolfo-graziani"><img src="/images/encyclopedia/rodolfo-graziani.jpg" alt="Rodolfo Graziani" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/rodolfo-graziani">Rodolfo Graziani</a></figcaption></figure>
+        <div class="profile-section-body"><p>The film opens with a statement of the historical context, the rise of fascism in <a class="enc-link" href="/encyclopedia/italy">Italy</a> and its effect on <a class="enc-link" href="/encyclopedia/libya">Libya</a>, and says that its characters and events are real. In 1929 <a class="enc-link" href="/encyclopedia/benito-mussolini">Benito Mussolini</a>, frustrated by the failure of his generals against the rebellion in the Italian colony of Libya, appoints General <a class="enc-link" href="/encyclopedia/rodolfo-graziani">Rodolfo Graziani</a> to crush it. The rebellion is led by <a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a>, an elderly teacher of the <a class="enc-link" href="/encyclopedia/quran">Quran</a> turned <a class="enc-link" href="/encyclopedia/guerrilla-warfare">guerrilla</a> leader.</p><p>Graziani fights with tanks and aircraft against <a class="enc-link" href="/encyclopedia/bedouin">Bedouin</a> fighters armed far more simply. The Italians kill prisoners, destroy crops and imprison the population in <a class="enc-link" href="/encyclopedia/concentration-camp">concentration camps</a> behind <a class="enc-link" href="/encyclopedia/barbed-wire">barbed wire</a>. Mukhtar negotiates with the Italians but accepts no deal, and in one scene refuses to kill a defenceless young officer and gives him the Italian flag to carry home. He is finally captured and tried; his lawyer argues that he must be treated as a prisoner of war, the judge rejects this, and the film ends with his public hanging.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/omar-al-mukhtar"><img src="/images/encyclopedia/omar-al-mukhtar.jpg" alt="Omar al-Mukhtar" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a> was born in 1858 near <a class="enc-link" href="/encyclopedia/tobruk">Tobruk</a>, in Ottoman <a class="enc-link" href="/encyclopedia/cyrenaica">Cyrenaica</a>, into the Mnifa tribe of the Senussi, a <a class="enc-link" href="/encyclopedia/sufism">Sufi</a> religious and political brotherhood centred in Cyrenaica. He studied at the Senussi university at <a class="enc-link" href="/encyclopedia/jaghbub">Jaghbub</a> and became a teacher of the <a class="enc-link" href="/encyclopedia/quran">Quran</a> and an <a class="enc-link" href="/encyclopedia/imam">imam</a>. When the Italian navy reached the Libyan coast in October 1911, during the <a class="enc-link" href="/encyclopedia/italo-turkish-war">Italo-Turkish War</a>, he organised and led the resistance in Cyrenaica. His small groups attacked outposts, ambushed troops and cut supply lines before vanishing into the desert.</p><p>After <a class="enc-link" href="/encyclopedia/benito-mussolini">Mussolini</a> came to power in 1922, <a class="enc-link" href="/encyclopedia/italy">Italy</a> began a campaign of reconquest. The Second Italo-Senussi War lasted from 1923 to 1932 and was most intense in the mountains of the Jebel Akhdar. In 1929 al-Mukhtar rejected a compromise reached with Marshal <a class="enc-link" href="/encyclopedia/pietro-badoglio">Pietro Badoglio</a>. Graziani took command in March 1930. On 20 June 1930 Badoglio wrote to him that a clear separation had to be made between the rebels and the population, even if the whole population of Cyrenaica must perish, and on 25 June he ordered the Jebel Akhdar evacuated. About 100,000 people, half the population of Cyrenaica, were marched to barbed-wire camps, where about 40,000 of them had died by the time the camps closed in September 1933. A barbed-wire fence 300 kilometres long closed the border with <a class="enc-link" href="/encyclopedia/egypt">Egypt</a>.</p><p>Wounded in battle, al-Mukhtar was captured on 11 September 1931 and hanged on 16 September in the Soluch camp, aged 73. Badoglio proclaimed the end of the campaign in January 1932. Estimates of the deaths in the war range from 20,000 to 100,000, and Angelo Del Boca put those from <a class="enc-link" href="/encyclopedia/deportation">deportation</a>, starvation, disease and executions at between 40,000 and 70,000.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>Critics have judged the film's accuracy differently. The historian Alex von Tunzelmann wrote that its depiction of Italian colonialism and Libyan resistance is broadly accurate. The critic C. W. Smith complained that the characters are drawn with obvious bias and that Graziani appears as a comic-book caricature of a Nazi storm trooper.</p><p>The film keeps close to the record on several points of fact. It shows the population imprisoned in <a class="enc-link" href="/encyclopedia/concentration-camp">concentration camps</a> behind <a class="enc-link" href="/encyclopedia/barbed-wire">barbed wire</a>; about 100,000 people of the Jebel Akhdar were moved into barbed-wire camps. It shows <a class="enc-link" href="/encyclopedia/benito-mussolini">Mussolini</a> sending Graziani to end the rebellion; Mussolini appointed Graziani at the suggestion of the colonial minister <a class="enc-link" href="/encyclopedia/emilio-de-bono">Emilio De Bono</a>. It ends with al-Mukhtar hanged in public after a trial; he was hanged on 16 September 1931 on the orders of an Italian court, before his followers.</p><p>On other points the film differs. It places Graziani's appointment in 1929, while he took command in <a class="enc-link" href="/encyclopedia/cyrenaica">Cyrenaica</a> in March 1930.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Lion of the Desert</a> was directed by Moustapha <a class="enc-link" href="/encyclopedia/akkad">Akkad</a>, a Syrian-American director, and financed by the Libyan government under <a class="enc-link" href="/encyclopedia/muammar-gaddafi">Muammar Gaddafi</a> on a budget of US$35 million. It was filmed in <a class="enc-link" href="/encyclopedia/libya">Libya</a> between 4 March and 2 October 1979. The production team lived in camps with air conditioning, a restaurant, a library, a swimming pool and a cinema.</p><p>Anthony Quinn played Omar al-Mukhtar and Oliver Reed played Graziani. Maurice Jarre composed and conducted the score, performed by the <a class="enc-link" href="/encyclopedia/london">London</a> Symphony Orchestra. The songs <a class="enc-link" href="/encyclopedia/giovinezza">Giovinezza</a>, Marcia Reale and O sole mio are played in the film but are not credited. The film is also known as Omar Mukhtar and Omar Mukhtar: Lion of the Desert.</p><p>The soundtrack was first released on LP in two sides of four tracks each, among them Omar the Teacher, Italian Invasion, Resistance, The <a class="enc-link" href="/encyclopedia/concentration-camp">Concentration Camp</a>, The Death and March of Freedom.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>Released in May 1981, the film received positive reviews from critics but performed poorly at the box office, earning US$1.5 million worldwide, of which US$1 million came from its original US release. Vincent Canby called it spectacular and virtually an unending series of big battle scenes. The historian Stuart Galbraith IV called it a Spartacus-style, David against <a class="enc-link" href="/encyclopedia/goliath">Goliath</a> tale, not a great film but a compelling one by the end. Clint Morris of Film Threat wrote that it would stand as a highpoint of <a class="enc-link" href="/encyclopedia/akkad">Akkad</a>'s career as a producer. Rotten Tomatoes records 75 per cent of 8 critics' reviews as positive. C. W. Smith called it a two-hour-and-forty-minute yawn.</p><p><a class="enc-link" href="/encyclopedia/italy">Italy</a> banned the film in 1982. Prime Minister Giulio Andreotti said it was damaging to the honour of the army. The last act of the government against it was on 7 April 1987 in <a class="enc-link" href="/encyclopedia/trento">Trento</a>, after which members of Democrazia Proletaria asked Parliament to show it at the Chamber of Deputies. Sky Italia broadcast it on 11 June 2009, during the official visit to Italy of Gaddafi.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The film remains the best-known screen account of the Italian conquest of <a class="enc-link" href="/encyclopedia/libya">Libya</a>. Von Tunzelmann noted that <a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Omar al-Mukhtar</a> has been adopted as a figurehead by many Libyan political movements, including Gaddafi himself and the rebels fighting him.</p><p>The film stands among the works about colonial resistance. Its entry points to the Algerian film The Battle of Algiers as a similar film, about resistance to French occupation.</p><p>It also became part of the diplomatic history between the two countries. In 2008 <a class="enc-link" href="/encyclopedia/italy">Italy</a> and Libya signed an agreement compensating Libya for damage done by Italian colonial rule. Gaddafi attended the ceremony wearing on his uniform a historical photograph of al-Mukhtar in chains after his capture, and Prime Minister Silvio Berlusconi declared that Italy apologised for its killing, destruction and repression of the Libyan people. The film was shown on Italian television the next year.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em><a class="enc-link" href="/encyclopedia/omar-al-mukhtar">Lion of the Desert</a> is a 1981 film financed by <a class="enc-link" href="/encyclopedia/libya">Libya</a> about Omar al-Mukhtar's resistance to Italian rule. It follows his struggle against General Graziani and the camps built for the people of <a class="enc-link" href="/encyclopedia/cyrenaica">Cyrenaica</a> until his hanging in 1931. <a class="enc-link" href="/encyclopedia/italy">Italy</a> banned it in 1982.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="lion-of-the-desert"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The film is banned in Italy","o":["2009","1931","1911","1982"],"a":3,"w":"1982: The film is banned in Italy."},{"p":"Which came first?","q":"","o":["The film is banned in Italy","Sky Italia broadcasts the film in Italy on 11 June"],"a":0,"w":"1982: The film is banned in Italy · 2009: Sky Italia broadcasts the film in Italy on 11 June."},{"p":"In which year?","q":"Omar al-Mukhtar is captured on 11 September and hanged on 16 September","o":["1930","1982","1931","1981"],"a":2,"w":"1931: Omar al-Mukhtar is captured on 11 September and hanged on 16 September."},{"p":"Which came first?","q":"","o":["Lion of the Desert is released in May","Sky Italia broadcasts the film in Italy on 11 June"],"a":0,"w":"1981: Lion of the Desert is released in May · 2009: Sky Italia broadcasts the film in Italy on 11 June."},{"p":"In which year?","q":"In January Pietro Badoglio proclaims the end of the campaign","o":["1981","1911","1932","1931"],"a":2,"w":"1932: In January Pietro Badoglio proclaims the end of the campaign."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/gallipoli-1981-film"><img src="/logos/thumbs/Gallipoli%20(1981%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Gallipoli (1981 film)</span><span class="related-card-dates">1981</span></a><a class="related-card" href="/fiction/gandhi-1982-film"><img src="/logos/thumbs/Gandhi%20(1982%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Gandhi (1982 film)</span><span class="related-card-dates">1982</span></a><a class="related-card" href="/fiction/kagemusha"><img src="/logos/thumbs/Kagemusha.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kagemusha</span><span class="related-card-dates">1980</span></a><a class="related-card" href="/fiction/the-killing-fields-film"><img src="/logos/thumbs/The%20Killing%20Fields%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Killing Fields (film)</span><span class="related-card-dates">1984</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/gallipoli-1981-film"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Gallipoli%20(1981%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Gallipoli (1981 film)</span><span class="related-card-dates">1981</span></a><a class="related-card" href="/fiction/gandhi-1982-film"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Gandhi%20(1982%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Gandhi (1982 film)</span><span class="related-card-dates">1982</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Lion of the Desert",slug="lion-of-the-desert",url="https://the-epoch-institute.org/fiction/lion-of-the-desert";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Lion of the Desert on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/lion-of-the-desert #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/lion-of-the-desert"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Lion of the Desert",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Lion of the Desert",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

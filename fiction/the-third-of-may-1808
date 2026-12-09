@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Third of May 1808: The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Francisco Goya's painting of 1814 of French soldiers shooting Spanish captives in Madrid after the Dos de Mayo. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Third of May 1808: The Real History, Fact and Fiction">
+<meta property="og:description" content="Francisco Goya's painting of 1814 of French soldiers shooting Spanish captives in Madrid after the Dos de Mayo. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/the-third-of-may-1808">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-third-of-may-1808.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-third-of-may-1808.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/the-third-of-may-1808">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"The Third of May 1808"}]},{"@type":"Article","headline":"The Third of May 1808","description":"Francisco Goya's painting of 1814 of French soldiers shooting Spanish captives in Madrid after the Dos de Mayo. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/the-third-of-may-1808","mainEntityOfPage":"https://the-epoch-institute.org/fiction/the-third-of-may-1808","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Third of May 1808"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-third-of-may-1808.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">The Third of May 1808</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Third%20of%20May%201808.png" alt="The Third of May 1808" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Painting · Europe</p>
+        <h1 class="profile-detail-name">The Third of May 1808</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1814</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/francisco-goya">Francisco Goya</a>, Spanish court painter, who proposed the work to <a class="enc-link" href="/encyclopedia/spain">Spain</a>'s provisional government in 1814</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A large oil painting, the companion piece of The Second of May 1808, also known as The Charge of the Mamelukes</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/madrid">Madrid</a>, in the early hours of 3 May 1808</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The French reprisals after the Dos de Mayo uprising at the start of the Peninsular War; Miguel Gamborino's 1813 print The Assassination of Five Monks from <a class="enc-link" href="/encyclopedia/valencia">Valencia</a> as a likely source</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">A firing squad seen from behind; a lantern on the ground; the man in white with raised arms; a break with the traditions of history painting; its influence on Manet, <a class="enc-link" href="/encyclopedia/pablo-picasso">Picasso</a> and others; its home in the Museo del Prado</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Goya proposed the painting himself in February 1814, shortly after the French were driven out, to commemorate Spanish resistance to <a class="enc-link" href="/encyclopedia/napoleon">Napoleon</a>'s armies.</li><li>It shows the reprisals of 3 May 1808 as a single scene: a firing squad, a lantern and a line of condemned men, with no hero's death.</li><li>It is not known whether Goya witnessed either the rising or the executions, despite many later attempts to place him there.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Goya's painting was not mentioned in any surviving account of its time, and some accounts say it lay in storage for thirty to forty years; it was listed in the Prado's published catalogue only in 1872.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1807</span><span class="rf-text">French troops enter <a class="enc-link" href="/encyclopedia/spain">Spain</a> and set out for <a class="enc-link" href="/encyclopedia/lisbon">Lisbon</a> on 19 November</span></li><li><span class="rf-year">1808</span><span class="rf-text">On 2 May the people of <a class="enc-link" href="/encyclopedia/madrid">Madrid</a> rise against the French occupation</span></li><li><span class="rf-year">1808</span><span class="rf-text">On 3 May hundreds of prisoners are shot by the French in <a class="enc-link" href="/encyclopedia/madrid">Madrid</a></span></li><li><span class="rf-year">1814</span><span class="rf-text">Goya asks the provisional government to let him record the heroic actions of the insurrection, and paints The Third of May</span></li><li><span class="rf-year">1867</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/edouard-manet">Édouard Manet</a> begins his Execution of Emperor Maximilian, the first paraphrase of the painting</span></li><li><span class="rf-year">1872</span><span class="rf-text">The painting is listed in the Prado's published catalogue</span></li><li><span class="rf-year">1937</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/pablo-picasso">Pablo Picasso</a>'s Guernica is cited as an heir to the painting</span></li><li><span class="rf-year">2008</span><span class="rf-text">Both May paintings are restored for an exhibition marking the bicentennial of the uprising</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>The painting shows a night execution in <a class="enc-link" href="/encyclopedia/madrid">Madrid</a>. On the right a French firing squad, seen nearly from behind, stands as one dark mass with <a class="enc-link" href="/encyclopedia/bayonet">bayonets</a> levelled; most of the soldiers' faces cannot be seen under their shako headgear. On the left a group of Spanish captives is held at gunpoint, lit by a square lantern set on the ground between the two groups. The brightest light falls on a man in white and yellow who raises his arms and faces the soldiers. Marks like stigmata show on his right hand, and a monk or friar prays beside him. Other condemned men stand next in line, and in the lower left lies a bloody, disfigured corpse. In the distance a townscape with a steeple rises, probably including the barracks used by the French, and between the hillside and the shakos a crowd with torches stands, perhaps onlookers, perhaps more soldiers or victims. None of the figures is named: the victims are as anonymous as their killers.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/napoleon"><img src="/images/encyclopedia/napoleon.jpg" alt="Napoleon" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/napoleon">Napoleon</a></figcaption></figure>
+        <div class="profile-section-body"><p>In November 1807 French troops set out for <a class="enc-link" href="/encyclopedia/lisbon">Lisbon</a> with Spanish cooperation. In February 1808 French divisions crossed the <a class="enc-link" href="/encyclopedia/pyrenees">Pyrenees</a>, and <a class="enc-link" href="/encyclopedia/napoleon">Napoleon</a> then forced the abdications of Ferdinand VII and Charles IV and installed his brother <a class="enc-link" href="/encyclopedia/joseph-bonaparte">Joseph Bonaparte</a> on the Spanish throne. <a class="enc-link" href="/encyclopedia/madrid">Madrid</a> had been occupied by Napoleon's army since 23 March. On 2 May 1808 a crowd gathered before the Royal Palace to prevent the removal of Francisco de Paula, the youngest son of Charles IV, to <a class="enc-link" href="/encyclopedia/bayonne">Bayonne</a>. The French opened fire, and the rebellion spread through the city. There was heavy fighting around the Puerta del Sol and the Puerta de <a class="enc-link" href="/encyclopedia/toledo">Toledo</a>, and many hundreds of people died. The only Spanish troops to join in were the artillery of the Monteleón barracks, whose officers Luis Daoíz y Torres and Pedro Velarde y Santillán died in the French assault.</p><p>Marshal <a class="enc-link" href="/encyclopedia/joachim-murat">Joachim Murat</a> imposed martial law and created a military commission, presided over by General Grouchy, which sentenced to death all captured people bearing weapons of any kind. His statement of 2 May read: "All those arrested in the uprising, arms in hand, will be shot." Hundreds of prisoners were executed the following day. Because the French had been attacked with improvised weapons, craftsmen found with shearing scissors, kitchen knives or sewing needles were shot on the spot. News of the repression led the mayors of Móstoles to sign a call to all Spaniards to rise against the invaders. The rising marked the start of the <a class="enc-link" href="/encyclopedia/peninsular-war">Peninsular War</a>, which Napoleon later called the Spanish ulcer.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The painting stays close to the record in its main event. It is set in the early hours of the morning after the uprising, and hundreds of prisoners were shot the following day, on the orders of a military commission set up by Marshal Murat. Reprisals took place at a number of locations around <a class="enc-link" href="/encyclopedia/madrid">Madrid</a>, whereas the painting shows a single squad and one group of condemned men.</p><p>It is not known whether Goya had personally witnessed either the rebellion or the reprisals, despite many later attempts to place him at the events of either day. His own request of February 1814 asked to "perpetuate by means of his brush the most notable and heroic actions of our glorious insurrection against the Tyrant of <a class="enc-link" href="/encyclopedia/europe">Europe</a>".</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/joseph-bonaparte"><img src="/images/encyclopedia/joseph-bonaparte.jpg" alt="Joseph Bonaparte" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/joseph-bonaparte">Joseph Bonaparte</a></figcaption></figure>
+        <div class="profile-section-body"><p>In February 1814, after the final expulsion of the French, Goya approached the provisional government of <a class="enc-link" href="/encyclopedia/spain">Spain</a> with a request to record the heroic actions of the insurrection. His proposal was accepted, and he began work on The Third of May and its companion The Second of May. Both were commissioned by the provisional government shortly after the restoration of King Ferdinand VII. Goya had supported the initial aims of the <a class="enc-link" href="/encyclopedia/french-revolution">French Revolution</a> and kept his position as court painter under <a class="enc-link" href="/encyclopedia/joseph-bonaparte">Joseph Bonaparte</a>, for which an oath of loyalty was needed. During the occupation he painted little, although the experience inspired the drawings behind his prints The Disasters of War.</p><p>The likeliest sources were popular imagery, prints and broadsides; firing squads were common in Spanish political imagery of the Napoleonic War. Miguel Gamborino's 1813 devotional print The Assassination of Five Monks from <a class="enc-link" href="/encyclopedia/valencia">Valencia</a> is thought to have served as a source, with a victim in a posture of crucifixion, a kneeling monk and a corpse in the foreground. The geometry may also be an ironic comment on <a class="enc-link" href="/encyclopedia/jacques-louis-david">Jacques-Louis David</a>'s Oath of the <a class="enc-link" href="/encyclopedia/horatii-and-curiatii">Horatii</a>. Written commentary suggests that Goya painted as many as four large canvases on the rebellion; two of them have disappeared.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>No details of the painting's first exhibition are known, and it is not mentioned in any surviving contemporary account. This may be due to Ferdinand VII's preference for neoclassical art and to the restored <a class="enc-link" href="/encyclopedia/house-of-bourbon">Bourbons</a>' view that popular revolts were unsuitable subject matter. A monument to the fallen of the uprising, commissioned in 1814 by the provisional government, was stopped by the king. According to some accounts the painting lay in storage for thirty to forty years. An 1834 Prado inventory mentions it, and Théophile Gautier saw a Goya massacre there in 1845, though both he and a visitor of 1858 took it for a scene of the second of May.</p><p>In 1867 Goya's biographer Charles Emile Yriarte thought it worth a special exhibition, and in 1872 it was listed in the Prado's catalogue. Early critics gave mixed reactions: some thought it technically flawed, with flat perspective and victims and executioners standing too close together, while Richard Schickel argues that Goya was aiming at impact rather than academic propriety. Kenneth Clark called it "the first great picture which can be called revolutionary in every sense of the word, in style, in subject, and in intention". Aldous Huxley wrote in 1957 that Goya was speaking in his native language and could say what he wanted with maximum force and clarity.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The first paraphrase of the painting was <a class="enc-link" href="/encyclopedia/edouard-manet">Édouard Manet</a>'s Execution of Emperor Maximilian, painted in several versions between 1867 and 1869. Manet may have seen the work at the Prado in 1865, and his paintings were too sensitive to be exhibited in <a class="enc-link" href="/encyclopedia/france">France</a> in his lifetime. The painting is cited as an influence on <a class="enc-link" href="/encyclopedia/pablo-picasso">Pablo Picasso</a>'s Guernica of 1937, and Picasso's Massacre in <a class="enc-link" href="/encyclopedia/korea">Korea</a> of 1951 refers to its composition even more directly. In 2006 the Prado and the Reina Sofía showed The Third of May, Guernica and Manet's Execution in one room. Norman Rockwell's Murder in <a class="enc-link" href="/encyclopedia/mississippi-river">Mississippi</a> of 1965 echoes its composition and lighting, and the painting is also said to have inspired Gerald Holtom's peace sign.</p><p>The painting has been called one of the first paintings of the modern era. Fred Licht reads in it a shift from the nobility of individual martyrdom to the futility of mass murder and anonymity. Both May paintings were damaged in a road accident while being taken to <a class="enc-link" href="/encyclopedia/valencia">Valencia</a> for safety during the Spanish Civil War, and were restored in 2008. In 2009 the Prado chose the painting as one of its fourteen most important works to be shown in Google Earth.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Third of May 1808 is <a class="enc-link" href="/encyclopedia/francisco-goya">Francisco Goya</a>'s painting of French soldiers shooting Spanish captives in <a class="enc-link" href="/encyclopedia/madrid">Madrid</a> on the morning after the Dos de Mayo uprising. Goya proposed it in 1814 and completed it that year. It is now in the Prado and was a model for Manet and <a class="enc-link" href="/encyclopedia/pablo-picasso">Picasso</a>.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-third-of-may-1808"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting","o":["1814","1808","1867","1807"],"a":2,"w":"1867: Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting."},{"p":"Which came first?","q":"","o":["Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting","Both May paintings are restored for an exhibition marking the bicentennial of the uprising"],"a":0,"w":"1867: Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting · 2008: Both May paintings are restored for an exhibition marking the bicentennial of the uprising."},{"p":"In which year?","q":"The painting is listed in the Prado's published catalogue","o":["1872","1808","1937","1807"],"a":0,"w":"1872: The painting is listed in the Prado's published catalogue."},{"p":"Which came first?","q":"","o":["French troops enter Spain and set out for Lisbon on 19 November","Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting"],"a":0,"w":"1807: French troops enter Spain and set out for Lisbon on 19 November · 1867: Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting."},{"p":"In which year?","q":"Pablo Picasso's Guernica is cited as an heir to the painting","o":["1872","1937","2008","1814"],"a":1,"w":"1937: Pablo Picasso's Guernica is cited as an heir to the painting."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/the-raft-of-the-medusa"><img src="/logos/thumbs/The%20Raft%20of%20the%20Medusa.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Raft of the Medusa</span><span class="related-card-dates">1818–1819</span></a><a class="related-card" href="/fiction/ivanhoe"><img src="/logos/thumbs/Ivanhoe.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ivanhoe</span><span class="related-card-dates">1819</span></a><a class="related-card" href="/fiction/napoleon-crossing-the-alps"><img src="/logos/thumbs/Napoleon%20Crossing%20the%20Alps.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon Crossing the Alps</span><span class="related-card-dates">1801–1805</span></a><a class="related-card" href="/fiction/liberty-leading-the-people"><img src="/logos/thumbs/Liberty%20Leading%20the%20People.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Liberty Leading the People</span><span class="related-card-dates">1830</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/napoleon-crossing-the-alps"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Napoleon%20Crossing%20the%20Alps.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon Crossing the Alps</span><span class="related-card-dates">1801–1805</span></a><a class="related-card" href="/fiction/the-raft-of-the-medusa"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Raft%20of%20the%20Medusa.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Raft of the Medusa</span><span class="related-card-dates">1818–1819</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Third of May 1808",slug="the-third-of-may-1808",url="https://the-epoch-institute.org/fiction/the-third-of-may-1808";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Third of May 1808 on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/the-third-of-may-1808 #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/the-third-of-may-1808"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Third of May 1808",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Third of May 1808",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

@@ -1,7 +1,7 @@
 // Checks drafted profiles of the other kinds (CULTURES-GUIDE.md, POLITY-GUIDE.md) against the articles they were
 // written from:
 //   node scripts/kinds/check-drafts.js <kind> <drafts dir> <articles dir> [slug=article …]
-// kind: culture, movement, religion, language, government or polity (the kind's sections and facts come from
+// kind: culture, fiction (with --pack=<dir>: names and numbers may also come from the pack of the Institute's own pages), movement, religion, language, government or polity (the kind's sections and facts come from
 // PROFILE_KINDS in shared-data.js; polity uses POLITY-GUIDE's six sections and four facts). A draft <slug>.json is
 // checked against <articles dir>/<slug>.txt, or the article named after "=" (san-people=san-peoples).
 // Reports: missing or unknown keys, section and fact keys, counts (three takeaways, 5-8 events in date order, section
@@ -9,7 +9,8 @@
 // date, and then every number and capitalised name in the public text that does not occur in the article, for the
 // editor to read first. A flagged item is not necessarily wrong (a translation, a normalised spelling, a sum).
 const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..', '..');
-const [kind, dir, wpDir, ...only] = process.argv.slice(2);
+const args0 = process.argv.slice(2), PACK = (args0.find(a => a.startsWith('--pack=')) || '').slice(7);   // fiction: the Institute's own pages on the history, a second source
+const [kind, dir, wpDir, ...only] = args0.filter(a => !a.startsWith('--pack='));
 if (!wpDir) { console.error('usage: check-drafts.js <kind> <drafts dir> <articles dir> [slug[=article] …]'); process.exit(1); }
 const sd = fs.readFileSync(path.join(R, 'shared-data.js'), 'utf8');
 let SECS, FACTS;
@@ -30,9 +31,12 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
   const slug = f.slice(0, -5); if (want.length && !want.includes(slug)) continue;
   const out = []; let s;
   try { s = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch (e) { console.log('== ' + slug + '\n  JSON: ' + e.message); total++; continue; }
-  const wpF = path.join(wpDir, (map[slug] || slug) + '.txt'); const art = fs.existsSync(wpF) ? fold(fs.readFileSync(wpF, 'utf8')) : '';
+  const wpF = path.join(wpDir, (map[slug] || slug) + '.txt'); const pkF = PACK ? path.join(PACK, (map[slug] || slug) + '.md') : '';
+  const art = (fs.existsSync(wpF) ? fold(fs.readFileSync(wpF, 'utf8')) : '') + (pkF && fs.existsSync(pkF) ? '\n' + fold(fs.readFileSync(pkF, 'utf8')) : '');
+  if (PACK && !fs.existsSync(pkF)) out.push('no pack ' + pkF);
   if (!art) out.push('no article ' + wpF);
-  if (KEYS) { for (const k of KEYS) if (!(k in s)) out.push('missing key ' + k); for (const k of Object.keys(s)) if (!KEYS.includes(k) && k !== 'span') out.push('unknown key ' + k); }
+  if (KEYS) { for (const k of KEYS) if (!(k in s)) out.push('missing key ' + k); const EXTRA = kind === 'fiction' ? ['span', 'form', 'setIn', 'kids'] : ['span']; for (const k of Object.keys(s)) if (!KEYS.includes(k) && !EXTRA.includes(k)) out.push('unknown key ' + k);
+    if (kind === 'fiction') { for (const k of EXTRA) if (!(k in s)) out.push('missing key ' + k); if (!/^(novel|play|film|series|opera|musical|painting|comic|epic)$/.test(s.form)) out.push('form ' + s.form); if (!Array.isArray(s.setIn) || s.setIn.length !== 2 || !s.setIn.every(Number.isInteger) || s.setIn[0] > s.setIn[1]) out.push('setIn ' + JSON.stringify(s.setIn)); if (typeof s.kids !== 'boolean') out.push('kids ' + s.kids); } }
   if (s.region && !REGIONS.includes(s.region)) out.push('region ' + s.region);
   if (!Number.isInteger(s.start) || !(s.end === null || Number.isInteger(s.end))) out.push('start/end ' + s.start + '/' + s.end);
   if (s.end === null && s.endCirca) out.push('endCirca with end null');

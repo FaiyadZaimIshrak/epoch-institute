@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Hamilton (musical, 2015): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Lin-Manuel Miranda's 2015 musical on Alexander Hamilton, from the Revolution to his duel with Burr in 1804. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Hamilton (musical, 2015): The Real History, Fact and Fiction">
+<meta property="og:description" content="Lin-Manuel Miranda's 2015 musical on Alexander Hamilton, from the Revolution to his duel with Burr in 1804. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/hamilton-musical">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/hamilton-musical.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/hamilton-musical.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/hamilton-musical">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Hamilton (musical)"}]},{"@type":"Article","headline":"Hamilton (musical)","description":"Lin-Manuel Miranda's 2015 musical on Alexander Hamilton, from the Revolution to his duel with Burr in 1804. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/hamilton-musical","mainEntityOfPage":"https://the-epoch-institute.org/fiction/hamilton-musical","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Hamilton (musical)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/hamilton-musical.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Hamilton (musical)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Hamilton%20(musical).png" alt="Hamilton (musical)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Musical · Americas</p>
+        <h1 class="profile-detail-name">Hamilton (musical)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">2015</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Lin-Manuel Miranda, who wrote the music, lyrics and book; directed by Thomas Kail, choreographed by Andy Blankenbuehler, orchestrated by Alex Lacamoire</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A musical in two acts, sung and rapped through with little spoken dialogue, in English</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">The American colonies and the <a class="enc-link" href="/encyclopedia/united-states">United States</a>, from the Revolution in 1776 to the duel of 1804</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">Ron Chernow's 2004 biography <a class="enc-link" href="/encyclopedia/alexander-hamilton">Alexander Hamilton</a>; lines are lifted from letters, <a class="enc-link" href="/encyclopedia/the-federalist-papers">The Federalist Papers</a> and the Reynolds Pamphlet</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Hip hop, R&amp;B and show tunes in one score; a cast of non-white actors as the Founding Fathers; Aaron Burr as narrator; the Cabinet rap battles; the duel at Weehawken; eleven Tony Awards and the 2016 Pulitzer Prize for Drama</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Miranda built the show on Ron Chernow's 2004 biography, took lines from primary sources such as <a class="enc-link" href="/encyclopedia/the-federalist-papers">The Federalist Papers</a>, and cast Black, Latino and Asian actors as the Founding Fathers.</li><li>It changes the order and causes of several events: the duel with Burr follows the election of 1800 on stage, but followed the <a class="enc-link" href="/encyclopedia/new-york">New York</a> governor's race of 1804 in life.</li><li>Historians have both used it to teach and criticised its picture of Hamilton, of <a class="enc-link" href="/encyclopedia/slavery">slavery</a> and of women; a book of essays by fifteen historians appeared in 2018.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Invited to the White House on 12 May 2009 to perform songs from In the Heights, Miranda instead sang an early version of what became the opening number of Hamilton, six years before the show opened.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1781</span><span class="rf-text">Washington commands the capture of a British army at Yorktown, where Hamilton had a field command</span></li><li><span class="rf-year">1788</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/the-federalist-papers">The Federalist Papers</a>, mostly by Hamilton, appear in two volumes in support of the Constitution</span></li><li><span class="rf-year">1804</span><span class="rf-text">Aaron Burr mortally wounds Hamilton in a duel at Weehawken, <a class="enc-link" href="/encyclopedia/new-jersey">New Jersey</a>, on 11 July</span></li><li><span class="rf-year">2008</span><span class="rf-text">Lin-Manuel Miranda reads Chernow's biography on holiday and begins to imagine a musical</span></li><li><span class="rf-year">2015</span><span class="rf-text">Hamilton opens off-Broadway on 17 February and on Broadway on 6 August</span></li><li><span class="rf-year">2016</span><span class="rf-text">It wins the Pulitzer Prize for Drama, after eleven Tony Awards</span></li><li><span class="rf-year">2020</span><span class="rf-text">A filmed version of the Broadway production is released on Disney+</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/alexander-hamilton"><img src="/images/encyclopedia/alexander-hamilton.jpg" alt="Alexander Hamilton" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/alexander-hamilton">Alexander Hamilton</a></figcaption></figure>
+        <div class="profile-section-body"><p>The musical tells the life of <a class="enc-link" href="/encyclopedia/alexander-hamilton">Alexander Hamilton</a> in two acts, with Aaron Burr as its main narrator. In the first, the orphan Hamilton leaves the island of <a class="enc-link" href="/encyclopedia/saint-croix">St. Croix</a> for <a class="enc-link" href="/encyclopedia/new-york">New York</a>, meets Burr, John Laurens, the <a class="enc-link" href="/encyclopedia/marquis-de-lafayette">Marquis de Lafayette</a> and Hercules Mulligan at King's College in 1776, and becomes <a class="enc-link" href="/encyclopedia/george-washington">George Washington</a>'s aide-de-camp. He marries Eliza Schuyler, whose sister Angelica also loves him, and wins fame at Yorktown.</p><p>In the second act <a class="enc-link" href="/encyclopedia/thomas-jefferson">Thomas Jefferson</a> returns from <a class="enc-link" href="/encyclopedia/france">France</a> as Secretary of State and the two men clash in Cabinet battles over Hamilton's financial plans. Hamilton begins an affair with Maria Reynolds and publishes the Reynolds Pamphlet, which ruins his reputation and his marriage. His son Philip is killed in a duel at 19. After Hamilton endorses Jefferson over Burr in the election of 1800, Burr challenges him. Hamilton fires into the air, Burr shoots him dead, and the show closes with Eliza telling how she preserved her husband's memory.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/james-madison"><img src="/images/encyclopedia/james-madison.jpg" alt="James Madison" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/james-madison">James Madison</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/alexander-hamilton">Alexander Hamilton</a> was born on 11 January 1755 or 1757 in Charlestown on Nevis, the son of a married woman, Rachel Lavien, and a Scotsman, James A. Hamilton. Orphaned as a child, he was taken in by a merchant and given a scholarship to King's College in <a class="enc-link" href="/encyclopedia/new-york">New York</a>. In 1776 he raised the New York Provincial Company of Artillery, then served four years as Washington's aide-de-camp and fought at the <a class="enc-link" href="/encyclopedia/siege-of-yorktown">Siege of Yorktown</a> in 1781, where Washington commanded the capture of a British army under Cornwallis.</p><p>After the war Hamilton founded the Bank of New York, was a delegate to the <a class="enc-link" href="/encyclopedia/constitutional-convention-united-states">Philadelphia Convention</a> and wrote 51 of the 85 installments of <a class="enc-link" href="/encyclopedia/the-federalist-papers">The Federalist Papers</a>, with <a class="enc-link" href="/encyclopedia/james-madison">James Madison</a> and John Jay. Washington made him first secretary of the treasury, sworn in on 11 September 1789. His dispute with Jefferson over a national bank and the site of the capital was settled by the Compromise of 1790 in favour of the <a class="enc-link" href="/encyclopedia/potomac-river">Potomac River</a>. His views became the basis of the Federalist Party.</p><p>Aaron Burr, born in Newark in 1756, served in the Continental Army and in 1791 defeated Hamilton's father-in-law Philip Schuyler for a Senate seat. In 1800 Burr and Jefferson tied with 73 electoral votes each, and the House chose Jefferson on the 36th ballot; Hamilton used his influence against Burr. Burr became vice president, was not on the 1804 ticket and lost the race for governor of New York to Morgan Lewis. Hamilton had opposed him there, and a letter published in the Albany Register relayed Hamilton's judgement that Burr was a dangerous man. The exchange of letters that followed ended in a duel at Weehawken on 11 July 1804. Hamilton was wounded and died the next day. Burr was charged with murder in New York and <a class="enc-link" href="/encyclopedia/new-jersey">New Jersey</a> but never tried, and the duel ended his political career.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/john-adams"><img src="/images/encyclopedia/john-adams.jpg" alt="John Adams" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/john-adams">John Adams</a></figcaption></figure>
+        <div class="profile-section-body"><p>Both the story and the lyrics were heavily researched, but Miranda took dramatic licence in several places.</p><p>The duel's cause differs. In the musical, Burr challenges Hamilton after Hamilton endorses Jefferson in 1800. The duel in fact followed the 1804 race for governor of <a class="enc-link" href="/encyclopedia/new-york">New York</a>, in which Burr lost to Morgan Lewis, and a letter in the Albany Register from Charles D. Cooper to Philip Schuyler, which led to the letters between Burr and Hamilton shown in “Your Obedient Servant”.</p><p>The duel scene is closer to the record on one point. Hamilton wrote before the duel that he intended to throw away his first fire. Pendleton's account says Hamilton's ball passed through the limb of a cedar tree about twelve and a half feet above the ground. Witnesses disagreed on who fired first, and the historian Joseph Ellis concludes that Hamilton fired first and aimed to miss.</p><p>The Reynolds affair did not unfold as shown. In the musical Jefferson, Madison and Burr confront Hamilton under President Adams. In fact James Monroe, Frederick Muhlenberg and Abraham Venable approached him in December 1792, and the journalist James T. Callender broke the story in the summer of 1797, after which Hamilton published the pamphlet.</p><p><a class="enc-link" href="/encyclopedia/john-adams">John Adams</a> did not fire Hamilton as the musical shows: Hamilton resigned from the Treasury himself, before Adams became president.</p><p>Burr's part is enlarged. He was not Charles Lee's second in the duel with Laurens, since Lee's second was Evan Edwards, and Hamilton never asked him to write <a class="enc-link" href="/encyclopedia/the-federalist-papers">The Federalist Papers</a>, which Hamilton wrote with Madison and Jay. Miranda calls that scene a “What if?”.</p><p>The musical has Hamilton arrive in 1776; he came in 1773, and he met Laurens and Lafayette only after becoming Washington's aide-de-camp.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/the-federalist-papers"><img src="/images/encyclopedia/the-federalist-papers.jpg" alt="The Federalist Papers" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/the-federalist-papers">The Federalist Papers</a></figcaption></figure>
+        <div class="profile-section-body"><p>In 2008, on holiday in <a class="enc-link" href="/encyclopedia/mexico">Mexico</a> during his run in In the Heights, Lin-Manuel Miranda read Ron Chernow's 2004 biography <a class="enc-link" href="/encyclopedia/alexander-hamilton">Alexander Hamilton</a> and began to see Hamilton's life as a musical. On 12 May 2009 he performed an early version of the opening number at the White House. The project began as The Hamilton Mixtape, and a workshop of the whole first act and three songs from the second was held at Vassar College on 27 July 2013, directed by Thomas Kail with Alex Lacamoire as musical director. The music, composed from 2008 to 2015, draws on hip hop, R&B, pop, soul and traditional show tunes.</p><p>Many songs contain lines lifted from letters, <a class="enc-link" href="/encyclopedia/the-federalist-papers">The Federalist Papers</a> and the Reynolds Pamphlet, and Chernow served as historical consultant. Miranda also cited the television series The West Wing as an inspiration. He said the casting of Black, Latino and Asian actors as the Founding Fathers was intentional: “Our cast looks like America looks now.” The show opened off-Broadway at the Public Theater on 17 February 2015 and moved to the Richard Rodgers <a class="enc-link" href="/encyclopedia/theatre">Theatre</a>, opening on 6 August 2015, with several numbers cut and Hamilton's final moments rewritten between the two.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The Economist summed up the response as “near-universal critical acclaim”. The off-Broadway production won eight Drama Desk Awards. On Broadway it received a record 16 Tony nominations and won 11, including Best Musical, and it won the 2016 Pulitzer Prize for Drama. The cast album won a Grammy Award and reached number 2 on the Billboard 200. Reviewers such as Ben Brantley of The <a class="enc-link" href="/encyclopedia/new-york">New York</a> Times were enthusiastic, while Elisabeth Vincentelli of the New York Post wrote that too many numbers were exposition-heavy lessons.</p><p>Historians were more divided. Joanne B. Freeman of Yale contrasted the show's Hamilton with the “real Hamilton”, a man of contradictions. Shane White found the framing of the founding troubling, as a return to a Great Men story. Lyra Monteiro said the multi-ethnic casting obscured the lack of any identifiable enslaved or free person of colour as a character, and Ishmael Reed, in his 2019 play The Haunting of Lin-Manuel Miranda, criticised its inaccuracies. Stacy Wolf and Cheryl L. Keyes criticised its depiction of women, and Matt Stoller argued that it ignored Hamilton's anti-democratic politics.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The musical became a teaching tool. Teachers used its Cabinet rap battles to engage students, and producers pledged subsidised tickets for 20,000 <a class="enc-link" href="/encyclopedia/new-york">New York</a> public high school students, with the Rockefeller Foundation providing 1.5 million dollars; nearly 20,000 Chicago students saw it in 2017. In 2018 fifteen historians of early America published Historians on Hamilton, on how the musical engages with and sometimes misinterprets the past.</p><p>It produced a book, Hamilton: The Revolution (2016), a PBS documentary, Hamilton's America (2016), and a travelling museum, Hamilton: The Exhibition (2019), whose main historical consultant was Freeman. A filmed version reached Disney+ in 2020 and cinemas in 2025. In 2015 the Treasury announced that a woman would replace Hamilton on the 10 dollar bill; possibly because of his surging popularity, Treasury Secretary Jack Lew reversed the plan for that note. The first non-English production opened in <a class="enc-link" href="/encyclopedia/hamburg">Hamburg</a> in October 2022.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Hamilton is Lin-Manuel Miranda's musical on <a class="enc-link" href="/encyclopedia/alexander-hamilton">Alexander Hamilton</a>, from the American Revolution to his death in a duel with Aaron Burr in 1804. First staged in 2015, it won eleven Tony Awards and a Pulitzer Prize, and historians have both used it in teaching and questioned its history.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="hamilton-musical"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution","o":["1781","2008","2015","1788"],"a":3,"w":"1788: The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution."},{"p":"Which came first?","q":"","o":["It wins the Pulitzer Prize for Drama, after eleven Tony Awards","The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution"],"a":1,"w":"2016: It wins the Pulitzer Prize for Drama, after eleven Tony Awards · 1788: The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution."},{"p":"In which year?","q":"It wins the Pulitzer Prize for Drama, after eleven Tony Awards","o":["1804","2015","1781","2016"],"a":3,"w":"2016: It wins the Pulitzer Prize for Drama, after eleven Tony Awards."},{"p":"Which came first?","q":"","o":["Hamilton opens off-Broadway on 17 February and on Broadway on 6 August","The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution"],"a":1,"w":"2015: Hamilton opens off-Broadway on 17 February and on Broadway on 6 August · 1788: The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution."},{"p":"In which year?","q":"A filmed version of the Broadway production is released on Disney+","o":["2016","1788","2020","1781"],"a":2,"w":"2020: A filmed version of the Broadway production is released on Disney+."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/bajirao-mastani"><img src="/logos/thumbs/Bajirao%20Mastani.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Bajirao Mastani</span><span class="related-card-dates">2015</span></a><a class="related-card" href="/fiction/heneral-luna"><img src="/logos/thumbs/Heneral%20Luna.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Heneral Luna</span><span class="related-card-dates">2015</span></a><a class="related-card" href="/fiction/dirilis-ertugrul"><img src="/logos/thumbs/Dirili%C5%9F%20Ertu%C4%9Frul.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Diriliş Ertuğrul</span><span class="related-card-dates">2014–2019</span></a><a class="related-card" href="/fiction/the-admiral-roaring-currents"><img src="/logos/thumbs/The%20Admiral%20(Roaring%20Currents).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Admiral (Roaring Currents)</span><span class="related-card-dates">2014</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/bajirao-mastani"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Bajirao%20Mastani.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Bajirao Mastani</span><span class="related-card-dates">2015</span></a><a class="related-card" href="/fiction/heneral-luna"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Heneral%20Luna.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Heneral Luna</span><span class="related-card-dates">2015</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Hamilton (musical)",slug="hamilton-musical",url="https://the-epoch-institute.org/fiction/hamilton-musical";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Hamilton (musical) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/hamilton-musical #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/hamilton-musical"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Hamilton (musical)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Hamilton (musical)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

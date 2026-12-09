@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Julius Caesar (play, c. 1599): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="William Shakespeare's play of about 1599 on the murder of Julius Caesar in 44 BCE and the battle of Philippi. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Julius Caesar (play, c. 1599): The Real History, Fact and Fiction">
+<meta property="og:description" content="William Shakespeare's play of about 1599 on the murder of Julius Caesar in 44 BCE and the battle of Philippi. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/julius-caesar-play">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/julius-caesar-play.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/julius-caesar-play.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/julius-caesar-play">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Julius Caesar (play)"}]},{"@type":"Article","headline":"Julius Caesar (play)","description":"William Shakespeare's play of about 1599 on the murder of Julius Caesar in 44 BCE and the battle of Philippi. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/julius-caesar-play","mainEntityOfPage":"https://the-epoch-institute.org/fiction/julius-caesar-play","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Julius Caesar (play)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/julius-caesar-play.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Julius Caesar (play)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Julius%20Caesar%20(play).png" alt="Julius Caesar (play)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Play · Europe</p>
+        <h1 class="profile-detail-name">Julius Caesar (play)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 1599</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/william-shakespeare">William Shakespeare</a>, English playwright, drawing mainly on Sir Thomas North's 1579 translation of <a class="enc-link" href="/encyclopedia/plutarch">Plutarch</a>'s Parallel Lives</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A historical tragedy in English, first published in the First Folio of 1623, the only authoritative text</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/rome">Rome</a> and the field of Philippi, from Caesar's triumph over <a class="enc-link" href="/encyclopedia/pompey">Pompey</a>'s sons to the deaths of Cassius and Brutus, 44 to 42 BCE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The assassination of <a class="enc-link" href="/encyclopedia/julius-caesar">Julius Caesar</a> on the Ides of March 44 BCE, <a class="enc-link" href="/encyclopedia/mark-antony">Mark Antony</a>'s part at the funeral and the <a class="enc-link" href="/encyclopedia/battle-of-philippi">Battle of Philippi</a> in 42 BCE, as told by <a class="enc-link" href="/encyclopedia/plutarch">Plutarch</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Beware the ides of March; Et tu, Brute?; Friends, <a class="enc-link" href="/encyclopedia/roman-empire">Romans</a>, countrymen, lend me your ears; Brutus as tragic hero; Antony's funeral oration; Orson Welles's 1937 modern-dress staging; the 1953 film with Marlon Brando</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Shakespeare's play follows the conspiracy against <a class="enc-link" href="/encyclopedia/julius-caesar">Julius Caesar</a>, his murder in the Senate, and the defeat of Brutus and Cassius by Antony and Octavius at Philippi, but centres more on Brutus than on Caesar.</li><li>Shakespeare compressed events that took months into a single day and combined the two battles of Philippi into one, so that the play could be staged more easily.</li><li>One of the first plays performed at the Globe <a class="enc-link" href="/encyclopedia/theatre">Theatre</a>, it has stayed among Shakespeare's most frequently staged works, often with Caesar made to resemble a political leader of the producers' own day.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/plutarch">Plutarch</a> and <a class="enc-link" href="/encyclopedia/suetonius">Suetonius</a> each reported that Caesar said nothing as he died, yet Shakespeare gives him the line Et tu, Brute? The <a class="enc-link" href="/encyclopedia/latin">Latin</a> words were not his invention: they are attributed to Caesar in earlier Elizabethan works and had become conventional by 1599.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">49 BCE</span><span class="rf-text">Caesar crosses the Rubicon with a single legion and begins the civil war against <a class="enc-link" href="/encyclopedia/pompey">Pompey</a></span></li><li><span class="rf-year">44 BCE</span><span class="rf-text">Caesar is stabbed to death at a meeting of the Senate on the Ides of March</span></li><li><span class="rf-year">42 BCE</span><span class="rf-text">Antony and Octavian defeat Brutus and Cassius at the two battles of Philippi</span></li><li><span class="rf-year">1579</span><span class="rf-text">Sir Thomas North publishes his translation of <a class="enc-link" href="/encyclopedia/plutarch">Plutarch</a>'s Lives, Shakespeare's main source</span></li><li><span class="rf-year">c. 1599</span><span class="rf-text">Shakespeare writes the play; the Swiss traveller Thomas Platter sees a <a class="enc-link" href="/encyclopedia/julius-caesar">Julius Caesar</a> tragedy in <a class="enc-link" href="/encyclopedia/london">London</a></span></li><li><span class="rf-year">1623</span><span class="rf-text">The play is first published in the First Folio</span></li><li><span class="rf-year">1937</span><span class="rf-text">Orson Welles stages it at the Mercury <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> with the conspirators in uniforms like those of <a class="enc-link" href="/encyclopedia/fascist-italy">Fascist Italy</a> and Nazi <a class="enc-link" href="/encyclopedia/germany">Germany</a></span></li><li><span class="rf-year">2017</span><span class="rf-text">A <a class="enc-link" href="/encyclopedia/new-york">New York</a> Shakespeare in the Park production gives Caesar the likeness of a sitting president and draws protests</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/julius-caesar"><img src="/images/encyclopedia/julius-caesar.jpg" alt="Julius Caesar" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/julius-caesar">Julius Caesar</a></figcaption></figure>
+        <div class="profile-section-body"><p>The play opens in <a class="enc-link" href="/encyclopedia/rome">Rome</a> as the tribunes Flavius and Marullus break up a crowd celebrating <a class="enc-link" href="/encyclopedia/julius-caesar">Julius Caesar</a>'s triumph over the sons of <a class="enc-link" href="/encyclopedia/pompey">Pompey</a>. At the feast of Lupercal a soothsayer warns Caesar to beware the ides of March. Cassius draws the hesitant Brutus into a conspiracy, helped by forged letters purporting to come from the Roman people. Caesar ignores his wife Calpurnia's premonitions and goes to the Senate, where the conspirators stab him; he speaks the words Et tu, Brute?</p><p>Brutus defends the killing to the crowd, but <a class="enc-link" href="/encyclopedia/mark-antony">Mark Antony</a>'s funeral speech turns the people against the conspirators, and a mob kills the innocent poet Cinna. Brutus and Cassius quarrel, are reconciled, and face the triumvirate of Antony, Octavius and Lepidus at Philippi. Caesar's ghost has promised Brutus they will meet there. Cassius has himself killed and Brutus runs on his sword. Antony calls him the noblest Roman of them all.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/pompey"><img src="/images/encyclopedia/pompey.jpg" alt="Pompey" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/pompey">Pompey</a></figcaption></figure>
+        <div class="profile-section-body"><p>Gaius <a class="enc-link" href="/encyclopedia/julius-caesar">Julius Caesar</a>, born in 100 BCE, rose to the <a class="enc-link" href="/encyclopedia/consul">consulship</a> of 59 BCE, conquered <a class="enc-link" href="/encyclopedia/gaul">Gaul</a>, and after the Senate declared him an enemy on 7 January 49 BCE crossed the Rubicon and defeated <a class="enc-link" href="/encyclopedia/pompey">Pompey</a> at Pharsalus in 48 BCE. He became dictator and in February 44 BCE took the title dictator perpetuo, which showed contemporaries that he did not mean to restore a free republic. At the Lupercalia of 15 February <a class="enc-link" href="/encyclopedia/mark-antony">Mark Antony</a> offered him a diadem and he put it aside.</p><p>A plot of some sixty conspirators, led by <a class="enc-link" href="/encyclopedia/marcus-junius-brutus">Marcus Junius Brutus</a> and <a class="enc-link" href="/encyclopedia/gaius-cassius-longinus">Gaius Cassius Longinus</a>, killed him on 15 March 44 BCE at a meeting of the Senate in the Curia of Pompey. He was stabbed at least twenty-three times. Antony, as consul, arranged a compromise in the Senate, but at the funeral he inflamed the public against the assassins, who left <a class="enc-link" href="/encyclopedia/rome">Rome</a>. Caesar's will named his great-nephew Gaius Octavius as heir. Octavian, Antony and Lepidus formed the <a class="enc-link" href="/encyclopedia/second-triumvirate">Second Triumvirate</a> on 27 November 43 BCE and defeated Brutus and Cassius in two battles at Philippi, on 3 and 23 October 42 BCE. Cassius and Brutus both took their own lives. Octavian took sole control by 31 BCE and became Augustus.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/plutarch"><img src="/images/encyclopedia/plutarch.jpg" alt="Plutarch" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/plutarch">Plutarch</a></figcaption></figure>
+        <div class="profile-section-body"><p>Shakespeare departs from <a class="enc-link" href="/encyclopedia/plutarch">Plutarch</a> in several places. He places Caesar's triumph on the day of the Lupercalia, 15 February, when in reality Caesar had triumphed over <a class="enc-link" href="/encyclopedia/pompey">Pompey</a> six months earlier. He sets the death on the Capitoline Hill rather than in the Curia of Pompey, where the historical Caesar was killed.</p><p>In the play the murder, the funeral, Antony's oration, the reading of the will and the arrival of Octavius all happen on one day. Historically the assassination was on 15 March, the will was published on 18 March, the funeral was on 20 March, and Octavius arrived only in May. The triumvirs meet in <a class="enc-link" href="/encyclopedia/rome">Rome</a> in the play instead of near Bononia, which spares the play an additional setting.</p><p>The play joins the two battles of Philippi into one, although there was an interval of 20 days between them; the real battles were fought on 3 and 23 October 42 BCE. In the play Caesar says Et tu, Brute? as he dies. Plutarch and <a class="enc-link" href="/encyclopedia/suetonius">Suetonius</a> reported that he said nothing, Plutarch adding that he pulled his toga over his head on seeing Brutus; Suetonius also records reports of the words ista quidem vis est. Shakespeare deviated from these facts to shorten time and compress events so that the play could be staged more easily.</p><p>Much is kept close to the record. A petition for the exiled brother of Cimber is the pretext for the attack, as in the real events, and Antony's offer of a diadem at the Lupercal, which Caesar puts aside, is real history, though the play has him refuse it three times.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/elizabeth-i"><img src="/images/encyclopedia/elizabeth-i.jpg" alt="Elizabeth I" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/elizabeth-i">Elizabeth I</a></figcaption></figure>
+        <div class="profile-section-body"><p>The play is believed to have been written and first performed in 1599. On 21 September 1599 the Swiss traveller Thomas Platter the Younger saw a tragedy of <a class="enc-link" href="/encyclopedia/julius-caesar">Julius Caesar</a> at a Bankside <a class="enc-link" href="/encyclopedia/theatre">theatre</a>, and this was most likely Shakespeare's play. The play is absent from Francis Meres's list of Shakespeare's plays of 1598, and scholars note its similarity to Hamlet in vocabulary and to Henry V and As You Like It in metre.</p><p>Shakespeare drew mainly, with deviations, on Sir Thomas North's 1579 translation of <a class="enc-link" href="/encyclopedia/plutarch">Plutarch</a>'s Parallel Lives. The play first appeared in print in the First Folio of 1623, whose text is the only authoritative one; scholars judge it to have been set from a theatrical prompt-book. The play has anachronisms from Shakespeare's own time: doublets, which did not exist in ancient <a class="enc-link" href="/encyclopedia/rome">Rome</a>, and a clock that strikes, which Brutus notes with the words Count the clock. Maria Wyke has written that it reflects anxiety in the <a class="enc-link" href="/encyclopedia/england">England</a> of <a class="enc-link" href="/encyclopedia/elizabeth-i">Elizabeth I</a>, who had refused to name a successor, about civil war after her death.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>Critics have long argued over the play's protagonist. Joseph W. Houppert holds that Brutus is the driving force and so the tragic hero, though some critics have tried to cast Caesar in that role. The political journalist and classicist Garry Wills wrote that the play is distinctive because it has no villains. Myron Taylor read Caesar as an intuitive philosopher and Brutus as led astray by his passions.</p><p>Productions have drawn notice for their politics. Orson Welles's 1937 Mercury <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> staging dressed the characters in uniforms like those of <a class="enc-link" href="/encyclopedia/fascist-italy">Fascist Italy</a> and Nazi <a class="enc-link" href="/encyclopedia/germany">Germany</a> and drew an analogy between Caesar and <a class="enc-link" href="/encyclopedia/benito-mussolini">Mussolini</a>; Time magazine and the <a class="enc-link" href="/encyclopedia/new-york">New York</a> critics praised it, and it ran for 157 performances. The 2005 Broadway production with Denzel Washington as Brutus received negative reviews but sold out. In 2017 the Public Theater's staging in New York gave Caesar the likeness of the then president, and sponsors withdrew their support, protesters interrupted performances, and the actors and staff received threats. The Public Theater said the play was not pro-assassination, a view that Stephen Greenblatt and Peter Holland shared.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The play was among the first performed at the Globe <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> and has remained one of Shakespeare's most frequently staged works. Shakespeare himself referred to it in Hamlet, where Polonius says he once played <a class="enc-link" href="/encyclopedia/julius-caesar">Julius Caesar</a> and was killed in the Capitol. Its lines have passed into other works: the title of Dear Brutus by J. M. Barrie, The Fault in Our Stars by John Green and Agatha Christie's Taken at the Flood all come from it, and Edward R. Murrow quoted the line about the fault in ourselves in his 1954 programme on Senator Joseph McCarthy.</p><p><a class="enc-link" href="/encyclopedia/robert-schumann">Robert Schumann</a> wrote a concert overture Julius Caesar in 1851. There have been films from 1908 to the Marlon Brando and James Mason version of 1953 and the BBC Television Shakespeare of 1978. The Italian film Caesar Must Die of 2012 follows prison inmates rehearsing it. Modern stagings often make Caesar resemble a political leader of the day, and that A. J. Hartley calls this a common trope of Julius Caesar performances.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Shakespeare's Julius Caesar, believed written and first staged in 1599, dramatises the murder of Caesar in 44 BCE and the defeat of Brutus and Cassius at Philippi, mainly from North's <a class="enc-link" href="/encyclopedia/plutarch">Plutarch</a>. It compresses months into a day and has remained among his most staged plays.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="julius-caesar-play"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Orson Welles stages it at the Mercury Theatre with the conspirators in uniforms like those of Fascist Italy and Nazi Germany","o":["2017","1937","1623","44 BCE"],"a":1,"w":"1937: Orson Welles stages it at the Mercury Theatre with the conspirators in uniforms like those of Fascist Italy and Nazi Germany."},{"p":"Which came first?","q":"","o":["A New York Shakespeare in the Park production gives Caesar the likeness of a sitting president and draws protests","The play is first published in the First Folio"],"a":1,"w":"2017: A New York Shakespeare in the Park production gives Caesar the likeness of a sitting president and draws protests · 1623: The play is first published in the First Folio."},{"p":"In which year?","q":"Sir Thomas North publishes his translation of Plutarch's Lives, Shakespeare's main source","o":["1937","1579","2017","49 BCE"],"a":1,"w":"1579: Sir Thomas North publishes his translation of Plutarch's Lives, Shakespeare's main source."},{"p":"Which came first?","q":"","o":["The play is first published in the First Folio","Caesar is stabbed to death at a meeting of the Senate on the Ides of March"],"a":1,"w":"1623: The play is first published in the First Folio · 44 BCE: Caesar is stabbed to death at a meeting of the Senate on the Ides of March."},{"p":"In which year?","q":"A New York Shakespeare in the Park production gives Caesar the likeness of a sitting president and draws protests","o":["44 BCE","2017","1579","42 BCE"],"a":1,"w":"2017: A New York Shakespeare in the Park production gives Caesar the likeness of a sitting president and draws protests."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/henry-v-play"><img src="/logos/thumbs/Henry%20V%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Henry V (play)</span><span class="related-card-dates">c. 1599</span></a><a class="related-card" href="/fiction/macbeth"><img src="/logos/thumbs/Macbeth.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Macbeth</span><span class="related-card-dates">c. 1606</span></a><a class="related-card" href="/fiction/richard-iii-play"><img src="/logos/thumbs/Richard%20III%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Richard III (play)</span><span class="related-card-dates">c. 1592–1594</span></a><a class="related-card" href="/fiction/the-death-of-marat"><img src="/logos/thumbs/The%20Death%20of%20Marat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of Marat</span><span class="related-card-dates">1793</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/henry-v-play"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Henry%20V%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Henry V (play)</span><span class="related-card-dates">c. 1599</span></a><a class="related-card" href="/fiction/macbeth"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Macbeth.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Macbeth</span><span class="related-card-dates">c. 1606</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Julius Caesar (play)",slug="julius-caesar-play",url="https://the-epoch-institute.org/fiction/julius-caesar-play";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Julius Caesar (play) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/julius-caesar-play #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/julius-caesar-play"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Julius Caesar (play)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Julius Caesar (play)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

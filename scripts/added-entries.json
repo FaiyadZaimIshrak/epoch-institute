@@ -50269,6 +50269,997 @@
     ]
    ],
    "kindEntry": "worlds1"
+  },
+  {
+   "slug": "gladiator-2000-film",
+   "name": "Gladiator (2000 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2000",
+   "desc": "Gladiator is Ridley Scott's 2000 film of a fictional Roman general who becomes a gladiator and takes revenge on the emperor Commodus. It changes the deaths of Marcus Aurelius and Commodus, won five Academy Awards including Best Picture, and was followed by a sequel in 2024.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "braveheart",
+   "name": "Braveheart",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1995",
+   "desc": "Braveheart is Mel Gibson's 1995 film of William Wallace's rising against Edward I, drawn from Blind Harry's poem. It won five Academy Awards, drew visitors to Scotland, and is also known for its many departures from the historical record.",
+   "links": [
+    [
+     "Braveheart",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "schindlers-list",
+   "name": "Schindler's List",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1993",
+   "desc": "Schindler's List is Steven Spielberg's 1993 black-and-white film of how Oskar Schindler used his factories to save more than a thousand Jews from the Holocaust. It follows Thomas Keneally's novel, changes some figures of the record, and has been praised and criticised.",
+   "links": [
+    [
+     "Schindler's List",
+     0
+    ],
+    [
+     "Schindler’s List",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "saving-private-ryan",
+   "name": "Saving Private Ryan",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1998",
+   "desc": "Saving Private Ryan is Steven Spielberg's 1998 film of a detachment sent into Normandy after the landings of 6 June 1944 to bring one soldier home. Its Omaha Beach opening was praised by veterans for its realism, while the mission, the town of Ramelle and its battle are fictitious.",
+   "links": [
+    [
+     "Saving Private Ryan",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "300-film",
+   "name": "300 (film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2007",
+   "desc": "300 is Zack Snyder's 2007 film of Frank Miller's comic, which tells the stand of Leonidas and his 300 Spartans at Thermopylae in 480 BCE as historical fantasy. Historians praised its Spartan code and criticised its Persians; Iran banned it, and it spread the phrase 'This is Sparta!'.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "chernobyl-2019-miniseries",
+   "name": "Chernobyl (2019 miniseries)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2019",
+   "desc": "Chernobyl is a five-part HBO and Sky miniseries of 2019, written by Craig Mazin, about the 1986 nuclear disaster and the work of Valery Legasov and others to contain it.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "war-and-peace",
+   "name": "War and Peace",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1863–1869",
+   "desc": "War and Peace is Leo Tolstoy's novel of five Russian families during the Napoleonic Wars, published in full in 1869. It follows them from Austerlitz in 1805 through Borodino, the burning of Moscow and the French retreat of 1812, and breaks off for essays on how history works.",
+   "links": [
+    [
+     "War and Peace",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/war-and-peace.jpg",
+   "credit": {
+    "artist": "Leo Tolstoy",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_-_War_and_Peace_-_first_edition,_1869.jpg"
+   }
+  },
+  {
+   "slug": "a-tale-of-two-cities",
+   "name": "A Tale of Two Cities",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1859",
+   "desc": "A Tale of Two Cities is Charles Dickens's 1859 historical novel of the Manette and Darnay families, set in London and Paris from the 1770s to the Reign of Terror.",
+   "links": [
+    [
+     "A Tale of Two Cities",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/a-tale-of-two-cities.jpg",
+   "credit": {
+    "artist": "Chapman & Hall",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tales_serial.jpg"
+   }
+  },
+  {
+   "slug": "the-three-musketeers",
+   "name": "The Three Musketeers",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1844",
+   "desc": "The Three Musketeers is Alexandre Dumas's 1844 novel of the young d'Artagnan and the musketeers Athos, Porthos and Aramis in the France of Louis XIII, Richelieu and the Siege of La Rochelle.",
+   "links": [
+    [
+     "The Three Musketeers",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/the-three-musketeers.jpg",
+   "credit": {
+    "artist": "Jules Huyot / After Maurice Leloir",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dartagnan-musketeers.jpg"
+   }
+  },
+  {
+   "slug": "les-miserables",
+   "name": "Les Misérables",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1845–1862",
+   "desc": "Les Misérables is Victor Hugo's 1862 novel of the ex-convict Jean Valjean, set between Waterloo in 1815 and the Paris June Rebellion of 1832. It mixes a long plot with essays on history and society, and it brought lasting fame to a rising few had heard of.",
+   "links": [
+    [
+     "Les Misérables",
+     0
+    ],
+    [
+     "Les Miserables",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/les-miserables.jpg",
+   "credit": {
+    "artist": "Gustave Brion",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Monsieur_Madeleine_par_Gustave_Brion.jpg"
+   }
+  },
+  {
+   "slug": "ivanhoe",
+   "name": "Ivanhoe",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1819",
+   "desc": "Ivanhoe is Walter Scott's novel of 1819, set in 1194 when Richard the Lionheart returns to England from captivity. It follows the disinherited Saxon knight Wilfred of Ivanhoe, and it shaped later pictures of Richard, Prince John, Robin Hood and the Saxons and Normans.",
+   "links": [
+    [
+     "Ivanhoe",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/ivanhoe.jpg",
+   "credit": {
+    "artist": "Walter Scott (1771-1832)",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ivanhoe_title_page.jpg"
+   }
+  },
+  {
+   "slug": "wolf-hall",
+   "name": "Wolf Hall",
+   "type": "work",
+   "subtype": "text",
+   "dates": "2009",
+   "desc": "Wolf Hall is Hilary Mantel's 2009 novel of Thomas Cromwell's rise at the court of Henry VIII, from his flight abroad in 1500 to the death of Thomas More in 1535.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "macbeth-play",
+   "name": "Macbeth",
+   "type": "work",
+   "subtype": "text",
+   "dates": "c. 1606",
+   "desc": "Macbeth is Shakespeare's tragedy of a Scottish general who murders King Duncan and takes the throne, first performed around 1606. It draws on the eleventh-century king Macbeth through Holinshed's Chronicles, but its events differ extensively from the history of the real Macbeth.",
+   "links": [
+    [
+     "Shakespeare's Macbeth",
+     0
+    ],
+    [
+     "Shakespeare’s Macbeth",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/macbeth-play.jpg",
+   "credit": {
+    "artist": "PastelKos",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:First-page-first-folio-macbeth.jpg"
+   }
+  },
+  {
+   "slug": "julius-caesar-play",
+   "name": "Julius Caesar (play)",
+   "type": "work",
+   "subtype": "text",
+   "dates": "c. 1599",
+   "desc": "Shakespeare's Julius Caesar, believed written and first staged in 1599, dramatises the murder of Caesar in 44 BCE and the defeat of Brutus and Cassius at Philippi, mainly from North's Plutarch.",
+   "links": [
+    [
+     "Shakespeare's Julius Caesar",
+     0
+    ],
+    [
+     "Shakespeare’s Julius Caesar",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/julius-caesar-play.jpg",
+   "credit": {
+    "artist": "Edward Scriven",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Brutus_and_the_Ghost_of_Caesar_1802.jpg"
+   }
+  },
+  {
+   "slug": "henry-v-play",
+   "name": "Henry V (play)",
+   "type": "work",
+   "subtype": "text",
+   "dates": "c. 1599",
+   "desc": "Henry V is Shakespeare's history play of about 1599 on the English king's invasion of France, his victory at Agincourt in 1415 and the Treaty of Troyes. It does not stage the battle, and its views of war have been read as both patriotic and critical.",
+   "links": [
+    [
+     "Shakespeare's Henry V",
+     0
+    ],
+    [
+     "Shakespeare’s Henry V",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "richard-iii-play",
+   "name": "Richard III (play)",
+   "type": "work",
+   "subtype": "text",
+   "dates": "c. 1592–1594",
+   "desc": "Richard III is Shakespeare's play of the rise and fall of the last Yorkist king, probably written c. 1592–1594. It follows the Tudor chroniclers in making Richard a murderer, and departs from the record in many details, from Queen Margaret's presence at court to the death at Bosworth.",
+   "links": [
+    [
+     "Shakespeare's Richard III",
+     0
+    ],
+    [
+     "Shakespeare’s Richard III",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/richard-iii-play.jpg",
+   "credit": {
+    "artist": "William Hogarth",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:William_Hogarth_-_David_Garrick_as_Richard_III_-_Google_Art_Project.jpg"
+   }
+  },
+  {
+   "slug": "boris-godunov-opera",
+   "name": "Boris Godunov (opera)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1868–1873",
+   "desc": "Boris Godunov is Modest Mussorgsky's opera of the Tsar who ruled Russia from 1598 to 1605 and of the False Dmitriy who challenged him. Composed from 1868 to 1873 after Pushkin's play, it exists in two versions by the composer and several editions by others.",
+   "links": [
+    [
+     "Mussorgsky's Boris Godunov",
+     0
+    ],
+    [
+     "Mussorgsky’s Boris Godunov",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/boris-godunov-opera.jpg",
+   "credit": {
+    "artist": "Aleksandr Golovin",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaliapin_Godunov_1912.jpg"
+   }
+  },
+  {
+   "slug": "liberty-leading-the-people",
+   "name": "Liberty Leading the People",
+   "type": "work",
+   "subtype": "artifact",
+   "dates": "1830",
+   "desc": "Liberty Leading the People is Delacroix's painting of the July Revolution of 1830, showing an allegorical Liberty leading fighters of several classes over a Paris barricade.",
+   "links": [
+    [
+     "Liberty Leading the People",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/liberty-leading-the-people.jpg",
+   "credit": {
+    "artist": "Eugène Delacroix",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024.jpg"
+   }
+  },
+  {
+   "slug": "the-raft-of-the-medusa",
+   "name": "The Raft of the Medusa",
+   "type": "work",
+   "subtype": "artifact",
+   "dates": "1818–1819",
+   "desc": "The Raft of the Medusa is Géricault's huge oil painting of 1818–1819, showing the survivors of the raft of the wrecked French frigate Méduse as they first sight a rescue ship in July 1816.",
+   "links": [
+    [
+     "The Raft of the Medusa",
+     0
+    ],
+    [
+     "Raft of the Medusa",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/the-raft-of-the-medusa.jpg",
+   "credit": {
+    "artist": "Théodore Géricault",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+   }
+  },
+  {
+   "slug": "the-third-of-may-1808",
+   "name": "The Third of May 1808",
+   "type": "work",
+   "subtype": "artifact",
+   "dates": "1814",
+   "desc": "The Third of May 1808 is Francisco Goya's painting of French soldiers shooting Spanish captives in Madrid on the morning after the Dos de Mayo uprising. Goya proposed it in 1814 and completed it that year.",
+   "links": [
+    [
+     "The Third of May 1808",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/the-third-of-may-1808.jpg",
+   "credit": {
+    "artist": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg : Francisco de Goya derivative work: Papa Lima Whiskey 2",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg"
+   }
+  },
+  {
+   "slug": "the-death-of-marat",
+   "name": "The Death of Marat",
+   "type": "work",
+   "subtype": "artifact",
+   "dates": "1793",
+   "desc": "The Death of Marat is Jacques-Louis David's painting of his friend Jean-Paul Marat dead in his bath after Charlotte Corday stabbed him on 13 July 1793. Made in the months after the killing, it shows the revolutionary as a martyr and remains one of the best-known images of the French Revolution.",
+   "links": [
+    [
+     "The Death of Marat",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/the-death-of-marat.jpg",
+   "credit": {
+    "artist": "Jacques-Louis David",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg"
+   }
+  },
+  {
+   "slug": "guernica-painting",
+   "name": "Guernica",
+   "type": "work",
+   "subtype": "artifact",
+   "dates": "1937",
+   "desc": "Guernica is Picasso's 1937 painting in grey, black and white, made for the Spanish pavilion in Paris after the bombing of the Basque town on 26 April 1937. It shows no aircraft or perpetrators, and became a symbol of civilian suffering in war.",
+   "links": [
+    [
+     "Picasso's Guernica",
+     0
+    ],
+    [
+     "Picasso’s Guernica",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "napoleon-crossing-the-alps",
+   "name": "Napoleon Crossing the Alps",
+   "type": "work",
+   "subtype": "artifact",
+   "dates": "1801–1805",
+   "desc": "Napoleon Crossing the Alps is a series of five portraits by Jacques-Louis David, painted from 1801 to 1805, that show Napoleon on a rearing horse at the Great St Bernard Pass in 1800.",
+   "links": [
+    [
+     "Napoleon Crossing the Alps",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/napoleon-crossing-the-alps.jpg",
+   "credit": {
+    "artist": "Jacques-Louis David / Formerly attributed to Jérôme-Martin Langlois",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Jacques_Louis_David_-_Bonaparte_franchissant_le_Grand_Saint-Bernard,_20_mai_1800_-_Google_Art_Project.jpg"
+   }
+  },
+  {
+   "slug": "reply-of-the-zaporozhian-cossacks",
+   "name": "Reply of the Zaporozhian Cossacks",
+   "type": "work",
+   "subtype": "artifact",
+   "dates": "1880–1891",
+   "desc": "Reply of the Zaporozhian Cossacks is Ilya Repin's painting of Cossacks laughing as they write an insulting answer to the Ottoman sultan Mehmed IV in 1676. It rests on a legend with no reliable evidence, and it has become a symbol of the Cossacks, claimed by both Russia and Ukraine.",
+   "links": [
+    [
+     "Reply of the Zaporozhian Cossacks",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/reply-of-the-zaporozhian-cossacks.jpg",
+   "credit": {
+    "artist": "Ilya Repin",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg"
+   }
+  },
+  {
+   "slug": "song-of-roland",
+   "name": "Song of Roland",
+   "type": "work",
+   "subtype": "text",
+   "dates": "c. 1040–c. 1115",
+   "desc": "The Song of Roland is an Old French epic of about 4,000 lines, composed in the 11th century, that retells the destruction of Charlemagne's rear guard at Roncevaux Pass in 778 with Saracens as the attackers and Ganelon as the traitor.",
+   "links": [
+    [
+     "Song of Roland",
+     0
+    ],
+    [
+     "Chanson de Roland",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/song-of-roland.jpg",
+   "credit": {
+    "artist": "Simon Marmion",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Grandes_chroniques_Roland.jpg"
+   }
+  },
+  {
+   "slug": "asterix",
+   "name": "Asterix",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1959 to the present",
+   "desc": "Asterix is a French comic series by René Goscinny and Albert Uderzo, begun in 1959, about a Gaulish village that holds out against Julius Caesar's Rome in 50 BCE thanks to a magic potion. The village is invented; the Roman conquest of Gaul is real.",
+   "links": [
+    [
+     "Asterix",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "vinland-saga-manga",
+   "name": "Vinland Saga",
+   "type": "work",
+   "subtype": "text",
+   "dates": "2005–2025",
+   "desc": "Vinland Saga is Makoto Yukimura's manga of a fictional Thorfinn, modelled on the Icelandic explorer Thorfinn Karlsefni, from the Danish conquest of England in 1013 to a settlement in Vinland.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "nabucco",
+   "name": "Nabucco",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1841–1842",
+   "desc": "Nabucco is Verdi's four-act Italian opera of 1841–1842 on the fall of Jerusalem to Nebuchadnezzar II and the exile of the Jews, set within a plot of rivalry and a king's madness.",
+   "links": [
+    [
+     "Nabucco",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/nabucco.jpg",
+   "credit": {
+    "artist": "unk, pre-1843",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Verdi-Nabucco-1842-original_costume_sketch.jpg"
+   }
+  },
+  {
+   "slug": "12-years-a-slave-2013-film",
+   "name": "12 Years a Slave (2013 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2013",
+   "desc": "12 Years a Slave is Steve McQueen's 2013 film of Solomon Northup's memoir, in which a free Black man from New York is kidnapped in 1841 and enslaved in Louisiana for twelve years.",
+   "links": [
+    [
+     "12 Years a Slave",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "lincoln-2012-film",
+   "name": "Lincoln (2012 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2012",
+   "desc": "Lincoln is Steven Spielberg's 2012 film, with a screenplay by Tony Kushner, on President Abraham Lincoln's effort in January 1865 to pass the Thirteenth Amendment in the House.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "hamilton-musical",
+   "name": "Hamilton (musical)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2015",
+   "desc": "Hamilton is Lin-Manuel Miranda's musical on Alexander Hamilton, from the American Revolution to his death in a duel with Aaron Burr in 1804. First staged in 2015, it won eleven Tony Awards and a Pulitzer Prize, and historians have both used it in teaching and questioned its history.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "pocahontas-1995-film",
+   "name": "Pocahontas (1995 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1995",
+   "desc": "Disney's 1995 animated musical tells of Pocahontas and John Smith at Jamestown in 1607 as a love story ending in peace. Historians point out that she was around 10 or 11 and that no romance is recorded.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "apocalypto",
+   "name": "Apocalypto",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2006",
+   "desc": "Apocalypto is Mel Gibson's 2006 film of a hunter captured by Maya raiders and taken to a city for sacrifice, set in 1502. Its dialogue is wholly in Yucatec Maya, and scholars have disputed its blend of Maya buildings and its picture of human sacrifice.",
+   "links": [
+    [
+     "Apocalypto",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "killers-of-the-flower-moon-2023-film",
+   "name": "Killers of the Flower Moon (2023 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2023",
+   "desc": "Killers of the Flower Moon is Martin Scorsese's 2023 film of the murders of Osage people in 1920s Oklahoma, made for their oil headrights. Built on the marriage of Ernest Burkhart and Mollie Kyle, it was made with Osage advisers and received ten Oscar nominations.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "the-crucible",
+   "name": "The Crucible",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1953",
+   "desc": "The Crucible is Arthur Miller's 1953 play about the Salem witch trials of 1692 to 1693, written as an allegory for McCarthyism. It keeps many real names but changes ages, merges judges and invents motives, and became a central work of American drama.",
+   "links": [
+    [
+     "The Crucible",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "gone-with-the-wind-novel",
+   "name": "Gone with the Wind (novel)",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1936",
+   "desc": "Gone with the Wind is Margaret Mitchell's 1936 novel of Scarlett O'Hara, a Georgia planter's daughter who survives the Civil War and Reconstruction. A bestseller and Pulitzer winner, it has been criticised by scholars for its picture of slavery and the Ku Klux Klan.",
+   "links": [
+    [
+     "Gone with the Wind",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "the-mission-1986-film",
+   "name": "The Mission (1986 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1986",
+   "desc": "The Mission is a 1986 film by Roland Joffé, from a script by Robert Bolt, in which a Jesuit priest and a former slave trader face the handing of Guaraní missions to Portugal after the Treaty of Madrid.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "water-margin",
+   "name": "Water Margin",
+   "type": "work",
+   "subtype": "text",
+   "dates": "c. 1380–1589",
+   "desc": "Water Margin is a Chinese vernacular novel of the Ming dynasty about 108 outlaws at Liangshan Marsh who accept an amnesty from Emperor Huizong. It grew from the real rebel Song Jiang's story, the folk tales and plays that followed it, and several editions, and it has been banned, praised and fought over for centuries.",
+   "links": [
+    [
+     "Water Margin",
+     0
+    ],
+    [
+     "Shuihu Zhuan",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1",
+   "img": "/images/encyclopedia/water-margin.jpg",
+   "credit": {
+    "artist": "Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shuihu.png"
+   }
+  },
+  {
+   "slug": "the-last-emperor",
+   "name": "The Last Emperor",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1987",
+   "desc": "The Last Emperor is Bernardo Bertolucci's 1987 film on the life of Puyi, the last Qing emperor, from his enthronement in 1908 to his death in 1967. Filmed in the Forbidden City, it won nine Academy Awards.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "kagemusha",
+   "name": "Kagemusha",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1980",
+   "desc": "Kagemusha is Akira Kurosawa's 1980 film about a thief made to play the dying warlord Takeda Shingen so that his clan's rivals will not attack. It ends at the Battle of Nagashino in 1575 and shared the Palme d'Or at Cannes.",
+   "links": [
+    [
+     "Kagemusha",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "hero-2002-film",
+   "name": "Hero (2002 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2002",
+   "desc": "Hero is Zhang Yimou's 2002 film in which a Qin prefect tells the king of Qin how he killed three assassins, in versions that contradict one another. It draws on the attempts on the life of the future First Emperor and divided critics over its portrait of the king.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "red-cliff-2008-film",
+   "name": "Red Cliff (2008 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2008–2009",
+   "desc": "Red Cliff is John Woo's two-part Chinese-language epic of 2008 and 2009 on the Battle of Red Cliffs of 208, in which Sun Quan and Liu Bei defeated Cao Cao. Woo said it was only half based on history.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "kingdom-manga",
+   "name": "Kingdom (manga)",
+   "type": "work",
+   "subtype": "text",
+   "dates": "2006–present",
+   "desc": "Kingdom is Yasuhisa Hara's long-running manga on the Warring States period, in which the war orphan Xin and King Ying Zheng of Qin fight to unify China. Serialised since 2006, it mixes real generals and ministers with invented characters and has become one of the best-selling manga series.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "shogun-novel",
+   "name": "Shōgun (novel)",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1975",
+   "desc": "Shōgun is James Clavell's 1975 novel of an English pilot stranded in Japan in 1600 and the rivalry between the lord Toranaga and his enemies. Its characters are renamed historical figures, chiefly William Adams and Tokugawa Ieyasu, and it was adapted for television in 1980 and 2024.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "the-admiral-roaring-currents",
+   "name": "The Admiral: Roaring Currents",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2014",
+   "desc": "The Admiral: Roaring Currents is a 2014 South Korean film by Kim Han-min about the Battle of Myeongnyang of 1597, in which Admiral Yi Sun-sin, played by Choi Min-sik, faced a large Japanese fleet with a few ships.",
+   "links": [
+    [
+     "The Admiral: Roaring Currents",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "gandhi-1982-film",
+   "name": "Gandhi (1982 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1982",
+   "desc": "Gandhi (1982) is Richard Attenborough's epic film of the life of Mahatma Gandhi, from the train at Pietermaritzburg in 1893 to his funeral in 1948, with Ben Kingsley in the title role.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "jodhaa-akbar",
+   "name": "Jodhaa Akbar",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2008",
+   "desc": "Jodhaa Akbar is a 2008 Hindi epic film by Ashutosh Gowariker about the political marriage of the Mughal emperor Akbar and a Rajput princess of Amber. Historians note that she is known by her title Mariam-uz-Zamani and that the name Jodhaa came later.",
+   "links": [
+    [
+     "Jodhaa Akbar",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "bajirao-mastani",
+   "name": "Bajirao Mastani",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2015",
+   "desc": "Bajirao Mastani is Sanjay Leela Bhansali's 2015 film of the Peshwa Bajirao I and his second wife Mastani, daughter of the Bundela ruler Chhatrasal. Commentators say the love story is largely a creation of later plays and novels, and the film's end differs from what is recorded.",
+   "links": [
+    [
+     "Bajirao Mastani",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "ponniyin-selvan-novel",
+   "name": "Ponniyin Selvan",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1950–1954",
+   "desc": "Ponniyin Selvan is Kalki Krishnamurthy's Tamil novel of plots around the Chola throne, centred on the prince Arunmozhivarman, the later Rajaraja I, and the murder of his brother Karikalan.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "things-fall-apart",
+   "name": "Things Fall Apart",
+   "type": "work",
+   "subtype": "text",
+   "dates": "1958",
+   "desc": "Things Fall Apart is Chinua Achebe's 1958 novel of Okonkwo, a warrior of the fictional Igbo clan of Umuofia, whose world is upended by missionaries and a colonial government.",
+   "links": [
+    [
+     "Things Fall Apart",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "half-of-a-yellow-sun",
+   "name": "Half of a Yellow Sun",
+   "type": "work",
+   "subtype": "text",
+   "dates": "2006",
+   "desc": "Half of a Yellow Sun is Chimamanda Ngozi Adichie's 2006 novel of the Nigerian Civil War, told through a houseboy, a professor and two sisters caught in the rise and fall of Biafra.",
+   "links": [
+    [
+     "Half of a Yellow Sun",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "hotel-rwanda",
+   "name": "Hotel Rwanda",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2004",
+   "desc": "Hotel Rwanda is Terry George's 2004 film about Paul Rusesabagina, who sheltered refugees at a Kigali hotel during the 1994 genocide. Its account of the hotel and of the UN's role has been disputed by survivors and by Roméo Dallaire.",
+   "links": [
+    [
+     "Hotel Rwanda",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "zulu-1964-film",
+   "name": "Zulu (1964 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1964",
+   "desc": "Zulu is Cy Endfield's 1964 film of the defence of Rorke's Drift on 22 and 23 January 1879, when about 150 British soldiers held off a Zulu force of thousands. It follows the battle's course but invents characters and scenes, and it was banned for black audiences in South Africa.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "the-woman-king",
+   "name": "The Woman King",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2022",
+   "desc": "The Woman King is a 2022 film about the Agojie, the women's regiment of Dahomey, set in 1823 as King Ghezo breaks the kingdom's tribute to the Oyo Empire. Most of its characters are invented, and historians and critics debated its treatment of Dahomey's role in the slave trade.",
+   "links": [
+    [
+     "The Woman King",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "lion-of-the-desert-film",
+   "name": "Lion of the Desert",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1981",
+   "desc": "Lion of the Desert is a 1981 film financed by Libya about Omar al-Mukhtar's resistance to Italian rule. It follows his struggle against General Graziani and the camps built for the people of Cyrenaica until his hanging in 1931.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "lawrence-of-arabia-film",
+   "name": "Lawrence of Arabia (film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1962",
+   "desc": "Lawrence of Arabia is David Lean's 1962 film of T. E. Lawrence in the Arab Revolt, from the march on Aqaba to the fall of Damascus. It won seven Academy Awards, and its composite characters and compressed events have been argued over by Lawrence's family, biographers and historians.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "kingdom-of-heaven-film",
+   "name": "Kingdom of Heaven (film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2005",
+   "desc": "Kingdom of Heaven is Ridley Scott's 2005 film of the years before Saladin took Jerusalem in 1187, seen through Balian of Ibelin, whom it makes a French blacksmith.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "dirilis-ertugrul",
+   "name": "Diriliş: Ertuğrul",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2014–2019",
+   "desc": "Diriliş: Ertuğrul is a Turkish television series, shown on TRT 1 from 2014 to 2019, about Ertuğrul Bey of the Kayı tribe, father of the Ottoman founder Osman I. Little is known of the real Ertuğrul, and the series fills the gap with invention; it was a major success abroad, was banned in some Arab countries, and drew debate over its political message.",
+   "links": [
+    [
+     "Diriliş: Ertuğrul",
+     0
+    ],
+    [
+     "Dirilis: Ertugrul",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "persepolis-comics",
+   "name": "Persepolis (comics)",
+   "type": "work",
+   "subtype": "text",
+   "dates": "2000–2003",
+   "desc": "Persepolis is Marjane Satrapi's autobiographical series of graphic novels, drawn in black and white, about growing up in Tehran during the Iranian Revolution and the war with Iraq, her years in Vienna and her return.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "the-king-and-i",
+   "name": "The King and I",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1951",
+   "desc": "The King and I is Rodgers and Hammerstein's 1951 musical about Anna Leonowens, a British teacher at the court of King Mongkut of Siam in the 1860s. It ran for 1,246 performances on Broadway and was banned in Thailand, whose officials and kings have disputed its picture of Mongkut.",
+   "links": [
+    [
+     "The King and I",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "the-killing-fields-film",
+   "name": "The Killing Fields (film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1984",
+   "desc": "The Killing Fields is a 1984 British film by Roland Joffé about the Khmer Rouge takeover of Cambodia, told through the friendship of the journalists Sydney Schanberg and Dith Pran.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "heneral-luna",
+   "name": "Heneral Luna",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2015",
+   "desc": "Heneral Luna is Jerrold Tarog's 2015 film about General Antonio Luna and his murder at Cabanatuan in 1899. It follows the record in broad outline, changes some battle details, and became a box-office success after fans campaigned to return it to theatres.",
+   "links": [
+    [
+     "Heneral Luna",
+     0
+    ]
+   ],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "gallipoli-1981-film",
+   "name": "Gallipoli (1981 film)",
+   "type": "work",
+   "subtype": "other",
+   "dates": "1981",
+   "desc": "Gallipoli is Peter Weir's 1981 Australian film about two young sprinters from Western Australia who enlist in 1915 and fight at Gallipoli. Its climax, the charge of the Light Horse at the Nek, has been criticised for placing the blame on British command rather than Australian officers.",
+   "links": [],
+   "kindEntry": "fiction1"
+  },
+  {
+   "slug": "rabbit-proof-fence-film",
+   "name": "Rabbit-Proof Fence",
+   "type": "work",
+   "subtype": "other",
+   "dates": "2002",
+   "desc": "Rabbit-Proof Fence is Phillip Noyce's 2002 film of three Aboriginal girls taken to the Moore River Native Settlement in 1931 and their walk home along the rabbit-proof fence.",
+   "links": [],
+   "kindEntry": "fiction1"
   }
  ],
  "patterns": [
@@ -55873,6 +56864,114 @@
    "Unknown author",
    "CC BY-SA 3.0",
    "https://commons.wikimedia.org/wiki/File:ChichimecNations.png"
+  ],
+  [
+   "war-and-peace",
+   "Leo Tolstoy",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Tolstoy_-_War_and_Peace_-_first_edition,_1869.jpg"
+  ],
+  [
+   "a-tale-of-two-cities",
+   "Chapman & Hall",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Tales_serial.jpg"
+  ],
+  [
+   "the-three-musketeers",
+   "Jules Huyot / After Maurice Leloir",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Dartagnan-musketeers.jpg"
+  ],
+  [
+   "les-miserables",
+   "Gustave Brion",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Monsieur_Madeleine_par_Gustave_Brion.jpg"
+  ],
+  [
+   "ivanhoe",
+   "Walter Scott (1771-1832)",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Ivanhoe_title_page.jpg"
+  ],
+  [
+   "macbeth-play",
+   "PastelKos",
+   "CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:First-page-first-folio-macbeth.jpg"
+  ],
+  [
+   "julius-caesar-play",
+   "Edward Scriven",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Brutus_and_the_Ghost_of_Caesar_1802.jpg"
+  ],
+  [
+   "richard-iii-play",
+   "William Hogarth",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:William_Hogarth_-_David_Garrick_as_Richard_III_-_Google_Art_Project.jpg"
+  ],
+  [
+   "boris-godunov-opera",
+   "Aleksandr Golovin",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Chaliapin_Godunov_1912.jpg"
+  ],
+  [
+   "liberty-leading-the-people",
+   "Eugène Delacroix",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024.jpg"
+  ],
+  [
+   "the-raft-of-the-medusa",
+   "Théodore Géricault",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+  ],
+  [
+   "the-third-of-may-1808",
+   "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg : Francisco de Goya derivative work: Papa Lima Whiskey 2",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg"
+  ],
+  [
+   "the-death-of-marat",
+   "Jacques-Louis David",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg"
+  ],
+  [
+   "napoleon-crossing-the-alps",
+   "Jacques-Louis David / Formerly attributed to Jérôme-Martin Langlois",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Jacques_Louis_David_-_Bonaparte_franchissant_le_Grand_Saint-Bernard,_20_mai_1800_-_Google_Art_Project.jpg"
+  ],
+  [
+   "reply-of-the-zaporozhian-cossacks",
+   "Ilya Repin",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg"
+  ],
+  [
+   "song-of-roland",
+   "Simon Marmion",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Grandes_chroniques_Roland.jpg"
+  ],
+  [
+   "nabucco",
+   "unk, pre-1843",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Verdi-Nabucco-1842-original_costume_sketch.jpg"
+  ],
+  [
+   "water-margin",
+   "Unknown author",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Shuihu.png"
   ]
  ],
  "fixes": [

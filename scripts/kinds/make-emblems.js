@@ -119,6 +119,22 @@ const EMBLEMS = [
   // peoples of Africa and Oceania (wave peoples1, 3 Dec 2026): the initial of the people's own name (Hawaiians: H)
   ['Yoruba people', 'Y'], ['Akan people', 'A'], ['Hausa people', 'H'], ['Zulu people', 'Z'], ['Maasai people', 'M'], ['Fula people', 'F'],
   ['Igbo people', 'I'], ['Samoans', 'S'], ['Native Hawaiians', 'H'], ['Torres Strait Islanders', 'T'],
+  // History in Fiction and Art (wave fiction1, 9 Dec 2026): no film still, poster or cover may be shown, so the initial of
+  // the title; a letter of the Russian title (Война и мир, Борис Годунов, Чорнобиль) or a character of the original title for
+  // the works of East Asia and Tamil Nadu (水滸傳, 影武者, 英雄, 赤壁, 溥儀, 명량, பொன்னியின்). The six public-domain paintings
+  // take a crop of themselves (life-emblems.ps1), Guernica, in copyright, its initial.
+  ['Gladiator (2000 film)', 'G'], ['Braveheart', 'B'], ["Schindler's List", 'S'], ['Saving Private Ryan', 'S'], ['300 (film)', '300', null, 150],
+  ['Chernobyl (2019 miniseries)', 'Ч'], ['War and Peace', 'В'], ['A Tale of Two Cities', 'T'], ['The Three Musketeers', 'M'], ['Les Misérables', 'M'],
+  ['Ivanhoe', 'I'], ['Wolf Hall', 'W'], ['Macbeth', 'M'], ['Julius Caesar (play)', 'J'], ['Henry V (play)', 'H'], ['Richard III (play)', 'R'],
+  ['Boris Godunov (opera)', 'Б'], ['Guernica', 'G'], ['Song of Roland', 'R'], ['Asterix', 'A'], ['Vinland Saga', 'V'], ['Nabucco', 'N'],
+  ['12 Years a Slave (2013 film)', '12', null, 200], ['Lincoln (2012 film)', 'L'], ['Hamilton (musical)', 'H'], ['Pocahontas (1995 film)', 'P'], ['Apocalypto', 'A'],
+  ['Killers of the Flower Moon (2023 film)', 'K'], ['The Crucible', 'C'], ['Gone with the Wind (novel)', 'G'], ['The Mission (1986 film)', 'M'],
+  ['Water Margin', '水', 'serif-cjk', 220], ['The Last Emperor', '溥', 'serif-cjk', 220], ['Kagemusha', '影', 'serif-cjk', 220], ['Hero (2002 film)', '英', 'serif-cjk', 220],
+  ['Red Cliff (2008 film)', '赤', 'serif-cjk', 220], ['Kingdom (manga)', 'K'], ['Shōgun (novel)', 'S'], ['The Admiral (Roaring Currents)', '명', 'Batang, "Malgun Gothic", serif', 220],
+  ['Gandhi (1982 film)', 'G'], ['Jodhaa Akbar', 'J'], ['Bajirao Mastani', 'B'], ['Ponniyin Selvan', 'பொ', 'Nirmala UI, Latha, sans-serif', 150], ['Things Fall Apart', 'T'],
+  ['Half of a Yellow Sun', 'H'], ['Hotel Rwanda', 'H'], ['The Battle of Algiers', 'A'], ['Zulu (1964 film)', 'Z'], ['The Woman King', 'W'], ['Lion of the Desert', 'L'],
+  ['Lawrence of Arabia (film)', 'L'], ['Kingdom of Heaven (film)', 'K'], ['Diriliş Ertuğrul', 'E'], ['Persepolis (comics)', 'P'], ['The King and I', 'K'],
+  ['The Killing Fields (film)', 'K'], ['Heneral Luna', 'L'], ['Gallipoli (1981 film)', 'G'], ['Rabbit-Proof Fence', 'R'],
 ];
 const argv = process.argv.slice(2), sheet = (argv.find(a => a.startsWith('--sheet=')) || '').slice(8);
 // --initial: a name not in EMBLEMS gets the monogram of its first distinctive word (the Kingdom of Kano: K), as the

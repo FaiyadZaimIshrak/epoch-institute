@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Liberty Leading the People (1830): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Eugène Delacroix's painting of 1830 commemorating the July Revolution that overthrew Charles X of France. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Liberty Leading the People (1830): The Real History, Fact and Fiction">
+<meta property="og:description" content="Eugène Delacroix's painting of 1830 commemorating the July Revolution that overthrew Charles X of France. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/liberty-leading-the-people">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/liberty-leading-the-people.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/liberty-leading-the-people.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/liberty-leading-the-people">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Liberty Leading the People"}]},{"@type":"Article","headline":"Liberty Leading the People","description":"Eugène Delacroix's painting of 1830 commemorating the July Revolution that overthrew Charles X of France. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/liberty-leading-the-people","mainEntityOfPage":"https://the-epoch-institute.org/fiction/liberty-leading-the-people","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Liberty Leading the People"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/liberty-leading-the-people.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Liberty Leading the People</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Liberty%20Leading%20the%20People.png" alt="Liberty Leading the People" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Painting · Europe</p>
+        <h1 class="profile-detail-name">Liberty Leading the People</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1830</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/eugene-delacroix">Eugène Delacroix</a>, the acknowledged driving force of the Romantic school in French painting</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A painting on canvas, 2.99 metres high by 3.62 metres long, shown in the <a class="enc-link" href="/encyclopedia/louvre">Louvre</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/paris">Paris</a>, during the <a class="enc-link" href="/encyclopedia/july-revolution">July Revolution</a> of 1830</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The <a class="enc-link" href="/encyclopedia/july-revolution">July Revolution</a> of 1830, which overthrew Charles X; <a class="enc-link" href="/encyclopedia/eugene-delacroix">Delacroix</a> wrote to his brother that he had taken up a modern subject, a barricade</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">A bare-breasted Liberty in a Phrygian cap; the tricolour raised over a barricade; a boy with a pistol in each hand; fighters from different social classes; the figure of Marianne; its removal from public view after 1832</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The painting commemorates the <a class="enc-link" href="/encyclopedia/july-revolution">July Revolution</a> of 1830, which overthrew Charles X, and is sometimes mistaken for a picture of the <a class="enc-link" href="/encyclopedia/french-revolution">French Revolution</a> of 1789.</li><li>Its Liberty is both an allegorical goddess and a woman of the people, leading fighters of several social classes over a barricade and the bodies of the fallen.</li><li>The French government bought it in 1831 as a reminder to Louis Philippe of the revolution that made him king, but its political message soon led to its removal from display.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>When restorers cleaned the painting in 2023 and 2024, they found a boot in the bottom left corner that had blended into the paving stones for many years, and that the central figure's dress was originally light grey with bits of gold rather than yellow.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1830</span><span class="rf-text">Charles X issues the July Ordinances, and Parisians rise from 27 July</span></li><li><span class="rf-year">1830</span><span class="rf-text">Charles X abdicates and Louis Philippe is proclaimed King of the French</span></li><li><span class="rf-year">1830</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/eugene-delacroix">Delacroix</a> paints the work in the autumn</span></li><li><span class="rf-year">1831</span><span class="rf-text">It is shown at the <a class="enc-link" href="/encyclopedia/paris">Paris</a> Salon and bought by the French government for 3,000 francs</span></li><li><span class="rf-year">1832</span><span class="rf-text">After the June Rebellion it is returned to the artist</span></li><li><span class="rf-year">1874</span><span class="rf-text">The Third Republic acquires it for the <a class="enc-link" href="/encyclopedia/louvre">Louvre</a></span></li><li><span class="rf-year">2024</span><span class="rf-text">It returns to display after a restoration begun in 2023</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>The painting shows a barricade in <a class="enc-link" href="/encyclopedia/paris">Paris</a> during the <a class="enc-link" href="/encyclopedia/july-revolution">July Revolution</a> of 1830. At its centre a bare-breasted woman in a Phrygian cap, who personifies Liberty, strides barefoot over the bodies of the fallen and the wreckage towards the viewer. She holds the tricolour, the flag of the <a class="enc-link" href="/encyclopedia/french-revolution">French Revolution</a>, aloft in one hand and a <a class="enc-link" href="/encyclopedia/musket">musket</a> with a <a class="enc-link" href="/encyclopedia/bayonet">bayonet</a> in the other. A young boy brandishing a pistol in each hand runs beside her, and a group of fighters follows. They come from a mixture of social classes: a young man in a top hat, a student of the École Polytechnique in a bicorne, and a boy of the urban working class. What they have in common is the fierceness and determination in their eyes. In the distance a second, minute tricolour flies from the towers of Notre-Dame.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/tuileries-palace"><img src="/images/encyclopedia/tuileries-palace.jpg" alt="Tuileries Palace" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/tuileries-palace">Tuileries Palace</a></figcaption></figure>
+        <div class="profile-section-body"><p>After the defeat of Napoleonic <a class="enc-link" href="/encyclopedia/france">France</a> in 1814, the <a class="enc-link" href="/encyclopedia/congress-of-vienna">Congress of Vienna</a> restored the <a class="enc-link" href="/encyclopedia/house-of-bourbon">House of Bourbon</a> in the person of <a class="enc-link" href="/encyclopedia/louis-xviii">Louis XVIII</a>, who was made to grant a constitution, the Charter of 1814. His brother Charles X succeeded him on 16 September 1824 and was known for more reactionary politics. His popularity in <a class="enc-link" href="/encyclopedia/paris">Paris</a> fell within months, over a law imposing the death penalty for profaning the <a class="enc-link" href="/encyclopedia/eucharist">Eucharist</a> and over indemnities for property confiscated in the Revolution of 1789. On 17 March 1830 the Chamber of Deputies passed a motion of no confidence in the ministry of Jules de Polignac, and elections in July gave the liberal opposition a majority of 274 to 143.</p><p>On 25 July 1830 Charles issued the July Ordinances, which dissolved the Chamber, suspended the liberty of the press and excluded the commercial middle class from future elections. Nearly 50 journalists met at the offices of Le National and signed a protest. Fighting began on the evening of 27 July, and by 29 July over 4,000 barricades had been built. Marshal Auguste Marmont's troops were too few and some line units deserted. The <a class="enc-link" href="/encyclopedia/louvre">Louvre</a> fell, the <a class="enc-link" href="/encyclopedia/tuileries-palace">Tuileries Palace</a> was sacked and the Hôtel de Ville was taken. Charles X abdicated on 2 August, and the Chamber placed Louis Philippe of the House of <a class="enc-link" href="/encyclopedia/orleans">Orléans</a> on the throne as a constitutional monarch. The revolution set off an uprising in <a class="enc-link" href="/encyclopedia/brussels">Brussels</a> that led to <a class="enc-link" href="/encyclopedia/belgium">Belgium</a>, and in 1832 disappointed republicans rose in the June Rebellion, crushed within a week.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/eugene-delacroix"><img src="/images/encyclopedia/eugene-delacroix.jpg" alt="Eugène Delacroix" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/eugene-delacroix">Eugène Delacroix</a></figcaption></figure>
+        <div class="profile-section-body"><p>The painting is sometimes mistaken for a picture of the <a class="enc-link" href="/encyclopedia/french-revolution">French Revolution</a> of 1789. It commemorates the <a class="enc-link" href="/encyclopedia/july-revolution">July Revolution</a> of 1830, which toppled Charles X; the Phrygian cap that Liberty wears had come to symbolise liberty during the first Revolution, which is part of the confusion.</p><p>Liberty herself is an allegory, which <a class="enc-link" href="/encyclopedia/eugene-delacroix">Delacroix</a> depicted as both a goddess-figure and a robust woman of the people. Delacroix was not among the fighters: in his letter of 21 October 1830 he wrote that, if he had not fought for his country, he would at least paint for her. The man in the top hat has often been called a self-portrait, but modern art historians refute that. Étienne Arago and Frédéric Villot have been proposed as the model, with no firm consensus, and several of the figures are probably borrowed from a print by the illustrator Nicolas Charlet.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>By the time he painted it, <a class="enc-link" href="/encyclopedia/eugene-delacroix">Eugène Delacroix</a> was the acknowledged driving force of the Romantic school in French painting. He rejected the emphasis on precise drawing that characterised the academic art of his time and gave a new prominence to freely brushed colour. He painted the work in the autumn of 1830. In a letter to his brother dated 21 October he wrote: "My bad mood is vanishing thanks to hard work. I've embarked on a modern subject, a barricade. And if I haven't fought for my country at least I'll paint for her."</p><p>Several of the figures are probably borrowed from a print by the popular artist Nicolas Charlet, a prolific illustrator in whom Delacroix saw, more than in anyone else, the peculiar energy of the Parisians. The painting was first exhibited at the official <a class="enc-link" href="/encyclopedia/paris">Paris</a> Salon of 1831.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The French government bought the painting in 1831 for 3,000 francs, intending to display it in the throne room of the Palais du <a class="enc-link" href="/encyclopedia/luxembourg">Luxembourg</a> as a reminder to the citizen-king Louis Philippe of the <a class="enc-link" href="/encyclopedia/july-revolution">July Revolution</a> through which he had come to power. The plan did not come to fruition. The canvas hung in the palace's museum gallery for a few months before it was removed because of its inflammatory political message. After the June Rebellion of 1832 it was returned to the artist, who was permitted to send it to his aunt Félicité for safekeeping. According to Albert Boime, it was never again openly displayed after the uprising at the funeral of Lamarque in June 1832, for fear of setting a bad example. Champfleury wrote in August 1848 that it had been "hidden in an attic for being too revolutionary".</p><p>It was briefly exhibited in 1848 after the Second Republic was established, again at the Salon of 1855 during the <a class="enc-link" href="/encyclopedia/french-colonial-empire">Second Empire</a>, and was acquired for the <a class="enc-link" href="/encyclopedia/louvre">Louvre</a> by the Third Republic in 1874. In 2013 a visitor wrote an inscription on it at the Louvre-Lens museum, and the writing was removed in less than two hours without damaging the paint. The work was taken off display in September 2023 for conservation and returned in April 2024.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/eugene-delacroix">Delacroix</a> was not the first artist to depict Liberty in a Phrygian cap, but his painting may be the best-known early version of the figure called Marianne, a symbol of the French Republic and of <a class="enc-link" href="/encyclopedia/france">France</a>. It may have influenced <a class="enc-link" href="/encyclopedia/victor-hugo">Victor Hugo</a>'s novel <a class="enc-link" href="/encyclopedia/les-miserables">Les Misérables</a> of 1862, in which the character of Gavroche is widely believed to have been inspired by the boy with the pistols; the novel describes the June Rebellion of 1832, the one that led to the painting's removal from view. The painting also inspired Frédéric Auguste Bartholdi's Liberty Enlightening the World, the <a class="enc-link" href="/encyclopedia/statue-of-liberty">Statue of Liberty</a> given to the <a class="enc-link" href="/encyclopedia/united-states">United States</a> by the French.</p><p>An engraved version of part of the painting appeared on the 100 franc note from 1978 to 1995. George Antheil's Symphony No. 6 is titled After Delacroix, Robert Ballagh adapted the image for an Irish stamp of 1979, Coldplay used it for the cover of the 2008 album Viva la Vida or Death and All His Friends, and the artist Zeki Faik İzler acknowledged it as an inspiration for his 1933 work for the tenth year of the <a class="enc-link" href="/encyclopedia/republic-of-turkey">Republic of Turkey</a>. Actors recreated the painting at the opening ceremony of the 2024 Olympics at the Conciergerie.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Liberty Leading the People is <a class="enc-link" href="/encyclopedia/eugene-delacroix">Delacroix</a>'s painting of the <a class="enc-link" href="/encyclopedia/july-revolution">July Revolution</a> of 1830, showing an allegorical Liberty leading fighters of several classes over a <a class="enc-link" href="/encyclopedia/paris">Paris</a> barricade. Bought by the state in 1831, it was soon removed from view as too political and reached the <a class="enc-link" href="/encyclopedia/louvre">Louvre</a> in 1874.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="liberty-leading-the-people"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Third Republic acquires it for the Louvre","o":["1832","1830","1874","2024"],"a":2,"w":"1874: The Third Republic acquires it for the Louvre."},{"p":"Which came first?","q":"","o":["After the June Rebellion it is returned to the artist","The Third Republic acquires it for the Louvre"],"a":0,"w":"1832: After the June Rebellion it is returned to the artist · 1874: The Third Republic acquires it for the Louvre."},{"p":"In which year?","q":"Charles X issues the July Ordinances, and Parisians rise from 27 July","o":["1874","1832","1830","2024"],"a":2,"w":"1830: Charles X issues the July Ordinances, and Parisians rise from 27 July."},{"p":"Which came first?","q":"","o":["After the June Rebellion it is returned to the artist","It returns to display after a restoration begun in 2023"],"a":0,"w":"1832: After the June Rebellion it is returned to the artist · 2024: It returns to display after a restoration begun in 2023."},{"p":"In which year?","q":"It is shown at the Paris Salon and bought by the French government for 3,000 francs","o":["1832","1831","1830","1874"],"a":1,"w":"1831: It is shown at the Paris Salon and bought by the French government for 3,000 francs."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/ivanhoe"><img src="/logos/thumbs/Ivanhoe.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ivanhoe</span><span class="related-card-dates">1819</span></a><a class="related-card" href="/fiction/nabucco"><img src="/logos/thumbs/Nabucco.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Nabucco</span><span class="related-card-dates">1841–1842</span></a><a class="related-card" href="/fiction/the-raft-of-the-medusa"><img src="/logos/thumbs/The%20Raft%20of%20the%20Medusa.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Raft of the Medusa</span><span class="related-card-dates">1818–1819</span></a><a class="related-card" href="/fiction/the-three-musketeers"><img src="/logos/thumbs/The%20Three%20Musketeers.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Three Musketeers</span><span class="related-card-dates">1844</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/ivanhoe"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Ivanhoe.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ivanhoe</span><span class="related-card-dates">1819</span></a><a class="related-card" href="/fiction/nabucco"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Nabucco.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Nabucco</span><span class="related-card-dates">1841–1842</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Liberty Leading the People",slug="liberty-leading-the-people",url="https://the-epoch-institute.org/fiction/liberty-leading-the-people";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Liberty Leading the People on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/liberty-leading-the-people #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/liberty-leading-the-people"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Liberty Leading the People",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Liberty Leading the People",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

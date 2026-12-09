@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Things Fall Apart (1958): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Chinua Achebe's 1958 novel of an Igbo warrior and the coming of missionaries and colonial rule to Igboland. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Things Fall Apart (1958): The Real History, Fact and Fiction">
+<meta property="og:description" content="Chinua Achebe's 1958 novel of an Igbo warrior and the coming of missionaries and colonial rule to Igboland. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/things-fall-apart">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/things-fall-apart.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/things-fall-apart.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/things-fall-apart">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Things Fall Apart"}]},{"@type":"Article","headline":"Things Fall Apart","description":"Chinua Achebe's 1958 novel of an Igbo warrior and the coming of missionaries and colonial rule to Igboland. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/things-fall-apart","mainEntityOfPage":"https://the-epoch-institute.org/fiction/things-fall-apart","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Things Fall Apart"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/things-fall-apart.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Things Fall Apart</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Things%20Fall%20Apart.png" alt="Things Fall Apart" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Novel · Sub-Saharan Africa</p>
+        <h1 class="profile-detail-name">Things Fall Apart</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1958</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Chinua Achebe, Nigerian novelist, who wrote it while working at the Nigerian Broadcasting Corporation; published by Heinemann in <a class="enc-link" href="/encyclopedia/london">London</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A novel in English, the first of the &quot;African trilogy&quot;, followed by No Longer at Ease (1960) and Arrow of God (1964)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">The fictional <a class="enc-link" href="/encyclopedia/igbo-people">Igbo</a> clan of Umuofia in colonial <a class="enc-link" href="/encyclopedia/nigeria">Nigeria</a>, in the years when missionaries and a colonial government arrive</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The life of the real <a class="enc-link" href="/encyclopedia/igbo-people">Igbo people</a>, on whom the fictional clan of Umuofia is modelled, and the coming of <a class="enc-link" href="/encyclopedia/christianity">Christianity</a> and British rule to <a class="enc-link" href="/encyclopedia/igboland">Igboland</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Okonkwo, the wrestler and warrior; Umuofia; the killing of Ikemefuna; the exile in Mbanta; the District Commissioner's planned book The Pacification of the Primitive Tribes of the Lower <a class="enc-link" href="/encyclopedia/niger-river">Niger</a>; the title taken from Yeats; translation into over fifty languages</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Achebe set the story among a fictional <a class="enc-link" href="/encyclopedia/igbo-people">Igbo</a> clan inspired by the real Igbo, and wrote it in English, which he thought better suited to his purpose than the written Igbo of his day.</li><li>The novel shows a clan governed by elders and by the people's assembly meeting the arrival of missionaries and a colonial government; in the real history the British found <a class="enc-link" href="/encyclopedia/igboland">Igboland</a>, with no central political organisation, hard to conquer.</li><li>Several publishers rejected the typescript on the ground that fiction by African writers had no financial potential; it was published in 1958 and has since been translated into over fifty languages.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Achebe paid a <a class="enc-link" href="/encyclopedia/london">London</a> typing agency £22 for a typed copy of his handwritten <a class="enc-link" href="/encyclopedia/manuscript">manuscript</a> and heard nothing for months; a colleague going on leave to London found the manuscript lying dusty in a corner of the agency's office.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1857</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/christianity">Christianity</a> is introduced to the <a class="enc-link" href="/encyclopedia/igbo-people">Igbo</a></span></li><li><span class="rf-year">1901</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/britain">Britain</a> launches the <a class="enc-link" href="/encyclopedia/anglo-aro-war">Anglo-Aro War</a>, and the conquest of <a class="enc-link" href="/encyclopedia/igboland">Igboland</a> follows with annual pacification missions</span></li><li><span class="rf-year">1957</span><span class="rf-text">Achebe removes the second and third parts of his <a class="enc-link" href="/encyclopedia/manuscript">manuscript</a>, leaving only the story of Okonkwo</span></li><li><span class="rf-year">1958</span><span class="rf-text">Heinemann publishes Things Fall Apart in <a class="enc-link" href="/encyclopedia/london">London</a> on 17 June, in hardback, in around 2000 copies</span></li><li><span class="rf-year">1961</span><span class="rf-text">The Nigerian Broadcasting Corporation broadcasts the radio drama Okonkwo, with <a class="enc-link" href="/encyclopedia/wole-soyinka">Wole Soyinka</a> in a supporting role</span></li><li><span class="rf-year">1987</span><span class="rf-text">The Nigerian Television Authority broadcasts a television miniseries with Pete Edochie as Okonkwo</span></li><li><span class="rf-year">2018</span><span class="rf-text">On the novel's 60th anniversary it is read at the South Bank Centre in <a class="enc-link" href="/encyclopedia/london">London</a> by Ben Okri, Margaret Busby and others</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>Okonkwo is a wrestling champion, warrior and prosperous farmer in Umuofia, a fictional <a class="enc-link" href="/encyclopedia/igbo-people">Igbo</a> clan, who strives to be unlike his father Unoka, a debtor who preferred playing the flute. The elders make him guardian of Ikemefuna, a boy given to Umuofia as a peace settlement. When the oracle declares that the boy must die, Okonkwo carries out the killing despite the elder Ezeudu's warning. At Ezeudu's funeral his gun explodes and kills Ezeudu's son, and Okonkwo and his family are exiled for seven years to his mother's village, Mbanta. There he hears that white men have brought a church and a new government to Umuofia, and his son Nwoye is drawn to the missionaries. On his return a convert's unmasking of an elder leads the villagers to destroy a church, and the District Commissioner takes Okonkwo and other leaders prisoner until a fine is paid. After the court messengers shave, hit and whip the prisoners, Okonkwo kills one at a meeting of the clan, sees that the people will not fight, and kills himself.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/igbo-people">Igbo</a> are an ethnic group of south-eastern <a class="enc-link" href="/encyclopedia/nigeria">Nigeria</a>, on the lower <a class="enc-link" href="/encyclopedia/niger-river">Niger</a>. Before the 20th century "Igbo" was not a single identity; the communities were decentralised, and most were governed by councils of elders and assemblies of the common people rather than by kings. Many towns were also governed in part by the Ozo society, whose titles could be earned or inherited. Exceptions were Onitsha, whose kings were called Obi, and Nri and Arochukwu, with their priest-kings. Their traditional religion is Odinani, whose supreme god is Chukwu.</p><p><a class="enc-link" href="/encyclopedia/christianity">Christianity</a> was introduced to the Igbo in 1857. They at first held back for fear that their gods would bring disaster, but schools run by church agents drew in the young. Catholic missionaries were particularly active among the Igbo. <a class="enc-link" href="/encyclopedia/britain">Britain</a> annexed <a class="enc-link" href="/encyclopedia/lagos">Lagos</a> in 1861 and effectively occupied the Niger area from 1885; in 1900 the Southern and <a class="enc-link" href="/encyclopedia/northern-region-nigeria">Northern Nigeria</a> <a class="enc-link" href="/encyclopedia/protectorate">protectorates</a> passed to the Crown, and they were joined as the Colony and Protectorate of Nigeria in 1914.</p><p>The British had difficulty conquering <a class="enc-link" href="/encyclopedia/igboland">Igboland</a>, which lacked a central political organisation. In the name of liberating the Igbo from the Aro Confederacy they launched the <a class="enc-link" href="/encyclopedia/anglo-aro-war">Anglo-Aro War</a> of 1901 to 1902, conquering villages by burning houses and crops, and then began annual pacification missions. In the Eastern Region the British appointed officials with "warrants", called warrant chiefs, who were strongly resisted because they lacked traditional claims. Nigeria became independent on 1 October 1960.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The novel's clan is fictional. Umuofia is described as an <a class="enc-link" href="/encyclopedia/igbo-people">Igbo</a> clan inspired by the real Igbo, and Okonkwo is its invented leader. The novel keeps close to the record in how it shows the clan governing itself. In the novel the elders choose Okonkwo as Ikemefuna's guardian and the people of Umuofia gather to decide on a course of action. Most real Igbo communities were governed by councils of elders and assemblies of the common people.</p><p>In the novel the District Commissioner holds Okonkwo and other leaders until the clan pays a fine of two hundred bags of <a class="enc-link" href="/encyclopedia/cowrie-shell">cowries</a>, and the court messengers take a further fifty bags. In colonial <a class="enc-link" href="/encyclopedia/nigeria">Nigeria</a>, the British imposed a money economy based on the pound <a class="enc-link" href="/encyclopedia/pound-sterling">sterling</a>, which could be demanded through taxation, paid to cooperative natives and levied as a fine. European traders had earlier made widespread use of the cowrie, which was already valued locally, and its influx led to <a class="enc-link" href="/encyclopedia/inflation">inflation</a>.</p><p>In the novel colonial authority reaches Umuofia through a church, a District Commissioner and court messengers, and the clan does not take up arms. In the history of <a class="enc-link" href="/encyclopedia/igboland">Igboland</a> the British conquest included the <a class="enc-link" href="/encyclopedia/anglo-aro-war">Anglo-Aro War</a> of 1901 to 1902, in which villages were conquered by burning houses and crops, and continued political control remained elusive, so that the British began annual pacification missions. The Commissioner's planned book is titled The Pacification of the Primitive Tribes of the Lower <a class="enc-link" href="/encyclopedia/niger-river">Niger</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/w-b-yeats"><img src="/images/encyclopedia/w-b-yeats.jpg" alt="W. B. Yeats" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/w-b-yeats">W. B. Yeats</a></figcaption></figure>
+        <div class="profile-section-body"><p>Chinua Achebe graduated from the University of <a class="enc-link" href="/encyclopedia/ibadan">Ibadan</a> in 1953, taught at <a class="enc-link" href="/encyclopedia/oba-dynasty">Oba</a>, and in 1954 joined the Nigerian Broadcasting Corporation (NBC), where he began writing the <a class="enc-link" href="/encyclopedia/manuscript">manuscript</a>. He wrote in English because, as he said in a 1994 interview, he considered the existing standard for written <a class="enc-link" href="/encyclopedia/igbo-people">Igbo</a> stilted, having been created from combining various dialects. In 1957 he removed the second and third parts of the manuscript, leaving only the story of Okonkwo, and restructured the book, adding new paragraphs and chapters. The title comes from a verse of "The Second Coming", a 1919 poem by <a class="enc-link" href="/encyclopedia/w-b-yeats">W. B. Yeats</a>.</p><p>He sent his handwritten pages to a <a class="enc-link" href="/encyclopedia/london">London</a> typing agency, paid a fee of £22 and heard nothing for many months, until his colleague Angela Beattie, going to London on leave, asked after the manuscript; the agency found it covered in dust and sent back a single typed copy. In 1958 he sent the typescript to the literary agent of Gilbert Phelps. Several publishing houses rejected it, giving the reason that fiction by African writers had no financial potential. It reached William Heinemann's office, where James Michie and then the publishing adviser Alan Hill read it, and it was published in hardback on 17 June 1958 in around 2000 copies.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The novel achieved instant acclaim in the British national press on publication. It has since been translated into over fifty languages, which makes it one of the most translated works of literature in the world. It appears on Time's list of the 100 best English-language novels from 1923 to 2005, on a BBC list of the 100 most influential novels published on 5 November 2019, and among Britannica's twelve "Greatest Books Ever Written"; in 2024 the Open Education Data Base placed it among the 50 most influential books of all time.</p><p>It is regarded as a milestone in Anglophone African literature and in the Western perception of African literature. Simon Gikandi describes it as seminal and Achebe as one of <a class="enc-link" href="/encyclopedia/africa">Africa</a>'s most important and influential writers. Hilary Mantel named it in 2012 as one of her five favourite novels in the genre. On the theme of race, Achebe said that the characters are normal people who undergo real-life experiences, and that the need to say so is part of a burden imposed by the customary denigration of Africa in the popular imagination of the West.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>While not the first major African novelist, Achebe self-consciously defined the political role of African writers and established a model for the continent's postcolonial literature. Chimamanda Ngozi Adichie, in a CNN interview, observed that the novel influenced later African authors' style, language and themes, and Binyavanga Wainaina, Helon Habila, Uzodinma Iweala and Okey Ndibe have cited Achebe as an influence. The novel was followed by No Longer at Ease and Arrow of God, which together form the "African trilogy".</p><p>It has been adapted several times. The Nigerian Broadcasting Corporation broadcast the radio drama Okonkwo in April 1961, with <a class="enc-link" href="/encyclopedia/wole-soyinka">Wole Soyinka</a> in a supporting role. A film of the same name, also called Bullfrog in the Sun, was directed by Hansjürgen Pohland and starred Princess Elizabeth of Toro, Johnny Sekka and Orlando Martins. In 1987 David Orere directed a television miniseries for the Nigerian Television Authority. In 1999 the band The Roots released an album of the same name, and Biyi Bandele's stage adaptation was performed at the Kennedy Center. Roger Craig Vogel composed a song cycle, Things Fall Apart, in 2011. The novel was read aloud at the South Bank Centre in <a class="enc-link" href="/encyclopedia/london">London</a> on 15 April 2018, its 60th anniversary.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Things Fall Apart is Chinua Achebe's 1958 novel of Okonkwo, a warrior of the fictional <a class="enc-link" href="/encyclopedia/igbo-people">Igbo</a> clan of Umuofia, whose world is upended by missionaries and a colonial government. Rejected by several publishers, it became one of the most translated works of literature.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="things-fall-apart"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Nigerian Broadcasting Corporation broadcasts the radio drama Okonkwo, with Wole Soyinka in a supporting role","o":["1901","2018","1961","1958"],"a":2,"w":"1961: The Nigerian Broadcasting Corporation broadcasts the radio drama Okonkwo, with Wole Soyinka in a supporting role."},{"p":"Which came first?","q":"","o":["Heinemann publishes Things Fall Apart in London on 17 June, in hardback, in around 2000 copies","Christianity is introduced to the Igbo"],"a":1,"w":"1958: Heinemann publishes Things Fall Apart in London on 17 June, in hardback, in around 2000 copies · 1857: Christianity is introduced to the Igbo."},{"p":"In which year?","q":"On the novel's 60th anniversary it is read at the South Bank Centre in London by Ben Okri, Margaret Busby and others","o":["1957","1987","1901","2018"],"a":3,"w":"2018: On the novel's 60th anniversary it is read at the South Bank Centre in London by Ben Okri, Margaret Busby and others."},{"p":"Which came first?","q":"","o":["On the novel's 60th anniversary it is read at the South Bank Centre in London by Ben Okri, Margaret Busby and others","The Nigerian Television Authority broadcasts a television miniseries with Pete Edochie as Okonkwo"],"a":1,"w":"2018: On the novel's 60th anniversary it is read at the South Bank Centre in London by Ben Okri, Margaret Busby and others · 1987: The Nigerian Television Authority broadcasts a television miniseries with Pete Edochie as Okonkwo."},{"p":"In which year?","q":"The Nigerian Television Authority broadcasts a television miniseries with Pete Edochie as Okonkwo","o":["1901","1987","1857","1961"],"a":1,"w":"1987: The Nigerian Television Authority broadcasts a television miniseries with Pete Edochie as Okonkwo."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/asterix"><img src="/logos/thumbs/Asterix.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Asterix</span><span class="related-card-dates">1959 to the present</span></a><a class="related-card" href="/fiction/lawrence-of-arabia-film"><img src="/logos/thumbs/Lawrence%20of%20Arabia%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Lawrence of Arabia (film)</span><span class="related-card-dates">1962</span></a><a class="related-card" href="/fiction/the-crucible"><img src="/logos/thumbs/The%20Crucible.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Crucible</span><span class="related-card-dates">1953</span></a><a class="related-card" href="/fiction/zulu-1964-film"><img src="/logos/thumbs/Zulu%20(1964%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Zulu (1964 film)</span><span class="related-card-dates">1964</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/the-crucible"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Crucible.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Crucible</span><span class="related-card-dates">1953</span></a><a class="related-card" href="/fiction/asterix"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Asterix.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Asterix</span><span class="related-card-dates">1959 to the present</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Things Fall Apart",slug="things-fall-apart",url="https://the-epoch-institute.org/fiction/things-fall-apart";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Things Fall Apart on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/things-fall-apart #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/things-fall-apart"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Things Fall Apart",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Things Fall Apart",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

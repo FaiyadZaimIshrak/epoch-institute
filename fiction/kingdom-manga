@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Kingdom (manga, 2006–present): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Yasuhisa Hara's manga of 2006 to the present on Qin's wars to unify China in the Warring States period. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Kingdom (manga, 2006–present): The Real History, Fact and Fiction">
+<meta property="og:description" content="Yasuhisa Hara's manga of 2006 to the present on Qin's wars to unify China in the Warring States period. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/kingdom-manga">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/kingdom-manga.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/kingdom-manga.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/kingdom-manga">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Kingdom (manga)"}]},{"@type":"Article","headline":"Kingdom (manga)","description":"Yasuhisa Hara's manga of 2006 to the present on Qin's wars to unify China in the Warring States period. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/kingdom-manga","mainEntityOfPage":"https://the-epoch-institute.org/fiction/kingdom-manga","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Kingdom (manga)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/kingdom-manga.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Kingdom (manga)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Kingdom%20(manga).png" alt="Kingdom (manga)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Comic · Central &amp; East Asia</p>
+        <h1 class="profile-detail-name">Kingdom (manga)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">2006–present</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Yasuhisa Hara, Japanese manga artist, writer and illustrator; published by Shueisha, with an English edition from Viz Media</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A Japanese manga series serialised in Weekly Young Jump since January 2006, collected in 81 volumes by November 2026; adapted as an anime series and live-action films</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">The state of <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> and its rivals in <a class="enc-link" href="/encyclopedia/china">China</a> during the <a class="enc-link" href="/encyclopedia/warring-states-period">Warring States period</a>, which ended in 221 BCE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> king <a class="enc-link" href="/encyclopedia/qin-shi-huang">Ying Zheng</a>, later Qin Shi Huang, and generals and ministers of the unification wars such as Li Xin, Wang Jian, <a class="enc-link" href="/encyclopedia/meng-tian">Meng Tian</a>, <a class="enc-link" href="/encyclopedia/li-mu">Li Mu</a> and <a class="enc-link" href="/encyclopedia/lu-buwei">Lü Buwei</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The war orphan Xin who wants to become the greatest general; the king <a class="enc-link" href="/encyclopedia/qin-shi-huang">Ying Zheng</a> and his plan to unify <a class="enc-link" href="/encyclopedia/china">China</a>; large battle campaigns between <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> and Zhao, Wei and Chu; a Guinness World Record for manga written by the most people; the Tezuka Osamu Cultural Prize</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Kingdom retells the wars by which <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> conquered the other Warring States and unified <a class="enc-link" href="/encyclopedia/china">China</a>, seen through the war orphan Xin, who is based on the real Qin general Li Xin.</li><li>Many characters carry the names of historical figures, while others, such as Xin's friend Piao, were invented by the author.</li><li>Serialised since 2006 and collected in 81 volumes by November 2026, the manga won the Grand Prize of the Tezuka Osamu Cultural Prize in 2013 and has been adapted as anime and live-action films.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In the manga Xin is a war orphan and servant from a poor village, but the real <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> general Li Xin was the son of the governor of Nanjun <a class="enc-link" href="/encyclopedia/commandery">Commandery</a>.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">246 BCE</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/qin-shi-huang">Ying Zheng</a> succeeds his father King Zhuangxiang as king of <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> at the age of 13, with <a class="enc-link" href="/encyclopedia/lu-buwei">Lü Buwei</a> as regent</span></li><li><span class="rf-year">230 BCE</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> begins the final campaigns against the other states, starting with Han</span></li><li><span class="rf-year">221 BCE</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> captures King Jian of Qi, completing the unification, and Zheng takes the title of First Emperor</span></li><li><span class="rf-year">2006</span><span class="rf-text">Hara's Kingdom begins serialisation in Weekly Young Jump on 26 January</span></li><li><span class="rf-year">2012</span><span class="rf-text">The first anime season airs, and the manga earns a Guinness World Record for manga written by the most people</span></li><li><span class="rf-year">2013</span><span class="rf-text">The manga wins the Grand Prize of the Tezuka Osamu Cultural Prize</span></li><li><span class="rf-year">2019</span><span class="rf-text">The first live-action film is released, directed by Shinsuke Sato with Kento Yamazaki as the lead</span></li><li><span class="rf-year">2025</span><span class="rf-text">Viz Media begins publishing the manga in English in <a class="enc-link" href="/encyclopedia/north-america">North America</a></span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/qin-shi-huang"><img src="/images/encyclopedia/qin-shi-huang.jpg" alt="Qin Shi Huang" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/qin-shi-huang">Qin Shi Huang</a></figcaption></figure>
+        <div class="profile-section-body"><p>Kingdom follows Xin and Piao, two war orphans who work as servants in a poor village in the kingdom of <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> and dream of becoming great generals. A minister takes Piao to the palace, and he returns near death: he had served as the body double of the Qin king <a class="enc-link" href="/encyclopedia/qin-shi-huang">Ying Zheng</a> and was mortally wounded in a power struggle for the throne. Piao is a fictional character created by the author. Xin meets Ying Zheng, who looks almost identical to Piao, and is at first furious with him, but he then helps Ying Zheng to oust his younger half-brother Cheng Jiao and take back the Qin throne.</p><p>Xin enters the Qin army and becomes a commander on the battlefields of the warring states, trained by the general Wang Qi, who gives his hundred-man unit the name Fei Xin Unit. With the strategist He Liao Diao and the swordswoman Qiang Lei, who keeps her sex secret, he rises until he leads a unit of 1,000 men. Meanwhile Ying Zheng has to face the minister <a class="enc-link" href="/encyclopedia/lu-buwei">Lü Buwei</a> and the Queen Dowager at court, and aims at the unification of <a class="enc-link" href="/encyclopedia/china">China</a>. Xin competes with <a class="enc-link" href="/encyclopedia/wang-ben">Wang Ben</a> and <a class="enc-link" href="/encyclopedia/meng-tian">Meng Tian</a> to become the next great general.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/sima-qian"><img src="/images/encyclopedia/sima-qian.jpg" alt="Sima Qian" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/sima-qian">Sima Qian</a></figcaption></figure>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/warring-states-period">Warring States period</a> was the last phase of the Eastern Zhou, when seven major states, <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a>, Chu, Qi, Yan, Han, Zhao and Wei, fought for supremacy while the king of Zhou held no real power. <a class="enc-link" href="/encyclopedia/sima-qian">Sima Qian</a>'s choice of 475 BCE as its beginning is the most often cited. Qin, in the Wei River valley, became the strongest military power after the Legalist reforms of <a class="enc-link" href="/encyclopedia/shang-yang">Shang Yang</a> in the 4th century BCE, and ended the line of Zhou kings in 256 BCE.</p><p><a class="enc-link" href="/encyclopedia/qin-shi-huang">Ying Zheng</a> was born in 259 BCE in <a class="enc-link" href="/encyclopedia/handan">Handan</a>, capital of Zhao, where his father, the Qin prince Yiren, lived as a hostage. He became king of Qin in 246 BCE at the age of 13, with the merchant <a class="enc-link" href="/encyclopedia/lu-buwei">Lü Buwei</a> as regent prime minister. In 238 BCE Lao Ai, a lover of the queen dowager, raised a coup and was crushed. Lü Buwei was banished and in 235 BCE drank poisoned wine, after which Zheng took full power. From 230 BCE his armies took Han, then Zhao in 228 BCE, Yan in 226, Wei in 225, Chu in 223, and in 221 BCE the king of Qi surrendered. Zheng named himself First Emperor, huangdi, the title Chinese monarchs used for two millennia. Among his generals were Wang Jian, who took Zhao and later destroyed Chu with a force of some 600,000 men, his son <a class="enc-link" href="/encyclopedia/wang-ben">Wang Ben</a>, <a class="enc-link" href="/encyclopedia/meng-tian">Meng Tian</a> and Li Xin.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/lu-buwei"><img src="/images/encyclopedia/lu-buwei.jpg" alt="Lü Buwei" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/lu-buwei">Lü Buwei</a></figcaption></figure>
+        <div class="profile-section-body"><p>Several characters are based on historical figures: many take the names of people in history, while others have different names. Piao is a fictional character who does not exist in history, and Wang Qi is based on the real <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> general Wang Yi. Other points can be set beside the record.</p><p>Xin's origin differs. In the manga Xin is a war orphan who grew up as a servant in a poor village. The real Li Xin was a son of Li Yao or Li Pingyao, governor of Nanjun <a class="enc-link" href="/encyclopedia/commandery">Commandery</a>, and began his military service during the unification campaigns of <a class="enc-link" href="/encyclopedia/qin-shi-huang">Qin Shi Huang</a>.</p><p><a class="enc-link" href="/encyclopedia/lu-buwei">Lü Buwei</a>'s origin differs. In the manga he is a prominent trader from Zhao. According to the <a class="enc-link" href="/encyclopedia/records-of-the-grand-historian">Shiji</a> he came from the state of Wey, and met Yiren in <a class="enc-link" href="/encyclopedia/handan">Handan</a>, the capital of Zhao, where the prince was a hostage.</p><p>Xin's commander differs. In the manga Xin joins Wang Qi in his attack on Zhao. In the history of Li Xin it was General Wang Jian who ordered Li Xin to capture Handan, which brought about the fall of Zhao.</p><p>The woman at the root of the story differs.</p><p>The manga stays close to history on the aim: Ying Zheng, king of Qin, conquers the other states and unifies <a class="enc-link" href="/encyclopedia/china">China</a>, which ended the <a class="enc-link" href="/encyclopedia/warring-states-period">Warring States period</a> in 221 BCE. It also shows Lü Buwei as a chancellor of Qin who struggles for power against the young king, and <a class="enc-link" href="/encyclopedia/wang-ben">Wang Ben</a> as the son of the Qin general Wang Jian; Wang Ben did serve as a general who finished the conquests.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Yasuhisa Hara wrote and drew Kingdom. Before the series he published four prototype one-shot chapters between 2003 and 2004, among them a chapter on <a class="enc-link" href="/encyclopedia/li-mu">Li Mu</a> and one on Meng Wu and Chu Zi, which were collected in 2012 in a two-volume Kingdom Omnibus. The series began in Shueisha's seinen magazine Weekly Young Jump on 26 January 2006, and its first volume came out on 19 May 2006. In 2015 Hara said he planned to extend it to 100 volumes.</p><p>Because Japanese kanji borrow from Chinese characters, characters sometimes take the names of people in history, and some Chinese names have no equivalent characters in kanji. Hara took part in script meetings for the first live-action film, which was announced in 2018 and directed by Shinsuke Sato; the film was released in April 2019 and was followed by sequels in 2022, 2023, 2024 and 2026. Studio Pierrot made the anime: its first season aired on NHK BS Premium in 2012, and later seasons followed, the third season being made in traditional 2D animation with music by Hiroyuki Sawano and Kohta Yamamoto, at Hara's own request.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>Kingdom was a commercial success. Its circulation rose from over 30 million copies in April 2017 to over 100 million by November 2023 and over 130 million by November 2026, which makes it one of the best-selling manga series of all time. It was among the best-selling manga of several years, for example third in 2016 and second in 2020.</p><p>In 2013 it won the Grand Prize of the Tezuka Osamu Cultural Prize, and one judge commented, "I can't remember the last time I read nearly 30 volumes (of a manga title) in a row feeling this excited." It won the first Tsutaya Comic Awards' All-Time Best Section in 2017, and topped the Da Vinci Book of the Year list in 2019. In 2012 it earned a Guinness World Record for manga written by the most people, for its Social Kingdom campaign in which fans and artists, among them Eiichiro Oda and Masashi Kishimoto, redrew the whole of volume 26. The first live-action film took 5.73 billion yen in <a class="enc-link" href="/encyclopedia/japan">Japan</a> and 50.57 million dollars worldwide.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>Kingdom brought the unification wars of <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> to a wide Japanese audience through a manga, an anime series of six seasons, five live-action films and several video games. Its protagonist is named after Li Xin, who in the real record was a Qin general and the 5th-generation ancestor of the Han general Li Guang.</p><p>Its story also reached players: a PlayStation Portable game was released in <a class="enc-link" href="/encyclopedia/japan">Japan</a> in 2010, and the mobile games Kingdom: Seven Flags in 2016 and Kingdom Ran in 2018 followed.</p><p>The series was licensed for English release in <a class="enc-link" href="/encyclopedia/north-america">North America</a> by Viz Media, with volumes published from November 2025, and Crunchyroll holds the English rights to the anime. For the manga's 20th anniversary Shueisha planned a special Kingdom Magazine for August 2026, with a retrospective on its first twenty years.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Kingdom is Yasuhisa Hara's long-running manga on the <a class="enc-link" href="/encyclopedia/warring-states-period">Warring States period</a>, in which the war orphan Xin and King <a class="enc-link" href="/encyclopedia/qin-shi-huang">Ying Zheng</a> of <a class="enc-link" href="/encyclopedia/qin-dynasty">Qin</a> fight to unify <a class="enc-link" href="/encyclopedia/china">China</a>. Serialised since 2006, it mixes real generals and ministers with invented characters and has become one of the best-selling manga series.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="kingdom-manga"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The first live-action film is released, directed by Shinsuke Sato with Kento Yamazaki as the lead","o":["2019","2013","230 BCE","2006"],"a":0,"w":"2019: The first live-action film is released, directed by Shinsuke Sato with Kento Yamazaki as the lead."},{"p":"Which came first?","q":"","o":["The first live-action film is released, directed by Shinsuke Sato with Kento Yamazaki as the lead","Qin begins the final campaigns against the other states, starting with Han"],"a":1,"w":"2019: The first live-action film is released, directed by Shinsuke Sato with Kento Yamazaki as the lead · 230 BCE: Qin begins the final campaigns against the other states, starting with Han."},{"p":"In which year?","q":"Hara's Kingdom begins serialisation in Weekly Young Jump on 26 January","o":["246 BCE","2012","2013","2006"],"a":3,"w":"2006: Hara's Kingdom begins serialisation in Weekly Young Jump on 26 January."},{"p":"Which came first?","q":"","o":["The manga wins the Grand Prize of the Tezuka Osamu Cultural Prize","Qin captures King Jian of Qi, completing the unification, and Zheng takes the title of First Emperor"],"a":1,"w":"2013: The manga wins the Grand Prize of the Tezuka Osamu Cultural Prize · 221 BCE: Qin captures King Jian of Qi, completing the unification, and Zheng takes the title of First Emperor."},{"p":"In which year?","q":"Qin captures King Jian of Qi, completing the unification, and Zheng takes the title of First Emperor","o":["246 BCE","221 BCE","230 BCE","2025"],"a":1,"w":"221 BCE: Qin captures King Jian of Qi, completing the unification, and Zheng takes the title of First Emperor."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/apocalypto"><img src="/logos/thumbs/Apocalypto.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Apocalypto</span><span class="related-card-dates">2006</span></a><a class="related-card" href="/fiction/half-of-a-yellow-sun"><img src="/logos/thumbs/Half%20of%20a%20Yellow%20Sun.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Half of a Yellow Sun</span><span class="related-card-dates">2006</span></a><a class="related-card" href="/fiction/300-film"><img src="/logos/thumbs/300%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">300 (film)</span><span class="related-card-dates">2007</span></a><a class="related-card" href="/fiction/kingdom-of-heaven-film"><img src="/logos/thumbs/Kingdom%20of%20Heaven%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kingdom of Heaven (film)</span><span class="related-card-dates">2005</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/half-of-a-yellow-sun"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Half%20of%20a%20Yellow%20Sun.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Half of a Yellow Sun</span><span class="related-card-dates">2006</span></a><a class="related-card" href="/fiction/300-film"><span class="related-card-label">Later →</span><img src="/logos/thumbs/300%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">300 (film)</span><span class="related-card-dates">2007</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Kingdom (manga)",slug="kingdom-manga",url="https://the-epoch-institute.org/fiction/kingdom-manga";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Kingdom (manga) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/kingdom-manga #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/kingdom-manga"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Kingdom (manga)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Kingdom (manga)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

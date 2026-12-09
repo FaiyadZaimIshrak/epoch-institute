@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Mission (1986 film): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Roland Joffé's 1986 film of Jesuit missions among the Guaraní after the Treaty of Madrid in 1750. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Mission (1986 film): The Real History, Fact and Fiction">
+<meta property="og:description" content="Roland Joffé's 1986 film of Jesuit missions among the Guaraní after the Treaty of Madrid in 1750. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/the-mission-1986-film">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-mission-1986-film.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-mission-1986-film.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/the-mission-1986-film">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"The Mission (1986 film)"}]},{"@type":"Article","headline":"The Mission (1986 film)","description":"Roland Joffé's 1986 film of Jesuit missions among the Guaraní after the Treaty of Madrid in 1750. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/the-mission-1986-film","mainEntityOfPage":"https://the-epoch-institute.org/fiction/the-mission-1986-film","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Mission (1986 film)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-mission-1986-film.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">The Mission (1986 film)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Mission%20(1986%20film).png" alt="The Mission (1986 film)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Film · Americas</p>
+        <h1 class="profile-detail-name">The Mission (1986 film)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1986</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Roland Joffé, director; Robert Bolt, screenwriter; Robert De Niro and Jeremy Irons, leading actors; Ennio Morricone, composer</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A British historical drama film first shown at the <a class="enc-link" href="/encyclopedia/cannes">Cannes</a> Film Festival in 1986</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">The Paraguayan jungle and the <a class="enc-link" href="/encyclopedia/jesuits">Jesuit</a> missions of the Guaraní, in the 1750s</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The Treaty of Madrid of 1750, the Guaraní War of 1754 to 1756, the life of the <a class="enc-link" href="/encyclopedia/jesuits">Jesuit</a> saint Roque González de Santa Cruz, and Father C. J. McNaspy's book The Lost Cities of <a class="enc-link" href="/encyclopedia/paraguay">Paraguay</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The Treaty of Madrid and the fate of the seven missions; Father Gabriel's oboe; Mendoza dragging his armour to the mission; the procession carrying the monstrance; Ennio Morricone's score; the Palme d'Or</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The film sets a <a class="enc-link" href="/encyclopedia/jesuits">Jesuit</a> priest and a repentant slave trader among the Guaraní at the moment the <a class="enc-link" href="/encyclopedia/treaty-of-madrid-1750">Treaty of Madrid</a> of 1750 gave seven missions to Portugal, and ends with the destruction of one mission.</li><li>It draws on more than one episode: the Treaty of Madrid and the Guaraní War of 1754 to 1756, the older missions that fled slave raiders in 1631, and the Battle of Mbororé of 1641.</li><li>Where the film shows one mission, one fight and an envoy who is a cardinal, the record has seven missions, two engagements in 1756 and an envoy sent by the <a class="enc-link" href="/encyclopedia/jesuits">Jesuit</a> Superior General.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The seven missions the Treaty of Madrid gave to Portugal held 26,362 people by a <a class="enc-link" href="/encyclopedia/jesuits">Jesuit</a> <a class="enc-link" href="/encyclopedia/census">census</a>. After the Guaraní War of 1754 to 1756, a census of 1756 counted 14,284 Guaraní from those missions, about 15,000 fewer than in 1750.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1609</span><span class="rf-text">Three <a class="enc-link" href="/encyclopedia/jesuits">Jesuits</a> begin the first reduction at San Ignacio Guazú in present-day <a class="enc-link" href="/encyclopedia/paraguay">Paraguay</a></span></li><li><span class="rf-year">1641</span><span class="rf-text">Armed Guaraní defeat a force of 1,500 or more Bandeirante slavers and <a class="enc-link" href="/encyclopedia/tupi">Tupi</a> auxiliaries at Mbororé</span></li><li><span class="rf-year">1750</span><span class="rf-text">The Treaty of Madrid gives the seven missions east of the <a class="enc-link" href="/encyclopedia/uruguay">Uruguay</a> River to Portugal</span></li><li><span class="rf-year">1756</span><span class="rf-text">A force of 3,000 Spanish and Portuguese soldiers defeats the Guaraní at Caiboaté, killing 1,511</span></li><li><span class="rf-year">1976</span><span class="rf-text">Robert Bolt finishes the script, then called Guarani, which Paramount declines to make</span></li><li><span class="rf-year">1985</span><span class="rf-text">Filming begins in April, mostly in <a class="enc-link" href="/encyclopedia/colombia">Colombia</a>, <a class="enc-link" href="/encyclopedia/argentina">Argentina</a>, <a class="enc-link" href="/encyclopedia/brazil">Brazil</a> and <a class="enc-link" href="/encyclopedia/paraguay">Paraguay</a></span></li><li><span class="rf-year">1986</span><span class="rf-text">The film premieres at <a class="enc-link" href="/encyclopedia/cannes">Cannes</a> and wins the Palme d'Or</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>In the 1750s the <a class="enc-link" href="/encyclopedia/jesuits">Jesuit</a> priest Father Gabriel enters the Paraguayan jungle to convert the Guaraní. A priest he sends ahead is thrown to his death from Iguazu Falls, but Gabriel plays his oboe and the Guaraní, captivated by the music, take him to their village. Captain Rodrigo Mendoza, a <a class="enc-link" href="/encyclopedia/mercenary">mercenary</a> and slave trader, kills his brother Felipe in a duel over his fiancée Carlotta. Gabriel challenges him to penance, and Mendoza drags his heavy armour and sword up to the mission. The Guaraní forgive him, and in time he takes vows as a Jesuit.</p><p>The Treaty of Madrid transfers the land of the missions to the Portuguese, who regard the natives as fit only for <a class="enc-link" href="/encyclopedia/slavery">slavery</a>. Cardinal Altamirano is sent to decide which missions may remain and tells the Guaraní to leave. Gabriel holds that violence is a crime against God. Mendoza breaks his vows and teaches the Guaraní the European art of war. A joint Portuguese and Spanish force overcomes them, and soldiers fire into a procession led by Gabriel, who carries a monstrance. Gabriel and Mendoza die, most of the Guaraní are captured to be sold as slaves, and a few children escape into the jungle.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/encomienda"><img src="/images/encyclopedia/encomienda.jpg" alt="Encomienda" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/encomienda">Encomienda</a></figcaption></figure>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/jesuits">Jesuit</a> missions among the Guaraní, called reductions, began in 1609, when three Jesuits founded San Ignacio Guazú in present-day <a class="enc-link" href="/encyclopedia/paraguay">Paraguay</a>. They gathered Guaraní into settlements and offered protection from enslavement and the forced labour of the <a class="enc-link" href="/encyclopedia/encomienda">encomiendas</a>. Slave raiders from <a class="enc-link" href="/encyclopedia/sao-paulo">São Paulo</a>, the Bandeirantes, destroyed many of the first missions from 1628, and between 1631 and 1638 the Jesuits moved about 12,000 survivors some 500 kilometres south-west into Spanish territory. There the Jesuits armed the Guaraní, and in 1641 their militia defeated the raiders at Mbororé. By 1732 the missions held 141,252 Guaraní in 30 settlements.</p><p>The <a class="enc-link" href="/encyclopedia/treaty-of-madrid-1750">Treaty of Madrid</a> of 1750 replaced the Treaty of Tordesillas line with borders based on actual occupation. Portugal gave up Colonia do Sacramento and received the seven missions east of the <a class="enc-link" href="/encyclopedia/uruguay">Uruguay</a> River. The Guaraní were absent from the negotiations. In 1754 the Jesuits surrendered control, but the Guaraní under Sepé Tiaraju refused to move. Fighting continued inconclusively through 1754, and an armistice ended that year. In 1756 an army of 3,000 Spanish, Portuguese and native auxiliary soldiers returned. Sepé Tiaraju was killed on 7 February 1756, and on 10 February the Guaraní were beaten at Caiboaté, where 1,511 were killed and 152 taken prisoner against four dead among the Spanish and Portuguese. <a class="enc-link" href="/encyclopedia/spain">Spain</a> and Portugal annulled the treaty in 1761, and Charles III expelled the Jesuits from the Spanish dominions in 1767.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The film follows the record on its central event. <a class="enc-link" href="/encyclopedia/spain">Spain</a> ceded part of <a class="enc-link" href="/encyclopedia/jesuits">Jesuit</a> <a class="enc-link" href="/encyclopedia/paraguay">Paraguay</a> to Portugal by the <a class="enc-link" href="/encyclopedia/treaty-of-madrid-1750">Treaty of Madrid</a> in 1750, and the Guaraní of the seven missions resisted the Spanish-Portuguese forces that carried it out, in the war of 1754 to 1756. Other points differ. The historical Luis Altamirano was not a cardinal sent by the Pope but an emissary of the Jesuit Superior General Ignacio Visconti, sent to preserve the Jesuits in <a class="enc-link" href="/encyclopedia/europe">Europe</a> in the face of attacks in Spain and Portugal.</p><p>In the film the defence is led by Mendoza, a former slave trader who teaches the Guaraní European warfare against Gabriel's wishes. In the record the Guaraní militia that resisted was led by Sepé Tiaraju, who had been born in a mission, and the Jesuits had begun to arm the Guaraní in the 1640s, making guns and <a class="enc-link" href="/encyclopedia/gunpowder">gunpowder</a> in the missions and winning the Crown's permission to raise militias. The film ends the war in a single attack on one mission. The record has two engagements in 1756: Sepé Tiaraju's death in a skirmish on 7 February and the defeat at Caiboaté on 10 February.</p><p>The film's ending also recalls the Battle of Mbororé of 1641, an eight-day fight on land and in boats in which Jesuit-organised, armed Guaraní stopped the Paulista raiders. The film shows the defenders overcome. The historian James Schofield Saeger objects that the film has the Guaraní accept <a class="enc-link" href="/encyclopedia/christianity">Christianity</a> at once, when native religious beliefs persisted for several generations, and that it passes over their frequent resistance to Jesuit authority. The history records that shamans resisted the new religion and up to seven Jesuits were killed in the first years of the missions.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>In the 1970s the producer Fernando Ghia conceived a film about the <a class="enc-link" href="/encyclopedia/jesuits">Jesuits</a> in <a class="enc-link" href="/encyclopedia/south-america">South America</a> set around Iguazu Falls, inspired by Fritz Hochwälder's play The Holy Experiment. He commissioned a script from Robert Bolt, paid for by Paramount, which was finished in 1976 under the title Guarani. Paramount declined to make it, and Ghia spent ten years seeking finance under the new title The Mission. Goldcrest Films took an interest, and David Puttnam, who had just made The Killing Fields, championed the project and recommended that film's director, Roland Joffé. Warner Bros. Pictures provided $5 million. After Joffé joined, several changes were made to the script, including making the priest a younger man.</p><p>The film draws on Father C. J. McNaspy's book The Lost Cities of <a class="enc-link" href="/encyclopedia/paraguay">Paraguay</a>, and McNaspy was a consultant. Father Gabriel is loosely based on the Jesuit saint Roque González de Santa Cruz. A re-creation was made of one of the seven missions, São Miguel das Missões. Filming began in April 1985, mostly in <a class="enc-link" href="/encyclopedia/colombia">Colombia</a>, <a class="enc-link" href="/encyclopedia/argentina">Argentina</a>, <a class="enc-link" href="/encyclopedia/brazil">Brazil</a> and Paraguay. Bodyguards had to be hired for Robert De Niro because the <a class="enc-link" href="/encyclopedia/medellin-cartel">Medellín Cartel</a> had threatened to kill any Americans found in Colombia. Ennio Morricone wrote the score, which sets a Spanish theme beside a Guaraní one written in a heavily native style, with a choir of indigenous people singing an Ave Maria.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The film premiered in competition at the 39th <a class="enc-link" href="/encyclopedia/cannes">Cannes</a> Film Festival on 16 May 1986 and won the Palme d'Or. At the 59th Academy Awards it was nominated for seven awards, among them Best Picture and Best Director, and won for Best Cinematography. It opened in <a class="enc-link" href="/encyclopedia/madrid">Madrid</a> on 29 September 1986 and in <a class="enc-link" href="/encyclopedia/new-york">New York</a> on 31 October. Reviews were mixed to positive: Rotten Tomatoes reports that 63 per cent of critics gave it a positive review, and Metacritic gives a weighted average of 55 out of 100.</p><p>Vincent Canby of The New York Times reviewed it unfavourably and blamed Bolt for stating points without dramatising them. He also found the Guaraní treated as smiling, trusting, undifferentiated aspects of Eden. James Schofield Saeger called the portrayal of the Guaraní a 'white European distortion of Native American reality' and said they are treated as 'mission furniture'. Robert De Niro later said he thought it a wonderful, meaningful story and that some people found it ponderous. The film grossed $17.2 million against a budget of £16.5 million and was a commercial disappointment. Goldcrest Films lost £2,880,000 on it, which contributed to the company's dissolution.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The film has been placed on several lists. It appears in the Religion section of the Vatican film list of 1995 and was number one on the Church Times's list of the Top 50 Religious Films in 2007. Morricone's score ranked number 23 in the American Film Institute's 100 Years of Film Scores in 2005 and number one in ABC's Classic 100 Music in the Movies in 2013.</p><p>The missions had been praised as idyllic communities by <a class="enc-link" href="/encyclopedia/montesquieu">Montesquieu</a> in 1748 and even by <a class="enc-link" href="/encyclopedia/jean-jacques-rousseau">Rousseau</a>, and the story of the reductions has continued to be romanticised, this film among the tellings that do so. They have been described both as a 'socialist utopia' and as places of 'rigid, severe and meticulous regimentation'. The film's story relates to the events of the 1750s on a miniature scale. The Guaraní War also appears in earlier works named in the history, <a class="enc-link" href="/encyclopedia/voltaire">Voltaire</a>'s <a class="enc-link" href="/encyclopedia/candide">Candide</a> of 1759 and Basílio da Gama's poem O Uraguai of 1769.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Mission is a 1986 film by Roland Joffé, from a script by Robert Bolt, in which a <a class="enc-link" href="/encyclopedia/jesuits">Jesuit</a> priest and a former slave trader face the handing of Guaraní missions to Portugal after the Treaty of Madrid. It won the Palme d'Or and an Academy Award for cinematography.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-mission-1986-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The film premieres at Cannes and wins the Palme d'Or","o":["1641","1609","1986","1756"],"a":2,"w":"1986: The film premieres at Cannes and wins the Palme d'Or."},{"p":"Which came first?","q":"","o":["Armed Guaraní defeat a force of 1,500 or more Bandeirante slavers and Tupi auxiliaries at Mbororé","Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay"],"a":0,"w":"1641: Armed Guaraní defeat a force of 1,500 or more Bandeirante slavers and Tupi auxiliaries at Mbororé · 1985: Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay."},{"p":"In which year?","q":"Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay","o":["1641","1985","1986","1609"],"a":1,"w":"1985: Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay."},{"p":"Which came first?","q":"","o":["The Treaty of Madrid gives the seven missions east of the Uruguay River to Portugal","Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay"],"a":0,"w":"1750: The Treaty of Madrid gives the seven missions east of the Uruguay River to Portugal · 1985: Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay."},{"p":"In which year?","q":"Armed Guaraní defeat a force of 1,500 or more Bandeirante slavers and Tupi auxiliaries at Mbororé","o":["1641","1976","1985","1750"],"a":0,"w":"1641: Armed Guaraní defeat a force of 1,500 or more Bandeirante slavers and Tupi auxiliaries at Mbororé."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/the-last-emperor"><img src="/logos/thumbs/The%20Last%20Emperor.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Last Emperor</span><span class="related-card-dates">1987</span></a><a class="related-card" href="/fiction/the-killing-fields-film"><img src="/logos/thumbs/The%20Killing%20Fields%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Killing Fields (film)</span><span class="related-card-dates">1984</span></a><a class="related-card" href="/fiction/gandhi-1982-film"><img src="/logos/thumbs/Gandhi%20(1982%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Gandhi (1982 film)</span><span class="related-card-dates">1982</span></a><a class="related-card" href="/fiction/gallipoli-1981-film"><img src="/logos/thumbs/Gallipoli%20(1981%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Gallipoli (1981 film)</span><span class="related-card-dates">1981</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/the-killing-fields-film"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Killing%20Fields%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Killing Fields (film)</span><span class="related-card-dates">1984</span></a><a class="related-card" href="/fiction/the-last-emperor"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Last%20Emperor.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Last Emperor</span><span class="related-card-dates">1987</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Mission (1986 film)",slug="the-mission-1986-film",url="https://the-epoch-institute.org/fiction/the-mission-1986-film";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Mission (1986 film) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/the-mission-1986-film #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/the-mission-1986-film"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Mission (1986 film)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Mission (1986 film)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

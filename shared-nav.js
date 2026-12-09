@@ -530,8 +530,8 @@ function searchThumb(r) {
   if (r.src === 's' && SEARCH_STATES[r.i][4]) return '/images/states/thumbs/' + SEARCH_STATES[r.i][0] + '.jpg';
   return '';
 }
-var SEARCH_INDEX_SRC = '/search-index.js?v=27925147cf';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
-var SEARCH_PAGES_SRC = '/search-pages.js?v=f0b0d4f2e5';
+var SEARCH_INDEX_SRC = '/search-index.js?v=2fd3b3ada1';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
+var SEARCH_PAGES_SRC = '/search-pages.js?v=a7eb42e239';
 var SEARCH_PROFILES_SRC = '/search-profiles.js?v=2';   // the profiles of every kind, for pages without shared-data.js
 // everything the search needs, loaded once; then cb()
 var searchLoading = null, searchReady = false;
@@ -771,10 +771,10 @@ function initNav(activePage) {
         ['centuries', '/centuries/', 'Centuries', 'One century at a time'], ['years', '/years/', 'Year by Year', 'What happened in any year'],
         ['', MONTH_URL, 'This Month in History', 'Its events, festivals and people'], ['', '/now', 'History Now', 'In the news, coming anniversaries']]]]],
     ['ideas', 'Ideas', [
-      ['', [['religions', '/religions', 'Faiths Side by Side', 'The religions in one table', 1], ['faiths', '/faiths', 'Faith Maps', 'How the religions spread'],
+      ['', [['religions', '/religions', 'Faiths Side by Side', 'The religions in one table', 1],
         ['governance', '/governance', 'Forms of Government', 'Who should rule, and how'], ['', '/ideology/', 'Ideologies', 'From liberalism to Legalism'],
         ['', '/movement/', 'Movements', 'Causes that changed their world'], ['', '/work/', 'Great Works', 'Texts and monuments in full'],
-        ['inventions', '/inventions', 'Inventions Tree', 'What led to what, and who made it first'], ['songs', '/songs/', 'Songs in History', 'Hymns, anthems and folk songs handed down']]]]],
+        ['inventions', '/inventions', 'Inventions Tree', 'What led to what, and who made it first'], ['songs', '/songs/', 'Songs in History', 'Hymns, anthems and folk songs handed down'], ['', '/fiction/', 'History in Fiction and Art', 'Novels, films and paintings beside the real history']]]]],
     ['play', 'Play', [
       ['', [['games', '/games', 'History Games', 'Puzzles, word hunts and the globe', 1], ['quiz', '/quiz', 'History Quiz', 'A new puzzle every day'],
         ['', '/today', 'Today at the Institute', 'The day and its games in one place'], ['flashcards', '/flashcards', 'Flashcards', 'Learn a few cards a day'],
@@ -791,7 +791,7 @@ function initNav(activePage) {
         ['contributors', '/contributors', 'Write for Us', 'Take part in the Institute'], ['', '/#newsletter-section', 'Newsletter', 'A weekly letter of history'],
         ['support', '/support', 'Support the Institute', 'Keep the Institute free'], ['contact', '/contact', 'Contact', 'Corrections, ideas and questions']]]]]];
   // New tags in the menus (Nov 2026): address -> the day the tag comes off. A release adds a line here.
-  const NEW_UNTIL = { '/worlds/': '2027-01-07', '/inventions': '2026-12-17', '/city/': '2026-12-23', '/battle/': '2026-12-23', '/journeys': '2026-12-23', '/religions': '2026-12-22', '/discover': '2026-12-21', '/past-games': '2026-12-16', '/life/': '2026-12-23', '/work/': '2026-12-23', '/encyclopedia/quotations': '2026-12-12', '/today': '2026-12-12', '/now': '2026-12-10', '/advent': '2026-12-08', '/today-in-history/#birthday': '2026-12-01' };
+  const NEW_UNTIL = { '/fiction/': '2027-01-10', '/worlds/': '2027-01-07', '/inventions': '2026-12-17', '/city/': '2026-12-23', '/battle/': '2026-12-23', '/journeys': '2026-12-23', '/religions': '2026-12-22', '/discover': '2026-12-21', '/past-games': '2026-12-16', '/life/': '2026-12-23', '/work/': '2026-12-23', '/encyclopedia/quotations': '2026-12-12', '/today': '2026-12-12', '/now': '2026-12-10', '/advent': '2026-12-08', '/today-in-history/#birthday': '2026-12-01' };
   const newTag = h => NEW_UNTIL[h] && Date.now() < Date.parse(NEW_UNTIL[h]) ? '<i class="new-tag">New</i>' : '';
   const inMenu = m => m[2].some(c => c[1].some(x => x[0] === activePage));
   const navItem = (x, cls) => `<a href="${x[1]}"${cls ? ` class="${cls}"` : ''}${x[0] ? activeStyle(x[0]) : ''}>${x[2]}${newTag(x[1])}</a>`;
@@ -836,7 +836,7 @@ ${MENUS.map(menuHtml).join('')}
 
   // the footer follows the menus: a column for each subject, then what to read and the Institute; pages that are in no
   // menu (the games' week and archive, the birthday picker, article submissions) stand at the foot of their column
-  const FOOT_MORE = { places: [['/connections', 'Connections']], events: [['/today-in-history/#birthday', 'Your Birthday in History']], play: [['/race', 'Rise and Fall Race'], ['/advent', 'Advent Calendar'], ['/weekly', 'My Week of Games'], ['/past-games', 'Past Games']],
+  const FOOT_MORE = { places: [['/connections', 'Connections']], ideas: [['/faiths', 'Faith Maps']], events: [['/today-in-history/#birthday', 'Your Birthday in History']], play: [['/race', 'Rise and Fall Race'], ['/advent', 'Advent Calendar'], ['/weekly', 'My Week of Games'], ['/past-games', 'Past Games']],
     Read: [['/findings', 'What the Data Shows']], 'The Institute': [['/community#submit', 'Submit an Article']] };
   const footCol = (title, links, key) => { const seen = {}; return `<div class="footer-col"><span class="footer-col-title">${title}</span>${links.concat(FOOT_MORE[key] || []).filter(x => x[0].charAt(0) !== '/' || x[0].charAt(1) !== '#').filter(x => seen[x[0]] ? 0 : (seen[x[0]] = 1))
     .map(x => `<a class="footer-link" href="${x[0]}"${x[0] === '/support' ? ' data-ga="support_click" data-ga-src="footer"' : ''}>${x[1]}</a>`).join('')}</div>`; };
@@ -1099,7 +1099,7 @@ ${MENUS.map(menuHtml).join('')}
     var KINDS = [[/^\/empire\/[a-z0-9-]+$/, 'profile'], [/^\/encyclopedia\/[a-z0-9-]+$/, 'entry'], [/^\/state\/[a-z0-9.-]+$/, 'state'],
       [/^\/countries\/[a-z-]+$/, 'country history'], [/^\/centuries\/[a-z0-9-]+$/, 'century'], [/^\/today-in-history\/[a-z]+-\d+$/, 'day'], [/^\/paths\/[a-z0-9-]+$/, 'reading path'],
       [/^\/years\/[a-z0-9-]+$/, 'year'], [/^\/people\/[a-z0-9-]+$/, 'people'], [/^\/speeches\/[a-z0-9-]+$/, 'speech'], [/^\/essays\/[a-z0-9-]+$/, 'essay'],
-      [/^\/(religion|language|culture|movement|government|ideology|work|life|city|battle)\/[a-z0-9-]+$/, 'profile'], [/^\/articles\/[a-z0-9-]+$/, 'article'], [/^\/societies\/[a-z0-9-]+$/, 'social ladder'], [/^\/songs\/[a-z0-9-]+$/, 'song']];
+      [/^\/(religion|language|culture|movement|government|ideology|work|life|city|battle|fiction)\/[a-z0-9-]+$/, 'profile'], [/^\/articles\/[a-z0-9-]+$/, 'article'], [/^\/societies\/[a-z0-9-]+$/, 'social ladder'], [/^\/songs\/[a-z0-9-]+$/, 'song']];
     var kind = null;
     if (!/^\/encyclopedia\/(browse|conflicts)\//.test(location.pathname) && location.pathname !== '/encyclopedia/glossary')
       KINDS.some(function (k) { if (k[0].test(location.pathname)) { kind = k[1]; return true; } return false; });
@@ -1212,6 +1212,8 @@ ${MENUS.map(menuHtml).join('')}
     [document.querySelector('.profile-section-block'), document.querySelector('.st-text')].forEach(function (el) {
       if (!el) return;
       if (/^\/battle\//.test(location.pathname)) { var bn = document.createElement('p'); bn.className = 'kd-note'; bn.textContent = 'This page is about a battle. Battles caused great suffering for the people who lived through them.'; el.parentNode.insertBefore(bn, el); }
+      // a novel, film or painting made for grown-ups (History in Fiction and Art, the work's own kids flag)
+      if (/^\/fiction\//.test(location.pathname) && document.querySelector('[data-kids-work="0"]')) { var fn = document.createElement('p'); fn.className = 'kd-note'; fn.textContent = 'This work was made for grown-ups, and the history it tells has hard parts.'; el.parentNode.insertBefore(fn, el); }
       var b = document.createElement('button'); b.type = 'button'; b.className = 'kd-story'; b.textContent = 'Read the whole story';
       b.addEventListener('click', openAll); el.parentNode.insertBefore(b, el);
     });
@@ -1261,7 +1263,7 @@ ${MENUS.map(menuHtml).join('')}
     var here = location.pathname.replace(/\/+$/, '') || '/', seen = get('epoch-seen', []);
     if (!Array.isArray(seen)) seen = [];
     // every reading page counts (the passport at /passport reads epoch-seen); epoch-visits: the UTC days with a visit
-    if (/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|encyclopedia|state|speeches|countries|centuries|years|people|today-in-history|paths|essays|articles|societies|songs)\/[^/]+$/.test(here) && here !== '/encyclopedia/glossary' && seen.indexOf(here) < 0) { seen.push(here); if (seen.length > 3000) seen = seen.slice(-3000); put('epoch-seen', seen); }
+    if (/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|encyclopedia|state|speeches|countries|centuries|years|people|today-in-history|paths|essays|articles|societies|songs)\/[^/]+$/.test(here) && here !== '/encyclopedia/glossary' && seen.indexOf(here) < 0) { seen.push(here); if (seen.length > 3000) seen = seen.slice(-3000); put('epoch-seen', seen); }
     var vday = Math.floor(Date.now() / 864e5), visits = get('epoch-visits', []);
     if (Array.isArray(visits) && visits[visits.length - 1] !== vday) { visits.push(vday); put('epoch-visits', visits.slice(-400)); }
     function isSeen(h) { return seen.indexOf(String(h || '').replace(/\/+$/, '')) >= 0; }
@@ -1312,7 +1314,7 @@ ${MENUS.map(menuHtml).join('')}
   // and related lists come first, then the kinds of page the reader opens most, then how often the page links them. Shown at the foot of reading pages,
   // after an idle moment (it moves nothing above it).
   (function () {
-    var READ = /^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|encyclopedia|state|speeches|countries|centuries|years|people|paths|essays|societies|songs)\/[^/?#]+$/;
+    var READ = /^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|encyclopedia|state|speeches|countries|centuries|years|people|paths|essays|societies|songs)\/[^/?#]+$/;
     var here = location.pathname.replace(/\/+$/, '');
     if (!READ.test(here) || here === '/encyclopedia/glossary' || /^\/encyclopedia\/(browse|conflicts)\//.test(here)) return;
     var main = document.getElementById('main'); if (!main) return;
@@ -1338,7 +1340,7 @@ ${MENUS.map(menuHtml).join('')}
       var list = Object.keys(cand).map(function (k) { var c = cand[k], kind = k.split('/')[1]; c.score = (c.rel ? 0 : 3) + Math.min(c.n, 3) * 0.5 + 2 * (kindN[kind] || 0) / total + (c.img ? 0.5 : 0) + (kind !== hereKind ? 0.5 : 0); return c; })
         .sort(function (a, b) { return b.score - a.score || a.name.localeCompare(b.name); }).slice(0, 3);
       if (list.length < 2) return;
-      var KIND = { empire: 'Profile', religion: 'Religion', language: 'Language', culture: 'Culture', movement: 'Movement', government: 'Form of government', ideology: 'Ideology', work: 'Great work', life: 'Life', city: 'City', battle: 'Battle', encyclopedia: 'Encyclopedia', state: 'State', speeches: 'Speech', countries: 'Country history', centuries: 'Century', years: 'Year', people: 'People', paths: 'Reading path', essays: 'Essay', societies: 'Social ladder', songs: 'Song' };
+      var KIND = { empire: 'Profile', religion: 'Religion', language: 'Language', culture: 'Culture', movement: 'Movement', government: 'Form of government', ideology: 'Ideology', work: 'Great work', life: 'Life', city: 'City', battle: 'Battle', fiction: 'Fiction and art', encyclopedia: 'Encyclopedia', state: 'State', speeches: 'Speech', countries: 'Country history', centuries: 'Century', years: 'Year', people: 'People', paths: 'Reading path', essays: 'Essay', societies: 'Social ladder', songs: 'Song' };
       var box = document.createElement('section'); box.className = 'next-read'; box.setAttribute('aria-labelledby', 'next-read-t');
       box.innerHTML = '<h2 class="ref-sec-title" id="next-read-t">Next to read</h2><p class="next-read-d">' + (seen.length > 3 ? 'Pages this one leads to that you have not read yet.' : 'Where this page leads.') + '</p><ul>' + list.map(function (c) {
         return '<li><a href="' + escHtml(c.h) + '">' + (c.img ? '<img src="' + escHtml(c.img) + '" alt="" loading="lazy" width="48" height="48">' : '<span class="nr-ph" aria-hidden="true">&#10022;</span>') + '<span class="nr-b"><span class="nr-k">' + escHtml(KIND[c.h.split('/')[1]] || '') + '</span><span class="nr-t">' + escHtml(c.name) + '</span></span></a></li>';
@@ -1355,7 +1357,7 @@ ${MENUS.map(menuHtml).join('')}
   // answer a page (localStorage epoch-useful); "No" offers the correction form. Never in Kids mode or print.
   (function () {
     var here = location.pathname.replace(/\/+$/, '');
-    if (!/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|encyclopedia|state)\/[a-z0-9-]+$/.test(here) || here === '/encyclopedia/glossary' || here === '/encyclopedia/dynasties' || here === '/encyclopedia/quotations' || here === '/encyclopedia/wars') return;
+    if (!/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|encyclopedia|state)\/[a-z0-9-]+$/.test(here) || here === '/encyclopedia/glossary' || here === '/encyclopedia/dynasties' || here === '/encyclopedia/quotations' || here === '/encyclopedia/wars') return;
     var main = document.getElementById('main'); if (!main) return;
     var done; try { done = JSON.parse(localStorage.getItem('epoch-useful') || '{}'); } catch (e) { done = {}; } if (!done || typeof done !== 'object') done = {};
     if (Object.prototype.hasOwnProperty.call(done, here)) return;
@@ -1465,7 +1467,7 @@ ${MENUS.map(menuHtml).join('')}
 
   // ── Reading progress: a thin gold line on the long reading pages ─────────────
   (function () {
-    if (!/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|encyclopedia|essays|articles)\/[a-z0-9-]+$/.test(location.pathname) || location.pathname === '/encyclopedia/glossary') return;
+    if (!/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|encyclopedia|essays|articles)\/[a-z0-9-]+$/.test(location.pathname) || location.pathname === '/encyclopedia/glossary') return;
     var bar = document.createElement('div'); bar.className = 'read-progress'; bar.setAttribute('aria-hidden', 'true');
     document.body.appendChild(bar);
     var ticking = false;

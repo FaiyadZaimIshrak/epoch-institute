@@ -34,7 +34,21 @@ const KINDS = {
     'its origins, its great ages, who ruled it, life in the city, its sieges and disasters'],
   battle: ['Battles in History: {n} Battles with Their Fields in Motion', 'Battles', 'battles',
     'the two sides, how it went and what followed, with a moving plan of the field'],
+  fiction: ['History in Fiction and Art: {n} Novels, Plays, Films and Paintings', 'History in Fiction and Art', 'novels, plays, films, series, operas, paintings and comics that tell real history',
+    'the real history behind it, what it changes, how it was made and how it was received'],
 };
+// History in Fiction and Art (Dec 2026) is grouped by the age the work tells (its setIn), not by region, and can be
+// narrowed to one form; Kids mode lists only the works marked for children (kids 1)
+const AGES = [['ancient', 'The ancient world', -1e9, 499], ['medieval', 'The Middle Ages', 500, 1499], ['early-modern', '1500 to 1799', 1500, 1799],
+  ['nineteenth', 'The nineteenth century', 1800, 1899], ['twentieth', 'The twentieth century', 1900, 1e9]];
+const FORMS = [['novel', 'Novels'], ['play', 'Plays'], ['film', 'Films and series', 'series'], ['opera', 'Operas and musicals', 'musical'], ['painting', 'Paintings'], ['comic', 'Comics'], ['epic', 'Epics']];
+const formOf = f => (FORMS.find(x => x.includes(f)) || ['other'])[0];
+const FORMWORD = { novel: 'Novel', play: 'Play', film: 'Film', series: 'Television series', opera: 'Opera', musical: 'Musical', painting: 'Painting', comic: 'Comic', epic: 'Epic' };
+const yr = y => y < 0 ? -y + ' BCE' : String(y);
+const ficTp = e => FORMWORD[e.form] + ', ' + SD.profileSpanText(e) + (e.setIn ? ' · tells ' + (e.setIn[0] === e.setIn[1] ? yr(e.setIn[0]) : yr(e.setIn[0]) + (e.setIn[0] < 0 && e.setIn[1] > 0 ? ' BCE' : '') + '–' + yr(e.setIn[1])).replace(' BCE BCE', ' BCE') : '');
+const FICJS = '<script>(function(){var bs=document.querySelectorAll(".kx-forms button");for(var i=0;i<bs.length;i++)bs[i].addEventListener("click",function(){var f=this.getAttribute("data-f");' +
+  'for(var j=0;j<bs.length;j++)bs[j].setAttribute("aria-pressed",bs[j]===this?"true":"false");var li=document.querySelectorAll("main .kx-fic li");for(var k=0;k<li.length;k++)li[k].hidden=!!f&&li[k].getAttribute("data-form")!==f;' +
+  'var g=document.querySelectorAll("main .kx-fic");for(var m=0;m<g.length;m++)g[m].hidden=!g[m].querySelector("li:not([hidden])")})})();</script>\n';
 const T = read('encyclopedia/wars'), h1 = T.indexOf('</head>'), m0 = T.indexOf('<main'), m1 = T.indexOf('</main>');
 if (h1 < 0 || m0 < 0 || m1 < 0) throw new Error('encyclopedia/wars is not built');
 const head0 = T.slice(0, h1), tail = T.slice(m1);   // with enc-page.js, which draws the header from body[data-nav]
@@ -80,18 +94,27 @@ for (const [kind, [title0, h, what, holds]] of Object.entries(KINDS)) {
     .split(SITE + '/encyclopedia/wars').join(url)
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>');
   if (head.includes('Wars of History') || !head.includes('<link rel="canonical" href="' + url + '">')) throw new Error(kind + ': the head still holds the template\'s words');
-  const groups = regions.map(r => { const g = list.filter(e => e.region === r).sort((a, b) => SD.profileSpan(a)[0] - SD.profileSpan(b)[0] || a.name.localeCompare(b.name));
+  const FIC = kind === 'fiction';
+  const groups = FIC ? AGES.map(([id, label, a, b]) => { const g = list.filter(e => e.setIn && e.setIn[0] >= a && e.setIn[0] <= b).sort((x, y) => x.setIn[0] - y.setIn[0] || x.name.localeCompare(y.name));
+    if (!g.length) return '';
+    return '<section class="ref-group kx-fic" id="' + id + '"><h2>' + esc(label) + ' <span class="n">' + g.length + '</span></h2><ul class="enc-seealso">' +
+      g.map(e => '<li data-form="' + formOf(e.form) + '"' + (e.kids ? '' : ' data-kids="0"') + '><a href="' + SD.profileUrl(e) + '">' + thumb(e) + '<span><span class="nm">' + esc(e.name) + '</span><span class="tp">' + esc(ficTp(e)) + '</span></span></a></li>').join('') + '</ul></section>'; }).filter(Boolean)
+  : regions.map(r => { const g = list.filter(e => e.region === r).sort((a, b) => SD.profileSpan(a)[0] - SD.profileSpan(b)[0] || a.name.localeCompare(b.name));
     return '<section class="ref-group" id="' + regSlug(r) + '"><h2>' + esc(r) + ' <span class="n">' + g.length + '</span></h2><ul class="enc-seealso">' +
       g.map(e => '<li><a href="' + SD.profileUrl(e) + '">' + thumb(e) + '<span><span class="nm">' + esc(e.name) + '</span><span class="tp">' + esc(SD.profileSpanText(e)) + '</span></span></a></li>').join('') + '</ul></section>'; });
+  if (FIC && list.some(e => !e.setIn || !FORMWORD[e.form])) throw new Error('fiction: a work without setIn or a known form: ' + list.find(e => !e.setIn || !FORMWORD[e.form]).name);
+  const forms = FIC ? FORMS.filter(f => list.some(e => formOf(e.form) === f[0])) : [];
+  const navs = FIC ? '<nav class="ref-letters hs-regions" aria-label="Ages">' + groups.map(g => g.match(/id="([^"]+)"><h2>([^<]+)/)).map(m => '<a href="#' + m[1] + '">' + m[2].trim() + '</a>').join('') + '</nav>\n' +
+      '<p class="kx-forms" role="group" aria-label="Show one form"><button type="button" data-f="" aria-pressed="true">All</button>' + forms.map(f => '<button type="button" data-f="' + f[0] + '" aria-pressed="false">' + esc(f[1]) + '</button>').join('') + '</p>\n'
+    : (regions.length > 1 ? '<nav class="ref-letters hs-regions" aria-label="Regions">' + regions.map(r => '<a href="#' + regSlug(r) + '">' + esc(r) + '</a>').join('') + '</nav>\n' : '');
   const main = '<main id="main" class="enc-page ref-page">\n<div class="enc-wrap">\n' +
     '<nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li aria-current="page">' + esc(h) + '</li></ol></nav>\n' +
-    '<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">' + esc(h) + '</h1><p class="ref-lede">' + n + ' ' + esc(what) + ', region by region and oldest first. Each profile gives ' + esc(holds) + '. To see them as cards, on a timeline or with filters, open <a href="/profiles?kind=' + (kind === 'polity' ? 'polity' : kind) + '">All Profiles</a>.</p></header>\n' +
-    SURPRISE + mapOf(kind, list, h) +
-    (regions.length > 1 ? '<nav class="ref-letters hs-regions" aria-label="Regions">' + regions.map(r => '<a href="#' + regSlug(r) + '">' + esc(r) + '</a>').join('') + '</nav>\n' : '') +
+    '<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">' + esc(h) + '</h1><p class="ref-lede">' + n + ' ' + esc(what) + (FIC ? ', by the age they tell. Each page sets the work beside what happened, and gives ' : ', region by region and oldest first. Each profile gives ') + esc(holds) + '. To see them as cards, on a timeline or with filters, open <a href="/profiles?kind=' + (kind === 'polity' ? 'polity' : kind) + '">All Profiles</a>.</p></header>\n' +
+    SURPRISE + mapOf(kind, list, h) + navs +
     groups.join('\n') + '\n' +
     // every index links the others in the page itself: the menus are drawn in script, and four of these pages had no
     // static link from anywhere (the SEO audit of 26 Nov 2026)
-    '<p class="ref-note kx-others">Other profiles: ' + Object.entries(KINDS).filter(o => o[0] !== kind).map(o => '<a href="/' + SD.PROFILE_KINDS[o[0]].path + '/">' + esc(o[1][1]) + '</a>').join(' · ') + '.</p>\n</div>\n' + SURJS;
+    '<p class="ref-note kx-others">Other profiles: ' + Object.entries(KINDS).filter(o => o[0] !== kind).map(o => '<a href="/' + SD.PROFILE_KINDS[o[0]].path + '/">' + esc(o[1][1]) + '</a>').join(' · ') + '.</p>\n</div>\n' + SURJS + (FIC ? FICJS : '');
   const page = head + '</head>\n<body data-nav="profiles">\n\n\n' + main + tail, f = path.join(R, K.path, 'index');
   if (CHECK) { if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== page) { console.log('out of date: /' + K.path + '/'); bad++; } continue; }
   if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== page) { fs.writeFileSync(f, page); written++; }

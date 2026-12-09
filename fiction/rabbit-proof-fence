@@ -1,0 +1,173 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Rabbit-Proof Fence (2002): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Phillip Noyce's 2002 film of three Aboriginal girls taken from their families in 1931 who walked home. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Rabbit-Proof Fence (2002): The Real History, Fact and Fiction">
+<meta property="og:description" content="Phillip Noyce's 2002 film of three Aboriginal girls taken from their families in 1931 who walked home. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/rabbit-proof-fence">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/rabbit-proof-fence.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/rabbit-proof-fence.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/rabbit-proof-fence">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Rabbit-Proof Fence"}]},{"@type":"Article","headline":"Rabbit-Proof Fence","description":"Phillip Noyce's 2002 film of three Aboriginal girls taken from their families in 1931 who walked home. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/rabbit-proof-fence","mainEntityOfPage":"https://the-epoch-institute.org/fiction/rabbit-proof-fence","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Rabbit-Proof Fence"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/rabbit-proof-fence.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Rabbit-Proof Fence</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Rabbit-Proof%20Fence.png" alt="Rabbit-Proof Fence" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Film · Oceania</p>
+        <h1 class="profile-detail-name">Rabbit-Proof Fence</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">2002</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Phillip Noyce, director and producer; Christine Olsen, screenwriter; Doris Pilkington Garimara, author of the book it adapts; Peter Gabriel, composer of the soundtrack</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">An Australian epic drama film of 2002, adapted from the book Follow the Rabbit-Proof Fence (1996)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">Jigalong, Perth and the Moore River Native Settlement in Western <a class="enc-link" href="/encyclopedia/australia">Australia</a>, 1931</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">Loosely based on the author's mother Molly Craig, her aunt Daisy Kadibil and their cousin Gracie, taken to the Moore River Native Settlement in 1931 under the child removal policy</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The girls' walk of nine weeks along the rabbit-proof fence; Kenneth Branagh as A. O. Neville; David Gulpilil as the tracker Moodoo; Peter Gabriel's score; the debate in <a class="enc-link" href="/encyclopedia/australia">Australia</a> over the Stolen Generations</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The film follows three girls who escaped from the Moore River Native Settlement in 1931 and walked home along the rabbit-proof fence, based on the story of the author's own mother.</li><li>Its Fact and Fiction points are largely about how closely it follows the record of the child removal policy, which ran between approximately 1905 and 1967, and the debate that followed its release.</li><li>The book was written by Doris Pilkington Garimara, who was herself removed from her mother as a small child and was not reunited with her until she was 25.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Doris Pilkington Garimara, whose book the film adapts, was herself taken to Moore River at the age of three or four and did not see her mother again until she was 25. When they met she could no longer speak her native language.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1869</span><span class="rf-text">Victoria's Aboriginal Protection Act becomes the earliest law to authorise removing Aboriginal children from their parents</span></li><li><span class="rf-year">1905</span><span class="rf-text">Western <a class="enc-link" href="/encyclopedia/australia">Australia</a>'s Aborigines Act makes all Aboriginal children legal wards of the state</span></li><li><span class="rf-year">1918</span><span class="rf-text">The Moore River Native Settlement opens in Western <a class="enc-link" href="/encyclopedia/australia">Australia</a> under the Chief Protector A. O. Neville</span></li><li><span class="rf-year">1931</span><span class="rf-text">Three Aboriginal girls run away from Moore River; the book and film tell the story of their walk home</span></li><li><span class="rf-year">1996</span><span class="rf-text">Doris Pilkington Garimara publishes Follow the Rabbit-Proof Fence</span></li><li><span class="rf-year">2002</span><span class="rf-text">Phillip Noyce's film Rabbit-Proof Fence is released and wins the Australian Film Institute award for Best Film</span></li><li><span class="rf-year">2005</span><span class="rf-text">The British Film Institute lists the film among 50 films one should see by the age of 14</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>The film opens in 1931 in Jigalong, Western <a class="enc-link" href="/encyclopedia/australia">Australia</a>, a town on the northern part of the No. 1 Fence, part of Australia's rabbit-proof fence. Two sisters, 14-year-old Molly and 8-year-old Daisy, and their 10-year-old cousin Gracie live there with their Aboriginal families. In <a class="enc-link" href="/encyclopedia/perth">Perth</a>, the official Protector of Western Australian Aborigines, A. O. Neville, signs an order to move the three girls to the Moore River Native Settlement, because they have Aboriginal mothers and white fathers. A local constable, Riggs, takes them from their families. At the settlement they sleep in a large dormitory, are forbidden to speak their own language, are made to pray as Christians and face corporal punishment. During a thunderstorm Molly leads the other two out, and they follow the fence north, pursued by the Aboriginal tracker Moodoo. Some people help them on the way. Gracie is drawn away by word that her mother is waiting at Wiluna and is recaptured. Molly and Daisy reach home after nine weeks and hide in the desert with their mother and grandmother. An epilogue with recent footage of Molly and Daisy says that Gracie died before she could return to Jigalong.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <div class="profile-section-body"><p>From the later nineteenth century Australian colonies and states passed laws that allowed the removal of mixed-race Aboriginal children from their families. Victoria's acts of 1869 and 1886 were the first, and an 1899 regulation expressly permitted the removal of Aboriginal children. In Western <a class="enc-link" href="/encyclopedia/australia">Australia</a> the Aborigines Act 1905 removed the legal guardianship of Aboriginal parents and made all their children wards of the state, so the government needed no parental permission. Policemen and other agents had the power to take babies and children of mixed descent from their mothers and place them in institutions. The removals ran between approximately 1905 and 1967, and in some places into the 1970s. The children are now called the Stolen Generations.</p><p>Documents of the time show an assumption that Aboriginal peoples were dying out. A. O. Neville, Chief Protector of Aborigines for Western Australia, held with others as late as 1930 that mixed-race children could be trained to work and over generations assimilated into white society. The Moore River Native Settlement opened in 1918 under his authority. It practised strict segregation of the sexes and a dormitory system, and residents could not leave without written permission. Absconding was common, and a small number of Aboriginal men were employed as trackers to bring back those who left. By 1933 more than 500 people lived there. Between 1918 and 1952, 346 deaths were recorded at the settlement, 42 per cent of them of children aged one to five.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>Where the film follows the record: it shows Neville intending that mixed-race children be trained as labourers and servants and in time marry whites. The history records Neville's belief, held as late as 1930, that such children could be trained to work and assimilated over generations, and records that boys were generally trained as agricultural labourers and girls as domestic servants.</p><p>In the film a constable, Riggs, takes the girls from their families on Neville's order. Under Western <a class="enc-link" href="/encyclopedia/australia">Australia</a>'s Aborigines Act 1905 all Aboriginal children were wards of the state, so no parental permission was needed, and policemen had the power to take children of mixed descent to institutions.</p><p>The film shows a dormitory, a ban on the girls' own language, punishment of those who run away, and a tracker sent after them. The history records the dormitory system at Moore River, punishment for speaking Indigenous languages in such institutions, and Aboriginal men employed as trackers to bring back absconders.</p><p>The accuracy of the film was disputed in Australia. The commentators Piers Akerman and Andrew Bolt criticised it, and Bolt described numerous disparities between the film and the book; Doris Pilkington Garimara replied that he had misquoted her, and Christine Olsen wrote a detailed response. The historian Keith Windschuttle wrote in The Fabrication of Aboriginal History that Molly and the other two girls had been removed for their own welfare and that the two older girls had been sexually involved with white men. Noyce and Olsen said his research was incomplete, and Pilkington Garimara denied the claim, calling it a distortion of history. Robert Manne accused Bolt of historical denialism.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>The film is adapted from Follow the Rabbit-Proof Fence (1996) by Doris Pilkington Garimara, an Aboriginal Australian author. It is the second book of her trilogy on her family's stories; the others are Caprice: A Stockman's Daughter (1991) and Under the Wintamarra Tree (2002). The author was herself removed from her mother at the age of three or four and reared at the Moore River settlement. She was not reunited with her mother until she was 25, and for all those years believed that her mother had given her away.</p><p>Phillip Noyce directed and produced the film from a screenplay by Christine Olsen. The British producer Jeremy Thomas was executive producer and sold it internationally through his company HanWay Films. Everlyn Sampi played Molly, Tianna Sansbury Daisy and Laura Monaghan Gracie, with Kenneth Branagh as Neville, David Gulpilil as the tracker Moodoo and Jason Clarke as Constable Riggs. The soundtrack, released as Long Walk Home: Music from the Rabbit-Proof Fence, is by Peter Gabriel, and the still photographs in the film were made by the Aboriginal photographer Mervyn <a class="enc-link" href="/encyclopedia/bishop">Bishop</a>. Noyce said: "If drama comes from conflict, there's no greater conflict in Australian history than the conflict between Indigenous Australians and white settlers." The filmmaker also said the film was meant primarily as a drama rather than a political or historical statement.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The film stirred controversy in <a class="enc-link" href="/encyclopedia/australia">Australia</a> over the government's historical policy of removing mixed-race Aboriginal children from their families. Eric Abetz, a government minister, announced the publication of a leaflet criticising the film's portrayal of the treatment of Indigenous Australians and demanded an apology from the filmmakers. Noyce suggested that the government should instead apologise to the many Indigenous people affected by the removal policy. Olsen attributed the angry response of some of the public to the fact that the film was based on events that were "demonstrably true" and well documented.</p><p>Critics were generally favourable. David Stratton of SBS gave it four stars out of five and called it a "bold and timely film about the stolen generations".</p><p>At the 2002 Australian Film Institute Awards it won Best Film, Best Original Music Score and Best Sound, and the Film Critics Circle of Australia named Noyce Best Director and Olsen's script the best adapted screenplay. Everlyn Sampi won Best Actress at the Inside Film Awards. The National Board of Review gave Noyce its Best Director award and the film its Freedom of Expression Award, and it won audience awards at festivals including Aspen, <a class="enc-link" href="/encyclopedia/edinburgh">Edinburgh</a>, Leeds and <a class="enc-link" href="/encyclopedia/durban">Durban</a>. Peter Gabriel's score was nominated for a Golden Globe in 2003.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>In 2005 the British Film Institute included the film in its list of 50 films one should see by the age of 14. The debate it set off in <a class="enc-link" href="/encyclopedia/australia">Australia</a>, between the filmmakers, a government minister, commentators and historians, was itself part of the wider argument over how the removals should be described.</p><p>The film is one of a number of Australian works on the Stolen Generations. The documentary Lousy Little Sixpence (1983) was the first film to deal with the subject. Later works include Jane Harrison's play Stolen (1998), the film The Sapphires (2012) and Archie Roach's song "Took the Children Away" (1990). Jack Davis's play Kullark, in which an Aboriginal man is forcibly moved to the settlement and tries repeatedly to escape, and Anna Haebich's book Broken Circles are among the works that tell of life at Moore River. The book and the film both tell the story of the three girls who ran away from the settlement in 1931.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Rabbit-Proof Fence is Phillip Noyce's 2002 film of three Aboriginal girls taken to the Moore River Native Settlement in 1931 and their walk home along the rabbit-proof fence. It is based on Doris Pilkington Garimara's book about her mother, and it drew a public dispute in <a class="enc-link" href="/encyclopedia/australia">Australia</a> over its accuracy.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="rabbit-proof-fence"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Moore River Native Settlement opens in Western Australia under the Chief Protector A. O. Neville","o":["1869","1905","2005","1918"],"a":3,"w":"1918: The Moore River Native Settlement opens in Western Australia under the Chief Protector A. O. Neville."},{"p":"Which came first?","q":"","o":["Western Australia's Aborigines Act makes all Aboriginal children legal wards of the state","Doris Pilkington Garimara publishes Follow the Rabbit-Proof Fence"],"a":0,"w":"1905: Western Australia's Aborigines Act makes all Aboriginal children legal wards of the state · 1996: Doris Pilkington Garimara publishes Follow the Rabbit-Proof Fence."},{"p":"In which year?","q":"Doris Pilkington Garimara publishes Follow the Rabbit-Proof Fence","o":["1996","1905","2005","1918"],"a":0,"w":"1996: Doris Pilkington Garimara publishes Follow the Rabbit-Proof Fence."},{"p":"Which came first?","q":"","o":["Phillip Noyce's film Rabbit-Proof Fence is released and wins the Australian Film Institute award for Best Film","Three Aboriginal girls run away from Moore River; the book and film tell the story of their walk home"],"a":1,"w":"2002: Phillip Noyce's film Rabbit-Proof Fence is released and wins the Australian Film Institute award for Best Film · 1931: Three Aboriginal girls run away from Moore River; the book and film tell the story of their walk home."},{"p":"In which year?","q":"Three Aboriginal girls run away from Moore River; the book and film tell the story of their walk home","o":["1996","1918","1931","1869"],"a":2,"w":"1931: Three Aboriginal girls run away from Moore River; the book and film tell the story of their walk home."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/hero-2002-film"><img src="/logos/thumbs/Hero%20(2002%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hero (2002 film)</span><span class="related-card-dates">2002</span></a><a class="related-card" href="/fiction/gladiator-2000-film"><img src="/logos/thumbs/Gladiator%20(2000%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Gladiator (2000 film)</span><span class="related-card-dates">2000</span></a><a class="related-card" href="/fiction/hotel-rwanda"><img src="/logos/thumbs/Hotel%20Rwanda.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hotel Rwanda</span><span class="related-card-dates">2004</span></a><a class="related-card" href="/fiction/persepolis-comics"><img src="/logos/thumbs/Persepolis%20(comics).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Persepolis (comics)</span><span class="related-card-dates">2000–2003</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/hero-2002-film"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Hero%20(2002%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hero (2002 film)</span><span class="related-card-dates">2002</span></a><a class="related-card" href="/fiction/hotel-rwanda"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Hotel%20Rwanda.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hotel Rwanda</span><span class="related-card-dates">2004</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Rabbit-Proof Fence",slug="rabbit-proof-fence",url="https://the-epoch-institute.org/fiction/rabbit-proof-fence";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Rabbit-Proof Fence on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/rabbit-proof-fence #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/rabbit-proof-fence"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Rabbit-Proof Fence",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Rabbit-Proof Fence",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>
