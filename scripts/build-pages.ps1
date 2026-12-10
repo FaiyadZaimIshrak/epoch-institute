@@ -3173,11 +3173,15 @@ for ($songI = 0; $songI -lt $SONGS.Count; $songI++) {
   if ($sg['genius'] -and -not $sg['text'] -and -not $sg['withheld']) {
     $sgG = $sg['genius']
     $sgGE = $sg['geniusEn']
-    # Genius's English translation of a song not sung in English (genius-en.tsv), shown the same way, beside the lyrics
-    [void]$sb.Append('<div class="sg-genius"><div class="sg-genius-btns"><button type="button" class="sg-genius-btn" data-genius="' + [int]$sgG['id'] + '" data-what="Lyrics">Show the lyrics from Genius</button>' +
-      $(if ($sgGE) { '<button type="button" class="sg-genius-btn sg-genius-btn-en" data-genius="' + [int]$sgGE['id'] + '" data-what="English translation">Show the English translation from Genius</button>' } else { '' }) +
-      '</div><div class="sg-genius-frames"></div><p class="sg-genius-note">Genius shows the ' + $(if ($sgGE) { 'lyrics and their translation' } else { 'lyrics' }) + ' in its own frame, under its own licence: nothing loads from Genius until you press a button. <a href="' + (Hx ([string]$sgG['url'])) + '" target="_blank" rel="noopener">The song on Genius</a>' +
-      $(if ($sgGE) { ' &middot; <a href="' + (Hx ([string]$sgGE['url'])) + '" target="_blank" rel="noopener">its English translation</a>' } else { '' }) + '.</p></div>')
+    # Genius's English translation of a song not sung in English (genius-en.tsv), shown the same way, beside the lyrics.
+    # Since 10 Dec 2026 (the user: "instead of keeping a collapsible window or something that is different to the other
+    # lyrics") the words stand open like the printed ones: column heads as .sg-lyrics has them, Genius's official embed in
+    # each column (songs.js loads it as the section nears the screen; without scripts the link to Genius stays), credited.
+    $sgUrl = Hx ([string]$sgG['url'])
+    [void]$sb.Append('<div class="sg-genius' + $(if ($sgGE) { ' sg-genius-2' } else { '' }) + '"><div class="sg-colhead sg-genius-head"><span class="sg-o">Words</span>' + $(if ($sgGE) { '<span class="sg-e">English</span>' } else { '' }) + '</div>' +
+      '<div class="sg-genius-frames"><div class="sg-genius-slot" data-genius="' + [int]$sgG['id'] + '" data-what="Lyrics"><a class="sg-genius-fallback" href="' + $sgUrl + '" target="_blank" rel="noopener">The lyrics on Genius</a></div>' +
+      $(if ($sgGE) { '<div class="sg-genius-slot" data-genius="' + [int]$sgGE['id'] + '" data-what="English translation"><a class="sg-genius-fallback" href="' + (Hx ([string]$sgGE['url'])) + '" target="_blank" rel="noopener">The English translation on Genius</a></div>' } else { '' }) +
+      '</div><p class="sg-genius-note">Lyrics' + $(if ($sgGE) { ' and English translation' } else { '' }) + ' from <a href="' + $sgUrl + '" target="_blank" rel="noopener">Genius</a>, shown through Genius&#8217;s own embed under its licence.</p></div>')
   }
   [void]$sb.Append("</section>`n</div>`n")
   $v = $sg['video']
@@ -3239,7 +3243,7 @@ if ($songHeldN) { $songNoneParts.Add([string]$songHeldN + ' withheld, the page s
 $songNoneTxt = $(if ($songNone) { 'The other ' + $songNone + ' have no words here yet (' + ($songNoneParts -join ', ') + '). ' } else { '' })
 [void]$ib.Append('<main id="main" class="sg-page sg-index ref-page">' + "`n<div class=`"sg-wrap`">`n" + $crumb[0] + "`n")
 [void]$ib.Append('<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">Songs in History</h1><p class="ref-lede">' + $SONGS.Count + ' songs that people have sung and handed down, in ' + $songLangs + ' languages, from a Sumerian hymn to the goddess of beer, copied about 1800 BCE, to songs of the last years of apartheid and of the Cold War. Each gives who made it, where and in what language, its story, what it says and the songs it led to.</p>' +
-  '<p class="ref-lede sg-lede-words">The words of <b>' + $songW + '</b> are printed here, imported from free editions and never typed: in the original and, for the songs not in English, romanized and translated line by line. For <b>' + $songG + '</b> more, still in copyright or with no free edition yet, Genius shows the lyrics at the press of a button' + $(if ($songGE) { ' (and, for ' + $songGE + ' not sung in English, its English translation)' } else { '' }) + ', under its own licence. ' +
+  '<p class="ref-lede sg-lede-words">The words of <b>' + $songW + '</b> are printed here, imported from free editions and never typed: in the original and, for the songs not in English, romanized and translated line by line. For <b>' + $songG + '</b> more, still in copyright or with no free edition yet, the lyrics on the song&#8217;s page come from Genius' + $(if ($songGE) { ' (and, for ' + $songGE + ' not sung in English, its English translation)' } else { '' }) + ', under its own licence. ' +
   $songNoneTxt +
   '<b>' + $songV + '</b> have a performance to listen to.</p></header>' + "`n")
 # filters: words in the name, type, era, region, with words, with a performance (songs.js; without it every song shows)

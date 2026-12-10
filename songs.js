@@ -29,13 +29,14 @@
   // wears the site's own colours and fonts (read from the page's tokens, so both themes and Kids mode), restyled again
   // when the reader switches theme or Kids mode; Genius's name and its link to the song stay as they are.
   var gFrames = [];
-  function gTheme() {
+  // the words in the colours of the printed ones: the original in gold, a translation in the text colour (en)
+  function gTheme(en) {
     var cs = getComputedStyle(document.documentElement), v = function (k) { return cs.getPropertyValue(k).trim(); };
     var face = function (fam, file, w, style) { return '@font-face{font-family:"' + fam + '";font-style:' + (style || 'normal') + ';font-weight:' + w + ';font-display:swap;src:url(/fonts/' + file + '.woff2) format("woff2")}'; };
     return face('Crimson Pro', 'crimson-pro-normal-latin', '200 900') + face('Crimson Pro', 'crimson-pro-italic-latin', '200 900', 'italic') + face('Cinzel', 'cinzel-normal-latin', '400 900') +
       face('Nunito', 'nunito-normal-latin', '200 1000') + face('Baloo 2', 'baloo-2-latin', '400 800') +
-      'html,body{margin:0;padding:0;background:' + v('--surface') + ';color:' + v('--text') + ';font-family:' + v('--font-text') + ';font-size:18px;line-height:1.65}' +
-      'body{padding:18px 22px}' +
+      'html,body{margin:0;padding:0;background:' + v('--bg') + ';color:' + v(en ? '--text' : '--gold-light') + ';font-family:' + v('--font-text') + ';font-size:' + (en ? 18 : 19) + 'px;line-height:1.65}' +
+      'body{padding:0 2px}' +
       // every element of the embed: no backgrounds, borders or colours of its own (the :not(#ep) lifts these over the embed's own rules)
       'body *:not(#ep){background:transparent!important;background-image:none!important;color:inherit!important;border-color:' + v('--border') + '!important;box-shadow:none!important;text-shadow:none!important;font-family:inherit!important}' +
       'body a:not(#ep),body a:not(#ep) *{color:' + v('--gold-light') + '!important;text-decoration-color:' + v('--gold') + '!important}' +
@@ -44,27 +45,34 @@
       'body img:not(#ep){max-width:72px!important;height:auto!important;border-radius:6px}' +
       'body hr:not(#ep){border:0!important;border-top:1px solid ' + v('--border') + '!important}';
   }
-  function gPaint(f) { try { var d = f.contentDocument; if (!d || !d.head) return; var s = d.getElementById('ep-theme'); if (!s) { s = d.createElement('style'); s.id = 'ep-theme'; } s.textContent = gTheme(); d.head.appendChild(s);
+  function gPaint(f) { try { var d = f.contentDocument; if (!d || !d.head) return; var s = d.getElementById('ep-theme'); if (!s) { s = d.createElement('style'); s.id = 'ep-theme'; } s.textContent = gTheme(f.getAttribute('data-en')); d.head.appendChild(s);
     // the loading line goes once the embed has drawn beside it (kept if the embed writes into it instead)
     var l = d.querySelector('.rg_embed_link'); if (l && l.getAttribute('data-ep-wait') && l.textContent === l.getAttribute('data-ep-wait') && [].some.call(d.body.children, function (c) { return c !== l && !/^(SCRIPT|STYLE|LINK)$/.test(c.tagName); })) l.hidden = true;
-    f.style.background = getComputedStyle(document.documentElement).getPropertyValue('--surface'); } catch (e) {} }
+    f.style.background = getComputedStyle(document.documentElement).getPropertyValue('--bg'); } catch (e) {} }
   new MutationObserver(function () { gFrames.forEach(gPaint); }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'data-kids'] });
-  $$('.sg-genius-btn').forEach(function (b) {
-    var box = b.closest('.sg-genius'), slot = box && box.querySelector('.sg-genius-frames');
-    b.addEventListener('click', function () {
-      var id = parseInt(b.getAttribute('data-genius') || box.getAttribute('data-genius'), 10); if (!id) return;
-      var what = b.getAttribute('data-what') || 'Lyrics';
-      var f = document.createElement('iframe'); f.className = 'sg-genius-frame'; f.title = what + ' from Genius';
-      f.srcdoc = '<!doctype html><html><head><meta charset="utf-8"><base target="_blank"><style id="ep-theme">' + gTheme() + '</style></head><body>' +
-        '<div id="rg_embed_link_' + id + '" class="rg_embed_link" data-song-id="' + id + '" data-ep-wait="Loading from Genius…">Loading from Genius&hellip;</div>' +
-        '<script crossorigin src="https://genius.com/songs/' + id + '/embed.js"></script></body></html>';
-      if (slot) { slot.appendChild(f); b.hidden = true; } else b.replaceWith(f);
-      gFrames.push(f);
-      // the embed adds its own styles as it loads: the site's are put back after them, and the frame grows to the lyrics
-      var n = 0, fit = function () { gPaint(f); try { var h = f.contentDocument && f.contentDocument.body.scrollHeight; if (h) f.style.height = (h + 2) + 'px'; } catch (e) {} if (++n < 40) setTimeout(fit, 500); };
-      f.addEventListener('load', fit);
-    });
-  });
+  // Since 10 Dec 2026 the words stand open like the printed ones: each column (.sg-genius-slot) loads its embed as the
+  // section comes within a screen of view, with no button; the link to Genius stays until the frame has drawn.
+  function gLoad(slot) {
+    if (slot.getAttribute('data-on')) return; slot.setAttribute('data-on', '1');
+    var id = parseInt(slot.getAttribute('data-genius'), 10); if (!id) return;
+    var what = slot.getAttribute('data-what') || 'Lyrics';
+    var f = document.createElement('iframe'); f.className = 'sg-genius-frame'; f.title = what + ' from Genius';
+    if (/English/.test(what)) f.setAttribute('data-en', '1');
+    f.srcdoc = '<!doctype html><html><head><meta charset="utf-8"><base target="_blank"><style id="ep-theme">' + gTheme(f.getAttribute('data-en')) + '</style></head><body>' +
+      '<div id="rg_embed_link_' + id + '" class="rg_embed_link" data-song-id="' + id + '" data-ep-wait="Loading from Genius…">Loading from Genius&hellip;</div>' +
+      '<script crossorigin src="https://genius.com/songs/' + id + '/embed.js"></script></body></html>';
+    slot.appendChild(f); gFrames.push(f);
+    // the embed adds its own styles as it loads: the site's are put back after them, and the frame grows to the lyrics
+    var n = 0, fit = function () { gPaint(f); try { var h = f.contentDocument && f.contentDocument.body.scrollHeight; if (h > 60) { f.style.height = (h + 2) + 'px'; slot.classList.add('is-drawn'); } } catch (e) {} if (++n < 40) setTimeout(fit, 500); else if (!slot.classList.contains('is-drawn')) slot.classList.add('is-failed'); };
+    f.addEventListener('load', fit);
+  }
+  var gSlots = $$('.sg-genius-slot');
+  if (gSlots.length) {
+    if ('IntersectionObserver' in window) {
+      var gIo = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { gIo.unobserve(e.target); gLoad(e.target); } }); }, { rootMargin: '900px 0px' });
+      gSlots.forEach(function (s) { gIo.observe(s); });
+    } else gSlots.forEach(gLoad);
+  }
   var shows = $$('.sg-show button');
   if (shows.length) {
     var hidden = get('epoch-song-cols', {}) || {};

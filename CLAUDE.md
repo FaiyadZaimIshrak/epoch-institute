@@ -4525,6 +4525,14 @@ explanation. Now each has a sentence of the facts behind it, from the profile's 
 - **Lyrics from Genius, asked the same day and declined:** about 70 of the 90 Genius songs are in copyright, and Genius
   shows lyrics under licences from their publishers; its English translations are its contributors' own work. Neither is
   open data. The rule of Songs in History stands (LYRICS-SOURCES.md): words printed only from public-domain editions.
+  The user then asked that the Genius words not sit behind a button or in a box unlike the other lyrics. Since then the
+  song page's "The words" shows Genius's official embed OPEN (build-pages.ps1: div.sg-genius with .sg-colhead column
+  heads "Words" / "English", a .sg-genius-slot per embed, the credit line "Lyrics from Genius, shown through Genius's own
+  embed under its licence"); songs.js gLoad loads each slot as it comes within 900 px of view (IntersectionObserver), in
+  the printed lyrics' colours (original gold, translation the text colour; gTheme(en)), side by side from 760 px. The
+  link to Genius shows until the embed has drawn; after 20 s without words the slot shrinks to it (.is-failed). /privacy
+  says the words load from genius.com as the reader reaches them. Genius refuses headless browsers and scripts (403): a
+  test of the drawn embed needs a visible Edge window (no --headless).
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

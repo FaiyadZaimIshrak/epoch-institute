@@ -4767,16 +4767,25 @@ html[data-kids="1"] .page-useful { display: none; }
 .sg-nowords { padding: 14px 18px; border: 1px dashed rgba(var(--gold-rgb), 0.45); border-radius: var(--radius); font-size: 17px !important; color: var(--muted) !important; }
 .sg-caution { margin: 0 0 16px !important; padding: 12px 16px; border-left: 3px solid var(--gold); background: var(--surface); border-radius: var(--radius); font-family: var(--font-ui); font-size: 15px !important; line-height: 1.55; color: var(--text); }
 .sg-genius { margin: 14px 0 0; }
-.sg-genius-btns { display: flex; flex-wrap: wrap; gap: 10px; }
-.sg-genius-frames { display: grid; gap: 14px; }
-.sg-genius-frames:not(:empty) { margin-top: 12px; }
-.sg-genius-btn { min-height: 44px; padding: 10px 18px; font-family: var(--font-ui); font-size: 15px; font-weight: 600; color: var(--bg); background: var(--gold); border: 1px solid var(--gold); border-radius: 999px; cursor: pointer; }
-.sg-genius-btn:hover { filter: brightness(1.08); }
-.sg-genius-btn-en { color: var(--gold); background: transparent; }
-.sg-genius-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-.sg-genius-note { margin: 8px 0 0 !important; font-family: var(--font-ui); font-size: 13px !important; line-height: 1.5; color: var(--muted); }
-.sg-genius-note a { color: var(--gold); }
-.sg-genius-frame { display: block; width: 100%; min-height: 160px; border: 1px solid rgba(var(--gold-rgb), 0.45); border-left: 3px solid var(--gold); border-radius: var(--radius); background: var(--surface); }
+/* the words from Genius stand open like the printed ones (10 Dec 2026): the column heads of .sg-lyrics, one column per
+   embed, side by side from 760 px; each column keeps a lyric's height while its embed loads, so nothing below moves */
+.sg-genius-frames { display: grid; gap: 22px 26px; }
+@media (min-width: 760px) { .sg-genius-2 .sg-genius-frames { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.sg-genius:not(.sg-genius-2) .sg-genius-head { grid-auto-columns: auto; }
+@media (max-width: 759px) { .sg-genius-2 .sg-genius-head { display: none; } }
+.sg-genius-slot { position: relative; min-width: 0; min-height: 420px; }
+.sg-genius-slot.is-drawn { min-height: 0; }
+.sg-genius-fallback { position: absolute; top: 0; left: 0; font-family: var(--font-ui); font-size: 15px; color: var(--gold); }
+.sg-genius-slot.is-drawn .sg-genius-fallback { display: none; }
+.sg-genius-note { margin: 10px 0 0 !important; font-family: var(--font-ui); font-size: 13px !important; line-height: 1.5; color: var(--muted); }
+.sg-genius-note a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
+.sg-genius-frame { position: relative; display: block; width: 100%; min-height: 420px; border: 0; background: var(--bg); }
+.sg-genius-slot.is-drawn .sg-genius-frame { min-height: 0; }
+/* until the embed has drawn its words the link to Genius shows; if it never draws (Genius blocked, offline), after 20 s
+   the column shrinks to the link */
+.sg-genius-slot:not(.is-drawn) .sg-genius-frame { opacity: 0; }
+.sg-genius-slot.is-failed, .sg-genius-slot.is-failed .sg-genius-frame { min-height: 0; height: 0 !important; }
+.sg-genius-slot.is-failed { min-height: 28px; }
 /* the words: one row per line, the original, romanized and English side by side (a hidden column drops out of the grid) */
 .sg-show { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
 .sg-show button { font-family: var(--font-ui); font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 20px; border: 1px solid var(--border); background: none; color: var(--muted); cursor: pointer; }
