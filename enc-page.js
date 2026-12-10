@@ -4,7 +4,7 @@
 // MWJS_V likewise, of data/meanwhile.json and /meanwhile.js.
 (function () {
   var IDX_V = '630cc509f0';
-  var MW_V = 'cad72d12', MWJS_V = 'b31422fb';
+  var MW_V = '589f11bb', MWJS_V = 'b31422fb';
   var WT_V = '1547deed', WGLOBE_V = 'a9637d50b2';
   if (typeof initNav === 'function') initNav(document.body.getAttribute('data-nav') || '');
   else (function again(n) {   // shared-nav.js did not arrive (the host drops a connection now and then): ask for it again, twice

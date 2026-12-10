@@ -59,6 +59,7 @@
 <script src="scripts/profile-sameas.js"></script>
 <script src="scripts/profile-meta.js"></script>
 <script src="scripts/dyk-pics.js"></script>
+<script src="scripts/stats-why.js"></script>
 <script>
 // ── Encyclopedia links: gold, clickable mentions of encyclopedia entries ──────
 // Wikipedia convention: link the first mention of each entry per section, never inside tags,
@@ -411,6 +412,20 @@ function testHtml(emp) {
     '    </section>';
 }
 
+// The reasons behind the "Historical analysis" scores (scripts/stats-why.js, written by scripts/kinds/why/write-why.js
+// from the writers' sentences, each resting on the profile's own text): a folded list under the radar panel.
+function statsWhyHtml(empireName) {
+  var w = typeof STATS_WHY !== 'undefined' && STATS_WHY[empireName];
+  if (!w) return '';
+  return '<details class="stats-why" id="stats-why"><summary>Why these scores</summary>\n' +
+    '      <dl class="stats-why-list">' + w.map(function (r) {
+      return '<div><dt>' + esc(r[0]) + ' <span class="stats-why-n">' + r[1] + '</span></dt><dd>' + esc(r[2]) + '</dd></div>';
+    }).join('') + '</dl>\n' +
+    '      <p class="stats-why-note">Each score is out of ten, on the scale of every state in history: an editorial judgement, ' +
+    'not a measurement, given here with the facts of this profile it rests on. <a href="/method#scores">How the scores are made</a></p>\n' +
+    '    </details>';
+}
+
 // The picture of the "Did you know?" box (scripts/dyk-pics.js, written by scripts/tools/make-dyk-pics.js): an entry the
 // fact names, never one already on the page; linked to its entry (its credit is on /credits/).
 function dykFigure(empireName) {
@@ -637,6 +652,7 @@ factRows(name, emp) +
 (glanceOf(name) ? '    ' + glanceHtml(name) + '\n\n' : '') +
 '    ' + tocHtml(sectionKeys, profile, [].concat(glanceOf(name) ? [['at-a-glance', 'At a glance']] : [], isPolity ? [['empire-stats-panel', 'Historical analysis'], ['timeline', 'Rise &amp; fall']] : (glanceOf(name) ? [['timeline', 'Timeline']] : []), hasFaithMap(emp) ? [['faith-map', 'Spread through the centuries']] : [], hasBattleMap(emp) ? [['how-it-was-fought', 'How it was fought']] : [], hasScribe(emp) ? [['write', 'Write in ' + esc(name)]] : []), tyHtml ? [['test-yourself', 'Test yourself']] : []) + '\n\n' +
 (isPolity ? '    <div id="empire-stats-panel" data-empire="'+esc(name)+'"></div>\n\n' : '') +
+(isPolity && statsWhyHtml(name) ? '    ' + statsWhyHtml(name) + '\n\n' : '') +
 '    ' + riseFallHtml(emp, name, isPolity) + '\n\n' +
 (hasFaithMap(emp) ? '    ' + faithMapHtml(emp) + '\n\n' : '') +
 (hasBattleMap(emp) ? '    ' + battleMapHtml(emp) + '\n\n' : '') +
@@ -661,7 +677,7 @@ noProfileNote + '\n' +
 '  </div>\n</main>\n\n' +
 '<script src="/shared-data.js">\x3C/script>\n' +
 '<script src="/shared-nav.js">\x3C/script>\n' +
-(isPolity ? '<script src="/epoch-stats.js?v=4">\x3C/script>\n' +
+(isPolity ? '<script src="/epoch-stats.js?v=5">\x3C/script>\n' +
 '<script src="/connections-map.js?v=15" defer>\x3C/script>\n' +
 '<script>window.addEventListener("load",function(){var el=document.getElementById("mini-cx"),sec=document.getElementById("connections");if(!el||!window.ConnectionsMap||!("IntersectionObserver" in window))return;sec.hidden=false;var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();ConnectionsMap.load().then(function(){if(!ConnectionsMap.degree(el.dataset.id)){sec.hidden=true;return;}ConnectionsMap.render(el,el.dataset.id,{compact:true,onSelect:function(id){location.href="/connections#"+id;}});});},{rootMargin:"600px"});io.observe(sec);});\x3C/script>\n' : '') +
 (hasFaithMap(emp) ? '<script>(function(){var el=document.querySelector(".faith-map[data-faith]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/faith-map.js";s.onload=function(){FaithMap.mount(el,el.getAttribute("data-faith"));};document.head.appendChild(s);};if(location.hash==="#faith-map"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"800px"});io.observe(el);})();\x3C/script>\n' : '') +

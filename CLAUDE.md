@@ -4502,6 +4502,30 @@ retellings. 65 works in wave 1, every region and form; Lagaan was a writer's ski
   did, and sw-test.js checks that a replaced emblem shows on the next load (it fails on the old sw.js). A reader whose
   browser holds a month-old copy and no service worker sees the new picture when that copy expires or on a hard reload.
 
+## Why these scores (10 Dec 2026; the user: "work on the justifications for the scores we put for relevant profiles")
+The eight "Historical analysis" scores of every state and empire profile (epoch-stats.js, the radar panel) had no
+explanation. Now each has a sentence of the facts behind it, from the profile's own text.
+- **Tools (scripts/kinds/why/):** stats-pack.js <work> (a pack per profile: scores, tags, years and the profile's sections,
+  takeaways, events and facts as plain text; batches of 15), WHY-GUIDE.md (the writers' brief: what each score weighs,
+  14-38 words, facts only from the pack, never an argument from silence: "no trade route is named" is a remark about our
+  text, not the past, and was false for the First Republic's victories), check-why.js (keys, length, banned words, dashes,
+  BC/AD, -ize, every proper name and number in the pack, "is named / is recorded / the record"), review-changes.js (the
+  writers' proposed score changes, with the median Longevity of profiles of a like span), changes.tsv (the 47 the editor
+  accepted of 66: only where the text states the fact; Longevity kept near that median), fixes.json (sentence fixes), and
+  write-why.js <work>, which writes scripts/stats-why.js (STATS_WHY {profile: [[label, score, sentence] x 8]}) and applies
+  changes.tsv to epoch-stats.js: the score, the overall (moved by the change over eight) and every rank.
+- **Ranks were wrong before:** 132 profiles shared a rank and the highest shown was #519 of 567. write-why.js sets them by
+  overall score, highest first (ties keep their old order). A new polity profile (merge-polity.js) should be followed by
+  write-why.js so ranks stay whole, and by a pack and a writer for its eight sentences.
+- **On the page:** generator.html statsWhyHtml, details.stats-why "Why these scores" under the panel (folded; the note
+  says the scores are an editorial judgement, not a measurement, and links /method#scores). /method has "How the scores
+  are made" (make-method.js). epoch-stats.js?v=5 on profiles, race and the generated pages.
+- Work folder %LOCALAPPDATA%\epoch-tools\why1 (pack/, out/, batch-*.tsv): 38 Sonnet writers, then two passes that
+  reworded 84 arguments from silence. Ottoman Egypt's Trade says plainly that the profile does not tell its trade.
+- **Lyrics from Genius, asked the same day and declined:** about 70 of the 90 Genius songs are in copyright, and Genius
+  shows lyrics under licences from their publishers; its English translations are its contributors' own work. Neither is
+  open data. The rule of Songs in History stands (LYRICS-SOURCES.md): words printed only from public-domain editions.
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).
