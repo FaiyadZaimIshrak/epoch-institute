@@ -6,7 +6,10 @@
 //   files with ?v= and fonts: from the cache when there (their addresses change when they do)
 //   pictures, emblems and data files (preview cards): the kept copy at once, refreshed behind it. Until Nov 2026 they
 //     were kept for good, so a picture replaced at the same address (or taken off a namesake) stayed in the reader's
-//     browser, and so did the preview cards, whose ?v= does not change with them
+//     browser, and so did the preview cards, whose ?v= does not change with them. Fetched past the browser's own cache
+//     (a conditional request: a 304 from Cloudflare): until 10 Dec 2026 the refresh came from that cache, which kept
+//     pictures a month, so the 105 emblems of History in Fiction and Art replaced on 10 Dec still showed their old
+//     letters to a reader who had seen them
 //   the files loaded without ?v= (shared.css, css/, shared-nav.js, enc-page.js …): checked with the network every time
 //     (a 304 from Cloudflare), the kept copy only when the network fails or takes over 3 seconds. Until 15 Nov 2026
 //     the kept copy came first and was refreshed behind it: after every deploy a new page was drawn with the
@@ -17,7 +20,7 @@
 // offline", which made the Institute look like the one blocking them). To retire it, deploy a sw.js that unregisters
 // itself (self.registration.unregister() in activate) - a browser checks this file at least daily.
 'use strict';
-const VERSION = '2026-12-07a';
+const VERSION = '2026-12-10a';
 // the site's icons, fetched again past the browser's cache when this version activates: browsers that saw the small-e
 // icon of 30 Nov - 1 Dec 2026 had it cached for a month or a year (the .htaccess rule that kept it so is gone)
 const ICONS = ['/favicon.ico', '/favicon.svg', '/favicon-192.png', '/apple-touch-icon.png', '/logo.png'];
@@ -72,7 +75,7 @@ async function cacheFirst(req) {
 }
 async function staleWhileRevalidate(e, req) {
   const c = await caches.open(FILES), hit = await c.match(req);
-  const fresh = fetchAgain(req).then(r => { if (r.ok && !r.redirected && r.type === 'basic') { c.put(req, r.clone()); trim(FILES, MAX_FILES); } return r; });
+  const fresh = fetchAgain(new Request(req.url, { cache: 'no-cache', credentials: 'same-origin' })).then(r => { if (r.ok && !r.redirected && r.type === 'basic') { c.put(req, r.clone()); trim(FILES, MAX_FILES); } return r; });
   if (hit) { e.waitUntil(fresh.catch(() => {})); return hit; }
   return fresh;
 }

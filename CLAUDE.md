@@ -4494,6 +4494,13 @@ retellings. 65 works in wave 1, every region and form; Lagaan was a writer's ski
     the best free picture: Hotel Rwanda (Kigali today), Things Fall Apart (Igbo people today).
 - **New tags in the menu (10 Dec 2026):** a tag no longer stands alone on a line: shared-nav.js glue() keeps the New tag
   with the last word of its title (span.nav-glue, nowrap); the Ideas item is "Fiction and Art" so it fits the 204 px column.
+- **A replaced picture shows on the next visit (10 Dec 2026):** after the deploy the user still saw the old letter
+  emblems on /fiction/: pictures were sent with max-age a month, and sw.js refreshed its kept copy from the browser's
+  own cache, so a picture replaced at the same address kept its old look for a month. Now pictures (png, jpeg, webp,
+  svg) are kept a day (root .htaccess) and sw.js (2026-12-10a) refreshes pictures and /data/ files with cache:
+  'no-cache' (a conditional request). scripts/tools/lib.js serve sends pictures with a month's max-age, as the live site
+  did, and sw-test.js checks that a replaced emblem shows on the next load (it fails on the old sw.js). A reader whose
+  browser holds a month-old copy and no service worker sees the new picture when that copy expires or on a hard reload.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

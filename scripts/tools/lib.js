@@ -18,7 +18,8 @@ function serve(port, opts = {}) {
         f = path.join(f, 'index');
       }
       if (!fs.existsSync(f)) { f = path.join(ROOT, '404.html'); rsp.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' }); return fs.createReadStream(f).pipe(rsp); }
-      const ext = path.extname(f), send = () => { rsp.writeHead(200, { 'Content-Type': ext ? (TYPES[ext] || 'application/octet-stream') : 'text/html; charset=utf-8' }); fs.createReadStream(f).pipe(rsp); };
+      // pictures go out with the long cache the live site once gave them (a month until 10 Dec 2026), so tests meet it
+      const ext = path.extname(f), send = () => { rsp.writeHead(200, Object.assign({ 'Content-Type': ext ? (TYPES[ext] || 'application/octet-stream') : 'text/html; charset=utf-8' }, /^.(png|jpe?g|webp|svg)$/.test(ext) ? { 'Cache-Control': 'public, max-age=2592000' } : {})); fs.createReadStream(f).pipe(rsp); };
       if (opts.fontDelay && ext === '.woff2') setTimeout(send, opts.fontDelay); else send();
     });
     srv.listen(port || 8765, 'localhost', () => res(srv));

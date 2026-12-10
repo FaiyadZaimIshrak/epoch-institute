@@ -44,6 +44,16 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; con
     await pg.goto(base + '/songs/arirang', { waitUntil: 'load' });
     ok(await pg.evaluate(() => getComputedStyle(document.body).outlineWidth === '7px'), 'a changed stylesheet shows on the next page load');
   } finally { fs.writeFileSync(cf, corig); }
+  // a picture replaced at the same address (the emblems of 10 Dec 2026): the kept copy at once, the new one the next time
+  const pf = path.join(require('./lib').ROOT, 'logos', 'thumbs', 'Gladiator (2000 film).png'), porig = fs.readFileSync(pf);
+  const size = () => pg.evaluate(() => fetch('/logos/thumbs/Gladiator%20(2000%20film).png').then(r => r.arrayBuffer()).then(b => b.byteLength));
+  try {
+    const s0 = await size(); await pg.waitForTimeout(500);
+    fs.writeFileSync(pf, Buffer.concat([porig, Buffer.alloc(100)]));
+    await size(); await pg.waitForTimeout(800);
+    const s2 = await size();
+    ok(s2 === s0 + 100, 'a replaced picture shows on the next load (' + s0 + ' then ' + s2 + ')');
+  } finally { fs.writeFileSync(pf, porig); }
   // online, but every request fails (a school's filter or firewall; here the server stopped): the offline page must not
   // say "offline", and its "Load this page directly" (sw=off) is left to the browser, which shows the network's own answer
   srv.close(); await pg.waitForTimeout(300);

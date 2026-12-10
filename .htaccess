@@ -83,17 +83,18 @@ AddType font/woff2 .woff2
 
 # Caching. Scripts and styles are referenced with ?v=N (cache-buster), so they can be kept for a year; the shared
 # files that generated pages load without ?v= are kept for 10 minutes and then refreshed in the background (block
-# below). HTML is always revalidated.
+# below). HTML is always revalidated. Pictures and emblems a day (a month until 10 Dec 2026: a picture replaced at the
+# same address, as the 105 emblems of History in Fiction and Art were, kept its old look in a reader's browser).
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresByType text/css                "access plus 1 month"
   ExpiresByType text/javascript         "access plus 1 year"
   ExpiresByType application/javascript  "access plus 1 year"
   ExpiresByType font/woff2              "access plus 1 year"
-  ExpiresByType image/png               "access plus 1 month"
-  ExpiresByType image/jpeg              "access plus 1 month"
-  ExpiresByType image/webp              "access plus 1 month"
-  ExpiresByType image/svg+xml           "access plus 1 month"
+  ExpiresByType image/png               "access plus 1 day"
+  ExpiresByType image/jpeg              "access plus 1 day"
+  ExpiresByType image/webp              "access plus 1 day"
+  ExpiresByType image/svg+xml           "access plus 1 day"
   ExpiresByType image/x-icon            "access plus 1 year"
   ExpiresByType application/json        "access plus 1 week"
   ExpiresByType application/xml         "access plus 1 day"
