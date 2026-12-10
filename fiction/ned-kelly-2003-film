@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Ned Kelly (2003 film): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Gregor Jordan's 2003 film of the bushranger Ned Kelly in the colony of Victoria, ending at Glenrowan. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Ned Kelly (2003 film): The Real History, Fact and Fiction">
+<meta property="og:description" content="Gregor Jordan's 2003 film of the bushranger Ned Kelly in the colony of Victoria, ending at Glenrowan. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/ned-kelly-2003-film">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/ned-kelly-2003-film.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/ned-kelly-2003-film.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/ned-kelly-2003-film">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Ned Kelly (2003 film)"}]},{"@type":"Article","headline":"Ned Kelly (2003 film)","description":"Gregor Jordan's 2003 film of the bushranger Ned Kelly in the colony of Victoria, ending at Glenrowan. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/ned-kelly-2003-film","mainEntityOfPage":"https://the-epoch-institute.org/fiction/ned-kelly-2003-film","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Ned Kelly (2003 film)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/ned-kelly-2003-film.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Ned Kelly (2003 film)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Ned%20Kelly%20(2003%20film).png" alt="Ned Kelly (2003 film)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Film · Oceania</p>
+        <h1 class="profile-detail-name">Ned Kelly (2003 film)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">2002–2003</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Gregor Jordan, director; John Michael McDonagh, adapted screenplay; Heath Ledger as <a class="enc-link" href="/encyclopedia/ned-kelly">Ned Kelly</a>, with Orlando Bloom, Naomi Watts and Geoffrey Rush; Klaus Badelt, score</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A feature film released in 2003, based on Robert Drewe's 1991 novel Our Sunshine</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">The colony of Victoria, <a class="enc-link" href="/encyclopedia/australia">Australia</a>, from 1871 to 1880</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The life of the bushranger <a class="enc-link" href="/encyclopedia/ned-kelly">Ned Kelly</a>, his gang and the Glenrowan siege of 1880, drawing on Robert Drewe's novel Our Sunshine, itself a fictionalised account of the siege</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Heath Ledger in the lead role; the gang's homemade armour; the siege at Glenrowan; the hanging at Old <a class="enc-link" href="/encyclopedia/melbourne">Melbourne</a> Gaol; filming around Geelong, Clunes and <a class="enc-link" href="/encyclopedia/ballarat">Ballarat</a></span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The film follows <a class="enc-link" href="/encyclopedia/ned-kelly">Ned Kelly</a> from a boyhood rescue and a prison term to the gang's outlawry and the siege at Glenrowan, ending with his hanging in 1880.</li><li>It keeps to the record on the outlawing of the gang, the homemade armour, the death of Joe Byrne and the 32,000-signature petition, but changes the numbers and the plan at Glenrowan.</li><li>It is based on Robert Drewe's novel Our Sunshine and received mixed reviews on release in 2003.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Kelly's armour was made from stolen plough mouldboards, weighed about 44 kilograms and bore 18 bullet marks, five of them on the helmet, after Glenrowan.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1871</span><span class="rf-text">Kelly is sentenced to three years in prison over a horse he found and took to Wangaratta</span></li><li><span class="rf-year">1878</span><span class="rf-text">Kelly and his gang shoot dead three policemen at Stringybark <a class="enc-link" href="/encyclopedia/muscogee">Creek</a> and are outlawed under the Felons Apprehension Act</span></li><li><span class="rf-year">1880</span><span class="rf-text">The gang holds hostages at Glenrowan and fights police in armour; Kelly alone survives</span></li><li><span class="rf-year">1880</span><span class="rf-text">Kelly is hanged at the <a class="enc-link" href="/encyclopedia/melbourne">Melbourne</a> Gaol on 11 November after a petition with over 32,000 signatures</span></li><li><span class="rf-year">1991</span><span class="rf-text">Robert Drewe publishes the novel Our Sunshine</span></li><li><span class="rf-year">2002</span><span class="rf-text">Principal <a class="enc-link" href="/encyclopedia/photography">photography</a> begins on 29 April, mostly near Geelong</span></li><li><span class="rf-year">2003</span><span class="rf-text">The film is released, with a soundtrack album issued on Decca Records</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/ned-kelly"><img src="/images/encyclopedia/ned-kelly.jpg" alt="Ned Kelly" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/ned-kelly">Ned Kelly</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/ned-kelly">Ned Kelly</a> follows its title character from boyhood to the gallows. At ten Ned saves a boy from drowning and is awarded a hero sash. The son of a widowed Irish Catholic settler in the colony of Victoria, he is jailed in 1871 for riding a white mare into town, though the horse was stolen by an acquaintance, Wild Wright. Back home he clashes with the police, above all Constable Fitzpatrick, who harasses his sister Kate. After a fight at the Kelly farm Fitzpatrick falsely reports that Ned shot him, and the police arrest Ned's mother Ellen.</p><p>Ned, his brother Dan and their friends Joe Byrne and Steve Hart take to the bush, kill three officers, rob two banks and give the money to poor families, becoming folk heroes. Joe kills the informer Aaron Sherritt. At Glenrowan the gang gathers the townspeople in the inn and builds armour to ambush the train carrying Superintendent Francis Hare. The derailment fails, the police besiege the inn, Joe dies, Dan and Steve take their own lives, and Ned is captured and hanged.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <div class="profile-section-body"><p>Edward Kelly was born in rural Victoria, probably in December 1854, the third of eight children of Irish parents. His father, a transported convict, died in 1866. The family were poor selectors who saw themselves as downtrodden by the squattocracy and persecuted by the Victoria Police. Kelly served two prison terms in his youth, the longest from 1871 to 1874, and later joined the Greta Mob, a group of bush larrikins known for stock theft.</p><p>In April 1878 Constable Fitzpatrick went to the Kelly home at Greta to arrest Dan for horse theft and was wounded; accounts of the incident conflict. Ellen Kelly, Bill Skillion and Brickey Williamson were convicted as accessories to attempted murder. Ned and Dan fled, joined Joe Byrne and Steve Hart, and on 26 October 1878 shot dead three policemen at Stringybark <a class="enc-link" href="/encyclopedia/muscogee">Creek</a>. The Victorian government passed the Felons Apprehension Act and outlawed the gang. After raids on Euroa and Jerilderie, and the killing of the informer Aaron Sherritt in June 1880, the gang tried to wreck a police train at Glenrowan. Police tipped off by the schoolmaster Thomas Curnow confronted them there, in a siege that ended when the hotel was burnt. Kelly was tried, convicted and hanged at the <a class="enc-link" href="/encyclopedia/melbourne">Melbourne</a> Gaol on 11 November 1880. A royal commission into the police followed in 1881 and exposed widespread corruption.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The film keeps close to the record on several points. The Felons Apprehension Act let anyone who met the armed gang kill them without consequence, and a reward was set on their heads. At Jerilderie Kelly burnt deeds, mortgages and securities. The armour was made from plough mouldboards, Joe Byrne was fatally shot inside the hotel, and Kelly was hanged on 11 November 1880 after a petition with over 32,000 signatures.</p><p>On other points the film differs. In the film Ned is jailed because Wild Wright stole the mare he rode into town. In the historical account Kelly found a horse reported missing by Wright and took it to Wangaratta; the charge was reduced to feloniously receiving a horse because Wright had borrowed it without the owner's permission, and both were imprisoned. The film has Fitzpatrick invoke non-existent warrants for Ned and Dan. Warrants for both brothers over the theft of horses from James Whitty had been sworn in March and April 1878. The bare-knuckle fight with Wright is called possibly apocryphal.</p><p>At Glenrowan the film has hundreds of officers lay siege to the inn. In the historical account the police contingent numbered about forty after reinforcements arrived. The film makes the plan to derail the train a means of capturing Hare and exchanging him for Ned and Dan's mother. In the historical account the gang planned to shoot dead any survivors and then ride for Benalla to rob banks, bomb the police barracks, torch the courthouse and free jail inmates. The film has Dan and Steve commit suicide; in the historical account the causes of their deaths remain uncertain. One reviewer called the film's battle for Glenrowan "fictional nonsense"; in the historical account two hostages, John Jones and Martin Cherry, died of wounds from police fire.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>The film is based on Robert Drewe's 1991 novel Our Sunshine, a fictionalised account of the Glenrowan siege. Gregor Jordan directed, and John Michael McDonagh wrote the adapted screenplay. Heath Ledger, with whom Jordan had already worked on Two Hands, took the title role, with Orlando Bloom as Joe Byrne and Naomi Watts and Geoffrey Rush in secondary but important roles. Rush played Superintendent Francis Hare and Watts the landowner's wife Julia Cook.</p><p>Principal <a class="enc-link" href="/encyclopedia/photography">photography</a> started on 29 April 2002. Most of the filming was done at the Little River Earth Sanctuary, Mount Rothwell, near Geelong. Street scenes were filmed in Clunes and <a class="enc-link" href="/encyclopedia/ballarat">Ballarat</a>, and other locations included Broadford, Glenfern House in St Kilda East, Hepburn Springs and <a class="enc-link" href="/encyclopedia/melbourne">Melbourne</a>. The score was by Klaus Badelt. The album <a class="enc-link" href="/encyclopedia/ned-kelly">Ned Kelly</a> – Music from the Motion Picture was released on Decca Records on 6 April 2003, with Bernard Fanning singing "Shelter for My Soul" and "<a class="enc-link" href="/encyclopedia/moreton-bay">Moreton Bay</a>".</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The film received mixed reviews. On the aggregator Rotten Tomatoes, 55% of 60 critics' reviews were positive, and Metacritic gave it 56 out of 100 from 16 critics. Its consensus read: "More depth about the legendary outlaw would be welcome, but as it is, <a class="enc-link" href="/encyclopedia/ned-kelly">Ned Kelly</a> is a reasonably entertaining Western." It grossed $6,585,516 worldwide.</p><p>Individual critics divided. Nev Pierce of the BBC gave it three stars out of five and called it "a rousing, watchable western". Jay Richardson of FutureMovies.co.uk called it "a competent and blandly enjoyable film with a solid central performance from Heath Ledger", and another review said Orlando Bloom and Geoffrey Rush were "woefully underused". Megan Spencer of ABC.net wrote that the cast and crew made the most of their $30 million budget and praised Ledger's voice-over. Clint Morris of Film Threat praised Ledger's performance and the finale in the helmet. One review described the battle for Glenrowan as "fictional nonsense".</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The film joined a long line of screen portrayals. Kelly has figured prominently in Australian cinema since The Story of the Kelly Gang of 1906, described as the world's first dramatic feature-length film. Among those who played him are the Australian rules footballer Bob Chitty in The Glenrowan Affair of 1951, the rock musician Mick Jagger in <a class="enc-link" href="/encyclopedia/ned-kelly">Ned Kelly</a> of 1970 and Heath Ledger in 2003.</p><p>The story the film tells has long been contested. Kelly remains a divisive figure in <a class="enc-link" href="/encyclopedia/australia">Australia</a>, seen as a Robin Hood-like folk hero and symbol of national identity or as a murderous villain. By 1996 more than 100 books had been written about him, more than about any other Australian. Peter Carey won the 2001 Booker Prize for True History of the Kelly Gang, and Sidney Nolan's 1946–47 Kelly series gave Australia an image of the helmet, and performers dressed as "Nolanesque Kellys" appeared in the opening ceremony of the 2000 Sydney Olympics.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em><a class="enc-link" href="/encyclopedia/ned-kelly">Ned Kelly</a> is a 2003 film by Gregor Jordan, with Heath Ledger as the Victorian bushranger, based on Robert Drewe's novel Our Sunshine. It follows Kelly from a horse theft conviction in 1871 to the siege at Glenrowan and his hanging in 1880, and drew mixed reviews.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="ned-kelly-2003-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Kelly is hanged at the Melbourne Gaol on 11 November after a petition with over 32,000 signatures","o":["1880","2002","1991","1871"],"a":0,"w":"1880: Kelly is hanged at the Melbourne Gaol on 11 November after a petition with over 32,000 signatures."},{"p":"Which came first?","q":"","o":["The film is released, with a soundtrack album issued on Decca Records","Kelly is hanged at the Melbourne Gaol on 11 November after a petition with over 32,000 signatures"],"a":1,"w":"2003: The film is released, with a soundtrack album issued on Decca Records · 1880: Kelly is hanged at the Melbourne Gaol on 11 November after a petition with over 32,000 signatures."},{"p":"In which year?","q":"Kelly and his gang shoot dead three policemen at Stringybark Creek and are outlawed under the Felons Apprehension Act","o":["2002","1991","1880","1878"],"a":3,"w":"1878: Kelly and his gang shoot dead three policemen at Stringybark Creek and are outlawed under the Felons Apprehension Act."},{"p":"Which came first?","q":"","o":["Kelly and his gang shoot dead three policemen at Stringybark Creek and are outlawed under the Felons Apprehension Act","The film is released, with a soundtrack album issued on Decca Records"],"a":0,"w":"1878: Kelly and his gang shoot dead three policemen at Stringybark Creek and are outlawed under the Felons Apprehension Act · 2003: The film is released, with a soundtrack album issued on Decca Records."},{"p":"In which year?","q":"Principal photography begins on 29 April, mostly near Geelong","o":["1991","2002","1871","2003"],"a":1,"w":"2002: Principal photography begins on 29 April, mostly near Geelong."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/hero-2002-film"><img src="/logos/thumbs/Hero%20(2002%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hero (2002 film)</span><span class="related-card-dates">2002</span></a><a class="related-card" href="/fiction/rabbit-proof-fence"><img src="/logos/thumbs/Rabbit-Proof%20Fence.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Rabbit-Proof Fence</span><span class="related-card-dates">2002</span></a><a class="related-card" href="/fiction/band-of-brothers-miniseries"><img src="/logos/thumbs/Band%20of%20Brothers%20(miniseries).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Band of Brothers (miniseries)</span><span class="related-card-dates">2001</span></a><a class="related-card" href="/fiction/downfall-2004-film"><img src="/logos/thumbs/Downfall%20(2004%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Downfall (2004 film)</span><span class="related-card-dates">2003–2004</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/hero-2002-film"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Hero%20(2002%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hero (2002 film)</span><span class="related-card-dates">2002</span></a><a class="related-card" href="/fiction/rabbit-proof-fence"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Rabbit-Proof%20Fence.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Rabbit-Proof Fence</span><span class="related-card-dates">2002</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Ned Kelly (2003 film)",slug="ned-kelly-2003-film",url="https://the-epoch-institute.org/fiction/ned-kelly-2003-film";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Ned Kelly (2003 film) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/ned-kelly-2003-film #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/ned-kelly-2003-film"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Ned Kelly (2003 film)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Ned Kelly (2003 film)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

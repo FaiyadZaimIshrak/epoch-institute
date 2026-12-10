@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>All Quiet on the Western Front: The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Erich Maria Remarque's novel, published in 1928 and 1929, of a young German soldier on the Western Front. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="All Quiet on the Western Front: The Real History, Fact and Fiction">
+<meta property="og:description" content="Erich Maria Remarque's novel, published in 1928 and 1929, of a young German soldier on the Western Front. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/all-quiet-on-the-western-front">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/all-quiet-on-the-western-front.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/all-quiet-on-the-western-front.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/all-quiet-on-the-western-front">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"All Quiet on the Western Front"}]},{"@type":"Article","headline":"All Quiet on the Western Front","description":"Erich Maria Remarque's novel, published in 1928 and 1929, of a young German soldier on the Western Front. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/all-quiet-on-the-western-front","mainEntityOfPage":"https://the-epoch-institute.org/fiction/all-quiet-on-the-western-front","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"All Quiet on the Western Front"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/all-quiet-on-the-western-front.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">All Quiet on the Western Front</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/All%20Quiet%20on%20the%20Western%20Front.png" alt="All Quiet on the Western Front" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Novel · Europe</p>
+        <h1 class="profile-detail-name">All Quiet on the Western Front</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1927–1929</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/erich-maria-remarque">Erich Maria Remarque</a>, a German novelist who served in the Imperial German Army and was wounded on the Western Front in 1917</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A novel in German (Im Westen nichts Neues), serialised in the Vossische Zeitung in 1928 and published as a book in January 1929; its sequel, The Road Back, followed in 1931</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">The Western Front, from shortly after the outbreak of war in 1914 to October 1918</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">Remarque's own experience as a German soldier in the <a class="enc-link" href="/encyclopedia/first-world-war">First World War</a>; the narrator Paul Bäumer and his comrades are characters of the novel</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The narrator Paul Bäumer; the teacher Kantorek's patriotic speeches; the nameless battles of trench warfare; the closing report 'All quiet on the Western Front'; the burning of the book in Nazi <a class="enc-link" href="/encyclopedia/germany">Germany</a>; the film of 1930 and the German film of 2022</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Remarque, a German veteran, told the <a class="enc-link" href="/encyclopedia/first-world-war">First World War</a> on the Western Front through a young soldier, Paul Bäumer, who goes to war with his schoolmates and does not survive it.</li><li>The novel closes on a day when the situation report reads 'All quiet on the Western Front', a phrase that became an English expression for stagnation or lack of visible change.</li><li>Remarque was conscripted at 18 and survived the war, while his narrator volunteers with his class and is killed in October 1918.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The German title, Im Westen nichts Neues, literally means 'Nothing New in the West' and refers to the content of an official communiqué at the end of the novel; the English title, from Arthur Wesley Wheen's translation of 1929, became a colloquial expression.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1914</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/germany">Germany</a> invades <a class="enc-link" href="/encyclopedia/belgium">Belgium</a> and the United Kingdom enters the war in August; the German advance is halted at the <a class="enc-link" href="/encyclopedia/marne">Marne</a> in September</span></li><li><span class="rf-year">1917</span><span class="rf-text">Remarque is sent to the Western Front in June and wounded by shell shrapnel on 31 July</span></li><li><span class="rf-year">1918</span><span class="rf-text">The war on the Western Front ends with the Armistice of 11 November</span></li><li><span class="rf-year">1927</span><span class="rf-text">Remarque writes the novel and at first cannot find a publisher</span></li><li><span class="rf-year">1928</span><span class="rf-text">The novel appears in the Vossische Zeitung from 10 November to 9 December</span></li><li><span class="rf-year">1929</span><span class="rf-text">The book is published in January and sells one and a half million copies that year</span></li><li><span class="rf-year">1933</span><span class="rf-text">The Nazis publicly burn the novel and Remarque's writing is declared unpatriotic and banned in <a class="enc-link" href="/encyclopedia/germany">Germany</a></span></li><li><span class="rf-year">2022</span><span class="rf-text">Edward Berger's German film adaptation wins four Academy Awards</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>The novel is narrated by Paul Bäumer, a young German soldier on the Western Front. His teacher Kantorek, with patriotic speeches, leads his whole class to volunteer for the Imperial German Army shortly after the war begins. At the front Paul and his schoolmates, among them Albert Kropp, Müller, Leer and Franz Kemmerich, meet Stanislaus Katczinsky, an older recalled reservist nicknamed Kat, who becomes Paul's mentor. They endure trench warfare in battles that have no names and gain only small pieces of ground, often lost again. On leave Paul finds that he no longer belongs in his home town. Back at the front he kills a Frenchman in hand-to-hand combat and watches him die slowly. He is wounded and sent to a Catholic hospital, then returned to the front, where his friends fall one by one. After Kat's death Paul loses his will to live, and in October 1918 he is killed on a quiet day, when the situation report reads 'All quiet on the Western Front.'</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/archduke-franz-ferdinand-of-austria"><img src="/images/encyclopedia/archduke-franz-ferdinand-of-austria.jpg" alt="Archduke Franz Ferdinand of Austria" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/archduke-franz-ferdinand-of-austria">Archduke Franz Ferdinand of Austria</a></figcaption></figure>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/first-world-war">First World War</a> began after the assassination of Archduke <a class="enc-link" href="/encyclopedia/archduke-franz-ferdinand-of-austria">Franz Ferdinand</a> at <a class="enc-link" href="/encyclopedia/sarajevo">Sarajevo</a> on 28 June 1914. <a class="enc-link" href="/encyclopedia/austro-hungarian-empire">Austria-Hungary</a> declared war on <a class="enc-link" href="/encyclopedia/serbia">Serbia</a> on 28 July, and in early August <a class="enc-link" href="/encyclopedia/germany">Germany</a> declared war on <a class="enc-link" href="/encyclopedia/russia">Russia</a> and <a class="enc-link" href="/encyclopedia/france">France</a>; the United Kingdom entered after Germany invaded <a class="enc-link" href="/encyclopedia/belgium">Belgium</a>. The German advance was halted at the <a class="enc-link" href="/encyclopedia/first-battle-of-the-marne">First Battle of the Marne</a> from 6 to 12 September, and after the Race to the Sea the Western Front became a line of trenches about 700 kilometres long, from the Belgian coast to the Swiss border.</p><p>Between 1915 and 1917 massive bombardments and infantry advances met entrenchments, machine guns and <a class="enc-link" href="/encyclopedia/barbed-wire">barbed wire</a>, and no significant advances were made. <a class="enc-link" href="/encyclopedia/verdun">Verdun</a> in 1916 cost a combined 700,000 casualties, the <a class="enc-link" href="/encyclopedia/somme-river">Somme</a> in the same year over a million, and Passchendaele in 1917 487,000. The <a class="enc-link" href="/encyclopedia/united-states">United States</a> joined the <a class="enc-link" href="/encyclopedia/allies">Allies</a> in April 1917. In 1918 Germany's spring offensives advanced nearly 100 kilometres, but the Allied Hundred Days Offensive from August collapsed the German front line. The German Revolution followed, <a class="enc-link" href="/encyclopedia/wilhelm-ii">Wilhelm II</a>'s abdication was announced on 9 November, and the <a class="enc-link" href="/encyclopedia/armistice-of-11-november-1918">Armistice of 11 November 1918</a> stopped hostilities. Estimates put the war's deaths at 15 to 22 million, and of 60 million European military personnel mobilised about 8 million were killed. The <a class="enc-link" href="/encyclopedia/treaty-of-versailles">Treaty of Versailles</a> of 1919 limited the German army to 100,000 men.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The novel is semi-autobiographical, and its points of contact with Remarque's own record are close. Paul's class volunteers after Kantorek's speeches, and the novel stresses that the boys were not forced into the war but went from patriotism and pride; Remarque himself was conscripted into the Imperial German Army at the age of 18. Paul is wounded by shrapnel in the leg and arm; Remarque was sent to the Western Front on 12 June 1917 and wounded on 31 July 1917 by shell shrapnel in his left leg, right arm and neck, and recovered in an army hospital in Duisburg.</p><p>Paul is killed in October 1918. Remarque survived: he was recalled to military service in October 1918, received the Iron Cross First Class in mid-November and was released on 5 January 1919.</p><p>The novel's battles have no names and gain only small pieces of ground, often lost again. The record agrees on the stalemate: between 1915 and 1917 no significant advances were made on the Western Front.</p><p>Critics disputed the portrayal. Dr Karl Kroner objected that it showed medical personnel as inattentive, uncaring or absent from frontline action and feared it would revive German stereotypes abroad. A fellow patient of Remarque's in the Duisburg hospital objected to the depiction of the nuns and patients and said that some soldiers found the strength to endure from the will to protect their homeland. Nazi propaganda claimed that Remarque's real surname was Kramer and that he was Jewish, and that he had not seen active service; the record shows French ancestors from <a class="enc-link" href="/encyclopedia/aachen">Aachen</a>, as research by his friend Hanns-Gerd Rabe found, and his posting to the front in 1917.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/erich-maria-remarque"><img src="/images/encyclopedia/erich-maria-remarque.jpg" alt="Erich Maria Remarque" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/erich-maria-remarque">Erich Maria Remarque</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/erich-maria-remarque">Erich Maria Remarque</a> was born Erich Paul Remark in <a class="enc-link" href="/encyclopedia/osnabruck">Osnabrück</a> on 22 June 1898 to a working-class Roman Catholic family. Conscripted at 18, he returned from the war to teacher training and worked as a primary-school teacher and in a number of other jobs, including librarian, journalist and editor. His mother Anna Maria died in 1917; after the war he began to use her name Maria in place of Paul. His first novel, Die Traumbude, appeared in 1920, and he later reverted his surname to the earlier spelling Remarque, partly to dissociate himself from that book.</p><p>He wrote All Quiet on the Western Front in 1927 and at first could not find a publisher. Publishers worried that interest in the war had waned more than ten years after the armistice. The novel opens with a statement by Remarque: 'This book is to be neither an accusation nor a confession, and least of all an adventure, for death is not an adventure to those who stand face to face with it.' When the critic Salomo Friedlaender accused him of greed, Remarque publicly stated that he wrote it for personal reasons, not for profit.</p><p>The English translation of 1929 by Arthur Wesley Wheen gave the title used in English. Brian Murdoch, whose translation of 1993 is unexpurgated, wrote that Wheen had been obliged to Anglicise some German references and to lessen or omit certain passages.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The novel appeared in the Vossische Zeitung from 10 November to 9 December 1928 and as a book in late January 1929, selling one and a half million copies that year and 2.5 million in 22 languages in its first 18 months. Its realistic picture of trench warfare from the view of young soldiers struck a chord with veterans and civilians alike and provoked strong reactions around the world. Pacifists welcomed it as an anti-war book.</p><p>Many of Remarque's countrymen felt that it denigrated the German war effort and exaggerated the horrors of war to serve a pacifist agenda; the strongest voices against him came from the emerging <a class="enc-link" href="/encyclopedia/nazi-party">Nazi Party</a>. In 1930 screenings of the American film were met with Nazi-organised protests and mob attacks on cinemas and audiences. After the Nazis took power the novel was among the first books publicly burnt, and on 10 May 1933, at the initiative of the propaganda minister <a class="enc-link" href="/encyclopedia/joseph-goebbels">Joseph Goebbels</a>, Remarque's writing was declared unpatriotic and banned. His German citizenship was revoked in 1938.</p><p>Abroad, <a class="enc-link" href="/encyclopedia/austria">Austria</a> forbade its soldiers to read it in 1929, <a class="enc-link" href="/encyclopedia/czechoslovakia">Czechoslovakia</a> banned it from its military libraries, and the Italian translation was banned in 1933, on the grounds that it was anti-war propaganda. The historian Mitch Horowitz, introducing a digital edition of 2025, compared Remarque with Hemingway and with chroniclers of war from <a class="enc-link" href="/encyclopedia/plutarch">Plutarch</a> to Stephen Crane.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The book has been billed by some as 'the greatest war novel of all time'. It is credited with creating a new genre of veterans writing about conflict and with inspiring a wide range of war memoirs and dramatic representations of the war in <a class="enc-link" href="/encyclopedia/theatre">theatre</a> and cinema, in <a class="enc-link" href="/encyclopedia/germany">Germany</a> and in the United Kingdom and the <a class="enc-link" href="/encyclopedia/united-states">United States</a>. The phrase 'all quiet on the Western Front' became a colloquial expression meaning stagnation or lack of visible change in any context.</p><p>Remarque followed it in 1931 with The Road Back, about the surviving characters after the <a class="enc-link" href="/encyclopedia/treaty-of-versailles">Treaty of Versailles</a>, and the two are considered part of a trilogy with Three Comrades of 1936. The novel was filmed three times: by Lewis Milestone in 1930, in a television film by Delbert Mann in 1979 and by Edward Berger in 2022. The 1930 film won two Academy Awards, including Best Picture, and the 2022 film four. Other adaptations include a Classics Illustrated comic of 1952, a song by Elton John and Bernie Taupin on the album Jump Up! of 1982, several audiobooks and a BBC Radio 3 adaptation of 2008.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>All Quiet on the Western Front is <a class="enc-link" href="/encyclopedia/erich-maria-remarque">Erich Maria Remarque</a>'s novel of a young German soldier, Paul Bäumer, who volunteers with his class and is killed in October 1918. Drawn from Remarque's own war, it was a bestseller in 1929, was banned and burnt in Nazi <a class="enc-link" href="/encyclopedia/germany">Germany</a> and has been filmed three times.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="all-quiet-on-the-western-front"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Remarque is sent to the Western Front in June and wounded by shell shrapnel on 31 July","o":["1917","1927","1929","2022"],"a":0,"w":"1917: Remarque is sent to the Western Front in June and wounded by shell shrapnel on 31 July."},{"p":"Which came first?","q":"","o":["Edward Berger's German film adaptation wins four Academy Awards","Remarque writes the novel and at first cannot find a publisher"],"a":1,"w":"2022: Edward Berger's German film adaptation wins four Academy Awards · 1927: Remarque writes the novel and at first cannot find a publisher."},{"p":"In which year?","q":"The novel appears in the Vossische Zeitung from 10 November to 9 December","o":["1933","1917","1918","1928"],"a":3,"w":"1928: The novel appears in the Vossische Zeitung from 10 November to 9 December."},{"p":"Which came first?","q":"","o":["Edward Berger's German film adaptation wins four Academy Awards","Remarque is sent to the Western Front in June and wounded by shell shrapnel on 31 July"],"a":1,"w":"2022: Edward Berger's German film adaptation wins four Academy Awards · 1917: Remarque is sent to the Western Front in June and wounded by shell shrapnel on 31 July."},{"p":"In which year?","q":"Remarque writes the novel and at first cannot find a publisher","o":["1933","1928","1927","1918"],"a":2,"w":"1927: Remarque writes the novel and at first cannot find a publisher."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/battleship-potemkin"><img src="/logos/thumbs/Battleship%20Potemkin.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Battleship Potemkin</span><span class="related-card-dates">1925</span></a><a class="related-card" href="/fiction/i-claudius"><img src="/logos/thumbs/I%2C%20Claudius.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">I, Claudius</span><span class="related-card-dates">1934</span></a><a class="related-card" href="/fiction/musashi-novel"><img src="/logos/thumbs/Musashi%20(novel).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Musashi (novel)</span><span class="related-card-dates">1935–1939</span></a><a class="related-card" href="/fiction/gone-with-the-wind-novel"><img src="/logos/thumbs/Gone%20with%20the%20Wind%20(novel).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Gone with the Wind (novel)</span><span class="related-card-dates">1936</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/battleship-potemkin"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Battleship%20Potemkin.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Battleship Potemkin</span><span class="related-card-dates">1925</span></a><a class="related-card" href="/fiction/i-claudius"><span class="related-card-label">Later →</span><img src="/logos/thumbs/I%2C%20Claudius.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">I, Claudius</span><span class="related-card-dates">1934</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="All Quiet on the Western Front",slug="all-quiet-on-the-western-front",url="https://the-epoch-institute.org/fiction/all-quiet-on-the-western-front";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring All Quiet on the Western Front on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/all-quiet-on-the-western-front #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/all-quiet-on-the-western-front"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"All Quiet on the Western Front",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"All Quiet on the Western Front",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

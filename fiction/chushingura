@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Chūshingura (1748): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The 1748 puppet play of the forty-seven rōnin of Akō avenging Asano against Kira, set in the 14th century. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Chūshingura (1748): The Real History, Fact and Fiction">
+<meta property="og:description" content="The 1748 puppet play of the forty-seven rōnin of Akō avenging Asano against Kira, set in the 14th century. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/chushingura">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/chushingura.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/chushingura.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/chushingura">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Chūshingura"}]},{"@type":"Article","headline":"Chūshingura","description":"The 1748 puppet play of the forty-seven rōnin of Akō avenging Asano against Kira, set in the 14th century. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/chushingura","mainEntityOfPage":"https://the-epoch-institute.org/fiction/chushingura","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Chūshingura"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/chushingura.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Chūshingura</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Ch%C5%ABshingura.png" alt="Chūshingura" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Play · Central &amp; East Asia</p>
+        <h1 class="profile-detail-name">Chūshingura</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1748</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Takeda Izumo II (1691–1756), Miyoshi Shōraku (c. 1696–1772) and Namiki Senryū (1695–c. 1751), writing together for the puppet <a class="enc-link" href="/encyclopedia/theatre">theatre</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A play for the bunraku puppet <a class="enc-link" href="/encyclopedia/theatre">theatre</a>, with an almost identical <a class="enc-link" href="/encyclopedia/kabuki">kabuki</a> adaptation the same year; it is usually performed in selected acts rather than whole</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">Presented as taking place in the 14th century, in the time of the Taiheiki and the shōgun <a class="enc-link" href="/encyclopedia/ashikaga-takauji">Ashikaga Takauji</a>, though it tells of the events of 1701 to 1703</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The Akō incident: Asano Naganori's attack on Kira Yoshinaka at <a class="enc-link" href="/encyclopedia/edo-castle">Edo Castle</a> and the revenge taken by Asano's former retainers under Ōishi Kuranosuke Yoshio</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The forty-seven loyal retainers; the disguised names En'ya Hangan, Kō no Moronao and Ōboshi Yuranosuke; the title's play on the kana syllabary; the revenge at the enemy's mansion; annual performance in bunraku and <a class="enc-link" href="/encyclopedia/kabuki">kabuki</a>; the name given to every later retelling</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Kanadehon Chūshingura, first staged in <a class="enc-link" href="/encyclopedia/osaka">Osaka</a> in 1748, gave its name to a whole tradition: any fictionalised account of the Akō incident is called a Chūshingura.</li><li>To avoid the censors, the play moved the events of 1701 to 1703 back to the 14th century and changed the names of the principals.</li><li>It adds plot twists that are not in the record, among them an attempt on En'ya's wife by Kō no Moronao, the figure standing for Kira.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The title plays on the number of the <a class="enc-link" href="/encyclopedia/ronin">rōnin</a>: the forty-seven retainers match the number of kana, and in the play each is shown prominently displaying one kana to identify him.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1701</span><span class="rf-text">Asano Naganori, charged with receiving the emperor's envoys at <a class="enc-link" href="/encyclopedia/edo-castle">Edo Castle</a>, attacks the court official Kira Yoshinaka and is ordered to commit seppuku</span></li><li><span class="rf-year">1703</span><span class="rf-text">On 31 January forty-seven of Asano's former retainers under Ōishi Kuranosuke Yoshio storm Kira's mansion in Edo and kill him</span></li><li><span class="rf-year">1703</span><span class="rf-text">On 20 March forty-six of the <a class="enc-link" href="/encyclopedia/ronin">rōnin</a> commit seppuku by the shōgun's order, while Terasaka Kichiemon is pardoned</span></li><li><span class="rf-year">1748</span><span class="rf-text">Kanadehon Chūshingura is first performed in August at the Takemoto-za in <a class="enc-link" href="/encyclopedia/osaka">Osaka</a>, with a near-identical <a class="enc-link" href="/encyclopedia/kabuki">kabuki</a> version later in the year</span></li><li><span class="rf-year">1822</span><span class="rf-text">Isaac Titsingh's posthumous Illustrations of <a class="enc-link" href="/encyclopedia/japan">Japan</a> carries the earliest known account of the Akō incident in the West</span></li><li><span class="rf-year">1941</span><span class="rf-text">Kenji Mizoguchi's film The 47 <a class="enc-link" href="/encyclopedia/ronin">Ronin</a>, commissioned by the Japanese military, is released a week before <a class="enc-link" href="/encyclopedia/attack-on-pearl-harbor">Pearl Harbor</a></span></li><li><span class="rf-year">1947</span><span class="rf-text">The occupation authorities lift their ban on performances of the story</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/ashikaga-takauji"><img src="/images/encyclopedia/ashikaga-takauji.jpg" alt="Ashikaga Takauji" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/ashikaga-takauji">Ashikaga Takauji</a></figcaption></figure>
+        <div class="profile-section-body"><p>Kanadehon Chūshingura tells of the revenge of loyal retainers on the man who brought about their lord's ruin, but it places the action in the 14th century, in the reign of the shōgun <a class="enc-link" href="/encyclopedia/ashikaga-takauji">Ashikaga Takauji</a>. The lord Asano appears as En'ya Hangan Takasada, the court official Kira as Kō no Moronao and the chief retainer Ōishi Kuranosuke Yoshio as Ōboshi Yuranosuke Yoshio; the names of the other retainers are disguised to varying degrees. Two plot twists are the play's own: Moronao tries to seduce En'ya's wife, and one of the retainers dies before the attack because of a conflict between family and warrior loyalty. As in every Chūshingura, the lordless <a class="enc-link" href="/encyclopedia/samurai">samurai</a> are loyal retainers out to avenge their master. The play gives the forty-seven a mark of their own: each is shown prominently displaying one kana, the syllable that identifies him.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/edo-castle"><img src="/images/encyclopedia/edo-castle.jpg" alt="Edo Castle" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/edo-castle">Edo Castle</a></figcaption></figure>
+        <div class="profile-section-body"><p>In 1701 two daimyō, Asano Takumi-no-Kami Naganori of the Akō Domain and Lord Kamei Korechika of Tsuwano, were ordered to arrange a reception at <a class="enc-link" href="/encyclopedia/edo-castle">Edo Castle</a> for the envoys of Emperor Higashiyama. Kira Kōzuke-no-Suke Yoshinaka, a powerful official of Tokugawa Tsunayoshi's <a class="enc-link" href="/encyclopedia/shogun">shogunate</a>, was to instruct them in court etiquette. Accounts differ on why he took against Asano: that he wanted larger presents or bribes, that he was rude, arrogant or corrupt, or that Asano, a devout Confucian, was unfamiliar with court ways. Asano attacked Kira with a dagger in the Matsu no Ōrōka, wounding him in the face. Drawing a blade in the castle was forbidden, and Asano was ordered to commit seppuku; his lands were confiscated and his retainers became <a class="enc-link" href="/encyclopedia/ronin">rōnin</a>.</p><p>Ōishi Kuranosuke Yoshio, Asano's principal counsellor, handed the castle over peacefully. On 31 January 1703 forty-seven rōnin attacked Kira's mansion in two groups, one led by Ōishi and the other by his son Ōishi Chikara. They killed 16 of Kira's men and wounded 22, found Kira hiding in a <a class="enc-link" href="/encyclopedia/charcoal">charcoal</a> store, cut off his head and carried it to Asano's tomb at Sengaku-ji. The shōgun, facing petitions from an admiring public, ordered the forty-six who had surrendered to commit seppuku rather than be executed. They died on 20 March 1703; Terasaka Kichiemon, sent to report the revenge, was pardoned and lived to about 1747.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The play states its own largest change: to avoid censorship it was set in the time of the Taiheiki, a few centuries earlier, with the names of the principals changed. The Genroku-era censorship laws forbade the portrayal of current events. Kira therefore appears as Kō no Moronao under the shōgun <a class="enc-link" href="/encyclopedia/ashikaga-takauji">Ashikaga Takauji</a>, not under Tokugawa Tsunayoshi.</p><p>Several of the play's plot twists do not reflect the real story. In the play Kō no Moronao tries to seduce En'ya's wife. The accounts of the real quarrel give other causes, allegedly the lack of presents or bribes for Kira, his rudeness or corruption, or Asano's unfamiliarity with court manners, and one account of the incident says that Asano's own reasons are not known.</p><p>In the play one of the retainers dies before the attack because family loyalty conflicts with his duty as a warrior. In the record the forty-seven all took part in the attack, and forty-six died by the shōgun's order afterwards, while Terasaka Kichiemon was pardoned. The play's death has been named as another possible source of the confusion between forty-six and forty-seven.</p><p>The play keeps close to the record in its number: the attack party numbered forty-seven, and the title makes that number the count of the kana.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Kanadehon Chūshingura was written by Takeda Izumo II, Miyoshi Shōraku and Namiki Senryū for the puppet <a class="enc-link" href="/encyclopedia/theatre">theatre</a>. It was first performed in August 1748 at the Takemoto-za in the Dōtonbori entertainment district of <a class="enc-link" href="/encyclopedia/osaka">Osaka</a>, and an almost identical <a class="enc-link" href="/encyclopedia/kabuki">kabuki</a> adaptation appeared later that year. The title means '<a class="enc-link" href="/encyclopedia/kana">Kana</a> practice book Treasury of the loyal retainers': the forty-seven <a class="enc-link" href="/encyclopedia/ronin">rōnin</a> matched the number of kana, the writing syllables, and the play showed each rōnin prominently displaying one kana to identify him. The retainers of Asano were likened to a warehouse full of treasure.</p><p>The play was not the first on the subject. The incident immediately inspired a succession of kabuki and bunraku plays, the first of them, The Night Attack at Dawn by the Soga, appearing only two weeks after the rōnin died. The authorities shut it down, and many others followed, at first in Osaka and <a class="enc-link" href="/encyclopedia/kyoto">Kyoto</a>, farther from the shogunal capital. The first Chūshingura in the later sense was written some fifty years after the event. To avoid the censors, the authors placed the action in the 14th century and changed the principals' names.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The play was the most successful of the adaptations and was later adapted into a <a class="enc-link" href="/encyclopedia/kabuki">kabuki</a> play that remains one of <a class="enc-link" href="/encyclopedia/japan">Japan</a>'s most popular. Both the bunraku and the kabuki versions are performed every year, though more often than not only a few selected acts are given rather than the whole work.</p><p>The story it retold was disputed from the start. Immediately after the event there were mixed feelings among the intelligentsia about whether such vengeance had been appropriate. Some scholars of the time, Ogyū Sorai, Satō Naokata and Dazai Shundai among them, held that the <a class="enc-link" href="/encyclopedia/ronin">rōnin</a> were merely criminals and murderers who had broken the law by killing Kira. Others called them chūshin gishi, loyal and dutiful <a class="enc-link" href="/encyclopedia/samurai">samurai</a>, and the rōnin's tombs at Sengaku-ji became a place of great veneration. <a class="enc-link" href="/encyclopedia/yamamoto-tsunetomo">Yamamoto Tsunetomo</a>, author of the <a class="enc-link" href="/encyclopedia/hagakure">Hagakure</a>, criticised Ōishi for waiting more than fourteen months and for being too concerned with success, arguing that the retainers should have attacked Kira's house at once.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>Kanadehon Chūshingura gave its title to the whole tradition: fictionalised accounts of the incident in literature, <a class="enc-link" href="/encyclopedia/theatre">theatre</a> and film are all called Chūshingura. The story has been told in <a class="enc-link" href="/encyclopedia/kabuki">kabuki</a>, bunraku, stage plays, films, novels and television shows, and with ten different television productions in the years 1997 to 2007 alone it ranks among the most familiar historical stories in <a class="enc-link" href="/encyclopedia/japan">Japan</a>. Because the attack took place in December by the old calendar, it is often retold in that month, and the event is commemorated each year on 14 December at Sengaku-ji.</p><p>Film versions began in 1907 with one act of a kabuki play. Kenji Mizoguchi's 1941 film, commissioned by the Japanese military as a ferocious morale booster, drew instead on the play Mayama Chūshingura; it was a commercial failure, released a week before <a class="enc-link" href="/encyclopedia/attack-on-pearl-harbor">Pearl Harbor</a>. During the occupation of Japan the GHQ banned performances of the story, charging them with promoting feudal values, and under the influence of Faubion Bowers the ban was lifted in 1947. Over time the tale became a symbol of loyalty to one's master and later of loyalty to the emperor, and its popularity grew in the <a class="enc-link" href="/encyclopedia/meiji-era">Meiji era</a>. In the West the earliest known account was in Isaac Titsingh's book of 1822, and <a class="enc-link" href="/encyclopedia/jorge-luis-borges">Jorge Luis Borges</a> retold it in a 1935 short story.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Kanadehon Chūshingura is the 1748 bunraku play that retold the revenge of Asano Naganori's forty-seven <a class="enc-link" href="/encyclopedia/ronin">rōnin</a>, moving it to the 14th century to escape the censors. Its name now covers every retelling of the Akō incident, which remains one of the most familiar stories in <a class="enc-link" href="/encyclopedia/japan">Japan</a>.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="chushingura"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"On 20 March forty-six of the rōnin commit seppuku by the shōgun's order, while Terasaka Kichiemon is pardoned","o":["1748","1941","1701","1703"],"a":3,"w":"1703: On 20 March forty-six of the rōnin commit seppuku by the shōgun's order, while Terasaka Kichiemon is pardoned."},{"p":"Which came first?","q":"","o":["Kenji Mizoguchi's film The 47 Ronin, commissioned by the Japanese military, is released a week before Pearl Harbor","On 20 March forty-six of the rōnin commit seppuku by the shōgun's order, while Terasaka Kichiemon is pardoned"],"a":1,"w":"1941: Kenji Mizoguchi's film The 47 Ronin, commissioned by the Japanese military, is released a week before Pearl Harbor · 1703: On 20 March forty-six of the rōnin commit seppuku by the shōgun's order, while Terasaka Kichiemon is pardoned."},{"p":"In which year?","q":"On 31 January forty-seven of Asano's former retainers under Ōishi Kuranosuke Yoshio storm Kira's mansion in Edo and kill him","o":["1822","1701","1748","1703"],"a":3,"w":"1703: On 31 January forty-seven of Asano's former retainers under Ōishi Kuranosuke Yoshio storm Kira's mansion in Edo and kill him."},{"p":"Which came first?","q":"","o":["Kenji Mizoguchi's film The 47 Ronin, commissioned by the Japanese military, is released a week before Pearl Harbor","Kanadehon Chūshingura is first performed in August at the Takemoto-za in Osaka, with a near-identical kabuki version later in the year"],"a":1,"w":"1941: Kenji Mizoguchi's film The 47 Ronin, commissioned by the Japanese military, is released a week before Pearl Harbor · 1748: Kanadehon Chūshingura is first performed in August at the Takemoto-za in Osaka, with a near-identical kabuki version later in the year."},{"p":"In which year?","q":"The occupation authorities lift their ban on performances of the story","o":["1941","1703","1701","1947"],"a":3,"w":"1947: The occupation authorities lift their ban on performances of the story."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/the-death-of-general-wolfe"><img src="/logos/thumbs/The%20Death%20of%20General%20Wolfe.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of General Wolfe</span><span class="related-card-dates">1770</span></a><a class="related-card" href="/fiction/the-death-of-socrates"><img src="/logos/thumbs/The%20Death%20of%20Socrates.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of Socrates</span><span class="related-card-dates">1786–1787</span></a><a class="related-card" href="/fiction/the-death-of-marat"><img src="/logos/thumbs/The%20Death%20of%20Marat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of Marat</span><span class="related-card-dates">1793</span></a><a class="related-card" href="/fiction/mary-stuart-play"><img src="/logos/thumbs/Mary%20Stuart%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Mary Stuart (play)</span><span class="related-card-dates">1800</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/macbeth"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Macbeth.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Macbeth</span><span class="related-card-dates">c. 1606</span></a><a class="related-card" href="/fiction/the-death-of-general-wolfe"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Death%20of%20General%20Wolfe.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of General Wolfe</span><span class="related-card-dates">1770</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Chūshingura",slug="chushingura",url="https://the-epoch-institute.org/fiction/chushingura";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Chūshingura on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/chushingura #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/chushingura"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Chūshingura",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Chūshingura",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

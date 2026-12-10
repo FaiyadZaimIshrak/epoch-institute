@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Os Lusíadas (1572): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Luís Vaz de Camões's epic poem of 1572 on Vasco da Gama's voyage to India and the history of Portugal. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Os Lusíadas (1572): The Real History, Fact and Fiction">
+<meta property="og:description" content="Luís Vaz de Camões's epic poem of 1572 on Vasco da Gama's voyage to India and the history of Portugal. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/os-lusiadas">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/os-lusiadas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/os-lusiadas.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/os-lusiadas">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Os Lusíadas"}]},{"@type":"Article","headline":"Os Lusíadas","description":"Luís Vaz de Camões's epic poem of 1572 on Vasco da Gama's voyage to India and the history of Portugal. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/os-lusiadas","mainEntityOfPage":"https://the-epoch-institute.org/fiction/os-lusiadas","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Os Lusíadas"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/os-lusiadas.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Os Lusíadas</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Os%20Lus%C3%ADadas.png" alt="Os Lusíadas" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Epic · Europe</p>
+        <h1 class="profile-detail-name">Os Lusíadas</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1572</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/luis-de-camoes">Luís Vaz de Camões</a>, Portuguese poet and former soldier in <a class="enc-link" href="/encyclopedia/india">India</a> and the Far East; dedicated to King Sebastião</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A Portuguese epic of ten cantos and 1,102 stanzas, 8,816 lines of decasyllabic ottava rima (rhyme scheme ABABABCC)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/vasco-da-gama">Vasco da Gama</a>'s voyage from <a class="enc-link" href="/encyclopedia/lisbon">Lisbon</a> to <a class="enc-link" href="/encyclopedia/calicut">Calicut</a> in 1497–98, with the history of Portugal from its first kings told within it</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/vasco-da-gama">Vasco da Gama</a>'s voyage to <a class="enc-link" href="/encyclopedia/india">India</a>; the history of the Portuguese kings from <a class="enc-link" href="/encyclopedia/afonso-i-of-portugal">Afonso Henriques</a> to Manuel I; later Portuguese deeds in India, told as a prophecy</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The council of the Olympian gods; Inês de Castro; the giant Adamastor; the Old Man of the Restelo; the Isle of Love; the Machine of the World; its opening lines echoing the <a class="enc-link" href="/encyclopedia/aeneid">Aeneid</a></span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Camões tells da Gama's voyage to <a class="enc-link" href="/encyclopedia/india">India</a> as the Greek gods Venus and <a class="enc-link" href="/encyclopedia/dionysus">Bacchus</a> take sides over whether the Portuguese will reach the East.</li><li>The poem opens with the fleet already past the <a class="enc-link" href="/encyclopedia/cape-of-good-hope">Cape of Good Hope</a>, and the history of Portugal is told within it by da Gama himself.</li><li>In the poem the <a class="enc-link" href="/encyclopedia/calicut">Calicut</a> episode follows the record closely on one point: the Muslim merchants of the court are said to have presented the Portuguese as a threat.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The poem begins in the middle of the voyage, with the fleet already past the <a class="enc-link" href="/encyclopedia/cape-of-good-hope">Cape of Good Hope</a>. <a class="enc-link" href="/encyclopedia/vasco-da-gama">Vasco da Gama</a> tells the history of Portugal to the sultan of Melinde, in the third and fourth cantos.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1139</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/afonso-i-of-portugal">Afonso Henriques</a> begins to call himself king after the <a class="enc-link" href="/encyclopedia/battle-of-ourique">Battle of Ourique</a></span></li><li><span class="rf-year">1385</span><span class="rf-text">John, Master of Avis, and <a class="enc-link" href="/encyclopedia/nuno-alvares-pereira">Nuno Álvares Pereira</a> defeat a much larger Castilian army at Aljubarrota</span></li><li><span class="rf-year">1498</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/vasco-da-gama">Vasco da Gama</a> reaches <a class="enc-link" href="/encyclopedia/calicut">Calicut</a> by sea</span></li><li><span class="rf-year">1570</span><span class="rf-text">Camões reaches Cascais after his years in the East</span></li><li><span class="rf-year">1572</span><span class="rf-text">Os Lusíadas is first published</span></li><li><span class="rf-year">1578</span><span class="rf-text">King Sebastião, to whom the poem is dedicated, is killed at Alcácer Quibir</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/vasco-da-gama"><img src="/images/encyclopedia/vasco-da-gama.jpg" alt="Vasco da Gama" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/vasco-da-gama">Vasco da Gama</a></figcaption></figure>
+        <div class="profile-section-body"><p>Os Lusíadas, The Lusiads, has ten cantos in rhymed stanzas of eight lines. After a statement of its theme, a prayer to the nymphs of the <a class="enc-link" href="/encyclopedia/tagus">Tagus</a> and a dedication to the young King Sebastião, the narrative begins in the middle of the action, with <a class="enc-link" href="/encyclopedia/vasco-da-gama">Vasco da Gama</a>'s fleet already past the <a class="enc-link" href="/encyclopedia/cape-of-good-hope">Cape of Good Hope</a>. The gods of <a class="enc-link" href="/encyclopedia/greece">Greece</a> watch the voyage: Venus favours the Portuguese, while <a class="enc-link" href="/encyclopedia/dionysus">Bacchus</a>, linked with the East, resents their coming and urges the Muslims they meet to attack. At Melinde the sultan welcomes the fleet, and da Gama tells him the history of Portugal and the voyage from <a class="enc-link" href="/encyclopedia/lisbon">Lisbon</a>, with the giant Adamastor and a storm at sea.</p><p>At <a class="enc-link" href="/encyclopedia/calicut">Calicut</a> the Samorin receives the Portuguese, but Bacchus turns a Muslim priest against them and da Gama is held until the ships' goods are brought ashore. Warned of a plot, the fleet escapes, and Venus prepares an island where nymphs welcome the sailors; the poet reads it as an allegory of honours. The nymph Thetis shows da Gama the future of Portuguese conquest and the workings of the universe, and the poem ends with advice to Sebastião. The gods, the giant and the nymphs are the poem's own inventions.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/afonso-i-of-portugal"><img src="/images/encyclopedia/afonso-i-of-portugal.jpg" alt="Afonso I of Portugal" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/afonso-i-of-portugal">Afonso I of Portugal</a></figcaption></figure>
+        <div class="profile-section-body"><p>Portugal was a small Atlantic kingdom founded by <a class="enc-link" href="/encyclopedia/afonso-i-of-portugal">Afonso Henriques</a>, who began to call himself king after the <a class="enc-link" href="/encyclopedia/battle-of-ourique">Battle of Ourique</a> in 1139, a battle of uncertain historicity whose scale was greatly enlarged by later legend. On 14 August 1385 John, Master of Avis, and his constable <a class="enc-link" href="/encyclopedia/nuno-alvares-pereira">Nuno Álvares Pereira</a> defeated a much larger Castilian army at Aljubarrota. From 1415, with the capture of <a class="enc-link" href="/encyclopedia/ceuta">Ceuta</a>, Portugal turned to oceanic expansion, and under John II <a class="enc-link" href="/encyclopedia/bartolomeu-dias">Bartolomeu Dias</a> rounded the <a class="enc-link" href="/encyclopedia/cape-of-good-hope">Cape of Good Hope</a> in 1488.</p><p>Under Manuel I, <a class="enc-link" href="/encyclopedia/vasco-da-gama">Vasco da Gama</a> left <a class="enc-link" href="/encyclopedia/lisbon">Lisbon</a> on 8 July 1497 with four ships and a crew of 170. He sailed more than 10,000 kilometres across open ocean, posed as a Muslim at <a class="enc-link" href="/encyclopedia/mozambique">Mozambique</a> and was driven out by a hostile crowd, and at Malindi took on a Gujarati pilot. The fleet anchored near Kozhikode (<a class="enc-link" href="/encyclopedia/calicut">Calicut</a>) on 20 May 1498. The <a class="enc-link" href="/encyclopedia/zamorin">Zamorin</a> received him, but the gifts were judged poor, Muslim merchants cast him as a pirate and his request to leave a factor was refused. The return crossing took more than 90 days, against 23 on the way out; only about 55 men came home and two ships were lost. The route let Portugal hold a commercial monopoly in the spice trade, and in 1509 <a class="enc-link" href="/encyclopedia/francisco-de-almeida">Francisco de Almeida</a> destroyed a combined <a class="enc-link" href="/encyclopedia/mamluk">Mamluk</a> and Gujarati fleet at Diu.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/francisco-de-almeida"><img src="/images/encyclopedia/francisco-de-almeida.jpg" alt="Francisco de Almeida" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/francisco-de-almeida">Francisco de Almeida</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/calicut">Calicut</a>: in the poem the Samorin receives the Portuguese, a Muslim priest warns the court against them, and da Gama insists they are traders, not buccaneers. In the record the <a class="enc-link" href="/encyclopedia/zamorin">Zamorin</a> received da Gama, Muslim merchants cast him as a pirate and his request to leave a factor was refused. The poem keeps close to the record here.</p><p>Malindi: the fleet sails on guided by a pilot, as it did with a Gujarati pilot.</p><p>The Cape route: the poem says John II did not live to complete the voyage and that it came true under Manuel I. Dias rounded the Cape in 1488 under John II and da Gama completed the route under Manuel I.</p><p>Diu: the poem has <a class="enc-link" href="/encyclopedia/francisco-de-almeida">Francisco de Almeida</a> and his son Lourenço fight combined Gujarati and Egyptian fleets. In 1509 Almeida destroyed a combined <a class="enc-link" href="/encyclopedia/mamluk">Mamluk</a> and Gujarati fleet at Diu.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/luis-de-camoes"><img src="/images/encyclopedia/luis-de-camoes.jpg" alt="Luís de Camões" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/luis-de-camoes">Luís de Camões</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/luis-de-camoes">Luís Vaz de Camões</a>, born about 1524 or 1525, came of a family with a Galician origin, and an ancestor, Antão Vaz de Camões, married Dona Guiomar da Gama, a relative of <a class="enc-link" href="/encyclopedia/vasco-da-gama">Vasco da Gama</a>. Much of what is told about his life is doubtful and part of it probably folklore. He lost an eye fighting in <a class="enc-link" href="/encyclopedia/morocco">Morocco</a>, sailed east in 1553 in the fleet of Fernão Álvares Cabral, landed at <a class="enc-link" href="/encyclopedia/goa">Goa</a> in 1554 and served as a soldier and official in <a class="enc-link" href="/encyclopedia/india">India</a> and the Far East. The poem is said to have been written while he was an exile in <a class="enc-link" href="/encyclopedia/macau">Macau</a>; the chronicler Diogo do Couto recorded that he finished it at <a class="enc-link" href="/encyclopedia/mozambique">Mozambique</a>, where Couto found him two years after he embarked there in December 1567, so poor that friends fed him.</p><p>Camões reached Cascais on 7 April 1570, and the poem was first printed in 1572. It imitates the epics of <a class="enc-link" href="/encyclopedia/homer">Homer</a> and <a class="enc-link" href="/encyclopedia/virgil">Virgil</a>: its first line mimics the opening of the <a class="enc-link" href="/encyclopedia/aeneid">Aeneid</a>, its council of gods follows classical models and da Gama's voyage is told in medias res. It is in decasyllabic ottava rima, and is dedicated to King Sebastião. The viceroy João de Castro, who had died some years before the poet reached India, is named among the deeds that decided Camões to complete the Portuguese epic.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>Os Lusíadas is widely regarded as the most important work of Portuguese-language literature and is often compared to <a class="enc-link" href="/encyclopedia/virgil">Virgil</a>'s <a class="enc-link" href="/encyclopedia/aeneid">Aeneid</a>. The literary historian António José Saraiva called the vision of the Machine of the World “one of the supreme successes of Camões”. In the seventeenth century Manuel de Faria e Sousa wrote a commentary on it, in Spanish, which was published after his death and translated into Portuguese in the nineteenth century.</p><p>Camões himself fared poorly. He died in poverty in 1580, two years after the king to whom the poem is dedicated was killed at Alcácer Quibir, and his lyric poems were collected after his death as the Rimas, published in 1595. The poem was translated into English many times, beginning with Richard Fanshawe in 1655, followed by William Julius Mickle in 1776, John James Aubertin in 1878, <a class="enc-link" href="/encyclopedia/richard-francis-burton">Richard Francis Burton</a> in 1880, William C. Atkinson in 1952 and Landeg White in 1997. <a class="enc-link" href="/encyclopedia/torquato-tasso">Torquato Tasso</a>, Cervantes and Goethe praised Camões.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>Os Lusíadas is often regarded as Portugal's national epic, as the <a class="enc-link" href="/encyclopedia/aeneid">Aeneid</a> was for the <a class="enc-link" href="/encyclopedia/roman-empire">Romans</a> and the <a class="enc-link" href="/encyclopedia/iliad">Iliad</a> and <a class="enc-link" href="/encyclopedia/odyssey">Odyssey</a> for the <a class="enc-link" href="/encyclopedia/greeks">Greeks</a>. Its title comes from Lusitania, the Roman name for Portugal, and its heroes are the Lusiads, the sons of Lusus, the Portuguese. Its picture of <a class="enc-link" href="/encyclopedia/vasco-da-gama">Vasco da Gama</a> as the man who opened the route to <a class="enc-link" href="/encyclopedia/india">India</a> stands beside the record, in which the Portuguese held the route as a commercial monopoly for several decades and in which da Gama's reputation has been tempered by the killing of pilgrims at sea in 1502.</p><p>The day of Camões's death, 10 June, is Portugal's national day. The poem is counted among the cultural products of the kingdom beside the <a class="enc-link" href="/encyclopedia/manueline-style">Manueline style</a> of the <a class="enc-link" href="/encyclopedia/jeronimos-monastery">Jerónimos Monastery</a> and the <a class="enc-link" href="/encyclopedia/tower-of-belem">Tower of Belém</a>, and the <a class="enc-link" href="/encyclopedia/portuguese-language">Portuguese language</a> it is written in is now spoken by more than 250 million people.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Os Lusíadas is Camões's Portuguese epic of <a class="enc-link" href="/encyclopedia/vasco-da-gama">Vasco da Gama</a>'s voyage to <a class="enc-link" href="/encyclopedia/india">India</a> in 1497–98, told with the history of Portugal and the gods of <a class="enc-link" href="/encyclopedia/greece">Greece</a>, and first published in 1572. It is often regarded as Portugal's national epic and is compared with the <a class="enc-link" href="/encyclopedia/aeneid">Aeneid</a>.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="os-lusiadas"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Vasco da Gama reaches Calicut by sea","o":["1498","1578","1139","1385"],"a":0,"w":"1498: Vasco da Gama reaches Calicut by sea."},{"p":"Which came first?","q":"","o":["Afonso Henriques begins to call himself king after the Battle of Ourique","Os Lusíadas is first published"],"a":0,"w":"1139: Afonso Henriques begins to call himself king after the Battle of Ourique · 1572: Os Lusíadas is first published."},{"p":"In which year?","q":"King Sebastião, to whom the poem is dedicated, is killed at Alcácer Quibir","o":["1385","1570","1578","1139"],"a":2,"w":"1578: King Sebastião, to whom the poem is dedicated, is killed at Alcácer Quibir."},{"p":"Which came first?","q":"","o":["John, Master of Avis, and Nuno Álvares Pereira defeat a much larger Castilian army at Aljubarrota","Os Lusíadas is first published"],"a":0,"w":"1385: John, Master of Avis, and Nuno Álvares Pereira defeat a much larger Castilian army at Aljubarrota · 1572: Os Lusíadas is first published."},{"p":"In which year?","q":"Afonso Henriques begins to call himself king after the Battle of Ourique","o":["1578","1498","1139","1570"],"a":2,"w":"1139: Afonso Henriques begins to call himself king after the Battle of Ourique."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/richard-iii-play"><img src="/logos/thumbs/Richard%20III%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Richard III (play)</span><span class="related-card-dates">c. 1592–1594</span></a><a class="related-card" href="/fiction/henry-v-play"><img src="/logos/thumbs/Henry%20V%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Henry V (play)</span><span class="related-card-dates">c. 1599</span></a><a class="related-card" href="/fiction/julius-caesar-play"><img src="/logos/thumbs/Julius%20Caesar%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Julius Caesar (play)</span><span class="related-card-dates">c. 1599</span></a><a class="related-card" href="/fiction/antony-and-cleopatra"><img src="/logos/thumbs/Antony%20and%20Cleopatra.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Antony and Cleopatra</span><span class="related-card-dates">c. 1606–1607</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/water-margin"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Water%20Margin.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Water Margin</span><span class="related-card-dates">c. 1380–1589</span></a><a class="related-card" href="/fiction/richard-iii-play"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Richard%20III%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Richard III (play)</span><span class="related-card-dates">c. 1592–1594</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Os Lusíadas",slug="os-lusiadas",url="https://the-epoch-institute.org/fiction/os-lusiadas";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Os Lusíadas on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/os-lusiadas #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/os-lusiadas"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Os Lusíadas",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Os Lusíadas",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Death of Socrates (1786–1787): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Jacques-Louis David's painting, shown in 1787, of Socrates before he drinks hemlock in 399 BCE. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Death of Socrates (1786–1787): The Real History, Fact and Fiction">
+<meta property="og:description" content="Jacques-Louis David's painting, shown in 1787, of Socrates before he drinks hemlock in 399 BCE. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/the-death-of-socrates">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-death-of-socrates.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-death-of-socrates.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/the-death-of-socrates">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"The Death of Socrates"}]},{"@type":"Article","headline":"The Death of Socrates","description":"Jacques-Louis David's painting, shown in 1787, of Socrates before he drinks hemlock in 399 BCE. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/the-death-of-socrates","mainEntityOfPage":"https://the-epoch-institute.org/fiction/the-death-of-socrates","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Death of Socrates"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-death-of-socrates.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">The Death of Socrates</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Death%20of%20Socrates.png" alt="The Death of Socrates" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Painting · Europe</p>
+        <h1 class="profile-detail-name">The Death of Socrates</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1786–1787</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/jacques-louis-david">Jacques-Louis David</a>, French Neoclassical painter, for the private patron Charles-Michel Trudaine de la Sablière</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">Oil on canvas; one painting, now in the Metropolitan Museum of Art in <a class="enc-link" href="/encyclopedia/new-york">New York</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">A prison in <a class="enc-link" href="/encyclopedia/athens">Athens</a>, on the last day of <a class="enc-link" href="/encyclopedia/socrates">Socrates</a>' life, 399 BCE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The execution of <a class="enc-link" href="/encyclopedia/socrates">Socrates</a> as told by <a class="enc-link" href="/encyclopedia/plato">Plato</a> in the Phaedo; the scholar Jean Adry advised David on the circumstances</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/socrates">Socrates</a> still teaching as he reaches for the cup; <a class="enc-link" href="/encyclopedia/plato">Plato</a> as an old man at the foot of the bed; Crito clutching the philosopher's knee; Xanthippe leaving on the stairway; its success at the <a class="enc-link" href="/encyclopedia/paris">Paris</a> Salon of 1787</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>David painted <a class="enc-link" href="/encyclopedia/socrates">Socrates</a> calm and still teaching, reaching for the cup of hemlock while his friends show their distress around him.</li><li>The scene follows <a class="enc-link" href="/encyclopedia/plato">Plato</a>'s Phaedo but removes many of the people the dialogue names and shows Plato as an old man, although he was a young man in 399 BCE.</li><li>Shown at the <a class="enc-link" href="/encyclopedia/paris">Paris</a> Salon of 1787, it was praised by Joshua Reynolds and <a class="enc-link" href="/encyclopedia/thomas-jefferson">Thomas Jefferson</a> and shown again in 1791, when heroic stories of the past suited the early <a class="enc-link" href="/encyclopedia/french-revolution">French Revolution</a>.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/plato">Plato</a> sits at the foot of the bed as an old man, yet an adviser told David that Plato was not actually present, and the painter signed his initials beneath him as thanks for the story.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">404 BCE</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/athens">Athens</a> surrenders to <a class="enc-link" href="/encyclopedia/sparta">Sparta</a>, and the <a class="enc-link" href="/encyclopedia/thirty-tyrants">Thirty Tyrants</a> rule the city until democrats overthrow them</span></li><li><span class="rf-year">399 BCE</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/socrates">Socrates</a> is tried, sentenced to death and drinks hemlock after refusing his friends' offer of escape</span></li><li><span class="rf-year">1782</span><span class="rf-text">David makes an early treatment of the subject</span></li><li><span class="rf-year">1786</span><span class="rf-text">Charles-Michel Trudaine de la Sablière commissions the painting</span></li><li><span class="rf-year">1787</span><span class="rf-text">David shows it at the <a class="enc-link" href="/encyclopedia/paris">Paris</a> Salon beside Pierre Peyron's version</span></li><li><span class="rf-year">1791</span><span class="rf-text">David shows it again at the Salon during the early Revolution</span></li><li><span class="rf-year">1794</span><span class="rf-text">Trudaine and his brother are executed during the <a class="enc-link" href="/encyclopedia/reign-of-terror">Reign of Terror</a>, and the painting passes to his sister-in-law</span></li><li><span class="rf-year">1931</span><span class="rf-text">The painting is sold to the Metropolitan Museum of Art</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/socrates"><img src="/images/encyclopedia/socrates.jpg" alt="Socrates" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/socrates">Socrates</a></figcaption></figure>
+        <div class="profile-section-body"><p>The painting shows the last moments of the Athenian philosopher <a class="enc-link" href="/encyclopedia/socrates">Socrates</a>, who has been sentenced to die by drinking poison hemlock. An elderly Socrates, in a white robe, sits upright on a bed with one hand stretched over the cup and the other raised in the air: he is still teaching. His friends of varying ages surround him and most show emotional distress, while Socrates stays calm. The young man handing him the cup looks away with his face in his free hand. Crito listens closely, gripping his teacher's knee, and an elderly <a class="enc-link" href="/encyclopedia/plato">Plato</a> sits slumped at the end of the bed, looking into his lap. Men can be seen through an arch in the background wall, and on the stairway Socrates' wife Xanthippe glances back at the scene.</p><p>The shades of red are muted at the edges of the canvas and grow stronger toward the centre, ending in the dark red robe of the man holding the cup. Socrates and Plato, the only serene figures, wear a contrasting bluish-white.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/plato"><img src="/images/encyclopedia/plato.jpg" alt="Plato" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/plato">Plato</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/socrates">Socrates</a> was an Athenian philosopher who wrote nothing, so that his thought is known through <a class="enc-link" href="/encyclopedia/plato">Plato</a>, <a class="enc-link" href="/encyclopedia/xenophon">Xenophon</a> and others. He was born in 470 or 469 BCE and criticised both the democrats and the oligarchs of <a class="enc-link" href="/encyclopedia/athens">Athens</a>. After Athens was defeated by <a class="enc-link" href="/encyclopedia/sparta">Sparta</a> in 404 BCE, the <a class="enc-link" href="/encyclopedia/thirty-tyrants">Thirty Tyrants</a> ruled the city, and democrats later overthrew them and restored the democracy in 403 BCE. Several of the Thirty had been his pupils, and <a class="enc-link" href="/encyclopedia/apology-of-socrates">Plato's Apology</a> has Socrates describe how the Thirty ordered him and four others to fetch a man named Leon of Salamis, an order Socrates did not obey.</p><p>In 399 BCE the poet Meletus, joined by Anytus and Lycon, accused him of corrupting the youth and of impiety. A jury of hundreds of male citizens found him guilty. Plato has him propose free meals at the city's expense or a fine of one mina of <a class="enc-link" href="/encyclopedia/silver">silver</a>, whereas Xenophon says he made no proposal. The jurors ordered his death. After a delay caused by religious ceremonies he spent his last day in prison among friends and followers, who offered him a chance to escape; he refused and died the next morning by drinking hemlock. In Plato's Phaedo, his last words were a reminder to Crito that a rooster was owed to <a class="enc-link" href="/encyclopedia/asclepius">Asclepius</a>. Scholars disagree about why he was convicted: some point to religious grounds, others to political ones, and a more recent view holds that the two cannot be separated in Athens.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>David departs from the record in several ways. He simplified the scene by removing many characters described in <a class="enc-link" href="/encyclopedia/plato">Plato</a>'s dialogues, and he took liberties with the ages of the pupils. Plato is the clearest case: he appears as the old man at the foot of the bed, although he would have been a young man when <a class="enc-link" href="/encyclopedia/socrates">Socrates</a> died. Plato was born around 428 BCE, and he was not present at the death, a point made in the letter in which the scholar Jean Adry advised that he be shown motionless. David may have meant the scene to be set in Plato's imagination, as an elderly Plato conjures it while he writes.</p><p>Socrates himself is idealised. In the painting he is more handsome and fit than a man of about seventy would be, and his face is more idealised than the classical bust usually used as his portrait. The record describes him as notoriously ugly, with a flat turned-up nose, bulging eyes and a large belly.</p><p>The painting keeps to the central events. Socrates is condemned to drink hemlock, is offered escape by his friends and does not take it, and the Phaedo has him address his last words to Crito, whom David shows at his side.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/denis-diderot"><img src="/images/encyclopedia/denis-diderot.jpg" alt="Denis Diderot" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/denis-diderot">Denis Diderot</a></figcaption></figure>
+        <div class="profile-section-body"><p>David received a private commission in 1786, not a royal one, from the wealthy Charles-Michel Trudaine de la Sablière, the youngest son of Trudaine de Montigny and about twenty years old. Trudaine was interested in a drama that <a class="enc-link" href="/encyclopedia/denis-diderot">Denis Diderot</a> had considered writing but never completed, which included the death of <a class="enc-link" href="/encyclopedia/socrates">Socrates</a>. David's friend André Chénier belonged to the Trudaine circle, and David seems to have followed his suggestions, such as the pose of Socrates reaching for the cup while still teaching. David had made an early treatment of the subject as far back as 1782 and returned to it.</p><p>He consulted Father Jean Adry, a Hellenist, on the circumstances of the death. One of Adry's letters survives: he recommended that <a class="enc-link" href="/encyclopedia/plato">Plato</a> be shown motionless, Crito with more emotion and Apollodorus, at the extreme right, visibly moved. During his first trip to <a class="enc-link" href="/encyclopedia/rome">Rome</a> David had begun to study funerary scenes and draw many examples, and many of his major works stem from those drawings. He signed the painting in two places: his full signature under Crito and his initials under Plato, which are read as thanks to Plato for the story and as a sign that David identified most with Crito. The muted colours may answer critics of the Oath of the <a class="enc-link" href="/encyclopedia/horatii-and-curiatii">Horatii</a>, who had called his colours garish.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>David showed the painting at the <a class="enc-link" href="/encyclopedia/paris">Paris</a> Salon of 1787 and it won quick praise from his contemporaries. The English painter Joshua Reynolds wrote that it was "the greatest work of art since the <a class="enc-link" href="/encyclopedia/sistine-chapel">Sistine Chapel</a> and <a class="enc-link" href="/encyclopedia/raphael">Raphael</a>'s Stanze in the Vatican", and <a class="enc-link" href="/encyclopedia/thomas-jefferson">Thomas Jefferson</a>, the American minister to <a class="enc-link" href="/encyclopedia/france">France</a>, wrote that it was the best work at the Salon and "superb". Pierre Peyron, a contemporary and rival of David, showed his own version of the subject at the same Salon. Both men hoped to direct the French Academy in <a class="enc-link" href="/encyclopedia/rome">Rome</a>, and critics felt the two paintings settled the matter in David's favour. Count Potocki said that Peyron's work "has shown up the quality of David's picture by proving to the public how far beneath him one could be".</p><p>David showed the painting again at the Salon of 1791, when it still drew interest because heroic stories of an earlier age suited the mood of the early <a class="enc-link" href="/encyclopedia/french-revolution">French Revolution</a>. In 1826 it was among David's works at the Galerie Lebrun, in an exhibition to raise money for the <a class="enc-link" href="/encyclopedia/greek-war-of-independence">Greek War of Independence</a>. The exhibition drew attention partly because the royalist government after the <a class="enc-link" href="/encyclopedia/house-of-bourbon">Bourbon</a> Restoration disliked David and had refused permission for his body to be buried in France.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/socrates">Socrates</a> was a popular subject in the 1780s as an example of <a class="enc-link" href="/encyclopedia/age-of-enlightenment">Enlightenment</a> values: a man who held to the truth with admirable rationality and self-control. David's painting fixed that picture in one image, the philosopher who uses his own death as a last lesson and faces it without fear. It was part of the Neoclassical style then in favour, which took its subjects from the classical age, and it was one of several versions of the scene: Giambettino Cignaroli had shown Socrates already dead in the first half of the 18th century, and Jacques-Philippe-Joseph de <a class="enc-link" href="/encyclopedia/saint-quentin">Saint-Quentin</a> had painted the subject around 1762.</p><p><a class="enc-link" href="/encyclopedia/plato">Plato</a>'s account of the trial and death had long inspired writers, artists and philosophers, and some read the execution as showing the defects of popular rule while others took it as a defence of the restored democracy. David's version belongs to that tradition. Its own history was bound up with the Revolution: after Trudaine and his brother were executed in 1794 during the <a class="enc-link" href="/encyclopedia/reign-of-terror">Reign of Terror</a>, it passed to his brother's wife, Louise Micault de Courbeton, and then through inheritances and sales, including to Olivier de Saint-Georges de Vérac and his wife from 1809 to 1870. In 1931 it was sold to the Metropolitan Museum of Art in <a class="enc-link" href="/encyclopedia/new-york">New York</a>, where it has stayed.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Death of Socrates is <a class="enc-link" href="/encyclopedia/jacques-louis-david">Jacques-Louis David</a>'s painting of the Athenian philosopher reaching for the hemlock cup while he goes on teaching his friends. Commissioned privately in 1786 and shown at the Salon of 1787, it follows <a class="enc-link" href="/encyclopedia/plato">Plato</a>'s Phaedo but simplifies the scene and idealises its figures.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-death-of-socrates"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Socrates is tried, sentenced to death and drinks hemlock after refusing his friends' offer of escape","o":["399 BCE","404 BCE","1786","1787"],"a":0,"w":"399 BCE: Socrates is tried, sentenced to death and drinks hemlock after refusing his friends' offer of escape."},{"p":"Which came first?","q":"","o":["The painting is sold to the Metropolitan Museum of Art","Charles-Michel Trudaine de la Sablière commissions the painting"],"a":1,"w":"1931: The painting is sold to the Metropolitan Museum of Art · 1786: Charles-Michel Trudaine de la Sablière commissions the painting."},{"p":"In which year?","q":"Charles-Michel Trudaine de la Sablière commissions the painting","o":["1786","1787","404 BCE","1931"],"a":0,"w":"1786: Charles-Michel Trudaine de la Sablière commissions the painting."},{"p":"Which came first?","q":"","o":["Athens surrenders to Sparta, and the Thirty Tyrants rule the city until democrats overthrow them","The painting is sold to the Metropolitan Museum of Art"],"a":0,"w":"404 BCE: Athens surrenders to Sparta, and the Thirty Tyrants rule the city until democrats overthrow them · 1931: The painting is sold to the Metropolitan Museum of Art."},{"p":"In which year?","q":"David shows it again at the Salon during the early Revolution","o":["1786","1794","1787","1791"],"a":3,"w":"1791: David shows it again at the Salon during the early Revolution."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/the-death-of-marat"><img src="/logos/thumbs/The%20Death%20of%20Marat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of Marat</span><span class="related-card-dates">1793</span></a><a class="related-card" href="/fiction/mary-stuart-play"><img src="/logos/thumbs/Mary%20Stuart%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Mary Stuart (play)</span><span class="related-card-dates">1800</span></a><a class="related-card" href="/fiction/napoleon-crossing-the-alps"><img src="/logos/thumbs/Napoleon%20Crossing%20the%20Alps.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon Crossing the Alps</span><span class="related-card-dates">1801–1805</span></a><a class="related-card" href="/fiction/the-death-of-general-wolfe"><img src="/logos/thumbs/The%20Death%20of%20General%20Wolfe.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of General Wolfe</span><span class="related-card-dates">1770</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/the-death-of-general-wolfe"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Death%20of%20General%20Wolfe.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of General Wolfe</span><span class="related-card-dates">1770</span></a><a class="related-card" href="/fiction/the-death-of-marat"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Death%20of%20Marat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Death of Marat</span><span class="related-card-dates">1793</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Death of Socrates",slug="the-death-of-socrates",url="https://the-epoch-institute.org/fiction/the-death-of-socrates";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Death of Socrates on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/the-death-of-socrates #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/the-death-of-socrates"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Death of Socrates",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Death of Socrates",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

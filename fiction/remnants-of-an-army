@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Remnants of an Army (1879): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Lady Butler's 1879 painting of William Brydon reaching Jalalabad in 1842 after the retreat from Kabul. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Remnants of an Army (1879): The Real History, Fact and Fiction">
+<meta property="og:description" content="Lady Butler's 1879 painting of William Brydon reaching Jalalabad in 1842 after the retreat from Kabul. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/remnants-of-an-army">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/remnants-of-an-army.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/remnants-of-an-army.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/remnants-of-an-army">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Remnants of an Army"}]},{"@type":"Article","headline":"Remnants of an Army","description":"Lady Butler's 1879 painting of William Brydon reaching Jalalabad in 1842 after the retreat from Kabul. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/remnants-of-an-army","mainEntityOfPage":"https://the-epoch-institute.org/fiction/remnants-of-an-army","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Remnants of an Army"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/remnants-of-an-army.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Remnants of an Army</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Remnants%20of%20an%20Army.png" alt="Remnants of an Army" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Painting · Central &amp; East Asia</p>
+        <h1 class="profile-detail-name">Remnants of an Army</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1879</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/elizabeth-thompson">Elizabeth Thompson</a>, later Lady Butler, a British painter of military campaigns and battles</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">Oil on canvas, 132.1 by 233.7 centimetres; full title The Remnants of an Army, Jellalabad, January 13, 1842</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">Outside the walls of Jalalabad, <a class="enc-link" href="/encyclopedia/afghanistan">Afghanistan</a>, on 13 January 1842</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The arrival of <a class="enc-link" href="/encyclopedia/william-brydon">William Brydon</a>, assistant surgeon in the <a class="enc-link" href="/encyclopedia/bengal-army">Bengal Army</a>, at Jalalabad after the <a class="enc-link" href="/encyclopedia/1842-retreat-from-kabul">1842 retreat from Kabul</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">A single rider on an exhausted horse; the walls of Jalalabad over a desolate plain; riders from the garrison; the idea of Brydon as the army's only survivor; the Royal Academy exhibition of 1879; the Tate Gallery</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The painting shows one rider reaching the gates of Jalalabad in January 1842, bringing the first word of the fate of the Army of <a class="enc-link" href="/encyclopedia/afghanistan">Afghanistan</a>.</li><li>Brydon was initially thought to be the only survivor of about 16,000 people, but other stragglers arrived later and many more were released or rescued from captivity.</li><li>Lady Butler painted it in 1879, during the <a class="enc-link" href="/encyclopedia/second-anglo-afghan-war">Second Anglo-Afghan War</a>, after the success of her earlier painting The Roll Call.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/william-brydon">William Brydon</a> survived a sword blow to the head because he had stuffed a copy of Blackwood's Magazine into his hat; the magazine took most of the blow.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1839</span><span class="rf-text">A British army occupies <a class="enc-link" href="/encyclopedia/kabul">Kabul</a> in August and restores Shah Shuja as ruler</span></li><li><span class="rf-year">1842</span><span class="rf-text">The British column leaves <a class="enc-link" href="/encyclopedia/kabul">Kabul</a> on 6 January, and Brydon reaches Jalalabad on 13 January</span></li><li><span class="rf-year">1874</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/elizabeth-thompson">Elizabeth Thompson</a>'s The Roll Call is shown at the Royal Academy and draws crowds</span></li><li><span class="rf-year">1878</span><span class="rf-text">The British invade <a class="enc-link" href="/encyclopedia/afghanistan">Afghanistan</a> again, beginning the <a class="enc-link" href="/encyclopedia/second-anglo-afghan-war">Second Anglo-Afghan War</a></span></li><li><span class="rf-year">1879</span><span class="rf-text">Remnants of an Army is exhibited at the Royal Academy summer exhibition</span></li><li><span class="rf-year">1897</span><span class="rf-text">Sir Henry Tate presents the painting to the Tate Gallery</span></li><li><span class="rf-year">2023</span><span class="rf-text">The painting is rehung at Tate <a class="enc-link" href="/encyclopedia/britain">Britain</a></span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/william-brydon"><img src="/images/encyclopedia/william-brydon.jpg" alt="William Brydon" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/william-brydon">William Brydon</a></figcaption></figure>
+        <div class="profile-section-body"><p>The painting shows a bare plain beneath the walls of Jalalabad. In the foreground a single rider, <a class="enc-link" href="/encyclopedia/william-brydon">William Brydon</a>, an assistant surgeon in the <a class="enc-link" href="/encyclopedia/bengal-army">Bengal Army</a>, toils the last few miles towards the town on an exhausted and dying horse. Behind him the walls loom over the plain, and riders from the garrison gallop out of the gate to reach him. He is the solitary figure bringing the first word of the fate of the Army of <a class="enc-link" href="/encyclopedia/afghanistan">Afghanistan</a>, and the title and date, Jellalabad, January 13, 1842, name the moment. The figure is shown as the solitary bearer of the news, and the garrison's riders are drawn at the gallop as they come out to meet him.</p><p>The canvas holds no battle and no army. What it shows is the arrival of one survivor of the retreat from <a class="enc-link" href="/encyclopedia/kabul">Kabul</a>, in the minutes before the garrison learns what has happened.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/dost-mohammad-khan"><img src="/images/encyclopedia/dost-mohammad-khan.jpg" alt="Dost Mohammad Khan" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/dost-mohammad-khan">Dost Mohammad Khan</a></figcaption></figure>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/first-anglo-afghan-war">First Anglo-Afghan War</a> (1839 to 1842) was fought between the British <a class="enc-link" href="/encyclopedia/east-india-company">East India Company</a> and <a class="enc-link" href="/encyclopedia/afghanistan">Afghanistan</a>. In 1839 a British army invaded, deposed <a class="enc-link" href="/encyclopedia/dost-mohammad-khan">Dost Mohammad Khan</a> and installed Shah Shuja. The war was one of the first major conflicts of the <a class="enc-link" href="/encyclopedia/the-great-game">Great Game</a>, the nineteenth-century competition between <a class="enc-link" href="/encyclopedia/britain">Britain</a> and <a class="enc-link" href="/encyclopedia/russia">Russia</a> for influence in <a class="enc-link" href="/encyclopedia/central-asia">Central Asia</a>. The British occupied <a class="enc-link" href="/encyclopedia/kabul">Kabul</a> in August 1839, but Shuja's rule could be kept only by a British presence that the <a class="enc-link" href="/encyclopedia/afghans">Afghans</a> resented. On 2 November 1841 Akbar Khan proclaimed a general revolt in Kabul, and on 23 December the envoy Macnaghten was killed at a meeting with Afghan leaders.</p><p>On 1 January 1842 Major-General William Elphinstone agreed terms with Akbar Khan that promised safe passage to Jalalabad, about 140 kilometres away. The column that set out on 6 January numbered about 16,500 people, of whom about 4,500 were soldiers and over 12,000 camp followers, including wives and children. The promised escort did not appear, and Afghan tribesmen attacked the column in the mountain passes in the snow. The last large group made a stand at Gandamak on 13 January. Almost all of the column died, while the garrisons at <a class="enc-link" href="/encyclopedia/kandahar">Kandahar</a> and Jalalabad held out.</p><p>Brydon was one of twelve mounted officers separated from the main column before Gandamak. The others were killed one by one along the road, and on the afternoon of 13 January the British troops in Jalalabad saw a single figure ride up to the walls. A British army under Pollock later reoccupied Kabul in the autumn of 1842, and the prisoners were released.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The painting keeps close to the record in its moment. Brydon did reach the walls of Jalalabad on 13 January 1842, and the garrison saw a single figure ride up. A staff officer on the walls dispatched riders to meet him, as the painting shows. By Brydon's own account his horse collapsed and died when put in a stable after he arrived, which fits the dying animal in the picture.</p><p>The difference lies in the idea that the painting carries of a lone survivor. Brydon became widely, if inaccurately, known as the only survivor of the entire army. In fact about 115 British officers, soldiers, wives and children were captured or taken as hostages and later released. By Brydon's own account and that of others, a Greek merchant, a Mr Baness, also reached Jalalabad without captivity, two days after Brydon, though he survived for only one day. A small number of Indian sepoys reached Jalalabad on foot in the following weeks, and about 2,000 sepoys were eventually found in <a class="enc-link" href="/encyclopedia/kabul">Kabul</a> and brought back to <a class="enc-link" href="/encyclopedia/india">India</a> by Pollock's army.</p><p>Brydon was initially thought to be the only survivor of the approximately 16,000, and a few other stragglers arrived later, with larger numbers eventually released or rescued after captivity.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Elizabeth Southerden Thompson, later Lady Butler, was a British painter who specialised in scenes from British military campaigns. She turned to war subjects after seeing battle scenes by Jean Louis Ernest Meissonier and Édouard Detaille in <a class="enc-link" href="/encyclopedia/paris">Paris</a> in 1870. Her Roll Call, a line of soldiers worn out with conflict from the Crimean War, was shown at the Royal Academy in 1874, and she later wrote that she awoke to find herself famous. In her autobiography she wrote: "I never painted for the glory of war, but to portray its pathos and heroism."</p><p>Remnants of an Army, dated 1879, was made during the <a class="enc-link" href="/encyclopedia/second-anglo-afghan-war">Second Anglo-Afghan War</a>, when she was developing a reputation for military pictures after the favourable reception of The Roll Call. It is an oil on canvas measuring 132.1 by 233.7 centimetres. Her paintings were generally realistic in detail, with confusion, mud and exhaustion portrayed, and they focus on British troops in action or shortly after it, avoiding scenes of hand-to-hand combat.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The painting was exhibited at the Royal Academy summer exhibition in 1879. In that year Lady Butler came within two votes of becoming the first woman elected an Associate Member of the Royal Academy; the first woman elected as an Associate was Annie Swynnerton, in 1922, and the first full Member Laura Knight, in 1936. Lady Butler's name had already become known through The Roll Call, which was so popular in 1874 that a policeman had to be stationed beside it to regulate the crowds.</p><p>Sir Henry Tate acquired the painting and presented it to the Tate Gallery in 1897. It remains in the Tate's ownership. It was on long-term loan as part of a permanent exhibition at the <a class="enc-link" href="/encyclopedia/somerset">Somerset</a> Military Museum, since the 13th (1st Somersetshire) Regiment (Light Infantry) took part in the <a class="enc-link" href="/encyclopedia/first-anglo-afghan-war">First Anglo-Afghan War</a> and moved to Jalalabad in late 1841. In 2023 it was rehung at Tate <a class="enc-link" href="/encyclopedia/britain">Britain</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The picture belongs to a body of work that returned to the retreat from <a class="enc-link" href="/encyclopedia/kabul">Kabul</a>. The German novelist and poet Theodor Fontane wrote the ballad Das Trauerspiel von <a class="enc-link" href="/encyclopedia/afghanistan">Afghanistan</a> in 1858, and George MacDonald Fraser describes the episode in Flashman, the first book of his Flashman Papers. It was the background to the 1973 Australian play Kabul, and the 2017 episode "A Soldier's Daughter" of the series Victoria dramatises Brydon's survival.</p><p>Brydon's name has stayed linked with the idea that he alone survived the army, although the record shows that others lived, among them Lady Sale, who was held hostage and later released. Lady Butler's own later paintings included Rescue of Wounded, Afghanistan, of 1905, now at the Staff College, Camberley.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Remnants of an Army is Lady Butler's 1879 painting of <a class="enc-link" href="/encyclopedia/william-brydon">William Brydon</a> reaching Jalalabad in January 1842 after the retreat from <a class="enc-link" href="/encyclopedia/kabul">Kabul</a>. It shows one rider on a dying horse, though other survivors and many captives lived, and it hangs at Tate <a class="enc-link" href="/encyclopedia/britain">Britain</a>.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="remnants-of-an-army"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The British invade Afghanistan again, beginning the Second Anglo-Afghan War","o":["1878","1897","2023","1874"],"a":0,"w":"1878: The British invade Afghanistan again, beginning the Second Anglo-Afghan War."},{"p":"Which came first?","q":"","o":["Elizabeth Thompson's The Roll Call is shown at the Royal Academy and draws crowds","The painting is rehung at Tate Britain"],"a":0,"w":"1874: Elizabeth Thompson's The Roll Call is shown at the Royal Academy and draws crowds · 2023: The painting is rehung at Tate Britain."},{"p":"In which year?","q":"Elizabeth Thompson's The Roll Call is shown at the Royal Academy and draws crowds","o":["1839","2023","1874","1842"],"a":2,"w":"1874: Elizabeth Thompson's The Roll Call is shown at the Royal Academy and draws crowds."},{"p":"Which came first?","q":"","o":["The painting is rehung at Tate Britain","Remnants of an Army is exhibited at the Royal Academy summer exhibition"],"a":1,"w":"2023: The painting is rehung at Tate Britain · 1879: Remnants of an Army is exhibited at the Royal Academy summer exhibition."},{"p":"In which year?","q":"A British army occupies Kabul in August and restores Shah Shuja as ruler","o":["1897","1839","2023","1874"],"a":1,"w":"1839: A British army occupies Kabul in August and restores Shah Shuja as ruler."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/reply-of-the-zaporozhian-cossacks"><img src="/logos/thumbs/Reply%20of%20the%20Zaporozhian%20Cossacks.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Reply of the Zaporozhian Cossacks</span><span class="related-card-dates">1880–1891</span></a><a class="related-card" href="/fiction/ivan-the-terrible-and-his-son-ivan"><img src="/logos/thumbs/Ivan%20the%20Terrible%20and%20His%20Son%20Ivan.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ivan the Terrible and His Son Ivan</span><span class="related-card-dates">1883–1885</span></a><a class="related-card" href="/fiction/battle-of-grunwald-painting"><img src="/logos/thumbs/Battle%20of%20Grunwald%20(painting).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Battle of Grunwald (painting)</span><span class="related-card-dates">1872–1878</span></a><a class="related-card" href="/fiction/boris-godunov-opera"><img src="/logos/thumbs/Boris%20Godunov%20(opera).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Boris Godunov (opera)</span><span class="related-card-dates">1868–1873</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/battle-of-grunwald-painting"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Battle%20of%20Grunwald%20(painting).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Battle of Grunwald (painting)</span><span class="related-card-dates">1872–1878</span></a><a class="related-card" href="/fiction/reply-of-the-zaporozhian-cossacks"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Reply%20of%20the%20Zaporozhian%20Cossacks.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Reply of the Zaporozhian Cossacks</span><span class="related-card-dates">1880–1891</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Remnants of an Army",slug="remnants-of-an-army",url="https://the-epoch-institute.org/fiction/remnants-of-an-army";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Remnants of an Army on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/remnants-of-an-army #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/remnants-of-an-army"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Remnants of an Army",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Remnants of an Army",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

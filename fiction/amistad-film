@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Amistad (film, 1997): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Steven Spielberg's 1997 film of the 1839 revolt aboard La Amistad and the legal case that followed. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Amistad (film, 1997): The Real History, Fact and Fiction">
+<meta property="og:description" content="Steven Spielberg's 1997 film of the 1839 revolt aboard La Amistad and the legal case that followed. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/amistad-film">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/amistad-film.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/amistad-film.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/amistad-film">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Amistad (film)"}]},{"@type":"Article","headline":"Amistad (film)","description":"Steven Spielberg's 1997 film of the 1839 revolt aboard La Amistad and the legal case that followed. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/amistad-film","mainEntityOfPage":"https://the-epoch-institute.org/fiction/amistad-film","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Amistad (film)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/amistad-film.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Amistad (film)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Amistad%20(film).png" alt="Amistad (film)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Film · Americas</p>
+        <h1 class="profile-detail-name">Amistad (film)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1997</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Steven Spielberg, director; David Franzoni, writer; John Williams, composer; Djimon Hounsou, Morgan Freeman, Anthony Hopkins and Matthew McConaughey among the cast</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">An American historical drama film released by DreamWorks Pictures on 10 December 1997; the production cost around $39 million and was completed in 51 days</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val">The <a class="enc-link" href="/encyclopedia/caribbean">Caribbean</a>, <a class="enc-link" href="/encyclopedia/connecticut">Connecticut</a> and Washington, in 1839 to 1842</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The revolt aboard <a class="enc-link" href="/encyclopedia/la-amistad">La Amistad</a> in 1839 and the case <a class="enc-link" href="/encyclopedia/united-states-v-the-amistad">United States v. The Amistad</a>, decided by the Supreme Court in 1841; the producers cited Howard Jones's 1987 book Mutiny on the Amistad as one of their sources</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Djimon Hounsou's breakout role as Cinqué; Anthony Hopkins as <a class="enc-link" href="/encyclopedia/john-quincy-adams">John Quincy Adams</a>; the courtroom scenes; the cameo of the retired Justice Harry Blackmun; John Williams's score; the debate over its historical accuracy</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The film follows the 1839 revolt on <a class="enc-link" href="/encyclopedia/la-amistad">La Amistad</a> and the court cases that ended in the Supreme Court's decision of 1841 that the Mende captives were free.</li><li>Historians such as Eric Foner criticised its presentation of the case as a turning point in American views on <a class="enc-link" href="/encyclopedia/slavery">slavery</a>, since the case concerned the <a class="enc-link" href="/encyclopedia/atlantic-slave-trade">Atlantic slave trade</a> rather than slavery within the <a class="enc-link" href="/encyclopedia/united-states">United States</a>.</li><li>Theodore Joadson, played by Morgan Freeman, is fictional, a composite of African American abolitionists of the nineteenth century.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Nine weeks before filming was due to start the role of Cinqué was still unfilled, and Spielberg was prepared to delay production by up to two years. The relatively unknown Djimon Hounsou then had ten days to learn his lines in Mende.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1839</span><span class="rf-text">Mende captives take control of the schooner <a class="enc-link" href="/encyclopedia/la-amistad">La Amistad</a> off <a class="enc-link" href="/encyclopedia/cuba">Cuba</a>; the revenue cutter Washington later seizes the ship off Long Island</span></li><li><span class="rf-year">1840</span><span class="rf-text">The district court rules for the Africans in January and the circuit court upholds the ruling in April</span></li><li><span class="rf-year">1841</span><span class="rf-text">The Supreme Court rules that the Africans had been illegally enslaved and orders them freed</span></li><li><span class="rf-year">1842</span><span class="rf-text">Thirty-five of the survivors return to <a class="enc-link" href="/encyclopedia/sierra-leone">Sierra Leone</a></span></li><li><span class="rf-year">1987</span><span class="rf-text">Howard Jones publishes Mutiny on the Amistad, one of the sources the producers cited</span></li><li><span class="rf-year">1997</span><span class="rf-text">DreamWorks releases the film on 10 December</span></li><li><span class="rf-year">1998</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/united-states">United States</a> Department of State and <a class="enc-link" href="/encyclopedia/cuba">Cuba</a>'s film institute ICAIC screen the film as part of a cultural diplomacy effort</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/isabella-ii-of-spain"><img src="/images/encyclopedia/isabella-ii-of-spain.jpg" alt="Isabella II of Spain" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/isabella-ii-of-spain">Isabella II of Spain</a></figcaption></figure>
+        <div class="profile-section-body"><p>In 1839 the schooner <a class="enc-link" href="/encyclopedia/la-amistad">La Amistad</a> is carrying captive Africans off the coast of the Spanish colony of <a class="enc-link" href="/encyclopedia/cuba">Cuba</a>. A captive, Cinqué, leads an uprising in which most of the crew are killed. Two navigators, Pedro Montes and José Ruiz, are spared on condition that they sail the ship to <a class="enc-link" href="/encyclopedia/africa">Africa</a>, but they betray the Africans and sail into <a class="enc-link" href="/encyclopedia/united-states">United States</a> waters, where the revenue cutter Washington stops the ship and the mutineers are arrested.</p><p>A legal battle follows. Charges of piracy and murder are dismissed because the killings took place outside American territorial waters. A civil case then sets the claims of Montes and Ruiz and of two officers of the Washington against those of the Africans, and Queen <a class="enc-link" href="/encyclopedia/isabella-ii-of-spain">Isabella II of Spain</a> intervenes. The abolitionist Lewis Tappan and the fictional Theodore Joadson hire the young lawyer Roger Sherman Baldwin and win the help of former president <a class="enc-link" href="/encyclopedia/john-quincy-adams">John Quincy Adams</a>. The Africans are released by a district judge, Adams argues their case before the Supreme Court, and the Court confirms their release. Captions say that Cinqué returns to Africa but cannot reunite with his family because of civil war in <a class="enc-link" href="/encyclopedia/sierra-leone">Sierra Leone</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/joseph-cinque"><img src="/images/encyclopedia/joseph-cinque.jpg" alt="Joseph Cinqué" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/joseph-cinque">Joseph Cinqué</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/la-amistad">La Amistad</a> was a two-masted schooner of about 120 feet, owned in 1839 by the Spaniard Ramón Ferrer, and ordinarily worked the coastwise trade around <a class="enc-link" href="/encyclopedia/cuba">Cuba</a>. It left <a class="enc-link" href="/encyclopedia/havana">Havana</a> in late June 1839 for a port near Puerto Príncipe with 53 Mende captives, 49 adults and four children. They had been enslaved in Mendiland, in present-day <a class="enc-link" href="/encyclopedia/sierra-leone">Sierra Leone</a>, sold to European traders and carried to Havana illegally, mostly aboard the Portuguese ship Teçora. <a class="enc-link" href="/encyclopedia/britain">Britain</a> and the <a class="enc-link" href="/encyclopedia/united-states">United States</a> had banned the <a class="enc-link" href="/encyclopedia/atlantic-slave-trade">Atlantic slave trade</a>, but <a class="enc-link" href="/encyclopedia/spain">Spain</a> had not abolished it in its colonies. Under the leadership of Sengbe Pieh, known in the United States as <a class="enc-link" href="/encyclopedia/joseph-cinque">Joseph Cinqué</a>, the captives freed themselves and took the ship, killing Ferrer and the cook Celestino; two Africans also died. They spared José Ruiz and Pedro Montes so that they could navigate to <a class="enc-link" href="/encyclopedia/africa">Africa</a>, but the Spaniards steered north by night, and in August 1839 the revenue cutter Washington took custody of the ship off Long Island.</p><p>The Africans were held in <a class="enc-link" href="/encyclopedia/connecticut">Connecticut</a>. The Spanish government demanded their return as property under Pinckney's Treaty of 1795, and the Van Buren administration accepted the Spanish crown's argument, though Secretary of State John Forsyth said that the President could not interfere with the courts. The district court, led by Judge Andrew T. Judson, ruled for the Africans in January 1840 and the circuit court upheld the ruling in April. On 9 March 1841 the Supreme Court, in an opinion by Justice Joseph Story, ruled that the Africans had been unlawfully kidnapped and were never legal property, and ordered them freed. It overturned the lower court's order that the government carry them to Africa. In 1842 the 35 survivors who wished to go home returned to Sierra Leone with missionaries.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>Many academics, among them <a class="enc-link" href="/encyclopedia/columbia-university">Columbia University</a> professor Eric Foner, criticised the film for presenting the case as a "turning point" in American views on <a class="enc-link" href="/encyclopedia/slavery">slavery</a>. Foner wrote that it revolved around the <a class="enc-link" href="/encyclopedia/atlantic-slave-trade">Atlantic slave trade</a>, outlawed by international treaty by 1840, and "had nothing whatsoever to do with slavery as a domestic institution". He listed as anachronisms Van Buren campaigning on a whistle-stop train tour in 1840, when candidates did not campaign, and talk of an impending Civil War that lay twenty years away.</p><p>In the film Baldwin and Joadson recruit James Covey as translator. In the record Professor J. W. Gibbs found him, after counting aloud in Mende before sailors at the docks of New York City until one understood.</p><p>Joadson is a composite of African American abolitionists. Eric McKitrick felt that he softened the film's portrayal of race relations: "No such person of the bearing and dignity depicted by Mr. Freeman would have been allowed to exist in the America of 1840." Richard S. Newman drew a connection between Joadson and Black reformers such as James Forten.</p><p>The film keeps close to the record in part of its legal outline: the Spanish government claimed the Africans under Pinckney's Treaty of 1795, and a court held that it lacked jurisdiction over the charges of mutiny and murder because the alleged acts took place on a Spanish ship in Spanish waters. Its closing caption on civil war in <a class="enc-link" href="/encyclopedia/sierra-leone">Sierra Leone</a> matches the record.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Amistad was directed by Steven Spielberg from a screenplay by David Franzoni. The producers cited Professor Howard Jones's 1987 book Mutiny on the Amistad: The Saga of a Slave Revolt and Its Impact on American Abolition, Law, and Diplomacy as one of numerous sources used in developing the script. Casting Cinqué took long: Spielberg wanted an actor of West African descent who could command authority and learn the Mende accent, open auditions were held in <a class="enc-link" href="/encyclopedia/london">London</a>, <a class="enc-link" href="/encyclopedia/paris">Paris</a> and <a class="enc-link" href="/encyclopedia/sierra-leone">Sierra Leone</a>, and after considering over 150 actors he chose Djimon Hounsou from an audition tape. Hounsou had ten days to learn Mende and recited some lines phonetically. Morgan Freeman took the part of the fictional Joadson, and Chiwetel Ejiofor made his film debut as Covey. The retired Justice Harry Blackmun appeared as Justice Joseph Story.</p><p>Filming used Mystic Seaport, which doubled as New Haven, and sites in <a class="enc-link" href="/encyclopedia/newport-rhode-island">Newport, Rhode Island</a>, among them the Old Colony House for the courtroom and Fort Adams for the prison. The film was completed in 51 days at a cost of around $39 million. John Williams composed and conducted the score. Before release the novelist Barbara Chase-Riboud filed a $10 million suit against DreamWorks, claiming that details of her 1989 novel Echo of Lions had been taken for the screenplay. DreamWorks released the film on 10 December 1997.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>Amistad received mainly positive reviews. Susan Wloszczyna of USA Today placed it between the lyricism of <a class="enc-link" href="/encyclopedia/schindlers-list">Schindler's List</a> and the artificiality of The Color Purple among Spielberg's films. Roger Ebert gave it three stars out of four, writing that it works less well as narrative than Schindler's List but that what is most valuable about it is the way it provides faces and names for its African characters, whom the movies so often make into faceless victims. In 2014 Noah Berlatsky discussed it in The Atlantic among films with white saviour narratives and called it "sanctimonious drivel". Morgan Freeman said he was proud of the film, though he thought the scenes of the killings a little over-wrought.</p><p>Historians took up its accuracy. Foner objected to its treatment of the case as a turning point. Elmer P. Martin Jr. argued that it missed the chance to mention the <a class="enc-link" href="/encyclopedia/criollo-people">Creole</a> case, a slave revolt on an American ship in 1841, and noted that abolitionists such as <a class="enc-link" href="/encyclopedia/frederick-douglass">Frederick Douglass</a> found it strange and perverse that some of the Amistad's defenders excused similar traffic in American waters. The film was nominated for Academy Awards for Best Supporting Actor (Anthony Hopkins), Original Dramatic Score, Cinematography and Costume Design.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The film brought the Amistad case to a wide audience and gave Djimon Hounsou his breakout role as Cinqué. In 1998 the <a class="enc-link" href="/encyclopedia/united-states">United States</a> Department of State and the Instituto Cubano del Arte e Industria Cinematográficos collaborated to screen Amistad as part of an effort to increase cultural diplomacy built around the shared histories of racial struggle in the United States and <a class="enc-link" href="/encyclopedia/cuba">Cuba</a>.</p><p>The criticism it drew has shaped how the film is discussed. Foner's argument that the case concerned the <a class="enc-link" href="/encyclopedia/atlantic-slave-trade">Atlantic slave trade</a> rather than <a class="enc-link" href="/encyclopedia/slavery">slavery</a> within the United States, Martin's point about the <a class="enc-link" href="/encyclopedia/criollo-people">Creole</a> case and the debate over the character of Joadson are among the points historians have set against its version of events.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Amistad is Steven Spielberg's 1997 film of the 1839 revolt aboard <a class="enc-link" href="/encyclopedia/la-amistad">La Amistad</a> and the court cases that ended in the Supreme Court's decision of 1841 to free the Mende captives. Historians such as Eric Foner questioned its picture of the case as a turning point on <a class="enc-link" href="/encyclopedia/slavery">slavery</a>.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="amistad-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The district court rules for the Africans in January and the circuit court upholds the ruling in April","o":["1997","1840","1842","1998"],"a":1,"w":"1840: The district court rules for the Africans in January and the circuit court upholds the ruling in April."},{"p":"Which came first?","q":"","o":["Thirty-five of the survivors return to Sierra Leone","DreamWorks releases the film on 10 December"],"a":0,"w":"1842: Thirty-five of the survivors return to Sierra Leone · 1997: DreamWorks releases the film on 10 December."},{"p":"In which year?","q":"Thirty-five of the survivors return to Sierra Leone","o":["1987","1997","1842","1840"],"a":2,"w":"1842: Thirty-five of the survivors return to Sierra Leone."},{"p":"Which came first?","q":"","o":["The Supreme Court rules that the Africans had been illegally enslaved and orders them freed","Howard Jones publishes Mutiny on the Amistad, one of the sources the producers cited"],"a":0,"w":"1841: The Supreme Court rules that the Africans had been illegally enslaved and orders them freed · 1987: Howard Jones publishes Mutiny on the Amistad, one of the sources the producers cited."},{"p":"In which year?","q":"Howard Jones publishes Mutiny on the Amistad, one of the sources the producers cited","o":["1998","1839","1841","1987"],"a":3,"w":"1987: Howard Jones publishes Mutiny on the Amistad, one of the sources the producers cited."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/saving-private-ryan"><img src="/logos/thumbs/Saving%20Private%20Ryan.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Saving Private Ryan</span><span class="related-card-dates">1998</span></a><a class="related-card" href="/fiction/braveheart"><img src="/logos/thumbs/Braveheart.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Braveheart</span><span class="related-card-dates">1995</span></a><a class="related-card" href="/fiction/pocahontas-1995-film"><img src="/logos/thumbs/Pocahontas%20(1995%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Pocahontas (1995 film)</span><span class="related-card-dates">1995</span></a><a class="related-card" href="/fiction/gladiator-2000-film"><img src="/logos/thumbs/Gladiator%20(2000%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Gladiator (2000 film)</span><span class="related-card-dates">2000</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/pocahontas-1995-film"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Pocahontas%20(1995%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Pocahontas (1995 film)</span><span class="related-card-dates">1995</span></a><a class="related-card" href="/fiction/saving-private-ryan"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Saving%20Private%20Ryan.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Saving Private Ryan</span><span class="related-card-dates">1998</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Amistad (film)",slug="amistad-film",url="https://the-epoch-institute.org/fiction/amistad-film";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Amistad (film) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/amistad-film #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/amistad-film"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Amistad (film)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Amistad (film)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

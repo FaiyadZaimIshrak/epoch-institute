@@ -1,0 +1,173 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Dunkirk (2017 film): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Christopher Nolan's 2017 film of the Dunkirk evacuation of 1940, told through fictional characters. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Dunkirk (2017 film): The Real History, Fact and Fiction">
+<meta property="og:description" content="Christopher Nolan's 2017 film of the Dunkirk evacuation of 1940, told through fictional characters. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/dunkirk-2017-film">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/dunkirk-2017-film.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/dunkirk-2017-film.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/dunkirk-2017-film">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Dunkirk (2017 film)"}]},{"@type":"Article","headline":"Dunkirk (2017 film)","description":"Christopher Nolan's 2017 film of the Dunkirk evacuation of 1940, told through fictional characters. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/dunkirk-2017-film","mainEntityOfPage":"https://the-epoch-institute.org/fiction/dunkirk-2017-film","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Dunkirk (2017 film)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/dunkirk-2017-film.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Dunkirk (2017 film)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Dunkirk%20(2017%20film).png" alt="Dunkirk (2017 film)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Film · Europe</p>
+        <h1 class="profile-detail-name">Dunkirk (2017 film)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">2015–2017</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Christopher Nolan, who produced, wrote and directed it; Hoyte van Hoytema, cinematographer; Hans Zimmer, composer; Lee Smith, editor; Joshua Levine, historical consultant</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A feature film with little dialogue, shot on IMAX 65 mm and 65 mm large-format film stock, released by Warner Bros. Pictures</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a>, the <a class="enc-link" href="/encyclopedia/english-channel">English Channel</a> and the skies over both, in the summer of 1940</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The <a class="enc-link" href="/encyclopedia/dunkirk-evacuation">Dunkirk evacuation</a> (Operation Dynamo) of 26 May to 4 June 1940; the characters are fictional, and Commander Bolton is a composite of several real officers</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Three timelines of a week, a day and an hour; practical effects with real boats and <a class="enc-link" href="/encyclopedia/aeroplane">aeroplanes</a>; Hans Zimmer's score built on a Shepard tone; no Germans shown on screen; eight Academy Award nominations and three wins</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Christopher Nolan tells the evacuation of 1940 through invented soldiers, sailors and pilots on the beach, on a small boat and in the air, with a week, a day and an hour of action braided together.</li><li>The film keeps close to the record in the one-hour fuel limit of the Spitfires, the held-back destroyers and the civilian boats, but it changes the real men and some details of the setting.</li><li>Filmed at <a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a> itself with about sixty ships, twenty of them actual Little Ships of Dunkirk, and with real and replica aircraft, it was a critical and commercial success.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Nolan first thought of the film in the mid-1990s, when he and his future wife Emma Thomas sailed across the <a class="enc-link" href="/encyclopedia/english-channel">English Channel</a>, following the path of many small boats in the evacuation.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1940</span><span class="rf-text">German armoured forces trap the British Expeditionary Force, the Belgian remnants and three French armies on the northern coast of <a class="enc-link" href="/encyclopedia/france">France</a></span></li><li><span class="rf-year">1940</span><span class="rf-text">Operation Dynamo evacuates 338,226 Allied soldiers from <a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a> between 26 May and 4 June</span></li><li><span class="rf-year">1940</span><span class="rf-text">Churchill tells the House of Commons on 4 June that wars are not won by evacuations</span></li><li><span class="rf-year">1990s</span><span class="rf-text">Nolan conceives the film while sailing across the Channel</span></li><li><span class="rf-year">2015</span><span class="rf-text">Nolan writes a 76-page screenplay, the shortest of his career</span></li><li><span class="rf-year">2016</span><span class="rf-text">Principal <a class="enc-link" href="/encyclopedia/photography">photography</a> begins at <a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a> on 23 May and wraps on 2 September</span></li><li><span class="rf-year">2017</span><span class="rf-text">The film premieres in <a class="enc-link" href="/encyclopedia/london">London</a> on 13 July and is released on 21 July</span></li><li><span class="rf-year">2018</span><span class="rf-text">It wins three Academy Awards, for sound editing, sound mixing and film editing</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>The film follows three strands that cover different spans of time: one week on the beach, one day in a rescue flotilla and one hour of an air battle. On the beach, a young British soldier named Tommy flees through the French perimeter to the sand, where thousands wait for rescue. With another soldier, Gibson, he tries and fails to get onto a hospital ship and then a destroyer, both of which are sunk, and later joins Highlanders in a grounded trawler that the tide is meant to float home.</p><p>At sea, the civilian sailor Mr Dawson, his son Peter and their teenage hand George take their boat Moonstone across the Channel rather than let the Navy take her, and rescue a shell-shocked officer and a downed pilot. In the air, the Spitfire pilots Farrier and Collins have fuel for about an hour over <a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a>. The strands meet at the end, when Moonstone picks up men from the water. All the central characters are invented.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <div class="profile-section-body"><p>In September 1939, after <a class="enc-link" href="/encyclopedia/germany">Germany</a> invaded <a class="enc-link" href="/encyclopedia/poland">Poland</a>, <a class="enc-link" href="/encyclopedia/britain">Britain</a> sent the British Expeditionary Force to help defend <a class="enc-link" href="/encyclopedia/france">France</a>. On 10 May 1940 Germany invaded <a class="enc-link" href="/encyclopedia/belgium">Belgium</a>, the <a class="enc-link" href="/encyclopedia/kingdom-of-the-netherlands">Netherlands</a> and France, and three panzer corps attacked through the <a class="enc-link" href="/encyclopedia/ardennes">Ardennes</a> and drove northwest to the <a class="enc-link" href="/encyclopedia/english-channel">English Channel</a>. By 21 May the British Expeditionary Force, the remains of the Belgian forces and three French field armies were trapped along the northern coast of France. Its commander, General Viscount Gort, saw evacuation across the Channel as the best course and began planning a withdrawal to <a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a>, the closest good port.</p><p>Operation Dynamo was planned at Dover under Vice Admiral Bertram Ramsay, and Churchill ordered it to begin on 26 May. Evacuation from the beaches proved too slow, so Captain William Tennant, the senior naval officer, had men embarked from the east and west moles, from which the majority of the troops were taken off. James Campbell Clouston, pier master on the east mole, regulated the flow of men onto the ships. A flotilla of hundreds of small boats, the Little Ships, ferried soldiers out to larger vessels, and some of them were requisitioned without the owner's knowledge or consent.</p><p>By the end of the eighth day 338,226 men had been rescued by over 800 vessels. The British Expeditionary Force lost 68,000 soldiers during the French campaign and abandoned nearly all its tanks, vehicles and equipment. Churchill called the event "a colossal military disaster" and warned against assigning it "the attributes of a victory".</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>The characters and storyline of the film are fictional. Commander Bolton is a composite of several real men, including Commander James Campbell Clouston and Captain Bill Tennant. In the history, Clouston was pier master on the east mole and Tennant the senior naval officer who moved the embarkation from the beaches to the moles.</p><p>In the film, Dawson takes Moonstone to <a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a> himself rather than let the Navy commandeer her. In the history, some boats were requisitioned without the owner's knowledge or consent, and many small craft crossed the Channel with civilian crews because of shortages of personnel. The film accurately shows a few <a class="enc-link" href="/encyclopedia/royal-air-force">Royal Air Force</a> <a class="enc-link" href="/encyclopedia/aeroplane">aeroplanes</a> dogfighting the <a class="enc-link" href="/encyclopedia/luftwaffe">Luftwaffe</a> over the sea, limited to one hour of operation by their fuel capacity, though the combat is shown at much lower altitude than in reality. Destroyers were indeed held back from battle, and the history records that after the losses of 29 May the Admiralty withdrew its eight best destroyers for the defence of the country.</p><p>On the French, the film shows a warrant officer telling French soldiers they are not allowed on a ship. British officers did initially refuse to evacuate French soldiers, although Churchill later insisted that the French be evacuated alongside the British. The 35,000 men who surrendered covering the final evacuations were mostly French. Jacques Mandelbaum of Le Monde praised the film's realism but was disappointed that it ignores the part played by French troops.</p><p>Smaller differences have been pointed out: the noses of German planes were not painted yellow until after the evacuation, the aerial views of the town use contemporary shots although Dunkirk was in ruins by the time of the evacuation, and the weather during the beach scenes was worse than during the real evacuation.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Christopher Nolan wrote a 76-page screenplay in 2015, about half the length of his usual scripts and his shortest to date. Its precise structure required fictional characters rather than ones based on eyewitnesses. He said he approached research as though it were for a documentary, and the author Joshua Levine served as historical consultant and accompanied Nolan when he interviewed veterans. Nolan was told a story of soldiers walking into the sea in desperation, which he used in the screenplay. He was drawn to the subject by its inversion of the Hollywood formula, a military retreat in place of the heroic narrative of victorious Americans, and he omitted scenes with Churchill and generals in war rooms so as not to get bogged down in the politics of the situation.</p><p>Filming began on 23 May 2016 at <a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a>, planned to coincide with the dates of the real evacuation, and wrapped on 2 September after sixty-eight days, with further shooting in Urk, <a class="enc-link" href="/encyclopedia/dorset">Dorset</a> and <a class="enc-link" href="/encyclopedia/california">California</a>. The production used nearly sixty ships, including twenty actual Little Ships of Dunkirk piloted by their owners, and real or scale-model aircraft, and cardboard cut-outs of soldiers and vehicles created the illusion of a large army. Six thousand extras were needed in <a class="enc-link" href="/encyclopedia/france">France</a>. Nolan cast young and unknown actors for the beach, after first-hand accounts revealed how young and inexperienced the soldiers had been, and did not show Germans on screen. Hans Zimmer's score used a Shepard tone and a slowed passage of Elgar's Nimrod.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The film premiered at the Odeon Leicester Square in <a class="enc-link" href="/encyclopedia/london">London</a> on 13 July 2017 and was released on 21 July. It grossed about 530 million dollars worldwide, making it the highest-grossing <a class="enc-link" href="/encyclopedia/second-world-war">Second World War</a> film at the time, until Nolan's own Oppenheimer surpassed it in 2023. Review aggregators reported high scores, and some critics called it Nolan's best work and one of the greatest war films. Peter Bradshaw of The Guardian gave it five out of five, and Manohla Dargis of The New York Times described it as a tour de force of cinematic craft and technique.</p><p>Other critics were less persuaded. Kevin Maher of The Times gave it two out of five and wrote that it was so concerned with its own spectacle and scale that it neglected drama. David Cox of The Guardian felt the film had historical inaccuracies, few female characters, a small scale and a thinly characterised cast. <a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a> veterans acknowledged its realism, although Kenneth Branagh, who played Commander Bolton, said that some thought it was louder than the battle.</p><p>At the 90th Academy Awards it received eight nominations, including Best Picture and Best Director, and won Best Sound Editing, Best Sound Mixing and Best Film Editing. It also won the Best Sound award at the 71st British Academy Film Awards.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The film joins earlier screen treatments of the evacuation, among them Mrs. Miniver of 1942, two films called <a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a> in 1958 and a television drama of 2004, and Darkest Hour, released in the same year. The history of the evacuation records a long dispute over how it should be pictured. In <a class="enc-link" href="/encyclopedia/britain">Britain</a>, left-wing and liberal accounts at the time, such as those by J. B. Priestley and Hilda Marchant, presented Dunkirk as the beginning of a "people's war" in which ordinary people rallied to save the army, while Conservative accounts treated it as one part of a wider "battle of the ports" that included <a class="enc-link" href="/encyclopedia/boulogne-sur-mer">Boulogne</a> and Calais. The triumph of the people's war reading in popular memory was, in that account, largely due to cinema, since filmmakers chose to focus on the evacuation at Dunkirk and ignored the other battles along the French coast.</p><p>Attention was drawn to honour Commander Clouston after the film appeared without a depiction of him. The film is ranked among the best British films and the best films of the 2010s in lists by Time Out, Rolling Stone, Total Film and others, and Joshua Levine, its historical consultant, wrote a book to accompany it, Dunkirk: The History Behind the Major Motion Picture.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em><a class="enc-link" href="/encyclopedia/dunkirk">Dunkirk</a> is Christopher Nolan's 2017 film of the evacuation of 338,226 Allied soldiers from the French coast in 1940. Told through invented characters in a week, a day and an hour, it keeps close to the record in many details, changes others, and won three Academy Awards.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="dunkirk-2017-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The film premieres in London on 13 July and is released on 21 July","o":["2018","2016","2017","1940"],"a":2,"w":"2017: The film premieres in London on 13 July and is released on 21 July."},{"p":"Which came first?","q":"","o":["Churchill tells the House of Commons on 4 June that wars are not won by evacuations","Principal photography begins at Dunkirk on 23 May and wraps on 2 September"],"a":0,"w":"1940: Churchill tells the House of Commons on 4 June that wars are not won by evacuations · 2016: Principal photography begins at Dunkirk on 23 May and wraps on 2 September."},{"p":"In which year?","q":"It wins three Academy Awards, for sound editing, sound mixing and film editing","o":["2015","1940","2018","2017"],"a":2,"w":"2018: It wins three Academy Awards, for sound editing, sound mixing and film editing."},{"p":"Which came first?","q":"","o":["The film premieres in London on 13 July and is released on 21 July","Churchill tells the House of Commons on 4 June that wars are not won by evacuations"],"a":1,"w":"2017: The film premieres in London on 13 July and is released on 21 July · 1940: Churchill tells the House of Commons on 4 June that wars are not won by evacuations."},{"p":"In which year?","q":"Principal photography begins at Dunkirk on 23 May and wraps on 2 September","o":["2018","2016","2017","1940"],"a":1,"w":"2016: Principal photography begins at Dunkirk on 23 May and wraps on 2 September."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/bajirao-mastani"><img src="/logos/thumbs/Bajirao%20Mastani.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Bajirao Mastani</span><span class="related-card-dates">2015</span></a><a class="related-card" href="/fiction/hamilton-musical"><img src="/logos/thumbs/Hamilton%20(musical).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hamilton (musical)</span><span class="related-card-dates">2015</span></a><a class="related-card" href="/fiction/heneral-luna"><img src="/logos/thumbs/Heneral%20Luna.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Heneral Luna</span><span class="related-card-dates">2015</span></a><a class="related-card" href="/fiction/the-revenant-2015-film"><img src="/logos/thumbs/The%20Revenant%20(2015%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Revenant (2015 film)</span><span class="related-card-dates">2015</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/bajirao-mastani"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Bajirao%20Mastani.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Bajirao Mastani</span><span class="related-card-dates">2015</span></a><a class="related-card" href="/fiction/hamilton-musical"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Hamilton%20(musical).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hamilton (musical)</span><span class="related-card-dates">2015</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Dunkirk (2017 film)",slug="dunkirk-2017-film",url="https://the-epoch-institute.org/fiction/dunkirk-2017-film";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Dunkirk (2017 film) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/dunkirk-2017-film #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/dunkirk-2017-film"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Dunkirk (2017 film)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Dunkirk (2017 film)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

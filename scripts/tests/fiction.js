@@ -25,7 +25,7 @@ const read = f => fs.readFileSync(path.join(R, f), 'utf8');
   ok('"In fiction and art" on a profile the work tells', FL['Roman Empire'] && FL['Roman Empire'].some(l => l[0] === 'gladiator-2000-film') && /In fiction and art[\s\S]{0,400}\/fiction\/gladiator-2000-film/.test(read('empire/roman-empire')), FL['Roman Empire']);
   const idx = read('fiction/index');
   ok('/fiction/ lists every work, grouped by age, with form buttons', works.every(e => idx.includes('href="' + SD.profileUrl(e) + '"')) && /class="kx-forms"/.test(idx) && /id="ancient"/.test(idx) && /id="twentieth"/.test(idx));
-  ok('served, deployed and in the menu', /battle\|fiction\)\$ \/\$1\//.test(read('.htaccess')) && fs.existsSync(path.join(R, 'fiction', '.htaccess')) && /battle fiction logos/.test(read('scripts/deploy.sh')) && /\/fiction\/', 'History in Fiction and Art'/.test(read('shared-nav.js')));
+  ok('served, deployed and in the menu', /battle\|fiction\)\$ \/\$1\//.test(read('.htaccess')) && fs.existsSync(path.join(R, 'fiction', '.htaccess')) && /battle fiction logos/.test(read('scripts/deploy.sh')) && /\/fiction\/', 'Fiction and Art'/.test(read('shared-nav.js')));
   const srv = await serve(8846), b = await edge(), errs = [], base = 'http://localhost:8846';
   for (const vp of [{ width: 1280, height: 900 }, { width: 390, height: 800 }]) {
     const phone = vp.width < 500, ctx = await b.newContext({ viewport: vp, isMobile: phone, hasTouch: phone }); await ctx.addInitScript("try{localStorage.setItem('epoch-consent','no');localStorage.setItem('epoch-skin','classic')}catch(e){}");

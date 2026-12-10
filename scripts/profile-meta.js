@@ -967,5 +967,143 @@ var PROFILE_META = {
   },
   "Zulu (1964 film)": {
    "d": "Cy Endfield's 1964 film of the defence of Rorke's Drift against Zulu warriors on 22 and 23 January 1879."
+  },
+  "Aguirre, the Wrath of God": {
+   "d": "Werner Herzog's 1972 film of Lope de Aguirre's mutiny on a Spanish search for El Dorado down the Amazon."
+  },
+  "Alexander Nevsky (film)": {
+   "d": "Sergei Eisenstein's 1938 Soviet film of Alexander Nevsky and the Teutonic Knights at Lake Peipus."
+  },
+  "All Quiet on the Western Front": {
+   "d": "Erich Maria Remarque's novel, published in 1928 and 1929, of a young German soldier on the Western Front."
+  },
+  "Amadeus (play)": {
+   "d": "Peter Shaffer's 1979 play imagining a rivalry between Mozart and Salieri at the court of Joseph II."
+  },
+  "Amistad (film)": {
+   "d": "Steven Spielberg's 1997 film of the 1839 revolt aboard La Amistad and the legal case that followed."
+  },
+  "Antony and Cleopatra": {
+   "d": "William Shakespeare's tragedy of Mark Antony and Cleopatra, from the Sicilian revolt to Actium, from Plutarch."
+  },
+  "Band of Brothers (miniseries)": {
+   "d": "The 2001 HBO miniseries of Easy Company, 506th Parachute Infantry Regiment, from training to 1945."
+  },
+  "Barefoot Gen": {
+   "d": "Keiji Nakazawa's manga, serialised from 1973, of a boy in Hiroshima after the atomic bombing of 1945."
+  },
+  "Battle of Grunwald (painting)": {
+   "d": "Jan Matejko's 1878 painting of the victory of Poland and Lithuania over the Teutonic Order in 1410."
+  },
+  "Battleship Potemkin": {
+   "d": "Sergei Eisenstein's 1925 Soviet silent film of the 1905 mutiny on the battleship Potemkin and Odessa."
+  },
+  "Beloved (novel)": {
+   "d": "Toni Morrison's 1987 novel of a formerly enslaved mother in Ohio, drawn loosely on Margaret Garner."
+  },
+  "Breaker Morant (film)": {
+   "d": "Bruce Beresford's 1980 film of the 1902 court martial of three Australian officers in the Boer War."
+  },
+  "Camp de Thiaroye": {
+   "d": "Ousmane Sembène's 1988 film of the 1944 Thiaroye massacre, when French forces fired on tirailleurs."
+  },
+  "Chūshingura": {
+   "d": "The 1748 puppet play of the forty-seven rōnin of Akō avenging Asano against Kira, set in the 14th century."
+  },
+  "Declaration of Independence (painting)": {
+   "d": "John Trumbull's painting of the drafting committee presenting the Declaration to Congress in 1776."
+  },
+  "Downfall (2004 film)": {
+   "d": "Oliver Hirschbiegel's 2004 film of Hitler's last days in the Führerbunker during the Battle of Berlin."
+  },
+  "Dunkirk (2017 film)": {
+   "d": "Christopher Nolan's 2017 film of the Dunkirk evacuation of 1940, told through fictional characters."
+  },
+  "Farewell My Concubine (film)": {
+   "d": "Chen Kaige's 1993 film of two Peking opera actors from 1924 through the civil war and the Cultural Revolution."
+  },
+  "Glory (1989 film)": {
+   "d": "Edward Zwick's 1989 film of the 54th Massachusetts Infantry and Robert Gould Shaw at Fort Wagner in 1863."
+  },
+  "Grave of the Fireflies": {
+   "d": "Isao Takahata's 1988 animated film of two orphaned siblings in Kobe in the last months of the Pacific War."
+  },
+  "I, Claudius": {
+   "d": "Robert Graves's 1934 novel, the autobiography of Claudius, from Julius Caesar's death to Caligula's murder."
+  },
+  "Ivan the Terrible and His Son Ivan": {
+   "d": "Ilya Repin's painting of Tsar Ivan IV holding his dying son after striking him in November 1581."
+  },
+  "Manikarnika (2019 film)": {
+   "d": "The 2019 Hindi film of Rani Lakshmi Bai of Jhansi and her part in the Indian Rebellion of 1857."
+  },
+  "Mary Stuart (play)": {
+   "d": "Friedrich Schiller's play, first performed in 1800, of the last days of Mary, Queen of Scots, and Elizabeth I."
+  },
+  "Midnight's Children": {
+   "d": "Salman Rushdie's 1981 novel of a narrator born at Indian independence, through partition and the Emergency."
+  },
+  "Mughal-e-Azam": {
+   "d": "K. Asif's 1960 Hindi epic film of Prince Salim's love for Anarkali and his war with Emperor Akbar."
+  },
+  "Musashi (novel)": {
+   "d": "Eiji Yoshikawa's novel of the swordsman Miyamoto Musashi, from Sekigahara in 1600 to his duel with Kojirō."
+  },
+  "Ned Kelly (2003 film)": {
+   "d": "Gregor Jordan's 2003 film of the bushranger Ned Kelly in the colony of Victoria, ending at Glenrowan."
+  },
+  "Nixon in China": {
+   "d": "John Adams's opera, first staged in 1987, of Richard Nixon's visit to Mao Zedong's China in February 1972."
+  },
+  "Os Lusíadas": {
+   "d": "Luís Vaz de Camões's epic poem of 1572 on Vasco da Gama's voyage to India and the history of Portugal."
+  },
+  "Remnants of an Army": {
+   "d": "Lady Butler's 1879 painting of William Brydon reaching Jalalabad in 1842 after the retreat from Kabul."
+  },
+  "Sarraounia (film)": {
+   "d": "Med Hondo's 1986 film of the Azna queen Sarraounia facing the French Voulet–Chanoine Mission in 1899."
+  },
+  "Selma (film)": {
+   "d": "Ava DuVernay's 2014 film of the 1965 Selma to Montgomery voting rights marches led by Martin Luther King Jr."
+  },
+  "Spartacus (1960 film)": {
+   "d": "Stanley Kubrick's 1960 epic film of the gladiator Spartacus and the Third Servile War against Rome."
+  },
+  "The Chess Players (film)": {
+   "d": "Satyajit Ray's 1977 Hindi film from Premchand's story, set in Lucknow in 1856 as the British annex Awadh."
+  },
+  "The Coronation of Napoleon": {
+   "d": "Jacques-Louis David's painting, completed in 1807, of Napoleon's coronation at Notre-Dame in December 1804."
+  },
+  "The Death of General Wolfe": {
+   "d": "Benjamin West's 1770 painting of General James Wolfe's death at the 1759 Battle of Quebec, in modern dress."
+  },
+  "The Death of Socrates": {
+   "d": "Jacques-Louis David's painting, shown in 1787, of Socrates before he drinks hemlock in 399 BCE."
+  },
+  "The Feast of the Goat": {
+   "d": "Mario Vargas Llosa's 2000 novel of the 1961 assassination of the Dominican dictator Rafael Trujillo."
+  },
+  "The Last of the Mohicans": {
+   "d": "James Fenimore Cooper's 1826 romance of the siege of Fort William Henry in 1757, in the French and Indian War."
+  },
+  "The Legend of Suriyothai": {
+   "d": "Chatrichalerm Yukol's 2001 Thai film of Queen Suriyothai, killed in the Burmese–Siamese War of 1548."
+  },
+  "The Leopard": {
+   "d": "Giuseppe Tomasi di Lampedusa's 1958 novel of a Sicilian princely family during Garibaldi's conquest of Sicily."
+  },
+  "The Revenant (2015 film)": {
+   "d": "Alejandro G. Iñárritu's 2015 film of the fur trapper Hugh Glass, mauled by a bear and left for dead in 1823."
+  },
+  "The Tale of the Heike": {
+   "d": "A Japanese prose epic, compiled before 1330, of the Taira and Minamoto clans in the Genpei War of 1180 to 1185."
+  },
+  "This Earth of Mankind": {
+   "d": "Pramoedya Ananta Toer's novel, published in 1980, set in the Dutch East Indies at the end of colonial rule."
+  },
+  "Tosca": {
+   "d": "Giacomo Puccini's opera, first performed in 1900, set in Rome in June 1800 as Napoleon fights at Marengo."
   }
 };

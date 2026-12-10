@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Chess Players (film, 1977): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Satyajit Ray's 1977 Hindi film from Premchand's story, set in Lucknow in 1856 as the British annex Awadh. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Chess Players (film, 1977): The Real History, Fact and Fiction">
+<meta property="og:description" content="Satyajit Ray's 1977 Hindi film from Premchand's story, set in Lucknow in 1856 as the British annex Awadh. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/the-chess-players-film">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-chess-players-film.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-chess-players-film.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/the-chess-players-film">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"The Chess Players (film)"}]},{"@type":"Article","headline":"The Chess Players (film)","description":"Satyajit Ray's 1977 Hindi film from Premchand's story, set in Lucknow in 1856 as the British annex Awadh. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/the-chess-players-film","mainEntityOfPage":"https://the-epoch-institute.org/fiction/the-chess-players-film","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Chess Players (film)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-chess-players-film.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">The Chess Players (film)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Chess%20Players%20(film).png" alt="The Chess Players (film)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Film · South &amp; Southeast Asia</p>
+        <h1 class="profile-detail-name">The Chess Players (film)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1977</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Satyajit Ray, writer and director, adapting the short story of the same name by Munshi Premchand; Amjad Khan as <a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a>, Richard Attenborough as General James Outram, Sanjeev Kumar and Saeed Jaffrey as the chess players, Amitabh Bachchan as narrator</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A Hindi feature film, the only full-length Hindi feature of Ray's career</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/lucknow">Lucknow</a>, capital of <a class="enc-link" href="/encyclopedia/awadh">Awadh</a> (Oudh), in 1856, on the eve of the <a class="enc-link" href="/encyclopedia/indian-rebellion-of-1857">Indian Rebellion of 1857</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The last years of the Nawab <a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a> and the British <a class="enc-link" href="/encyclopedia/east-india-company">East India Company</a>'s annexation of <a class="enc-link" href="/encyclopedia/awadh">Awadh</a>, set beside Premchand's story of two noblemen devoted to chess</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Two noblemen who play chess while their kingdom is taken; <a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a> as poet and artist; Richard Attenborough as General Outram; Amitabh Bachchan as narrator; <a class="enc-link" href="/encyclopedia/india">India</a>'s entry for the Best Foreign Language Film at the 51st Academy Awards; Satyajit Ray's only full-length Hindi film</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Satyajit Ray set two chess-playing noblemen of Premchand's story against the annexation of <a class="enc-link" href="/encyclopedia/awadh">Awadh</a> in 1856, and read the loss of the kingdom as the result of its ruling classes' detachment and cowardice.</li><li>The film shows <a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a> as a languid poet and artist; the historical record also holds a king who wrote verse, patronised Kathak and, by one account, reorganised his army.</li><li><a class="enc-link" href="/encyclopedia/awadh">Awadh</a> was a buffer state that the <a class="enc-link" href="/encyclopedia/east-india-company">East India Company</a> had halved in 1801 and annexed in 1856, a year before the rebellion that the film's setting anticipates.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a>, whom Amjad Khan plays, wrote over forty works under the pen name Akhtarpiya and, in 1854, granted the poet <a class="enc-link" href="/encyclopedia/mirza-ghalib">Mirza Ghalib</a> a pension of five hundred <a class="enc-link" href="/encyclopedia/rupee">rupees</a> a year.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1801</span><span class="rf-text">Saadat Ali Khan II cedes <a class="enc-link" href="/encyclopedia/rohilkhand">Rohilkhand</a>, the Lower Doab and Gorakhpur to the British, halving the state of <a class="enc-link" href="/encyclopedia/awadh">Awadh</a></span></li><li><span class="rf-year">1847</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a> becomes the eleventh king of <a class="enc-link" href="/encyclopedia/awadh">Awadh</a></span></li><li><span class="rf-year">1856</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/lord-dalhousie">Lord Dalhousie</a> deposes <a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a> and annexes <a class="enc-link" href="/encyclopedia/awadh">Awadh</a> to the <a class="enc-link" href="/encyclopedia/east-india-company">East India Company</a>'s territories</span></li><li><span class="rf-year">1857</span><span class="rf-text">The Indian Rebellion begins at <a class="enc-link" href="/encyclopedia/meerut">Meerut</a> and reaches <a class="enc-link" href="/encyclopedia/lucknow">Lucknow</a></span></li><li><span class="rf-year">1977</span><span class="rf-text">Satyajit Ray's Shatranj Ke Khilari is released</span></li><li><span class="rf-year">2010</span><span class="rf-text">The Academy Film Archive preserves the film</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/wajid-ali-shah"><img src="/images/encyclopedia/wajid-ali-shah.jpg" alt="Wajid Ali Shah" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a></figcaption></figure>
+        <div class="profile-section-body"><p>The film follows two stories at once. One is the historical drama of the princely state of <a class="enc-link" href="/encyclopedia/awadh">Awadh</a>, whose capital is <a class="enc-link" href="/encyclopedia/lucknow">Lucknow</a>, and of its Nawab, <a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a>, a languid artist and poet who is no longer in command of events and cannot effectively oppose the British demand for his throne. Behind him stand scheming officials of the <a class="enc-link" href="/encyclopedia/east-india-company">East India Company</a>, among them General James Outram and his aide Captain Weston, a British soldier in love with <a class="enc-link" href="/encyclopedia/urdu">Urdu</a> poetry.</p><p>The other is a personal and humorous tale of two rich, indolent noblemen of the kingdom, Mirza Sajjad Ali and Mir Roshan Ali, inseparable friends who are passionately obsessed with shatranj, or chess. Both neglect their wives and fail to resist the takeover of their kingdom. To escape their harassed wives and their responsibilities, they flee from Lucknow to play in a tiny village far from the larger events. In the last scene Mir shoots at Mirza and complains that he will have no partner to play with; Mirza replies that he has one in front of him, and says that after nightfall they will go home, since they both need darkness to hide their faces.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/saadat-ali-khan-i"><img src="/images/encyclopedia/saadat-ali-khan-i.jpg" alt="Saadat Ali Khan I" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/saadat-ali-khan-i">Saadat Ali Khan I</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/awadh">Awadh</a>, also written Oudh, began as a Mughal province. <a class="enc-link" href="/encyclopedia/saadat-ali-khan-i">Saadat Ali Khan I</a> was appointed Subahdar of Oudh in 1722 and consolidated it as a state while Mughal authority declined, and in 1819 <a class="enc-link" href="/encyclopedia/ghazi-ud-din-haidar-shah">Ghazi-ud-Din Haidar Shah</a> took the title of Badshah, or king. The <a class="enc-link" href="/encyclopedia/east-india-company">East India Company</a>'s victory at the <a class="enc-link" href="/encyclopedia/battle-of-buxar">Battle of Buxar</a> in 1764 began a long period of British interference, <a class="enc-link" href="/encyclopedia/subsidy">subsidies</a> and cessions of land. In 1801, under pressure from Lord Wellesley, Saadat Ali Khan II ceded <a class="enc-link" href="/encyclopedia/rohilkhand">Rohilkhand</a>, the Lower Doab and Gorakhpur, which halved the state and left it surrounded by British territory. Oudh became a British <a class="enc-link" href="/encyclopedia/protectorate">protectorate</a> in May 1816. The Company valued it above all as a buffer state protecting the frontiers of <a class="enc-link" href="/encyclopedia/bengal">Bengal</a>.</p><p>Mirza <a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a> became the eleventh king of Awadh on 13 February 1847, when the kingdom was in decline. The Resident at <a class="enc-link" href="/encyclopedia/lucknow">Lucknow</a>, General William Sleeman, reported maladministration and lawlessness, though he himself opposed outright annexation. In 1856 Governor-General <a class="enc-link" href="/encyclopedia/lord-dalhousie">Lord Dalhousie</a> deposed Wajid Ali Shah and annexed Oudh under the Doctrine of Lapse, on the grounds of alleged misrule. The king went into exile at Metiabruz near <a class="enc-link" href="/encyclopedia/kolkata">Calcutta</a>, landing there on 13 May 1856, and died on 1 September 1887. Oudh rose in the rebellion of 1857, which began at <a class="enc-link" href="/encyclopedia/meerut">Meerut</a> on 10 May 1857; at Lucknow the British Residency was besieged, and Wajid Ali Shah's wife <a class="enc-link" href="/encyclopedia/begum-hazrat-mahal">Begum Hazrat Mahal</a> led the resistance as regent for their son.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/lord-dalhousie"><img src="/images/encyclopedia/lord-dalhousie.jpg" alt="Lord Dalhousie" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/lord-dalhousie">Lord Dalhousie</a></figcaption></figure>
+        <div class="profile-section-body"><p>The film places its action in 1856, the year of the annexation, and shows the British preparing to take <a class="enc-link" href="/encyclopedia/awadh">Awadh</a> from a ruler who cannot stop them. This matches the record, which dates Dalhousie's deposition of <a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a> and annexation of Oudh to 1856 and the outbreak of the rebellion to the following year.</p><p>The film shows Wajid Ali Shah as a languid artist and poet, devoted to his religious practice and to pleasure. The record agrees that he was a poet and a patron of music and Kathak dance: he wrote over forty works as Akhtarpiya, under his patronage Kathak became the court dance, and he staged the Rahas, his dance-dramas. The record also says that as king he took a close interest in justice, introduced reforms and reorganised the army. The film's ruler, by contrast, is no longer in command of events.</p><p>Ray's basic theme, as the film is described, is that the self-centredness, detachment and cowardice of <a class="enc-link" href="/encyclopedia/india">India</a>'s ruling classes catalysed the annexation of Awadh by a handful of British officials. The record names the annexer and the stated ground: <a class="enc-link" href="/encyclopedia/lord-dalhousie">Lord Dalhousie</a> annexed Oudh in 1856 on the grounds of alleged misrule. It adds that the Company had taken much of Awadh under the treaty of 1801 and charged it the cost of maintaining the <a class="enc-link" href="/encyclopedia/bengal-army">Bengal Army</a>, and that later studies suggest Awadh was neither as bankrupt nor as lawless as the British claimed.</p><p>The two chess players are central to the film's argument. Their story is Premchand's, and the historical Wajid Ali Shah, Outram and Weston stand beside them.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Shatranj Ke Khilari is based on Munshi Premchand's short story of the same name and was written and directed by Satyajit Ray. It is the only full-length Hindi feature film of Ray's career; he later made a short Hindi film for television, Sadgati, which is another adaptation of a Premchand story.</p><p>The film combined stars of <a class="enc-link" href="/encyclopedia/mumbai">Bombay</a> cinema, among them Sanjeev Kumar, Amjad Khan, Shabana Azmi and, as narrator, Amitabh Bachchan, with British actors such as Sir Richard Attenborough. Amjad Khan plays <a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a> and Attenborough plays General James Outram; Saeed Jaffrey plays Mir Roshan Ali, Sanjeev Kumar plays Mirza Sajjad Ali, and Victor Banerjee, Veena and Tom Alter play the prime minister, the Queen Mother and Captain Weston. Studio shooting took place at Indrapuri Studio in <a class="enc-link" href="/encyclopedia/kolkata">Kolkata</a>, where the art director Bansi Chandragupta designed sets to recreate <a class="enc-link" href="/encyclopedia/lucknow">Lucknow</a>. Outdoor scenes were shot on location near Lucknow, including in a village close to the city.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The film was well received on its release. Despite its limited budget, Gary Arnold of The Washington Post gave it a positive review and wrote of Ray: "He possesses what many overindulged Hollywood filmmakers often lack: a view of history".</p><p>The director Martin Scorsese said of the film: "This film deals with a moment of incredible change in Indian history and is told from a comical view that is a hallmark of Ray's work. Watching it again, I realize this is what it must really feel like to live through a moment of historic change. It feels this big and tragic at the same time."</p><p>It was <a class="enc-link" href="/encyclopedia/india">India</a>'s entry for the Best Foreign Language Film at the 51st Academy Awards but did not receive a nomination. The Academy Film Archive preserved the film in 2010.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>The film puts the last Nawab of <a class="enc-link" href="/encyclopedia/awadh">Awadh</a> and the annexation of his kingdom on screen in Hindi, with a cast that joins stars of <a class="enc-link" href="/encyclopedia/mumbai">Bombay</a> cinema to British actors. It is usually described by its parallel structure: the historical drama of Awadh and its Nawab, told beside the humorous personal tale of two noblemen absorbed in chess while their kingdom is taken.</p><p>Martin Scorsese's remark, that watching it again he realised this is what it must really feel like to live through a moment of historic change, records one later viewer's reading of the film's tone. Ray returned to Premchand with the short Hindi film Sadgati, made for television, and the film's preservation by the Academy Film Archive in 2010 kept it available to later audiences.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Chess Players is Satyajit Ray's 1977 Hindi film in which two <a class="enc-link" href="/encyclopedia/lucknow">Lucknow</a> noblemen play chess while the <a class="enc-link" href="/encyclopedia/east-india-company">East India Company</a> annexes <a class="enc-link" href="/encyclopedia/awadh">Awadh</a> in 1856 and deposes its poet-king <a class="enc-link" href="/encyclopedia/wajid-ali-shah">Wajid Ali Shah</a>. It sets a comic tale from Premchand against a historical drama of the kingdom's end.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-chess-players-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Lord Dalhousie deposes Wajid Ali Shah and annexes Awadh to the East India Company's territories","o":["1801","1856","1857","1847"],"a":1,"w":"1856: Lord Dalhousie deposes Wajid Ali Shah and annexes Awadh to the East India Company's territories."},{"p":"Which came first?","q":"","o":["Wajid Ali Shah becomes the eleventh king of Awadh","Saadat Ali Khan II cedes Rohilkhand, the Lower Doab and Gorakhpur to the British, halving the state of Awadh"],"a":1,"w":"1847: Wajid Ali Shah becomes the eleventh king of Awadh · 1801: Saadat Ali Khan II cedes Rohilkhand, the Lower Doab and Gorakhpur to the British, halving the state of Awadh."},{"p":"In which year?","q":"The Indian Rebellion begins at Meerut and reaches Lucknow","o":["1857","1856","1977","2010"],"a":0,"w":"1857: The Indian Rebellion begins at Meerut and reaches Lucknow."},{"p":"Which came first?","q":"","o":["Satyajit Ray's Shatranj Ke Khilari is released","Lord Dalhousie deposes Wajid Ali Shah and annexes Awadh to the East India Company's territories"],"a":1,"w":"1977: Satyajit Ray's Shatranj Ke Khilari is released · 1856: Lord Dalhousie deposes Wajid Ali Shah and annexes Awadh to the East India Company's territories."},{"p":"In which year?","q":"Wajid Ali Shah becomes the eleventh king of Awadh","o":["1847","1801","1856","1977"],"a":0,"w":"1847: Wajid Ali Shah becomes the eleventh king of Awadh."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/amadeus-play"><img src="/logos/thumbs/Amadeus%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Amadeus (play)</span><span class="related-card-dates">1979</span></a><a class="related-card" href="/fiction/shogun-novel"><img src="/logos/thumbs/Sh%C5%8Dgun%20(novel).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Shōgun (novel)</span><span class="related-card-dates">1975</span></a><a class="related-card" href="/fiction/breaker-morant-film"><img src="/logos/thumbs/Breaker%20Morant%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Breaker Morant (film)</span><span class="related-card-dates">1980</span></a><a class="related-card" href="/fiction/kagemusha"><img src="/logos/thumbs/Kagemusha.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kagemusha</span><span class="related-card-dates">1980</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/shogun-novel"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Sh%C5%8Dgun%20(novel).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Shōgun (novel)</span><span class="related-card-dates">1975</span></a><a class="related-card" href="/fiction/amadeus-play"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Amadeus%20(play).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Amadeus (play)</span><span class="related-card-dates">1979</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Chess Players (film)",slug="the-chess-players-film",url="https://the-epoch-institute.org/fiction/the-chess-players-film";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Chess Players (film) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/the-chess-players-film #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/the-chess-players-film"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Chess Players (film)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Chess Players (film)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

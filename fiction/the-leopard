@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Leopard (1955–1958): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Giuseppe Tomasi di Lampedusa's 1958 novel of a Sicilian princely family during Garibaldi's conquest of Sicily. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Leopard (1955–1958): The Real History, Fact and Fiction">
+<meta property="og:description" content="Giuseppe Tomasi di Lampedusa's 1958 novel of a Sicilian princely family during Garibaldi's conquest of Sicily. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/the-leopard">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-leopard.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-leopard.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/the-leopard">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"The Leopard"}]},{"@type":"Article","headline":"The Leopard","description":"Giuseppe Tomasi di Lampedusa's 1958 novel of a Sicilian princely family during Garibaldi's conquest of Sicily. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/the-leopard","mainEntityOfPage":"https://the-epoch-institute.org/fiction/the-leopard","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Leopard"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-leopard.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">The Leopard</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Leopard.png" alt="The Leopard" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Novel · Europe</p>
+        <h1 class="profile-detail-name">The Leopard</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1955–1958</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Giuseppe Tomasi di Lampedusa, a Sicilian writer of an old princely family who published almost nothing before the last years of his life; published by Feltrinelli after Mondadori and Einaudi rejected it</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A novel in eight chapters, not told in chronological order, with chapters set weeks, months or decades apart; translated into English by Archibald Colquhoun in 1960</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/sicily">Sicily</a>, mainly <a class="enc-link" href="/encyclopedia/palermo">Palermo</a> and the estate of Donnafugata, from May 1860 to 1910</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/giuseppe-garibaldi">Garibaldi</a>'s landing in <a class="enc-link" href="/encyclopedia/sicily">Sicily</a> in 1860 and the <a class="enc-link" href="/encyclopedia/italian-unification">Risorgimento</a>; the author's great-grandfather Giulio Fabrizio Tomasi, Prince of Lampedusa, and the places of the author's own life</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The Prince of Salina; Tancredi's line about change; the ball at <a class="enc-link" href="/encyclopedia/palermo">Palermo</a>; the Donnafugata chapters; Bendicò the Great Dane; the Strega Prize of 1959; Visconti's 1963 film; the title Il Gattopardo, the serval</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Tomasi di Lampedusa drew his Prince of Salina from his own great-grandfather, but the novel's characters are fictional, and the author said himself that the Prince also expressed his own ideas.</li><li>The novel is set against <a class="enc-link" href="/encyclopedia/giuseppe-garibaldi">Garibaldi</a>'s conquest of <a class="enc-link" href="/encyclopedia/sicily">Sicily</a> in 1860 and the fall of the <a class="enc-link" href="/encyclopedia/kingdom-of-the-two-sicilies">Kingdom of the Two Sicilies</a>, and follows one noble family into 1910.</li><li>The author put the places and relatives of his own life into the novel under invented names; the biographer David Gilmour reads it as a criticism of the <a class="enc-link" href="/encyclopedia/italian-unification">Risorgimento</a> from both sides.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The Italian title, Il Gattopardo, means 'The Serval', a much smaller wild cat of <a class="enc-link" href="/encyclopedia/sub-saharan-africa">sub-Saharan Africa</a> than a leopard; a serval is the symbol on the Tomasi di Lampedusa coat of arms.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1860</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/giuseppe-garibaldi">Garibaldi</a> lands at <a class="enc-link" href="/encyclopedia/marsala">Marsala</a> in <a class="enc-link" href="/encyclopedia/sicily">Sicily</a> on 11 May with the Thousand</span></li><li><span class="rf-year">1860</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/giuseppe-garibaldi">Garibaldi</a> occupies <a class="enc-link" href="/encyclopedia/palermo">Palermo</a> on 21 June</span></li><li><span class="rf-year">1861</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/kingdom-of-italy">Kingdom of Italy</a> is proclaimed on 17 March</span></li><li><span class="rf-year">1955</span><span class="rf-text">Tomasi di Lampedusa writes a first chapter, set in one day of 1860, and begins the novel</span></li><li><span class="rf-year">1957</span><span class="rf-text">He dies in <a class="enc-link" href="/encyclopedia/rome">Rome</a> on 23 July, after Mondadori had rejected the novel in December 1956</span></li><li><span class="rf-year">1958</span><span class="rf-text">Feltrinelli publishes it in November; it goes through 52 editions in less than six months</span></li><li><span class="rf-year">1959</span><span class="rf-text">It wins the Strega Prize</span></li><li><span class="rf-year">1963</span><span class="rf-text">Luchino Visconti's film of the novel appears</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/giuseppe-garibaldi"><img src="/images/encyclopedia/giuseppe-garibaldi.jpg" alt="Giuseppe Garibaldi" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/giuseppe-garibaldi">Giuseppe Garibaldi</a></figcaption></figure>
+        <div class="profile-section-body"><p>The novel opens in May 1860 in <a class="enc-link" href="/encyclopedia/palermo">Palermo</a>. <a class="enc-link" href="/encyclopedia/giuseppe-garibaldi">Garibaldi</a>'s Redshirts have landed on the Sicilian coast, and the household of Fabrizio Corbèra, Prince of Salina, begins and ends its day with the family Rosary. The Prince, an amateur astronomer who keeps mistresses and courtesans and hunts with his Great Dane Bendicò, prefers his nephew Tancredi Falconeri to his own heir Paolo. He learns that Tancredi has joined the Redshirts.</p><p>At the family estate of Donnafugata the Prince meets the mayor Don Calogero Sedàra, who has grown rich, and whose beautiful daughter Angelica draws Tancredi away from the Prince's daughter Concetta. The Prince helps arrange the betrothal and turns down a seat as a senator in the new Italian state. At a ball in Palermo Angelica is a success, while the Prince dwells on his own death and the end of the nobility. The story then jumps twenty years to his deathbed, and a last chapter in 1910 finds Concetta, aged seventy, among the relics of the house, which a Vicar-General and a priest find mostly false. The Salina family is a family of invented characters.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/victor-emmanuel-ii"><img src="/images/encyclopedia/victor-emmanuel-ii.jpg" alt="Victor Emmanuel II" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/victor-emmanuel-ii">Victor Emmanuel II</a></figcaption></figure>
+        <div class="profile-section-body"><p>In 1860 about a thousand volunteers in red shirts sailed from near <a class="enc-link" href="/encyclopedia/genoa">Genoa</a> under <a class="enc-link" href="/encyclopedia/giuseppe-garibaldi">Giuseppe Garibaldi</a> to conquer the <a class="enc-link" href="/encyclopedia/kingdom-of-the-two-sicilies">Kingdom of the Two Sicilies</a>, a state with a larger regular army and a more powerful navy. The <a class="enc-link" href="/encyclopedia/expedition-of-the-thousand">Expedition of the Thousand</a> left Quarto on the night of 5 to 6 May, and Garibaldi landed at <a class="enc-link" href="/encyclopedia/marsala">Marsala</a> on 11 May, helped by the presence of two <a class="enc-link" href="/encyclopedia/royal-navy">Royal Navy</a> ships in the port. On 14 May at Salemi he assumed the <a class="enc-link" href="/encyclopedia/dictatorship">dictatorship</a> of <a class="enc-link" href="/encyclopedia/sicily">Sicily</a> in the name of <a class="enc-link" href="/encyclopedia/victor-emmanuel-ii">Victor Emmanuel II</a>, and he occupied <a class="enc-link" href="/encyclopedia/palermo">Palermo</a> on 21 June. After Milazzo on 20 July he prepared the crossing to the mainland and entered <a class="enc-link" href="/encyclopedia/naples">Naples</a> in September.</p><p>The Two Sicilies had been formed in 1816, when the <a class="enc-link" href="/encyclopedia/house-of-bourbon">Bourbon</a> Ferdinand IV merged the kingdoms of Naples and Sicily. It was an <a class="enc-link" href="/encyclopedia/absolute-monarchy">absolute monarchy</a> that put down the revolutions of 1820 and 1848, and <a class="enc-link" href="/encyclopedia/britain">Britain</a> and <a class="enc-link" href="/encyclopedia/france">France</a> broke off diplomatic relations with it in 1856 over its political prisoners. Plebiscites in October 1860 brought the south into the Kingdom of Piedmont-<a class="enc-link" href="/encyclopedia/sardinia">Sardinia</a>, and the <a class="enc-link" href="/encyclopedia/kingdom-of-italy">Kingdom of Italy</a> was proclaimed on 17 March 1861. Many expectations were disappointed, especially in Sicily, where farmers and the poor faced higher taxes and compulsory conscription.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>Tomasi di Lampedusa wrote to his friend Baron Enrico Merlo di Tagliavia that the Prince of Salina was the Prince of Lampedusa, his great-grandfather Giulio Fabrizio. To Guido Lajolo he wrote that friends who had read the book said the Prince bore an awful resemblance to himself, and later that Don Fabrizio expressed his ideas completely. David Gilmour, in his biography of Tomasi, sees the character as mainly autobiographical, with a fair amount of the person the writer would like to have been.</p><p>Tancredi, Tomasi wrote, is in appearance and behaviour his adopted son Gioacchino Lanza Tomasi. Some Sicilian aristocrats took Tancredi and Angelica as portraits of Valguarnera and his wife Maria Favara and were unhappy that they were not accurate portraits. Gilmour remarks that Tomasi had not tried to make them very similar.</p><p>The town of Donnafugata is a fictional name for Santa Margherita di Belice, and its palace is the Palazzo Filangeri-Cutò, though considerably larger and more elaborate than the original.</p><p>The novel opens as the Redshirts have landed on the Sicilian coast in May 1860 and will soon overthrow the <a class="enc-link" href="/encyclopedia/kingdom-of-the-two-sicilies">Kingdom of the Two Sicilies</a>. <a class="enc-link" href="/encyclopedia/giuseppe-garibaldi">Garibaldi</a> landed at <a class="enc-link" href="/encyclopedia/marsala">Marsala</a> on 11 May 1860, and the <a class="enc-link" href="/encyclopedia/kingdom-of-italy">Kingdom of Italy</a> was proclaimed on 17 March 1861.</p><p>Gilmour reads Tomasi as criticising the <a class="enc-link" href="/encyclopedia/italian-unification">Risorgimento</a> from both sides: the failure of the revolutionaries to ally truly with the peasants, and the substitution of even worse elements into the island's elite by a unified <a class="enc-link" href="/encyclopedia/italy">Italy</a>. The historians Clough and others argue that Garibaldi's volunteers in <a class="enc-link" href="/encyclopedia/sicily">Sicily</a> were students, artisans and professionals rather than peasants, and that he sided with the landlords against rioting peasants. After the conquest, farmers and the poor of Sicily faced higher taxes and compulsory conscription.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Until the last few years of his life Tomasi di Lampedusa, the last of an old princely family of <a class="enc-link" href="/encyclopedia/sicily">Sicily</a>, had written almost nothing for publication. He had long contemplated a historical novel based on his great-grandfather, and he first conceived the book in the 1930s. According to his widow, it was at first to be set over a single day in 1860, like <a class="enc-link" href="/encyclopedia/james-joyce">James Joyce</a>'s Ulysses of 1922, but only the first chapter kept to that plan. After a literary conference at San Pellegrino Terme in 1954, which he attended as a guest of his cousin, the poet Lucio Piccolo, he began writing; in 1955 he put it, 'Being mathematically certain that I was no more foolish [than Lucio], I sat down at my desk and wrote a novel.'</p><p>He completed a version of the first chapter by June 1955. In May 1956 he sent a four-chapter typescript to Mondadori in <a class="enc-link" href="/encyclopedia/milan">Milan</a>, and Mondadori rejected the novel in December 1956. In 1957 he wrote two more chapters, revised the others and sent typescripts to several people. His student Francesco Orlando sent a copy to the literary agent Elena Croce, leaving the author anonymous; Elio Vittorini found the book 'rather old-fashioned' and 'essayish'. Tomasi was diagnosed with lung cancer in 1957 and died on 23 July in <a class="enc-link" href="/encyclopedia/rome">Rome</a>. Croce sent the <a class="enc-link" href="/encyclopedia/manuscript">manuscript</a> to Giorgio Bassani, who brought it to Feltrinelli, which contacted the widow on 3 March 1958.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>Feltrinelli published the novel in November 1958, and it went through 52 editions in less than six months. In 1959 it won the Strega Prize, though the award was much discussed by literary figures such as Pier Paolo Pasolini and Alberto <a class="enc-link" href="/encyclopedia/moravia">Moravia</a>, who considered the novel too conservative. When Mario Soldati telephoned Maria Bellonci to submit it for the prize, his friend Moravia told him, 'I will never look you in the face again.'</p><p>Criticism came from people of different political views. Elio Vittorini, Alberto Moravia and the poet Franco Fortini condemned the book as 'right-wing', and Moravia wrote that it expressed ruling-class 'ideas and view of life'. The leftist Louis Aragon disagreed, seeing it as a 'merciless' criticism of that class, and many of the surviving Sicilian nobility also saw it as such and were scandalised that one of their own could write it. In 2012 The Guardian named it among 'the 10 best historical novels', and in 2026 it placed it 46th in its list of the best 100 novels of all time.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>Luchino Visconti directed a film of the novel in 1963, starring Burt Lancaster, Claudia Cardinale and Alain Delon, which won the Palme d'Or at the <a class="enc-link" href="/encyclopedia/cannes">Cannes</a> Film Festival. The film was cut dramatically by 20th Century Fox for its original release; in 1983 Visconti's version was released again with English subtitles and the ballroom scene restored to its full 45 minutes.</p><p>Michael Hastings adapted the novel for BBC Radio 3 in 2008, with Tom Hiddleston as Tancredi, Hayley Atwell as Angelica and Stanley Townsend as Don Fabrizio. An opera by the composer Michael Dellaira and the librettist J. D. McClatchy premiered in March 2022 at the South Miami-Dade Cultural Arts Center, and in March 2025 Netflix released a miniseries directed by Tom Shankland, with Kim Rossi Stuart as Don Fabrizio Corbera. The novel is regarded as one of the most important novels in modern Italian literature.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Leopard is Giuseppe Tomasi di Lampedusa's novel of a Sicilian prince and his family during <a class="enc-link" href="/encyclopedia/giuseppe-garibaldi">Garibaldi</a>'s conquest of <a class="enc-link" href="/encyclopedia/sicily">Sicily</a> in 1860 and the unification of <a class="enc-link" href="/encyclopedia/italy">Italy</a>. Published after the author's death in 1958, it won the Strega Prize and became the basis of Visconti's 1963 film.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-leopard"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Tomasi di Lampedusa writes a first chapter, set in one day of 1860, and begins the novel","o":["1955","1963","1861","1959"],"a":0,"w":"1955: Tomasi di Lampedusa writes a first chapter, set in one day of 1860, and begins the novel."},{"p":"Which came first?","q":"","o":["He dies in Rome on 23 July, after Mondadori had rejected the novel in December 1956","Garibaldi occupies Palermo on 21 June"],"a":1,"w":"1957: He dies in Rome on 23 July, after Mondadori had rejected the novel in December 1956 · 1860: Garibaldi occupies Palermo on 21 June."},{"p":"In which year?","q":"The Kingdom of Italy is proclaimed on 17 March","o":["1957","1861","1955","1860"],"a":1,"w":"1861: The Kingdom of Italy is proclaimed on 17 March."},{"p":"Which came first?","q":"","o":["Feltrinelli publishes it in November; it goes through 52 editions in less than six months","Garibaldi occupies Palermo on 21 June"],"a":1,"w":"1958: Feltrinelli publishes it in November; it goes through 52 editions in less than six months · 1860: Garibaldi occupies Palermo on 21 June."},{"p":"In which year?","q":"Feltrinelli publishes it in November; it goes through 52 editions in less than six months","o":["1957","1959","1958","1860"],"a":2,"w":"1958: Feltrinelli publishes it in November; it goes through 52 editions in less than six months."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/the-crucible"><img src="/logos/thumbs/The%20Crucible.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Crucible</span><span class="related-card-dates">1953</span></a><a class="related-card" href="/fiction/things-fall-apart"><img src="/logos/thumbs/Things%20Fall%20Apart.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Things Fall Apart</span><span class="related-card-dates">1958</span></a><a class="related-card" href="/fiction/asterix"><img src="/logos/thumbs/Asterix.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Asterix</span><span class="related-card-dates">1959 to the present</span></a><a class="related-card" href="/fiction/spartacus-1960-film"><img src="/logos/thumbs/Spartacus%20(1960%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Spartacus (1960 film)</span><span class="related-card-dates">1959–1960</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/the-crucible"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Crucible.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Crucible</span><span class="related-card-dates">1953</span></a><a class="related-card" href="/fiction/things-fall-apart"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Things%20Fall%20Apart.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Things Fall Apart</span><span class="related-card-dates">1958</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Leopard",slug="the-leopard",url="https://the-epoch-institute.org/fiction/the-leopard";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Leopard on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/the-leopard #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/the-leopard"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Leopard",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Leopard",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

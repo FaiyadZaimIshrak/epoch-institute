@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Selma (film, 2008–2014): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Ava DuVernay's 2014 film of the 1965 Selma to Montgomery voting rights marches led by Martin Luther King Jr. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Selma (film, 2008–2014): The Real History, Fact and Fiction">
+<meta property="og:description" content="Ava DuVernay's 2014 film of the 1965 Selma to Montgomery voting rights marches led by Martin Luther King Jr. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/selma-film">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/selma-film.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/selma-film.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/selma-film">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Selma (film)"}]},{"@type":"Article","headline":"Selma (film)","description":"Ava DuVernay's 2014 film of the 1965 Selma to Montgomery voting rights marches led by Martin Luther King Jr. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/selma-film","mainEntityOfPage":"https://the-epoch-institute.org/fiction/selma-film","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Selma (film)"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/selma-film.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Selma (film)</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Selma%20(film).png" alt="Selma (film)" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Film · Americas</p>
+        <h1 class="profile-detail-name">Selma (film)</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">2008–2014</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Ava DuVernay, director, who revised the script; Paul Webb, screenwriter and sole credited writer; David Oyelowo as <a class="enc-link" href="/encyclopedia/martin-luther-king-jr">Martin Luther King Jr.</a>; Oprah Winfrey and Brad Pitt among the producers</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A feature-length historical drama film, released in the <a class="enc-link" href="/encyclopedia/united-states">United States</a> in December 2014 and January 2015</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/alabama">Alabama</a> and Washington, in 1964 and 1965</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The 1965 Selma to Montgomery voting rights marches, initiated and directed by James Bevel and led by <a class="enc-link" href="/encyclopedia/martin-luther-king-jr">Martin Luther King Jr.</a>, Hosea Williams and <a class="enc-link" href="/encyclopedia/john-lewis">John Lewis</a>, and the relations of King with President <a class="enc-link" href="/encyclopedia/lyndon-b-johnson">Lyndon B. Johnson</a> and Governor George Wallace</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">Oyelowo's performance as King; the attack on the Edmund Pettus Bridge; speeches written for the film instead of King's own; the controversy over its portrayal of Johnson; the song Glory by Common and John Legend; a Best Picture nomination</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The film follows the voting rights campaign at Selma, <a class="enc-link" href="/encyclopedia/alabama">Alabama</a>, from King's <a class="enc-link" href="/encyclopedia/nobel-peace-prize">Nobel Peace Prize</a> in 1964 to the arrival of the marchers at Montgomery in 1965, and sets King's strategy beside the politics of President Johnson and Governor Wallace.</li><li>Its portrayal of Johnson as reluctant to act on voting rights drew sharp criticism from his former aides and from historians, while Andrew Young, who was there, questioned only that part of the film.</li><li>Because King's estate had licensed his speeches elsewhere, Ava DuVernay wrote alternative speeches for the film that evoke the historic ones.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The speeches King gives in the film are not his own words. His estate had licensed them in 2009 to DreamWorks and Warner Bros. for another project, so DuVernay drafted speeches that evoke the originals without violating the copyright.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1964</span><span class="rf-text">King accepts the <a class="enc-link" href="/encyclopedia/nobel-peace-prize">Nobel Peace Prize</a>, the youngest winner of the prize</span></li><li><span class="rf-year">1965</span><span class="rf-text">On 7 March, Bloody Sunday, state troopers and a county posse attack marchers at the Edmund Pettus Bridge in Selma</span></li><li><span class="rf-year">1965</span><span class="rf-text">President Johnson signs the Voting Rights Act on 6 August</span></li><li><span class="rf-year">2008</span><span class="rf-text">Variety reports that Paul Webb has written a story about King and Johnson for Celador and Plan B</span></li><li><span class="rf-year">2013</span><span class="rf-text">Ava DuVernay signs on to direct and revises the script with Webb</span></li><li><span class="rf-year">2014</span><span class="rf-text">Filming begins around Atlanta, Selma and Montgomery; the film premieres at AFI Fest on 11 November</span></li><li><span class="rf-year">2015</span><span class="rf-text">The film opens widely in the <a class="enc-link" href="/encyclopedia/united-states">United States</a> on 9 January and is re-released on 20 March for the anniversary of the march</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/martin-luther-king-jr"><img src="/images/encyclopedia/martin-luther-king-jr.jpg" alt="Martin Luther King Jr." loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/martin-luther-king-jr">Martin Luther King Jr.</a></figcaption></figure>
+        <div class="profile-section-body"><p>The film opens in 1964 with <a class="enc-link" href="/encyclopedia/martin-luther-king-jr">Martin Luther King Jr.</a> of the Southern Christian Leadership Conference (SCLC) accepting his <a class="enc-link" href="/encyclopedia/nobel-peace-prize">Nobel Peace Prize</a>, and with the bombing of the 16th Street Baptist Church in Birmingham, <a class="enc-link" href="/encyclopedia/alabama">Alabama</a>, in which four black girls are killed. In Selma, Annie Lee Cooper is refused registration to vote by the white registrar. King asks President <a class="enc-link" href="/encyclopedia/lyndon-b-johnson">Lyndon B. Johnson</a> for federal voting legislation, but Johnson wants to turn first to the War on Poverty. King and his colleagues come to Selma, join the local movement and march to the registration office; Cooper knocks Sheriff Jim Clark to the ground and she, King and others are arrested. State troopers shoot Jimmie Lee Jackson in Marion. When the first march sets out for Montgomery, troopers attack it at the Edmund Pettus Bridge. The second march turns back, and that evening James Reeb is beaten to death. After a federal judge permits the march, Johnson addresses Congress, and the marchers reach Montgomery, where King speaks on the steps of the State Capitol.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/john-lewis"><img src="/images/encyclopedia/john-lewis.jpg" alt="John Lewis" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/john-lewis">John Lewis</a></figcaption></figure>
+        <div class="profile-section-body"><p>At the turn of the 20th century <a class="enc-link" href="/encyclopedia/alabama">Alabama</a> adopted a constitution whose poll tax and literacy test shut most black citizens out of politics. In 1961 Dallas County, whose seat is Selma, was 57 per cent black, yet only 130 of its 15,000 black adults of voting age were registered. A registration drive begun in 1963 by the Dallas County Voters League and the Student Nonviolent Coordinating Committee (SNCC) met arrests and harassment, and local activists invited King and the SCLC. The campaign opened on 2 January 1965 at Brown Chapel A.M.E. Church, and 3,000 people had been arrested by the end of February. On 18 February a state trooper, James Bonard Fowler, shot Jimmie Lee Jackson during a march in Marion, and Jackson died eight days later. James Bevel, directing the SCLC's Selma movement, called for a march to Montgomery to confront Governor George Wallace.</p><p>On 7 March 1965, Bloody Sunday, an estimated 525 to 600 marchers led by <a class="enc-link" href="/encyclopedia/john-lewis">John Lewis</a> of SNCC and Hosea Williams of the SCLC were attacked with batons and tear gas at the Edmund Pettus Bridge. King led a second march on 9 March but turned it back while a restraining order by Judge Frank Minis Johnson stood, and that night segregationists murdered James Reeb. On 15 March President Johnson asked Congress to pass a voting rights bill, and on 17 March Judge Johnson ruled that the right to march could not be abridged. The third march left on 21 March under federal protection and reached Montgomery on 24 March; the next day 25,000 people demonstrated at the Alabama State Capitol. Johnson signed the Voting Rights Act on 6 August 1965. In Alabama the share of adult <a class="enc-link" href="/encyclopedia/african-americans">African Americans</a> registered rose from 19.3 per cent in 1964 to 61.3 per cent in 1969.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/civil-rights-act-of-1964"><img src="/images/encyclopedia/civil-rights-act-of-1964.jpg" alt="Civil Rights Act of 1964" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/civil-rights-act-of-1964">Civil Rights Act of 1964</a></figcaption></figure>
+        <div class="profile-section-body"><p>The portrayal of Johnson caused most of the controversy. In the film Johnson tells King he wants to concentrate on the War on Poverty, and the FBI director J. Edgar Hoover tells him that King is a problem. Mark Updegrove of the LBJ Presidential Library and Joseph A. Califano Jr., Johnson's former domestic policy assistant, accused the film of falsely showing Johnson as reluctant and obstructionist, with the FBI monitoring and harassing King; the historian David E. <a class="enc-link" href="/encyclopedia/kaiser">Kaiser</a> made a similar charge. Johnson had signed the <a class="enc-link" href="/encyclopedia/civil-rights-act-of-1964">Civil Rights Act of 1964</a>, sent voting rights legislation to Congress after Bloody Sunday and signed the Voting Rights Act on 6 August 1965. Andrew Young, an SCLC official at Selma, said this was the only thing he would question, and noted that Attorney General <a class="enc-link" href="/encyclopedia/robert-f-kennedy">Robert F. Kennedy</a> signed the order allowing the FBI to monitor King before Johnson took office; the wiretaps began in the autumn of 1963.</p><p>King's speeches in the film are not his own words: his estate had licensed them elsewhere, so DuVernay wrote alternative speeches that evoke the historic ones.</p><p>Some <a class="enc-link" href="/encyclopedia/jews">Jews</a> who marched at Selma wrote that the film airbrushed Jews out, in particular Rabbi Abraham Joshua Heschel, who appeared in news photographs at the front of the march; the film does show an actor portraying Heschel in the second march. Bernard Lafayette Jr., who came to Selma in 1963 to direct SNCC's voter registration campaign, is absent.</p><p>The film keeps to the record on King's absence from Bloody Sunday, the beating of Lewis and Boynton, the turning back of the second march and Reeb's death that night. DuVernay said the film is "not a documentary. I'm not a historian. I'm a storyteller", and Lewis wrote that "we do not demand completeness of other historical dramas, so why is it required of this film?"</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>On 18 June 2008 Variety reported that the screenwriter Paul Webb had written an original story about King and Johnson for Celador's Christian Colson, to be co-produced with Brad Pitt's Plan B Entertainment. Lee Daniels was reportedly in talks to direct in 2009, but in 2010 he chose to direct The Butler instead. In July 2013 Ava DuVernay signed on to direct and revised the script with Webb; she estimated that she rewrote 90 per cent of it. She received no screenwriting credit because of a stipulation in Webb's original contract that entitled him to the sole credit.</p><p>David Oyelowo was confirmed as King in 2010. Four of the main roles, those of King, his wife Coretta Scott King, President Johnson and Governor Wallace, were played by British actors. Oprah Winfrey joined as a producer in early 2014 and played Annie Lee Cooper. Bradford Young was the director of <a class="enc-link" href="/encyclopedia/photography">photography</a>.</p><p>Principal photography began on 20 May 2014 around Atlanta, <a class="enc-link" href="/encyclopedia/georgia">Georgia</a>, with scenes shot in Selma, centring on the march to the Edmund Pettus Bridge, and in Montgomery along Dexter Avenue toward the State Capitol. Jason Moran composed the music, his first film score. Common, who plays Bevel, and John Legend released the track Glory in December 2014.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The film premiered at AFI Fest in <a class="enc-link" href="/encyclopedia/los-angeles">Los Angeles</a> on 11 November 2014, opened in limited release on 25 December and widely on 9 January 2015. Many critics praised DuVernay's direction and Oyelowo's performance. Richard Roeper of the Chicago Sun Times called it "an important history lesson that never feels like a lecture", and A. O. Scott of The New York Times wrote that it was "a triumph of efficient, emphatic cinematic storytelling". Audiences polled by CinemaScore gave it a grade of A+. Adolph Reed Jr., a political scientist at the University of <a class="enc-link" href="/encyclopedia/pennsylvania">Pennsylvania</a>, wrote that "now it's the black (haute) <a class="enc-link" href="/encyclopedia/bourgeoisie">bourgeoisie</a> that suffers injustice on behalf of the black masses".</p><p>The film was nominated for Best Picture at the 87th Academy Awards and won Best Original Song for Glory. It received four Golden Globe nominations, including Best Motion Picture, Drama, Best Director and Best Actor, and won for Best Original Song. Much of the argument over its accuracy, set out under Fact and Fiction, centred on its portrayal of Johnson and on the omission of Jewish civil rights leaders.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>Glory, written for the film, became a protest anthem and refers to the 2014 Ferguson protests. The film was released two months before the 50th anniversary of the march and re-released in the <a class="enc-link" href="/encyclopedia/united-states">United States</a> on 20 March 2015 to honour that anniversary, and again in January 2021 for Black History Month.</p><p>The film also set off a public debate about how much artistic licence historical fiction may take. Califano asked whether writer and director felt free to fill the screen with falsehoods because they thought it made a better story, while DuVernay and Lewis replied that it is a work of art about the people of Selma, not a documentary. <a class="enc-link" href="/encyclopedia/kaiser">Kaiser</a> argued that the film's version of Johnson advances a false narrative about white Americans and about whom black Americans could depend on, a charge that DuVernay and Lewis rejected by calling the film a work of art.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Selma is Ava DuVernay's 2014 film of the 1965 voting rights marches from Selma to Montgomery, led by <a class="enc-link" href="/encyclopedia/martin-luther-king-jr">Martin Luther King Jr.</a> Its portrayal of President Johnson and its omission of some figures were widely disputed, while its own speeches replaced King's, whose words were licensed elsewhere.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="selma-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"President Johnson signs the Voting Rights Act on 6 August","o":["1964","2008","2015","1965"],"a":3,"w":"1965: President Johnson signs the Voting Rights Act on 6 August."},{"p":"Which came first?","q":"","o":["Filming begins around Atlanta, Selma and Montgomery; the film premieres at AFI Fest on 11 November","President Johnson signs the Voting Rights Act on 6 August"],"a":1,"w":"2014: Filming begins around Atlanta, Selma and Montgomery; the film premieres at AFI Fest on 11 November · 1965: President Johnson signs the Voting Rights Act on 6 August."},{"p":"In which year?","q":"The film opens widely in the United States on 9 January and is re-released on 20 March for the anniversary of the march","o":["2013","1964","1965","2015"],"a":3,"w":"2015: The film opens widely in the United States on 9 January and is re-released on 20 March for the anniversary of the march."},{"p":"Which came first?","q":"","o":["On 7 March, Bloody Sunday, state troopers and a county posse attack marchers at the Edmund Pettus Bridge in Selma","Ava DuVernay signs on to direct and revises the script with Webb"],"a":0,"w":"1965: On 7 March, Bloody Sunday, state troopers and a county posse attack marchers at the Edmund Pettus Bridge in Selma · 2013: Ava DuVernay signs on to direct and revises the script with Webb."},{"p":"In which year?","q":"Ava DuVernay signs on to direct and revises the script with Webb","o":["2014","2015","2013","1964"],"a":2,"w":"2013: Ava DuVernay signs on to direct and revises the script with Webb."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/jodhaa-akbar"><img src="/logos/thumbs/Jodhaa%20Akbar.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Jodhaa Akbar</span><span class="related-card-dates">2008</span></a><a class="related-card" href="/fiction/red-cliff-2008-film"><img src="/logos/thumbs/Red%20Cliff%20(2008%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Red Cliff (2008 film)</span><span class="related-card-dates">2008–2009</span></a><a class="related-card" href="/fiction/300-film"><img src="/logos/thumbs/300%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">300 (film)</span><span class="related-card-dates">2007</span></a><a class="related-card" href="/fiction/wolf-hall"><img src="/logos/thumbs/Wolf%20Hall.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Wolf Hall</span><span class="related-card-dates">2009</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/red-cliff-2008-film"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Red%20Cliff%20(2008%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Red Cliff (2008 film)</span><span class="related-card-dates">2008–2009</span></a><a class="related-card" href="/fiction/wolf-hall"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Wolf%20Hall.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Wolf Hall</span><span class="related-card-dates">2009</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Selma (film)",slug="selma-film",url="https://the-epoch-institute.org/fiction/selma-film";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Selma (film) on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/selma-film #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/selma-film"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Selma (film)",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Selma (film)",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

@@ -4469,6 +4469,31 @@ retellings. 65 works in wave 1, every region and form; Lagaan was a writer's ski
 - **Next waves:** books and films outside Europe were the harder to find with sources; references are empty in wave 1
   (film articles name few books). Ideas kept: a daily game "Fact or Fiction?" from the Fact & Fiction sections; book
   links (earning plan phase 2).
+- **Wave fiction2 (10 Dec 2026; the user: "add more profiles, and add pictorial thumbnails to every entry"): 111 works.**
+  - 57 drafted (work folder %LOCALAPPDATA%\epoch-tools\fiction2: list.tsv, wp/, wp2/, pack/, out/, edits/*.json applied
+    by apply.js, editor-todo.md the editor's read of every writer's report); 46 kept. Skipped by their writers (no plot
+    or no point the sources set beside the record): Chaka, Segu, Death and the King's Horseman, Palace Walk, Samarkand,
+    Utu; by the editor (fewer than three sound points, or a reception that was the adaptation's): Mutiny on the Bounty,
+    Leo Africanus, Train to Pakistan, Shaka Zulu, Doctor Zhivago. Regions are the site's (REGIONS): a list in
+    "East Asia" or "South Asia" fails the checker. Manikarnika is "Manikarnika (2019 film)" (a colon is no file name).
+  - Entries: 45 for the works (scripts/kinds/fiction2/entries.json; Os Lusíadas had one) and 121 for the central
+    subjects the site lacked, wave fic-e1 (Oskar Schindler, Solomon Northup, Ned Kelly, the Battle of Borodino, Kutuzov,
+    Anne Boleyn, Thomas Wolsey, the Jesuit missions, the Osage murders, the Stolen Generations, Peking opera …; work
+    folder epoch-tools\fic-entries: JOB-ENTRY.md, batch-*.tsv, out/, links.json, fixes.json, pics/ and pics2/). "Bloody
+    Sunday (1905)" links only by "Bloody Sunday of 1905" (Selma's and Derry's Bloody Sundays). 108 pictures by eye.
+  - Links: 89 exclusions (scripts/kinds/fiction2/excl1-3.tsv: modern Davids, "New York Times", Rotten Tomatoes, "Best
+    Original Song" as the Song dynasty, "First Consul", "Apollo Theatre", "Shah Rukh Khan", "Andrew Henry" as the
+    Navigator, "The Liberator" as Bolívar, "Ore wa Mita" as the Andean mita, the US Capitol as the Capitoline …); the 78
+    older profiles naming a new entry rescanned with --entries (whoname.js finds them; Stonehenge's "Robin Hood's Ball").
+  - **Every work has a picture now** (the user's screenshot of letter emblems): the emblem and the home picture are a
+    picture of the history the work tells, never a still, poster or cover: the central person, event or place of its own
+    entry or a subject's (Gladiator Commodus, Braveheart Wallace, Schindler's List Oskar Schindler, Grave of the Fireflies
+    the bombing of Kobe), the public-domain paintings themselves, an old title page (Macbeth, The Last of the Mohicans).
+    The lists are emb1.tsv and emb2.tsv in the work folder; life-emblems.ps1 -Only crops them (move the old PNG out of
+    logos-src first); homepics.js rewrites home-pictures.tsv and home-data.js (home-data.js?v=50). Weakest, kept as
+    the best free picture: Hotel Rwanda (Kigali today), Things Fall Apart (Igbo people today).
+- **New tags in the menu (10 Dec 2026):** a tag no longer stands alone on a line: shared-nav.js glue() keeps the New tag
+  with the last word of its title (span.nav-glue, nowrap); the Ideas item is "Fiction and Art" so it fits the 204 px column.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

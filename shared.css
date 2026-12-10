@@ -5276,6 +5276,7 @@ a.blog-card { display: block; color: inherit; text-decoration: none; }
 .gm-lc.is-new::after, .new-tag { font-family: var(--font-ui); font-size: 10.5px; font-weight: 700; font-style: normal; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1; color: var(--bg); background: var(--gold); border-radius: 999px; padding: 3px 8px; }
 .gm-lc.is-new::after { content: 'New'; position: absolute; top: 12px; right: 12px; }
 .new-tag { display: inline-block; margin-left: 8px; vertical-align: 2px; }
+.nav-glue { white-space: nowrap; font-style: normal; }
 .gm-back { display: inline-block; font-family: var(--font-ui); font-size: 14px; font-weight: 600; color: var(--gold); background: none; border: 0; padding: 6px 0; margin: 0 0 10px; cursor: pointer; scroll-margin-top: 84px; }
 .gm-back:hover { color: var(--gold-light); }
 .gm-back:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }

@@ -530,8 +530,8 @@ function searchThumb(r) {
   if (r.src === 's' && SEARCH_STATES[r.i][4]) return '/images/states/thumbs/' + SEARCH_STATES[r.i][0] + '.jpg';
   return '';
 }
-var SEARCH_INDEX_SRC = '/search-index.js?v=2fd3b3ada1';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
-var SEARCH_PAGES_SRC = '/search-pages.js?v=a7eb42e239';
+var SEARCH_INDEX_SRC = '/search-index.js?v=21e96604c6';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
+var SEARCH_PAGES_SRC = '/search-pages.js?v=0397cc85c8';
 var SEARCH_PROFILES_SRC = '/search-profiles.js?v=2';   // the profiles of every kind, for pages without shared-data.js
 // everything the search needs, loaded once; then cb()
 var searchLoading = null, searchReady = false;
@@ -774,7 +774,7 @@ function initNav(activePage) {
       ['', [['religions', '/religions', 'Faiths Side by Side', 'The religions in one table', 1],
         ['governance', '/governance', 'Forms of Government', 'Who should rule, and how'], ['', '/ideology/', 'Ideologies', 'From liberalism to Legalism'],
         ['', '/movement/', 'Movements', 'Causes that changed their world'], ['', '/work/', 'Great Works', 'Texts and monuments in full'],
-        ['inventions', '/inventions', 'Inventions Tree', 'What led to what, and who made it first'], ['songs', '/songs/', 'Songs in History', 'Hymns, anthems and folk songs handed down'], ['', '/fiction/', 'History in Fiction and Art', 'Novels, films and paintings beside the real history']]]]],
+        ['inventions', '/inventions', 'Inventions Tree', 'What led to what, and who made it first'], ['songs', '/songs/', 'Songs in History', 'Hymns, anthems and folk songs handed down'], ['', '/fiction/', 'Fiction and Art', 'Novels, films and paintings beside the real history']]]]],
     ['play', 'Play', [
       ['', [['games', '/games', 'History Games', 'Puzzles, word hunts and the globe', 1], ['quiz', '/quiz', 'History Quiz', 'A new puzzle every day'],
         ['', '/today', 'Today at the Institute', 'The day and its games in one place'], ['flashcards', '/flashcards', 'Flashcards', 'Learn a few cards a day'],
@@ -793,6 +793,8 @@ function initNav(activePage) {
   // New tags in the menus (Nov 2026): address -> the day the tag comes off. A release adds a line here.
   const NEW_UNTIL = { '/fiction/': '2027-01-10', '/worlds/': '2027-01-07', '/inventions': '2026-12-17', '/city/': '2026-12-23', '/battle/': '2026-12-23', '/journeys': '2026-12-23', '/religions': '2026-12-22', '/discover': '2026-12-21', '/past-games': '2026-12-16', '/life/': '2026-12-23', '/work/': '2026-12-23', '/encyclopedia/quotations': '2026-12-12', '/today': '2026-12-12', '/now': '2026-12-10', '/advent': '2026-12-08', '/today-in-history/#birthday': '2026-12-01' };
   const newTag = h => NEW_UNTIL[h] && Date.now() < Date.parse(NEW_UNTIL[h]) ? '<i class="new-tag">New</i>' : '';
+  // a tag stays on the line of its title's last word, never alone on a line of its own
+  const glue = (t, tags) => { if (!tags) return t; const i = t.lastIndexOf(' '); return t.slice(0, i + 1) + '<em class="nav-glue">' + t.slice(i + 1) + tags + '</em>'; };
   const inMenu = m => m[2].some(c => c[1].some(x => x[0] === activePage));
   const navItem = (x, cls) => `<a href="${x[1]}"${cls ? ` class="${cls}"` : ''}${x[0] ? activeStyle(x[0]) : ''}>${x[2]}${newTag(x[1])}</a>`;
   const surprise = '<a href="#" id="nav-surprise" class="nav-surprise"><b>Surprise me</b><span>A random leap into history</span></a>';
@@ -800,7 +802,7 @@ function initNav(activePage) {
     <div class="nav-group-wrap" id="nav-${m[0]}-wrap">
       <button class="nav-parent-btn${inMenu(m) ? ' active-group' : ''}" id="nav-${m[0]}-btn" aria-haspopup="true" aria-expanded="false">${m[1]} ▾</button>
       <div class="nav-group-menu nav-mega" id="nav-${m[0]}-menu">
-        ${m[2].map(c => `<div class="nav-col">${c[0] ? `<span class="nav-col-h">${c[0]}</span>` : ''}${c[1].map(x => `<a href="${x[1]}"${activeStyle(x[0])}><b>${x[2]}${newTag(x[1])}${x[4] ? '<i class="start-tag">Start here</i>' : ''}</b><span>${x[3]}</span></a>`).join('')}${m[0] === 'play' ? surprise : ''}${m[0] === 'more' ? '' : `<a class="nav-all" href="/explore/${m[0]}">Everything in ${m[1]} &rarr;</a>`}</div>`).join('\n        ')}
+        ${m[2].map(c => `<div class="nav-col">${c[0] ? `<span class="nav-col-h">${c[0]}</span>` : ''}${c[1].map(x => `<a href="${x[1]}"${activeStyle(x[0])}><b>${glue(x[2], newTag(x[1]))}${x[4] ? '<i class="start-tag">Start here</i>' : ''}</b><span>${x[3]}</span></a>`).join('')}${m[0] === 'play' ? surprise : ''}${m[0] === 'more' ? '' : `<a class="nav-all" href="/explore/${m[0]}">Everything in ${m[1]} &rarr;</a>`}</div>`).join('\n        ')}
       </div>
     </div>`;
   const ddSec = (label, open, links) => `<details class="nav-dd-sec"${open ? ' open' : ''}><summary class="nav-dd-sum">${label}</summary><div class="nav-dd-list">${links}</div></details>`;

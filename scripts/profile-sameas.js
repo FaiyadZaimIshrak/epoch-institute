@@ -573,6 +573,7 @@ var PROFILE_SAMEAS = {
   "On the Origin of Species": ["https://en.wikipedia.org/wiki/On_the_Origin_of_Species", "https://www.wikidata.org/wiki/Q20124"],
   "One Thousand and One Nights": ["https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights", "https://www.wikidata.org/wiki/Q8258"],
   "One-party state": ["https://en.wikipedia.org/wiki/One-party_state", "https://www.wikidata.org/wiki/Q50686"],
+  "Os Lusíadas": ["https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas", "https://www.wikidata.org/wiki/Q781898"],
   "Otto von Bismarck": ["https://en.wikipedia.org/wiki/Otto_von_Bismarck", "https://www.wikidata.org/wiki/Q8442"],
   "Ottoman Empire": ["https://en.wikipedia.org/wiki/Ottoman_Empire", "https://www.wikidata.org/wiki/Q12560"],
   "Oyo Empire": ["https://en.wikipedia.org/wiki/Oyo_Empire", "https://www.wikidata.org/wiki/Q849623"],

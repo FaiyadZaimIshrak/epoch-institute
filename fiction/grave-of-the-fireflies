@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Grave of the Fireflies (1988): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Isao Takahata's 1988 animated film of two orphaned siblings in Kobe in the last months of the Pacific War. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Grave of the Fireflies (1988): The Real History, Fact and Fiction">
+<meta property="og:description" content="Isao Takahata's 1988 animated film of two orphaned siblings in Kobe in the last months of the Pacific War. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/grave-of-the-fireflies">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/grave-of-the-fireflies.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/grave-of-the-fireflies.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/grave-of-the-fireflies">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Grave of the Fireflies"}]},{"@type":"Article","headline":"Grave of the Fireflies","description":"Isao Takahata's 1988 animated film of two orphaned siblings in Kobe in the last months of the Pacific War. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/grave-of-the-fireflies","mainEntityOfPage":"https://the-epoch-institute.org/fiction/grave-of-the-fireflies","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Grave of the Fireflies"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/grave-of-the-fireflies.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Grave of the Fireflies</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Grave%20of%20the%20Fireflies.png" alt="Grave of the Fireflies" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Film · Central &amp; East Asia</p>
+        <h1 class="profile-detail-name">Grave of the Fireflies</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1988</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val">Isao Takahata, writer and director; <a class="enc-link" href="/encyclopedia/akiyuki-nosaka">Akiyuki Nosaka</a>, author of the 1967 semi-autobiographical short story it adapts; Studio Ghibli, animation; Michio Mamiya, composer</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A Japanese animated feature film, released in <a class="enc-link" href="/encyclopedia/japan">Japan</a> on 16 April 1988 by Toho and shown with Hayao Miyazaki's My Neighbor Totoro as a double feature</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/kobe">Kobe</a> and the country nearby, from March 1945 to the weeks after <a class="enc-link" href="/encyclopedia/japan">Japan</a>'s surrender</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">Nosaka's own experiences of the 1945 firebombing of <a class="enc-link" href="/encyclopedia/kobe">Kobe</a> and the death of his younger adoptive sister Keiko, told through the fictional siblings Seita and Setsuko; Takahata also drew on his own memory of an air raid on <a class="enc-link" href="/encyclopedia/okayama">Okayama</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The orphaned siblings Seita and Setsuko; fireflies as a recurring image; the opening scene in which the children are already ghosts; brown instead of black outlines; Takahata's denial that it is an anti-war film; Western critics' reading of it as one; its showing beside My Neighbor Totoro</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li><a class="enc-link" href="/encyclopedia/akiyuki-nosaka">Akiyuki Nosaka</a> wrote the short story from his own experience of the 1945 bombing of <a class="enc-link" href="/encyclopedia/kobe">Kobe</a> and the death of his adoptive sister Keiko, and the film follows the story closely.</li><li>Nosaka's wartime record and the film differ in several plain facts: the date of the air raid, which parent was lost, and whether the older brother lived.</li><li>Several critics in the West called it an anti-war film. Takahata repeatedly denied that it was one.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Nosaka said in 1992 that he had 'forgotten' his wartime traumas after being rescued from a cell by his father in 1947, and he wrote the story in 1967 as if possessed, sending it off without revision.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1930</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/akiyuki-nosaka">Akiyuki Nosaka</a> is born in <a class="enc-link" href="/encyclopedia/kamakura">Kamakura</a>, later to be raised as an adopted child in Nada, <a class="enc-link" href="/encyclopedia/kobe">Kobe</a></span></li><li><span class="rf-year">1945</span><span class="rf-text">On 16 and 17 March, 331 B-29 bombers firebomb <a class="enc-link" href="/encyclopedia/kobe">Kobe</a>, killing 8,841 residents and destroying 21 per cent of the urban area</span></li><li><span class="rf-year">1945</span><span class="rf-text">On 5 June a second firebombing of <a class="enc-link" href="/encyclopedia/kobe">Kobe</a> destroys Nosaka's home and kills his adoptive father; his adoptive sister Keiko dies on 21 August</span></li><li><span class="rf-year">1945</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/japan">Japan</a> announces its surrender on 15 August, and the instrument of surrender is signed on 2 September</span></li><li><span class="rf-year">1967</span><span class="rf-text">Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize</span></li><li><span class="rf-year">1988</span><span class="rf-text">Studio Ghibli's film is released in <a class="enc-link" href="/encyclopedia/japan">Japan</a> on 16 April beside My Neighbor Totoro</span></li><li><span class="rf-year">2005</span><span class="rf-text">NTV broadcasts a live-action television drama told from the point of view of the aunt's daughter</span></li><li><span class="rf-year">2018</span><span class="rf-text">A limited <a class="enc-link" href="/encyclopedia/united-states">United States</a> release as part of Studio Ghibli Fest begins the film's later international releases</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>In March 1945 American bombers destroy most of <a class="enc-link" href="/encyclopedia/kobe">Kobe</a>. Seita, aged 14, and his sister Setsuko, aged 4, children of an Imperial Japanese Navy captain, survive, but their mother dies. They move in with an aunt, who grows resentful as rations dwindle and Seita does nothing to earn the food she prepares for them. After an air raid the siblings move into an abandoned bomb shelter, where they release captured fireflies to light it; by morning the insects are dead and Setsuko buries them. When the <a class="enc-link" href="/encyclopedia/rice">rice</a> runs out Seita steals crops and breaks into homes during air raids. Setsuko falls ill with malnutrition. Seita learns that <a class="enc-link" href="/encyclopedia/japan">Japan</a> has surrendered and that his father is most likely dead. Setsuko dies, and Seita cremates her body with her doll. A few weeks later he dies of starvation at Sannomiya station. The film opens with the two as ghosts, and ends with them on a hilltop bench overlooking present-day Kobe, surrounded by fireflies.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/hirohito"><img src="/images/encyclopedia/hirohito.jpg" alt="Hirohito" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/hirohito">Hirohito</a></figcaption></figure>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/kobe">Kobe</a> was the sixth-largest city in <a class="enc-link" href="/encyclopedia/japan">Japan</a>, with about one million people, and its largest port, with the greatest concentration of shipbuilding and marine-engine manufacturing. Its houses were mostly of wood, and its water supply and firefighting equipment were poor. On 4 February 1945 Curtis LeMay of the <a class="enc-link" href="/encyclopedia/united-states">United States</a> Army Air Forces ordered an experimental raid with incendiary bombs on the city. On 16 and 17 March 331 B-29 bombers attacked it with incendiaries. Firestorms destroyed three square miles, 21 per cent of the urban area, and killed 8,841 residents. More than 650,000 people lost their homes. On 5 June incendiaries dropped from 530 bombers destroyed 3.8 square miles and damaged 51 per cent of the built-up area.</p><p>Japan's naval fleet had largely been sunk by then. After the <a class="enc-link" href="/encyclopedia/atomic-bombings-of-hiroshima-and-nagasaki">atomic bombings</a> of <a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> and <a class="enc-link" href="/encyclopedia/nagasaki">Nagasaki</a> and the Soviet entry into the war, <a class="enc-link" href="/encyclopedia/hirohito">Emperor Hirohito</a> announced the surrender on 15 August, and the formal instrument was signed on 2 September 1945. Nosaka belonged to the writers known as the Generation of the Ashes.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <div class="profile-section-body"><p>In the film, American bombers destroy most of <a class="enc-link" href="/encyclopedia/kobe">Kobe</a> in March 1945. The raid of 16 and 17 March destroyed 21 per cent of the urban area. Nosaka himself lost his home in the bombing of 5 June, which damaged 51 per cent of the built-up area.</p><p>In the film the siblings' mother dies in the raid and their father is a naval captain. Nosaka lost his adoptive father in the June bombing, while his foster mother Aiko survived with severe burns; his own father was an official of the Tokyo Metropolitan Bureau of Construction.</p><p>The film and the story end with Seita's death. Nosaka survived, and his sister Keiko died on 21 August. The story also shows Seita acting far more nobly than Nosaka had: he later recalled eating his sister's share of the food.</p><p>Much is close to the record. Nosaka and Keiko lived in a bomb shelter, survived on stolen vegetables and food they foraged, and fetched provisions their adoptive father had buried near the destroyed home. Keiko suffered from malnutrition. Takahata drew his air raid on his own memory of <a class="enc-link" href="/encyclopedia/okayama">Okayama</a> and criticised films that showed incendiary bombs without sparks or explosions.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p>Nosaka said that many offers had been made to film his story in live action. He argued that the barren, scorched earth of the backdrop could not be recreated and that contemporary children could not convincingly play the characters. He was surprised when an animated version was proposed, and after seeing the storyboards he concluded that the story could not have been made in any other way. Takahata said he wanted to film it after seeing Seita as 'a unique wartime ninth grader', and that he wanted young viewers to see the siblings' days as substantial. Ayano Shiraishi, then five, was cast as Setsuko, and her voice was recorded before the animation was completed, to bring her timing and breathing into it.</p><p>Most of the staff belonged to a generation that had not lived through the war. The art director Nizo Yamamoto at first meant to decline, and Takahata is reported to have said that it was precisely because they did not know the war that he wanted them to do it. Location scouting took place in Nishinomiya and <a class="enc-link" href="/encyclopedia/kobe">Kobe</a> under Nosaka's guidance. The film was Takahata's first with Studio Ghibli, and it was made at the same time as My Neighbor Totoro. Most outlines are brown instead of the customary black, a choice that the colour coordinator Michiyo Yasuda said gave a softer feel.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The film was released in <a class="enc-link" href="/encyclopedia/japan">Japan</a> on 16 April 1988 as a double feature with My Neighbor Totoro. Both were marketed towards children and their parents, and the starkly tragic nature of Grave of the Fireflies turned away many viewers. It grossed 1.7 billion yen in Japan, a modest success. Totoro merchandise later sold so well that it stabilised Studio Ghibli's subsequent productions.</p><p>Critics praised it widely. Roger Ebert of the Chicago Sun-Times considered it one of the best and most powerful war films ever made, and included it on his list of great films in 2000. Akira Kurosawa praised it and wrote to Hayao Miyazaki, mistakenly believing he had directed it. Miyazaki called it Takahata's masterpiece but criticised Seita for not behaving as he thought the son of a navy lieutenant should have behaved.</p><p>Audiences read it differently after its international release. A Japanese audience tended to see Seita's refusal to return to his aunt as understandable, given the pride in himself and his country with which he had been raised, while American and Australian audiences were more likely to see it as unwise.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>Some critics in the West saw the film as an anti-war work because of its depiction of war's effects on a society and its individuals. Takahata repeatedly denied this, saying it contained no such message. He feared that a politician could just as easily claim that fighting is needed to avoid such tragedies, and he said the film could not stop war. He wanted viewers to recognise Seita's attempt to withdraw from society and family, and he said that anyone could become like the aunt. Since the 2000s some have read Seita's death as deserved through his own responsibility. Seiji Kanō wrote that Takahata considered both that reading and a sympathetic one possible.</p><p>The film has been retold. NTV broadcast a live-action drama on 1 November 2005, told from the point of view of the aunt's daughter, and a second live-action film was released on 5 July 2008. Takahata planned a follow-up, Border 1939, set at the start of the <a class="enc-link" href="/encyclopedia/pacific-war">Pacific War</a>, which was cancelled before production. The film began streaming on Netflix in over 190 countries, excluding <a class="enc-link" href="/encyclopedia/japan">Japan</a>, on 16 September 2024.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Grave of the Fireflies is Isao Takahata's 1988 Studio Ghibli film, adapted from <a class="enc-link" href="/encyclopedia/akiyuki-nosaka">Akiyuki Nosaka</a>'s semi-autobiographical story of two orphaned siblings in <a class="enc-link" href="/encyclopedia/kobe">Kobe</a> during the last months of the <a class="enc-link" href="/encyclopedia/pacific-war">Pacific War</a>. It draws on Nosaka's loss of his sister Keiko and the 1945 firebombing of Kobe.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="grave-of-the-fireflies"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize","o":["1988","2018","1945","1967"],"a":3,"w":"1967: Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize."},{"p":"Which came first?","q":"","o":["Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize","On 5 June a second firebombing of Kobe destroys Nosaka's home and kills his adoptive father; his adoptive sister Keiko dies on 21 August"],"a":1,"w":"1967: Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize · 1945: On 5 June a second firebombing of Kobe destroys Nosaka's home and kills his adoptive father; his adoptive sister Keiko dies on 21 August."},{"p":"In which year?","q":"NTV broadcasts a live-action television drama told from the point of view of the aunt's daughter","o":["1988","2005","2018","1945"],"a":1,"w":"2005: NTV broadcasts a live-action television drama told from the point of view of the aunt's daughter."},{"p":"Which came first?","q":"","o":["Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize","On 16 and 17 March, 331 B-29 bombers firebomb Kobe, killing 8,841 residents and destroying 21 per cent of the urban area"],"a":1,"w":"1967: Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize · 1945: On 16 and 17 March, 331 B-29 bombers firebomb Kobe, killing 8,841 residents and destroying 21 per cent of the urban area."},{"p":"In which year?","q":"A limited United States release as part of Studio Ghibli Fest begins the film's later international releases","o":["1967","1945","2018","1930"],"a":2,"w":"2018: A limited United States release as part of Studio Ghibli Fest begins the film's later international releases."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/camp-de-thiaroye"><img src="/logos/thumbs/Camp%20de%20Thiaroye.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Camp de Thiaroye</span><span class="related-card-dates">1988</span></a><a class="related-card" href="/fiction/beloved-novel"><img src="/logos/thumbs/Beloved%20(novel).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Beloved (novel)</span><span class="related-card-dates">1987</span></a><a class="related-card" href="/fiction/glory-1989-film"><img src="/logos/thumbs/Glory%20(1989%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Glory (1989 film)</span><span class="related-card-dates">1989</span></a><a class="related-card" href="/fiction/the-last-emperor"><img src="/logos/thumbs/The%20Last%20Emperor.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Last Emperor</span><span class="related-card-dates">1987</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/camp-de-thiaroye"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Camp%20de%20Thiaroye.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Camp de Thiaroye</span><span class="related-card-dates">1988</span></a><a class="related-card" href="/fiction/glory-1989-film"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Glory%20(1989%20film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Glory (1989 film)</span><span class="related-card-dates">1989</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Grave of the Fireflies",slug="grave-of-the-fireflies",url="https://the-epoch-institute.org/fiction/grave-of-the-fireflies";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Grave of the Fireflies on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/grave-of-the-fireflies #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/grave-of-the-fireflies"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Grave of the Fireflies",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Grave of the Fireflies",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

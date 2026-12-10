@@ -9211,5 +9211,210 @@ var SECTION_IMAGES = {
   "Zulu (1964 film)": {
     story:{slug:"cetshwayo",name:"Cetshwayo",img:"/images/encyclopedia/cetshwayo.jpg",artist:"Alexander Bassano",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cetshwayo_ka_Mpande,_cropped.jpg"},
     history:{slug:"bartle-frere",name:"Bartle Frere",img:"/images/encyclopedia/bartle-frere.jpg",artist:"George Reid",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sir_(Henry)_Bartle_Frere,_1st_Bt_by_Sir_George_Reid.jpg"}
+  },
+  "Aguirre, the Wrath of God": {
+    story:{slug:"gonzalo-pizarro",name:"Gonzalo Pizarro",img:"/images/encyclopedia/gonzalo-pizarro.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Gonzalo_Pizarro.jpg"},
+    history:{slug:"new-laws",name:"New Laws",img:"/images/encyclopedia/new-laws.jpg",artist:"Juan de Brocar (impresor), Jean de Vingles (grabador)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Leyes_Nuevas1.jpg"},
+    facts:{slug:"atahualpa",name:"Atahualpa",img:"/images/encyclopedia/atahualpa.jpg",artist:"anonymous",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Atahuallpa,_Inca_XIIII_From_Berlin_Ethnologisches_Museum,_Staatliche_Museen,_Berlin,_Germany.png"}
+  },
+  "Alexander Nevsky (film)": {
+    history:{slug:"birger-jarl",name:"Birger Jarl",img:"/images/encyclopedia/birger-jarl.jpg",artist:"Axel Forssén (1888-1961)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Birger_jarl_(Forss%C3%A9n).jpg"},
+    making:{slug:"alexander-nevsky",name:"Alexander Nevsky",img:"/images/encyclopedia/alexander-nevsky.jpg",artist:"Collective of Kremlin Armory artists",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:AlexanderNevskyTitul.jpg"}
+  },
+  "All Quiet on the Western Front": {
+    history:{slug:"archduke-franz-ferdinand-of-austria",name:"Archduke Franz Ferdinand of Austria",img:"/images/encyclopedia/archduke-franz-ferdinand-of-austria.jpg",artist:"Ferdinand Schmutzer",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ferdinand_Schmutzer_-_Franz_Ferdinand_von_%C3%96sterreich-Este,_um_1914_(cropped).jpg"},
+    making:{slug:"erich-maria-remarque",name:"Erich Maria Remarque",img:"/images/encyclopedia/erich-maria-remarque.jpg",artist:"Unknown author Unknown author",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R04034,_Erich_Maria_Remarque_(cropped).jpg"}
+  },
+  "Amadeus (play)": {
+    story:{slug:"antonio-salieri",name:"Antonio Salieri",img:"/images/encyclopedia/antonio-salieri.jpg",artist:"Joseph Willibrord Mähler",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Antonio_Salieri_painted_by_Joseph_Willibrord_Mähler.jpg"},
+    history:{slug:"wolfgang-amadeus-mozart",name:"Wolfgang Amadeus Mozart",img:"/images/encyclopedia/wolfgang-amadeus-mozart.jpg",artist:"Johann Nepomuk della Croce",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg"},
+    facts:{slug:"leopold-ii-holy-roman-emperor",name:"Leopold II, Holy Roman Emperor",img:"/images/encyclopedia/leopold-ii-holy-roman-emperor.jpg",artist:"Anton Hickel",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Anton_Hickel_-_Portrait_of_Emperor_Leopold_II,_formerly_identified_as_Joseph_II.jpg"},
+    making:{slug:"alexander-pushkin",name:"Alexander Pushkin",img:"/images/encyclopedia/alexander-pushkin.jpg",artist:"Orest Kiprensky",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg"}
+  },
+  "Amistad (film)": {
+    story:{slug:"isabella-ii-of-spain",name:"Isabella II of Spain",img:"/images/encyclopedia/isabella-ii-of-spain.jpg",artist:"Jean Laurent",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Isabel_de_Borb%C3%B3n_y_Borb%C3%B3n-Dos_Sicilias.jpg"},
+    history:{slug:"joseph-cinque",name:"Joseph Cinqué",img:"/images/encyclopedia/joseph-cinque.jpg",artist:"Nathaniel Jocelyn",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sengbe_Pieh.jpg"}
+  },
+  "Antony and Cleopatra": {
+    story:{slug:"mark-antony",name:"Mark Antony",img:"/images/encyclopedia/mark-antony.jpg",artist:"Byzantium565",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Octavian_and_Antony_denarius_(obverse).jpg"},
+    history:{slug:"julius-caesar",name:"Julius Caesar",img:"/images/encyclopedia/julius-caesar.jpg",artist:"Ángel M. Felicísimo from Mérida, España",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg"},
+    facts:{slug:"plutarch",name:"Plutarch",img:"/images/encyclopedia/plutarch.jpg",artist:"Zde",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_a_philosopher,_maybe_Plutarch,_2nd_century_BC,_AM_Delphi,_0135.jpg"},
+    making:{slug:"virgil",name:"Virgil",img:"/images/encyclopedia/virgil.jpg",artist:"Boyd Dwyer",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Virgil_mosaic_in_the_Bardo_National_Museum_(Tunis)_(12241228546).jpg"}
+  },
+  "Band of Brothers (miniseries)": {
+    story:{slug:"siege-of-bastogne",name:"Siege of Bastogne",img:"/images/encyclopedia/siege-of-bastogne.jpg",artist:"U.S. Army Signal Corps photographer",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Bastogne_resupply1944_sm.jpg"},
+    history:{slug:"battle-of-the-bulge",name:"Battle of the Bulge",img:"/images/encyclopedia/battle-of-the-bulge.jpg",artist:"U.S. Army",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:117th_Infantry_North_Carolina_NG_at_St._Vith_1945.jpg"},
+    facts:{slug:"normandy-landings",name:"Normandy landings",img:"/images/encyclopedia/normandy-landings.jpg",artist:"Chief Photographer's Mate (CPHoM) Robert F. Sargent",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"}
+  },
+  "Barefoot Gen": {
+    facts:{slug:"hirohito",name:"Hirohito",img:"/images/encyclopedia/hirohito.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform_(cropped).jpg"}
+  },
+  "Battle of Grunwald (painting)": {
+    story:{slug:"vytautas-the-great",name:"Vytautas the Great",img:"/images/encyclopedia/vytautas-the-great.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Seal_of_Vytautas_the_Great.jpg"},
+    history:{slug:"w-adys-aw-ii-jagie-o",name:"Władysław II Jagiełło",img:"/images/encyclopedia/w-adys-aw-ii-jagie-o.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jogaila_(W%C5%82adys%C5%82aw_II).jpg"},
+    facts:{slug:"zbigniew-olesnicki",name:"Zbigniew Oleśnicki",img:"/images/encyclopedia/zbigniew-olesnicki.jpg",artist:"Jan Bąkowski (1872-1934)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Olesnicki_Zbigniew.jpg"},
+    making:{slug:"jan-matejko",name:"Jan Matejko",img:"/images/encyclopedia/jan-matejko.jpg",artist:"Jules Mien",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jan_Matejko_1901_(612306)_(cropped).jpg"}
+  },
+  "Battleship Potemkin": {
+    history:{slug:"battle-of-tsushima",name:"Battle of Tsushima",img:"/images/encyclopedia/battle-of-tsushima.jpg",artist:"Tōjō Shōtarō",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Battle_of_Tsushima,_1905_by_T%C5%8Dj%C5%8D_Sh%C5%8Dtar%C5%8D.jpg"},
+    facts:{slug:"october-revolution",name:"October Revolution",img:"/images/encyclopedia/october-revolution.jpg",artist:"Pyotr Novitsky",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:After_the_capture_of_the_Winter_Palace_26_October_1917.jpg"},
+    making:{slug:"sergei-eisenstein",name:"Sergei Eisenstein",img:"/images/encyclopedia/sergei-eisenstein.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sergei_Eisenstein_03.jpg"}
+  },
+  "Beloved (novel)": {
+    story:{slug:"margaret-garner",name:"Margaret Garner",img:"/images/encyclopedia/margaret-garner.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Margaret_Garner.jpg"},
+    history:{slug:"underground-railroad",name:"Underground Railroad",img:"/images/encyclopedia/underground-railroad.jpg",artist:"Eastman Johnson",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_A_Ride_for_Liberty_--_The_Fugitive_Slaves_-_Eastman_Johnson_-_overall.jpg"}
+  },
+  "Breaker Morant (film)": {
+    story:{slug:"herbert-kitchener",name:"Herbert Kitchener",img:"/images/encyclopedia/herbert-kitchener.jpg",artist:"Elliott & Fry",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Lord_Kitchener_AWM_A03547.jpg"},
+    facts:{slug:"wilhelm-ii",name:"Wilhelm II",img:"/images/encyclopedia/wilhelm-ii.jpg",artist:"Studio of Thomas Heinrich Voigt",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Kaiser_Wilhelm_II_of_Germany_-_1902_(3x4_cropped).jpg"}
+  },
+  "Camp de Thiaroye": {
+    history:{slug:"tirailleurs",name:"Tirailleurs",img:"/images/encyclopedia/tirailleurs.jpg",artist:"Claude Truong-Ngoc",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Nouba_1er_R%C3%A9giment_Tirailleurs_%C3%89pinal.jpg"}
+  },
+  "Chūshingura": {
+    story:{slug:"ashikaga-takauji",name:"Ashikaga Takauji",img:"/images/encyclopedia/ashikaga-takauji.jpg",artist:"Unknown artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ashikaga_Takauji_J%C5%8Ddo-ji.jpg"},
+    history:{slug:"edo-castle",name:"Edo Castle",img:"/images/encyclopedia/edo-castle.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Edo_P_detail.jpg"}
+  },
+  "Declaration of Independence (painting)": {
+    story:{slug:"john-adams",name:"John Adams",img:"/images/encyclopedia/john-adams.jpg",artist:"Gilbert Stuart",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Gilbert_Stuart,_John_Adams,_c._1800-1815,_NGA_42933.jpg"},
+    history:{slug:"benjamin-franklin",name:"Benjamin Franklin",img:"/images/encyclopedia/benjamin-franklin.jpg",artist:"Joseph-Siffred Duplessis",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg"},
+    facts:{slug:"caesar-rodney",name:"Caesar Rodney",img:"/images/encyclopedia/caesar-rodney.jpg",artist:"maybe John Thomas Scharf",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:CaesarRodney_(cropped).jpeg"},
+    making:{slug:"george-washington",name:"George Washington",img:"/images/encyclopedia/george-washington.jpg",artist:"Gilbert Stuart",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"}
+  },
+  "Downfall (2004 film)": {
+    story:{slug:"fuhrerbunker",name:"Führerbunker",img:"/images/encyclopedia/fuhrerbunker.jpg",artist:"Unknown author Unknown author",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-V04744,_Berlin,_Garten_der_zerstörte_Reichskanzlei.jpg"},
+    history:{slug:"joseph-goebbels",name:"Joseph Goebbels",img:"/images/encyclopedia/joseph-goebbels.jpg",artist:"Heinrich Hoffmann",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1968-101-20A,_Joseph_Goebbels_(cropped)(b).jpg"},
+    making:{slug:"albert-speer",name:"Albert Speer",img:"/images/encyclopedia/albert-speer.jpg",artist:"Binder (maybe Atelier Binder after Alexander Binders death in 1929)",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146II-277,_Albert_Speer_(cropped).jpg"}
+  },
+  "Farewell My Concubine (film)": {
+    story:{slug:"xiang-yu",name:"Xiang Yu",img:"/images/encyclopedia/xiang-yu.jpg",artist:"Unknown Chinese artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portraits_of_Famous_Men_-_Xiang_Wang.jpg"},
+    history:{slug:"qianlong-emperor",name:"Qianlong Emperor",img:"/images/encyclopedia/qianlong-emperor.jpg",artist:"Giuseppe Castiglione",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:%E4%B9%BE%E9%9A%86%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E8%BD%B4.png"},
+    facts:{slug:"jiang-qing",name:"Jiang Qing",img:"/images/encyclopedia/jiang-qing.jpg",artist:"Unknown author",licence:"CC BY-SA 3.0 nl",source:"https://commons.wikimedia.org/wiki/File:Jiang_Qing_1976.jpg"}
+  },
+  "Glory (1989 film)": {
+    story:{slug:"robert-gould-shaw",name:"Robert Gould Shaw",img:"/images/encyclopedia/robert-gould-shaw.jpg",artist:"Whipple Studio, 1847 - 1873",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Robert_Gould_Shaw.jpg"},
+    history:{slug:"frederick-douglass",name:"Frederick Douglass",img:"/images/encyclopedia/frederick-douglass.jpg",artist:"George Kendall Warren",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg"},
+    facts:{slug:"jefferson-davis",name:"Jefferson Davis",img:"/images/encyclopedia/jefferson-davis.jpg",artist:"Mathew Benjamin Brady",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:President-Jefferson-Davis.jpg"}
+  },
+  "Grave of the Fireflies": {
+    history:{slug:"hirohito",name:"Hirohito",img:"/images/encyclopedia/hirohito.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform_(cropped).jpg"}
+  },
+  "I, Claudius": {
+    story:{slug:"claudius",name:"Claudius",img:"/images/encyclopedia/claudius.jpg",artist:"",licence:"CC BY 2.5",source:"https://commons.wikimedia.org/wiki/File:Claudius_crop.jpg"},
+    history:{slug:"mark-antony",name:"Mark Antony",img:"/images/encyclopedia/mark-antony.jpg",artist:"Byzantium565",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Octavian_and_Antony_denarius_(obverse).jpg"},
+    facts:{slug:"livia",name:"Livia",img:"/images/encyclopedia/livia.jpg",artist:"Didier Descouens",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:(Toulouse)_Livie_Musée_Saint-Raymond_Ra_340.jpg"}
+  },
+  "Ivan the Terrible and His Son Ivan": {
+    history:{slug:"ivan-iv-of-russia",name:"Ivan IV of Russia",img:"/images/encyclopedia/ivan-iv-of-russia.jpg",artist:"Shakko",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:IoannIV_reconstruction_by_Gerasimov02.jpg"},
+    facts:{slug:"boris-godunov",name:"Boris Godunov",img:"/images/encyclopedia/boris-godunov.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Boris_Godunov.jpg"},
+    making:{slug:"alexander-ii-of-russia",name:"Alexander II of Russia",img:"/images/encyclopedia/alexander-ii-of-russia.jpg",artist:"Attributed to W. & D. Downey",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Zar_Alexander_II_(cropped)_(cropped).jpg"}
+  },
+  "Manikarnika (2019 film)": {
+    story:{slug:"lakshmibai",name:"Lakshmibai",img:"/images/encyclopedia/lakshmibai.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Rani_of_jhansi.jpg"},
+    history:{slug:"gangadhar-rao",name:"Gangadhar Rao",img:"/images/encyclopedia/gangadhar-rao.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Gangadhar_Rao_alias_Babasaheb_Newalkar.jpg"}
+  },
+  "Mary Stuart (play)": {
+    story:{slug:"elizabeth-i",name:"Elizabeth I",img:"/images/encyclopedia/elizabeth-i.jpg",artist:"Unidentified painter",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg"},
+    history:{slug:"mary-queen-of-scots",name:"Mary, Queen of Scots",img:"/images/encyclopedia/mary-queen-of-scots.jpg",artist:"François Clouet",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:François_Clouet_-_Mary,_Queen_of_Scots_(1542-87)_-_Google_Art_Project.jpg"},
+    making:{slug:"friedrich-schiller",name:"Friedrich Schiller",img:"/images/encyclopedia/friedrich-schiller.jpg",artist:"Anton Graff",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Anton_Graff_-_Friedrich_Schiller.jpg"}
+  },
+  "Midnight's Children": {
+    history:{slug:"louis-mountbatten",name:"Louis Mountbatten",img:"/images/encyclopedia/louis-mountbatten.jpg",artist:"Allan Warren",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Lord_Mountbatten_Naval_in_colour_Allan_Warren_(cropped).jpg"},
+    making:{slug:"one-thousand-and-one-nights",name:"One Thousand and One Nights",img:"/images/encyclopedia/one-thousand-and-one-nights.jpg",artist:"Al-Mubashshir ibn Fatik",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sughrat.jpg"}
+  },
+  "Mughal-e-Azam": {
+    story:{slug:"akbar",name:"Akbar",img:"/images/encyclopedia/akbar.jpg",artist:"Govardhan / Mir Ali Heravi",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Govardhan._Akbar_With_Lion_and_Calf_ca._1630,_Metmuseum_(cropped).jpg"},
+    history:{slug:"bharmal",name:"Bharmal",img:"/images/encyclopedia/bharmal.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Raja_bharmal_painting.jpg"},
+    facts:{slug:"james-tod",name:"James Tod",img:"/images/encyclopedia/james-tod.jpg",artist:"Painting contemporaneous (Tod died 1830s). Photograph taken before 1920",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Colonel_James_Tod.jpg"}
+  },
+  "Musashi (novel)": {
+    story:{slug:"miyamoto-musashi",name:"Miyamoto Musashi",img:"/images/encyclopedia/miyamoto-musashi.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Miyamoto_Musashi-Portrait-Edo-period.png"},
+    history:{slug:"tokugawa-ieyasu",name:"Tokugawa Ieyasu",img:"/images/encyclopedia/tokugawa-ieyasu.jpg",artist:"Kanō Tan'yū",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu2.JPG"},
+    facts:{slug:"sasaki-kojiro",name:"Sasaki Kojirō",img:"/images/encyclopedia/sasaki-kojiro.jpg",artist:"Utagawa Kuniyoshi (Japanese, 1797–1861)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sasaki-Ganryu-(Kojiro)-by-Utagawa-Kuniyoshi-1845.png"}
+  },
+  "Ned Kelly (2003 film)": {
+    story:{slug:"ned-kelly",name:"Ned Kelly",img:"/images/encyclopedia/ned-kelly.jpg",artist:"Australian News and Information Bureau, Canberra",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ned_Kelly_in_1880.png"}
+  },
+  "Nixon in China": {
+    story:{slug:"richard-nixon",name:"Richard Nixon",img:"/images/encyclopedia/richard-nixon.jpg",artist:"Department of Defense. Department of the Army. Office of the Deputy Chief of Staff for Operations. U.S. Army Audiovisual Center. (ca. …",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait_(2).jpg"},
+    history:{slug:"henry-kissinger",name:"Henry Kissinger",img:"/images/encyclopedia/henry-kissinger.jpg",artist:"U.S. Department of State from United States",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Henry_A._Kissinger,_U.S._Secretary_of_State,_1973-1977.jpg"},
+    facts:{slug:"jiang-qing",name:"Jiang Qing",img:"/images/encyclopedia/jiang-qing.jpg",artist:"Unknown author",licence:"CC BY-SA 3.0 nl",source:"https://commons.wikimedia.org/wiki/File:Jiang_Qing_1976.jpg"}
+  },
+  "Os Lusíadas": {
+    story:{slug:"vasco-da-gama",name:"Vasco da Gama",img:"/images/encyclopedia/vasco-da-gama.jpg",artist:"Sailko",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:Ignoto_portoghese,_ritratto_di_un_cavaliere_dell%27ordine_di_cristo,_1525-50_ca._02.jpg"},
+    history:{slug:"afonso-i-of-portugal",name:"Afonso I of Portugal",img:"/images/encyclopedia/afonso-i-of-portugal.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:D._Afonso_Henriques_-_Compendio_de_cr%C3%B3nicas_de_reyes_(Biblioteca_Nacional_de_Espa%C3%B1a).png"},
+    facts:{slug:"francisco-de-almeida",name:"Francisco de Almeida",img:"/images/encyclopedia/francisco-de-almeida.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Retrato_de_D._Francisco_de_Almeida_(ap%C3%B3s_1545)_-_Autor_desconhecido.png"},
+    making:{slug:"luis-de-camoes",name:"Luís de Camões",img:"/images/encyclopedia/luis-de-camoes.jpg",artist:"Fernão Gomes",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cam%C3%B5es,_por_Fern%C3%A3o_Gomes.jpg"}
+  },
+  "Remnants of an Army": {
+    story:{slug:"william-brydon",name:"William Brydon",img:"/images/encyclopedia/william-brydon.jpg",artist:"Unknown Unknown",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Williambrydon.jpg"},
+    history:{slug:"dost-mohammad-khan",name:"Dost Mohammad Khan",img:"/images/encyclopedia/dost-mohammad-khan.jpg",artist:"British Company artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Dost_Mohammad_Khan_of_Afghanistan.jpg"}
+  },
+  "Sarraounia (film)": {
+    history:{slug:"tirailleurs",name:"Tirailleurs",img:"/images/encyclopedia/tirailleurs.jpg",artist:"Claude Truong-Ngoc",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Nouba_1er_R%C3%A9giment_Tirailleurs_%C3%89pinal.jpg"}
+  },
+  "Selma (film)": {
+    story:{slug:"martin-luther-king-jr",name:"Martin Luther King Jr.",img:"/images/encyclopedia/martin-luther-king-jr.jpg",artist:"Yoichi Okamoto",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Martin_Luther_King,_Jr._and_Lyndon_Johnson_(cropped).jpg"},
+    history:{slug:"john-lewis",name:"John Lewis",img:"/images/encyclopedia/john-lewis.jpg",artist:"United States House of Representatives",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:John_Lewis-2006_(cropped).jpg"},
+    facts:{slug:"civil-rights-act-of-1964",name:"Civil Rights Act of 1964",img:"/images/encyclopedia/civil-rights-act-of-1964.jpg",artist:"O. J. Rapp",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:LBJ_Civil_Rights_Act_crowd.jpg"}
+  },
+  "Spartacus (1960 film)": {
+    story:{slug:"spartacus",name:"Spartacus",img:"/images/encyclopedia/spartacus.jpg",artist:"Carole Raddato from FRANKFURT, Germany",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:%CE%A3%CF%80%CE%AC%CF%81%CF%84%CE%B1%CE%BA%CE%BF%CF%82_Spartacus,Espartaco_marble_statue_in_Louvre_%22%CE%9C%CE%B1%CE%B9%CE%B4%CE%BF%CE%B9_clan_-Meadow%22_slave_macedon-greek.jpg"},
+    history:{slug:"plutarch",name:"Plutarch",img:"/images/encyclopedia/plutarch.jpg",artist:"Zde",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_a_philosopher,_maybe_Plutarch,_2nd_century_BC,_AM_Delphi,_0135.jpg"},
+    facts:{slug:"marcus-licinius-crassus",name:"Marcus Licinius Crassus",img:"/images/encyclopedia/marcus-licinius-crassus.jpg",artist:"Sergey Sosnovskiy",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Bust_of_a_Roman,_Ny_Carlsberg_Glyptotek.jpg"}
+  },
+  "The Chess Players (film)": {
+    story:{slug:"wajid-ali-shah",name:"Wajid Ali Shah",img:"/images/encyclopedia/wajid-ali-shah.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Vajid_Ali_Shah.jpg"},
+    history:{slug:"saadat-ali-khan-i",name:"Saadat Ali Khan I",img:"/images/encyclopedia/saadat-ali-khan-i.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Burhan_ul_Mulk_Sa%27adat_Khan.jpg"},
+    facts:{slug:"lord-dalhousie",name:"Lord Dalhousie",img:"/images/encyclopedia/lord-dalhousie.jpg",artist:"George Richmond",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Dalhousie.jpg"}
+  },
+  "The Coronation of Napoleon": {
+    story:{slug:"napoleon",name:"Napoleon",img:"/images/encyclopedia/napoleon.jpg",artist:"Jacques-Louis David",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"},
+    history:{slug:"pope-pius-vii",name:"Pope Pius VII",img:"/images/encyclopedia/pope-pius-vii.jpg",artist:"Thomas Lawrence",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sir_Thomas_Lawrence_-_Portrait_of_Pope_Pius_VII.jpg"}
+  },
+  "The Death of General Wolfe": {
+    story:{slug:"james-wolfe",name:"James Wolfe",img:"/images/encyclopedia/james-wolfe.jpg",artist:"Attributed to Joseph Highmore",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:James_Wolfe.jpeg"},
+    history:{slug:"louis-joseph-de-montcalm",name:"Louis-Joseph de Montcalm",img:"/images/encyclopedia/louis-joseph-de-montcalm.jpg",artist:"Antoine Louis François Sergent dit Sergent-Marceau",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Louis-Joseph_de_Montcalm_cph.3g09407.jpg"},
+    making:{slug:"george-iii",name:"George III",img:"/images/encyclopedia/george-iii.jpg",artist:"Allan Ramsay",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg"}
+  },
+  "The Death of Socrates": {
+    story:{slug:"socrates",name:"Socrates",img:"/images/encyclopedia/socrates.jpg",artist:"Copy of Lysippos (?)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"},
+    history:{slug:"plato",name:"Plato",img:"/images/encyclopedia/plato.jpg",artist:"Marie-Lan Nguyen",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png"},
+    making:{slug:"denis-diderot",name:"Denis Diderot",img:"/images/encyclopedia/denis-diderot.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Denis_Diderot_by_Louis-Michel_van_Loo.jpg"}
+  },
+  "The Feast of the Goat": {
+    story:{slug:"rafael-trujillo",name:"Rafael Trujillo",img:"/images/encyclopedia/rafael-trujillo.jpg",artist:"Unknown author.",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Rafael_L._Trujillo_en_la_silla_presidencial_(cropped).jpg"},
+    history:{slug:"romulo-betancourt",name:"Rómulo Betancourt",img:"/images/encyclopedia/romulo-betancourt.jpg",artist:"Presidencia de la República de Venezuela",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Foto_oficial_R%C3%B3mulo_Betancourt_1959.jpg"},
+    making:{slug:"mario-vargas-llosa",name:"Mario Vargas Llosa",img:"/images/encyclopedia/mario-vargas-llosa.jpg",artist:"Bernard Gotfryd",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Mario_Vargas_Llosa_LCCN2020733847_(cropped).png"}
+  },
+  "The Last of the Mohicans": {
+    story:{slug:"uncas",name:"Uncas",img:"/images/encyclopedia/uncas.jpg",artist:"Edmund Ollier",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Uncas_and_Miantonomoh.jpg"},
+    history:{slug:"louis-joseph-de-montcalm",name:"Louis-Joseph de Montcalm",img:"/images/encyclopedia/louis-joseph-de-montcalm.jpg",artist:"Antoine Louis François Sergent dit Sergent-Marceau",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Louis-Joseph_de_Montcalm_cph.3g09407.jpg"},
+    making:{slug:"william-penn",name:"William Penn",img:"/images/encyclopedia/william-penn.jpg",artist:"Unknown artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:William_Penn.png"}
+  },
+  "The Legend of Suriyothai": {
+    story:{slug:"suriyothai",name:"Suriyothai",img:"/images/encyclopedia/suriyothai.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Queen_Suriyothai_Portrait.png"},
+    history:{slug:"tabinshwehti",name:"Tabinshwehti",img:"/images/encyclopedia/tabinshwehti.jpg",artist:"R. C. Temple",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Tabinshwehti_Nat.jpg"}
+  },
+  "The Leopard": {
+    story:{slug:"giuseppe-garibaldi",name:"Giuseppe Garibaldi",img:"/images/encyclopedia/giuseppe-garibaldi.jpg",artist:"Salvatore Lo Forte",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Giuseppe_Garibaldi.jpg"},
+    history:{slug:"victor-emmanuel-ii",name:"Victor Emmanuel II",img:"/images/encyclopedia/victor-emmanuel-ii.jpg",artist:"Eugène Disdéri",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:VictorEmmanuel2.jpg"}
+  },
+  "The Revenant (2015 film)": {
+    story:{slug:"hugh-glass",name:"Hugh Glass",img:"/images/encyclopedia/hugh-glass.jpg",artist:"The Milwaukee Journal",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Hugh_Glass_News_Article_(cropped).jpg"}
+  },
+  "The Tale of the Heike": {
+    story:{slug:"taira-no-kiyomori",name:"Taira no Kiyomori",img:"/images/encyclopedia/taira-no-kiyomori.jpg",artist:"Fujiwara no Gōshin",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Taira_no_Kiyomori,TenshiSekkanMiei.jpg"},
+    history:{slug:"minamoto-no-yoritomo",name:"Minamoto no Yoritomo",img:"/images/encyclopedia/minamoto-no-yoritomo.jpg",artist:"Fujiwara no Takanobu",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Minamoto_no_Yoritomo.jpg"},
+    making:{slug:"samurai",name:"Samurai",img:"/images/encyclopedia/samurai.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Samurai_on_horseback0.jpg"}
+  },
+  "This Earth of Mankind": {
+    history:{slug:"wilhelmina-of-the-netherlands",name:"Wilhelmina of the Netherlands",img:"/images/encyclopedia/wilhelmina-of-the-netherlands.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Wilhelmina_of_the_Netherlands_in_1936.jpg"},
+    facts:{slug:"tirto-adhi-soerjo",name:"Tirto Adhi Soerjo",img:"/images/encyclopedia/tirto-adhi-soerjo.jpg",artist:"http://pramonoedhiewibowo.com",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Tirto-Adhi-Soerjo.jpg"}
+  },
+  "Tosca": {
+    story:{slug:"palazzo-farnese",name:"Palazzo Farnese",img:"/images/encyclopedia/palazzo-farnese.jpg",artist:"Myrabella",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Palais_Farnese.jpg"},
+    history:{slug:"castel-santangelo",name:"Castel Sant'Angelo",img:"/images/encyclopedia/castel-santangelo.jpg",artist:"Livioandronico2013",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_Night.jpg"},
+    facts:{slug:"napoleon",name:"Napoleon",img:"/images/encyclopedia/napoleon.jpg",artist:"Jacques-Louis David",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"}
   }
 };

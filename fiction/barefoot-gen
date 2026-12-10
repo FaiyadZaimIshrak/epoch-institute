@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Barefoot Gen (1973–1987): The Real History, Fact and Fiction</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Keiji Nakazawa's manga, serialised from 1973, of a boy in Hiroshima after the atomic bombing of 1945. The real history, and what the work changes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Barefoot Gen (1973–1987): The Real History, Fact and Fiction">
+<meta property="og:description" content="Keiji Nakazawa's manga, serialised from 1973, of a boy in Hiroshima after the atomic bombing of 1945. The real history, and what the work changes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/fiction/barefoot-gen">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/barefoot-gen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/barefoot-gen.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/fiction/barefoot-gen">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"History in fiction and art","item":"https://the-epoch-institute.org/profiles?kind=fiction"},{"@type":"ListItem","position":4,"name":"Barefoot Gen"}]},{"@type":"Article","headline":"Barefoot Gen","description":"Keiji Nakazawa's manga, serialised from 1973, of a boy in Hiroshima after the atomic bombing of 1945. The real history, and what the work changes.","url":"https://the-epoch-institute.org/fiction/barefoot-gen","mainEntityOfPage":"https://the-epoch-institute.org/fiction/barefoot-gen","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Barefoot Gen"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/barefoot-gen.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=fiction">History in fiction and art</a></li><li aria-current="page">Barefoot Gen</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Barefoot%20Gen.png" alt="Barefoot Gen" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Comic · Central &amp; East Asia</p>
+        <h1 class="profile-detail-name">Barefoot Gen</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1973–1987</span></div>
+          <div class="info-stat"><span class="info-stat-label">By</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/keiji-nakazawa">Keiji Nakazawa</a> (1939–2012), manga artist and writer, a survivor of the <a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> bombing, who wrote and drew the series</span></div>
+          <div class="info-stat"><span class="info-stat-label">Form</span><span class="info-stat-val">A Japanese manga series published in ten collected volumes, serialised in Weekly Shōnen Jump and then in three other magazines</span></div>
+          <div class="info-stat"><span class="info-stat-label">Set in</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> and the area around it, from April 1945 to the early 1950s</span></div>
+          <div class="info-stat"><span class="info-stat-label">Based on</span><span class="info-stat-val">The bombing of <a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> on 6 August 1945, the surrender of <a class="enc-link" href="/encyclopedia/japan">Japan</a>, the <a class="enc-link" href="/encyclopedia/occupation-of-japan">American occupation</a> and the <a class="enc-link" href="/encyclopedia/korean-war">Korean War</a>, and Nakazawa's own experience as a survivor</span></div>
+          <div class="info-stat"><span class="info-stat-label">Known for</span><span class="info-stat-val">The bombing seen through a child's eyes; the motif of wheat that grows strong though trodden on; the hibakusha and the discrimination they faced; its criticism of militarism and nationalism; translation into many languages; a restriction in <a class="enc-link" href="/encyclopedia/matsue">Matsue</a> schools in 2012</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li><a class="enc-link" href="/encyclopedia/keiji-nakazawa">Keiji Nakazawa</a> was in <a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> when the bomb fell and lost most of his family; Gen Nakaoka is his stand-in, and the series expands and fictionalises what he lived through.</li><li>The story runs from April 1945 to the early 1950s, and follows the survivors through hunger, illness, discrimination and the occupation rather than ending with the bombing.</li><li>The manga changes the record at the level of the family: Gen's mother dies a few years after the bombing, while Nakazawa's own mother died in 1966.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Nakazawa did not at first write about the bomb. After his mother died in 1966 and only ashes remained from her cremation, he turned to his own past, and the series began in 1973.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1945</span><span class="rf-text">An atomic bomb is dropped on <a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> on 6 August, killing at least 70,000 people at once</span></li><li><span class="rf-year">1945</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/japan">Japan</a> announces its surrender on 15 August and signs the instrument of surrender on 2 September</span></li><li><span class="rf-year">1966</span><span class="rf-text">Nakazawa's mother dies, and he finds that only ashes remain after her cremation</span></li><li><span class="rf-year">1972</span><span class="rf-text">Nakazawa publishes the short story Ore wa Mita, translated as I Saw It</span></li><li><span class="rf-year">1973</span><span class="rf-text">Barefoot Gen begins in Weekly Shōnen Jump and moves to other magazines after about a year and a half</span></li><li><span class="rf-year">1976</span><span class="rf-text">Tengo Yamada directs the first of three live-action films, followed in 1977 and 1980</span></li><li><span class="rf-year">2012</span><span class="rf-text">Schools in <a class="enc-link" href="/encyclopedia/matsue">Matsue</a> restrict access to the manga as too graphic for children</span></li><li><span class="rf-year">2013</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/matsue">Matsue</a> restriction is lifted in August</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="story">
+        <h2 class="profile-section-title">The Story</h2>
+        <div class="profile-section-body"><p>The series begins in <a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> in April 1945. Six-year-old Gen Nakaoka lives in poverty with his family. His father Daikichi urges them to be like wheat, which grows strong though it is trodden on, and criticises the war, so the neighbours treat the family as traitors. Gen's older brother Koji joins the Imperial Navy. On 6 August 1945 the bomb falls: Daikichi and Gen's siblings die in the fires, while Gen and his mother Kimie escape, and the shock makes her give birth prematurely to a daughter, Tomoko.</p><p>The later volumes follow the survivors through hunger, illness and the occupation. Gen cares for a burned artist, shelters orphans, meets the Korean neighbour Mr. Pak, and writes about the bomb at a time when, in the manga, doing so is illegal under the occupation. Kimie dies, a girl he loves dies of leukaemia, and the series ends in the early 1950s with Gen encouraged to go to Tokyo and become an artist. Gen is an invented stand-in for the author.</p></div>
+      </div>
+      <div class="profile-section-block" id="history">
+        <h2 class="profile-section-title">The History Behind It</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> was founded in 1589 by the warlord <a class="enc-link" href="/encyclopedia/mori-terumoto">Mōri Terumoto</a> and grew into a port and a military centre. In the <a class="enc-link" href="/encyclopedia/second-world-war">Second World War</a> the Second General Army and the Chūgoku Regional Army were headquartered there. At 8:15 a.m. on Monday 6 August 1945 the American B-29 Enola Gay, flown by Paul Tibbets, dropped the bomb Little Boy on the city. It directly killed at least 70,000 people, among them thousands of Korean forced labourers, and fewer than 10 per cent of the casualties were military. About 70 per cent of the buildings were destroyed.</p><p>The bombings of Hiroshima and <a class="enc-link" href="/encyclopedia/nagasaki">Nagasaki</a> killed 150,000 to 246,000 people, most of them civilians, roughly half on the first day and the rest from burns, radiation sickness and other injuries. <a class="enc-link" href="/encyclopedia/japan">Japan</a> announced its surrender on 15 August, after the <a class="enc-link" href="/encyclopedia/soviet-declaration-of-war-on-japan">Soviet declaration of war</a>, and signed on 2 September. The occupation began on 28 August under the <a class="enc-link" href="/encyclopedia/supreme-commander-for-the-allied-powers">Supreme Commander for the Allied Powers</a>. The survivors are called hibakusha, and the Japanese government has recognised about 650,000 people as such. The Peace Memorial Museum opened in 1955, and scholars still debate the justification of the bombings.</p></div>
+      </div>
+      <div class="profile-section-block" id="facts">
+        <h2 class="profile-section-title">Fact &amp; Fiction</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/hirohito"><img src="/images/encyclopedia/hirohito.jpg" alt="Hirohito" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/hirohito">Hirohito</a></figcaption></figure>
+        <div class="profile-section-body"><p>Nakazawa's family is the closest link between the manga and the record. In the manga Gen's father and siblings die in the fires while he and his mother escape, and Tomoko is born prematurely. Nakazawa lost most of his family, who were trapped under the debris of their house, and only his mother and an infant sister survived; she died several weeks later. The manga is based on the same events as his earlier story I Saw It but is expanded and fictionalised, with Gen as the author's stand-in, and Gen's experiences are even harsher than Nakazawa's own.</p><p>The mother's death is moved. In volume 7, set four years after the bombing, Kimie dies, and Gen's attempt to keep her body from cremation follows. Nakazawa's own mother died in 1966, and when she was cremated only ashes remained.</p><p>The school years differ by a year. In volume 10 Gen graduates from middle school in March 1953, while Nakazawa graduated in 1954. The surrender follows the record: in the manga <a class="enc-link" href="/encyclopedia/hirohito">Emperor Hirohito</a> announces it over the radio on 15 August, and the record gives the same day and a recorded radio address.</p><p>The manga includes <a class="enc-link" href="/encyclopedia/koreans">Koreans</a> among the victims. Mr. Pak says that Koreans suffered twice, from Japanese enslavement and from the bomb. The record gives thousands of Korean forced labourers among the dead of <a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="making">
+        <h2 class="profile-section-title">Making It</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/keiji-nakazawa">Keiji Nakazawa</a>, born in <a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> in 1939, was in the city when it was destroyed and moved to Tokyo in 1961 to work as a cartoonist. For years he did not write about the bomb, partly because of the discrimination he had seen towards survivors in Tokyo, and partly because he feared that people would think he was trying to profit from his experience. His mother's death in 1966 changed this. He first wrote a fictional story of survivors, Kuroi Ame ni Utarete, published in 1968, and in 1972 the autobiographical Ore wa Mita in Monthly Shōnen Jump.</p><p>Pressure from the editors of Shōnen Jump and his increasingly pacifist views led him to begin Barefoot Gen, which first appeared in the issue of 4 June 1973. It was cancelled after about a year and a half and continued in Shimin, Bunka Hyōron and Kyōiku Hyōron, which were less widely distributed. Book collections began in 1975, and the series ran until 1987. Nakazawa retired in 2009, citing diabetes and cataracts, and died in 2012.</p></div>
+      </div>
+      <div class="profile-section-block" id="reception">
+        <h2 class="profile-section-title">Reception</h2>
+        <div class="profile-section-body"><p>The manga was well received by the activist community of the time, who used it as an instrument in the struggle against nuclear weapons, and it has sold more than 10 million copies worldwide. Art Spiegelman, who wrote the introduction to a new English edition from 2004, compared it to his own Maus. The first English translations, by the volunteer group Project Gen from 1978 and the Educomics edition, were not commercially successful, and a German edition was cancelled after four volumes.</p><p>Scholars have read it in different ways. Sheng-mei Ma notes that Nakazawa presents the aftermath from the perspective of a victimised anti-war family and focuses on the toll of the bomb rather than on <a class="enc-link" href="/encyclopedia/japan">Japan</a>'s wartime aggression. Manga scholars argue that readings of it as a political document often overlook its form, and Thomas LaMarre has argued that it operates on a biopolitical level, with an emphasis on survival.</p><p>In December 2012 access to the manga was restricted in elementary and junior high schools in <a class="enc-link" href="/encyclopedia/matsue">Matsue</a> because its depictions were too graphic. A group called Citizens Against the Privileges of Korean Residents also argued against its display, fearing that children would absorb what the group saw as misinformation about history. Newspapers including the Ryukyu Shinpo compared the ban to Nazi book burnings. The restriction was reviewed after 44 of the city's 49 school principals asked for its removal, and it was lifted in August 2013. Nakazawa's widow, Misayo, said: "War is brutal. It expresses that in pictures, and I want people to keep reading it."</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <div class="profile-section-body"><p>Barefoot Gen helped to establish what is called A-bomb manga. Earlier works such as Brother Pikadon (1951) and Looking at the Stars (1957) existed, but Nakazawa's work marked a decisive change in tone and cultural impact and presented manga as a medium for serious historical and political reflection. In <a class="enc-link" href="/encyclopedia/japan">Japan</a> it entered school libraries and was embraced as a national manga. Later artists such as Fumiyo Kōno, with Town of Evening Calm, Country of Cherry Blossoms (2003), returned to <a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> from the viewpoint of those born after the war.</p><p>It was among the first manga translated into English, in the early 1980s, and was published in <a class="enc-link" href="/encyclopedia/esperanto">Esperanto</a>, German, Norwegian, Swedish, Finnish, Polish and Arabic. The Swedish edition of 1985 was possibly the earliest manga published in that language, and the Finnish edition of 1985 was the first Japanese comic published in <a class="enc-link" href="/encyclopedia/finland">Finland</a>. It was adapted into three live-action films by Tengo Yamada (1976, 1977, 1980), two animated films directed by Mori Masaki (1983, 1986), a two-episode drama on Fuji Television in 2007 and several stage versions, including one in English at the Crucible <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> in Sheffield in 1996. Interest in it revived in 2023 after the release of the film Oppenheimer.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Barefoot Gen is <a class="enc-link" href="/encyclopedia/keiji-nakazawa">Keiji Nakazawa</a>'s manga of the <a class="enc-link" href="/encyclopedia/hiroshima">Hiroshima</a> bombing and the years after it, told through the boy Gen Nakaoka, a stand-in for the author. Serialised from 1973 to 1987, it follows his own experience closely in its opening but invents much that follows.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="barefoot-gen"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Tengo Yamada directs the first of three live-action films, followed in 1977 and 1980","o":["1976","2012","1945","1972"],"a":0,"w":"1976: Tengo Yamada directs the first of three live-action films, followed in 1977 and 1980."},{"p":"Which came first?","q":"","o":["Japan announces its surrender on 15 August and signs the instrument of surrender on 2 September","Barefoot Gen begins in Weekly Shōnen Jump and moves to other magazines after about a year and a half"],"a":0,"w":"1945: Japan announces its surrender on 15 August and signs the instrument of surrender on 2 September · 1973: Barefoot Gen begins in Weekly Shōnen Jump and moves to other magazines after about a year and a half."},{"p":"In which year?","q":"Nakazawa's mother dies, and he finds that only ashes remain after her cremation","o":["2012","1945","1966","1972"],"a":2,"w":"1966: Nakazawa's mother dies, and he finds that only ashes remain after her cremation."},{"p":"Which came first?","q":"","o":["Nakazawa's mother dies, and he finds that only ashes remain after her cremation","An atomic bomb is dropped on Hiroshima on 6 August, killing at least 70,000 people at once"],"a":1,"w":"1966: Nakazawa's mother dies, and he finds that only ashes remain after her cremation · 1945: An atomic bomb is dropped on Hiroshima on 6 August, killing at least 70,000 people at once."},{"p":"In which year?","q":"Japan announces its surrender on 15 August and signs the instrument of surrender on 2 September","o":["1972","1976","1945","2013"],"a":2,"w":"1945: Japan announces its surrender on 15 August and signs the instrument of surrender on 2 September."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other works</p>
+      <div class="related-grid"><a class="related-card" href="/fiction/this-earth-of-mankind"><img src="/logos/thumbs/This%20Earth%20of%20Mankind.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">This Earth of Mankind</span><span class="related-card-dates">1973–1980</span></a><a class="related-card" href="/fiction/aguirre-the-wrath-of-god"><img src="/logos/thumbs/Aguirre%2C%20the%20Wrath%20of%20God.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Aguirre, the Wrath of God</span><span class="related-card-dates">1972</span></a><a class="related-card" href="/fiction/shogun-novel"><img src="/logos/thumbs/Sh%C5%8Dgun%20(novel).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Shōgun (novel)</span><span class="related-card-dates">1975</span></a><a class="related-card" href="/fiction/the-chess-players-film"><img src="/logos/thumbs/The%20Chess%20Players%20(film).png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Chess Players (film)</span><span class="related-card-dates">1977</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/fiction/aguirre-the-wrath-of-god"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Aguirre%2C%20the%20Wrath%20of%20God.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Aguirre, the Wrath of God</span><span class="related-card-dates">1972</span></a><a class="related-card" href="/fiction/this-earth-of-mankind"><span class="related-card-label">Later →</span><img src="/logos/thumbs/This%20Earth%20of%20Mankind.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">This Earth of Mankind</span><span class="related-card-dates">1973–1980</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Barefoot Gen",slug="barefoot-gen",url="https://the-epoch-institute.org/fiction/barefoot-gen";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Barefoot Gen on The Epoch Institute — the real history, fact and fiction. https://the-epoch-institute.org/fiction/barefoot-gen #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/fiction/barefoot-gen"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Barefoot Gen",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Barefoot Gen",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>
