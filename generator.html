@@ -60,6 +60,7 @@
 <script src="scripts/profile-meta.js"></script>
 <script src="scripts/dyk-pics.js"></script>
 <script src="scripts/stats-why.js"></script>
+<script src="scripts/borders-peak.js"></script>
 <script>
 // ── Encyclopedia links: gold, clickable mentions of encyclopedia entries ──────
 // Wikipedia convention: link the first mention of each entry per section, never inside tags,
@@ -426,6 +427,18 @@ function statsWhyHtml(empireName) {
     '    </details>';
 }
 
+// Its lands at its height (scripts/borders-peak.js, written by scripts/borders/make-peaks.js from Cliopatria's borders):
+// the shape at the top of the power curve on the shared grid globe, a view round it, the seat as a dot; to the atlas.
+function territoryHtml(empireName) {
+  var t = typeof BORDERS_PEAK !== 'undefined' && BORDERS_PEAK[empireName];
+  if (!t) return '';
+  var yr = t.y < 0 ? (-t.y) + ' BCE' : t.y + ' CE';
+  return '<figure class="prof-terr" id="territory"><svg class="map map-globe map-terr" viewBox="' + t.vb + '" role="img" aria-label="' + esc(empireName) + ': its lands about ' + yr + ', on a globe">' +
+    '<image href="/maps/globes/' + t.g + '.svg" x="0" y="0" width="10000" height="10000"/><path class="map-land-hi" d="' + t.d + '"/>' +
+    (t.s ? '<path class="map-dot-p" d="M' + t.s[0] + ' ' + t.s[1] + 'h0"/>' : '') + '</svg>\n' +
+    '      <figcaption><b>Its lands about ' + yr + '</b>, at the height of its power curve. Borders after <a href="/credits/#borders">Cliopatria</a>: one version of lands that were often disputed. <a href="/atlas?year=' + t.y + '&amp;focus=' + t.id + '">See it on the atlas &rarr;</a></figcaption></figure>';
+}
+
 // The picture of the "Did you know?" box (scripts/dyk-pics.js, written by scripts/tools/make-dyk-pics.js): an entry the
 // fact names, never one already on the page; linked to its entry (its credit is on /credits/).
 function dykFigure(empireName) {
@@ -650,9 +663,10 @@ factRows(name, emp) +
 '    </div>\n\n' +
 (kidTaleHtml(name) ? '    ' + kidTaleHtml(name) + '\n\n' : '') +
 (glanceOf(name) ? '    ' + glanceHtml(name) + '\n\n' : '') +
-'    ' + tocHtml(sectionKeys, profile, [].concat(glanceOf(name) ? [['at-a-glance', 'At a glance']] : [], isPolity ? [['empire-stats-panel', 'Historical analysis'], ['timeline', 'Rise &amp; fall']] : (glanceOf(name) ? [['timeline', 'Timeline']] : []), hasFaithMap(emp) ? [['faith-map', 'Spread through the centuries']] : [], hasBattleMap(emp) ? [['how-it-was-fought', 'How it was fought']] : [], hasScribe(emp) ? [['write', 'Write in ' + esc(name)]] : []), tyHtml ? [['test-yourself', 'Test yourself']] : []) + '\n\n' +
+'    ' + tocHtml(sectionKeys, profile, [].concat(glanceOf(name) ? [['at-a-glance', 'At a glance']] : [], isPolity ? [['empire-stats-panel', 'Historical analysis']].concat(territoryHtml(name) ? [['territory', 'Its lands at its height']] : [], [['timeline', 'Rise &amp; fall']]) : (glanceOf(name) ? [['timeline', 'Timeline']] : []), hasFaithMap(emp) ? [['faith-map', 'Spread through the centuries']] : [], hasBattleMap(emp) ? [['how-it-was-fought', 'How it was fought']] : [], hasScribe(emp) ? [['write', 'Write in ' + esc(name)]] : []), tyHtml ? [['test-yourself', 'Test yourself']] : []) + '\n\n' +
 (isPolity ? '    <div id="empire-stats-panel" data-empire="'+esc(name)+'"></div>\n\n' : '') +
 (isPolity && statsWhyHtml(name) ? '    ' + statsWhyHtml(name) + '\n\n' : '') +
+(isPolity && territoryHtml(name) ? '    ' + territoryHtml(name) + '\n\n' : '') +
 '    ' + riseFallHtml(emp, name, isPolity) + '\n\n' +
 (hasFaithMap(emp) ? '    ' + faithMapHtml(emp) + '\n\n' : '') +
 (hasBattleMap(emp) ? '    ' + battleMapHtml(emp) + '\n\n' : '') +

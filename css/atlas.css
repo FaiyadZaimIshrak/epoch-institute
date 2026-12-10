@@ -1124,6 +1124,9 @@ html[data-kids="1"] .page-useful { display: none; }
 .atl-here-chips a span { color: var(--muted); }
 .atl-here-and { align-self: center; font-family: var(--font-ui); font-size: 13px; color: var(--muted); }
 .atl-here-seats { margin: 12px 0 0; font-family: var(--font-ui); font-size: 12px; color: var(--muted); }
+.atl-here-in { margin: 4px 0 10px; font-family: var(--font-ui); font-size: 14px; color: var(--text); }
+.atl-here-in:empty { display: none; }
+.atl-here-in a, .atl-borders-note a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
 @media (max-width: 560px) {
 .atl-here { padding: 14px 12px; }
 .atl-here-at { min-height: 2.9em; }

@@ -35,6 +35,9 @@
   A.kinds.forEach(function (label, i) { var o = document.createElement('option'); o.value = i; o.textContent = label; kindSel.appendChild(o); });
   kindSel.addEventListener('change', function () { kind = parseInt(kindSel.value, 10); if (isNaN(kind)) kind = -1; render(true); });
   $('atl-prof').addEventListener('change', function (e) { profOnly = e.target.checked; render(true); });
+  var bdSwitch = $('atl-borders');
+  function bordersOn() { var st = null; try { st = localStorage.getItem('epoch-atlas-borders'); } catch (e) {} return q.get('borders') === '0' ? false : st !== '0'; }
+  if (bdSwitch) bdSwitch.addEventListener('change', function () { GL.borders.on = bdSwitch.checked; try { localStorage.setItem('epoch-atlas-borders', bdSwitch.checked ? '1' : '0'); } catch (e) {} GL.draw(); hereNow(); });
   function shown(r) { return r.s <= year && r.e >= year && (!profOnly || (r.f & 1)) && (kind < 0 || r.k === kind); }
 
   // ── the globe is the only view (27 Nov 2026: no flat maps); it loads d3-geo and its land when the page starts ──
@@ -51,6 +54,7 @@
   });
   for (var gi = A.presets.length; gi < given.length; gi++) given[gi].remove();
   window.addEventListener('resize', function () { GL.resize(); });
+  window.epochAtlasRender = function () { GL.draw(); hereNow(); };
 
   var visible = [];
   function render(listNow) {
@@ -78,14 +82,21 @@
     var cx = e.clientX, cy = e.clientY;
     hoverRaf = requestAnimationFrame(function () {
       hoverRaf = null; if (pinned) return;
-      var r = nearest(cx, cy, 14); if (r) showTip(r, false); else hideTip();
+      var r = nearest(cx, cy, 14), b = r ? null : GL.borderAt(cx, cy);
+      if (r) showTip(r, false); else if (b) r = borderTip(b, cx, cy); else hideTip();
       canvas.style.cursor = r ? 'pointer' : '';
     });
   }
   function tap(e) {
     if (picking) { pickAt(e.clientX, e.clientY); setPicking(false); return; }
     var r = nearest(e.clientX, e.clientY, e.pointerType === 'mouse' ? 14 : 24);
-    if (!r) { hideTip(true); return; }
+    if (!r) {
+      var b = GL.borderAt(e.clientX, e.clientY);
+      if (!b) { hideTip(true); return; }
+      var br = b.row.id && byId[b.row.id];
+      if (br && e.pointerType === 'mouse') { location.href = br.url; return; }
+      hideTip(true); borderTip(b, e.clientX, e.clientY); return;
+    }
     if (e.pointerType === 'mouse') { location.href = r.url; return; }
     showTip(r, true);
   }
@@ -93,9 +104,9 @@
     var mb = mapBox.getBoundingClientRect();
     var p = GL.pointOf(r); return p ? { x: p[0] + GL.rect().left - mb.left, y: p[1] + GL.rect().top - mb.top } : null;
   }
-  function showTip(r, pin) {
-    var at = tipAnchor(r); if (!at) { if (pin) hideTip(true); return; }
-    if (pin) pinned = r;
+  function showTip(r, pin, at0) {
+    var at = at0 || tipAnchor(r); if (!at) { if (pin) hideTip(true); return; }
+    if (pin && !at0) pinned = r;
     var kindLabel = A.kinds[r.k] || '', region = A.regions[r.g] || '';
     tip.innerHTML = '<p class="atl-tip-n">' + escHtml(r.n) + '</p><p class="atl-tip-y">' + span(r) + '</p>' +
       '<p class="atl-tip-k">' + escHtml(kindLabel.replace(/s and .*$|s$/, '')) + (region ? ' · ' + escHtml(region) : '') + ((r.f & 1) ? ' · <b>profile</b>' : '') + '</p>' +
@@ -108,6 +119,18 @@
     tip.style.left = Math.max(8, left) + 'px'; tip.style.top = Math.max(8, Math.min(mb.height - th - 8, top)) + 'px';
   }
   function hideTip(force) { if (pinned && !force) return; pinned = null; tip.hidden = true; }
+  // a shape under the pointer: the state's own tooltip where the shape is a register state, else its name and years
+  function borderTip(b, cx, cy) {
+    var mb = mapBox.getBoundingClientRect(), at = { x: cx - mb.left, y: cy - mb.top }, r = b.row.id && byId[b.row.id];
+    if (r) { showTip(r, false, at); return r; }
+    tip.innerHTML = '<p class="atl-tip-n">' + escHtml(b.row.n) + '</p><p class="atl-tip-y">' + fmtYear(b.row.s) + ' – ' + fmtYear(b.row.e) + ' (this shape)</p>' +
+      '<p class="atl-tip-k">Not in the states register: its border after Cliopatria.</p>';
+    tip.hidden = false;
+    var tw = tip.offsetWidth, th = tip.offsetHeight, left = at.x + 14, top = at.y - th / 2;
+    if (left + tw > mb.width - 8) left = at.x - tw - 14;
+    tip.style.left = Math.max(8, left) + 'px'; tip.style.top = Math.max(8, Math.min(mb.height - th - 8, top)) + 'px';
+    return null;
+  }
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hideTip(true); });
 
   // ── year: slider, play, jumps ──
@@ -209,7 +232,8 @@
       var cs = getComputedStyle(document.documentElement);
       var g = (cs.getPropertyValue('--gold-rgb') || '201,168,76').trim();
       return { g: g, gold: (cs.getPropertyValue('--gold') || '#c9a84c').trim(), goldL: (cs.getPropertyValue('--gold-light') || '#e8c97a').trim(),
-        text: (cs.getPropertyValue('--text') || '#e8e0d0').trim(), bg: (cs.getPropertyValue('--bg') || '#0b0c10').trim() };
+        text: (cs.getPropertyValue('--text') || '#e8e0d0').trim(), bg: (cs.getPropertyValue('--bg') || '#0b0c10').trim(),
+        bdFill: document.documentElement.getAttribute('data-theme') === 'light' ? 0.30 : 0.24, bdLine: document.documentElement.getAttribute('data-theme') === 'light' ? 0.45 : 0.32 };
     }
     function load(cb) {
       if (ready) return cb(true);
@@ -244,7 +268,7 @@
           ctx = canvas.getContext('2d');
           path = d3.geoPath(proj, ctx);
           base = document.createElement('canvas'); baseCtx = base.getContext('2d');
-          ready = true; resize();
+          ready = true; resize(); bdLoadIndex();
           waiting.splice(0).forEach(function (f) { f(true); });
         } catch (err) { fail(); }
       }
@@ -279,6 +303,85 @@
       baseCtx.beginPath(); p2({ type: 'Sphere' }); baseCtx.strokeStyle = 'rgba(' + c.g + ',0.4)'; baseCtx.lineWidth = 1 * dpr; baseCtx.stroke();
       baseDirty = false;
     }
+    // ── borders: the shapes of states in the year (Cliopatria, the Seshat Global History Databank, CC BY 4.0; simplified
+    // and matched to the register by scripts/borders/make-borders.js). A file a chunk of time, coarse rings first and the
+    // fine ones once the globe is zoomed in. Drawn under the dots, a fill and a hairline, coloured by the state. ──
+    var BD = { on: true, idx: null, chunks: {}, asked: {}, fine: {}, askedF: {}, cols: null };
+    var BDHUE = ['#5b8def', '#3fb6a8', '#7cb35b', '#c9a84c', '#d9853b', '#d0605e', '#c065b5', '#8a74d6'];
+    function bdHue(k) { var h = 0; for (var i = 0; i < k.length; i++) h = (h * 31 + k.charCodeAt(i)) | 0; return Math.abs(h) % BDHUE.length; }
+    function bdEntry(y) { var I = BD.idx; if (!I) return null; for (var i = 0; i < I.length; i++) if (y >= I[i][0] && y <= I[i][1]) return I[i]; return null; }
+    function bdScript(src) { var sc = document.createElement('script'); sc.src = src; sc.async = true; document.head.appendChild(sc); }
+    function bdRings(g) {
+      return g.map(function (fl) {
+        var r = []; for (var i = 0; i < fl.length; i += 2) r.push([fl[i] / 100, fl[i + 1] / 100]);
+        r.push(r[0]);
+        if (d3.geoArea({ type: 'Polygon', coordinates: [r] }) > 2 * Math.PI) r.reverse();
+        return r;
+      });
+    }
+    function bdBox(rings) { var b = [180, 90, -180, -90]; rings.forEach(function (r) { r.forEach(function (p) { if (p[0] < b[0]) b[0] = p[0]; if (p[1] < b[1]) b[1] = p[1]; if (p[0] > b[2]) b[2] = p[0]; if (p[1] > b[3]) b[3] = p[1]; }); }); return b; }
+    window.EPOCH_BORDERS = function (start, d) {
+      var g = bdRings(d.g);
+      BD.chunks[start] = d.r.map(function (x) {
+        var rings = x[4].map(function (i) { return g[i]; });
+        return { n: d.n[x[0]], id: x[1] || '', s: x[2], e: x[3], geo: { type: 'MultiPolygon', coordinates: rings.map(function (r) { return [r]; }) }, bb: bdBox(rings), col: bdHue(x[1] || d.n[x[0]]) };
+      });
+      if (window.epochAtlasRender) window.epochAtlasRender(); else draw();
+    };
+    window.EPOCH_BORDERS_FINE = function (start, d) {
+      var g = bdRings(d.g), rs = BD.chunks[start]; if (!rs) return;
+      d.r.forEach(function (refs, i) { if (rs[i]) rs[i].geoF = { type: 'MultiPolygon', coordinates: refs.map(function (j) { return [g[j]]; }) }; });
+      BD.fine[start] = 1; draw();
+    };
+    function bdAlive() {   // the shapes alive in the slider's year (asking for their file the first time)
+      var en = bdEntry(year); if (!en) return [];
+      var rs = BD.chunks[en[0]];
+      if (!rs) { if (!BD.asked[en[0]]) { BD.asked[en[0]] = 1; bdScript('/maps/borders/c' + en[0] + '.js?v=' + en[2]); } return []; }
+      if (G.k >= 3 && !BD.askedF[en[0]]) { BD.askedF[en[0]] = 1; bdScript('/maps/borders/c' + en[0] + '-f.js?v=' + en[2]); }
+      return rs.filter(function (r) { return r.s <= year && r.e >= year; });
+    }
+    function bdLoadIndex() {
+      if (BD.idx || typeof ATLAS_BORDERS_SRC === 'undefined') return;
+      var sc = document.createElement('script'); sc.src = ATLAS_BORDERS_SRC;
+      sc.onload = function () { BD.idx = window.BORDERS_INDEX || null; draw(); };
+      document.head.appendChild(sc);
+    }
+    // a shape's bounding circle (its box's middle and half-diagonal, in radians), for culling what the globe hides
+    function bdCirc(r) {
+      if (!r.cc) { var b = r.bb, mid = [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2]; r.cc = [mid, d3.geoDistance(mid, [b[0], b[1]]) + 0.01]; r.cc[1] = Math.max(r.cc[1], d3.geoDistance(mid, [b[2], b[3]]) + 0.01); }
+      return r.cc;
+    }
+    function drawBorders(c) {
+      var alive = bdAlive(); if (!alive.length) return;
+      // what the globe can show: the near hemisphere, or less when zoomed in (the view's angular radius, with a margin)
+      var face = [-G.rot[0], -G.rot[1]], reach = G.k <= 1.2 ? Math.PI / 2 : Math.min(Math.PI / 2, Math.asin(Math.min(1, Math.hypot(canvas.width, canvas.height) / 2 / (R * G.k * dpr))) + 0.05);
+      var fine = G.k >= 3, byCol = [], i, r, cc;
+      for (i = 0; i < alive.length; i++) { r = alive[i]; cc = bdCirc(r); if (d3.geoDistance(cc[0], face) - cc[1] > reach) continue; (byCol[r.col] = byCol[r.col] || []).push(r); }
+      ctx.lineWidth = 0.6 * dpr; ctx.lineJoin = 'round'; ctx.strokeStyle = c.text;
+      for (var k = 0; k < byCol.length; k++) {   // one path a colour: filled, then outlined
+        if (!byCol[k]) continue;
+        ctx.beginPath(); for (i = 0; i < byCol[k].length; i++) { r = byCol[k][i]; path(fine && r.geoF ? r.geoF : r.geo); }
+        ctx.globalAlpha = c.bdFill; ctx.fillStyle = BDHUE[k]; ctx.fill();
+        ctx.globalAlpha = c.bdLine; ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+      if (focused) {   // the state in focus: its border in gold
+        ctx.beginPath(); var any = false;
+        for (i = 0; i < alive.length; i++) { r = alive[i]; if (r.id === focused.id) { path(fine && r.geoF ? r.geoF : r.geo); any = true; } }
+        if (any) { ctx.strokeStyle = c.goldL; ctx.lineWidth = 1.8 * dpr; ctx.stroke(); }
+      }
+    }
+    function bordersAt(lng, lat) {   // the shapes holding a place in the year, the smallest first
+      if (!BD.on) return [];
+      return bdAlive().filter(function (r) { return lng >= r.bb[0] && lng <= r.bb[2] && lat >= r.bb[1] && lat <= r.bb[3] && d3.geoContains(r.geoF || r.geo, [lng, lat]); })
+        .sort(function (a, b) { return (a.bb[2] - a.bb[0]) * (a.bb[3] - a.bb[1]) - (b.bb[2] - b.bb[0]) * (b.bb[3] - b.bb[1]); });
+    }
+    function borderAt(clientX, clientY) {
+      if (!ready) return null;
+      var rc = rect(), ll = proj.invert([(clientX - rc.left) * dpr, (clientY - rc.top) * dpr]);
+      if (!ll || isNaN(ll[0]) || d3.geoDistance(ll, [-G.rot[0], -G.rot[1]]) > Math.PI / 2) return null;
+      var b = bordersAt(ll[0], ll[1]); return b.length ? { row: b[0], lng: ll[0], lat: ll[1] } : null;
+    }
     function front(r) {   // is this state on the visible hemisphere?
       var cl = -G.rot[0] * D2R, cp = -G.rot[1] * D2R, cosp = Math.cos(cp);
       return r.vx * cosp * Math.cos(cl) + r.vy * cosp * Math.sin(cl) + r.vz * Math.sin(cp) > 0.001;
@@ -298,6 +401,7 @@
         ctx.setTransform(1, 0, 0, 1, 0, 0);
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         ctx.drawImage(base, 0, 0);
+        if (BD.on) drawBorders(c);
         // the arrival highlight: the chosen country's border breathes gold for two seconds (steady under reduced motion)
         if (hi) {
           var tt = performance.now() - hi.t0;
@@ -478,7 +582,8 @@
     new MutationObserver(function () { baseDirty = true; draw(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
     return { load: load, resize: resize, draw: draw, rotateTo: rotateTo, zoomBy: zoomBy, reset: reset, kFor: kFor,
       nearest: nearestG, pointOf: pointOf, rect: rect, get k() { return G.k; },
-      highlight: highlight, ringsFor: ringsFor, countryAt: countryAt, lngLatAt: lngLatAt };
+      highlight: highlight, ringsFor: ringsFor, countryAt: countryAt, lngLatAt: lngLatAt,
+      borderAt: borderAt, bordersAt: bordersAt, borders: BD, bdAlive: bdAlive };
   })();
 
   // ════ What was here? A place picked on the map (the button, then a tap; or a long press anywhere; or the reader's
@@ -666,6 +771,14 @@
     var items = $('atl-here-list').children, yr = $('atl-here-yr');
     for (var i = 0; i < items.length; i++) { var r = hereRows[i]; if (r) items[i].classList.toggle('is-now', r.s <= year && r.e >= year); }
     if (yr) yr.textContent = fmtYear(year);
+    var inEl = $('atl-here-in');
+    if (inEl) {
+      var bs = GL.bordersAt ? GL.bordersAt(HERE.lng, HERE.lat) : [];
+      inEl.innerHTML = !GL.borders || !GL.borders.on ? '' : bs.length ? 'In ' + fmtYear(year) + ' this place lay within the borders of ' + bs.slice(0, 3).map(function (b) {
+        var r2 = b.id && byId[b.id];
+        return r2 ? '<a href="' + escHtml(r2.url) + '">' + escHtml(r2.n) + '</a>' : escHtml(b.n);
+      }).join(', then ') + '.' : 'In ' + fmtYear(year) + ' no recorded border reached this place.';
+    }
   }
   function markHere() { GL.draw(); }
   function hereClose() { HERE = null; hereBox.hidden = true; hereRows = []; markHere(); scheduleUrl(); }
@@ -684,7 +797,8 @@
       }, function () { msg.textContent = 'Your location is not available: allow it in the browser, or tap a place on the map instead.'; }, { timeout: 12000, maximumAge: 600000 });
     });
   }
-  window.epochAtlas = { here: here, pickAt: pickAt, EE: EE, km: km, state: function () { return { HERE: HERE, year: year, mode: 'globe', hereRows: hereRows }; } };
+  GL.borders.on = bordersOn(); if (bdSwitch) bdSwitch.checked = GL.borders.on;
+  window.epochAtlas = { here: here, pickAt: pickAt, EE: EE, km: km, borders: function () { return { on: GL.borders.on, idx: GL.borders.idx, alive: GL.bdAlive() }; }, borderAt: function (x, y) { return GL.borderAt(x, y); }, bordersAt: function (lng, lat) { return GL.bordersAt(lng, lat); }, state: function () { return { HERE: HERE, year: year, mode: 'globe', hereRows: hereRows }; } };
 
 
   // ── start ──

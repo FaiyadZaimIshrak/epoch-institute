@@ -918,6 +918,14 @@ body.page-leaving {
 @media print {
 .stats-why { display: none; }
 }
+.prof-terr { margin: 0 0 36px; text-align: center; }
+.prof-terr .map-terr { display: block; width: 100%; max-width: 420px; margin: 0 auto; border-radius: 50%; }
+.prof-terr figcaption { max-width: 560px; margin: 10px auto 0; font-family: var(--font-ui); font-size: 13px; line-height: 1.5; color: var(--muted); }
+.prof-terr figcaption b { color: var(--text); font-weight: 600; }
+.prof-terr figcaption a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
+@media print {
+.prof-terr { break-inside: avoid; }
+}
 .compare-radar-wrap { max-width: 300px; width: 100%; }
 .compare-stats-top { margin-bottom: 16px; }
 .enc-link {

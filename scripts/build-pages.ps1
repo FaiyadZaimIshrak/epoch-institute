@@ -5275,6 +5275,13 @@ Say ("what's new: {0} release notes, {1} new pages in 30 days" -f $wnNotes.Count
 # .github/workflows/news.yml writes /feeds/news.json twice a day.
 foreach ($nwL in (& $songExe "$PSScriptRoot\tools\make-now.js")) { Say $nwL }
 if ($LASTEXITCODE) { throw 'History Now: scripts/tools/make-now.js failed (above)' }
+# Borders on the atlas (10 Dec 2026): maps/borders/ from Cliopatria (kept outside the repository, see
+# scripts/borders/SOURCE.md) and scripts/borders-match.tsv; it also stamps the index's ?v= into /atlas. Without the
+# source file the committed borders stay as they are.
+if (Test-Path "$env:LOCALAPPDATA\epoch-tools\cliopatria\cliopatria.geojson") {
+  foreach ($bdL in (& $songExe --max-old-space-size=6144 "$PSScriptRoot\borders\make-borders.js")) { Say $bdL }
+  if ($LASTEXITCODE) { throw 'Borders: scripts/borders/make-borders.js failed (above)' }
+} else { Say 'Borders: no Cliopatria source here; maps/borders/ kept as committed' }
 # Born Where? (a mode of Globe Hunt): born-data.js from people-data.js and scripts/entry-places.tsv
 foreach ($bwL in (& $songExe "$PSScriptRoot\tools\make-born-game.js")) { Say $bwL }
 if ($LASTEXITCODE) { throw 'Born Where?: scripts/tools/make-born-game.js failed (above)' }

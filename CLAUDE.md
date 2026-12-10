@@ -4534,6 +4534,49 @@ explanation. Now each has a sentence of the facts behind it, from the profile's 
   says the words load from genius.com as the reader reaches them. Genius refuses headless browsers and scripts (403): a
   test of the drawn embed needs a visible Edge window (no --headless).
 
+## Borders on the globe (10 Dec 2026; the user asked for "something significant" and chose this of four)
+The atlas showed states only as dots at their seats ("Seats, not borders"). It now draws their territories year by year.
+- **Source:** Cliopatria v0.2.2 (Seshat Global History Databank; Bennett, Mutch and Chalstrey, *Scientific Data* 2025;
+  CC BY 4.0). 13,246 features, 1,594 polities, every one with a Wikidata item. Kept OUTSIDE the repository in
+  %LOCALAPPDATA%\epoch-tools\cliopatria (177 MB); scripts/borders/SOURCE.md has the address, checksum and caveats, and
+  fetch.js downloads and checks it.
+- **Matching** (scripts/borders/match.js, scripts/borders-match.tsv):
+  - rules: the editor's scripts/borders-manual.tsv (wins), the Wikidata item in geo-qids.tsv, the profile's own entry,
+    then the name;
+  - a state of the same item more than 25 years away is another state: the Kingdom of Poland of 962-1449 had matched
+    that of 1916-1918;
+  - each shape row takes, of its polity's candidate states, the one alive in its own years (Đại Việt 970-1833 spans
+    several register states);
+  - manual values: ids separated by |, "-" (drawn under its own name, linked to nothing), or "x" (not drawn:
+    present-day occupations and armed groups in present-day conflicts);
+  - 123 manual rows were read from the report. 10,335 of the 11,450 drawn rows are linked to a register state.
+- **seat-check.js:** 84% of seats lie inside their state's shape. The far misses are mostly register seats placed at a
+  namesake town (geo.json source 3): Later Yan and Zhongshan at Zhongshan in Guangdong, Ganzhou Uyghur at Ganzhou in
+  Jiangxi, Cherkassk in Kazakhstan, Tumed's Guihua in Sichuan, Kaushambi near Delhi, Blagaj in Croatia. Not yet fixed
+  (scripts/geo-manual.tsv); the borders found them. geo-qids.tsv gives Bali-Nyonga (Cameroon) the Balinese item.
+- **Files** (make-borders.js, run by build-pages.ps1 when the source is present):
+  - maps/borders/c<first year>.js (coarse rings, 0.12°) and c<first year>-f.js (fine, 0.025°, loaded at zoom 3 and up);
+  - chunks of a century before 1500, 50 years to 1700, 25 years to 2000;
+  - each distinct ring stored once a file (yearly rows repeat most coasts);
+  - only POLITY rows: a name in brackets is a composite repeating its members, and RELATION rows are alliances;
+  - polygons' holes dropped;
+  - budget 560 KB gzipped a file;
+  - index.js (BORDERS_INDEX) is stamped into /atlas as ATLAS_BORDERS_SRC;
+  - 31 MB in the repository, about 3.5 MB of coarse files compressed in all.
+- **atlas.js?v=13:**
+  - drawing: drawBorders under the dots, one path a colour (eight hues by a hash of the state, so a state keeps its
+    colour as the years play; neighbours can share one, the outline parts them); shapes behind the globe or outside a
+    zoomed view culled by their bounding circles; the state in focus outlined in gold;
+  - hovering or tapping a shape gives the state's tooltip (or the Cliopatria name when it is no register state);
+  - "What was here?" adds #atl-here-in, "this place lay within the borders of …";
+  - the Borders switch (#atl-borders, localStorage epoch-atlas-borders, ?borders=0);
+  - the legend and the "seats" note rewritten; /credits/#borders and /method name the source.
+- **Cost:** drawing borders adds about 40% to a frame while turning the globe (4x slowed CPU: 98 to 145 ms at 1900).
+- **Test:** scripts/tests/atlas-borders.js. Constantinople lies on the coarse coast's water side, so the test uses Ankara.
+- **Still to do (the plan's Phase 3):** the territory at its height on the profiles (data/borders-peak.json), borders
+  on the century pages' world maps and on world-turn.js, country histories; the register's missing states (the German
+  Democratic Republic, the Greek junta, the Free City of Danzig of 1920-1939, the Ukrainian People's Republic).
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).
