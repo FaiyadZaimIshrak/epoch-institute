@@ -11,7 +11,7 @@ const c = { document: { addEventListener() {} }, window: {} }; vm.createContext(
 vm.runInContext(fs.readFileSync(path.join(R0, 'shared-data.js'), 'utf8') + ';this.E = EMPIRES; this.url = profileUrl', c);
 vm.runInContext(fs.readFileSync(path.join(B, 'index.js'), 'utf8') + ';this.I = BORDERS_INDEX', c);
 const byId = {};   // register id -> [{from, to, rings}]
-c.EPOCH_BORDERS = (start, d) => d.r.forEach(x => { if (x[1]) (byId[x[1]] = byId[x[1]] || []).push({ from: x[2], to: x[3], rings: x[4].map(i => d.g[i]) }); });
+c.EPOCH_BORDERS = (start, d) => d.r.forEach(x => { if (x[1] && x[5] == null) (byId[x[1]] = byId[x[1]] || []).push({ from: x[2], to: x[3], rings: x[4].map(i => d.g[i]) }); });
 for (const [a] of c.I) vm.runInContext(fs.readFileSync(path.join(B, 'c' + a + '.js'), 'utf8'), c);
 const REG = JSON.parse(fs.readFileSync(path.join(R0, 'data/polities.json'), 'utf8')).nodes, regByUrl = {}; REG.forEach(n => { if (n.p) regByUrl[n.p] = n.id; });
 const geo = JSON.parse(fs.readFileSync(path.join(R0, 'data/geo.json'), 'utf8'));

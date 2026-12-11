@@ -81,6 +81,61 @@ for (const f of G) {
   const c = rings(f.geometry, COARSE); if (!c.length) { skipped.empty++; continue; }
   rows.push({ name: p.Name, id: stateFor(p.Name, p.FromYear, p.ToYear), from: p.FromYear, to: p.ToYear, c, f: rings(f.geometry, FINE) });
 }
+// Years with no shape for a state the register has alive: Cliopatria leaves some states out for a few years (Mexico in
+// 1913-1919, Mongolia in 1920-1921) or starts or ends their record a year or more away from the register's dates (the
+// Mali Empire from 1236, the Sokoto Caliphate from 1805). On the map the land went blank and came back. Such years carry
+// the nearest recorded shape: a spell inside a state's record up to FILL_IN years (the shape before it), before its first
+// or after its last shape up to FILL_EDGE years; never where another drawn state holds half the land or more in those
+// years. A carried row keeps the year its shape was recorded (k), which the atlas names in the tooltip.
+const FILL_IN = 50, FILL_EDGE = 25, filled = { inside: 0, edge: 0, years: 0 };
+{
+  const pts = r => {   // up to 144 points inside a row's coarse rings, for the coverage test
+    const all = []; let b = [1e9, 1e9, -1e9, -1e9];
+    for (const fl of r.c) for (let i = 0; i < fl.length; i += 2) { b[0] = Math.min(b[0], fl[i]); b[1] = Math.min(b[1], fl[i + 1]); b[2] = Math.max(b[2], fl[i]); b[3] = Math.max(b[3], fl[i + 1]); }
+    for (let i = 0; i < 12; i++) for (let j = 0; j < 12; j++) { const x = b[0] + (b[2] - b[0]) * (i + .5) / 12, y = b[1] + (b[3] - b[1]) * (j + .5) / 12; if (r.c.some(fl => inFlat(x, y, fl))) all.push([x, y]); }
+    return all;
+  };
+  const box = r => r.bb || (r.bb = r.c.reduce((b, fl) => { for (let i = 0; i < fl.length; i += 2) { b[0] = Math.min(b[0], fl[i]); b[1] = Math.min(b[1], fl[i + 1]); b[2] = Math.max(b[2], fl[i]); b[3] = Math.max(b[3], fl[i + 1]); } return b; }, [1e9, 1e9, -1e9, -1e9]));
+  const held = (p, a, b, self) => {   // the most of the points another drawn state holds in any of the years a..b (every tenth)
+    let most = 0;
+    for (let y = a; ; y = Math.min(b, y + 10)) {
+      const alive = rows.filter(o => o !== self && o.id !== self.id && o.from <= y && o.to >= y);
+      let n = 0;
+      for (const q of p) if (alive.some(o => { const bb = box(o); return q[0] >= bb[0] && q[0] <= bb[2] && q[1] >= bb[1] && q[1] <= bb[3] && o.c.some(fl => inFlat(q[0], q[1], fl)); })) n++;
+      most = Math.max(most, p.length ? n / p.length : 1);
+      if (y >= b || most >= 0.5) break;
+    }
+    return most;
+  };
+  const by = {}; rows.forEach(r => { if (r.id) (by[r.id] = by[r.id] || []).push(r); });
+  const add = [];
+  for (const [id, rs] of Object.entries(by)) {
+    const n = byId[id]; if (!n) continue;
+    const s = n.s, e = n.e == null ? 2024 : Math.min(n.e, 2024);
+    rs.sort((x, y) => x.from - y.from || y.to - x.to);
+    const carry = (r, a, b, kind) => {
+      if (b < a || a < s || b > e) return;
+      if (held(pts(r), a, b, r) >= 0.5) return;
+      add.push({ name: r.name, id, from: a, to: b, c: r.c, f: r.f, k: kind === 'before' ? r.from : r.to });
+      filled[kind === 'inside' ? 'inside' : 'edge']++; filled.years += b - a + 1;
+    };
+    // inside: from the end of the shape reached so far to the next shape's start
+    let last = rs[0];
+    for (let i = 1; i < rs.length; i++) {
+      const r = rs[i];
+      if (r.from > last.to + 1 && r.from - last.to - 1 <= FILL_IN) {
+        const groups = rs.filter(o => o.from <= last.to && o.to >= last.to);   // every shape of the state in its last year (a state of several rows)
+        for (const g of groups) carry(g, last.to + 1, r.from - 1, 'inside');
+      }
+      if (r.to > last.to) last = r;
+    }
+    const first = rs[0].from, end = Math.max(...rs.map(r => r.to));
+    if (s < first && first - s <= FILL_EDGE) for (const g of rs.filter(o => o.from === first)) carry(g, s, first - 1, 'before');
+    if (e > end && e - end <= FILL_EDGE) for (const g of rs.filter(o => o.to === end)) carry(g, end + 1, e, 'after');
+  }
+  rows.push(...add);
+}
+function inFlat(x, y, fl) { let c = false; for (let i = 0, j = fl.length - 2; i < fl.length; j = i, i += 2) { const xi = fl[i], yi = fl[i + 1], xj = fl[j], yj = fl[j + 1]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; }
 rows.sort((a, b) => a.from - b.from || a.name.localeCompare(b.name));
 
 // chunks of time, one coarse and one fine file each: a century before 1500, then shorter where Cliopatria changes yearly
@@ -94,7 +149,7 @@ for (let a = lo; a <= hi; a += step(a)) {
   // every ring once a file: a row lists the rings it is made of (yearly rows of the same state repeat most of them)
   const pack = key => { const tab = [], ti = {}; const refs = here.map(r => r[key].map(ring => { const k = ring.join(','); return (k in ti) ? ti[k] : (ti[k] = tab.push(ring) - 1); })); return { tab, refs }; };
   const C = pack('c'), F = pack('f');
-  const coarse = 'EPOCH_BORDERS(' + a + ',' + JSON.stringify({ n: names, g: C.tab, r: here.map((r, i) => [nm(r.name), r.id, r.from, r.to, C.refs[i]]) }) + ');\n';
+  const coarse = 'EPOCH_BORDERS(' + a + ',' + JSON.stringify({ n: names, g: C.tab, r: here.map((r, i) => r.k == null ? [nm(r.name), r.id, r.from, r.to, C.refs[i]] : [nm(r.name), r.id, r.from, r.to, C.refs[i], r.k]) }) + ');\n';
   const fine = 'EPOCH_BORDERS_FINE(' + a + ',' + JSON.stringify({ g: F.tab, r: F.refs }) + ');\n';
   for (const [file, txt] of [['c' + a + '.js', coarse], ['c' + a + '-f.js', fine]]) {
     const gz = zlib.gzipSync(txt).length;
@@ -124,7 +179,7 @@ for (const f of old) if (!files[f]) { changed++; if (!CHECK) fs.unlinkSync(path.
   if (a1 !== a0) { changed++; if (!CHECK) fs.writeFileSync(ap, a1); }
 }
 const linked = rows.filter(r => r.id).length;
-console.log(rows.length + ' rows drawn (' + linked + ' linked to a state), skipped ' + JSON.stringify(skipped) + '; ' +
+console.log(rows.length + ' rows drawn (' + linked + ' linked to a state), skipped ' + JSON.stringify(skipped) + '; carried over ' + JSON.stringify(filled) + '; ' +
   index.length + ' chunks; ' + changed + (CHECK ? ' files out of date' : ' files written'));
 if (process.argv.includes('--report')) console.log(report.join('\n'));
 if (CHECK && changed) process.exit(1);

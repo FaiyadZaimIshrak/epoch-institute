@@ -4571,6 +4571,18 @@ The atlas showed states only as dots at their seats ("Seats, not borders"). It n
   - "What was here?" adds #atl-here-in, "this place lay within the borders of …";
   - the Borders switch (#atl-borders, localStorage epoch-atlas-borders, ?borders=0);
   - the legend and the "seats" note rewritten; /credits/#borders and /method name the source.
+- **Years left blank, filled (11 Dec 2026; the user: "some years have gaps. fill them"):** Cliopatria leaves some
+  states without a shape for a few years (Mexico 1913-1919, Mongolia 1920-1921, Novgorod 1241-1284) and starts or ends
+  many records a year or more away from the register's dates (the Western Roman Empire's 476, Mali's 1235, Sokoto's
+  1804), so the land went blank and came back as the slider moved. make-borders.js now carries the nearest recorded
+  shape over such years: inside a state's record up to FILL_IN (50) years, before its first or after its last shape up
+  to FILL_EDGE (25), only where the register has the state alive and no other drawn state holds half the land or more
+  in any tenth year of the spell. 103 rows, 705 state-years. A carried row's sixth field is the year its shape is
+  from; atlas.js (v=14) says "No border is recorded for 1913–1919 CE: it is shown as in 1912 CE." in the tooltip and
+  "(its border as recorded in 1912)" in What was here?; make-peaks.js leaves carried rows out. Not filled, as no
+  source has them: states Cliopatria never draws (the Second Turkic Khaganate, Buganda, Rwanda, Luba, Lunda, Dagbon,
+  Ife …), and the longer founding spells (the Xiongnu's 110 years before -209). The checks were scratchpad scripts:
+  a 1-degree grid of the years each cell is covered, and each state's spells beside the register's years.
 - **Cost:** drawing borders adds about 40% to a frame while turning the globe (4x slowed CPU: 98 to 145 ms at 1900).
 - **Test:** scripts/tests/atlas-borders.js. Constantinople lies on the coarse coast's water side, so the test uses Ankara.
 - **Still to do (the plan's Phase 3):** the territory at its height on the profiles (data/borders-peak.json), borders

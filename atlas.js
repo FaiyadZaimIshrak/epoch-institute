@@ -104,13 +104,14 @@
     var mb = mapBox.getBoundingClientRect();
     var p = GL.pointOf(r); return p ? { x: p[0] + GL.rect().left - mb.left, y: p[1] + GL.rect().top - mb.top } : null;
   }
-  function showTip(r, pin, at0) {
+  function showTip(r, pin, at0, note) {
     var at = at0 || tipAnchor(r); if (!at) { if (pin) hideTip(true); return; }
     if (pin && !at0) pinned = r;
     var kindLabel = A.kinds[r.k] || '', region = A.regions[r.g] || '';
     tip.innerHTML = '<p class="atl-tip-n">' + escHtml(r.n) + '</p><p class="atl-tip-y">' + span(r) + '</p>' +
       '<p class="atl-tip-k">' + escHtml(kindLabel.replace(/s and .*$|s$/, '')) + (region ? ' · ' + escHtml(region) : '') + ((r.f & 1) ? ' · <b>profile</b>' : '') + '</p>' +
       ((r.f & 2) ? '<p class="atl-tip-a">Place approximate: shown in its present-day country.</p>' : '') +
+      (note ? '<p class="atl-tip-a">' + note + '</p>' : '') +
       '<a class="atl-tip-go" href="' + escHtml(r.url) + '">' + ((r.f & 1) ? 'Read the profile' : 'Read its history') + ' &rarr;</a>';
     tip.hidden = false;
     var mb = mapBox.getBoundingClientRect();
@@ -121,16 +122,18 @@
   function hideTip(force) { if (pinned && !force) return; pinned = null; tip.hidden = true; }
   // a shape under the pointer: the state's own tooltip where the shape is a register state, else its name and years
   function borderTip(b, cx, cy) {
-    var mb = mapBox.getBoundingClientRect(), at = { x: cx - mb.left, y: cy - mb.top }, r = b.row.id && byId[b.row.id];
-    if (r) { showTip(r, false, at); return r; }
+    var mb = mapBox.getBoundingClientRect(), at = { x: cx - mb.left, y: cy - mb.top }, r = b.row.id && byId[b.row.id], note = carriedNote(b.row);
+    if (r) { showTip(r, false, at, note); return r; }
     tip.innerHTML = '<p class="atl-tip-n">' + escHtml(b.row.n) + '</p><p class="atl-tip-y">' + fmtYear(b.row.s) + ' – ' + fmtYear(b.row.e) + ' (this shape)</p>' +
-      '<p class="atl-tip-k">Not in the states register: its border after Cliopatria.</p>';
+      '<p class="atl-tip-k">Not in the states register: its border after Cliopatria.</p>' + (note ? '<p class="atl-tip-a">' + note + '</p>' : '');
     tip.hidden = false;
     var tw = tip.offsetWidth, th = tip.offsetHeight, left = at.x + 14, top = at.y - th / 2;
     if (left + tw > mb.width - 8) left = at.x - tw - 14;
     tip.style.left = Math.max(8, left) + 'px'; tip.style.top = Math.max(8, Math.min(mb.height - th - 8, top)) + 'px';
     return null;
   }
+  // a shape carried over years the source leaves without one (make-borders.js): say which year's border is shown
+  function carriedNote(row) { return row && row.k != null ? 'No border is recorded for ' + (row.s === row.e ? fmtYear(row.s) : (row.s < 0) === (row.e < 0) ? Math.abs(row.s) + '–' + fmtYear(row.e) : fmtYear(row.s) + '–' + fmtYear(row.e)) + ': it is shown as in ' + fmtYear(row.k) + '.' : ''; }
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hideTip(true); });
 
   // ── year: slider, play, jumps ──
@@ -324,7 +327,7 @@
       var g = bdRings(d.g);
       BD.chunks[start] = d.r.map(function (x) {
         var rings = x[4].map(function (i) { return g[i]; });
-        return { n: d.n[x[0]], id: x[1] || '', s: x[2], e: x[3], geo: { type: 'MultiPolygon', coordinates: rings.map(function (r) { return [r]; }) }, bb: bdBox(rings), col: bdHue(x[1] || d.n[x[0]]) };
+        return { n: d.n[x[0]], id: x[1] || '', s: x[2], e: x[3], geo: { type: 'MultiPolygon', coordinates: rings.map(function (r) { return [r]; }) }, bb: bdBox(rings), col: bdHue(x[1] || d.n[x[0]]), k: x[5] == null ? null : x[5] };
       });
       if (window.epochAtlasRender) window.epochAtlasRender(); else draw();
     };
@@ -776,7 +779,7 @@
       var bs = GL.bordersAt ? GL.bordersAt(HERE.lng, HERE.lat) : [];
       inEl.innerHTML = !GL.borders || !GL.borders.on ? '' : bs.length ? 'In ' + fmtYear(year) + ' this place lay within the borders of ' + bs.slice(0, 3).map(function (b) {
         var r2 = b.id && byId[b.id];
-        return r2 ? '<a href="' + escHtml(r2.url) + '">' + escHtml(r2.n) + '</a>' : escHtml(b.n);
+        return (r2 ? '<a href="' + escHtml(r2.url) + '">' + escHtml(r2.n) + '</a>' : escHtml(b.n)) + (b.k != null ? ' (its border as recorded in ' + fmtYear(b.k) + ')' : '');
       }).join(', then ') + '.' : 'In ' + fmtYear(year) + ' no recorded border reached this place.';
     }
   }

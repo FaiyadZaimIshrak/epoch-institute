@@ -1,6 +1,6 @@
 // Borders on the atlas (maps/borders/, scripts/borders/make-borders.js): the files the index names exist; in 117 the
 // Roman Empire's shape holds Rome and its tooltip names it; in 1500 the Ottoman shape holds Ankara; "What was here?"
-// names the border that held the place; the Borders switch hides them and is remembered; ?borders=0; the phone; no errors.
+// names the border that held the place; in 1915 Mexico's border of 1912 is carried over (none recorded for 1913-1919) and the line says so; the Borders switch hides them and is remembered; ?borders=0; the phone; no errors.
 const { serve, edge } = require(process.argv[2] + '/scripts/tools/lib.js'); const path = require('path'), fs = require('fs'), vm = require('vm'), R = process.argv[2], out = process.argv[3];
 let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n + (x !== undefined ? '  ' + JSON.stringify(x).slice(0, 300) : '')); if (!c) fails++; };
 (async () => {
@@ -26,6 +26,11 @@ let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n
     await p.goto(base + '/atlas?year=1500&at=39.93,32.85', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(5000);
     s = await p.evaluate(() => ({ ist: window.epochAtlas.bordersAt(32.85, 39.93).map(r => r.id), line: (document.getElementById('atl-here-in') || {}).textContent || '' }));
     ok(W + '1500: Ankara in the Ottoman shape, and What was here? says so', s.ist[0] === 'ottoman-empire' && /within the borders of Ottoman Empire/.test(s.line), s);
+    // a year the source leaves Mexico without a shape (1913-1919): the shape of 1912 is carried, and the line says so
+    await p.goto(base + '/atlas?year=1915&at=19.43,-99.13', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(5000);
+    s = await p.evaluate(() => ({ mx: window.epochAtlas.bordersAt(-99.13, 19.43).map(r => [r.id, r.k]), line: (document.getElementById('atl-here-in') || {}).textContent || '' }));
+    ok(W + '1915: Mexico City inside Mexico, its border as recorded in 1912', s.mx.length && s.mx[0][0] === 'mexico' && s.mx[0][1] === 1912 && /as recorded in 1912/.test(s.line), s);
+    await p.goto(base + '/atlas?year=1500&at=39.93,32.85', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(5000);
     await p.click('#atl-borders'); await p.waitForTimeout(300);
     s = await p.evaluate(() => ({ on: window.epochAtlas.borders().on, st: localStorage.getItem('epoch-atlas-borders'), line: document.getElementById('atl-here-in').textContent }));
     ok(W + 'the switch turns them off, remembers it and clears the line', !s.on && s.st === '0' && s.line === '', s);

@@ -80,7 +80,7 @@
     <p class="atl-here-hint" id="atl-here-hint" hidden>Tap or click a place to see which states had their seat near it. <button type="button" class="atl-here-me" id="atl-here-me">Use my location</button> <span id="atl-here-msg" role="status"></span></p>
     <noscript><p class="atl-none">The atlas needs JavaScript. The <a href="/state/">states register</a> and the <a href="/centuries/">century pages</a> list the same states.</p></noscript>
   </div>
-  <p class="atl-legend"><span class="map-key"><i class="k-p"></i>Profile</span><span class="map-key"><i class="k-s"></i>State</span><span class="map-key"><i class="k-a"></i>Place approximate</span><span id="atl-note-globe">Drag to turn the globe, scroll or pinch to zoom. No projection: shapes and sizes as they are.</span> <span class="atl-borders-note">Coloured areas: borders after <a href="/credits/#borders">Cliopatria</a> (Seshat Global History Databank), one version of lands that were often disputed; thin lines: present-day borders for orientation.</span> <span>Press and hold a place, or use What was here?, for the states that stood there.</span></p>
+  <p class="atl-legend"><span class="map-key"><i class="k-p"></i>Profile</span><span class="map-key"><i class="k-s"></i>State</span><span class="map-key"><i class="k-a"></i>Place approximate</span><span id="atl-note-globe">Drag to turn the globe, scroll or pinch to zoom. No projection: shapes and sizes as they are.</span> <span class="atl-borders-note">Coloured areas: borders after <a href="/credits/#borders">Cliopatria</a> (Seshat Global History Databank), one version of lands that were often disputed (a few years the source leaves blank show a state's nearest recorded border, and its tooltip says so); thin lines: present-day borders for orientation.</span> <span>Press and hold a place, or use What was here?, for the states that stood there.</span></p>
   <section class="atl-here" id="atl-here" aria-labelledby="atl-here-t" hidden>
     <div class="atl-here-head"><h2 class="atl-here-t" id="atl-here-t">What was here?</h2><button type="button" class="atl-here-x" id="atl-here-x" aria-label="Close What was here?">&times;</button></div>
     <p class="atl-here-at" id="atl-here-at"></p>
@@ -110,8 +110,8 @@
 
 <script src="/shared-nav.js"></script>
 <script src="/maps/atlas-data.js?v=1de6fd39fc"></script>
-<script>var ATLAS_GLOBE_SRC = '/maps/globe-land.js?v=a9637d50b2', ATLAS_YEARS_SRC = '/data/years.json?v=ab1b8659c9', ATLAS_BORN_SRC = '/data/born-near.json?v=40bf592563', ATLAS_SONGS_SRC = '/data/songs-by-country.json?v=903d9adb51', ATLAS_BORDERS_SRC = '/maps/borders/index.js?v=ee296b3659';</script>
-<script src="/atlas.js?v=13"></script>
+<script>var ATLAS_GLOBE_SRC = '/maps/globe-land.js?v=a9637d50b2', ATLAS_YEARS_SRC = '/data/years.json?v=ab1b8659c9', ATLAS_BORN_SRC = '/data/born-near.json?v=40bf592563', ATLAS_SONGS_SRC = '/data/songs-by-country.json?v=903d9adb51', ATLAS_BORDERS_SRC = '/maps/borders/index.js?v=05a0a6d078';</script>
+<script src="/atlas.js?v=14"></script>
 <script>initNav('atlas');</script>
 </body>
 </html>
