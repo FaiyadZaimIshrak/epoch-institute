@@ -4767,6 +4767,15 @@ work's year from the entry's dates; firstYear reads the first number, a century 
   site's readers take, and no arithmetic of our own.
 - **The game:** tools/civ/works.json and buildings.json point their former "want" rows at the new pages; then
   `node tools/import-institute.mjs --institute=C:/Users/OMEN 16/Documents/epoch-institute` after a full build.
+- **Wave eb2 (12 Dec 2026; the owner: "check [the game] for instances where it did not have any entry about it. find
+  them and place them"):** 16 entries for buildings and trade goods the game shows: the Forum of Augustus, the Aurelian
+  Walls, Phnom Bakheng, the Sidi Yahya Mosque, Nijō Castle, the Quirinal, Viminal and Esquiline hills, Maya stelae, the
+  ding (vessel), pig, llama, obsidian, jade, travertine, kiln (work folder %LOCALAPPDATA%\epoch-tools\eb2; one saved
+  article each, written by the editor; 15 pictures by eye, none for Kiln). Link patterns for the proper names only (the
+  generic words would link everywhere). Odoi had no article of its own (only a surname list) and stays on Kyoto's page.
+  The game's own side: tools/lessons/building-lines.tsv and make-building-lines.mjs give every building a line from an
+  Institute page. The commanders named on the battle plans (about 330 with no entry under the name shown) are the next
+  gap, for the site and the game alike.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
