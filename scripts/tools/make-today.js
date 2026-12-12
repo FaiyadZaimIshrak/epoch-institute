@@ -9,7 +9,7 @@ const fs = require('fs'), path = require('path'), crypto = require('crypto'), R 
 const read = f => fs.readFileSync(path.join(R, f), 'utf8'), hash = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10);
 const W = read('weekly'), head = W.slice(0, W.indexOf('</head>')), index = read('index'), now = read('now');
 const DAYS = (index.match(/var DAYS_V\s*=\s*'([0-9a-f]*)'/) || [])[1], NOWV = (now.match(/\/data\/now\.json\?v=([0-9a-f]+)/) || [])[1], NOWJS = (now.match(/\/now\.js\?v=([0-9a-f]+)/) || [])[1];
-// the myths and their questions, for the myth of the day (the same pick as /discord's Debate Room)
+// the myths and their questions, for the myth of the day
 const SD = new Function(read('shared-data.js').replace(/^const /gm, 'var ') + ';return {EMPIRES, toSlug}')();
 const MQ = new Function(read('scripts/myth-links.js') + ';return typeof MYTH_Q === "undefined" ? {} : MYTH_Q')();
 const MYTHS = SD.EMPIRES.filter(e => e.kind === 'myth').map(e => [MQ[e.name] || e.name, '/myths/' + SD.toSlug(e.name), e.kids ? 1 : 0]);

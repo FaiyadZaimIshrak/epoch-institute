@@ -1313,9 +1313,6 @@ body.has-tab-bar .consent-bar { bottom: calc(68px + env(safe-area-inset-bottom, 
 header h1, .hero-title, .research-title { text-shadow: none; }
 .research-title { letter-spacing: 0.06em; }
 .hero-ornament { display: none; }
-:root { --dsc-sky-a: #0b1022; --dsc-sky-b: #1a1830; }
-:root[data-theme="light"] { --dsc-sky-a: #dfe6ef; --dsc-sky-b: #f1ead9; }
-@keyframes dsc-twinkle { 50% { opacity: 0.15; } }
 [data-kids="1"] .home-dsc, [data-kids="1"] .footer-discord { display: none; }
 :root[data-skin="winter"]:not([data-kids="1"]) {
   --bg: #0a1320; --surface: #101c2c; --border: #24384e; --field-border: #5f7a94; --text: #e6edf3; --muted: #94a6b8;

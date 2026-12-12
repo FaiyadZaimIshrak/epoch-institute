@@ -4664,32 +4664,20 @@ conspiracy theories only (nothing on living people or present-day politics); a f
   A new myth needs its question here, or the build stops. Myth posters print "Verdict: <word>" under the claim
   (make-posters.js), since a poster travels without its page.
 
-## The House on Discord, True or False?, the social kit (12 Dec 2026)
-The user: "This is our discord server. Make an attractive and fun interactive … It shouldn't be a typical invite link
-popup. Secondly, plan something to increase clicks for the website." Answers: a permanent invite (https://discord.gg/
-MgM4wdTawP), no auto-posting, the click plan left to the editor.
-- **/discord** (hand page, written by scripts/tools/make-discord.js [--check] from /weekly's head; nav key community;
-  .htaccess, deploy.sh PAGES, split-css HAND, the sitemap list, SEARCH_PAGES,
-  llms.txt):
-  - **The house:** the server as an inline-SVG house of eight rooms, one room for each Discord category. The rooms and
-    channels come from scripts/discord.json, the editor's: the invite, rooms, channels and a line for each.
-  - **What is left out:** the private moderation category and every member's name (the member list shows the owner's
-    own name).
-  - **discord.js** (?v= its hash): a room is a button (click, Enter, arrow keys move the lantern). Its panel shows the
-    channels and today's prompt from the site, picked by the UTC day:
-    - Debate Room: the myth of the day, DAY * 7 + 1 of the myth pool, the same pick as /today;
-    - Library: a quotation;
-    - Thinking Room and Late Night: an essay;
-    - Common Room: a daily game;
-    - Archive and Lounge: the day's events (data/days).
-  - **"Which room is yours?":** three questions that end in a room.
-  - **The door:** at the foot of the house; it swings open in 3D to reveal the invite link, a#dsc-join with the event
-    discord_click.
-  - **No requests to Discord:** no widget, no iframe; /privacy says so. Kids mode hides the door (Discord is for 13
-    and over), the footer's Discord icon and /community's band.
-  - make-discord.js refuses an invite that is not discord.gg/… or discord.com/invite/…. Re-run it after the head
-    snippets change and after a build: it reads DAYS_V from index. scripts/tests/discord.js.
-  - **Entry points: the home page and the footer only** (the owner, 12 Dec 2026: "I told you just to create an entry link at the homepage … nothing else", then "put it in the footer as well"): the home page's invite card under the globe (aside.home-dsc in the hero's right column, a second grid row on wide screens, so the globe keeps its square; "Join the server" to the invite, which make-discord.js keeps in step with discord.json, and "Walk through the rooms first" to /discord; the owner's screenshot asked for it there) and the footer's Discord icon beside Facebook and Instagram (a.footer-discord), both hidden in Kids mode. No line in the footer's columns, no band on /community, no card on Explore Everything; the site search row and the sitemap entry stay (they are no links on a page). Do not add more.
+## Discord, True or False?, the social kit (12 Dec 2026)
+The user: "This is our discord server. Make an attractive and fun interactive … It shouldn't be a typical invite link popup. Secondly,
+plan something to increase clicks for the website." Answers: a permanent invite, no auto-posting, the click plan left to the editor.
+- **Discord, as it stands:** an invite card in the home page's hero, under the globe (aside.home-dsc: the Institute's mark,
+  "You are invited to join", a line, three channel chips and "Join the server"), and the Discord icon among the footer's
+  social links (shared-nav.js a.footer-discord). Both link the permanent invite https://discord.gg/MgM4wdTawP directly
+  (target _blank, data-ga discord_click with data-ga-src home or footer; written in index and shared-nav.js: change both).
+  Hidden in Kids mode (Discord is for 13 and over). Nothing loads from Discord; /privacy says so. scripts/tests/discord-entry.js.
+- **What was built and taken out the same day, at the owner's word:** /discord, "The House on Discord" (the server drawn
+  as an SVG house of eight rooms with a daily prompt from the site in each, a quiz and a door), first linked from the footer,
+  its Institute column, /community and Explore Everything. The owner: "I told you just to create an entry link at the homepage
+  … nothing else", then "put it in the footer as well", then "Put a discord invite window under the globe in the empty space"
+  and "get rid of the house on discord page". /discord now answers 301 to the home page (root .htaccess). Its tools and
+  files are in git history (commit e8448682ee). Never name server members; do not add more Discord entry points unasked.
 - **True or False?** (/games#truth, the 20th daily game; #1 = 12 Dec 2026):
   - **The day:** five statements, the same for everyone. A false one is a myth's claim (verdict False or Mostly false;
     NOSTATE keeps the hateful forgeries out). A true one is a myth page's takeaway (t) of up to 170 characters, with no

@@ -7132,73 +7132,7 @@ html[data-kids="1"] .wd-rough { display: none; }
 [data-kids="1"] .myth-scale i.on { background: var(--gold); }
 @media print { .myth-scale { display: none; } .myth-verdict { border: 1px solid #999; background: none; } }
 
-/* ── The House on Discord (/discord, Dec 2026; make-discord.js, discord.js): the server's rooms as the rooms of a house.
-   A room lights when chosen (.is-on), the lantern walks to it, the panel shows its channels and the day's prompt; the
-   front door swings open on the invite. Kids mode shows a note in place of the door. */
-:root { --dsc-sky-a: #0b1022; --dsc-sky-b: #1a1830; }
-:root[data-theme="light"] { --dsc-sky-a: #dfe6ef; --dsc-sky-b: #f1ead9; }
-.dsc-wrap { max-width: 1120px; }
-.dsc-stage { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; align-items: start; margin: 8px 0 36px; }
-.dsc-figure { margin: 0; }
-.dsc-house { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--border); }
-.dsc-roof { fill: rgba(var(--gold-rgb), 0.10); stroke: var(--gold); stroke-width: 2; stroke-linejoin: round; }
-.dsc-body { fill: var(--surface); stroke: rgba(var(--gold-rgb), 0.55); stroke-width: 2; }
-.dsc-ground { fill: rgba(var(--gold-rgb), 0.12); }
-.dsc-chimney { fill: var(--surface); stroke: rgba(var(--gold-rgb), 0.55); stroke-width: 2; }
-.dsc-stars circle { fill: var(--gold); opacity: 0.55; animation: dsc-twinkle 3.2s ease-in-out infinite; }
-.dsc-stars circle:nth-child(2n) { animation-delay: 1.4s; }
-@keyframes dsc-twinkle { 50% { opacity: 0.15; } }
-.dsc-room { cursor: pointer; outline: none; }
-.dsc-wall { fill: var(--bg); stroke: var(--border); stroke-width: 2; transition: stroke 0.2s; }
-.dsc-glow { fill: var(--gold); opacity: 0; transition: opacity 0.35s; pointer-events: none; }
-.dsc-furn { fill: none; stroke: var(--gold); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.6; transition: opacity 0.3s; }
-.dsc-label { fill: var(--text); font-family: var(--font-ui); font-size: 19px; font-weight: 600; letter-spacing: 0.02em; pointer-events: none; }
-.dsc-room:hover .dsc-glow { opacity: 0.07; }
-.dsc-room:hover .dsc-furn, .dsc-room.is-on .dsc-furn { opacity: 1; }
-.dsc-room.is-on .dsc-glow { opacity: 0.17; }
-.dsc-room.is-on .dsc-wall, .dsc-room:focus-visible .dsc-wall { stroke: var(--gold); stroke-width: 3; }
-.dsc-lantern { transition: transform 0.65s cubic-bezier(.3,.7,.2,1); pointer-events: none; }
-.dsc-lantern-core { fill: var(--gold); }
-.dsc-hint { font-family: var(--font-ui); font-size: 14px; color: var(--muted); margin-top: 8px; }
-.dsc-panel { position: sticky; top: 84px; padding: 22px 22px 18px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
-.dsc-panel-k { font-family: var(--font-ui); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 0 0 4px; }
-.dsc-panel-h { font-size: 26px; margin: 0 0 6px; color: var(--gold); }
-.dsc-panel-l { margin: 0 0 14px; color: var(--text); }
-.dsc-chips { list-style: none; margin: 0 0 14px; padding: 0; }
-.dsc-chips li { margin: 0 0 8px; line-height: 1.4; }
-.dsc-chip { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-ui); font-size: 14px; font-weight: 600; padding: 3px 10px; border-radius: 6px; background: rgba(var(--gold-rgb), 0.12); color: var(--text); }
-.dsc-chip-ic { color: var(--gold); font-weight: 700; }
-.dsc-chip-l { font-size: 15px; color: var(--muted); }
-.dsc-prompt { border-top: 1px solid var(--border); padding-top: 14px; margin-top: 4px; }
-.dsc-prompt-k { font-family: var(--font-ui); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin: 0 0 6px; }
-.dsc-prompt-q { font-size: 18px; margin: 0 0 8px; color: var(--text); }
-blockquote.dsc-prompt-q { font-style: italic; }
-.dsc-prompt-a { font-family: var(--font-ui); font-size: 14px; font-weight: 600; color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
-.dsc-prompt-ch { font-family: var(--font-ui); font-size: 14px; color: var(--muted); margin: 10px 0 0; }
-.dsc-to-door { margin-top: 14px; font-family: var(--font-ui); font-size: 14px; font-weight: 600; color: var(--gold); background: none; border: 1px solid rgba(var(--gold-rgb), 0.6); border-radius: 999px; padding: 7px 16px; cursor: pointer; }
-.dsc-quiz-box { border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; background: var(--surface); max-width: 720px; }
-.dsc-quiz-step { font-family: var(--font-ui); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
-.dsc-quiz-q { font-size: 21px; margin: 0 0 14px; }
-.dsc-quiz-res { font-size: 28px; color: var(--gold); margin: 0 0 6px; font-family: var(--font-display, inherit); }
-.dsc-quiz-opts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
-.dsc-quiz-opts button { font-family: var(--font-ui); font-size: 15px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--field-border, var(--border)); background: var(--bg); color: var(--text); cursor: pointer; min-height: 40px; }
-.dsc-quiz-opts button:hover, .dsc-quiz-opts button:focus-visible { border-color: var(--gold); color: var(--gold); }
-.dsc-door-sec { margin: 40px 0; }
-.dsc-door-wrap { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
-.dsc-doorway { position: relative; width: 210px; height: 300px; perspective: 900px; border-radius: 105px 105px 6px 6px; background: radial-gradient(circle at 50% 40%, rgba(var(--gold-rgb), 0.35), rgba(var(--gold-rgb), 0.05) 70%); box-shadow: inset 0 0 0 6px rgba(var(--gold-rgb), 0.5); display: flex; align-items: center; justify-content: center; }
-.dsc-join { font-family: var(--font-ui); font-size: 16px; font-weight: 700; color: var(--bg); background: var(--gold); border-radius: 999px; padding: 11px 18px; text-align: center; text-decoration: none; max-width: 170px; }
-.dsc-door { position: absolute; inset: 6px; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 99px 99px 4px 4px; }
-.dsc-door-leaf { position: absolute; inset: 0; border-radius: 99px 99px 4px 4px; transform-origin: left center; transition: transform 0.85s cubic-bezier(.4,.1,.2,1); background: linear-gradient(90deg, #4a2c16, #6b4122 45%, #4a2c16); box-shadow: inset 0 0 0 10px rgba(0, 0, 0, 0.18), inset 0 0 0 12px rgba(var(--gold-rgb), 0.35); display: flex; align-items: flex-end; justify-content: center; }
-.dsc-knocker { position: absolute; top: 48%; right: 26px; width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--gold); }
-.dsc-door-word { margin-bottom: 26px; font-family: var(--font-ui); font-size: 14px; font-weight: 700; letter-spacing: 0.06em; color: #f3dfa6; }
-.dsc-doorway.is-open .dsc-door-leaf { transform: rotateY(-108deg); }
-.dsc-doorway.is-open .dsc-door { pointer-events: none; }
-.dsc-doorway.is-open .dsc-door-word, .dsc-doorway.is-open .dsc-knocker { opacity: 0; transition: opacity 0.2s; }
-.dsc-door-note { max-width: 460px; color: var(--muted); }
-.dsc-kids-note { display: none; }
-[data-kids="1"] .dsc-door-wrap { display: none; }
-[data-kids="1"] .dsc-kids-note { display: block; }
-/* the home page's one entry to /discord (12 Dec 2026): an invite card under the globe, in the hero's right column. On wide
+/* the home page's Discord invite (12 Dec 2026): an invite card under the globe, in the hero's right column. On wide
    screens the text spans both rows and the globe takes what the card leaves (row 1fr), so the globe keeps its square. */
 @media (min-width: 901px) { .home-hero { grid-template-rows: 1fr auto; row-gap: 20px; } .home-hero > .home-hero-text { grid-row: 1 / span 2; } .home-hero > .home-map { grid-column: 2; grid-row: 1; } .home-hero > .home-dsc { grid-column: 2; grid-row: 2; align-self: start; } }
 .home-dsc { max-width: 520px; width: 100%; justify-self: center; padding: 16px 18px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); box-shadow: 0 6px 22px rgba(0, 0, 0, 0.18); }
@@ -7213,17 +7147,7 @@ blockquote.dsc-prompt-q { font-style: italic; }
 .hdsc-act { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
 .hdsc-join { font-family: var(--font-ui); font-size: 15px; font-weight: 700; color: #fff; background: #4752c4; border-radius: 6px; padding: 9px 18px; text-decoration: none; }
 .hdsc-join:hover, .hdsc-join:focus-visible { background: #3c45a5; }
-.hdsc-walk { font-family: var(--font-ui); font-size: 14px; font-weight: 600; color: var(--gold); text-decoration: none; }
-.hdsc-walk:hover { text-decoration: underline; }
 [data-kids="1"] .home-dsc, [data-kids="1"] .footer-discord { display: none; }   /* Discord is for 13 and over */
-.dsc-all { margin-top: 30px; }
-.dsc-room-text { margin: 0 0 18px; }
-.dsc-room-text h3 { margin: 0 0 4px; font-size: 20px; }
-.dsc-room-text p { margin: 0 0 8px; }
-@media (max-width: 860px) { .dsc-stage { grid-template-columns: 1fr; } .dsc-panel { position: static; } }
-@media (max-width: 560px) { .dsc-label { font-size: 30px; } .dsc-doorway { width: 180px; height: 260px; } }
-@media (prefers-reduced-motion: reduce) { .dsc-stars circle { animation: none; } .dsc-lantern, .dsc-door-leaf { transition: none; } }
-@media print { .dsc-stage, .dsc-quiz, .dsc-door-sec { display: none; } }
 
 /* ── Looks (html[data-skin], Nov 2026): a second attribute beside data-theme that only redefines the colour tokens, so
    every look has a dark and a light side and every [data-theme] rule keeps working. Set before first paint by the head

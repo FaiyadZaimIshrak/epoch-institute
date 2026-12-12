@@ -9,7 +9,7 @@ ErrorDocument 410 /404.html
 # Serve extensionless files as HTML. ExpiresByType (below) never reaches them, as it goes by the type before
 # ForceType: without this header browsers guessed a freshness of their own and could show an old page for hours after a
 # deploy. Revalidated like every other page.
-<FilesMatch "^(index|about|research|research-series|profiles|community|contributors|dataset|explorer|connections|atlas|quiz|contact|start|games|kids|search|timeline|passport|weekly|past-games|discord|discover|now|today|write|faiths|flashcards|race|inventions|governance|religions|journeys|new|compare|today-card|privacy|terms|method|corrections|support|advent|findings)$">
+<FilesMatch "^(index|about|research|research-series|profiles|community|contributors|dataset|explorer|connections|atlas|quiz|contact|start|games|kids|search|timeline|passport|weekly|past-games|discover|now|today|write|faiths|flashcards|race|inventions|governance|religions|journeys|new|compare|today-card|privacy|terms|method|corrections|support|advent|findings)$">
   ForceType text/html
   <IfModule mod_headers.c>
     Header set Cache-Control "public, max-age=0"
@@ -41,6 +41,8 @@ AddType font/woff2 .woff2
   RewriteRule ^empire/([a-z0-9-]+)\.html$ /empire/$1 [R=301,L]
   RewriteRule ^epoch-institute-empire-dataset\.(csv|json)$ /epoch-institute-power-curves.$1 [R=301,L]
   RewriteRule ^(encyclopedia|state|today-in-history|countries|centuries|paths|speeches|years|people|teachers|societies|songs|credits|worlds|empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths)$ /$1/ [R=301,L]
+  # /discord (the House on Discord, 12 Dec 2026, removed the same day at the owner's wish): the invite is on the home page
+  RewriteRule ^discord$ / [R=301,L]
   # the subject hubs are /explore/<subject>; the folder itself has no page
   RewriteRule ^explore/?$ /research [R=301,L]
   RewriteRule ^essays/?$ /research-series [R=301,L]

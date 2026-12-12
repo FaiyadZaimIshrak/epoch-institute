@@ -14,7 +14,7 @@
   var Y = now.getUTCFullYear(), ago = function (y) { return Y - y - (y < 0 ? 1 : 0); };
   $('td-date').textContent = now.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
-  // ── the myth of the day: the same as /discord's Debate Room (DAY * 7 + 1 of the pool), only those for children in
+  // ── the myth of the day: DAY * 7 + 1 of the pool, only those for children in
   // Kids mode; the question only, so the verdict is read on its page
   (function () {
     var pool = (window.TODAY_MYTHS || []).filter(function (m) { return !kids || m[2]; }), m = pool.length ? pool[(Q * 7 + 1) % pool.length] : null;
