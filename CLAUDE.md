@@ -4669,7 +4669,7 @@ The user: "This is our discord server. Make an attractive and fun interactive �
 popup. Secondly, plan something to increase clicks for the website." Answers: a permanent invite (https://discord.gg/
 MgM4wdTawP), no auto-posting, the click plan left to the editor.
 - **/discord** (hand page, written by scripts/tools/make-discord.js [--check] from /weekly's head; nav key community;
-  .htaccess, deploy.sh PAGES, split-css HAND, the sitemap list, SEARCH_PAGES, the hub card "discord" in The Institute,
+  .htaccess, deploy.sh PAGES, split-css HAND, the sitemap list, SEARCH_PAGES,
   llms.txt):
   - **The house:** the server as an inline-SVG house of eight rooms, one room for each Discord category. The rooms and
     channels come from scripts/discord.json, the editor's: the invite, rooms, channels and a line for each.
@@ -4689,7 +4689,7 @@ MgM4wdTawP), no auto-posting, the click plan left to the editor.
     and over), the footer's Discord icon and /community's band.
   - make-discord.js refuses an invite that is not discord.gg/… or discord.com/invite/…. Re-run it after the head
     snippets change and after a build: it reads DAYS_V from index. scripts/tests/discord.js.
-  - Entry points: the footer's social icons (a.footer-discord), FOOT_MORE in The Institute, /community (#discord-band).
+  - **Entry points: the home page and the footer only** (the owner, 12 Dec 2026: "I told you just to create an entry link at the homepage … nothing else", then "put it in the footer as well"): the home page's band before the newsletter (section.home-discord, a.hdsc) and the footer's Discord icon beside Facebook and Instagram (a.footer-discord), both hidden in Kids mode. No line in the footer's columns, no band on /community, no card on Explore Everything; the site search row and the sitemap entry stay (they are no links on a page). Do not add more.
 - **True or False?** (/games#truth, the 20th daily game; #1 = 12 Dec 2026):
   - **The day:** five statements, the same for everyone. A false one is a myth's claim (verdict False or Mostly false;
     NOSTATE keeps the hateful forgeries out). A true one is a myth page's takeaway (t) of up to 170 characters, with no
