@@ -11,12 +11,17 @@ const argv = process.argv.slice(2), dir = argv.find(a => !a.startsWith('--')), W
 const held = [];
 const DROP = new Set(((argv.find(a => a.startsWith('--drop=')) || '').slice(7)).split(',').filter(Boolean));
 if (!dir) { console.error('usage: check-more.js <round dir> [--write] [--drop=…]'); process.exit(1); }
-const HEADS = ['Early life and background', 'Career', 'Reign', 'In office', 'Works and ideas', 'Death and legacy', 'Background', 'Course of events', 'Terms', 'Aftermath and significance', 'Setting', 'History', 'The place today', 'Origins', 'Organisation and way of life', 'Legacy', 'Contents', 'What it is', 'How it was used', 'Reception and legacy', 'Discovery and study'];
+const HEADS = ['Early life and background', 'Career', 'Reign', 'In office', 'Works and ideas', 'Death and legacy', 'Background', 'Course of events', 'Terms', 'Aftermath and significance', 'Setting', 'History', 'The place today', 'Origins', 'Organisation and way of life', 'Legacy', 'Contents', 'What it is', 'How it was used', 'Reception and legacy', 'Discovery and study',
+  // the state pages told in more detail (scripts/states/MORE-STATES.md, Dec 2026)
+  'Rulers', 'Economy and trade', 'Wars and treaties', 'Religion and culture', 'The end of the state'];
 const HYPE = /\b(famous|famously|iconic|fascinating|legendary|renowned|celebrated|remarkable|stunning|magnificent|greatest|incredible|amazing)\b/i;
 const MONTH = 'January|February|March|April|May|June|July|August|September|October|November|December';
 const NOTNAME = new RegExp('^(?:' + MONTH + '|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|BCE|CE|The|In|On|At|By|After|Before|During|Under|From|When|His|Her|Its|Their|This|These|Those|Some|Many|Most|Both|Among|Although|While|Since|Later|Early|Modern|Western|Eastern|Northern|Southern)$');
 const fold = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[ʻʼ’‘'`]/g, "'").replace(/[–—‑]/g, '-').toLowerCase();
 const E = new Function(fs.readFileSync(path.join(R, 'encyclopedia-data.js'), 'utf8') + ';return ENCYCLOPEDIA')(), by = {}; for (const e of E) by[e.slug] = e;
+// a wave folder holding a file STATES is of state pages told in more detail (scripts/states/MORE-STATES.md, Dec 2026):
+// no entry to look up, and --write gathers into scripts/state-more/<first character>.json {id: {t: article, s: sections}}
+const STATES = fs.existsSync(path.join(dir, 'STATES'));
 const all = {}; let n = 0, bad = 0, skipped = 0, words = 0;
 // --batch=batch-3.tsv: only that batch's entries (a writer checking its own work), and those of them not yet written
 const BATCH = (argv.find(a => a.startsWith('--batch=')) || '').slice(8), ONLY = BATCH ? new Set(fs.readFileSync(path.join(dir, BATCH), 'utf8').split(/\r?\n/).filter(Boolean).map(l => l.split('\t')[0])) : null;
@@ -26,7 +31,7 @@ for (const f of fs.readdirSync(path.join(dir, 'out')).filter(x => x.endsWith('.j
   try { o = JSON.parse(fs.readFileSync(path.join(dir, 'out', f), 'utf8')); } catch (x) { console.log(slug + ': NOT JSON'); bad++; continue; }
   if (o.skip) { skipped++; console.log(slug + ': skipped by the writer: ' + o.skip); continue; }
   if (DROP.has(slug)) { skipped++; continue; }
-  n++; const e = by[slug]; if (!e) out.push('no such entry');
+  n++; const e = STATES ? null : by[slug]; if (!e && !STATES) out.push('no such entry');
   if (o.slug !== slug) out.push('slug ' + o.slug);
   const secs = o.sections || []; if (secs.length < 2 || secs.length > 3) out.push(secs.length + ' sections');
   const seen = new Set(); let w = 0; const txt = [];
@@ -60,7 +65,14 @@ for (const f of fs.readdirSync(path.join(dir, 'out')).filter(x => x.endsWith('.j
   all[slug] = secs.map(s => [s.h, s.p]);
 }
 console.log(n + ' entries, ' + words + ' words, ' + skipped + ' skipped, ' + bad + ' with something to read');
-if (WRITE) {
+if (WRITE && STATES) {
+  const T = {}; for (const l of fs.readFileSync(path.join(dir, 'list.tsv'), 'utf8').split(/\r?\n/)) { const [a, b] = l.split('\t'); if (a) T[a] = b; }
+  const SD = path.join(R, 'scripts', 'state-more'); fs.mkdirSync(SD, { recursive: true }); const byC = {};
+  for (const [id, secs] of Object.entries(all)) { const c = id[0], p = path.join(SD, c + '.json'); if (!byC[c]) byC[c] = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; byC[c][id] = { t: T[id] || '', s: secs }; }
+  for (const [c, o] of Object.entries(byC)) { const k = Object.keys(o).sort(), x = {}; for (const id of k) x[id] = o[id]; fs.writeFileSync(path.join(SD, c + '.json'), JSON.stringify(x, null, 1) + '\n'); }
+  console.log('scripts/state-more/: ' + Object.keys(all).length + ' gathered');
+  if (CLEAN) { fs.writeFileSync(path.join(dir, 'held.tsv'), held.join('\n') + (held.length ? '\n' : '')); console.log(held.length + ' held (held.tsv)'); }
+} else if (WRITE) {
   const total = require('./more-store').merge(all); console.log('scripts/entry-more/: ' + Object.keys(all).length + ' gathered, ' + total + ' entries in all');
   if (CLEAN) { fs.writeFileSync(path.join(dir, 'held.tsv'), held.join('\n') + (held.length ? '\n' : '')); console.log(held.length + ' held (held.tsv)'); }
 }

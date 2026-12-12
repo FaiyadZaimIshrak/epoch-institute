@@ -4657,6 +4657,103 @@ conspiracy theories only (nothing on living people or present-day politics); a f
   (New until 11 Jan); Faiths Side by Side moved to the footer's Ideas column (FOOT_MORE) so the column stays at eight.
   scripts/tests/myths.js.
 - **Next waves:** about 460 harvested claims wait in claims.tsv; the six skips need a second article each.
+- **Questions (12 Dec 2026):** scripts/kinds/myths1/questions.tsv (the editor's: name TAB the question a reader types,
+  "Did Vikings wear horned helmets?"). make-myth-links.js checks it and appends MYTH_Q to scripts/myth-links.js.
+  generator.html puts the question above the verdict badge (p.myth-q). It also opens the meta description with it,
+  followed by a short answer word (Yes, Mostly, Partly, Not proven, Mostly not, No) and the verdict fact, cut within 160.
+  A new myth needs its question here, or the build stops. Myth posters print "Verdict: <word>" under the claim
+  (make-posters.js), since a poster travels without its page.
+
+## The House on Discord, True or False?, the social kit (12 Dec 2026)
+The user: "This is our discord server. Make an attractive and fun interactive … It shouldn't be a typical invite link
+popup. Secondly, plan something to increase clicks for the website." Answers: a permanent invite (https://discord.gg/
+MgM4wdTawP), no auto-posting, the click plan left to the editor.
+- **/discord** (hand page, written by scripts/tools/make-discord.js [--check] from /weekly's head; nav key community;
+  .htaccess, deploy.sh PAGES, split-css HAND, the sitemap list, SEARCH_PAGES, the hub card "discord" in The Institute,
+  llms.txt):
+  - **The house:** the server as an inline-SVG house of eight rooms, one room for each Discord category. The rooms and
+    channels come from scripts/discord.json, the editor's: the invite, rooms, channels and a line for each.
+  - **What is left out:** the private moderation category and every member's name (the member list shows the owner's
+    own name).
+  - **discord.js** (?v= its hash): a room is a button (click, Enter, arrow keys move the lantern). Its panel shows the
+    channels and today's prompt from the site, picked by the UTC day:
+    - Debate Room: the myth of the day, DAY * 7 + 1 of the myth pool, the same pick as /today;
+    - Library: a quotation;
+    - Thinking Room and Late Night: an essay;
+    - Common Room: a daily game;
+    - Archive and Lounge: the day's events (data/days).
+  - **"Which room is yours?":** three questions that end in a room.
+  - **The door:** at the foot of the house; it swings open in 3D to reveal the invite link, a#dsc-join with the event
+    discord_click.
+  - **No requests to Discord:** no widget, no iframe; /privacy says so. Kids mode hides the door (Discord is for 13
+    and over), the footer's Discord icon and /community's band.
+  - make-discord.js refuses an invite that is not discord.gg/… or discord.com/invite/…. Re-run it after the head
+    snippets change and after a build: it reads DAYS_V from index. scripts/tests/discord.js.
+  - Entry points: the footer's social icons (a.footer-discord), FOOT_MORE in The Institute, /community (#discord-band).
+- **True or False?** (/games#truth, the 20th daily game; #1 = 12 Dec 2026):
+  - **The day:** five statements, the same for everyone. A false one is a myth's claim (verdict False or Mostly false;
+    NOSTATE keeps the hateful forgeries out). A true one is a myth page's takeaway (t) of up to 170 characters, with no
+    leading pronoun.
+  - **After each answer:** the verdict, why, and the myth's page.
+  - **The tool:** scripts/tools/make-true-false.js (run by build-pages.ps1 after make-battle-game.js) deals
+    scripts/true-false.tsv, APPEND only, to 31 Oct 2027. No claim comes back within 25 days and no fact within 60. It
+    writes truth-data.js (TRUTH {d0, m, s, p}) and TRUTH_SRC.
+  - **Kids mode:** deals its own five in the browser from the myths marked for children (truth-k<n>).
+  - **Wired like the other daily games:** tab, lobby card (New until 12 Jan), /today row, My Week column, /past-games
+    calendar, My Passport (20 games). The home page's Today's Puzzles shows it in the Crossword's place; the
+    Crossword stays in the lobby.
+  - games.js?v=28, passport.js?v=18; scripts/tests/true-false.js.
+- **Myth of the day on /today** (section#td-myth-sec): make-today.js embeds TODAY_MYTHS [question, address, kids].
+  Only the question is shown, so the verdict is read on its page.
+- **The weekly social kit:** scripts/social/make-kit.js [--week=<Monday>] writes seven Facebook and Instagram posts to
+  Documents\epoch-social\<monday>\, outside the repository, and posts nothing.
+  - Each post has the site's poster, a 1080 square drawn in Edge, and captions whose links carry UTM tags (before any #).
+  - discord.md holds the week's question for #controversial-questions.
+  - docs/SOCIAL.md is the owner's guide.
+- **Not built:** "Myths about this" on day pages (myths are dated by years, rarely by a day). The snippet rewrites wait
+  for the owner's next 28-day Search Console export (gsc-report.js, then the label rules, then gsc-compare.js four
+  weeks later).
+
+
+## Search position round (12 Dec 2026; the 28-day export of 12 Dec)
+- **What the export showed** (13 Nov to 10 Dec; kept in the owner's Documents\search-export\2026-12-12 with
+  report.md and compare.md, never in the repository):
+  - **Clicks:** 4,481 in the first two weeks, 7,747 in the last two, about 900 a day at the end. Phones click at
+    0.26%, desktop at 0.07%.
+  - **Impressions:** 12.4 million, mostly not people. 54 exact-name desktop queries carry 2.4 million impressions and
+    88 clicks: the rank-tracker pattern seen on 12 Nov. Click rates by page cannot be read through that noise.
+  - **Titles are not the bottleneck:** the pages shown already have clear titles. Position (7 to 9) is the lever, so
+    the plan's snippet rewrite was not done.
+  - The www addresses in the report already answer 301 to the bare domain (root .htaccess).
+- **The subject's main page on its entry** (build-pages.ps1 $mainBox, a.enc-main): an entry whose subject has a
+  profile (ENC_LINKS.self) or a state page of its own (enc-states "p") names it in a box under the title, with the
+  profile's emblem. Until then it was a foot line at three quarters of the page ("Full profile: …"), and Google
+  ranked the entry above the fuller profile: searches for Pataliputra and Goryeo landed on the entries.
+  - The gold links of every text still point to the entries, never to the profiles. Measure, by the next export,
+    whether the profiles rise before changing that site-wide.
+- **State pages told in more detail** (pilot smore1):
+  - **Why:** 117 of the 119 state pages in the export have no encyclopedia entry and rank on their own, on about 350
+    words.
+  - **How:** scripts/states/MORE-STATES.md is the writers' brief, read with the entries' MORE-GUIDE.md and
+    MORE-WRITER.md (headings History, Rulers, Organisation and way of life, Economy and trade, Wars and treaties,
+    Religion and culture, The end of the state, Legacy). A wave folder holding a file named STATES puts
+    scripts/entries/check-more.js in state mode: it looks up no entry, and with --write --clean it gathers into
+    scripts/state-more/<first character>.json {id: {t: the article, s: [[heading, [paragraphs]]]}}.
+  - **On the page:** build-pages.ps1 ($SMORE) shows the text under the state's own three paragraphs
+    (section.st-more.enc-more, h2.st-more-h), gold-linked by LinkDesc with the state's years as context, with
+    MoreUnlink, the source line linking the article, and hidden in Kids mode.
+  - **Finding the articles:** geo-qids.tsv to the enwiki sitelink, resolve-titles.js for the states without an item.
+    A sitelink can be another subject: Bali-Nyonga's item is the Indonesian Bali Kingdom, Sipsong Panna's the modern
+    prefecture, Tagant's the plateau; the writers skip such articles.
+  - **The pilot:** 95 articles fetched, 77 of 300 words or more, 72 gathered (27,400 words). Skipped: Bali-Nyonga,
+    Hindol, Nagar and Patna (nothing to add), and Puruhá, dropped by the editor (its article tells the people after
+    the conquest, not the chiefdom of 800–1470). The work folder is %LOCALAPPDATA%\epoch-tools\smore1.
+  - **Measure:** in the next export, compare these 72 with the other state pages, as the control group.
+  - **Leads for the data check:** scripts/states/more-notes/smore1.tsv holds the writers' 180 notes, 112 of them
+    places where the article and our state page disagree (the Confederation of the Equator's executions, Yaqub
+    Shpata killed or defeated, British New Guinea ending in 1902 or 1906 …). Some are the page's mistakes: each needs
+    a second source before a state text is changed. Three were checked the same day and the page was right each time: the Portuguese article records 31 death sentences and several executions after the Confederation of the Equator, Yaqub Spata's own article his capture and execution in 1416, and British New Guinea kept its name under Australian rule until Papua in 1906. Most of the other notes are not contradictions: our page says more than the article.
+- scripts/tests/main-pages.js checks the box on every profiled entry and the longer text on every pilot state.
 
 ## Pages the Epoch Battles game waits for (wave eb1, 11 Dec 2026)
 The game in E:\epoch-battles links every item to a page of the site, and its tools/import-institute.mjs writes

@@ -16,7 +16,7 @@
 <link rel="canonical" href="https://the-epoch-institute.org/games">
 <meta property="og:type" content="website">
 <meta property="og:title" content="History Games — The Epoch Institute">
-<meta property="og:description" content="Nineteen games for every age: a daily crossword, Connections and Who Said It?, emblem pairs, timelines, the ranks of past societies, a globe hunt, which came first, picture puzzles, word hunts and guess the year.">
+<meta property="og:description" content="Twenty games for every age: a daily crossword, Connections and Who Said It?, emblem pairs, timelines, the ranks of past societies, a globe hunt, which came first, picture puzzles, word hunts and guess the year.">
 <meta property="og:url" content="https://the-epoch-institute.org/games">
 <meta property="og:site_name" content="The Epoch Institute">
 <meta property="og:locale" content="en_GB">
@@ -41,7 +41,7 @@
   <header class="ref-head">
     <span class="hero-ornament"></span>
     <h1 class="research-title">History games</h1>
-    <p class="ref-lede">Nineteen games built from the collection, with real pictures and real dates. No sign-up and nothing to install; your best scores stay in this browser. Younger players will find more in the <a href="/kids">Kids corner</a>, and there is a daily <a href="/quiz">History Quiz</a> too.</p>
+    <p class="ref-lede">Twenty games built from the collection, with real pictures and real dates. No sign-up and nothing to install; your best scores stay in this browser. Younger players will find more in the <a href="/kids">Kids corner</a>, and there is a daily <a href="/quiz">History Quiz</a> too.</p>
     <button type="button" class="gm-sound" id="gm-sound" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="gm-sound-on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="gm-sound-off" d="M16.5 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Sound off</span></button>
   </header>
 
@@ -59,6 +59,7 @@
       <li><a class="gm-lc" href="#cipher" data-g="cipher" data-new="2026-12-08"><span class="gm-lc-ic" aria-hidden="true">&#9919;</span><span class="gm-lc-t">Quote Cipher</span><span class="gm-lc-d">A quotation with its letters swapped for others: work out the words and who said them.</span><span class="gm-lc-s">Today&rsquo;s cipher is waiting</span></a></li>
       <li><a class="gm-lc" href="#whose" data-g="whose" data-new="2026-12-23"><span class="gm-lc-ic" aria-hidden="true">&#9787;</span><span class="gm-lc-t">Whose Life?</span><span class="gm-lc-d">One great life in five clues, the hardest first: how soon can you name it?</span><span class="gm-lc-s">Today&rsquo;s life is waiting</span></a></li>
       <li class="gm-nokids"><a class="gm-lc" href="#battle" data-g="battle" data-new="2026-12-24"><span class="gm-lc-ic" aria-hidden="true">&#9876;</span><span class="gm-lc-t">Which Battle Is This?</span><span class="gm-lc-d">A battle&rsquo;s field in motion with every name taken off: how soon can you tell which it is?</span><span class="gm-lc-s">Today&rsquo;s battle is waiting</span></a></li>
+      <li><a class="gm-lc" href="#truth" data-g="truth" data-new="2027-01-12"><span class="gm-lc-ic" aria-hidden="true">&#10003;</span><span class="gm-lc-t">True or False?</span><span class="gm-lc-d">Five claims about the past: which are true and which are myths?</span><span class="gm-lc-s">Today&rsquo;s five are waiting</span></a></li>
     </ul>
     <h2 class="gm-lobby-h">Play any time</h2>
     <ul class="gm-lcs">
@@ -95,6 +96,7 @@
     <button class="gm-tab" id="tab-cipher" role="tab" aria-selected="false" aria-controls="game-cipher" tabindex="-1"><span class="gm-tab-ic" aria-hidden="true">&#9919;</span><span class="gm-tab-t">Quote Cipher</span></button>
     <button class="gm-tab" id="tab-whose" role="tab" aria-selected="false" aria-controls="game-whose" tabindex="-1"><span class="gm-tab-ic" aria-hidden="true">&#9787;</span><span class="gm-tab-t">Whose Life?</span></button>
     <button class="gm-tab gm-nokids" id="tab-battle" role="tab" aria-selected="false" aria-controls="game-battle" tabindex="-1"><span class="gm-tab-ic" aria-hidden="true">&#9876;</span><span class="gm-tab-t">Which Battle?</span></button>
+    <button class="gm-tab" id="tab-truth" role="tab" aria-selected="false" aria-controls="game-truth" tabindex="-1"><span class="gm-tab-ic" aria-hidden="true">&#10003;</span><span class="gm-tab-t">True or False?</span></button>
   </div>
 
   <!-- Emblem Pairs -->
@@ -401,6 +403,20 @@
     </div>
     <p class="gm-conn-more"><label>Play another <select id="battle-pick"></select></label></p>
   </section>
+  <section class="gm-game" id="game-truth" role="tabpanel" aria-labelledby="tab-truth" hidden>
+    <div class="gm-head">
+      <p class="gm-howto">Five statements about the past a day, the same for everyone. Some are true; some are popular myths from <a href="/myths/">Myths and Conspiracies</a>. Choose True or False, then read why.</p>
+    </div>
+    <div class="gm-stats">
+      <span class="gm-stat" id="truth-num"></span>
+      <span class="gm-stat gm-stat-best" id="truth-best"></span>
+    </div>
+    <div class="gm-board gm-said gm-truth">
+      <div id="truth-board"></div>
+      <div class="gm-done" id="truth-done" hidden></div>
+    </div>
+    <p class="gm-conn-more"><label>Play another <select id="truth-pick"></select></label></p>
+  </section>
 </main>
 
 <script>var BORN_SRC = '/born-data.js?v=346664e1b4';</script>
@@ -409,11 +425,12 @@
 <script src="/games-data.js?v=0930a8f456"></script>
 <script src="/connections-data.js?v=c2a926d9c3"></script>
 <script src="/shared-nav.js"></script>
+<script>var TRUTH_SRC = '/truth-data.js?v=dd484a2c';</script>
 <script>var BATTLEQ_SRC = '/battleq-data.js?v=8c8fb110';</script>
 <script>var WHOSE_SRC = '/whose-data.js?v=5e1c99ef';</script>
 <script>var CW_SRC = '/crossword-data.js?v=32af60ac2c', SAID_SRC = '/said-data.js?v=7527ce2ca2', SONGQ_SRC = '/songq-data.js?v=b29491c186', LINE_SRC = '/line-data.js?v=51b7e13096', CIPHER_SRC = '/cipher-data.js?v=c651335308', SIXD_SRC = '/sixdeg-data.js?v=7bb7c56d48';</script>
 <script>var RANKS_SRC = '/ranks-data.js?v=6d0ab3ab45';</script>
-<script src="/games.js?v=27"></script>
+<script src="/games.js?v=28"></script>
 
 </body>
 </html>

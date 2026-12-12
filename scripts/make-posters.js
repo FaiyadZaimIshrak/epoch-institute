@@ -96,7 +96,8 @@ EMPIRES.forEach(e => {
     // Common Era: Early Nok …"): the poster gives the span instead, and the teaser keeps its room
     const own = (pk.facts || []).some(r => r[0] === 'period');
     JOBS.profiles.push({ kind: 'profile', file: slug + '.jpg', name: e.name, kicker: region === e.region ? pk.single + ' · ' + region : region,
-      sub: esc(own ? ctx.profileSpanText(e) : (period || ctx.profileSpanText(e))), tease: firstSentence(EMPIRE_INFO[e.name], 170), emblem: logo ? encodeURI(logo) : '',
+      // a myth's poster gives its verdict under the claim, never the claim alone (a poster travels without its page)
+      sub: e.kind === 'myth' ? 'Verdict: ' + esc(e.verdict) : esc(own ? ctx.profileSpanText(e) : (period || ctx.profileSpanText(e))), tease: firstSentence(EMPIRE_INFO[e.name], 170), emblem: logo ? encodeURI(logo) : '',
       pic: pic ? { src: pic.src, w: pic.w, h: pic.h, top: pic.top } : null, points: [],
       span: e.span ? [e.start, e.end == null ? 2025 : e.end, e.span, ''] : [e.start, e.end == null ? 2025 : e.end, c(e.circa) + yr(e.start), e.end == null ? 'today' : c(e.endCirca) + yr(e.end)],
       url: 'the-epoch-institute.org' + url, credit: pic ? pic.credit : '' });

@@ -57,7 +57,7 @@ let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n
   await p.goto(base + '/'); await p.waitForTimeout(1500); const by = await p.evaluate(() => { const a = document.querySelector('.born-yours a'); a.scrollIntoView({ block: 'center', behavior: 'instant' }); return a.getAttribute('href'); }); ok('home: your birthday line', by === '/today-in-history/#birthday'); await p.waitForTimeout(600); await p.screenshot({ path: path.join(out, 'home-born.png') });
   await p.goto(base + '/passport'); await p.waitForTimeout(1500);
   const pass = await p.evaluate(() => ({ games: [...document.querySelectorAll('#pass-play li')].map(x => x.textContent).filter(t => /^Games/.test(t)), text: document.body.innerText.match(/The long view[^\n]*|Advent[^\n]*/g) }));
-  ok('passport: 2 games played, the two stamps', /2 of 1\d played/.test(pass.games.join()) && pass.text && pass.text.length >= 2, pass);
+  ok('passport: 2 games played, the two stamps', /2 of \d+ played/.test(pass.games.join()) && pass.text && pass.text.length >= 2, pass);
   await ctx.close();
   ok('no script errors', errs.length === 0, errs.slice(0, 3));
   await b.close(); srv.close(); console.log(fails ? fails + ' FAILED' : 'all passed'); process.exit(fails ? 1 : 0);

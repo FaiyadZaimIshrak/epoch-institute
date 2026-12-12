@@ -31,9 +31,14 @@ for (const l of rd('scripts/kinds/myths1/about.tsv').split(/\r?\n/)) {
   }
 }
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
+// each myth as the question readers type (scripts/kinds/myths1/questions.tsv): MYTH_Q, read by generator.html for the myth's
+// meta description and the line under its title
+const MQ = {}; for (const l of rd('scripts/kinds/myths1/questions.tsv').split(/\r?\n/)) { if (!l || l[0] === '#') continue; const [n, q] = l.split('\t'); if (!byName[n]) { console.error('questions.tsv: no myth ' + n); process.exit(1); } if (!/\?$/.test(q || '')) { console.error('questions.tsv: not a question: ' + n); process.exit(1); } MQ[n] = q; }
+for (const m of MYTHS) if (!MQ[m.name]) { console.error('questions.tsv: no question for ' + m.name); process.exit(1); }
 for (const k of Object.keys(links)) links[k].sort((a, b) => a[1].localeCompare(b[1]));
 const js = '// Myths and Conspiracies told about a profile (written by scripts/tools/make-myth-links.js)\nvar MYTH_LINKS = {\n' +
-  Object.keys(links).sort().map(k => '  ' + JSON.stringify(k) + ': ' + JSON.stringify(links[k])).join(',\n') + '\n};\n';
+  Object.keys(links).sort().map(k => '  ' + JSON.stringify(k) + ': ' + JSON.stringify(links[k])).join(',\n') + '\n};\n' +
+  'var MYTH_Q = ' + JSON.stringify(MQ, null, 1) + ';\n';
 const tsv = '# entry slug, myth address slug, myth name, verdict (written by scripts/tools/make-myth-links.js)\n' + ent.sort().join('\n') + '\n';
 const out = [['scripts/myth-links.js', js], ['scripts/myth-entries.tsv', tsv]];
 if (process.argv.includes('--check')) { const old = out.filter(([f, t]) => !fs.existsSync(path.join(R, f)) || rd(f) !== t); if (old.length) { console.log('out of date: ' + old.map(o => o[0]).join(', ')); process.exit(1); } console.log('myth links up to date'); process.exit(0); }

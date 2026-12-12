@@ -14,6 +14,15 @@
   var Y = now.getUTCFullYear(), ago = function (y) { return Y - y - (y < 0 ? 1 : 0); };
   $('td-date').textContent = now.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
+  // ── the myth of the day: the same as /discord's Debate Room (DAY * 7 + 1 of the pool), only those for children in
+  // Kids mode; the question only, so the verdict is read on its page
+  (function () {
+    var pool = (window.TODAY_MYTHS || []).filter(function (m) { return !kids || m[2]; }), m = pool.length ? pool[(Q * 7 + 1) % pool.length] : null;
+    if (!m || !$('td-myth')) { if ($('td-myth-sec')) $('td-myth-sec').hidden = true; return; }
+    $('td-myth').innerHTML = '<a class="td-songc td-mythc" href="' + esc(m[1]) + '"><span class="td-k">Myths and Conspiracies</span><span class="td-hero-t">' + esc(m[0]) + '</span>' +
+      '<span class="td-game-s">The verdict, how it began and how it lives on &rarr;</span></a>';
+  })();
+
   // ── the games ───────────────────────────────────────────────────────────────────────────────────────────────
   var G = {}; try { G = JSON.parse(localStorage.getItem('epoch-games') || '{}') || {}; } catch (e) {}
   var d0 = function (m, d) { return Math.floor(Date.UTC(2026, m, d) / 864e5); }, ones = function (m) { return (m.match(/1/g) || []).length; };
@@ -28,6 +37,7 @@
     ['Quote Cipher', '/games#cipher', 'A quotation in code', d0(10, 14), function (n) { var r = G['cipher-' + n]; return r ? [r.gave ? 'Answer shown' : r.done ? 'Solved' : 'In progress', !!(r.done || r.gave)] : null; }],
     ['Finish the Line', '/games#line', 'Which line of the song comes next?', d0(10, 15), five('line-')],
     ['Whose Life?', '/games#whose', 'A great life in five clues', d0(10, 24), function (n) { var r = G['whose-' + n]; return r && r.g && r.g.length ? [r.done ? (r.w ? 'Found on clue ' + r.g.length : 'Not found') : 'In progress', !!r.done] : null; }],
+    ['True or False?', '/games#truth', 'Five claims: true, or a myth?', d0(11, 12), function (n) { var r = G['truth-' + n]; return r && r.m ? [r.m.length >= 5 ? ones(r.m) + '/5' : 'Begun', r.m.length >= 5] : null; }],
     ['Which Battle Is This?', '/games#battle', 'A battle\u2019s field without its names', d0(10, 27), function (n) { var r = G['battleq-' + n]; return r && r.g && r.g.length ? [r.done ? (r.w ? 'Found on clue ' + r.g.length : 'Not found') : 'In progress', !!r.done] : null; }]
   ];
   var quiz = null; try { quiz = JSON.parse(localStorage.getItem('epoch-quiz') || 'null'); } catch (e) {}

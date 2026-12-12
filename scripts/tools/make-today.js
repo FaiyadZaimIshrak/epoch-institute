@@ -9,6 +9,11 @@ const fs = require('fs'), path = require('path'), crypto = require('crypto'), R 
 const read = f => fs.readFileSync(path.join(R, f), 'utf8'), hash = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10);
 const W = read('weekly'), head = W.slice(0, W.indexOf('</head>')), index = read('index'), now = read('now');
 const DAYS = (index.match(/var DAYS_V\s*=\s*'([0-9a-f]*)'/) || [])[1], NOWV = (now.match(/\/data\/now\.json\?v=([0-9a-f]+)/) || [])[1], NOWJS = (now.match(/\/now\.js\?v=([0-9a-f]+)/) || [])[1];
+// the myths and their questions, for the myth of the day (the same pick as /discord's Debate Room)
+const SD = new Function(read('shared-data.js').replace(/^const /gm, 'var ') + ';return {EMPIRES, toSlug}')();
+const MQ = new Function(read('scripts/myth-links.js') + ';return typeof MYTH_Q === "undefined" ? {} : MYTH_Q')();
+const MYTHS = SD.EMPIRES.filter(e => e.kind === 'myth').map(e => [MQ[e.name] || e.name, '/myths/' + SD.toSlug(e.name), e.kids ? 1 : 0]);
+if (!MYTHS.length) throw new Error('make-today.js: no myths in EMPIRES');
 if (!DAYS || !NOWV || !NOWJS) throw new Error('make-today.js: index has no DAYS_V or /now no versions (run make-now.js first)');
 const T = 'Today at the Institute', D = 'The day in one place: what happened on this day, who was born, the song of the day, the daily quiz and games with your results, and history in the news.';
 const h = head
@@ -53,6 +58,11 @@ const body = `</head>
   <div id="td-song"></div>
 </section>
 
+<section class="now-sec" id="td-myth-sec" aria-labelledby="td-myth-t">
+  <h2 class="ref-sec-title" id="td-myth-t">Myth of the day</h2>
+  <div id="td-myth"></div>
+</section>
+
 <section class="now-sec" id="td-born-sec" aria-labelledby="td-born-t">
   <h2 class="ref-sec-title" id="td-born-t">Born on this day</h2>
   <ul class="td-born" id="td-born"></ul>
@@ -81,7 +91,7 @@ const body = `</head>
 
 <script src="/shared-nav.js"></script>
 <script>initNav('today');</script>
-<script>var TODAY_DAYS_V = '${DAYS}', NOW_SRC = '/data/now.json?v=${NOWV}';</script>
+<script>var TODAY_DAYS_V = '${DAYS}', NOW_SRC = '/data/now.json?v=${NOWV}', TODAY_MYTHS = ${JSON.stringify(MYTHS).replace(/</g, '\\u003c')};</script>
 <script src="/today.js?v=${hash(read('today.js'))}"></script>
 <script src="/now.js?v=${NOWJS}"></script>
 </body>

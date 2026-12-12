@@ -1365,6 +1365,10 @@ $EMORE = @{}; if (Test-Path "$Repo\scripts\entry-more.json") { $emJ = ReadJson "
 # since 16 Nov 2026 (every entry, in waves) they are kept as scripts/entry-more/<first character>.json (more-store.js)
 if (Test-Path "$Repo\scripts\entry-more") { foreach ($emF in (Get-ChildItem "$Repo\scripts\entry-more" -Filter *.json | Sort-Object Name)) { $emJ = ReadJson $emF.FullName; foreach ($emK in $emJ.Keys) { $EMORE[[string]$emK] = $emJ[$emK] } } }
 Say "entries told in more detail: $($EMORE.Count)"
+# state pages told in more detail (12 Dec 2026; scripts/state-more/<first character>.json, written by scripts/states/more-gather.js):
+# id -> {t: the Wikipedia article followed, s: [[heading, [paragraphs]]]}, shown under the state's own history
+$SMORE = @{}; if (Test-Path "$Repo\scripts\state-more") { foreach ($smF in (Get-ChildItem "$Repo\scripts\state-more" -Filter *.json | Sort-Object Name)) { $smJ = ReadJson $smF.FullName; foreach ($smK in $smJ.Keys) { $SMORE[[string]$smK] = $smJ[$smK] } } }
+Say "state pages told in more detail: $($SMORE.Count)"
 # These texts name many people and places the encyclopedia does not have, so a name inside a longer name would link a
 # namesake ("Ali [Adil Shah] II" an 18th-century shah, "[Rumi] Darwaza" the poet, "Free [Democratic Party] of
 # Switzerland" the American party, "[Alexander I] of Macedon" the tsar: about one link in twenty, 12 Nov 2026). A link
@@ -1450,7 +1454,14 @@ foreach ($e in $ENT) {
   }
   $body = New-Object Text.StringBuilder(6000)
   [void]$body.Append('<main id="main" class="enc-page ref-page">' + "`n" + '<div class="enc-wrap">' + "`n" + $crumb[0] + "`n" + '<article class="enc-article">' + "`n")
-  [void]$body.Append('<header><p class="enc-kicker">' + $kicker + '</p><h1 class="enc-title">' + (Hx $e.name) + '</h1>' + $(if ($meta.Count) { '<p class="enc-meta">' + ($meta -join ' · ') + '</p>' } else { '' }) + "</header>`n")
+  # the subject's main page (12 Dec 2026): Google ranked the entry above the fuller profile, which the entry named only in
+  # a line at its foot; now a box under the title names it (the profile's emblem, or the state page)
+  $ownSt = if ($ESP) { $ESP[$e.slug] } else { $null }; $mainBox = ''
+  if ($ownSt -and $NODE.ContainsKey([string]$ownSt)) { $mainBox = '<a class="enc-main" href="' + (StateUrl $NODE[[string]$ownSt]) + '"><span class="enc-main-t"><b>State page</b><i>Its history, rulers, lineage and connections &rarr;</i></span></a>' }
+  elseif ($SELFP.ContainsKey($e.slug) -and $INVPROF.ContainsKey($SELFP[$e.slug])) {
+    $mbN = $SELFP[$e.slug]; $mbLogo = if ([IO.File]::Exists("$Repo\logos\thumbs\$mbN.png")) { '<img src="/logos/thumbs/' + [Uri]::EscapeDataString($mbN) + '.png" alt="" width="44" height="44">' } else { '' }
+    $mainBox = '<a class="enc-main" href="' + (ProfUrl $mbN) + '">' + $mbLogo + '<span class="enc-main-t"><b>' + (Hx $mbN) + ': the full profile</b><i>Its whole story, key events and timeline &rarr;</i></span></a>' }
+  [void]$body.Append('<header><p class="enc-kicker">' + $kicker + '</p><h1 class="enc-title">' + (Hx $e.name) + '</h1>' + $(if ($meta.Count) { '<p class="enc-meta">' + ($meta -join ' · ') + '</p>' } else { '' }) + $mainBox + "</header>`n")
   [void]$body.Append('<div class="enc-body"><p class="enc-desc">' + $descHtml + '</p>' + $fig + "</div>`n")
   if ($EMORE.ContainsKey([string]$e.slug)) {   # the entry told in more detail (scripts/entry-more.json), gold-linked like the description
     $emH = New-Object Text.StringBuilder
@@ -1498,9 +1509,7 @@ foreach ($e in $ENT) {
     foreach ($o in $warKids) { [void]$body.Append('<li><a href="/encyclopedia/' + $o.slug + '">' + $(if ($o.img) { '<img src="' + (ThumbOf $o.img) + '" alt="" loading="lazy" width="44" height="44">' } else { (PhSpan $o) }) + '<span><span class="nm">' + (Hx $o.name) + '</span><span class="tp">' + (Hx ((TagLabel $o) + $(if ($o.dates) { ' · ' + $o.dates } else { '' }))) + '</span></span></a></li>') }
     [void]$body.Append("</ul></section>`n")
   }
-  $own = if ($ESP) { $ESP[$e.slug] } else { $null }
-  if ($own -and $NODE.ContainsKey([string]$own)) { [void]$body.Append('<p class="enc-article-foot"><a class="enc-random-link" href="' + (StateUrl $NODE[[string]$own]) + '">State page: history, lineage and connections &rarr;</a></p>' + "`n") }
-  elseif ($SELFP.ContainsKey($e.slug) -and $INVPROF.ContainsKey($SELFP[$e.slug])) { [void]$body.Append('<p class="enc-article-foot"><a class="enc-random-link" href="' + (ProfUrl $SELFP[$e.slug]) + '">Full profile: ' + (Hx $SELFP[$e.slug]) + ' &rarr;</a></p>' + "`n") }
+  $own = if ($ESP) { $ESP[$e.slug] } else { $null }   # (the subject's main page is named under the title: $mainBox)
   $stm = if ($ESM) { $ESM[$e.slug] } else { $null }
   if ($stm) {
     $tot = [int]$stm[0]; $shown = @($stm[1])
@@ -1756,6 +1765,15 @@ foreach ($n in $POL['nodes']) {
   $locator = StateLocator $n
   $text = if ($d['o']) { '<h2>Origins</h2><p>' + (Rich ([string]$d['o'])) + '</p><h2>Rule and society</h2><p>' + (Rich ([string]$d['r'])) + '</p><h2>' + $(if ($null -eq $n['e']) { 'To the present' } else { 'Decline and legacy' }) + '</h2><p>' + (Rich ([string]$d['e'])) + '</p>' + $(if ([string]$d['c'] -eq 'low') { '<p class="st-conf">Few sources survive for this state; details are uncertain.</p>' } else { '' }) }
           else { '<p class="st-pending">A written history of this state is in preparation. Its dates, connections and lineage are below.</p>' }
+  if ($SMORE.ContainsKey([string]$id)) {   # told in more detail: gold-linked with the state's years as context, as the entries' longer texts
+    $smH = New-Object Text.StringBuilder; $smCtx = @($(if ($null -eq $n['s']) { -3000 } else { [int]$n['s'] }), $(if ($null -eq $n['e']) { 2030 } else { [int]$n['e'] }))
+    $script:OWNTWOALL = $true
+    foreach ($smS in $SMORE[[string]$id]['s']) { [void]$smH.Append('<h2 class="st-deep-h">' + (Hx ([string]$smS[0])) + '</h2>'); foreach ($smP in $smS[1]) { [void]$smH.Append('<p>' + (MoreUnlink (LinkDesc ([string]$smP) '' $smCtx) '') + '</p>') } }
+    $script:OWNTWOALL = $false
+    $smT = [string]$SMORE[[string]$id]['t']
+    if ($smT) { [void]$smH.Append('<p class="enc-more-src">This account follows the Wikipedia article <a href="https://en.wikipedia.org/wiki/' + [Uri]::EscapeDataString($smT.Replace(' ', '_')) + '" rel="noopener">“' + (Hx $smT) + '”</a> (CC BY-SA 4.0).</p>') }
+    $text += '<section class="st-deep enc-more">' + $smH.ToString() + '</section>'
+  }
   $crumb = Crumbs @(@('Home', '/'), @('States', '/state/'), @($rgl, $(if ($rg) { '/state/browse/' + $rg } else { $null })), @($name, $null))
   $body = '<main id="main" class="st-page ref-page">' + "`n<div class=`"st-wrap`">`n" + $crumb[0] + "`n<article class=`"st-article`">`n" +
     '<header><p class="st-kicker">' + (Hx (TypeLabel $n['t'])) + ' · ' + (Hx $rgl) + '</p><h1 class="st-title">' + (Hx $name) + '</h1><p class="st-meta">' + (Hx $yrs) + $(if ($n['c']) { ' · capital ' + (Hx ([string]$n['c'])) } else { '' }) + "</p></header>`n" +
@@ -4637,6 +4655,10 @@ if (Test-Path "$Repo\data\quotes.json") {
   # it writes battleq-data.js and stamps its ?v= into /games (BATTLEQ_SRC)
   foreach ($bqL in (& $songExe "$PSScriptRoot\tools\make-battle-game.js")) { Say $bqL }
   if ($LASTEXITCODE) { throw 'Which Battle Is This?: scripts/tools/make-battle-game.js failed (above)' }
+  # True or False? (Dec 2026): five statements a day from the myths' claims and checked facts, dealt by
+  # scripts/tools/make-true-false.js (scripts/true-false.tsv, append only); it writes truth-data.js and stamps TRUTH_SRC
+  foreach ($tfL in (& $songExe "$PSScriptRoot\tools\make-true-false.js")) { Say $tfL }
+  if ($LASTEXITCODE) { throw 'True or False?: scripts/tools/make-true-false.js failed (above)' }
 }
 # The Kids corner: scripts/kids-corner.tsv (@theme lines, entry lines with a line for young readers, ! facts)
 $kdThemes = New-Object Collections.Generic.List[object]; $kdFacts = New-Object Collections.Generic.List[string]; $kdBad = New-Object Collections.Generic.List[string]; $kdT = $null
@@ -4723,7 +4745,7 @@ $SECTIONS = [ordered]@{
   today        = @{ t = 'Today in History'; h = '/today-in-history/'; k = $nTih.ToString('N0') + ' events'; d = 'What happened on each day of the year, across five thousand years.'; pic = @('mesoamerican-long-count-calendar', 'anglo-saxon-chronicle') }
   glossary     = @{ t = 'Glossary'; h = '/encyclopedia/glossary'; k = "$($TERMS.Count) terms"; d = 'Offices, institutions, laws and ideas of the past, each explained in a sentence.'; pic = @('code-of-hammurabi', 'corpus-juris-civilis', 'domesday-book') }
   quiz         = @{ t = 'History Quiz'; h = '/quiz'; k = 'New every day'; d = 'Guess the empire, person, event or place from four clues, or practise as long as you like.'; pic = @('rosetta-stone', 'sphinx', 'great-sphinx-of-giza') }
-  games        = @{ t = 'Games'; h = '/games'; k = 'Nineteen games'; d = 'Picture puzzles, word hunts, timelines, the ranks of past societies, a globe, a daily Connections and a daily Crossword: games with real pictures and real dates, for every age.'; pic = @('pythian-games') }
+  games        = @{ t = 'Games'; h = '/games'; k = 'Twenty games'; d = 'Picture puzzles, word hunts, timelines, the ranks of past societies, a globe, a daily Connections and a daily Crossword: games with real pictures and real dates, for every age.'; pic = @('pythian-games') }
   inventions   = @{ t = 'Inventions Tree'; h = '/inventions'; k = "$($INVN.Count) inventions"; d = 'From stone tools to the World Wide Web: when and where each invention and discovery first appeared, what it built on and what it led to.'; pic = @('printing-press', 'magnetic-compass') }
   songs        = @{ t = 'Songs in History'; h = '/songs/'; k = "$($SONGS.Count) songs"; d = 'Hymns, anthems, laments and folk songs handed down through history: who made them, what they say, their words in the original and in English, and a performance.'; pic = @('cantigas-de-santa-maria', 'god-save-the-king') }
   societies    = @{ t = 'Social Ladders'; h = '/societies/'; k = "$($SOCS.Count) societies"; d = 'From emperor to enslaved: how societies ranked their people, how many stood on each rung and how they rose or fell. Be born into one by chance.'; pic = @('feudalism', 'standard-of-ur') }
@@ -4732,6 +4754,7 @@ $SECTIONS = [ordered]@{
   passport     = @{ t = 'My Passport'; h = '/passport'; k = 'Your stamps'; d = 'The pages you read, the centuries you visit and the games you play, with stamps to collect. Kept in your own browser.'; pic = @('xuanzang') }
   kids         = @{ t = 'Kids corner'; h = '/kids'; k = 'For young explorers'; d = 'Pyramids, knights, Vikings and explorers: picture stories, a fact of the day and games for younger readers.'; pic = @('great-pyramid-of-giza') }
   start        = @{ t = 'Find Your Way In'; h = '/start'; k = 'Four questions'; d = 'Tell us what draws you to history and get the reading paths and tools that suit you.'; pic = @('piri-reis-map', 'cantino-planisphere', 'tabula-rogeriana') }
+  discord      = @{ t = 'The House on Discord'; h = '/discord'; k = 'Eight rooms'; d = 'The Institute''s Discord server: walk its rooms, from the Debate Room to the Archive, and step inside.'; pic = @('roman-senate', 'house-of-wisdom') }
   community    = @{ t = 'Community'; h = '/community'; k = 'Readers and writers'; d = 'Essays and opinions from the Institute''s readers, and a place to share your own.'; pic = @('althing', 'roman-forum') }
   contributors = @{ t = 'Write for Us'; h = '/contributors'; k = 'Contribute'; d = 'Research, write or check facts with the Institute: three ways to take part.'; pic = @('book-of-kells', 'johannes-gutenberg') }
   series       = @{ t = 'Research Series'; h = '/research-series'; k = "$($ESSAYS.Count) essays"; d = 'Essays on how states rose and fell, and how people ruled, ranked, worshipped, wrote, invented and sang.'; pic = @('thucydides', 'ibn-khaldun', 'edward-gibbon') }
@@ -4848,7 +4871,7 @@ SetBlock "$Repo\atlas" 'atlas-centuries' ('<ul class="cty-chips atl-cents">' + (
 $HUBGROUPS = @(@('People', @('lives', 'people', 'dynasties', 'cultures', 'societies', 'quotations', 'speeches')), @('Places', @('atlas', 'worlds', 'cities', 'countries', 'states', 'journeys', 'connections', 'explorer')),
   @('Events', @('today', 'battles', 'wars', 'timeline', 'centuries', 'years', 'now')), @('Ideas', @('religions', 'faiths', 'governance', 'ideologies', 'movements', 'works', 'inventions', 'songs', 'fiction', 'myths')),
   @('Play', @('games', 'quiz', 'todayinst', 'flashcards', 'write', 'race', 'kids', 'passport')), @('Read', @('discover', 'encyclopedia', 'profiles', 'paths', 'series', 'glossary', 'compare', 'start')),
-  @('The Institute', @('new', 'teachers', 'dataset', 'community', 'contributors')))
+  @('The Institute', @('new', 'teachers', 'dataset', 'community', 'discord', 'contributors')))
 SetBlock "$Repo\research" 'hub' (($HUBGROUPS | ForEach-Object { '<section class="hub-group" id="hub-' + (($_[0].ToLower()) -replace '[^a-z]+', '-') + '" aria-label="' + $_[0] + '"><h2 class="hub-group-t">' + $_[0] + '</h2><ul class="hub-grid' + $(switch (@($_[1]).Count) { 5 { ' hub-5' } 6 { ' hub-6' } 9 { ' hub-6' } default { '' } }) + '">' + (($_[1] | ForEach-Object { HubCard $SECTIONS[$_] 'hub-card' }) -join '') + '</ul></section>' }) -join '')
 # the home page's doors: read, explore, and the lighter ways in (a day's events, speeches, games, the Kids corner)
 SetBlockIf "$Repo\index" 'home-doors' ('<ul class="doors">' + ((@('profiles', 'encyclopedia', 'states', 'atlas', 'countries', 'centuries', 'people', 'paths') | ForEach-Object { HubCard $SECTIONS[$_] 'door' }) -join '') + '</ul>')
@@ -5062,7 +5085,7 @@ $HANDP = @(@('World Atlas', '/atlas', 'atlas|map|maps|world map|globe|historical
   @('States', '/state/', 'states|register of states|kingdoms'), @('Profiles', '/profiles', 'profiles|empires|civilisations|civilizations'),
   @('Research Series', '/research-series', 'research series|essays'), @('Open Data', '/dataset', 'open data|dataset|download|csv'),
   @('Explore Everything', '/research', 'research hub|explore|explore everything|everything|all sections|site map|sitemap|contents|overview'), @("Teachers' Corner", '/teachers/', 'teachers|worksheets|classroom|lessons'),
-  @('Community', '/community', 'community|articles by readers'), @('About the Institute', '/about', 'about|mission|who we are'),
+  @('Community', '/community', 'community|articles by readers'), @('The Institute on Discord', '/discord', 'discord|discord server|community chat|chat|debate|debates|talk about history'), @('About the Institute', '/about', 'about|mission|who we are'),
   @('Write for the Institute', '/contributors', 'write for us|contributors|contribute'), @('Contact', '/contact', 'contact|email|suggest a correction'))
 foreach ($hp in $HANDP) { SgRow $hp[0] $hp[1] 'page' $hp[2] }
 # the Worlds of History (scripts/worlds.tsv "@slug TAB title" lines): found by their title and the people's name
@@ -5326,7 +5349,7 @@ foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-worlds.js")) { Say $kiL }
 if ($LASTEXITCODE) { throw 'Worlds of History: scripts/tools/make-worlds.js failed (above)' }
 
 # sitemaps: hand-written pages and profiles too (lastmod from their content)
-foreach ($p in @('/', '/discover', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/worlds/', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/', '/myths/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/encyclopedia/', '/state/', '/today-in-history/')) {
+foreach ($p in @('/', '/discover', '/discord', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/worlds/', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/', '/myths/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/encyclopedia/', '/state/', '/today-in-history/')) {
   $file = if ($p -eq '/') { "$Repo\index" } elseif ($p.EndsWith('/')) { Join-Path $Repo ($p.Trim('/') + '\index') } else { Join-Path $Repo $p.TrimStart('/') }
   [void](Stamp $p ([IO.File]::ReadAllText($file, $U8)))
 }

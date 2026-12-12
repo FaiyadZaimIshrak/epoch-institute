@@ -193,7 +193,7 @@
       <div class="home-challenges-row">
         <a class="home-daily-ten" id="home-daily-ten" href="/games#first-daily"><b>The Daily Ten</b><span class="hdt-d">Ten pairs, the same for everyone today: which came first?</span><span class="hdt-go">Play &rarr;</span></a>
         <a class="home-daily-ten home-conn" id="home-conn" href="/games#conn"><b>History Connections</b><span class="hdt-d">Sixteen names from history, four groups of four.</span><span class="hdt-go">Play &rarr;</span></a>
-        <a class="home-daily-ten home-conn" id="home-cw" href="/games#cross"><b>History Crossword</b><span class="hdt-d">Twelve by twelve, with plain clues.</span><span class="hdt-go">Play &rarr;</span></a>
+        <a class="home-daily-ten home-conn" id="home-truth" href="/games#truth"><b>True or False?</b><span class="hdt-d">Five claims about the past: which are true and which are myths?</span><span class="hdt-go">Play &rarr;</span></a>
         <a class="home-daily-ten home-conn" id="home-said" href="/games#said"><b>Who Said It?</b><span class="hdt-d">Five quotations from history: who said each one?</span><span class="hdt-go">Play &rarr;</span></a>
       </div>
       <p class="home-note"><a href="/past-games">Missed a day? Earlier puzzles &rarr;</a></p>
@@ -438,6 +438,15 @@ initNav('home');
     a.querySelector('.hdt-d').textContent = (won ? 'Solved today' + (t.m ? ' with ' + t.m + (t.m === 1 ? ' mistake' : ' mistakes') : ' without a mistake') : 'Out of guesses today, ' + (t.s ? t.s.length : 0) + ' of 4 groups') + (sk && sk.n > 1 && sk.last === day ? ', ' + sk.n + ' days in a row' : '') + '. A new puzzle tomorrow.';
     a.querySelector('.hdt-go').innerHTML = 'See the groups &rarr;';
   } else if (t && t.s && t.s.length) a.querySelector('.hdt-go').innerHTML = 'Carry on: ' + t.s.length + ' of 4 groups &rarr;';
+})();
+
+// ── True or False?'s card: today's number, and the score once played (games.js: truth-<number>, truth-k<number> in Kids mode) ──
+(function () {
+  var a = document.getElementById('home-truth'); if (!a) return;
+  var g = {}; try { g = JSON.parse(localStorage.getItem('epoch-games') || '{}') || {}; } catch (e) {}
+  var kids = document.documentElement.getAttribute('data-kids') === '1', num = Math.max(1, Math.floor(Date.now() / 864e5) - Math.floor(Date.UTC(2026, 11, 12) / 864e5) + 1), t = g['truth-' + (kids ? 'k' : '') + num];
+  a.querySelector('b').textContent = 'True or False? #' + num;
+  if (t && t.m && t.m.length >= 5) { var n = (t.m.match(/1/g) || []).length; a.querySelector('.hdt-d').textContent = 'Today: ' + n + ' of 5 right.'; a.querySelector('.hdt-go').textContent = 'Review →'; a.classList.add('is-done'); }
 })();
 
 // ── The History Crossword's card: today's number, and the result once finished (games.js: cw-<number>, cw-streak) ──

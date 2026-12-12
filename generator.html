@@ -505,6 +505,19 @@ function buildPage(emp) {
     ideology: 'Its origins, ideas and legacy, with key events.', work: 'Its history, meaning and legacy, with key events.', life: 'The life, its deeds, critics and legacy, with key events.', city: 'The city through time: its rulers, its people, its sieges and its legacy, with key events.', fiction: 'The real history, and what the work changes.', myth: 'Whether it is true, how it began and what the evidence shows.', battle: 'The two sides, the fighting, what followed and how we know, with key events.',
     government: 'How it works, its strengths and weaknesses, and examples.', language: 'Its script, speakers and spread, with key events.' };
   var offer = OFFER[isPolity ? 'polity' : emp.kind];
+  // a myth answers the question readers type: "Did Vikings wear horned helmets? No: no Viking Age text …", cut at a clause
+  // within 160 characters, and offers nothing more
+  if (profileKind(emp) === 'myth' && typeof MYTH_Q !== 'undefined' && MYTH_Q[name]) {
+    var mAns = { 'True': 'Yes', 'Mostly true': 'Mostly', 'Mixed': 'Partly', 'Unproven': 'Not proven', 'Mostly false': 'Mostly not', 'False': 'No' }[emp.verdict] || emp.verdict;
+    var mF = ((typeof EMPIRE_FACTS !== 'undefined' && EMPIRE_FACTS[name]) || {}).verdict || '';
+    mF = mF.replace(/^(True|Mostly true|Mixed|Unproven|Mostly false|False)[.:]\s*/, '');
+    // the first word takes a small letter after the colon where the profile's own text uses it so ("human", "in"), not a name ("Plato", "DNA")
+    var mW = (mF.match(/^[A-Za-z]+/) || [''])[0];
+    if (mW && !/^[A-Z]{2}/.test(mW) && (/^(There|It|Its|The|This|These|Those|A|An|In|Most|Some|Many|No|Their|They|He|She|His|Her)$/.test(mW) || new RegExp('(^|[^A-Za-z])' + mW.toLowerCase() + '([^A-Za-z]|$)').test(JSON.stringify(profile || {})))) mF = mF.charAt(0).toLowerCase() + mF.slice(1);
+    var mHead = MYTH_Q[name] + ' ' + mAns + ': ', mRoom = 160 - mHead.length, mT = mF;
+    if (mT.length > mRoom) { var mCut = Math.max(mT.lastIndexOf('; ', mRoom - 1), mT.lastIndexOf(', ', mRoom - 1)); mT = mCut > 40 ? mT.slice(0, mCut).replace(/[,;]$/, '') + '.' : mT.slice(0, mT.lastIndexOf(' ', mRoom - 2)) + '…'; }
+    if (mF) { metaDesc = mHead + mT; offer = ''; }
+  }
   if (offer && metaDesc.length + 1 + offer.length <= 160 && !/…$/.test(metaDesc)) metaDesc += ' ' + offer;
 
   var sectionKeys = living ? kind.sections.map(function (s) { return s[0] === 'decline' ? ['decline', 'Into the Present'] : s; }) : kind.sections;
@@ -669,6 +682,7 @@ function buildPage(emp) {
 '      <div>\n' +
 '        <p class="profile-detail-region">'+esc(isPolity ? region : (profileKind(emp) === 'fiction' || profileKind(emp) === 'myth' ? profileSubtype(emp) : kind.single) + ' · ' + region)+'</p>\n' +
 '        <h1 class="profile-detail-name">'+esc(name)+'</h1>\n' +
+(profileKind(emp) === 'myth' && typeof MYTH_Q !== 'undefined' && MYTH_Q[name] ? '        <p class="myth-q">' + esc(MYTH_Q[name]) + '</p>\n' : '') +
 (mythVerdictHtml(emp) ? '        ' + mythVerdictHtml(emp) + '\n' : '') +
 '        <div class="info-stats" style="margin-top:10px;">\n' +
 (isPolity ? '          <div class="info-stat"><span class="info-stat-label">Peak</span><span class="info-stat-val">'+peakStr+'</span></div>\n' +

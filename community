@@ -207,8 +207,15 @@
     <p class="explorer-description">A space for readers, researchers, and thinkers to read, write, and reflect on history and its implications.</p>
   </div>
 
-  <!-- (The Discord invitation was removed in Oct 2026: its invite link had expired. Restore the block with a
-       permanent invite - Server Settings, Invites, "Never expire".) -->
+  <!-- The Institute on Discord (Dec 2026): a link to /discord, which holds the invite (scripts/discord.json; a permanent
+       invite: Server Settings, Invites, "Never expire"). Hidden in Kids mode. -->
+  <div class="community-share-band comm-discord" id="discord-band">
+    <div class="share-band-text">
+      <h3 class="community-section-title">The House on Discord</h3>
+      <p class="community-section-sub">The Institute's Discord server has a room for every way of talking about the past: a debate room, a library, a thinking room, an archive and two rooms for talking aloud.</p>
+    </div>
+    <a class="hero-cta" href="/discord">Walk through the house →</a>
+  </div>
 
   <!-- Newsletter -->
   <div class="community-share-band" id="newsletter-band">

@@ -143,7 +143,7 @@ initNav('games');
   })();
 
   // ── tabs: a sliding marker, an animated change of game, arrow keys, #pairs ... #year (#words-egypt picks a theme) ──
-  var GAMES = ['pairs', 'order', 'ranks', 'hunt', 'first', 'puzzle', 'words', 'year', 'conn', 'cross', 'said', 'songq', 'six', 'line', 'cipher', 'whose', 'battle'], ink = document.querySelector('.gm-tab-ink'), current = null, MODS = {};
+  var GAMES = ['pairs', 'order', 'ranks', 'hunt', 'first', 'puzzle', 'words', 'year', 'conn', 'cross', 'said', 'songq', 'six', 'line', 'cipher', 'whose', 'battle', 'truth'], ink = document.querySelector('.gm-tab-ink'), current = null, MODS = {};
   function moveInk(btn) { ink.style.width = btn.offsetWidth + 'px'; ink.style.height = btn.offsetHeight + 'px'; ink.style.transform = 'translate(' + btn.offsetLeft + 'px,' + btn.offsetTop + 'px)'; }
   // The lobby (Nov 2026): /games opens on a card for every game (a bar of fourteen tabs hid most of them on phones, and a new
   // game was not found); a card, a tab or an address with a game's name opens it, "All games" and Back return here.
@@ -172,6 +172,7 @@ initNav('games');
     if (g === 'cipher') { r = G['cipher-' + Math.max(1, dayNo(10, 14))]; return r ? [r.gave ? 'Answer shown today' : r.done ? 'Solved today' : 'In progress', !!(r.done || r.gave)] : null; }
     if (g === 'whose') { r = G['whose-' + Math.max(1, dayNo(10, 24))]; return r && r.g && r.g.length ? [r.done ? (r.w ? 'Found today on clue ' + r.g.length : 'Not found today') : 'In progress', !!r.done] : null; }
     if (g === 'battle') { r = G['battleq-' + Math.max(1, dayNo(10, 27))]; return r && r.g && r.g.length ? [r.done ? (r.w ? 'Found today on clue ' + r.g.length : 'Not found today') : 'In progress', !!r.done] : null; }
+    if (g === 'truth') { r = G['truth-' + (kids() ? 'k' : '') + Math.max(1, dayNo(11, 12))]; return r && r.m ? ['Today: ' + ones(r.m) + '/5' + (r.m.length < 5 ? ' so far' : ''), r.m.length >= 5] : null; }
     if (g === 'lasted') return G['first-lasted'] ? ['Your best: ' + G['first-lasted'] + ' in a row', false] : null;
     if (g === 'born') return G['hunt-born'] ? ['Your best: ' + G['hunt-born'] + ' of 500', false] : null;
     return null;
@@ -2370,6 +2371,91 @@ initNav('games');
   })();
   MODS.battle = BattleQ;
   window.epochBattleQ = BattleQ;
+
+  // ── True or False? (#truth, Dec 2026): five statements a day, the same for everyone (UTC; #1 = 12 Dec 2026), dealt by
+  // scripts/tools/make-true-false.js (truth-data.js: TRUTH {d0, m: myths [name, address, verdict, kids, about], s: {id:
+  // [text, 1 true / 0 false, myth, why]}, p: the days' ids}). A false statement is a myth's claim, a true one a checked
+  // fact of a myth page; each answer shows the verdict, why, and the page. Kids mode deals from the myths marked for
+  // children, in the browser (truth-k<n>). epoch-games truth-<n> {m: '10110', done}, truth-streak {n, last, b}.
+  var Truth = (function () {
+    var D = null, N = 5, QDAY = Math.floor(Date.now() / 864e5), DAY0 = Math.floor(Date.UTC(2026, 11, 12) / 864e5), TODAY = Math.max(1, QDAY - DAY0 + 1);
+    var K = { num: 0, ids: [], i: 0, m: '', done: false, practice: false, answered: false, kid: false }, board = $('truth-board');
+    function rng(seed) { return function () { seed = (seed + 0x6D2B79F5) | 0; var t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+    function key(n) { return 'truth-' + (K.kid ? 'k' : '') + n; }
+    function kidsDay(num) {   // Kids mode: five statements of the myths for children, the same for every child that day
+      var ids = Object.keys(D.s).filter(function (id) { return D.m[D.s[id][2]][3]; }), r = rng(num * 977 + 13), out = [], seen = {};
+      for (var i = ids.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)), t = ids[i]; ids[i] = ids[j]; ids[j] = t; }
+      ids.forEach(function (id) { if (out.length < N && !seen[D.s[id][2]]) { seen[D.s[id][2]] = 1; out.push(id); } });
+      return out;
+    }
+    function load(num, practice) {
+      K.kid = kids(); K.num = num; K.practice = practice;
+      K.ids = K.kid ? kidsDay(num) : D.p[(num - 1) % D.p.length];
+      var sv = best(key(num)); K.m = sv && sv.m ? String(sv.m) : ''; K.done = !!(sv && sv.done); K.i = K.m.length; K.answered = false;
+      $('truth-num').innerHTML = (practice ? 'Earlier: ' : 'Today: ') + 'True or False? <b>#' + num + '</b>';
+      var sk = best('truth-streak'); $('truth-best').textContent = sk && sk.n > 1 && sk.last >= QDAY - 1 ? 'Played ' + sk.n + ' days in a row' : '';
+      $('truth-done').hidden = true; $('truth-done').innerHTML = '';
+      if (K.done || K.i >= N) finish(true); else ask();
+    }
+    function dots() { return '<ol class="gm-said-dots" aria-hidden="true">' + K.ids.map(function (q, k) { return '<li class="' + (k < K.m.length ? (K.m.charAt(k) === '1' ? 'ok' : 'no') : k === K.i && !K.done ? 'now' : '') + '"></li>'; }).join('') + '</ol>'; }
+    function ask() {
+      var s = D.s[K.ids[K.i]], my = D.m[s[2]]; K.answered = false;
+      board.innerHTML = dots() + '<figure class="gm-truth-q"><p class="gm-truth-about">' + escHtml(my[4]) + '</p><blockquote><p>' + escHtml(s[0]) + '</p></blockquote><figcaption>Statement ' + (K.i + 1) + ' of ' + N + ': true or false?</figcaption></figure>' +
+        '<div class="gm-truth-opts" role="group" aria-label="True or false?"><button type="button" class="gm-truth-o is-t" data-a="1">True</button><button type="button" class="gm-truth-o is-f" data-a="0">False</button></div>' +
+        '<div class="gm-said-res" aria-live="polite"></div>';
+    }
+    function verdict(s, my) { return s[1] ? 'True' : my[2]; }
+    function pick(a) {
+      if (K.answered || K.done) return; K.answered = true;
+      var s = D.s[K.ids[K.i]], my = D.m[s[2]], ok = a === s[1];
+      K.m += ok ? '1' : '0'; setBest(key(K.num), { m: K.m, done: false }); Sfx.play(ok ? 'good' : 'bad');
+      [].forEach.call(board.querySelectorAll('.gm-truth-o'), function (b) { var v = +b.getAttribute('data-a'); b.disabled = true; if (v === s[1]) b.classList.add('is-right'); else if (v === a) b.classList.add('is-wrong'); });
+      board.querySelector('.gm-said-dots').outerHTML = dots();
+      board.querySelector('.gm-said-res').innerHTML = '<p class="gm-said-who"><b>' + (ok ? 'Right!' : 'Not this time.') + '</b> ' + escHtml(verdict(s, my)) + '.</p><p class="gm-truth-why">' + escHtml(s[3]) + '</p>' +
+        '<p class="gm-said-acts"><a href="' + my[1] + '">' + (s[1] ? 'The page it comes from' : 'Why it is ' + verdict(s, my).toLowerCase()) + ' &rarr;</a><button type="button" class="hero-cta" data-next>' + (K.i + 1 < N ? 'Next statement &rarr;' : 'See your score') + '</button></p>';
+      var nb = board.querySelector('[data-next]'); if (nb) nb.focus({ preventScroll: true });
+    }
+    board.addEventListener('click', function (e) {
+      var b = e.target.closest('.gm-truth-o'); if (b) { pick(+b.getAttribute('data-a')); return; }
+      if (e.target.closest('[data-next]')) { K.i++; if (K.i < N) { ask(); var f = board.querySelector('.gm-truth-o'); if (f) f.focus({ preventScroll: true }); } else finish(); }
+    });
+    function finish(again) {
+      K.done = true; setBest(key(K.num), { m: K.m, done: true });
+      var n = K.m.split('').filter(function (x) { return x === '1'; }).length, s = n === N ? 3 : n >= 4 ? 2 : n >= 2 ? 1 : 0;
+      var squares = K.m.split('').map(function (x) { return x === '1' ? '\uD83D\uDFE9' : '\uD83D\uDFE5'; }).join(''), sk = best('truth-streak') || { n: 0, last: 0 };
+      if (!K.practice && K.num === TODAY && sk.last !== QDAY) { var nb = sk.last === QDAY - 1 ? sk.n + 1 : 1; sk = { n: nb, last: QDAY, b: Math.max(sk.b || 0, nb) }; setBest('truth-streak', sk); }
+      board.innerHTML = dots() + '<ol class="gm-truth-rev">' + K.ids.map(function (id, k) { var st = D.s[id], my = D.m[st[2]];
+        return '<li class="' + (K.m.charAt(k) === '1' ? 'ok' : 'no') + '"><p class="gm-truth-rq">' + escHtml(st[0]) + '</p><p class="gm-truth-rv"><b>' + escHtml(verdict(st, my)) + '</b> &middot; <a href="' + my[1] + '">' + escHtml(my[0]) + '</a></p></li>'; }).join('') + '</ol>';
+      var dn = $('truth-done');
+      dn.innerHTML = '<div class="gm-done-card">' + stars(s) + '<p class="gm-done-t">' + (n === N ? 'All five right!' : n + ' of ' + N + ' right') + '</p>' +
+        '<p class="gm-daily-sq" aria-label="Your answers: ' + n + ' right">' + squares + '</p>' +
+        '<p class="gm-done-s">True or False? #' + K.num + (K.practice ? ' (an earlier one)' : (sk.n > 1 ? ' · played ' + sk.n + ' days in a row' : '')) + ' · five new statements in <span data-countdown></span></p>' +
+        '<div class="gm-done-row">' + shareBtn() + '<a class="gm-share gm-six-more" href="/myths/">All the myths</a></div>' + (K.practice ? '' : newsletterPrompt('truth')) + '</div>';
+      share(dn, 'Epoch True or False? #' + K.num + ': ' + n + '/' + N + '\n' + squares, 'truth', { title: 'True or False? #' + K.num, score: n + '/' + N, unit: 'right today', stars: s, squares: K.m,
+        note: sk.n > 1 && !K.practice ? 'Played ' + sk.n + ' days in a row' : '', cta: 'Five claims about the past every day', url: 'the-epoch-institute.org/games#truth' });
+      dn.classList.add('gm-done-inline'); dn.hidden = false;
+      if (!again && n >= 4) { confetti(dn); Sfx.play('win'); }
+      var cd = dn.querySelector('[data-countdown]');
+      (function tick() { if (!cd.isConnected) return; var ms = (QDAY + 1) * 864e5 - Date.now(); if (ms <= 0) { cd.textContent = 'a moment'; return; } var h = Math.floor(ms / 36e5), mm = Math.floor(ms % 36e5 / 6e4); cd.textContent = (h ? h + ' h ' : '') + mm + ' min'; setTimeout(tick, 30000); })();
+    }
+    var pickEl = $('truth-pick');
+    function options() {
+      var h = '<option value="' + TODAY + '">Today&rsquo;s statements (#' + TODAY + ')</option>';
+      for (var i = TODAY - 1; i >= Math.max(1, TODAY - 60); i--) h += '<option value="' + i + '">#' + i + (best('truth-' + i) && best('truth-' + i).done ? ' (played)' : '') + '</option>';
+      pickEl.innerHTML = h; pickEl.parentNode.hidden = TODAY < 2;
+    }
+    pickEl.addEventListener('change', function () { WANT.truth = +pickEl.value; pastFirst('truth', pickEl, TODAY, load); });
+    var started = false;
+    return { show: function () {
+      if (started) return; started = true;
+      var s = document.createElement('script'); s.src = typeof TRUTH_SRC !== 'undefined' ? TRUTH_SRC : '/truth-data.js';
+      s.onload = function () { D = typeof TRUTH !== 'undefined' ? TRUTH : null; if (!D || !D.p.length) { board.innerHTML = '<p class="gm-howto">The statements are on their way.</p>'; return; } options(); pastFirst('truth', pickEl, TODAY, load); };
+      s.onerror = function () { board.innerHTML = '<p class="gm-howto">The statements could not be loaded. Please try again later.</p>'; };
+      document.head.appendChild(s);
+    }, open: function () { if (D && WANT.truth) pastFirst('truth', pickEl, TODAY, load); }, state: function () { return K; } };
+  })();
+  MODS.truth = Truth;
+  window.epochTruth = Truth;
 
   // open the game from the address (#words-egypt opens Word Hunt on Ancient Egypt), else the lobby with a card for each
   openHash(); started0 = true;

@@ -62,6 +62,7 @@ var SEARCH_PAGES = [
 ["Explore Everything","/research","page","research hub|explore|explore everything|everything|all sections|site map|sitemap|contents|overview"],
 ["Teachers' Corner","/teachers/","page","teachers|worksheets|classroom|lessons"],
 ["Community","/community","page","community|articles by readers"],
+["The Institute on Discord","/discord","page","discord|discord server|community chat|chat|debate|debates|talk about history"],
 ["About the Institute","/about","page","about|mission|who we are"],
 ["Write for the Institute","/contributors","page","write for us|contributors|contribute"],
 ["Contact","/contact","page","contact|email|suggest a correction"],
