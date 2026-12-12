@@ -145,4 +145,6 @@ const page = head + body + '</body>\n</html>\n';   // the header and footer are 
 const out = path.join(R, 'discord');
 if (process.argv.includes('--check')) { const ok = fs.existsSync(out) && fs.readFileSync(out, 'utf8') === page; console.log(ok ? '/discord up to date' : 'out of date: /discord'); process.exit(ok ? 0 : 1); }
 fs.writeFileSync(out, page);
+// the home page's invite card (index, aside.home-dsc) carries the same invite
+{ const ip = path.join(R, 'index'), ix = fs.readFileSync(ip, 'utf8'), nx = ix.replace(/(<a class="hdsc-join" href=")[^"]*"/, (m, a) => a + C.invite + '"'); if (nx !== ix) fs.writeFileSync(ip, nx); }
 console.log('/discord: ' + ROOMS.length + ' rooms, ' + MYTHS.length + ' myths, ' + QUOTES.length + ' quotations, ' + ESSAYS.length + ' essays; invite ' + C.invite);

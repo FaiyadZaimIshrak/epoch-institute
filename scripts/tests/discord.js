@@ -8,7 +8,7 @@ const read = f => fs.readFileSync(path.join(R, f), 'utf8');
 (async () => {
   const C = JSON.parse(read('scripts/discord.json')), page = read('discord');
   ok('the page carries the invite from scripts/discord.json, every room and channel', page.includes('href="' + C.invite + '"') && C.rooms.every(r => page.includes('id="room-' + r.id + '"') && r.channels.every(c => page.includes(c[0]))));
-  ok('served, deployed, linked from the home page and the footer only (the owner, 12 Dec 2026)', /\|discord\|/.test(read('.htaccess')) && / discord /.test(read('scripts/deploy.sh')) && /<a class="hdsc" href="\/discord">/.test(read('index')) && /footer-discord" href="\/discord"/.test(read('shared-nav.js')) && !/\/discord/.test(read('community')) && !/href="\/discord"/.test(read('research')) && !/'\/discord', 'The Institute on Discord'\]/.test(read('shared-nav.js')));
+  ok('served, deployed, linked from the home page and the footer only (the owner, 12 Dec 2026)', /\|discord\|/.test(read('.htaccess')) && / discord /.test(read('scripts/deploy.sh')) && /class="hdsc-walk" href="\/discord"/.test(read('index')) && read('index').includes('class="hdsc-join" href="' + C.invite + '"') && /footer-discord" href="\/discord"/.test(read('shared-nav.js')) && !/\/discord/.test(read('community')) && !/href="\/discord"/.test(read('research')) && !/'\/discord', 'The Institute on Discord'\]/.test(read('shared-nav.js')));
   const srv = await serve(8849), b = await edge(), errs = [], base = 'http://localhost:8849', away = [];
   for (const vp of [{ width: 1280, height: 900 }, { width: 390, height: 820 }]) {
     const phone = vp.width < 500, ctx = await b.newContext({ viewport: vp, isMobile: phone, hasTouch: phone });
