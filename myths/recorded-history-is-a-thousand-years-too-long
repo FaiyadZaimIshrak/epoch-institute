@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Recorded history is a thousand years too long: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The new chronology holds that Rome, Greece and Egypt belong to the Middle Ages and that history before 1600 was falsified.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Recorded history is a thousand years too long: True or False?">
+<meta property="og:description" content="The new chronology holds that Rome, Greece and Egypt belong to the Middle Ages and that history before 1600 was falsified.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/recorded-history-is-a-thousand-years-too-long">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/recorded-history-is-a-thousand-years-too-long.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/recorded-history-is-a-thousand-years-too-long.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/recorded-history-is-a-thousand-years-too-long">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Recorded history is a thousand years too long"}]},{"@type":"Article","headline":"Recorded history is a thousand years too long","description":"The new chronology holds that Rome, Greece and Egypt belong to the Middle Ages and that history before 1600 was falsified.","url":"https://the-epoch-institute.org/myths/recorded-history-is-a-thousand-years-too-long","mainEntityOfPage":"https://the-epoch-institute.org/myths/recorded-history-is-a-thousand-years-too-long","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Recorded history is a thousand years too long"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/recorded-history-is-a-thousand-years-too-long.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Recorded history is a thousand years too long</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Recorded%20history%20is%20a%20thousand%20years%20too%20long.png" alt="Recorded history is a thousand years too long" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Pseudohistory · Europe</p>
+        <h1 class="profile-detail-name">Recorded history is a thousand years too long</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 1970–1999</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. Dating methods that agree with one another, from tree rings to Babylonian astronomical records, contradict it, and historians and scientists have universally rejected it.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a conspiracy theory about the dating of ancient and medieval history</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">developed from the 1970s by the Russian mathematician Anatoly Fomenko, building on earlier work by Nikolai Morozov</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">the chronology of the ancient world and the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>, which the theory compresses into a period less than a millennium long</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/rome">Rome</a> and <a class="enc-link" href="/encyclopedia/greece">Greece</a> were really medieval; a global empire called Great Tartaria; <a class="enc-link" href="/encyclopedia/jesus">Jesus</a> as a twelfth-century emperor; history falsified by the Vatican and the <a class="enc-link" href="/encyclopedia/house-of-romanov">Romanov dynasty</a>; Tartaria and demolished buildings online</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The new chronology says that events attributed to <a class="enc-link" href="/encyclopedia/rome">Rome</a>, <a class="enc-link" href="/encyclopedia/greece">Greece</a> and <a class="enc-link" href="/encyclopedia/egypt">Egypt</a> happened in the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>, more than a thousand years later, and that earlier history was falsified for political ends.</li><li>Independent methods agree with the accepted chronology: tree-ring sequences reach back 12,400 years, and Babylonian astronomical diaries date reigns to within a single day.</li><li>The theory gained its audience in the 1990s through books and through support from the chess grandmaster Garry Kasparov, while scholars rejected it as pseudohistory.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Jean Hardouin claimed in 1685 that most Greek and Roman texts were forged by Benedictine monks. He said he would give the monks' reasons in a letter to be revealed after his death, but his executors found no such document.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1685</span><span class="rf-text">Jean Hardouin publishes an edition of <a class="enc-link" href="/encyclopedia/pliny-the-elder">Pliny the Elder</a> in which he claims that most Greek and Roman texts were forged by Benedictine monks</span></li><li><span class="rf-year">1887</span><span class="rf-text">Edwin Johnson argues that early Christian history was largely invented or corrupted in the 2nd and 3rd centuries</span></li><li><span class="rf-year">1973</span><span class="rf-text">Anatoly Fomenko becomes interested in the theories of Nikolai Morozov</span></li><li><span class="rf-year">1980</span><span class="rf-text">Fomenko and colleagues publish articles on new mathematical methods in history in peer-reviewed journals</span></li><li><span class="rf-year">1990s</span><span class="rf-text">Fomenko turns to publishing books, and the theory becomes widely known after Garry Kasparov promotes it</span></li><li><span class="rf-year">1996</span><span class="rf-text">The theory now covers <a class="enc-link" href="/encyclopedia/russia">Russia</a>, <a class="enc-link" href="/encyclopedia/turkey">Turkey</a>, <a class="enc-link" href="/encyclopedia/china">China</a>, <a class="enc-link" href="/encyclopedia/europe">Europe</a> and <a class="enc-link" href="/encyclopedia/egypt">Egypt</a></span></li><li><span class="rf-year">1999</span><span class="rf-text">A round table at <a class="enc-link" href="/encyclopedia/moscow">Moscow</a> State University, chaired by the dean of the history department, examines the new chronology and finds it wanting</span></li><li><span class="rf-year">2004</span><span class="rf-text">Fomenko and Gleb Nosovsky receive the Abzatz anti-prize at the <a class="enc-link" href="/encyclopedia/moscow">Moscow</a> International Book Fair for the worst book published in <a class="enc-link" href="/encyclopedia/russia">Russia</a></span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The new chronology argues that events usually attributed to the ancient civilisations of <a class="enc-link" href="/encyclopedia/rome">Rome</a>, <a class="enc-link" href="/encyclopedia/greece">Greece</a> and <a class="enc-link" href="/encyclopedia/egypt">Egypt</a> actually happened in the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>, more than a thousand years later. It compresses recorded history from the <a class="enc-link" href="/encyclopedia/neolithic">Neolithic</a> to the early Middle Ages into a period of less than a millennium. In Anatoly Fomenko's version, written history began only around 800 CE, almost nothing is known of the years between 800 and 1000, and most recorded events took place between 1000 and 1500.</p><p>The theory adds that world history before 1600 was centred on a global empire called Great Tartaria, or the Russian Horde, and that the record was falsified to suit conspirators, among them the Vatican, the <a class="enc-link" href="/encyclopedia/holy-roman-empire">Holy Roman Empire</a> and the Russian <a class="enc-link" href="/encyclopedia/house-of-romanov">House of Romanov</a>. Documents that conflict with the scheme are said to have been fabricated or destroyed. It is most fully set out in Fomenko's History: Fiction or Science?, first published in Russian.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The verdict is False. Mainstream historians, archaeologists and scientists have universally rejected the new chronology, and it is regarded as pseudohistory, pseudoarchaeology and pseudoscience, because it is inconsistent with the accepted methods of absolute and relative dating.</p><p>Its central claim, that ancient history is a medieval one repeated under other names, fails against several independent lines of evidence set out below. Its claim of a conspiracy is a further problem: it asks that documents which contradict the scheme were all forged or destroyed, without any record of such an effort. The details also fail. Fomenko's identification of <a class="enc-link" href="/encyclopedia/jesus">Jesus</a> with <a class="enc-link" href="/encyclopedia/pope-gregory-vii">Pope Gregory VII</a> ignores the differences between their lives: the evangelical Jesus is traditionally believed to have lived for 33 years, while Gregory VII, according to the primary sources, lived for at least 60. A small part of the theory's background is accurate in a limited way: earlier writers such as Jean Hardouin and Edwin Johnson did propose that some ancient documents were younger than believed, but their views did not persuade scholars either.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The idea of chronologies differing from the conventional one goes back to the second half of the 17th century or earlier. In 1685 Jean Hardouin published a version of <a class="enc-link" href="/encyclopedia/pliny-the-elder">Pliny the Elder</a>'s Natural History and claimed that most Greek and Roman texts had been forged by Benedictine monks. <a class="enc-link" href="/encyclopedia/isaac-newton">Isaac Newton</a>, in The Chronology of Ancient Kingdoms Amended, proposed a revised dating for the Argonautic expedition, the <a class="enc-link" href="/encyclopedia/trojan-war">Trojan War</a> and the founding of <a class="enc-link" href="/encyclopedia/rome">Rome</a>. In 1887 Edwin Johnson expressed the opinion that early Christian history was largely invented or corrupted in the 2nd and 3rd centuries.</p><p>The concepts of the new chronology have their origin in the work of Nikolai Morozov (1854–1946). Fomenko became interested in Morozov's theories in 1973, and in 1980 he and colleagues from the mathematics department of <a class="enc-link" href="/encyclopedia/moscow">Moscow</a> State University published articles on new mathematical methods in history in peer-reviewed journals. Fomenko failed to win any respected historians to his side, and by the early 1990s he turned from the scientific community to publishing books. The theory emerged alongside other pseudohistorical and conspiracy-minded literature in a period of heightened nationalism and looser restrictions on the press after the <a class="enc-link" href="/encyclopedia/dissolution-of-the-soviet-union">dissolution of the Soviet Union</a>. It became more widely known in the 1990s after the chess grandmaster Garry Kasparov promoted it in the magazine Ogoniok.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>Several methods of dating, independent of one another, support the accepted chronology. Tree-ring sequences from living trees in <a class="enc-link" href="/encyclopedia/north-america">North America</a> and <a class="enc-link" href="/encyclopedia/europe">Europe</a> extend back 12,400 years, and archaeologists have a fully anchored dendrochronology series going back past 10,000 BCE. The sequences are consistent with one another and with radiocarbon ages, which has provided a calibration curve whose internal error does not exceed 163 years over its 26,000 years.</p><p>Astronomical records point the same way. Babylonian astronomical diaries record observations of the Moon and planets dated by the reigns of known rulers back to the 6th century BCE. Modern retrocalculation can date these observations, and so the reigns, to within a single day, and only a small portion of the observations is enough to date a text to a unique year between 750 BCE and 100 CE. The dates agree with the accepted chronology. F. R. Stephenson's study of eclipse records from Babylonian, ancient and medieval European and Chinese sources found them consistent with the conventional chronology at least as far back as 600 BCE. The astronomer Yuri N. Efremov noted that Fomenko dated the <a class="enc-link" href="/encyclopedia/almagest">Almagest</a> star catalogue from just eight of its more than 1,000 stars, and that the same method applied to all the fast-moving stars points to the catalogue's antiquity.</p><p>Critics have also challenged Fomenko's statistics and use of sources. They say he selects matches that favour his scheme, rearranges, merges and removes rulers to fit parallels, and does not explain these changes. At the 1999 round table the archaeologist Valentin Yanin compared his work to sleight of hand, and the linguist Andrey Zaliznyak criticised his arbitrary treatment of language data.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>No source settles why the theory appeals to so many readers, and it is not known whether its readers take the texts as history or as fiction. Critics have suggested that it may have appealed to Russian readers by keeping alive an imperial consciousness after the disillusionment with <a class="enc-link" href="/encyclopedia/communism">Communism</a>, and Billington places it within the political movement of Eurasianism. These are interpretations of a social pattern, and they would probably not fit every reader.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>Fomenko has published and sold over one million copies of his books in <a class="enc-link" href="/encyclopedia/russia">Russia</a>, and internet forums have appeared to supplement his work with amateur research. Halperin estimated in 2011 that as many as 30 per cent of Russians may have sympathy for the new chronology. The theory has drawn criticism both for its Russocentric reading of the past, in which many peoples are treated as elements of a single Russian Horde, and as a symbol of national embarrassment: the historian James Billington places it in the political movement of Eurasianism, and Western critics saw in it a renewed imperial ideology. The theory also draws on Russian anti-Western feeling and on the idea of <a class="enc-link" href="/encyclopedia/germany">Germany</a> as a chief enemy.</p><p>The theory has spread beyond Russia. Its ideas inspired Levashovism, a racial occultist narrative about a Slavic Aryan Great Tartaria, and the online Tartaria conspiracy theory, which takes demolished buildings in historic architectural photographs as evidence of a lost civilisation. Kasparov, who made it famous, did not support its reconstruction of events, and was drawn by the view that art and culture died in the Dark Ages and revived only with the <a class="enc-link" href="/encyclopedia/renaissance">Renaissance</a>, which is a popular view and not the view of academics.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The new chronology claims that <a class="enc-link" href="/encyclopedia/rome">Rome</a>, <a class="enc-link" href="/encyclopedia/greece">Greece</a> and <a class="enc-link" href="/encyclopedia/egypt">Egypt</a> belong to the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a> and that history before 1600 was falsified by the Vatican, the <a class="enc-link" href="/encyclopedia/holy-roman-empire">Holy Roman Empire</a> and the <a class="enc-link" href="/encyclopedia/house-of-romanov">Romanov dynasty</a>. Historians and scientists reject it. Tree rings and Babylonian astronomical records confirm the accepted dates.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="recorded-history-is-a-thousand-years-too-long"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Jean Hardouin publishes an edition of Pliny the Elder in which he claims that most Greek and Roman texts were forged by Benedictine monks","o":["1685","2004","1996","1887"],"a":0,"w":"1685: Jean Hardouin publishes an edition of Pliny the Elder in which he claims that most Greek and Roman texts were forged by Benedictine monks."},{"p":"Which came first?","q":"","o":["The theory now covers Russia, Turkey, China, Europe and Egypt","Anatoly Fomenko becomes interested in the theories of Nikolai Morozov"],"a":1,"w":"1996: The theory now covers Russia, Turkey, China, Europe and Egypt · 1973: Anatoly Fomenko becomes interested in the theories of Nikolai Morozov."},{"p":"In which year?","q":"The theory now covers Russia, Turkey, China, Europe and Egypt","o":["1973","1996","1887","1999"],"a":1,"w":"1996: The theory now covers Russia, Turkey, China, Europe and Egypt."},{"p":"Which came first?","q":"","o":["Fomenko and colleagues publish articles on new mathematical methods in history in peer-reviewed journals","Fomenko and Gleb Nosovsky receive the Abzatz anti-prize at the Moscow International Book Fair for the worst book published in Russia"],"a":0,"w":"1980: Fomenko and colleagues publish articles on new mathematical methods in history in peer-reviewed journals · 2004: Fomenko and Gleb Nosovsky receive the Abzatz anti-prize at the Moscow International Book Fair for the worst book published in Russia."},{"p":"In which year?","q":"Edwin Johnson argues that early Christian history was largely invented or corrupted in the 2nd and 3rd centuries","o":["1685","1887","2004","1996"],"a":1,"w":"1887: Edwin Johnson argues that early Christian history was largely invented or corrupted in the 2nd and 3rd centuries."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Florin Diacu, The Lost Millennium: History's Timetables Under Siege (Johns Hopkins University Press, 2011)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/the-moon-landings-were-faked"><img src="/logos/thumbs/The%20Moon%20landings%20were%20faked.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Moon landings were faked</span><span class="related-card-dates">1969–1972</span></a><a class="related-card" href="/myths/tartaria-was-a-hidden-world-empire"><img src="/logos/thumbs/Tartaria%20was%20a%20hidden%20world%20empire.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Tartaria was a hidden world empire</span><span class="related-card-dates">mid-1970s to the present</span></a><a class="related-card" href="/myths/kennedy-was-killed-by-a-conspiracy"><img src="/logos/thumbs/Kennedy%20was%20killed%20by%20a%20conspiracy.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kennedy was killed by a conspiracy</span><span class="related-card-dates">22 November 1963</span></a><a class="related-card" href="/myths/the-hitler-diaries"><img src="/logos/thumbs/The%20Hitler%20Diaries.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Hitler Diaries</span><span class="related-card-dates">1981–1983</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/the-moon-landings-were-faked"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Moon%20landings%20were%20faked.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Moon landings were faked</span><span class="related-card-dates">1969–1972</span></a><a class="related-card" href="/myths/tartaria-was-a-hidden-world-empire"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Tartaria%20was%20a%20hidden%20world%20empire.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Tartaria was a hidden world empire</span><span class="related-card-dates">mid-1970s to the present</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Recorded history is a thousand years too long",slug="recorded-history-is-a-thousand-years-too-long",url="https://the-epoch-institute.org/myths/recorded-history-is-a-thousand-years-too-long";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Recorded history is a thousand years too long on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/recorded-history-is-a-thousand-years-too-long #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/recorded-history-is-a-thousand-years-too-long"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Recorded history is a thousand years too long",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Recorded history is a thousand years too long",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

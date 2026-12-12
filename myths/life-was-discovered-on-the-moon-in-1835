@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Life was discovered on the Moon in 1835: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="A series of six newspaper articles in 1835 claimed that Sir John Herschel had seen bat-winged people and animals on the Moon; the story was invented in…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Life was discovered on the Moon in 1835: True or False?">
+<meta property="og:description" content="A series of six newspaper articles in 1835 claimed that Sir John Herschel had seen bat-winged people and animals on the Moon; the story was invented in…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/life-was-discovered-on-the-moon-in-1835">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/life-was-discovered-on-the-moon-in-1835.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/life-was-discovered-on-the-moon-in-1835.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/life-was-discovered-on-the-moon-in-1835">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Life was discovered on the Moon in 1835"}]},{"@type":"Article","headline":"Life was discovered on the Moon in 1835","description":"A series of six newspaper articles in 1835 claimed that Sir John Herschel had seen bat-winged people and animals on the Moon; the story was invented in…","url":"https://the-epoch-institute.org/myths/life-was-discovered-on-the-moon-in-1835","mainEntityOfPage":"https://the-epoch-institute.org/myths/life-was-discovered-on-the-moon-in-1835","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Life was discovered on the Moon in 1835"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/life-was-discovered-on-the-moon-in-1835.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Life was discovered on the Moon in 1835</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Life%20was%20discovered%20on%20the%20Moon%20in%201835.png" alt="Life was discovered on the Moon in 1835" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Hoax · Americas</p>
+        <h1 class="profile-detail-name">Life was discovered on the Moon in 1835</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1835</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. The discoveries were invented; Herschel made no such observations and his companion Andrew Grant never existed.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a newspaper hoax about astronomy</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">25 August 1835, in The Sun of <a class="enc-link" href="/encyclopedia/new-york">New York</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">a supposed <a class="enc-link" href="/encyclopedia/telescope">telescope</a> discovery of life on the Moon, 1835</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">the Great Moon Hoax; the Moon bat-men; Herschel's giant <a class="enc-link" href="/encyclopedia/telescope">telescope</a>; Vespertilio-homo</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The <a class="enc-link" href="/encyclopedia/new-york">New York</a> Sun published six articles from 25 August 1835 describing life and temples on the Moon, falsely credited to Sir John Herschel.</li><li>Herschel's companion Andrew Grant was fictitious, and the author is generally taken to be the reporter Richard Adams Locke.</li><li>The story fed on real speculation about lunar inhabitants, and its effect on the paper's sales has been exaggerated in popular accounts.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The articles described bat-like winged humanoids called Vespertilio-homo who built temples, and ended with the <a class="enc-link" href="/encyclopedia/telescope">telescope</a>'s lens setting the observatory on fire. The Sun admitted the fabrication on 16 September 1835 but never retracted the articles.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1824</span><span class="rf-text">Franz von Paula Gruithuisen publishes a paper claiming traces of lunar inhabitants and a colossal building</span></li><li><span class="rf-year">1835</span><span class="rf-text">The Sun advertises the story on 21 August and begins its six articles on 25 August</span></li><li><span class="rf-year">1835</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/new-york">New York</a> Transcript reprints <a class="enc-link" href="/encyclopedia/edgar-allan-poe">Edgar Allan Poe</a>'s Hans Pfaall story on 2 to 5 September</span></li><li><span class="rf-year">1835</span><span class="rf-text">The Sun admits on 16 September that the articles were fabricated</span></li><li><span class="rf-year">1836</span><span class="rf-text">A reprinted edition adds a second type of lunar being, the Vespertiliones</span></li><li><span class="rf-year">1840</span><span class="rf-text">Richard Adams Locke admits authorship in a letter to the weekly New World</span></li><li><span class="rf-year">1846</span><span class="rf-text">Poe writes a biographical sketch of Locke for his series The Literati of <a class="enc-link" href="/encyclopedia/new-york">New York</a> City</span></li><li><span class="rf-year">2008</span><span class="rf-text">Matthew Goodman publishes The Sun and the Moon, a book-length account of the hoax</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim was that the astronomer Sir John Herschel had used a new and immense <a class="enc-link" href="/encyclopedia/telescope">telescope</a> to see life and civilisation on the Moon. The articles described bison, single-horned goats, miniature zebras, unicorns, bipedal tail-less beavers and bat-like winged humanoids, named Vespertilio-homo, who built temples. They also described trees, oceans and beaches. The instrument was said to have been carried from <a class="enc-link" href="/encyclopedia/new-england">New England</a> to <a class="enc-link" href="/encyclopedia/south-africa">South Africa</a>, with a lens 24 feet in diameter weighing 7 tons, many times larger than any other telescope in the world. The account was presented as the work of Dr Andrew Grant, Herschel's travelling companion and secretary, and as a reprint from the Edinburgh Courant. Today the story is repeated as the Great Moon Hoax of 1835, usually as an example of an early newspaper deception.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>False. No life was found on the Moon, and the whole account was fabricated. Several parts of the claim fail separately. The <a class="enc-link" href="/encyclopedia/telescope">telescope</a> of an entirely new principle, with its enormous lens, was invented for the story. Dr Andrew Grant, the supposed author of the narrative, was fictitious. The attribution to Herschel was false, and Herschel himself was initially amused by the hoax, noting that his own real observations could never be as exciting. The story was not reprinted from the Edinburgh Courant, as its advertisement of 21 August 1835 said.</p><p>A second claim, often made about the hoax itself, is also doubtful: that it transformed the paper's fortunes. The sources describe the legend that The Sun's circulation rose dramatically and stayed permanently higher, and conclude that the degree of the increase has certainly been exaggerated in popular accounts.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The Sun, a <a class="enc-link" href="/encyclopedia/new-york">New York</a> penny-press newspaper, advertised the story on 21 August 1835 as an upcoming feature, and the first of six articles appeared on 25 August. The writer was at first unknown to the public. Authorship has since been attributed to Richard Adams Locke (1800 to 1871), a reporter working for The Sun that August, who admitted to being the author in 1840 in a letter to the weekly New World. Rumours of other hands persisted. Two other men have been named: the French astronomer Jean-Nicolas Nicollet, who was in <a class="enc-link" href="/encyclopedia/mississippi-river">Mississippi</a> rather than New York when the issues appeared, and Lewis Gaylord Clark, editor of The Knickerbocker. There is no good evidence that anyone but Locke wrote it.</p><p>If Locke was the author, his intentions were probably, first, to create a sensational story that would raise sales, and second, to ridicule some of the more extravagant astronomical theories then in print. Locke meant the hoax as satire on how science can be influenced by religious thought. One theory is that it was inspired by Gruithuisen's 1824 paper claiming to have seen traces of lunar inhabitants, among them lines and shapes he took for walls, roads, fortifications and cities.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The evidence that the story was invented is chiefly the newspaper's own record and its author's later admission. The Sun admitted on 16 September 1835 that the articles were fabricated, though it did not issue a retraction. Locke publicly acknowledged authorship in 1840. The narrator, Andrew Grant, was fictitious, and the story's own ending, in which the sun's rays acted through the lens as a burning glass and destroyed the observatory, removed any prospect of checking the claims. Herschel's reaction, first amusement and later annoyance at having to answer questions from people who believed the account, shows that he disowned the observations.</p><p>The hoax did not look out of place in its setting. Penny press newspapers such as The Sun drew much of their income from advertisements, which depended on large readerships, and the paper was a pioneer of sensationalist reporting of murders, suicides and divorces. Speculative science had already taken hold: the Reverend Thomas Dick had claimed that the Moon was inhabited by billions of beings. Locke presented similar beliefs as the latest findings of a respected astronomer, which lent the story credibility. The articles were not discovered to be a hoax for several weeks, according to the sources.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/edgar-allan-poe">Edgar Allan Poe</a> claimed that the story plagiarised his earlier tale "The Unparalleled Adventure of One Hans Pfaall", published in the Southern Literary Messenger. The <a class="enc-link" href="/encyclopedia/new-york">New York</a> Transcript reprinted that tale on 2 to 5 September 1835, under the headline "Lunar Discoveries, Extraordinary Aerial Voyage by Baron Hans Pfaall". In it a man travels to the Moon in a balloon and lives there for five years among lunarians. The Poe story was less successful than Locke's, because of its satiric and comic tone. Poe later wrote "The Balloon-Hoax" and, in 1846, wrote a biographical sketch of Locke as part of his series The Literati of New York City.</p><p>The hoax has remained a standard example of the newspaper deceptions of the penny press, an age when readers looked for entertainment as much as information, before the development of ethical journalism. It features in Gotham: A History of New York City to 1898, which won the Pulitzer Prize for History, in a 2010 episode of Nate DiMeo's podcast The Memory Palace, and in a three-part musical by Matt Dahan for his radio series Pulp Musicals. Matthew Goodman's 2008 book The Sun and the Moon treats it at length. The sources also note that the hoax, like some crime reports, let readers play detective in trying to find the truth.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>In August 1835 the <a class="enc-link" href="/encyclopedia/new-york">New York</a> Sun began six articles describing winged humanoids and temples on the Moon, said to have been seen through Sir John Herschel's giant <a class="enc-link" href="/encyclopedia/telescope">telescope</a>. The story was invented, and Richard Adams Locke is generally held to have written it. Its effect on the paper's sales has probably been exaggerated.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="life-was-discovered-on-the-moon-in-1835"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Richard Adams Locke admits authorship in a letter to the weekly New World","o":["1836","1840","1824","1835"],"a":1,"w":"1840: Richard Adams Locke admits authorship in a letter to the weekly New World."},{"p":"Which came first?","q":"","o":["A reprinted edition adds a second type of lunar being, the Vespertiliones","Matthew Goodman publishes The Sun and the Moon, a book-length account of the hoax"],"a":0,"w":"1836: A reprinted edition adds a second type of lunar being, the Vespertiliones · 2008: Matthew Goodman publishes The Sun and the Moon, a book-length account of the hoax."},{"p":"In which year?","q":"Matthew Goodman publishes The Sun and the Moon, a book-length account of the hoax","o":["1824","1835","1840","2008"],"a":3,"w":"2008: Matthew Goodman publishes The Sun and the Moon, a book-length account of the hoax."},{"p":"Which came first?","q":"","o":["The Sun admits on 16 September that the articles were fabricated","Matthew Goodman publishes The Sun and the Moon, a book-length account of the hoax"],"a":0,"w":"1835: The Sun admits on 16 September that the articles were fabricated · 2008: Matthew Goodman publishes The Sun and the Moon, a book-length account of the hoax."},{"p":"In which year?","q":"Franz von Paula Gruithuisen publishes a paper claiming traces of lunar inhabitants and a colossal building","o":["2008","1835","1824","1840"],"a":2,"w":"1824: Franz von Paula Gruithuisen publishes a paper claiming traces of lunar inhabitants and a colossal building."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Matthew Goodman, The Sun and the Moon (Basic Books, 2008)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/the-thugs-were-a-cult-of-ritual-stranglers"><img src="/logos/thumbs/The%20Thugs%20were%20a%20cult%20of%20ritual%20stranglers.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Thugs were a cult of ritual stranglers</span><span class="related-card-dates">1809–1839</span></a><a class="related-card" href="/myths/the-emancipation-proclamation-freed-all-the-slaves"><img src="/logos/thumbs/The%20Emancipation%20Proclamation%20freed%20all%20the%20slaves.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Emancipation Proclamation freed all the slaves</span><span class="related-card-dates">1862–1865</span></a><a class="related-card" href="/myths/lincoln-wrote-the-gettysburg-address-on-an-envelope"><img src="/logos/thumbs/Lincoln%20wrote%20the%20Gettysburg%20Address%20on%20an%20envelope.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Lincoln wrote the Gettysburg Address on an envelope</span><span class="related-card-dates">1863</span></a><a class="related-card" href="/myths/kumari-kandam-was-a-sunken-tamil-continent"><img src="/logos/thumbs/Kumari%20Kandam%20was%20a%20sunken%20Tamil%20continent.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kumari Kandam was a sunken Tamil continent</span><span class="related-card-dates">1864–1981</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/the-thugs-were-a-cult-of-ritual-stranglers"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Thugs%20were%20a%20cult%20of%20ritual%20stranglers.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Thugs were a cult of ritual stranglers</span><span class="related-card-dates">1809–1839</span></a><a class="related-card" href="/myths/the-emancipation-proclamation-freed-all-the-slaves"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Emancipation%20Proclamation%20freed%20all%20the%20slaves.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Emancipation Proclamation freed all the slaves</span><span class="related-card-dates">1862–1865</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Life was discovered on the Moon in 1835",slug="life-was-discovered-on-the-moon-in-1835",url="https://the-epoch-institute.org/myths/life-was-discovered-on-the-moon-in-1835";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Life was discovered on the Moon in 1835 on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/life-was-discovered-on-the-moon-in-1835 #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/life-was-discovered-on-the-moon-in-1835"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Life was discovered on the Moon in 1835",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Life was discovered on the Moon in 1835",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

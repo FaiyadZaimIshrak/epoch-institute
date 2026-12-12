@@ -9223,7 +9223,7 @@ var SECTION_IMAGES = {
   },
   "All Quiet on the Western Front": {
     history:{slug:"archduke-franz-ferdinand-of-austria",name:"Archduke Franz Ferdinand of Austria",img:"/images/encyclopedia/archduke-franz-ferdinand-of-austria.jpg",artist:"Ferdinand Schmutzer",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ferdinand_Schmutzer_-_Franz_Ferdinand_von_%C3%96sterreich-Este,_um_1914_(cropped).jpg"},
-    making:{slug:"erich-maria-remarque",name:"Erich Maria Remarque",img:"/images/encyclopedia/erich-maria-remarque.jpg",artist:"Unknown author Unknown author",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R04034,_Erich_Maria_Remarque_(cropped).jpg"}
+    making:{slug:"erich-maria-remarque",name:"Erich Maria Remarque",img:"/images/encyclopedia/erich-maria-remarque.jpg",artist:"Unknown author",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R04034,_Erich_Maria_Remarque_(cropped).jpg"}
   },
   "Amadeus (play)": {
     story:{slug:"antonio-salieri",name:"Antonio Salieri",img:"/images/encyclopedia/antonio-salieri.jpg",artist:"Joseph Willibrord Mähler",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Antonio_Salieri_painted_by_Joseph_Willibrord_Mähler.jpg"},
@@ -9282,7 +9282,7 @@ var SECTION_IMAGES = {
     making:{slug:"george-washington",name:"George Washington",img:"/images/encyclopedia/george-washington.jpg",artist:"Gilbert Stuart",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"}
   },
   "Downfall (2004 film)": {
-    story:{slug:"fuhrerbunker",name:"Führerbunker",img:"/images/encyclopedia/fuhrerbunker.jpg",artist:"Unknown author Unknown author",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-V04744,_Berlin,_Garten_der_zerstörte_Reichskanzlei.jpg"},
+    story:{slug:"fuhrerbunker",name:"Führerbunker",img:"/images/encyclopedia/fuhrerbunker.jpg",artist:"Unknown author",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-V04744,_Berlin,_Garten_der_zerstörte_Reichskanzlei.jpg"},
     history:{slug:"joseph-goebbels",name:"Joseph Goebbels",img:"/images/encyclopedia/joseph-goebbels.jpg",artist:"Heinrich Hoffmann",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1968-101-20A,_Joseph_Goebbels_(cropped)(b).jpg"},
     making:{slug:"albert-speer",name:"Albert Speer",img:"/images/encyclopedia/albert-speer.jpg",artist:"Binder (maybe Atelier Binder after Alexander Binders death in 1929)",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146II-277,_Albert_Speer_(cropped).jpg"}
   },
@@ -9347,7 +9347,7 @@ var SECTION_IMAGES = {
     making:{slug:"luis-de-camoes",name:"Luís de Camões",img:"/images/encyclopedia/luis-de-camoes.jpg",artist:"Fernão Gomes",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cam%C3%B5es,_por_Fern%C3%A3o_Gomes.jpg"}
   },
   "Remnants of an Army": {
-    story:{slug:"william-brydon",name:"William Brydon",img:"/images/encyclopedia/william-brydon.jpg",artist:"Unknown Unknown",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Williambrydon.jpg"},
+    story:{slug:"william-brydon",name:"William Brydon",img:"/images/encyclopedia/william-brydon.jpg",artist:"Unknown",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Williambrydon.jpg"},
     history:{slug:"dost-mohammad-khan",name:"Dost Mohammad Khan",img:"/images/encyclopedia/dost-mohammad-khan.jpg",artist:"British Company artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Dost_Mohammad_Khan_of_Afghanistan.jpg"}
   },
   "Sarraounia (film)": {
@@ -9410,7 +9410,7 @@ var SECTION_IMAGES = {
   },
   "This Earth of Mankind": {
     history:{slug:"wilhelmina-of-the-netherlands",name:"Wilhelmina of the Netherlands",img:"/images/encyclopedia/wilhelmina-of-the-netherlands.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Wilhelmina_of_the_Netherlands_in_1936.jpg"},
-    facts:{slug:"tirto-adhi-soerjo",name:"Tirto Adhi Soerjo",img:"/images/encyclopedia/tirto-adhi-soerjo.jpg",artist:"http://pramonoedhiewibowo.com",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Tirto-Adhi-Soerjo.jpg"}
+    facts:{slug:"tirto-adhi-soerjo",name:"Tirto Adhi Soerjo",img:"/images/encyclopedia/tirto-adhi-soerjo.jpg",artist:"pramonoedhiewibowo.com",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Tirto-Adhi-Soerjo.jpg"}
   },
   "Tosca": {
     story:{slug:"palazzo-farnese",name:"Palazzo Farnese",img:"/images/encyclopedia/palazzo-farnese.jpg",artist:"Myrabella",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Palais_Farnese.jpg"},

@@ -9,7 +9,7 @@ const check = process.argv.includes('--check');
 const sd = fs.readFileSync(path.join(R, 'shared-data.js'), 'utf8');
 const E = new Function(sd + ';return EMPIRES')();
 const n = k => E.filter(e => (e.kind || 'polity') === k).length;
-const C = { all: E.length, polity: n('polity'), religion: n('religion'), language: n('language'), culture: n('culture'), movement: n('movement'), government: n('government'), ideology: n('ideology'), work: n('work'), life: n('life'), city: n('city'), battle: n('battle'), fiction: n('fiction') };
+const C = { all: E.length, polity: n('polity'), religion: n('religion'), language: n('language'), culture: n('culture'), movement: n('movement'), government: n('government'), ideology: n('ideology'), work: n('work'), life: n('life'), city: n('city'), battle: n('battle'), fiction: n('fiction'), myth: n('myth') };
 const ONES = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
 const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
 const word = x => x < 20 ? ONES[x] : TENS[Math.floor(x / 10)] + (x % 10 ? '-' + ONES[x % 10] : '');
@@ -33,6 +33,7 @@ const RULES = [
   ['llms.txt', /\): \d+ cities told through time/g, () => `): ${C.city} cities told through time`],
   ['llms.txt', /\): \d+ battles told in full/g, () => `): ${C.battle} battles told in full`],
   ['llms.txt', /\): \d+ novels, plays, films and paintings/g, () => `): ${C.fiction} novels, plays, films and paintings`],
+  ['llms.txt', /\): \d+ popular claims about the past/g, () => `): ${C.myth} popular claims about the past`],
   ['llms.txt', /\b\d+ full profiles of empires, states, religions, languages, cultures, movements(?:,| and) forms of government(?:(?:,| and) ideologies)?(?:(?:,| and) great works)?(?:(?:,| and) great lives)?(?:, cities(?:,| and) battles)?(?: and works of fiction and art)?/g,
     () => `${C.all} full profiles of empires, states, religions, languages, cultures, movements, forms of government, ideologies, great works, great lives, cities, battles and works of fiction and art`],
   ['llms.txt', new RegExp('\\b' + NUMW + ' religions on a turning globe', 'g'), () => word(C.religion) + ' religions on a turning globe'],

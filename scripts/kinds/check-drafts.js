@@ -35,8 +35,17 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
   const art = (fs.existsSync(wpF) ? fold(fs.readFileSync(wpF, 'utf8')) : '') + (pkF && fs.existsSync(pkF) ? '\n' + fold(fs.readFileSync(pkF, 'utf8')) : '');
   if (PACK && !fs.existsSync(pkF)) out.push('no pack ' + pkF);
   if (!art) out.push('no article ' + wpF);
-  if (KEYS) { for (const k of KEYS) if (!(k in s)) out.push('missing key ' + k); const EXTRA = kind === 'fiction' ? ['span', 'form', 'setIn', 'kids'] : ['span']; for (const k of Object.keys(s)) if (!KEYS.includes(k) && !EXTRA.includes(k)) out.push('unknown key ' + k);
+  if (KEYS) { for (const k of KEYS) if (!(k in s)) out.push('missing key ' + k); const EXTRA = kind === 'fiction' ? ['span', 'form', 'setIn', 'kids'] : kind === 'myth' ? ['span', 'form', 'verdict', 'kids'] : ['span']; for (const k of Object.keys(s)) if (!KEYS.includes(k) && !EXTRA.includes(k)) out.push('unknown key ' + k);
     if (kind === 'fiction') { for (const k of EXTRA) if (!(k in s)) out.push('missing key ' + k); if (!/^(novel|play|film|series|opera|musical|painting|comic|epic)$/.test(s.form)) out.push('form ' + s.form); if (!Array.isArray(s.setIn) || s.setIn.length !== 2 || !s.setIn.every(Number.isInteger) || s.setIn[0] > s.setIn[1]) out.push('setIn ' + JSON.stringify(s.setIn)); if (typeof s.kids !== 'boolean') out.push('kids ' + s.kids); } }
+    if (kind === 'myth') { for (const k of ['span', 'form', 'verdict', 'kids']) if (!(k in s)) out.push('missing key ' + k);
+      if (!/^(misconception|quotation|legend|hoax|forgery|conspiracy theory|pseudohistory)$/.test(s.form)) out.push('form ' + s.form);
+      if (!/^(True|Mostly true|Mixed|Mostly false|False|Unproven)$/.test(s.verdict)) out.push('verdict ' + s.verdict);
+      if (typeof s.kids !== 'boolean') out.push('kids ' + s.kids);
+      if (/[?:"\\/*<>|]/.test(s.name || '')) out.push('name holds a sign no file name may: ' + s.name);
+      if (s.facts && s.verdict && !String(s.facts.verdict || '').startsWith(s.verdict)) out.push('facts.verdict does not start with the verdict');
+      // the inference section: every sentence hedged or reasoned, none a bare claim of fact
+      for (const t of String((s.sections || {}).inference || '').replace(/<[^>]+>/g, ' ').split(/(?<=[.!?])\s+/).filter(x => x.trim().length > 20))
+        if (!/\b(likely|likeliest|probably|probable|may|might|would|could|perhaps|possibly|suggests?|because|since|if|seems?|appears?|no source|no record|unknown|cannot|uncertain|reading|inferred?|plausib)/i.test(t)) out.push('inference sentence states a fact: ' + t.trim().slice(0, 90)); }
   if (s.region && !REGIONS.includes(s.region)) out.push('region ' + s.region);
   if (!Number.isInteger(s.start) || !(s.end === null || Number.isInteger(s.end))) out.push('start/end ' + s.start + '/' + s.end);
   if (s.end === null && s.endCirca) out.push('endCirca with end null');

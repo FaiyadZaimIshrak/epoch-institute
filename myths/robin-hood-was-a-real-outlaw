@@ -1,0 +1,184 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Robin Hood was a real outlaw: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Robin Hood is often said to have been a real outlaw of Sherwood Forest under King Richard; the evidence cannot settle it, since several outlaws bore the…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Robin Hood was a real outlaw: True or False?">
+<meta property="og:description" content="Robin Hood is often said to have been a real outlaw of Sherwood Forest under King Richard; the evidence cannot settle it, since several outlaws bore the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/robin-hood-was-a-real-outlaw">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/robin-hood-was-a-real-outlaw.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/robin-hood-was-a-real-outlaw.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/robin-hood-was-a-real-outlaw">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Robin Hood was a real outlaw"}]},{"@type":"Article","headline":"Robin Hood was a real outlaw","description":"Robin Hood is often said to have been a real outlaw of Sherwood Forest under King Richard; the evidence cannot settle it, since several outlaws bore the…","url":"https://the-epoch-institute.org/myths/robin-hood-was-a-real-outlaw","mainEntityOfPage":"https://the-epoch-institute.org/myths/robin-hood-was-a-real-outlaw","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Robin Hood was a real outlaw"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/robin-hood-was-a-real-outlaw.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Robin Hood was a real outlaw</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Robin%20Hood%20was%20a%20real%20outlaw.png" alt="Robin Hood was a real outlaw" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Legend · Europe</p>
+        <h1 class="profile-detail-name">Robin Hood was a real outlaw</h1>
+        <p class="myth-verdict v-unproven"><span class="myth-verdict-k">Verdict</span> <strong>Unproven</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">13th–14th century</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Unproven. Medieval records name several men called Robert or <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a>, some of them outlaws, but historians have not agreed that any was the original of the legend.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a legend about an outlaw hero of English folklore</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">allusions in <a class="enc-link" href="/encyclopedia/england">England</a> from 1261, and rhymes of <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> in Piers Plowman in the 1370s</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">an outlaw placed variously in the 13th and 14th centuries, and in popular tellings in the 1190s</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">the outlaw of Sherwood Forest; the friend of Richard the Lionheart who robbed the rich to give to the poor; the Earl of Huntingdon; the man buried at Kirklees</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The earliest ballads do not place <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> under Richard the Lionheart; that setting became popular in the 16th century.</li><li>Records name several men called Robert or <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a>, but historians have not agreed that any of them was the original.</li><li><a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> may have been a stock alias for outlaws, so that the name came before the hero.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In January 1510 <a class="enc-link" href="/encyclopedia/henry-viii-of-england">Henry VIII</a> disguised himself as <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a>, with eleven courtiers and a Maid Marian, to surprise Catherine of Aragon in her chamber.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1226</span><span class="rf-text">Goods of Robert Hod of <a class="enc-link" href="/encyclopedia/york">York</a> are confiscated and he becomes an outlaw, the earliest known legal record of a man of the name</span></li><li><span class="rf-year">1261</span><span class="rf-text">From this year the names Robinhood, Robehod or Robbehod occur in the rolls of English justices as nicknames of malefactors</span></li><li><span class="rf-year">1370s</span><span class="rf-text">Piers Plowman makes the first clear reference to rhymes of <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a></span></li><li><span class="rf-year">1420</span><span class="rf-text">Andrew of Wyntoun's chronicle gives the first mention of a quasi-historical <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a>, under the year 1283</span></li><li><span class="rf-year">1500</span><span class="rf-text">A Gest of Robyn Hode, the first printed version, joins separate stories into one narrative</span></li><li><span class="rf-year">1521</span><span class="rf-text">John Major places <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> in the reigns of <a class="enc-link" href="/encyclopedia/richard-i-of-england">Richard I</a> and John</span></li><li><span class="rf-year">1795</span><span class="rf-text">Joseph Ritson publishes his collection and argues that <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> was a genuine historical figure born about 1160</span></li><li><span class="rf-year">1938</span><span class="rf-text">The film The Adventures of <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> fixes the picture of a hero leading <a class="enc-link" href="/encyclopedia/saxons">Saxons</a> against Norman lords</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> is said to have been a real man, an outlaw who lived in Sherwood Forest with his Merry Men, robbed the rich to give to the poor and was loyal to King Richard the Lionheart while Prince John and the Sheriff of <a class="enc-link" href="/encyclopedia/nottingham">Nottingham</a> misruled <a class="enc-link" href="/encyclopedia/england">England</a>. In modern retellings he is sometimes a nobleman who fought in the <a class="enc-link" href="/encyclopedia/crusade">Crusades</a> and returned to find his lands taken. The claim is heard in films, television series, children's books and local tourism, where Sherwood Forest, Nottingham and several places in <a class="enc-link" href="/encyclopedia/yorkshire">Yorkshire</a> are shown as his haunts and burial place. He is traditionally dressed in Lincoln green, and is skilled with the bow and the sword; today the phrase Robin Hood is used for any heroic outlaw or rebel against tyranny.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The sources judge the question unproven. Some parts of the claim are true. Medieval records do mention men called Robert or <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a>, and some of them were outlaws. The earliest known legal records of a man of the name are from 1226 in York, when Robert Hod's goods were confiscated and he became an outlaw. The name was common, however, and nothing links any of these men to the hero of the ballads.</p><p>Other parts are false or late. The setting under Richard the Lionheart is not supported by the earliest ballads, which name the king as Edward, and it first gained currency in the 16th century. The earliest ballads make him a yeoman, not a nobleman. The first explicit statement that he robbed the rich to give to the poor is from John Stow in 1592. The grave at Kirklees probably dates from the late 18th century.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The oldest references are allusions rather than records. From 1261 the names Robinhood, Robehod or Robbehod occur in the rolls of English justices as nicknames or descriptions of wrongdoers, and there are at least eight references to Rabunhod between 1261 and 1300. The first clear reference to rhymes of <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> is in Piers Plowman, thought to have been composed in the 1370s. About 1420 Andrew of Wyntoun's chronicle mentioned him under the year 1283, and Walter Bower, revising John of Fordun's chronicle about 1440, called Robert Hood a murderer and placed him after the defeat of Simon de Montfort in 1266.</p><p>The Richard setting was fixed later. John Major, in 1521, placed him in the reigns of <a class="enc-link" href="/encyclopedia/richard-i-of-england">Richard I</a> and John, and Anthony Munday's plays of 1598 made him Robert, Earl of Huntingdon. Joseph Ritson, who supported the principles of the <a class="enc-link" href="/encyclopedia/french-revolution">French Revolution</a>, held in 1795 that Robin Hood was a genuinely historical and heroic figure who stood up against tyranny. J. C. Holt noted that Ritson reconstructed him in the image of a radical.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>No document ties a single man to the legend. Robert Hod of York appears in nine successive <a class="enc-link" href="/encyclopedia/yorkshire">Yorkshire</a> Pipe Rolls between 1226 and 1234, as proposed by L. V. D. Owen in 1936, but there is no evidence that he was also a bandit. David Baldwin identified <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> with Roger Godberd, a supporter of Simon de Montfort, and John Maddicott called Godberd a prototype Robin Hood; against this, there is no evidence that Godberd was ever known as Robin Hood, and the early ballads show no sign of de Montfort's revolt. Oscar de Ville connected the Deyville brothers, who sheltered after the Battle of Evesham, with Bower's account, without explicitly naming them as Robin Hood. The antiquarian Joseph Hunter's identification with a Robert Hood of Wakefield has serious problems, among them that this man was employed by the king before the court roll of 1323.</p><p>John Maddicott suggested that Robin Hood was a stock alias used by thieves. In 1262 in <a class="enc-link" href="/encyclopedia/berkshire">Berkshire</a> a man was called Robehod apparently because he had been outlawed. This allows either that an early form of the legend was already established, or that the name came first and was thought fitting for an outlaw. The earliest surviving ballad texts date from the second half of the 15th century or the first years of the 16th, and scholars usually date their setting to the 13th or 14th century while recognising that they are not necessarily consistent. Folklore and witch-cult explanations have little or no scholarly support.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>Because the name was common and was used as a nickname for outlaws, the legend probably grew from more than one source, and it may be that no single man stood behind it. The early use of Robehod for an outlaw in 1262 would be consistent with a name that attached itself to outlaws generally. This is the Institute's own reading of the evidence above, not a finding of the sources.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The legend was carried by ballads, and by plays and games that were part of late medieval May Day festivities. A complaint of 1492 brought to the Star Chamber accuses men of coming to a fair as <a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> and his men, who answered that it was a long-standing custom to raise money for churches. The Maid Marian of the legend apparently comes from the May Games, and a French Robin and Marion appear in the Jeu de Robin et Marion of about 1280. In the 17th century the broadside ballad became the main vehicle, and in the 18th and 19th centuries the ballads were sold in garlands aimed at the poor.</p><p>Sir <a class="enc-link" href="/encyclopedia/walter-scott">Walter Scott</a>'s <a class="enc-link" href="/encyclopedia/ivanhoe">Ivanhoe</a> did much to shape the modern legend, including the idea of a <a class="enc-link" href="/encyclopedia/saxons">Saxon</a> fighting Norman lords, which also appears in Thierry's history of 1825. Howard Pyle's version made him a philanthropist who takes from the rich to give to the poor. The film The Adventures of Robin Hood of 1938, with Errol Flynn, established the picture so firmly that many studios made films about his invented son. In 1953 a member of the Indiana Textbook Commission called for a ban on Robin Hood in school books for alleged communist connotations, which prompted the Green Feather Movement. The story has been placed elsewhere, as in the French series Thierry la Fronde, and adapted again since, including the Disney film of 1973 with a fox as Robin Hood.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em><a class="enc-link" href="/encyclopedia/robin-hood">Robin Hood</a> is often described as a real outlaw of Sherwood Forest who served King Richard. Medieval records name several men called Robin Hood, but historians have not agreed that any was the original, and the Richard setting dates from the 16th century.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="robin-hood-was-a-real-outlaw"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The film The Adventures of Robin Hood fixes the picture of a hero leading Saxons against Norman lords","o":["1795","1521","1500","1938"],"a":3,"w":"1938: The film The Adventures of Robin Hood fixes the picture of a hero leading Saxons against Norman lords."},{"p":"Which came first?","q":"","o":["Andrew of Wyntoun's chronicle gives the first mention of a quasi-historical Robin Hood, under the year 1283","A Gest of Robyn Hode, the first printed version, joins separate stories into one narrative"],"a":0,"w":"1420: Andrew of Wyntoun's chronicle gives the first mention of a quasi-historical Robin Hood, under the year 1283 · 1500: A Gest of Robyn Hode, the first printed version, joins separate stories into one narrative."},{"p":"In which year?","q":"A Gest of Robyn Hode, the first printed version, joins separate stories into one narrative","o":["1500","1521","1795","1226"],"a":0,"w":"1500: A Gest of Robyn Hode, the first printed version, joins separate stories into one narrative."},{"p":"Which came first?","q":"","o":["The film The Adventures of Robin Hood fixes the picture of a hero leading Saxons against Norman lords","From this year the names Robinhood, Robehod or Robbehod occur in the rolls of English justices as nicknames of malefactors"],"a":1,"w":"1938: The film The Adventures of Robin Hood fixes the picture of a hero leading Saxons against Norman lords · 1261: From this year the names Robinhood, Robehod or Robbehod occur in the rolls of English justices as nicknames of malefactors."},{"p":"In which year?","q":"Goods of Robert Hod of York are confiscated and he becomes an outlaw, the earliest known legal record of a man of the name","o":["1795","1500","1226","1420"],"a":2,"w":"1226: Goods of Robert Hod of York are confiscated and he becomes an outlaw, the earliest known legal record of a man of the name."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Stephanie Barczewski, Myth and National Identity in Nineteenth-Century Britain: The Legends of King Arthur and Robin Hood (OUP Oxford, 2000)</li>
+        <li>Maurice Hugh Keen, The Outlaws of Medieval England (Routledge, 1987)</li>
+        <li>Thomas H. Ohlgren, Robin Hood: The Early Poems, 1465–1560, Texts, Contexts and Ideology (The University of Delaware Press, 2007)</li>
+        <li>Maurice Keen, The Outlaws of Medieval Legend (Routledge and Kegan Paul; Toronto and Buffalo: University of Toronto Press, 1977)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/medieval-people-died-at-thirty"><img src="/logos/thumbs/Medieval%20people%20died%20at%20thirty.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Medieval people died at thirty</span><span class="related-card-dates">1200–1500</span></a><a class="related-card" href="/myths/one-in-two-hundred-men-descends-from-genghis-khan"><img src="/logos/thumbs/One%20in%20two%20hundred%20men%20descends%20from%20Genghis%20Khan.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">One in two hundred men descends from Genghis Khan</span><span class="related-card-dates">c. 1162–1206</span></a><a class="related-card" href="/myths/marco-polo-brought-pasta-from-china"><img src="/logos/thumbs/Marco%20Polo%20brought%20pasta%20from%20China.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Marco Polo brought pasta from China</span><span class="related-card-dates">12th–14th century</span></a><a class="related-card" href="/myths/old-maps-warned-here-be-dragons"><img src="/logos/thumbs/Old%20maps%20warned%20Here%20be%20dragons.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Old maps warned Here be dragons</span><span class="related-card-dates">c. 1250–1539</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/medieval-people-died-at-thirty"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Medieval%20people%20died%20at%20thirty.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Medieval people died at thirty</span><span class="related-card-dates">1200–1500</span></a><a class="related-card" href="/myths/old-maps-warned-here-be-dragons"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Old%20maps%20warned%20Here%20be%20dragons.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Old maps warned Here be dragons</span><span class="related-card-dates">c. 1250–1539</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Robin Hood was a real outlaw",slug="robin-hood-was-a-real-outlaw",url="https://the-epoch-institute.org/myths/robin-hood-was-a-real-outlaw";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Robin Hood was a real outlaw on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/robin-hood-was-a-real-outlaw #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/robin-hood-was-a-real-outlaw"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Robin Hood was a real outlaw",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Robin Hood was a real outlaw",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

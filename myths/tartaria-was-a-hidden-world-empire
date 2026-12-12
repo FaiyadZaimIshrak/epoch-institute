@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Tartaria was a hidden world empire: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that a vast, technologically advanced Tartarian empire was erased from history is judged a pseudohistorical conspiracy theory; it began in…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Tartaria was a hidden world empire: True or False?">
+<meta property="og:description" content="The claim that a vast, technologically advanced Tartarian empire was erased from history is judged a pseudohistorical conspiracy theory; it began in…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/tartaria-was-a-hidden-world-empire">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/tartaria-was-a-hidden-world-empire.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/tartaria-was-a-hidden-world-empire.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/tartaria-was-a-hidden-world-empire">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Tartaria was a hidden world empire"}]},{"@type":"Article","headline":"Tartaria was a hidden world empire","description":"The claim that a vast, technologically advanced Tartarian empire was erased from history is judged a pseudohistorical conspiracy theory; it began in…","url":"https://the-epoch-institute.org/myths/tartaria-was-a-hidden-world-empire","mainEntityOfPage":"https://the-epoch-institute.org/myths/tartaria-was-a-hidden-world-empire","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Tartaria was a hidden world empire"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/tartaria-was-a-hidden-world-empire.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Tartaria was a hidden world empire</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Tartaria%20was%20a%20hidden%20world%20empire.png" alt="Tartaria was a hidden world empire" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Pseudohistory · Central &amp; East Asia</p>
+        <h1 class="profile-detail-name">Tartaria was a hidden world empire</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">mid-1970s to the present</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. Tartary was a real historical name for <a class="enc-link" href="/encyclopedia/central-asia">Central Asia</a> and <a class="enc-link" href="/encyclopedia/siberia">Siberia</a>, but nothing supports a lost advanced empire, and the Russian Geographical Society has debunked the theory.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a pseudohistorical conspiracy theory about architecture and a suppressed civilisation</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">in Russian pseudohistory in the mid-1970s and early 1980s; popular on the internet since about 2016</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">Tartary, the historical name for <a class="enc-link" href="/encyclopedia/central-asia">Central Asia</a> and <a class="enc-link" href="/encyclopedia/siberia">Siberia</a>, and the claim of a lost empire there</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">mud flood claims; videos on buried doors and windows; claims that Gilded Age buildings and world's fair grounds were Tartarian; claims about unlimited wireless energy</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Tartary was a real historical name for <a class="enc-link" href="/encyclopedia/central-asia">Central Asia</a> and <a class="enc-link" href="/encyclopedia/siberia">Siberia</a>, and its use on old maps is well documented; the claim of a hidden empire is what is false.</li><li>The theory began in Russian nationalist pseudohistory in the mid-1970s and early 1980s and spread worldwide on the internet from about 2016.</li><li>Critics read its popularity as discontent with modern architecture and as a product of image-based social media, not as a discovery about the past.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The Russian Geographical Society, far from denying that the word Tartary existed, used the theory as an occasion to share the many maps of Tartary in its collection.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1800s</span><span class="rf-text">The theory places the destruction of Tartaria in this century, by a great mud flood</span></li><li><span class="rf-year">1915</span><span class="rf-text">The temporary grounds of the <a class="enc-link" href="/encyclopedia/san-francisco">San Francisco</a> World's Fair are later claimed as the buildings of a suppressed empire</span></li><li><span class="rf-year">1970s</span><span class="rf-text">Aspects of the Great Tartaria theory first appear in a Russian alternative chronology</span></li><li><span class="rf-year">1980s</span><span class="rf-text">The Russian version is developed further in the early part of the decade and later popularised by a racial occult history</span></li><li><span class="rf-year">2016</span><span class="rf-text">From about this year the theory gains popularity on the internet, detached from its Russian nationalist frame</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim is that Tartary, or the Tartarian Empire, was a lost civilisation with advanced technology and culture, and that its existence has been suppressed. In modern versions Tartary is said to have covered a region from central <a class="enc-link" href="/encyclopedia/afghanistan">Afghanistan</a> to northern <a class="enc-link" href="/encyclopedia/kazakhstan">Kazakhstan</a>, with areas in <a class="enc-link" href="/encyclopedia/mongolia">Mongolia</a>, <a class="enc-link" href="/encyclopedia/china">China</a> and the <a class="enc-link" href="/encyclopedia/russian-far-east">Russian Far East</a>. Adherents propose that demolished buildings such as the Singer Building, the original <a class="enc-link" href="/encyclopedia/new-york">New York</a> Penn Station and the temporary grounds of the 1915 World's Fair in <a class="enc-link" href="/encyclopedia/san-francisco">San Francisco</a> were buildings of this empire, and that richly decorated Gilded Age buildings, the Great Pyramids and the White House were Tartarian too. Followers also claim that Tartarians developed unlimited wireless energy, and that a great "mud flood" buried the empire. The theory is mostly met on social media and video sites.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>False. One part is true: Tartary, or Tartaria, is a historical name for <a class="enc-link" href="/encyclopedia/central-asia">Central Asia</a> and <a class="enc-link" href="/encyclopedia/siberia">Siberia</a>, and accounts of it are well documented within the history of <a class="enc-link" href="/encyclopedia/asia">Asia</a>. The theory ignores those accounts. Nothing in the sources supports the central claim of a single world empire with advanced technology and unlimited wireless energy. The theory describes only vaguely how a civilisation that had reputedly achieved world peace could have fallen and been hidden.</p><p>The supporting observations are real, but they have ordinary explanations. Buildings were demolished, and the extensive bombing of the <a class="enc-link" href="/encyclopedia/second-world-war">Second World War</a> did destroy many historic buildings. Building styles recur around the world, as with capitols with domes. The Russian Geographical Society has called the theory an extremist fantasy.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The theory of Great Tartaria as a suppressed lost land or civilisation originated in <a class="enc-link" href="/encyclopedia/russia">Russia</a>. Aspects first appeared in a Russian alternative chronology, the new chronology, in the mid-1970s and early 1980s, and the idea was then popularised by a racial occult history. In this Russian pseudoscience, which is known for its nationalism, Tartaria is presented as the real name for Russia, which was supposedly ignored in the West out of malice.</p><p>Since about 2016 conspiracy theories about the supposed lost empire have gained popularity on the internet, divorced from their original Russian nationalist frame. The globalised version rests on an alternative view of architectural history. It cites <a class="enc-link" href="/encyclopedia/first-world-war">World War I</a> and II, and also the Bolshevik revolution and the spread of <a class="enc-link" href="/encyclopedia/communism">Communism</a> in <a class="enc-link" href="/encyclopedia/europe">Europe</a>, as ways in which Tartaria was destroyed and hidden.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>Tartary appears on maps as a name for part of <a class="enc-link" href="/encyclopedia/asia">Asia</a>, and the Russian Geographical Society has shared numerous maps of Tartary from its collection. These show the term as a geographical label. They do not show a unified empire of the kind the theory describes.</p><p>The theory points to buildings and photographs, and each point has a recorded history. The buildings it names were demolished or were temporary, such as the grounds of a world's fair. Many buildings do have doors, windows and archways submerged many feet below present ground level, which supporters offer as proof of a mud flood. The theory also points to photographs from the turn of the 20th century that appear to show deserted streets, and to the contrast between horse-and-cart users in muddy streets and the ornate stone buildings above them. The sources describe this contrast as one still seen in modern cities, where extreme poverty stands beside <a class="enc-link" href="/encyclopedia/skyscraper">skyscrapers</a>.</p><p>The Russian Geographical Society has debunked the theory as an extremist fantasy.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>Since about 2016 the theory has circulated on image-based social media, where it has no single clear narrative. The religious scholar Moritz Maurer links Tartarian imagery to the "giant trees" theory, in which flat-topped buttes are seen as the stumps of primordial trees cut down by unknown agents, and he attributes the lack of a clear story in both to meme culture. He compares both to QAnon.</p><p>The architectural critic Zach Mortice, writing for Bloomberg, believes the theory reflects cultural discontent with <a class="enc-link" href="/encyclopedia/modernism">modernism</a> and the supposition that traditional styles are inherently good and modern ones bad. He calls it "the QAnon of architecture". In one form of the claim, world governments have hidden evidence of an advanced worldwide civilisation, partly populated by giants, that was destroyed in the 1800s by a mud flood.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The claim of a hidden Tartarian world empire is a pseudohistorical conspiracy theory. Tartary was a real name for <a class="enc-link" href="/encyclopedia/central-asia">Central Asia</a> and <a class="enc-link" href="/encyclopedia/siberia">Siberia</a>, but no evidence supports a lost advanced civilisation. The theory began in Russian nationalist writing and spread online from about 2016.</em></p>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/recorded-history-is-a-thousand-years-too-long"><img src="/logos/thumbs/Recorded%20history%20is%20a%20thousand%20years%20too%20long.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Recorded history is a thousand years too long</span><span class="related-card-dates">c. 1970–1999</span></a><a class="related-card" href="/myths/the-hitler-diaries"><img src="/logos/thumbs/The%20Hitler%20Diaries.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Hitler Diaries</span><span class="related-card-dates">1981–1983</span></a><a class="related-card" href="/myths/the-moon-landings-were-faked"><img src="/logos/thumbs/The%20Moon%20landings%20were%20faked.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Moon landings were faked</span><span class="related-card-dates">1969–1972</span></a><a class="related-card" href="/myths/kennedy-was-killed-by-a-conspiracy"><img src="/logos/thumbs/Kennedy%20was%20killed%20by%20a%20conspiracy.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kennedy was killed by a conspiracy</span><span class="related-card-dates">22 November 1963</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/recorded-history-is-a-thousand-years-too-long"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Recorded%20history%20is%20a%20thousand%20years%20too%20long.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Recorded history is a thousand years too long</span><span class="related-card-dates">c. 1970–1999</span></a><a class="related-card" href="/myths/the-hitler-diaries"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Hitler%20Diaries.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Hitler Diaries</span><span class="related-card-dates">1981–1983</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Tartaria was a hidden world empire",slug="tartaria-was-a-hidden-world-empire",url="https://the-epoch-institute.org/myths/tartaria-was-a-hidden-world-empire";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Tartaria was a hidden world empire on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/tartaria-was-a-hidden-world-empire #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/tartaria-was-a-hidden-world-empire"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Tartaria was a hidden world empire",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Tartaria was a hidden world empire",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

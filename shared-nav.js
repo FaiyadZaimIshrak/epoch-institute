@@ -530,8 +530,8 @@ function searchThumb(r) {
   if (r.src === 's' && SEARCH_STATES[r.i][4]) return '/images/states/thumbs/' + SEARCH_STATES[r.i][0] + '.jpg';
   return '';
 }
-var SEARCH_INDEX_SRC = '/search-index.js?v=21e96604c6';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
-var SEARCH_PAGES_SRC = '/search-pages.js?v=0397cc85c8';
+var SEARCH_INDEX_SRC = '/search-index.js?v=b67349ba90';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
+var SEARCH_PAGES_SRC = '/search-pages.js?v=9dc7c93e71';
 var SEARCH_PROFILES_SRC = '/search-profiles.js?v=2';   // the profiles of every kind, for pages without shared-data.js
 // everything the search needs, loaded once; then cb()
 var searchLoading = null, searchReady = false;
@@ -771,10 +771,10 @@ function initNav(activePage) {
         ['centuries', '/centuries/', 'Centuries', 'One century at a time'], ['years', '/years/', 'Year by Year', 'What happened in any year'],
         ['', MONTH_URL, 'This Month in History', 'Its events, festivals and people'], ['', '/now', 'History Now', 'In the news, coming anniversaries']]]]],
     ['ideas', 'Ideas', [
-      ['', [['religions', '/religions', 'Faiths Side by Side', 'The religions in one table', 1],
-        ['governance', '/governance', 'Forms of Government', 'Who should rule, and how'], ['', '/ideology/', 'Ideologies', 'From liberalism to Legalism'],
+      ['', [['governance', '/governance', 'Forms of Government', 'Who should rule, and how', 1], ['', '/ideology/', 'Ideologies', 'From liberalism to Legalism'],
         ['', '/movement/', 'Movements', 'Causes that changed their world'], ['', '/work/', 'Great Works', 'Texts and monuments in full'],
-        ['inventions', '/inventions', 'Inventions Tree', 'What led to what, and who made it first'], ['songs', '/songs/', 'Songs in History', 'Hymns, anthems and folk songs handed down'], ['', '/fiction/', 'Fiction and Art', 'Novels, films and paintings beside the real history']]]]],
+        ['inventions', '/inventions', 'Inventions Tree', 'What led to what, and who made it first'], ['songs', '/songs/', 'Songs in History', 'Hymns, anthems and folk songs handed down'], ['', '/fiction/', 'Fiction and Art', 'Novels, films and paintings beside the real history'],
+        ['', '/myths/', 'Myths and Conspiracies', 'True or false? Where famous claims began']]]]],
     ['play', 'Play', [
       ['', [['games', '/games', 'History Games', 'Puzzles, word hunts and the globe', 1], ['quiz', '/quiz', 'History Quiz', 'A new puzzle every day'],
         ['', '/today', 'Today at the Institute', 'The day and its games in one place'], ['flashcards', '/flashcards', 'Flashcards', 'Learn a few cards a day'],
@@ -791,7 +791,7 @@ function initNav(activePage) {
         ['contributors', '/contributors', 'Write for Us', 'Take part in the Institute'], ['', '/#newsletter-section', 'Newsletter', 'A weekly letter of history'],
         ['support', '/support', 'Support the Institute', 'Keep the Institute free'], ['contact', '/contact', 'Contact', 'Corrections, ideas and questions']]]]]];
   // New tags in the menus (Nov 2026): address -> the day the tag comes off. A release adds a line here.
-  const NEW_UNTIL = { '/fiction/': '2027-01-10', '/worlds/': '2027-01-07', '/inventions': '2026-12-17', '/city/': '2026-12-23', '/battle/': '2026-12-23', '/journeys': '2026-12-23', '/religions': '2026-12-22', '/discover': '2026-12-21', '/past-games': '2026-12-16', '/life/': '2026-12-23', '/work/': '2026-12-23', '/encyclopedia/quotations': '2026-12-12', '/today': '2026-12-12', '/now': '2026-12-10', '/advent': '2026-12-08', '/today-in-history/#birthday': '2026-12-01' };
+  const NEW_UNTIL = { '/myths/': '2027-01-11', '/fiction/': '2027-01-10', '/worlds/': '2027-01-07', '/inventions': '2026-12-17', '/city/': '2026-12-23', '/battle/': '2026-12-23', '/journeys': '2026-12-23', '/religions': '2026-12-22', '/discover': '2026-12-21', '/past-games': '2026-12-16', '/life/': '2026-12-23', '/work/': '2026-12-23', '/encyclopedia/quotations': '2026-12-12', '/today': '2026-12-12', '/now': '2026-12-10', '/advent': '2026-12-08', '/today-in-history/#birthday': '2026-12-01' };
   const newTag = h => NEW_UNTIL[h] && Date.now() < Date.parse(NEW_UNTIL[h]) ? '<i class="new-tag">New</i>' : '';
   // a tag stays on the line of its title's last word, never alone on a line of its own
   const glue = (t, tags) => { if (!tags) return t; const i = t.lastIndexOf(' '); return t.slice(0, i + 1) + '<em class="nav-glue">' + t.slice(i + 1) + tags + '</em>'; };
@@ -838,7 +838,7 @@ ${MENUS.map(menuHtml).join('')}
 
   // the footer follows the menus: a column for each subject, then what to read and the Institute; pages that are in no
   // menu (the games' week and archive, the birthday picker, article submissions) stand at the foot of their column
-  const FOOT_MORE = { places: [['/connections', 'Connections']], ideas: [['/faiths', 'Faith Maps']], events: [['/today-in-history/#birthday', 'Your Birthday in History']], play: [['/race', 'Rise and Fall Race'], ['/advent', 'Advent Calendar'], ['/weekly', 'My Week of Games'], ['/past-games', 'Past Games']],
+  const FOOT_MORE = { places: [['/connections', 'Connections']], ideas: [['/religions', 'Faiths Side by Side'], ['/faiths', 'Faith Maps']], events: [['/today-in-history/#birthday', 'Your Birthday in History']], play: [['/race', 'Rise and Fall Race'], ['/advent', 'Advent Calendar'], ['/weekly', 'My Week of Games'], ['/past-games', 'Past Games']],
     Read: [['/findings', 'What the Data Shows']], 'The Institute': [['/community#submit', 'Submit an Article']] };
   const footCol = (title, links, key) => { const seen = {}; return `<div class="footer-col"><span class="footer-col-title">${title}</span>${links.concat(FOOT_MORE[key] || []).filter(x => x[0].charAt(0) !== '/' || x[0].charAt(1) !== '#').filter(x => seen[x[0]] ? 0 : (seen[x[0]] = 1))
     .map(x => `<a class="footer-link" href="${x[0]}"${x[0] === '/support' ? ' data-ga="support_click" data-ga-src="footer"' : ''}>${x[1]}</a>`).join('')}</div>`; };
@@ -973,11 +973,12 @@ ${MENUS.map(menuHtml).join('')}
     // (localStorage epoch-skin), and the winter look's snow (epoch-snow 'off'). window.epochLook for tests.
     const html = document.documentElement;
     const btn = document.getElementById('theme-toggle'), dd = document.getElementById('nav-dd-theme');
-    const LOOKS = [['', 'Seasonal', 'Winter from 1 December to 6 January', 'auto'], ['classic', 'Classic', 'Night and parchment', 'classic'],
+    const LOOKS = [['', 'Seasonal', 'Winter from 1 December to 6 January, New Year from 31 December to 2 January', 'auto'], ['classic', 'Classic', 'Night and parchment', 'classic'],
       ['winter', 'Winter', 'Midnight blue and frost', 'winter'], ['illuminated', 'Illuminated', 'Lapis, vellum and red ink', 'illuminated'],
       ['marble', 'Marble and Bronze', 'Stone, bronze and verdigris', 'marble'], ['contrast', 'High contrast', 'Pure black and white', 'contrast']];
     function stored() { var s = ''; try { s = localStorage.getItem('epoch-skin') || ''; } catch (e) {} return LOOKS.some(function (l) { return l[0] === s; }) ? s : ''; }
-    function seasonal() { var d = new Date(), m = d.getUTCMonth(); return m === 11 || (m === 0 && d.getUTCDate() < 7) ? 'winter' : ''; }
+    // New Year by the reader's own clock (their midnight), winter by UTC, as the head snippet decides
+    function seasonal() { var d = new Date(), m = d.getUTCMonth(), lm = d.getMonth(), ld = d.getDate(); if ((lm === 11 && ld === 31) || (lm === 0 && ld < 3)) return 'newyear'; return m === 11 || (m === 0 && d.getUTCDate() < 7) ? 'winter' : ''; }
     function active() { var s = stored() || seasonal(); return s === 'classic' ? '' : s; }
     function isDark() { return html.getAttribute('data-theme') !== 'light'; }
     function chrome() {   // the browser chrome's colour follows the page (the metas' media rules knew only the system theme)
@@ -989,13 +990,13 @@ ${MENUS.map(menuHtml).join('')}
       if (s) html.setAttribute('data-skin', s); else html.removeAttribute('data-skin');
       // canvases (atlas, globes, timeline, faith maps) repaint on a data-theme change: tell them the colours moved
       html.setAttribute('data-theme', isDark() ? 'dark' : 'light');
-      chrome(); snow(); paint();
+      chrome(); snow(); fireworks(); paint();
       document.dispatchEvent(new CustomEvent('epoch:skin', { detail: { skin: s } }));
     }
     function setTheme(dark) {
       html.setAttribute('data-theme', dark ? 'dark' : 'light');
       try { localStorage.setItem('epoch-theme', dark ? 'dark' : 'light'); } catch (e) {}
-      chrome(); snow(); paint();
+      chrome(); snow(); fireworks(); paint();
     }
     function setSkin(s) { try { if (s) localStorage.setItem('epoch-skin', s); else localStorage.removeItem('epoch-skin'); } catch (e) {} applySkin(); }
 
@@ -1036,6 +1037,62 @@ ${MENUS.map(menuHtml).join('')}
       })(0);
     }
 
+    // fireworks for the New Year look: now and then a burst of sparks high on the page, faint enough to read through,
+    // on one fixed canvas like the snow; never under reduced motion or Save-Data, in a hidden tab, in print (CSS), or
+    // once switched off in the panel (epoch-fireworks 'off')
+    var FW = null;
+    function fireworksWanted() {
+      var off = false; try { off = localStorage.getItem('epoch-fireworks') === 'off'; } catch (e) {}
+      return html.getAttribute('data-skin') === 'newyear' && !off && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) &&
+        !(navigator.connection && navigator.connection.saveData);
+    }
+    function fireworks() {
+      if (!fireworksWanted()) { if (FW) { cancelAnimationFrame(FW.raf); FW.cv.remove(); window.removeEventListener('resize', FW.size); FW = null; } return; }
+      var cols = isDark() ? ['245,220,160', '227,193,108', '255,255,255', '206,196,255', '255,186,150'] : ['176,128,24', '200,150,40', '150,110,190', '200,100,80'];
+      if (FW) { FW.cols = cols; FW.alpha = isDark() ? 0.75 : 0.55; return; }
+      var cv = document.createElement('canvas'); cv.className = 'fw-canvas'; cv.setAttribute('aria-hidden', 'true');
+      var c = cv.getContext && cv.getContext('2d'); if (!c) return;
+      document.body.appendChild(cv);
+      var F = FW = { cv: cv, raf: 0, cols: cols, alpha: isDark() ? 0.75 : 0.55, sparks: [], rockets: [], w: 0, h: 0, last: 0, next: 900 };
+      F.size = function () {
+        var r = Math.min(window.devicePixelRatio || 1, 1.5); F.w = window.innerWidth; F.h = window.innerHeight;
+        cv.width = Math.round(F.w * r); cv.height = Math.round(F.h * r); c.setTransform(r, 0, 0, r, 0, 0);
+      };
+      F.size(); window.addEventListener('resize', F.size);
+      function launch() {   // a rocket rises from below the fold's middle to a point in the upper part of the window
+        var x = F.w * (0.12 + Math.random() * 0.76), ty = F.h * (0.12 + Math.random() * 0.28);
+        F.rockets.push({ x: x, y: F.h * 0.62, ty: ty, v: 380 + Math.random() * 120, col: F.cols[Math.floor(Math.random() * F.cols.length)] });
+      }
+      function burst(r) {
+        var n = 56 + Math.floor(Math.random() * 30), sp = 120 + Math.random() * 90, two = Math.random() < 0.4 ? F.cols[Math.floor(Math.random() * F.cols.length)] : r.col;
+        for (var i = 0; i < n; i++) {
+          var a = i / n * 6.2832 + Math.random() * 0.1, v = sp * (0.55 + Math.random() * 0.5);
+          F.sparks.push({ x: r.x, y: r.y, px: r.x, py: r.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, fade: 0.45 + Math.random() * 0.3, col: i % 3 ? r.col : two });
+        }
+      }
+      (function tick(t) {
+        if (FW !== F) return;
+        F.raf = requestAnimationFrame(tick);
+        if (document.hidden || t - F.last < 33) return;   // about 30 frames a second
+        var dt = Math.min(0.1, (t - F.last) / 1000 || 0.033); F.last = t;
+        F.next -= dt * 1000;
+        if (F.next <= 0) { launch(); if (Math.random() < 0.3) setTimeout(launch, 260); F.next = 2600 + Math.random() * 3400; }
+        c.clearRect(0, 0, F.w, F.h);
+        c.lineCap = 'round';
+        for (var i = F.rockets.length - 1; i >= 0; i--) {
+          var r = F.rockets[i]; r.y -= r.v * dt; r.v *= 0.985;
+          c.beginPath(); c.moveTo(r.x, r.y + 14); c.lineTo(r.x, r.y); c.strokeStyle = 'rgba(' + r.col + ',' + (F.alpha * 0.45) + ')'; c.lineWidth = 1.6; c.stroke();
+          if (r.y <= r.ty) { burst(r); F.rockets.splice(i, 1); }
+        }
+        for (var j = F.sparks.length - 1; j >= 0; j--) {
+          var p = F.sparks[j]; p.px = p.x; p.py = p.y;
+          p.vx *= 0.975; p.vy = p.vy * 0.975 + 46 * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.life -= dt * p.fade;
+          if (p.life <= 0) { F.sparks.splice(j, 1); continue; }
+          c.beginPath(); c.moveTo(p.px, p.py); c.lineTo(p.x, p.y); c.strokeStyle = 'rgba(' + p.col + ',' + (F.alpha * p.life * p.life) + ')'; c.lineWidth = 1.8; c.stroke();
+        }
+      })(0);
+    }
+
     // the panel
     var tog = document.querySelector('.nav-toggles');
     var panel = document.createElement('div'); panel.className = 'shelf-menu look-menu'; panel.id = 'look-menu'; panel.hidden = true;
@@ -1045,6 +1102,7 @@ ${MENUS.map(menuHtml).join('')}
       '<p class="look-h" id="look-h2">Look</p><div role="radiogroup" aria-labelledby="look-h2">' + LOOKS.map(function (l) {
         return '<button type="button" class="look-opt" role="radio" data-skin="' + l[0] + '"><span class="look-sw look-sw-' + l[3] + '" aria-hidden="true"></span><span>' + l[1] + '<small>' + l[2] + '</small></span></button>';
       }).join('') + '</div><label class="look-snow"><input type="checkbox" id="look-snow"> Falling snow</label>' +
+      '<label class="look-snow look-fw"><input type="checkbox" id="look-fw"> Fireworks</label>' +
       '<p class="look-note" id="look-kids">Kids mode has its own colours: the look shows again when it is switched off.</p>';
     tog.appendChild(panel);
     function paint() {
@@ -1057,6 +1115,9 @@ ${MENUS.map(menuHtml).join('')}
       var off = false; try { off = localStorage.getItem('epoch-snow') === 'off'; } catch (e) {}
       panel.querySelector('.look-snow').hidden = html.getAttribute('data-skin') !== 'winter';
       document.getElementById('look-snow').checked = !off;
+      var fwOff = false; try { fwOff = localStorage.getItem('epoch-fireworks') === 'off'; } catch (e) {}
+      panel.querySelector('.look-fw').hidden = html.getAttribute('data-skin') !== 'newyear';
+      document.getElementById('look-fw').checked = !fwOff;
       document.getElementById('look-kids').hidden = !kids;
     }
     function open(on) {
@@ -1075,6 +1136,10 @@ ${MENUS.map(menuHtml).join('')}
       try { if (this.checked) localStorage.removeItem('epoch-snow'); else localStorage.setItem('epoch-snow', 'off'); } catch (e) {}
       snow();
     });
+    document.getElementById('look-fw').addEventListener('change', function () {
+      try { if (this.checked) localStorage.removeItem('epoch-fireworks'); else localStorage.setItem('epoch-fireworks', 'off'); } catch (e) {}
+      fireworks();
+    });
     document.addEventListener('click', function () { if (!panel.hidden) open(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { open(false); btn.focus(); } });
     document.addEventListener('epoch:kids', function () { paint(); chrome(); });
@@ -1088,9 +1153,9 @@ ${MENUS.map(menuHtml).join('')}
       var hb = document.getElementById('nav-hamburger'); if (hb && hb.getAttribute('aria-expanded') === 'true') hb.click();
       open(true); var f = panel.querySelector('[aria-checked="true"]'); if (f) f.focus();
     });
-    window.epochLook = { looks: LOOKS.map(function (l) { return l[0]; }), stored: stored, active: active, set: setSkin, theme: setTheme, snow: function () { return !!SN; } };
+    window.epochLook = { looks: LOOKS.map(function (l) { return l[0]; }), stored: stored, active: active, set: setSkin, theme: setTheme, snow: function () { return !!SN; }, fireworks: function () { return !!FW; } };
     // a page kept from before the looks (the service worker's copy) has no data-skin yet
-    if ((html.getAttribute('data-skin') || '') !== active()) applySkin(); else { chrome(); paint(); snow(); }
+    if ((html.getAttribute('data-skin') || '') !== active()) applySkin(); else { chrome(); paint(); snow(); fireworks(); }
   })();
 
   // ── My shelf: pages saved for later and recently viewed (kept in this browser only) ──
@@ -1101,7 +1166,7 @@ ${MENUS.map(menuHtml).join('')}
     var KINDS = [[/^\/empire\/[a-z0-9-]+$/, 'profile'], [/^\/encyclopedia\/[a-z0-9-]+$/, 'entry'], [/^\/state\/[a-z0-9.-]+$/, 'state'],
       [/^\/countries\/[a-z-]+$/, 'country history'], [/^\/centuries\/[a-z0-9-]+$/, 'century'], [/^\/today-in-history\/[a-z]+-\d+$/, 'day'], [/^\/paths\/[a-z0-9-]+$/, 'reading path'],
       [/^\/years\/[a-z0-9-]+$/, 'year'], [/^\/people\/[a-z0-9-]+$/, 'people'], [/^\/speeches\/[a-z0-9-]+$/, 'speech'], [/^\/essays\/[a-z0-9-]+$/, 'essay'],
-      [/^\/(religion|language|culture|movement|government|ideology|work|life|city|battle|fiction)\/[a-z0-9-]+$/, 'profile'], [/^\/articles\/[a-z0-9-]+$/, 'article'], [/^\/societies\/[a-z0-9-]+$/, 'social ladder'], [/^\/songs\/[a-z0-9-]+$/, 'song']];
+      [/^\/(religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths)\/[a-z0-9-]+$/, 'profile'], [/^\/articles\/[a-z0-9-]+$/, 'article'], [/^\/societies\/[a-z0-9-]+$/, 'social ladder'], [/^\/songs\/[a-z0-9-]+$/, 'song']];
     var kind = null;
     if (!/^\/encyclopedia\/(browse|conflicts)\//.test(location.pathname) && location.pathname !== '/encyclopedia/glossary')
       KINDS.some(function (k) { if (k[0].test(location.pathname)) { kind = k[1]; return true; } return false; });
@@ -1216,6 +1281,8 @@ ${MENUS.map(menuHtml).join('')}
       if (/^\/battle\//.test(location.pathname)) { var bn = document.createElement('p'); bn.className = 'kd-note'; bn.textContent = 'This page is about a battle. Battles caused great suffering for the people who lived through them.'; el.parentNode.insertBefore(bn, el); }
       // a novel, film or painting made for grown-ups (History in Fiction and Art, the work's own kids flag)
       if (/^\/fiction\//.test(location.pathname) && document.querySelector('[data-kids-work="0"]')) { var fn = document.createElement('p'); fn.className = 'kd-note'; fn.textContent = 'This work was made for grown-ups, and the history it tells has hard parts.'; el.parentNode.insertBefore(fn, el); }
+      // a myth, hoax or conspiracy theory not marked for children (Myths and Conspiracies, the page's own kids flag)
+      if (/^\/myths\//.test(location.pathname) && document.querySelector('[data-kids-work="0"]')) { var mn = document.createElement('p'); mn.className = 'kd-note'; mn.textContent = 'This page is about a story that people believed, and the history behind it has hard parts.'; el.parentNode.insertBefore(mn, el); }
       var b = document.createElement('button'); b.type = 'button'; b.className = 'kd-story'; b.textContent = 'Read the whole story';
       b.addEventListener('click', openAll); el.parentNode.insertBefore(b, el);
     });
@@ -1265,7 +1332,7 @@ ${MENUS.map(menuHtml).join('')}
     var here = location.pathname.replace(/\/+$/, '') || '/', seen = get('epoch-seen', []);
     if (!Array.isArray(seen)) seen = [];
     // every reading page counts (the passport at /passport reads epoch-seen); epoch-visits: the UTC days with a visit
-    if (/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|encyclopedia|state|speeches|countries|centuries|years|people|today-in-history|paths|essays|articles|societies|songs)\/[^/]+$/.test(here) && here !== '/encyclopedia/glossary' && seen.indexOf(here) < 0) { seen.push(here); if (seen.length > 3000) seen = seen.slice(-3000); put('epoch-seen', seen); }
+    if (/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|encyclopedia|state|speeches|countries|centuries|years|people|today-in-history|paths|essays|articles|societies|songs)\/[^/]+$/.test(here) && here !== '/encyclopedia/glossary' && seen.indexOf(here) < 0) { seen.push(here); if (seen.length > 3000) seen = seen.slice(-3000); put('epoch-seen', seen); }
     var vday = Math.floor(Date.now() / 864e5), visits = get('epoch-visits', []);
     if (Array.isArray(visits) && visits[visits.length - 1] !== vday) { visits.push(vday); put('epoch-visits', visits.slice(-400)); }
     function isSeen(h) { return seen.indexOf(String(h || '').replace(/\/+$/, '')) >= 0; }
@@ -1316,7 +1383,7 @@ ${MENUS.map(menuHtml).join('')}
   // and related lists come first, then the kinds of page the reader opens most, then how often the page links them. Shown at the foot of reading pages,
   // after an idle moment (it moves nothing above it).
   (function () {
-    var READ = /^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|encyclopedia|state|speeches|countries|centuries|years|people|paths|essays|societies|songs)\/[^/?#]+$/;
+    var READ = /^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|encyclopedia|state|speeches|countries|centuries|years|people|paths|essays|societies|songs)\/[^/?#]+$/;
     var here = location.pathname.replace(/\/+$/, '');
     if (!READ.test(here) || here === '/encyclopedia/glossary' || /^\/encyclopedia\/(browse|conflicts)\//.test(here)) return;
     var main = document.getElementById('main'); if (!main) return;
@@ -1359,7 +1426,7 @@ ${MENUS.map(menuHtml).join('')}
   // answer a page (localStorage epoch-useful); "No" offers the correction form. Never in Kids mode or print.
   (function () {
     var here = location.pathname.replace(/\/+$/, '');
-    if (!/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|encyclopedia|state)\/[a-z0-9-]+$/.test(here) || here === '/encyclopedia/glossary' || here === '/encyclopedia/dynasties' || here === '/encyclopedia/quotations' || here === '/encyclopedia/wars') return;
+    if (!/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|encyclopedia|state)\/[a-z0-9-]+$/.test(here) || here === '/encyclopedia/glossary' || here === '/encyclopedia/dynasties' || here === '/encyclopedia/quotations' || here === '/encyclopedia/wars') return;
     var main = document.getElementById('main'); if (!main) return;
     var done; try { done = JSON.parse(localStorage.getItem('epoch-useful') || '{}'); } catch (e) { done = {}; } if (!done || typeof done !== 'object') done = {};
     if (Object.prototype.hasOwnProperty.call(done, here)) return;
@@ -1469,7 +1536,7 @@ ${MENUS.map(menuHtml).join('')}
 
   // ── Reading progress: a thin gold line on the long reading pages ─────────────
   (function () {
-    if (!/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|encyclopedia|essays|articles)\/[a-z0-9-]+$/.test(location.pathname) || location.pathname === '/encyclopedia/glossary') return;
+    if (!/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|encyclopedia|essays|articles)\/[a-z0-9-]+$/.test(location.pathname) || location.pathname === '/encyclopedia/glossary') return;
     var bar = document.createElement('div'); bar.className = 'read-progress'; bar.setAttribute('aria-hidden', 'true');
     document.body.appendChild(bar);
     var ticking = false;

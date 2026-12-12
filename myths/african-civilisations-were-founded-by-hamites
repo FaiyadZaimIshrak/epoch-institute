@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>African civilisations were founded by Hamites: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that Africa's advanced states and crafts were brought by a light-skinned Hamitic race from the north is false: it was a colonial-era racial…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="African civilisations were founded by Hamites: True or False?">
+<meta property="og:description" content="The claim that Africa's advanced states and crafts were brought by a light-skinned Hamitic race from the north is false: it was a colonial-era racial…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/african-civilisations-were-founded-by-hamites">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/african-civilisations-were-founded-by-hamites.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/african-civilisations-were-founded-by-hamites.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/african-civilisations-were-founded-by-hamites">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"African civilisations were founded by Hamites"}]},{"@type":"Article","headline":"African civilisations were founded by Hamites","description":"The claim that Africa's advanced states and crafts were brought by a light-skinned Hamitic race from the north is false: it was a colonial-era racial…","url":"https://the-epoch-institute.org/myths/african-civilisations-were-founded-by-hamites","mainEntityOfPage":"https://the-epoch-institute.org/myths/african-civilisations-were-founded-by-hamites","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"African civilisations were founded by Hamites"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/african-civilisations-were-founded-by-hamites.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">African civilisations were founded by Hamites</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/African%20civilisations%20were%20founded%20by%20Hamites.png" alt="African civilisations were founded by Hamites" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Pseudohistory · Sub-Saharan Africa</p>
+        <h1 class="profile-detail-name">African civilisations were founded by Hamites</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1799 to the 1960s</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. No Hamitic race has been shown to exist, and the Hamitic languages are not a single group; the theory was built to credit outsiders with African achievements.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a racial theory about the origin of African civilisation</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">in European writing after <a class="enc-link" href="/encyclopedia/napoleon">Napoleon</a>'s invasion of <a class="enc-link" href="/encyclopedia/egypt">Egypt</a> in 1798, with Browne's Travels in <a class="enc-link" href="/encyclopedia/africa">Africa</a>, Egypt and <a class="enc-link" href="/encyclopedia/syria">Syria</a> of 1799</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">the peoples and states of <a class="enc-link" href="/encyclopedia/africa">Africa</a>, from ancient <a class="enc-link" href="/encyclopedia/egypt">Egypt</a> to the kingdoms of the <a class="enc-link" href="/encyclopedia/great-lakes">Great Lakes</a>, in the 19th and early 20th centuries</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">the Hamitic hypothesis; the Hamitic race; the Hamites as a superior ruling stock; the Curse of Ham</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Hamitic hypothesis held that a light-skinned, pastoral Hamitic race had brought metalworking, irrigation and organised states to the peoples of <a class="enc-link" href="/encyclopedia/sub-saharan-africa">Sub-Saharan Africa</a>.</li><li>It was developed by Europeans, in support of colonialism and <a class="enc-link" href="/encyclopedia/slavery">slavery</a>, and it has been discredited in science since the 1960s.</li><li>It shaped colonial policy, and some scholars argue that its preference for the Tutsi over the <a class="enc-link" href="/encyclopedia/hutu">Hutu</a> in Rwanda was a significant factor behind the 1994 <a class="enc-link" href="/encyclopedia/genocide">genocide</a>.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In 1930 C. G. Seligman wrote that the civilisations of <a class="enc-link" href="/encyclopedia/africa">Africa</a> were the civilisations of the Hamites, and he kept this thesis unchanged in new editions of his book into the 1960s.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1798</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/napoleon">Napoleon</a>'s invasion of <a class="enc-link" href="/encyclopedia/egypt">Egypt</a> draws Western attention to the achievements of ancient Egypt</span></li><li><span class="rf-year">1799</span><span class="rf-text">W. G. Browne's Travels in <a class="enc-link" href="/encyclopedia/africa">Africa</a>, <a class="enc-link" href="/encyclopedia/egypt">Egypt</a> and <a class="enc-link" href="/encyclopedia/syria">Syria</a> insists that the <a class="enc-link" href="/encyclopedia/egyptians">Egyptians</a> were white</span></li><li><span class="rf-year">1844</span><span class="rf-text">Samuel George Morton's Crania Aegyptiaca concludes that the ancient <a class="enc-link" href="/encyclopedia/egyptians">Egyptians</a> were racially akin to Europeans</span></li><li><span class="rf-year">1863</span><span class="rf-text">J. H. Speke publishes his account of the Wahuma and his theory of conquest of inferior by superior races</span></li><li><span class="rf-year">1901</span><span class="rf-text">Giuseppe Sergi's The <a class="enc-link" href="/encyclopedia/mediterranean">Mediterranean</a> Race sets out the Hamitic physical types</span></li><li><span class="rf-year">1930</span><span class="rf-text">C. G. Seligman's The Races of <a class="enc-link" href="/encyclopedia/africa">Africa</a> gives the theory its most extreme form</span></li><li><span class="rf-year">1960s</span><span class="rf-text">The Hamitic hypothesis is discredited in science, with other theories of race science</span></li><li><span class="rf-year">1974</span><span class="rf-text">Christopher Ehret calls the Hamitic model romantic, but unlikely, and all but discarded</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim is that the advanced features of African societies, such as metalworking, irrigation, domestic animals and complex social structures, were not African inventions but were brought by the Hamites, a light-skinned, pastoral people said to have come from <a class="enc-link" href="/encyclopedia/north-africa">North Africa</a> or the <a class="enc-link" href="/encyclopedia/horn-of-africa">Horn of Africa</a>. In the theory's most extreme form, in the writings of C. G. Seligman, virtually all significant achievements in African history were the work of Hamites. The Hamites were classed as a branch of the Caucasian race, alongside the Aryan and Semitic, and were held to be superior to or more advanced than the Negroid populations of <a class="enc-link" href="/encyclopedia/sub-saharan-africa">Sub-Saharan Africa</a>. It was heard in colonial administration, missionary writing, travel accounts and anthropology, and it also appeared in oral traditions of dynasties founded by strangers from far away that Europeans read in its light.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The claim is false. Since the 1960s the Hamitic hypothesis and Hamitic theory, along with other theories of race science, have been discredited in science. The linguistic part has also failed: the <a class="enc-link" href="/encyclopedia/berbers">Berber</a>, Cushitic and Egyptian branches of the Afroasiatic family, once called Hamitic, have not been shown to form a group of their own separate from other Afroasiatic languages, and linguists no longer use the term in that sense. Each branch is now regarded as an independent subgroup of the larger family.</p><p>One part holds in a narrow sense: the peoples were real, and contacts between regions of <a class="enc-link" href="/encyclopedia/africa">Africa</a> did occur. What fails is the single direction of the argument. Christopher Ehret, writing in 1974 about the African <a class="enc-link" href="/encyclopedia/great-lakes">Great Lakes</a> region, described the view that almost everything sophisticated or elaborate in <a class="enc-link" href="/encyclopedia/east-africa">East Africa</a> was brought by dominant Hamites from the north as a monothematic model, which was romantic but unlikely and had been all but discarded, and rightly so. He argued that there was a multiplicity and variety of contacts and influences passing between peoples in Africa, which the one-directional model obscured.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The term Hamitic was borrowed from the <a class="enc-link" href="/encyclopedia/book-of-genesis">Book of Genesis</a>, where Ham is a son of <a class="enc-link" href="/encyclopedia/noah">Noah</a>. According to Genesis, Noah cursed Ham's youngest son <a class="enc-link" href="/encyclopedia/canaan">Canaan</a>, and Ham's other sons included Mizraim, who fathered the <a class="enc-link" href="/encyclopedia/egyptians">Egyptians</a>, and Cush, who fathered the Cushites. In the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a> <a class="enc-link" href="/encyclopedia/jews">Jews</a> and Christians considered Ham the ancestor of all Africans, and some theologians read the curse as the cause of black skin. Later, Western and Islamic traders and slave owners used the idea of the Curse of Ham to justify enslaving Africans.</p><p>After <a class="enc-link" href="/encyclopedia/napoleon">Napoleon</a>'s invasion of <a class="enc-link" href="/encyclopedia/egypt">Egypt</a> in 1798, the achievements of ancient Egypt could hardly be reconciled with the idea that Africans were inferior or cursed. Many works published on Egypt afterwards seem to have had as their main purpose to prove that the Egyptians were not Negroes, separating Egypt's civilisation from what writers wanted to see as an inferior race. W. G. Browne's book of 1799 insisted that the Egyptians were white. In the mid-19th century the term acquired a new anthropological meaning, as scholars asserted that a Hamitic race, distinct from the Negroid populations of <a class="enc-link" href="/encyclopedia/sub-saharan-africa">Sub-Saharan Africa</a>, could be discerned. Richard Lepsius gave the name Hamitic to the languages now seen as <a class="enc-link" href="/encyclopedia/berbers">Berber</a>, Cushitic and Egyptian. In the <a class="enc-link" href="/encyclopedia/united-states">United States</a>, where <a class="enc-link" href="/encyclopedia/slavery">slavery</a> was still legal and profitable, an American school of anthropology sought to show that the Egyptian was a Caucasian. Samuel George Morton's skull studies, including Crania Aegyptiaca (1844), supplied its basis. Giuseppe Sergi's The <a class="enc-link" href="/encyclopedia/mediterranean">Mediterranean</a> Race (1901) described Hamitic types, and Seligman's The Races of <a class="enc-link" href="/encyclopedia/africa">Africa</a> (1930) took the theory to its extreme. The theory arose when most Western nations still profited from the enslavement of Africans, and it was developed in support of colonialism and slavery.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The theory leaned on travellers' reports and on African oral traditions as Europeans read them. In the <a class="enc-link" href="/encyclopedia/great-lakes">Great Lakes</a> region, groups such as the Tutsi and Hima asserted that their founders were white migrants from the north who had lost their language and culture by intermarriage with <a class="enc-link" href="/encyclopedia/bantu-peoples">Bantu peoples</a>. J. H. Speke recorded one such account from a Wahuma governor and, in his Journal of the Discovery of the Source of the <a class="enc-link" href="/encyclopedia/nile">Nile</a> (1863), argued that the barbaric civilisation of Buganda had arisen from a pastoralist race that had migrated from the north. Seligman and others believed that Hamites had mixed with local women to produce hybrid Hamiticised Negro peoples, and he explained the influence as both demic diffusion and cultural transmission. <a class="enc-link" href="/encyclopedia/harry-johnston">Harry Johnston</a> wrote in 1902 that the Negro had learned all the civilisation he possessed before the coming of the white man from the Hamites.</p><p>Scholars have since rejected this reading. The Hamitic languages are not a single unit, and the notion of a definable Hamite racial and linguistic entity was heavily criticised once the concept of Hamitic languages fell. Ehret judged the model one-directional and too simple. <a class="enc-link" href="/encyclopedia/w-e-b-du-bois">W. E. B. Du Bois</a> argued that the term Hamite had been used to transfer millions of Negroes to the white race and to create false writing on <a class="enc-link" href="/encyclopedia/africa">Africa</a>. Of the Egyptian features that Livingstone, Stanley and others noticed in many tribes, he called the invention of a Hamitic race to account for them an entirely unnecessary hypothesis.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The hypothesis shaped policy as well as books. European colonial powers in <a class="enc-link" href="/encyclopedia/africa">Africa</a> were influenced by it in the twentieth century. In Rwanda, German and Belgian officials in the colonial period favoured the Tutsi over the <a class="enc-link" href="/encyclopedia/hutu">Hutu</a>. Some scholars argued that this bias was a significant factor in the 1994 <a class="enc-link" href="/encyclopedia/genocide">genocide</a> of the Tutsi by the Hutu, and that the belief of the Tutsi as foreign invaders may have motivated a nativist genocide. In the same region, a Burundian group, the Havila Institute, has claimed a Tutsi origin from the tribes of Dan and <a class="enc-link" href="/encyclopedia/judah">Judah</a>, which may further fuel ethnic tensions.</p><p>The idea was also taken up by African-American writers, who were at first ambivalent about it. Some used Sergi's view that the superior <a class="enc-link" href="/encyclopedia/mediterranean">Mediterranean</a> race had begun in Africa to challenge the claims of Nordicist writers such as Madison Grant. George Wells Parker founded the Hamitic League of the World in 1917 to make Black people proud of their race and its contributions to civilisation, and the idea was mixed with biblical imagery in groups such as the <a class="enc-link" href="/encyclopedia/universal-negro-improvement-association">Universal Negro Improvement Association</a> and the Nation of <a class="enc-link" href="/encyclopedia/islam">Islam</a>. Other Afrocentric writers considered the hypothesis divisive, as it asserted the inferiority of Negroid peoples. In its purpose, as the sources describe it, the theory denied African peoples a past of their own.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Hamitic hypothesis said that a superior, light-skinned Hamitic race had brought civilisation to <a class="enc-link" href="/encyclopedia/sub-saharan-africa">Sub-Saharan Africa</a>. Developed by Europeans in the era of <a class="enc-link" href="/encyclopedia/slavery">slavery</a> and colonialism, it was discredited in science from the 1960s, though it influenced colonial policy and ethnic division in Rwanda.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="african-civilisations-were-founded-by-hamites"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Samuel George Morton's Crania Aegyptiaca concludes that the ancient Egyptians were racially akin to Europeans","o":["1930","1844","1974","1798"],"a":1,"w":"1844: Samuel George Morton's Crania Aegyptiaca concludes that the ancient Egyptians were racially akin to Europeans."},{"p":"Which came first?","q":"","o":["Giuseppe Sergi's The Mediterranean Race sets out the Hamitic physical types","Christopher Ehret calls the Hamitic model romantic, but unlikely, and all but discarded"],"a":0,"w":"1901: Giuseppe Sergi's The Mediterranean Race sets out the Hamitic physical types · 1974: Christopher Ehret calls the Hamitic model romantic, but unlikely, and all but discarded."},{"p":"In which year?","q":"C. G. Seligman's The Races of Africa gives the theory its most extreme form","o":["1974","1844","1930","1798"],"a":2,"w":"1930: C. G. Seligman's The Races of Africa gives the theory its most extreme form."},{"p":"Which came first?","q":"","o":["W. G. Browne's Travels in Africa, Egypt and Syria insists that the Egyptians were white","C. G. Seligman's The Races of Africa gives the theory its most extreme form"],"a":0,"w":"1799: W. G. Browne's Travels in Africa, Egypt and Syria insists that the Egyptians were white · 1930: C. G. Seligman's The Races of Africa gives the theory its most extreme form."},{"p":"In which year?","q":"Christopher Ehret calls the Hamitic model romantic, but unlikely, and all but discarded","o":["1799","1974","1798","1901"],"a":1,"w":"1974: Christopher Ehret calls the Hamitic model romantic, but unlikely, and all but discarded."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>William E. B. Du Bois, The World and Africa: An Inquiry Into the Part Which Africa Has Played in World History (Viking Press, 1947)</li>
+        <li>Yaacov Shavit, History in Black: African-Americans in Search of an Ancient Past (Routledge, 2001)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/napoleon-was-unusually-short"><img src="/logos/thumbs/Napoleon%20was%20unusually%20short.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon was unusually short</span><span class="related-card-dates">1799–1821</span></a><a class="related-card" href="/myths/george-washington-could-not-tell-a-lie-about-the-cherry-tree"><img src="/logos/thumbs/George%20Washington%20could%20not%20tell%20a%20lie%20about%20the%20cherry%20tree.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">George Washington could not tell a lie about the cherry tree</span><span class="related-card-dates">1800</span></a><a class="related-card" href="/myths/napoleons-soldiers-shot-off-the-sphinxs-nose"><img src="/logos/thumbs/Napoleon's%20soldiers%20shot%20off%20the%20Sphinx's%20nose.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon's soldiers shot off the Sphinx's nose</span><span class="related-card-dates">1798–1801</span></a><a class="related-card" href="/myths/the-iron-maiden-was-a-medieval-torture-device"><img src="/logos/thumbs/The%20iron%20maiden%20was%20a%20medieval%20torture%20device.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The iron maiden was a medieval torture device</span><span class="related-card-dates">c. 1802–1893</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/napoleons-soldiers-shot-off-the-sphinxs-nose"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Napoleon's%20soldiers%20shot%20off%20the%20Sphinx's%20nose.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon's soldiers shot off the Sphinx's nose</span><span class="related-card-dates">1798–1801</span></a><a class="related-card" href="/myths/napoleon-was-unusually-short"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Napoleon%20was%20unusually%20short.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon was unusually short</span><span class="related-card-dates">1799–1821</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="African civilisations were founded by Hamites",slug="african-civilisations-were-founded-by-hamites",url="https://the-epoch-institute.org/myths/african-civilisations-were-founded-by-hamites";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring African civilisations were founded by Hamites on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/african-civilisations-were-founded-by-hamites #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/african-civilisations-were-founded-by-hamites"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"African civilisations were founded by Hamites",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"African civilisations were founded by Hamites",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Lincoln wrote the Gettysburg Address on an envelope: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that Abraham Lincoln scribbled the Gettysburg Address on the back of an envelope during the train ride to Gettysburg is false; the speech was…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Lincoln wrote the Gettysburg Address on an envelope: True or False?">
+<meta property="og:description" content="The claim that Abraham Lincoln scribbled the Gettysburg Address on the back of an envelope during the train ride to Gettysburg is false; the speech was…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/lincoln-wrote-the-gettysburg-address-on-an-envelope">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/lincoln-wrote-the-gettysburg-address-on-an-envelope.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/lincoln-wrote-the-gettysburg-address-on-an-envelope.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/lincoln-wrote-the-gettysburg-address-on-an-envelope">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Lincoln wrote the Gettysburg Address on an envelope"}]},{"@type":"Article","headline":"Lincoln wrote the Gettysburg Address on an envelope","description":"The claim that Abraham Lincoln scribbled the Gettysburg Address on the back of an envelope during the train ride to Gettysburg is false; the speech was…","url":"https://the-epoch-institute.org/myths/lincoln-wrote-the-gettysburg-address-on-an-envelope","mainEntityOfPage":"https://the-epoch-institute.org/myths/lincoln-wrote-the-gettysburg-address-on-an-envelope","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Lincoln wrote the Gettysburg Address on an envelope"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/lincoln-wrote-the-gettysburg-address-on-an-envelope.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Lincoln wrote the Gettysburg Address on an envelope</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Lincoln%20wrote%20the%20Gettysburg%20Address%20on%20an%20envelope.png" alt="Lincoln wrote the Gettysburg Address on an envelope" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Misconception · Americas</p>
+        <h1 class="profile-detail-name">Lincoln wrote the Gettysburg Address on an envelope</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1863</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. The speech was substantially complete before Lincoln left Washington, and the surviving manuscripts are on sheets of paper, not an envelope.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a misconception about how a famous speech was written</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">possibly from The Perfect Tribute, a book of 1906 by Mary Raymond Shipman Andrews</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">the Gettysburg Address, delivered on 19 November 1863</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">that Lincoln wrote it on the back of an envelope; that he wrote it on the train; that he wrote it in a few moments</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Lincoln did not write the Gettysburg Address on an envelope on the train; the speech was substantially complete before he left Washington.</li><li>The first two surviving manuscripts were written on Executive Mansion stationery and lined paper, and Lincoln made further copies afterwards.</li><li>The envelope story may come from a popular book of 1906 that schoolchildren read for generations.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The Gettysburg Address has only 271 words and was ten sentences long, yet there are five known manuscript copies in Lincoln's hand, each named for the person who received it.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1863</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/battle-of-gettysburg">Battle of Gettysburg</a> is fought from 1 to 3 July</span></li><li><span class="rf-year">1863</span><span class="rf-text">David Wills, a member of the cemetery committee, invites Lincoln to make a few appropriate remarks at the dedication</span></li><li><span class="rf-year">1863</span><span class="rf-text">Lincoln travels from Washington to Gettysburg on 18 November with his secretaries Nicolay and Hay and members of the cabinet</span></li><li><span class="rf-year">1863</span><span class="rf-text">Lincoln delivers the address on 19 November, after Edward Everett's two-hour oration</span></li><li><span class="rf-year">1864</span><span class="rf-text">Lincoln writes out further copies at the requests of Edward Everett and George Bancroft, and then the Bliss copy</span></li><li><span class="rf-year">1894</span><span class="rf-text">John Nicolay publishes a facsimile of the copy now called the Nicolay copy, with his account of how it was written</span></li><li><span class="rf-year">1906</span><span class="rf-text">Mary Raymond Shipman Andrews publishes The Perfect Tribute, which may be the origin of the envelope story</span></li><li><span class="rf-year">1908</span><span class="rf-text">Robert Todd Lincoln begins a search that leads to the Hay copy</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim holds that <a class="enc-link" href="/encyclopedia/abraham-lincoln">Abraham Lincoln</a> wrote the Gettysburg Address in a hurry, scribbling it on the back of an envelope while he rode the train from <a class="enc-link" href="/encyclopedia/washington-dc">Washington, D.C.</a> to Gettysburg, <a class="enc-link" href="/encyclopedia/pennsylvania">Pennsylvania</a>, on 18 November 1863, the day before he spoke. It is usually told to suggest that a speech now counted among the best known in American history was an improvisation, dashed off without preparation. Related versions say that Lincoln composed it "in only a few moments", or that the industrialist <a class="enc-link" href="/encyclopedia/andrew-carnegie">Andrew Carnegie</a> supplied the pen with which he wrote it. The envelope version has long been repeated as a school story and as a piece of general knowledge about the speech.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The central claim is false. According to the list of misconceptions that concerns it, Lincoln did not write the speech on the back of an envelope during the train ride, and the speech was substantially complete before he left Washington for Gettysburg. The claim goes wrong in three points. The place is wrong: the surviving early manuscripts are not on an envelope. The time is wrong: the address was not composed on the train. The effort is also wrong: the sources describe a speech drafted and then revised, and Lincoln went on improving the wording in later copies. A small part of the story has a basis. Lincoln did travel by train to Gettysburg on 18 November, and the sources record that he wrote at Gettysburg on the night before the ceremony, in the house of David Wills. They do not say what he wrote there, and the accepted account does not make that night the time when the speech was composed. The related claims are also wrong: <a class="enc-link" href="/encyclopedia/harriet-beecher-stowe">Harriet Beecher Stowe</a>'s assertion that he composed it in a few moments is called inaccurate, and Carnegie's statement that he supplied the pen is said to be wrong.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The envelope story may have originated with The Perfect Tribute, a book published in 1906 by Mary Raymond Shipman Andrews. That book was assigned reading for generations of schoolchildren, sold 600,000 copies and was twice adapted into a film, which helps to explain how widely the story spread. The sources call the belief a widely held misunderstanding and say that it may have begun there, not that it certainly did. The other claims about hurried composition have named sources of their own: Stowe's claim that Lincoln wrote the address in only a few moments, and Carnegie's statement that he personally supplied the pen. The speech itself was short, about two minutes long after a two-hour oration by Edward Everett, and it was not immediately recognised as particularly significant. A short speech that later came to be viewed as one of the greatest delivered in American history gave the story something to explain, and a quick scrawl suited that contrast.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The evidence is chiefly the manuscripts. There are five known copies in Lincoln's hand, each named for the person who received it. Lincoln gave copies to his private secretaries John Nicolay and John Hay, and both were written around the time of the address. The Everett, Bancroft and Bliss copies were written afterwards for charitable purposes. The Nicolay copy is often called the first draft. In an article of 1894 that included a facsimile, Nicolay wrote that Lincoln brought the first part of the speech, written in ink on Executive Mansion stationery, and wrote the second page in pencil on lined paper before the dedication on 19 November. Matching folds are still evident on the two pages, and eyewitnesses say Lincoln took a copy from his coat pocket and read from it. Scholars disagree over whether this was the copy he used, since some of its words do not match contemporary transcriptions of the speech; the words "under God" are missing from it. The Hay copy differs from it and includes insertions and omissions made by Lincoln. It was written either on the morning of the address or after his return to Washington, and the sources record that those who favour the morning believe it was the reading copy. A stone marker at Gettysburg National Cemetery states that Lincoln gave the address "which he had written in Washington and revised after his arrival at Gettysburg the evening of November 18." No source in the material describes an envelope as one of the manuscripts. The Bliss copy, signed and dated by Lincoln, is considered the standard text, and Garry Wills concluded that Lincoln was still making improvements in it, such as removing a seventh "here".</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>The sources leave one point open, and it may never be settled: whether the Nicolay copy or the Hay copy, or a lost text, was the one Lincoln read on the day. Scholars disagree about it, so a firm answer would probably go beyond the evidence. The surviving copies would probably be enough to show that Lincoln worked on the wording more than once, because their texts differ and the later copies carry changes. The envelope story would then likely persist for a reason other than evidence: it is brief and easy to retell, and it fits the picture of a modest and quick genius. That is the Institute's reading of the record, not a finding recorded in the sources.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The speech became one of the most famous in American history, and its fame helped keep stories about its writing in circulation. The Perfect Tribute, the book of 1906 that may have started the envelope story, was assigned reading for generations of schoolchildren and adapted twice into film, so the legend was taught as well as told. The envelope image also suits the brevity of the speech, which has 271 words, ten sentences and took less than two minutes to read before about 15,000 people. A second popular legend belongs beside it: that Lincoln remarked to his bodyguard Ward Hill Lamon that the speech, like a bad plough, "won't scour". According to Garry Wills, this statement largely originates from Lamon's unreliable recollections and is not an accepted fact. The historical record is more complicated, with five manuscripts, disputed copies and a text that its author kept improving.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Lincoln did not write the Gettysburg Address on the back of an envelope on the train to Gettysburg. The speech was substantially complete before he left Washington, and he revised it in later copies. The story may come from a popular book of 1906.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="lincoln-wrote-the-gettysburg-address-on-an-envelope"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Robert Todd Lincoln begins a search that leads to the Hay copy","o":["1908","1864","1863","1894"],"a":0,"w":"1908: Robert Todd Lincoln begins a search that leads to the Hay copy."},{"p":"Which came first?","q":"","o":["Robert Todd Lincoln begins a search that leads to the Hay copy","Lincoln writes out further copies at the requests of Edward Everett and George Bancroft, and then the Bliss copy"],"a":1,"w":"1908: Robert Todd Lincoln begins a search that leads to the Hay copy · 1864: Lincoln writes out further copies at the requests of Edward Everett and George Bancroft, and then the Bliss copy."},{"p":"In which year?","q":"The Battle of Gettysburg is fought from 1 to 3 July","o":["1894","1908","1863","1864"],"a":2,"w":"1863: The Battle of Gettysburg is fought from 1 to 3 July."},{"p":"Which came first?","q":"","o":["John Nicolay publishes a facsimile of the copy now called the Nicolay copy, with his account of how it was written","Lincoln delivers the address on 19 November, after Edward Everett's two-hour oration"],"a":1,"w":"1894: John Nicolay publishes a facsimile of the copy now called the Nicolay copy, with his account of how it was written · 1863: Lincoln delivers the address on 19 November, after Edward Everett's two-hour oration."},{"p":"In which year?","q":"John Nicolay publishes a facsimile of the copy now called the Nicolay copy, with his account of how it was written","o":["1908","1864","1894","1863"],"a":2,"w":"1894: John Nicolay publishes a facsimile of the copy now called the Nicolay copy, with his account of how it was written."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Sean Conant, The Gettysburg Address: Perspectives on Lincoln's Greatest Speech (Oxford University Press, 2015)</li>
+        <li>Lois Einhorn, Abraham Lincoln, the orator: penetrating the Lincoln legend (Greenwood Press, 1992)</li>
+        <li>Garry Wills, Lincoln at Gettysburg: The Words That Remade America (Simon and Schuster, 1992)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/kumari-kandam-was-a-sunken-tamil-continent"><img src="/logos/thumbs/Kumari%20Kandam%20was%20a%20sunken%20Tamil%20continent.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kumari Kandam was a sunken Tamil continent</span><span class="related-card-dates">1864–1981</span></a><a class="related-card" href="/myths/lemuria-and-mu-were-lost-continents"><img src="/logos/thumbs/Lemuria%20and%20Mu%20were%20lost%20continents.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Lemuria and Mu were lost continents</span><span class="related-card-dates">1864 to the 1970s</span></a><a class="related-card" href="/myths/the-emancipation-proclamation-freed-all-the-slaves"><img src="/logos/thumbs/The%20Emancipation%20Proclamation%20freed%20all%20the%20slaves.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Emancipation Proclamation freed all the slaves</span><span class="related-card-dates">1862–1865</span></a><a class="related-card" href="/myths/the-cardiff-giant-was-a-petrified-man"><img src="/logos/thumbs/The%20Cardiff%20Giant%20was%20a%20petrified%20man.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Cardiff Giant was a petrified man</span><span class="related-card-dates">1868–1870</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/the-emancipation-proclamation-freed-all-the-slaves"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Emancipation%20Proclamation%20freed%20all%20the%20slaves.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Emancipation Proclamation freed all the slaves</span><span class="related-card-dates">1862–1865</span></a><a class="related-card" href="/myths/kumari-kandam-was-a-sunken-tamil-continent"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Kumari%20Kandam%20was%20a%20sunken%20Tamil%20continent.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kumari Kandam was a sunken Tamil continent</span><span class="related-card-dates">1864–1981</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Lincoln wrote the Gettysburg Address on an envelope",slug="lincoln-wrote-the-gettysburg-address-on-an-envelope",url="https://the-epoch-institute.org/myths/lincoln-wrote-the-gettysburg-address-on-an-envelope";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Lincoln wrote the Gettysburg Address on an envelope on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/lincoln-wrote-the-gettysburg-address-on-an-envelope #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/lincoln-wrote-the-gettysburg-address-on-an-envelope"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Lincoln wrote the Gettysburg Address on an envelope",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Lincoln wrote the Gettysburg Address on an envelope",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

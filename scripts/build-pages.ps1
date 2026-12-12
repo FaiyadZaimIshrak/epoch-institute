@@ -366,7 +366,7 @@ $SECBIT = @{ foundation = 1; socioeconomy = 2; military = 4; governance = 8; imp
   origins = 1; beliefs = 2; structure = 2; texts = 4; literature = 4; spread = 8; speakers = 8; community = 16; change = 16; legacy = 32 }
 # a profile's address by its kind (shared-data.js PROFILE_KINDS paths): states and empires /empire/, religions
 # /religion/, languages /language/; read here because the entry pages link the profiles that mention them
-$KINDPATH = @{ religion = 'religion'; language = 'language'; culture = 'culture'; ideology = 'ideology'; work = 'work'; life = 'life'; city = 'city'; battle = 'battle'; fiction = 'fiction'; movement = 'movement'; government = 'government' }
+$KINDPATH = @{ religion = 'religion'; language = 'language'; culture = 'culture'; ideology = 'ideology'; work = 'work'; life = 'life'; city = 'city'; battle = 'battle'; fiction = 'fiction'; myth = 'myths'; movement = 'movement'; government = 'government' }
 $PROFURL = @{}
 foreach ($m in [regex]::Matches([IO.File]::ReadAllText("$Repo\shared-data.js", $U8), '\{"name": ("(?:[^"\\]|\\.)*"), "region": "[^"]*", "kind": "(\w+)"')) {
   $PROFURL[$JSS.Deserialize($m.Groups[1].Value, [string])] = '/' + $KINDPATH[$m.Groups[2].Value] + '/'
@@ -415,7 +415,7 @@ function LicenceUrl([string]$l) {
 }
 
 # ── shared page frame ───────────────────────────────────────────────────────────────────────────────────────────────
-$THEME = "<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth();if(m===11||(m===0&&d.getUTCDate()<7))s='winter'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>"
+$THEME = "<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>"
 $THEME0 = "<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})()</script>"   # for Stamp, until every page is restamped
 # Analytics: the page view is queued at once, gtag.js itself loads after the page has loaded and the browser is idle (it
 # cost 250-310 ms of main thread on a phone when it loaded with the page). $GTAG0 is the snippet before Oct 2026:
@@ -1251,6 +1251,19 @@ function EntryJourney($e) {
   $jrOut = ''; foreach ($jrX in $jrE) { $jrOut += '<p class="enc-article-foot enc-journey"><a class="enc-random-link" href="/journeys?j=' + $jrX[0] + '">On the globe, stop by stop: ' + (Hx $jrX[1]) + ' &rarr;</a></p>' }
   return '<section class="enc-journeys">' + $jrOut + "</section>`n"
 }
+# Myths and Conspiracies (Dec 2026): scripts/tools/make-myth-links.js runs here and writes scripts/myth-entries.tsv (entry,
+# myth address, myth name, verdict); the subject's entry page lists the myths told about it. Names start with MYE / mye.
+$MYENT = @{}
+if (Test-Path "$Repo\scripts\kinds\myths1\about.tsv") {
+  foreach ($myeL in (& $emExe "$PSScriptRoot\tools\make-myth-links.js")) { Say $myeL }
+  if ($LASTEXITCODE) { throw 'Myths and Conspiracies: scripts/tools/make-myth-links.js failed (above)' }
+  foreach ($l in [IO.File]::ReadAllLines("$Repo\scripts\myth-entries.tsv", $U8)) { if ($l -and $l[0] -ne '#') { $myeF = $l.Split("`t"); if ($myeF.Length -ge 4 -and $BY.ContainsKey($myeF[0])) { if (-not $MYENT.ContainsKey($myeF[0])) { $MYENT[$myeF[0]] = New-Object Collections.Generic.List[object] }; $MYENT[$myeF[0]].Add(@($myeF[1], $myeF[2], $myeF[3])) } } }
+}
+function EntryMyths($e) {
+  $myeE = $MYENT[$e.slug]; if (-not $myeE) { return '' }
+  $myeOut = ''; foreach ($myeX in $myeE) { $myeOut += '<li><a href="/myths/' + $myeX[0] + '">' + (Hx $myeX[1]) + '</a> <span class="kx-v">' + (Hx $myeX[2]) + '</span></li>' }
+  return '<section class="enc-myths"><h2 class="enc-section-title">Myths about this</h2><ul class="enc-myth-list">' + $myeOut + "</ul></section>`n"
+}
 function FamYear([string]$slug) { if ($EYRS.ContainsKey($slug)) { [double]$EYRS[$slug][0] } else { 99999.0 } }
 function FamTile([string]$slug, [string]$rel) {
   $o = $BY[$slug]
@@ -1460,6 +1473,7 @@ foreach ($e in $ENT) {
   [void]$body.Append((EntryLocator $e))
   if ($e.type -eq 'person') { [void]$body.Append((PersonPlaces $e)); [void]$body.Append((PersonFamily $e)) }
   [void]$body.Append((EntryJourney $e))
+  [void]$body.Append((EntryMyths $e))
   [void]$body.Append((EntryQuotes $e))
   $thin = ((WordsIn $e.desc) + $(if ($eQuotes) { WordsIn ([regex]::Replace($eQuotes, '<a [^>]*>.*?</a>', ' ')) } else { 0 })) -lt $THINW
   if ($thin) { $nThin++ }
@@ -2018,7 +2032,7 @@ $spb = New-Object Text.StringBuilder
 [void]$spb.Append("// Generated by scripts/build-pages.ps1 - the profiles for the header search on pages without shared-data.js.`nconst SEARCH_PROFILES=[`n")
 foreach ($em in $EMPS) {
   $nm = [string]$em['name']
-  $sub = if ($em['subtype']) { [string]$em['subtype'] } elseif ($em['kind']) { @{ religion = 'Religion'; language = 'Language'; culture = 'Culture'; movement = 'Movement'; ideology = 'Ideology'; work = 'Great work'; life = 'Life'; city = 'City'; battle = 'Battle'; fiction = 'Fiction and art'; government = 'Form of government' }[[string]$em['kind']] } else {
+  $sub = if ($em['subtype']) { [string]$em['subtype'] } elseif ($em['kind']) { @{ religion = 'Religion'; language = 'Language'; culture = 'Culture'; movement = 'Movement'; ideology = 'Ideology'; work = 'Great work'; life = 'Life'; city = 'City'; battle = 'Battle'; fiction = 'Fiction and art'; myth = 'Myth'; government = 'Form of government' }[[string]$em['kind']] } else {
     $m = [regex]::Match($nm, '\b(Empire|Caliphate|Sultanate|Dynasty|Kingdom|Khaganate|Khanate|Confederation|Shogunate|Commonwealth|Ilkhanate)\b')
     if ($m.Success) { $m.Groups[1].Value.Replace('Ilkhanate', 'Khanate') } else { 'State' }
   }
@@ -3390,15 +3404,15 @@ for ($ei = 0; $ei -lt $ESSAYS.Count; $ei++) {
   if ($profs.Count) {
     [void]$sb.Append('<section class="essay-profs"><h2 class="ref-sec-title">Profiles in this essay</h2><ul class="pcards">')
     foreach ($ps in $profs) {
-      $pu = @('/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/') | ForEach-Object { $_ + $ps } | Where-Object { $EMPURL.ContainsKey($_) } | Select-Object -First 1; $em = if ($pu) { $EMPURL[$pu] } else { $null }; if (-not $em) { $esMiss.Add("$($ey.slug): profile $ps"); continue }
+      $pu = @('/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/', '/myths/') | ForEach-Object { $_ + $ps } | Where-Object { $EMPURL.ContainsKey($_) } | Select-Object -First 1; $em = if ($pu) { $EMPURL[$pu] } else { $null }; if (-not $em) { $esMiss.Add("$($ey.slug): profile $ps"); continue }
       $pts0 = $em['points']; [void]$sb.Append((ProfCard $pu ([string]$em['name']) $(if ($em['span']) { [string]$em['span'] } elseif ($pts0) { (Yr $pts0[0][0]) + ' – ' + (Yr $pts0[-1][0]) } else { (Yr $em['start']) + ' – ' + $(if ($null -eq $em['end']) { 'present' } else { Yr $em['end'] }) }) ''))
     }
     [void]$sb.Append("</ul></section>`n")
   }
   # the profiles this essay names (its list and its links), for their "In the Research Series" line (scripts/essay-links.js)
   $esPr = New-Object Collections.Generic.List[string]
-  foreach ($ps in $profs) { foreach ($pre in '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/') { if ($EMPURL.ContainsKey($pre + $ps)) { $esPr.Add([string]$EMPURL[$pre + $ps]['name']); break } } }
-  foreach ($m in [regex]::Matches($ey.html, 'href="(/(?:empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction)/[^"#]+)"')) { if ($EMPURL.ContainsKey($m.Groups[1].Value)) { $esPr.Add([string]$EMPURL[$m.Groups[1].Value]['name']) } }
+  foreach ($ps in $profs) { foreach ($pre in '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/', '/myths/') { if ($EMPURL.ContainsKey($pre + $ps)) { $esPr.Add([string]$EMPURL[$pre + $ps]['name']); break } } }
+  foreach ($m in [regex]::Matches($ey.html, 'href="(/(?:empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths)/[^"#]+)"')) { if ($EMPURL.ContainsKey($m.Groups[1].Value)) { $esPr.Add([string]$EMPURL[$m.Groups[1].Value]['name']) } }
   $esSeen = @{}; foreach ($pn in $esPr) { if ($esSeen.ContainsKey($pn)) { continue }; $esSeen[$pn] = 1; if (-not $ESSLK.Contains($pn)) { $ESSLK[$pn] = New-Object Collections.Generic.List[string] }; $ESSLK[$pn].Add('[' + (Js $path) + ',' + (Js $title) + ']') }
   [void]$sb.Append($SUPFOOT.Replace('@@SRC@@', 'essay') + "`n")
   [void]$sb.Append((CiteBox $title $url 'Research Series') + "`n")
@@ -3890,7 +3904,7 @@ function PersonRegion($e) {
     if ($tier -eq 'states') { if ($ESM -and $ESM[$e.slug]) { foreach ($st in @($ESM[$e.slug][1])) { $nd = $NODE[[string]$st[0]]; if ($nd) { $rr = [string]$nd['b']; if ($BREGIX.ContainsKey($rr)) { $cnt[$rr] = 1 + [int]$cnt[$rr]; if (-not $ord.Contains($rr)) { $ord.Add($rr) } } } } } }
     else {
       foreach ($pm in $e.emp) {
-        $k = $EKIND[[string]$pm['name']]; if (-not $k -or $(if ($tier -eq 'profiles') { $k -in 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle', 'fiction' } else { $k -ne $tier })) { continue }
+        $k = $EKIND[[string]$pm['name']]; if (-not $k -or $(if ($tier -eq 'profiles') { $k -in 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle', 'fiction', 'myth' } else { $k -ne $tier })) { continue }
         $rr = $EREG[[string]$pm['name']]; if ($rr -and $BREGIX.ContainsKey($rr)) { $cnt[$rr] = 1 + [int]$cnt[$rr]; if (-not $ord.Contains($rr)) { $ord.Add($rr) } }
       }
     }
@@ -4351,7 +4365,7 @@ foreach ($rr in $BREG) {
 # paths: each stop and the path's reason for it
 foreach ($p in $RP) {
   FcDeck ('path-' + [string]$p['slug']) 'paths' ([string]$p['title']) '' ([string]$p['tagline']) 'Why is it on the path?' 2 @(
-    @($p['steps']) | ForEach-Object { FcCard ([string]$_['href'] -replace '^/(encyclopedia|empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|state)/', '') ([string]$_['name']) ([string]$_['why']) ([string]$_['img']) ([string]$_['href']) ([string]$_['meta']) }) ''
+    @($p['steps']) | ForEach-Object { FcCard ([string]$_['href'] -replace '^/(encyclopedia|empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|state)/', '') ([string]$_['name']) ([string]$_['why']) ([string]$_['img']) ([string]$_['href']) ([string]$_['meta']) }) ''
 }
 # inventions: each category of the inventions tree, when and where each one first appeared and who is credited
 foreach ($invCk in $INVCATS.Keys) {
@@ -4725,6 +4739,7 @@ $SECTIONS = [ordered]@{
   lives        = @{ t = 'Great Lives'; h = '/life/'; k = "$(@($EMPS | Where-Object { [string]$_['kind'] -eq 'life' }).Count) lives"; d = 'Rulers, thinkers, prophets and rebels told in full: their early years, what they did, who opposed them and what they left.'; pic = @('alexander-the-great', 'napoleon', 'cleopatra-vii') }
   cities       = @{ t = 'Cities'; h = '/city/'; k = "$(@($EMPS | Where-Object { [string]$_['kind'] -eq 'city' }).Count) cities"; d = 'Great cities through time: who founded them, who ruled them, how people lived there, and the sieges and disasters they came through.'; pic = @('constantinople', 'samarkand', 'rome') }
   battles      = @{ t = 'Battles'; h = '/battle/'; k = "$(@($EMPS | Where-Object { [string]$_['kind'] -eq 'battle' }).Count) battles"; d = 'The two sides, the ground and the fighting, with a plan of the field to play phase by phase.'; pic = @('battle-of-hastings', 'battle-of-waterloo', 'battle-of-cannae') }
+  myths        = @{ t = 'Myths and Conspiracies'; h = '/myths/'; k = "$(@($EMPS | Where-Object { [string]$_['kind'] -eq 'myth' }).Count) claims"; d = 'Popular claims about the past, true or false: how each began, what the evidence shows and how it lives on.'; pic = @('donation-of-constantine', 'prester-john', 'great-sphinx-of-giza') }
   fiction      = @{ t = 'History in Fiction and Art'; h = '/fiction/'; k = "$(@($EMPS | Where-Object { [string]$_['kind'] -eq 'fiction' }).Count) works"; d = 'Novels, plays, films, paintings and comics that tell real history, each set beside what happened.'; pic = @('liberty-leading-the-people', 'the-raft-of-the-medusa', 'the-third-of-may-1808') }
   cultures     = @{ t = 'Cultures and Peoples'; h = '/culture/'; k = "$(@($EMPS | Where-Object { [string]$_['kind'] -eq 'culture' }).Count) cultures"; d = 'Life before and beside the states: the first farmers and city-builders, the steppe and the sea peoples, and peoples living today.'; pic = @('mohenjo-daro', 'knossos', 'stonehenge') }
   religions    = @{ t = 'Faiths Side by Side'; h = '/religions'; k = "$(@($EMPS | Where-Object { [string]$_['kind'] -eq 'religion' }).Count) religions"; d = 'Every religion in one table: when it began, its teachers and scriptures, its followers today, and its lives, works and map.'; pic = @('dome-of-the-rock', 'borobudur', 'hagia-sophia') }
@@ -4831,7 +4846,7 @@ SetBlock "$Repo\atlas" 'atlas-presets' (($PRESETS | ForEach-Object { '<button ty
 SetBlock "$Repo\atlas" 'atlas-centuries' ('<ul class="cty-chips atl-cents">' + (($CENTPAGES | ForEach-Object { '<li><a href="/centuries/' + (CenturySlug $_) + '">' + (Hx (CentTitle $_)) + '</a></li>' }) -join '') + '</ul>')
 # the hub by the menus' subjects (23 Nov 2026): each group has an id (#hub-people …) that its menu links
 $HUBGROUPS = @(@('People', @('lives', 'people', 'dynasties', 'cultures', 'societies', 'quotations', 'speeches')), @('Places', @('atlas', 'worlds', 'cities', 'countries', 'states', 'journeys', 'connections', 'explorer')),
-  @('Events', @('today', 'battles', 'wars', 'timeline', 'centuries', 'years', 'now')), @('Ideas', @('religions', 'faiths', 'governance', 'ideologies', 'movements', 'works', 'inventions', 'songs', 'fiction')),
+  @('Events', @('today', 'battles', 'wars', 'timeline', 'centuries', 'years', 'now')), @('Ideas', @('religions', 'faiths', 'governance', 'ideologies', 'movements', 'works', 'inventions', 'songs', 'fiction', 'myths')),
   @('Play', @('games', 'quiz', 'todayinst', 'flashcards', 'write', 'race', 'kids', 'passport')), @('Read', @('discover', 'encyclopedia', 'profiles', 'paths', 'series', 'glossary', 'compare', 'start')),
   @('The Institute', @('new', 'teachers', 'dataset', 'community', 'contributors')))
 SetBlock "$Repo\research" 'hub' (($HUBGROUPS | ForEach-Object { '<section class="hub-group" id="hub-' + (($_[0].ToLower()) -replace '[^a-z]+', '-') + '" aria-label="' + $_[0] + '"><h2 class="hub-group-t">' + $_[0] + '</h2><ul class="hub-grid' + $(switch (@($_[1]).Count) { 5 { ' hub-5' } 6 { ' hub-6' } 9 { ' hub-6' } default { '' } }) + '">' + (($_[1] | ForEach-Object { HubCard $SECTIONS[$_] 'hub-card' }) -join '') + '</ul></section>' }) -join '')
@@ -4854,7 +4869,7 @@ function HomeNum([int]$n, [string]$t, [string]$h) { $script:hnL.Add('[' + $n + '
 HomeNum $NENT 'entries in the encyclopedia: people, places, wars, works and ideas' '/encyclopedia/'
 HomeNum @($POL['nodes']).Count 'states on record, from the first city-states to the countries of today' '/state/'
 HomeNum $EMPS.Count 'profiles of states, empires, faiths, languages, cultures, movements and ideas' '/profiles'
-foreach ($hk in @(@('religion', 'religions'), @('language', 'languages'), @('culture', 'cultures and peoples'), @('movement', 'movements'), @('government', 'forms of government'), @('ideology', 'ideologies'), @('work', 'great works of writing and building'), @('life', 'great lives told in full'), @('city', 'cities told through time'), @('battle', 'battles told in full'), @('fiction', 'novels, plays, films and paintings that tell real history'))) {
+foreach ($hk in @(@('religion', 'religions'), @('language', 'languages'), @('culture', 'cultures and peoples'), @('movement', 'movements'), @('government', 'forms of government'), @('ideology', 'ideologies'), @('work', 'great works of writing and building'), @('life', 'great lives told in full'), @('city', 'cities told through time'), @('battle', 'battles told in full'), @('fiction', 'novels, plays, films and paintings that tell real history'), @('myth', 'myths and conspiracies, true or false'))) {
   $hc = @($EMPS | Where-Object { [string]$_['kind'] -eq $hk[0] }).Count; if ($hc) { HomeNum $hc ($hk[1] + ' with a full profile of their own') ('/' + $(if ($hk[0] -eq 'polity') { 'empire' } else { $hk[0] }) + '/') } }
 HomeNum $SPS.Count 'great speeches, each with its setting and what followed' '/speeches/'
 HomeNum $SONGS.Count 'songs handed down through history, with their stories' '/songs/'
@@ -5023,7 +5038,7 @@ $HANDP = @(@('World Atlas', '/atlas', 'atlas|map|maps|world map|globe|historical
   @('Finish the Line', '/games#line', 'finish the line|finish the lyric|next line|lyrics game|song lines'),
   @('Quote Cipher', '/games#cipher', 'quote cipher|cipher|cryptogram|code puzzle|secret code'),
   @('Connections Map', '/connections', 'connections map|relations|network of states'), @('Reading Paths', '/paths/', 'paths|reading paths|where to start reading'),
-  @('Great Speeches', '/speeches/', 'speeches|famous speeches'), @('History in Fiction and Art', '/fiction/', 'fiction|historical fiction|historical films|history films|films about history|historical novels|novels about history|history paintings|historical accuracy|real story|true story|fact and fiction|how accurate'), @('Songs in History', '/songs/', 'songs|song|music|folk songs|hymns|anthems|national anthems|lyrics|song lyrics|protest songs|laments|lullabies|work songs|spirituals|history of music|old songs|ancient songs'),
+  @('Great Speeches', '/speeches/', 'speeches|famous speeches'), @('Myths and Conspiracies', '/myths/', 'myths|myth|historical myths|history myths|misconceptions|common misconceptions|conspiracy theories|conspiracy|hoaxes|hoax|forgeries|true or false|fact or myth|debunked|misquotations|apocryphal'), @('History in Fiction and Art', '/fiction/', 'fiction|historical fiction|historical films|history films|films about history|historical novels|novels about history|history paintings|historical accuracy|real story|true story|fact and fiction|how accurate'), @('Songs in History', '/songs/', 'songs|song|music|folk songs|hymns|anthems|national anthems|lyrics|song lyrics|protest songs|laments|lullabies|work songs|spirituals|history of music|old songs|ancient songs'),
 @('Write in Ancient Scripts', '/write', 'write|scripts|cuneiform|hieroglyphs|runes|ancient alphabets|scribe'),
   @('Faith Maps', '/faiths', 'faith maps|spread of religions|religion maps'), @('History Quiz', '/quiz', 'quiz|daily quiz|trivia'),
   @('Inventions Tree', '/inventions', 'inventions|inventions tree|history of inventions|timeline of inventions|inventions and discoveries|discoveries|history of technology|who invented|first invented|history of science|history of medicine'),
@@ -5208,7 +5223,7 @@ $wnNotes = @(); if (Test-Path "$PSScriptRoot\whats-new.tsv") { foreach ($l in [I
 # improved in what exists) or "fix" note is never shown on its own; each week with any gets one general line instead
 function WnWeek([string]$d) { $x = [datetime]::ParseExact($d, 'yyyy-MM-dd', $INV); $x.AddDays(-(([int]$x.DayOfWeek + 6) % 7)).ToString('yyyy-MM-dd') }
 $wnCut = ([datetime]::ParseExact($TODAY, 'yyyy-MM-dd', $INV)).AddDays(-30).ToString('yyyy-MM-dd')
-$WNSEC = [ordered]@{ '/encyclopedia/' = 'Encyclopedia entries'; '/songs/' = 'Songs'; '/empire/' = 'Profiles'; '/culture/' = 'Profiles'; '/religion/' = 'Profiles'; '/language/' = 'Profiles'; '/movement/' = 'Profiles'; '/government/' = 'Profiles'; '/ideology/' = 'Profiles'; '/work/' = 'Profiles'; '/life/' = 'Profiles'; '/city/' = 'Profiles'; '/battle/' = 'Profiles'; '/fiction/' = 'Profiles'; '/state/' = 'States'; '/years/' = 'Years'; '/teachers/' = "Teachers' Corner"; '/essays/' = 'Essays'; '/paths/' = 'Reading paths'; '/speeches/' = 'Speeches'; '/societies/' = 'Social ladders' }
+$WNSEC = [ordered]@{ '/encyclopedia/' = 'Encyclopedia entries'; '/songs/' = 'Songs'; '/empire/' = 'Profiles'; '/culture/' = 'Profiles'; '/religion/' = 'Profiles'; '/language/' = 'Profiles'; '/movement/' = 'Profiles'; '/government/' = 'Profiles'; '/ideology/' = 'Profiles'; '/work/' = 'Profiles'; '/life/' = 'Profiles'; '/city/' = 'Profiles'; '/battle/' = 'Profiles'; '/fiction/' = 'Profiles'; '/myths/' = 'Profiles'; '/state/' = 'States'; '/years/' = 'Years'; '/teachers/' = "Teachers' Corner"; '/essays/' = 'Essays'; '/paths/' = 'Reading paths'; '/speeches/' = 'Speeches'; '/societies/' = 'Social ladders' }
 $wnGrp = [ordered]@{}
 foreach ($p in ($FSEEN.Keys | Where-Object { $FSEEN[$_] -and [string]::CompareOrdinal($FSEEN[$_], $wnCut) -ge 0 -and $_ -ne '/new' } | Sort-Object { $FSEEN[$_] } -Descending)) {
   $sec = 'Pages'; foreach ($k in $WNSEC.Keys) { if ($p.StartsWith($k) -and $p.Length -gt $k.Length) { $sec = $WNSEC[$k]; break } }
@@ -5311,13 +5326,13 @@ foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-worlds.js")) { Say $kiL }
 if ($LASTEXITCODE) { throw 'Worlds of History: scripts/tools/make-worlds.js failed (above)' }
 
 # sitemaps: hand-written pages and profiles too (lastmod from their content)
-foreach ($p in @('/', '/discover', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/worlds/', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/encyclopedia/', '/state/', '/today-in-history/')) {
+foreach ($p in @('/', '/discover', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/worlds/', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/', '/myths/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/encyclopedia/', '/state/', '/today-in-history/')) {
   $file = if ($p -eq '/') { "$Repo\index" } elseif ($p.EndsWith('/')) { Join-Path $Repo ($p.Trim('/') + '\index') } else { Join-Path $Repo $p.TrimStart('/') }
   [void](Stamp $p ([IO.File]::ReadAllText($file, $U8)))
 }
 # the world pages (/worlds/<slug>, Dec 2026), written by make-worlds.js above
 foreach ($wf in (Get-ChildItem "$Repo\worlds" -File | Where-Object { $_.Name -ne 'index' -and $_.Name -ne '.htaccess' } | Sort-Object Name)) { [void](Stamp ('/worlds/' + $wf.Name) ([IO.File]::ReadAllText($wf.FullName, $U8))) }
-$PROF = @(); foreach ($dir in 'empire', 'religion', 'language', 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle', 'fiction') { foreach ($f in Get-ChildItem "$Repo\$dir" -File -ErrorAction SilentlyContinue | Where-Object { -not $_.Extension -and $_.Name -ne 'index' }) { $p = "/$dir/" + $f.Name; [void](Stamp $p ([IO.File]::ReadAllText($f.FullName, $U8))); $PROF += $p } }
+$PROF = @(); foreach ($dir in 'empire', 'religion', 'language', 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle', 'fiction', 'myths') { foreach ($f in Get-ChildItem "$Repo\$dir" -File -ErrorAction SilentlyContinue | Where-Object { -not $_.Extension -and $_.Name -ne 'index' }) { $p = "/$dir/" + $f.Name; [void](Stamp $p ([IO.File]::ReadAllText($f.FullName, $U8))); $PROF += $p } }
 function UrlXml([string]$p, [string]$imgPath) {
   '<url><loc>' + (Hx ($SITE + $p)) + '</loc><lastmod>' + $SMNEW[$p][1] + '</lastmod>' + $(if ($imgPath) { '<image:image><image:loc>' + (Hx ($SITE + $imgPath)) + '</image:loc></image:image>' } else { '' }) + '</url>'
 }
@@ -5326,7 +5341,7 @@ function WriteSitemap([string]$name, $urls) {
   if ([EpochBuild.W]::WriteIfChanged("$Repo\sitemaps\$name", $x)) { $script:NWRITE++ }
 }
 function SitemapOf([string]$p) {
-  if ($p -like '/empire/*' -or $p -like '/religion/*' -or $p -like '/language/*' -or $p -like '/culture/*' -or $p -like '/government/*' -or $p -like '/movement/*' -or $p -like '/ideology/*' -or $p -like '/work/*' -or $p -like '/life/*' -or $p -like '/city/*' -or $p -like '/battle/*' -or $p -like '/fiction/*') { return 'profiles' }
+  if ($p -like '/empire/*' -or $p -like '/religion/*' -or $p -like '/language/*' -or $p -like '/culture/*' -or $p -like '/government/*' -or $p -like '/movement/*' -or $p -like '/ideology/*' -or $p -like '/work/*' -or $p -like '/life/*' -or $p -like '/city/*' -or $p -like '/battle/*' -or $p -like '/fiction/*' -or $p -like '/myths/*') { return 'profiles' }
   if ($p -like '/encyclopedia/browse/*' -or $p -like '/encyclopedia/conflicts/*' -or $p -eq '/encyclopedia/' -or $p -eq '/encyclopedia/glossary' -or $p -eq '/encyclopedia/dynasties' -or $p -eq '/encyclopedia/wars') { return 'pages' }
   if ($p -like '/encyclopedia/*') { return 'encyclopedia' }
   if ($p -like '/state/browse/*' -or $p -eq '/state/') { return 'pages' }

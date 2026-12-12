@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Council of Nicaea chose the books of the Bible: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="It is often said that the bishops at Nicaea in 325 decided which books belong in the Bible. Whether it is true, how it began and what the evidence shows.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Council of Nicaea chose the books of the Bible: True or False?">
+<meta property="og:description" content="It is often said that the bishops at Nicaea in 325 decided which books belong in the Bible. Whether it is true, how it began and what the evidence shows.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/the-council-of-nicaea-chose-the-books-of-the-bible">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-council-of-nicaea-chose-the-books-of-the-bible.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-council-of-nicaea-chose-the-books-of-the-bible.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/the-council-of-nicaea-chose-the-books-of-the-bible">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"The Council of Nicaea chose the books of the Bible"}]},{"@type":"Article","headline":"The Council of Nicaea chose the books of the Bible","description":"It is often said that the bishops at Nicaea in 325 decided which books belong in the Bible. Whether it is true, how it began and what the evidence shows.","url":"https://the-epoch-institute.org/myths/the-council-of-nicaea-chose-the-books-of-the-bible","mainEntityOfPage":"https://the-epoch-institute.org/myths/the-council-of-nicaea-chose-the-books-of-the-bible","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Council of Nicaea chose the books of the Bible"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-council-of-nicaea-chose-the-books-of-the-bible.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">The Council of Nicaea chose the books of the Bible</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Council%20of%20Nicaea%20chose%20the%20books%20of%20the%20Bible.png" alt="The Council of Nicaea chose the books of the Bible" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Misconception · Europe</p>
+        <h1 class="profile-detail-name">The Council of Nicaea chose the books of the Bible</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">325</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. There is no record of any discussion of the biblical canon at the council, and the <a class="enc-link" href="/encyclopedia/new-testament">New Testament</a> canon was mostly settled in the third century.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a misconception about the <a class="enc-link" href="/encyclopedia/first-council-of-nicaea">First Council of Nicaea</a> and the making of the <a class="enc-link" href="/encyclopedia/bible">Bible</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">an anecdote in the Synodicon Vetus of 887, popularised by <a class="enc-link" href="/encyclopedia/voltaire">Voltaire</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">the <a class="enc-link" href="/encyclopedia/first-council-of-nicaea">First Council of Nicaea</a>, held from May to the end of July 325 under <a class="enc-link" href="/encyclopedia/constantine-i">Constantine I</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">that the <a class="enc-link" href="/encyclopedia/first-council-of-nicaea">Council of Nicaea</a> voted on the books of the <a class="enc-link" href="/encyclopedia/bible">Bible</a>; that Constantine chose the canon; that rejected books were thrown out at the council; that the Bible was assembled in 325</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The <a class="enc-link" href="/encyclopedia/first-council-of-nicaea">First Council of Nicaea</a> dealt with the nature of God the Son, the <a class="enc-link" href="/encyclopedia/nicene-creed">Nicene Creed</a>, the date of <a class="enc-link" href="/encyclopedia/easter">Easter</a> and twenty canons of church discipline, not with the list of biblical books.</li><li>There is no record of any discussion of the biblical canon at the council.</li><li>The main source of the idea seems to be <a class="enc-link" href="/encyclopedia/voltaire">Voltaire</a>, who popularised a story from the Synodicon Vetus of 887 about books placed on an altar.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In the story <a class="enc-link" href="/encyclopedia/voltaire">Voltaire</a> popularised, the council placed all the competing books on an altar and kept the ones that did not fall off. The original source of this anecdote is the Synodicon Vetus, a pseudo-historical account of early Church councils from 887.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">318</span><span class="rf-text">Scholars place the start of the dispute between Alexander and <a class="enc-link" href="/encyclopedia/arius">Arius</a> between 318 and 322</span></li><li><span class="rf-year">324</span><span class="rf-text">Constantine defeats <a class="enc-link" href="/encyclopedia/licinius">Licinius</a> and becomes sole ruler of the <a class="enc-link" href="/encyclopedia/roman-empire">Roman Empire</a></span></li><li><span class="rf-year">325</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/first-council-of-nicaea">First Council of Nicaea</a> meets from May until the end of July</span></li><li><span class="rf-year">331</span><span class="rf-text">Constantine commissions fifty <a class="enc-link" href="/encyclopedia/bible">Bibles</a> for the use of the <a class="enc-link" href="/encyclopedia/bishop">Bishop</a> of <a class="enc-link" href="/encyclopedia/constantinople">Constantinople</a></span></li><li><span class="rf-year">382</span><span class="rf-text">The canon is finalised, along with the deuterocanon, at the Council of <a class="enc-link" href="/encyclopedia/rome">Rome</a></span></li><li><span class="rf-year">887</span><span class="rf-text">The Synodicon Vetus gives the anecdote of books placed on an altar</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>It is often said that the <a class="enc-link" href="/encyclopedia/first-council-of-nicaea">First Council of Nicaea</a>, held in 325, decided which books belong in the <a class="enc-link" href="/encyclopedia/bible">Bible</a>. In its usual forms the claim holds that the emperor <a class="enc-link" href="/encyclopedia/constantine-i">Constantine I</a> and the assembled <a class="enc-link" href="/encyclopedia/bishop">bishops</a> voted on the books, kept some and threw out others, and so created the Bible as it is known. It is heard in popular books and films, in online discussion of why certain writings are not in the Bible, and in arguments that the scriptures were shaped by imperial politics.</p><p>A variant adds a scene in which the competing books were placed on an altar and only the genuine ones remained. The claim is usually joined to the belief that the council also decided the divinity of <a class="enc-link" href="/encyclopedia/jesus">Jesus</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The claim is false. The sources record no discussion of the biblical canon at the council. The <a class="enc-link" href="/encyclopedia/old-testament">Old Testament</a> had likely already been established by <a class="enc-link" href="/encyclopedia/hebrew">Hebrew</a> scribes before Christ, and the development of the <a class="enc-link" href="/encyclopedia/new-testament">New Testament</a> canon was mostly completed in the third century, before the council met in 325. It was finalised, along with the deuterocanon, at the Council of <a class="enc-link" href="/encyclopedia/rome">Rome</a> in 382.</p><p>Part of the claim rests on real events. The council did meet, Constantine did take part, and the <a class="enc-link" href="/encyclopedia/bishop">bishops</a> did issue decisions: the first part of the <a class="enc-link" href="/encyclopedia/nicene-creed">Nicene Creed</a>, a uniform date for <a class="enc-link" href="/encyclopedia/easter">Easter</a> and twenty canons of church discipline. These canons are rules of discipline, a different thing from the canon of scripture, and the shared word may have helped the confusion along. Constantine also commissioned <a class="enc-link" href="/encyclopedia/bible">Bibles</a> in 331, but that was six years later and not at the council.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The main source of the idea that the canon was created at <a class="enc-link" href="/encyclopedia/nicaea">Nicaea</a> seems to be <a class="enc-link" href="/encyclopedia/voltaire">Voltaire</a>, who popularised a story that the canon was determined by placing all the competing books on an altar during the council and then keeping the ones that did not fall off. The original source of this "fictitious anecdote" is the Synodicon Vetus, a pseudo-historical account of early Church councils from 887.</p><p>Voltaire's version, in which the books that stayed on the altar were kept, is the form in which the claim is usually met. The claim therefore had a medieval origin and an eighteenth-century publicist. Nothing further is recorded here about how it spread in later centuries or who took it up, and no motive for the Synodicon Vetus's story is given.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>There are no conciliar acts of <a class="enc-link" href="/encyclopedia/nicaea">Nicaea</a>, unlike the later councils, so the sequence of its debates is uncertain. The main historical sources are the Ecclesiastical History of Eusebius of Caesarea, the History of the <a class="enc-link" href="/encyclopedia/first-council-of-nicaea">First Council of Nicaea</a> by Gelasius of Cyzicus and writings of Athanasius, together with the church histories of Socrates Scholasticus, Sozomen, Theodoret of Cirrhus and <a class="enc-link" href="/encyclopedia/rufinus-of-aquileia">Rufinus of Aquileia</a>. None of them is reported to describe a decision on the books of scripture.</p><p>The council's recorded business was different. It settled the question of the divine nature of God the Son and his relationship to God the Father, in a dispute between Archbishop Alexander of <a class="enc-link" href="/encyclopedia/alexandria">Alexandria</a> and the presbyter <a class="enc-link" href="/encyclopedia/arius">Arius</a>. It drafted the first part of the <a class="enc-link" href="/encyclopedia/nicene-creed">Nicene Creed</a>, resolved the Melitian schism, adopted the Roman and Alexandrian method of calculating <a class="enc-link" href="/encyclopedia/easter">Easter</a>, and issued twenty canons.</p><p>The development of the biblical canon was nearly complete by the time the Muratorian fragment was written, with exceptions known as the Antilegomena, texts whose authenticity or value is disputed. In 331 Constantine commissioned fifty <a class="enc-link" href="/encyclopedia/bible">Bibles</a> for the <a class="enc-link" href="/encyclopedia/bishop">Bishop</a> of <a class="enc-link" href="/encyclopedia/constantinople">Constantinople</a>, but little else is known, and it is not certain whether the request was for the whole Old and <a class="enc-link" href="/encyclopedia/new-testament">New Testaments</a>, the New Testament alone or only the <a class="enc-link" href="/encyclopedia/gospels">Gospels</a>. Some scholars believe that this request provided motivation for canon lists. In his Prologue to Judith, <a class="enc-link" href="/encyclopedia/jerome">Jerome</a> claims that the Book of Judith was found by the Nicene Council to have been counted among the Sacred Scriptures. Modern scholars such as Edmon Gallagher have doubted that this indicates any canon selection by the council.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>It is likely that <a class="enc-link" href="/encyclopedia/jerome">Jerome</a>'s remark about Judith reflects some tradition about the council, but his words are not matched by any surviving record of its proceedings, and with no conciliar acts the point probably cannot be settled. Constantine's order of 331 may have encouraged the making of lists of biblical books, as some scholars hold, but this would be a consequence of a request for copies and not a decision of the council.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The misconception is listed among those about <a class="enc-link" href="/encyclopedia/christianity">Christianity</a> in collections of common misconceptions, which give the correction in brief. It persists in part because the council was a real turning point: it was the first attempt to gather a general council representing the church in every part of the empire, and it set a precedent for later councils to adopt creeds and canons.</p><p>That standing makes it a convenient place to attach other decisions about early Christianity, since the council did settle the divine nature of God the Son and drafted the first part of the <a class="enc-link" href="/encyclopedia/nicene-creed">Nicene Creed</a>. No particular novels, films or television programmes that repeat the <a class="enc-link" href="/encyclopedia/bible">Bible</a> story are named in the material used here, so none is named on this page.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The <a class="enc-link" href="/encyclopedia/first-council-of-nicaea">First Council of Nicaea</a> of 325 is often said to have chosen the books of the <a class="enc-link" href="/encyclopedia/bible">Bible</a>. The sources record no discussion of the canon there. The <a class="enc-link" href="/encyclopedia/new-testament">New Testament</a> canon was mostly settled in the third century and finalised at <a class="enc-link" href="/encyclopedia/rome">Rome</a> in 382. The story traces to a ninth-century anecdote popularised by <a class="enc-link" href="/encyclopedia/voltaire">Voltaire</a>.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-council-of-nicaea-chose-the-books-of-the-bible"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The canon is finalised, along with the deuterocanon, at the Council of Rome","o":["382","887","325","324"],"a":0,"w":"382: The canon is finalised, along with the deuterocanon, at the Council of Rome."},{"p":"Which came first?","q":"","o":["Constantine defeats Licinius and becomes sole ruler of the Roman Empire","The canon is finalised, along with the deuterocanon, at the Council of Rome"],"a":0,"w":"324: Constantine defeats Licinius and becomes sole ruler of the Roman Empire · 382: The canon is finalised, along with the deuterocanon, at the Council of Rome."},{"p":"In which year?","q":"Constantine defeats Licinius and becomes sole ruler of the Roman Empire","o":["324","318","382","331"],"a":0,"w":"324: Constantine defeats Licinius and becomes sole ruler of the Roman Empire."},{"p":"Which came first?","q":"","o":["The First Council of Nicaea meets from May until the end of July","The Synodicon Vetus gives the anecdote of books placed on an altar"],"a":0,"w":"325: The First Council of Nicaea meets from May until the end of July · 887: The Synodicon Vetus gives the anecdote of books placed on an altar."},{"p":"In which year?","q":"The First Council of Nicaea meets from May until the end of July","o":["887","331","325","382"],"a":2,"w":"325: The First Council of Nicaea meets from May until the end of July."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Leo D. Davis, The First Seven Ecumenical Councils (325-787): Their History and Theology (Liturgical Press, 2017)</li>
+        <li>Young Richard Kim, The Cambridge Companion to the Council of Nicaea (Cambridge University Press, 2021)</li>
+        <li>Samuel Fernández (ed.), Fontes Nicaenae Synodi: The Contemporary Sources for the Study of the Council of Nicaea (304–337) (Brill Publishers, 2024)</li>
+        <li>Lewis Ayres, Nicaea and its Legacy: An Approach to Fourth-Century Trinitarian Theology (Oxford University Press, 2004)</li>
+        <li>Peter L'Huillier, The Church of the Ancient Councils: The Disciplinary Work of the First Four Ecumenical Councils (St Vladimir's Seminary Press, 1996)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/constantine-made-christianity-the-state-religion"><img src="/logos/thumbs/Constantine%20made%20Christianity%20the%20state%20religion.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Constantine made Christianity the state religion</span><span class="related-card-dates">306–337</span></a><a class="related-card" href="/myths/the-maya-predicted-the-end-of-the-world-in-2012"><img src="/logos/thumbs/The%20Maya%20predicted%20the%20end%20of%20the%20world%20in%202012.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Maya predicted the end of the world in 2012</span><span class="related-card-dates">250 CE to 2012</span></a><a class="related-card" href="/myths/king-arthur-was-a-real-king"><img src="/logos/thumbs/King%20Arthur%20was%20a%20real%20king.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">King Arthur was a real king</span><span class="related-card-dates">c. 500–537</span></a><a class="related-card" href="/myths/the-middle-ages-were-the-dark-ages"><img src="/logos/thumbs/The%20Middle%20Ages%20were%20the%20Dark%20Ages.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Middle Ages were the Dark Ages</span><span class="related-card-dates">c. 5th–15th centuries</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/constantine-made-christianity-the-state-religion"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Constantine%20made%20Christianity%20the%20state%20religion.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Constantine made Christianity the state religion</span><span class="related-card-dates">306–337</span></a><a class="related-card" href="/myths/king-arthur-was-a-real-king"><span class="related-card-label">Later →</span><img src="/logos/thumbs/King%20Arthur%20was%20a%20real%20king.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">King Arthur was a real king</span><span class="related-card-dates">c. 500–537</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Council of Nicaea chose the books of the Bible",slug="the-council-of-nicaea-chose-the-books-of-the-bible",url="https://the-epoch-institute.org/myths/the-council-of-nicaea-chose-the-books-of-the-bible";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Council of Nicaea chose the books of the Bible on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/the-council-of-nicaea-chose-the-books-of-the-bible #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/the-council-of-nicaea-chose-the-books-of-the-bible"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Council of Nicaea chose the books of the Bible",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Council of Nicaea chose the books of the Bible",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Protocols of the Elders of Zion: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that The Protocols of the Elders of Zion record a real Jewish plan for world domination is false: it is an antisemitic forgery, largely…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Protocols of the Elders of Zion: True or False?">
+<meta property="og:description" content="The claim that The Protocols of the Elders of Zion record a real Jewish plan for world domination is false: it is an antisemitic forgery, largely…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/the-protocols-of-the-elders-of-zion">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-protocols-of-the-elders-of-zion.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-protocols-of-the-elders-of-zion.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/the-protocols-of-the-elders-of-zion">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"The Protocols of the Elders of Zion"}]},{"@type":"Article","headline":"The Protocols of the Elders of Zion","description":"The claim that The Protocols of the Elders of Zion record a real Jewish plan for world domination is false: it is an antisemitic forgery, largely…","url":"https://the-epoch-institute.org/myths/the-protocols-of-the-elders-of-zion","mainEntityOfPage":"https://the-epoch-institute.org/myths/the-protocols-of-the-elders-of-zion","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Protocols of the Elders of Zion"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-protocols-of-the-elders-of-zion.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">The Protocols of the Elders of Zion</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Protocols%20of%20the%20Elders%20of%20Zion.png" alt="The Protocols of the Elders of Zion" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Forgery · Europe</p>
+        <h1 class="profile-detail-name">The Protocols of the Elders of Zion</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1902–1903</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. It is an antisemitic hoax and forgery, largely plagiarised from earlier works, and it was exposed as such by The Times in 1921.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">an antisemitic forgery presented as the minutes of a Jewish plot</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">1902 in a <a class="enc-link" href="/encyclopedia/saint-petersburg">Saint Petersburg</a> newspaper article; serialised in 1903 in <a class="enc-link" href="/encyclopedia/russia">Russia</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">a fabricated text written in <a class="enc-link" href="/encyclopedia/russia">Russia</a> in 1902 and 1903, claiming to record a meeting of Jewish leaders</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">reprints and translations passed off as genuine; use as propaganda against <a class="enc-link" href="/encyclopedia/jews">Jews</a>; claims of a hidden world government; Nazi school texts; endorsements in some modern states</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Protocols are a forgery. Textual evidence shows they could not have been produced before 1901, and much of their content was taken from a French satire of 1864 and a German novel of 1868.</li><li>The Times exposed the plagiarism in 1921, and a Swiss court declared the text a forgery in 1935, yet it was still printed and presented as genuine.</li><li>The forgery fed persecution in <a class="enc-link" href="/encyclopedia/russia">Russia</a>, was used as propaganda in Nazi <a class="enc-link" href="/encyclopedia/germany">Germany</a> and remains in circulation today.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Identifiable phrases from Maurice Joly's satire of <a class="enc-link" href="/encyclopedia/napoleon-iii">Napoleon III</a> make up 4% of the first half of the first edition of the Protocols and 12% of the second half, and in one calculation some 160 passages were plagiarised from it.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1864</span><span class="rf-text">Maurice Joly publishes his political satire Dialogue in Hell Between <a class="enc-link" href="/encyclopedia/niccolo-machiavelli">Machiavelli</a> and <a class="enc-link" href="/encyclopedia/montesquieu">Montesquieu</a></span></li><li><span class="rf-year">1868</span><span class="rf-text">Hermann Goedsche's novel Biarritz appears with a chapter on an invented secret Jewish council</span></li><li><span class="rf-year">1903</span><span class="rf-text">The Protocols are serialised in the <a class="enc-link" href="/encyclopedia/saint-petersburg">Saint Petersburg</a> newspaper Znamya, owned by Pavel Krushevan</span></li><li><span class="rf-year">1905</span><span class="rf-text">Sergei Nilus prints the full text as the last chapter of a book on the Antichrist</span></li><li><span class="rf-year">1920</span><span class="rf-text">The first English translation is published in <a class="enc-link" href="/encyclopedia/britain">Britain</a> and <a class="enc-link" href="/encyclopedia/henry-ford">Henry Ford</a> begins his newspaper campaign</span></li><li><span class="rf-year">1921</span><span class="rf-text">Philip Graves shows in The Times that the text is plagiarised from Joly</span></li><li><span class="rf-year">1935</span><span class="rf-text">A court in Bern declares the Protocols a forgery and a plagiarism</span></li><li><span class="rf-year">2012</span><span class="rf-text">A Russian court adds the Protocols to the Federal List of Extremist Materials</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The Protocols of the Elders of Zion claim to be the minutes of a late nineteenth-century meeting of Jewish leaders, the so-called Elders of Zion, who are said to be plotting to control the world. The text is presented as a document stolen or leaked from a secret Jewish organisation. It consists of 24 protocols. The claim made for it is that it reveals a real Jewish plan to dominate the world's banks, press and governments, and the plan is said to have been carried out by <a class="enc-link" href="/encyclopedia/jews">Jews</a> everywhere.</p><p>This is an antisemitic lie. No such meeting took place and no such organisation existed. The claim has been repeated in pamphlets, newspapers, school texts, broadcasts and online, in many languages, and it is still presented by some antisemitic groups as a genuine document.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>False. The Protocols are a fabricated document, and the sources call them an antisemitic hoax and forgery. Each part of the claim fails.</p><p>The document is not what it says it is. It could not have been produced before 1901, because it alludes to the assassinations of <a class="enc-link" href="/encyclopedia/umberto-i">Umberto I</a> and <a class="enc-link" href="/encyclopedia/william-mckinley">William McKinley</a> as though they had been plotted in advance. Its content is not a record of Jewish planning but is largely copied from two earlier works that had nothing to do with a Jewish plot: a satire aimed at <a class="enc-link" href="/encyclopedia/napoleon-iii">Napoleon III</a> and a novel. No original manuscript has been found, and the accounts of how it was obtained contradict one another.</p><p>The plan it describes is not real. It names almost no persons, dates or issues, and nothing connects it to any Jewish body. The historian Michael Hagemeister notes that its only clearly anti-Jewish motives concern world domination, money and global networking.</p><p>A court has agreed: in 1935 a court in Bern declared the Protocols a forgery, a plagiarism and obscene literature.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The text first came to notice in <a class="enc-link" href="/encyclopedia/russia">Russia</a>. A <a class="enc-link" href="/encyclopedia/saint-petersburg">Saint Petersburg</a> newspaper article by the journalist Mikhail Menshikov mentioned it in 1902, and in 1903 it was serialised in the newspaper Znamya, owned by Pavel Krushevan, who had initiated the <a class="enc-link" href="/encyclopedia/chisinau">Kishinev</a> pogrom four months earlier. In 1905 Sergei Nilus published the full text as the last chapter of a book on the Antichrist. His stories of its origin contradicted one another: he first tied it to the <a class="enc-link" href="/encyclopedia/first-zionist-congress">First Zionist Congress</a> of 1897, and when it was pointed out that the congress had been open to the public, he changed his account.</p><p>Earlier writing had prepared the ground. In the 1860s Jacob Brafman claimed in books published in <a class="enc-link" href="/encyclopedia/vilnius">Vilna</a> that a secret Jewish network was seeking power. The idea of a Jewish plan for world rule was thus already in circulation.</p><p>Who wrote it is disputed. Princess Catherine Radziwill claimed in 1921 that Matvei Golovinski and Manasevich-Manuilov compiled it for the head of the Russian secret service in <a class="enc-link" href="/encyclopedia/paris">Paris</a>. Cesare G. De Michelis, Michael Hagemeister and Richard Levy hold that account unverifiable and in large part provably wrong. De Michelis argues that it was made in the months after a Russian Zionist congress of September 1902. The claim of Okhrana involvement has also been questioned by Charles Ruud and Sergei Stepanov, who found no substantial evidence for it.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The plagiarism is the central proof. Maurice Joly's Dialogue in Hell Between <a class="enc-link" href="/encyclopedia/niccolo-machiavelli">Machiavelli</a> and <a class="enc-link" href="/encyclopedia/montesquieu">Montesquieu</a> (1864) was a thinly veiled attack on <a class="enc-link" href="/encyclopedia/napoleon-iii">Napoleon III</a>, who is represented by Machiavelli plotting to rule the world. Joly was sentenced to 15 months as a direct result of its publication. Protocols 1 to 19 closely follow the order of Joly's dialogues 1 to 17. Identifiable phrases from Joly make up 4% of the first half of the first edition and 12% of the second half, and later editions and most translations quote Joly at greater length.</p><p>A second source was a chapter of Hermann Goedsche's novel Biarritz (1868), which depicts a nocturnal meeting of a rabbinical cabal in a cemetery in <a class="enc-link" href="/encyclopedia/prague">Prague</a>. It was published in Russian in 1872 as a separate pamphlet, as though it were non-fiction. The Jewish journalist Lucien Wolf traced the ideas back to Goedsche and Jacques Crétineau-Joly in 1920 and 1921.</p><p>In 1921 Philip Graves, the <a class="enc-link" href="/encyclopedia/constantinople">Constantinople</a> correspondent of The Times, published a series of articles beginning with one titled "A Literary Forgery", showing the plagiarism from Joly. The Frankfurter Zeitung exposed it again in 1924. A secret investigation ordered by Pyotr Stolypin concluded that the text had first appeared in <a class="enc-link" href="/encyclopedia/paris">Paris</a> around 1897 or 1898, and <a class="enc-link" href="/encyclopedia/nicholas-ii">Nicholas II</a> is recorded as ordering that it be confiscated. A typescript found in 2020 in <a class="enc-link" href="/encyclopedia/moscow">Moscow</a> by the historian Ljubov' Vladimirovna Ul'Janova-Bibikova confirms that the text was written at least in part in <a class="enc-link" href="/encyclopedia/russia">Russia</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The forgery had little effect until after the <a class="enc-link" href="/encyclopedia/first-world-war">First World War</a>. When Russians fled the Revolution, they carried it west, where it became an instrument for blaming <a class="enc-link" href="/encyclopedia/jews">Jews</a> for the Revolution. Editions followed in 1920 in <a class="enc-link" href="/encyclopedia/britain">Britain</a> and <a class="enc-link" href="/encyclopedia/germany">Germany</a>, and in the <a class="enc-link" href="/encyclopedia/united-states">United States</a> the industrialist <a class="enc-link" href="/encyclopedia/henry-ford">Henry Ford</a> published articles drawn from it in his newspaper The Dearborn Independent from 1920, reaching almost 270,000 paid copies in 1922. In 1927 Ford issued a retraction and apology and closed the paper. Italian and Finnish editions appeared, and the court in Bern in 1935 heard the case against the Swiss distributors.</p><p>In Germany it was used to explain defeat in the war, hunger and <a class="enc-link" href="/encyclopedia/inflation">inflation</a>. <a class="enc-link" href="/encyclopedia/order-of-assassins">Assassins</a> of the politician Walther Rathenau in 1922 were, according to the historian Norman Cohn, convinced he was an Elder of Zion. Hitler defended the text in Mein Kampf, and from 1933 <a class="enc-link" href="/encyclopedia/distillation">distillations</a> of it were assigned to German schoolchildren. <a class="enc-link" href="/encyclopedia/joseph-goebbels">Joseph Goebbels</a> called it as up to date as on the day of its first publication. Richard Levy and Randall Bytwerk caution that its effect on Hitler's own thinking is hard to prove and that most leading Nazis did not believe it genuine.</p><p>It endured because it is vague and flexible: Daniel Pipes observes that its contradictions let it appeal to rich and poor, Right and Left. Since 1945 it has been endorsed by several leaders and regimes in the <a class="enc-link" href="/encyclopedia/middle-east">Middle East</a>, was cited in the 1988 charter of <a class="enc-link" href="/encyclopedia/hama">Hamas</a> (removed in 2017), and was added to <a class="enc-link" href="/encyclopedia/russia">Russia</a>'s Federal List of Extremist Materials in 2012. Umberto Eco wrote of it in his novels and described it as poisoning public life wherever it appeared.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Protocols of the Elders of Zion present themselves as the minutes of a Jewish plot to rule the world. They are a forgery, written in <a class="enc-link" href="/encyclopedia/russia">Russia</a> around 1902 and 1903 and largely copied from a French satire and a German novel, and they were used to justify persecution of <a class="enc-link" href="/encyclopedia/jews">Jews</a>.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-protocols-of-the-elders-of-zion"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"A Russian court adds the Protocols to the Federal List of Extremist Materials","o":["1935","1868","1905","2012"],"a":3,"w":"2012: A Russian court adds the Protocols to the Federal List of Extremist Materials."},{"p":"Which came first?","q":"","o":["The first English translation is published in Britain and Henry Ford begins his newspaper campaign","A Russian court adds the Protocols to the Federal List of Extremist Materials"],"a":0,"w":"1920: The first English translation is published in Britain and Henry Ford begins his newspaper campaign · 2012: A Russian court adds the Protocols to the Federal List of Extremist Materials."},{"p":"In which year?","q":"Philip Graves shows in The Times that the text is plagiarised from Joly","o":["1920","1935","1921","1905"],"a":2,"w":"1921: Philip Graves shows in The Times that the text is plagiarised from Joly."},{"p":"Which came first?","q":"","o":["Maurice Joly publishes his political satire Dialogue in Hell Between Machiavelli and Montesquieu","A court in Bern declares the Protocols a forgery and a plagiarism"],"a":0,"w":"1864: Maurice Joly publishes his political satire Dialogue in Hell Between Machiavelli and Montesquieu · 1935: A court in Bern declares the Protocols a forgery and a plagiarism."},{"p":"In which year?","q":"Sergei Nilus prints the full text as the last chapter of a book on the Antichrist","o":["1935","1905","1864","1921"],"a":1,"w":"1905: Sergei Nilus prints the full text as the last chapter of a book on the Antichrist."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Binjamin Segel, A Lie and a Libel: The History of the Protocols of the Elders of Zion (University of Nebraska Press, 1995)</li>
+        <li>Stephen Eric Bronner, A Rumor about the Jews: Conspiracy, Anti-Semitism, and the Protocols of Zion (Palgrave Macmillan, 2019)</li>
+        <li>Norman Cohn, Warrant for Genocide: The Myth of the Jewish World-Conspiracy and the Protocols of the Elder of Zion (Harper &amp; Row, 1966)</li>
+        <li>Richard S. Levy, Setting the Record Straight Regarding The Protocols of the Elders of Zion: A Fool's Errand? (Boydell &amp; Brewer, 2013)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/backhouses-diary-of-the-boxer-rising-was-genuine"><img src="/logos/thumbs/Backhouse's%20diary%20of%20the%20Boxer%20Rising%20was%20genuine.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Backhouse's diary of the Boxer Rising was genuine</span><span class="related-card-dates">1900</span></a><a class="related-card" href="/myths/may-you-live-in-interesting-times-is-a-chinese-curse"><img src="/logos/thumbs/May%20you%20live%20in%20interesting%20times%20is%20a%20Chinese%20curse.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">May you live in interesting times is a Chinese curse</span><span class="related-card-dates">1898–1943</span></a><a class="related-card" href="/myths/hiram-bingham-discovered-machu-picchu"><img src="/logos/thumbs/Hiram%20Bingham%20discovered%20Machu%20Picchu.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hiram Bingham discovered Machu Picchu</span><span class="related-card-dates">1911</span></a><a class="related-card" href="/myths/piltdown-man-was-the-missing-link"><img src="/logos/thumbs/Piltdown%20Man%20was%20the%20missing%20link.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Piltdown Man was the missing link</span><span class="related-card-dates">1912–1953</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/backhouses-diary-of-the-boxer-rising-was-genuine"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Backhouse's%20diary%20of%20the%20Boxer%20Rising%20was%20genuine.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Backhouse's diary of the Boxer Rising was genuine</span><span class="related-card-dates">1900</span></a><a class="related-card" href="/myths/hiram-bingham-discovered-machu-picchu"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Hiram%20Bingham%20discovered%20Machu%20Picchu.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Hiram Bingham discovered Machu Picchu</span><span class="related-card-dates">1911</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Protocols of the Elders of Zion",slug="the-protocols-of-the-elders-of-zion",url="https://the-epoch-institute.org/myths/the-protocols-of-the-elders-of-zion";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Protocols of the Elders of Zion on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/the-protocols-of-the-elders-of-zion #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/the-protocols-of-the-elders-of-zion"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Protocols of the Elders of Zion",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Protocols of the Elders of Zion",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

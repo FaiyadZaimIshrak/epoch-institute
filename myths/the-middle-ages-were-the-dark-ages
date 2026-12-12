@@ -1,0 +1,179 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Middle Ages were the Dark Ages: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that the whole Middle Ages were a Dark Age of ignorance is mostly false: Petrarch coined the idea in the 1330s, and the term now survives…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Middle Ages were the Dark Ages: True or False?">
+<meta property="og:description" content="The claim that the whole Middle Ages were a Dark Age of ignorance is mostly false: Petrarch coined the idea in the 1330s, and the term now survives…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/the-middle-ages-were-the-dark-ages">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-middle-ages-were-the-dark-ages.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-middle-ages-were-the-dark-ages.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/the-middle-ages-were-the-dark-ages">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"The Middle Ages were the Dark Ages"}]},{"@type":"Article","headline":"The Middle Ages were the Dark Ages","description":"The claim that the whole Middle Ages were a Dark Age of ignorance is mostly false: Petrarch coined the idea in the 1330s, and the term now survives…","url":"https://the-epoch-institute.org/myths/the-middle-ages-were-the-dark-ages","mainEntityOfPage":"https://the-epoch-institute.org/myths/the-middle-ages-were-the-dark-ages","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Middle Ages were the Dark Ages"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-middle-ages-were-the-dark-ages.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">The Middle Ages were the Dark Ages</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Middle%20Ages%20were%20the%20Dark%20Ages.png" alt="The Middle Ages were the Dark Ages" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Misconception · Europe</p>
+        <h1 class="profile-detail-name">The Middle Ages were the Dark Ages</h1>
+        <p class="myth-verdict v-mostly-false"><span class="myth-verdict-k">Verdict</span> <strong>Mostly false</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i class="on" title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 5th–15th centuries</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Mostly false. Most modern historians reject the term as misleading and inaccurate, though a real scarcity of written records marks parts of the early period.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a misconception about the character of the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">the 1330s, with the Italian scholar <a class="enc-link" href="/encyclopedia/petrarch">Petrarch</a>; the <a class="enc-link" href="/encyclopedia/latin">Latin</a> phrase saeculum obscurum in 1602, from Caesar Baronius</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a> in <a class="enc-link" href="/encyclopedia/western-europe">Western Europe</a>, c. 5th–15th centuries</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a> as a time of ignorance, barbarism and superstition; the Dark Ages as a synonym for the Middle Ages; the Church blamed for holding back learning; 'Dark Ages' used for any backward state of affairs</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The idea of a Dark Age began with <a class="enc-link" href="/encyclopedia/petrarch">Petrarch</a> in the 1330s, who used it of the centuries after <a class="enc-link" href="/encyclopedia/rome">Rome</a> in contrast to the 'light' of classical antiquity.</li><li>Most modern scholars avoid the term altogether because of its negative connotations, finding it misleading and inaccurate.</li><li>Baronius, who coined the <a class="enc-link" href="/encyclopedia/latin">Latin</a> phrase in 1602, meant a lack of writers, not a lack of learning or ability.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>When Cardinal Caesar Baronius called the 10th century 'dark' in 1602, he did so for its 'lack of writers' (inopia scriptorum). Migne's Patrologia Latina has 34 volumes of <a class="enc-link" href="/encyclopedia/latin">Latin</a> writers for the 9th century and only 8 for the 10th.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1330s</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/petrarch">Petrarch</a> develops the idea of a dark age after classical antiquity</span></li><li><span class="rf-year">1343</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/petrarch">Petrarch</a> hopes in his epic <a class="enc-link" href="/encyclopedia/africa">Africa</a> that the darkness will be dispersed and a better age follow</span></li><li><span class="rf-year">15th century</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/leonardo-bruni">Leonardo Bruni</a> and Flavio Biondo outline history in three parts: antiquity, a middle age and their own better age</span></li><li><span class="rf-year">1602</span><span class="rf-text">Caesar Baronius calls the 10th and 11th centuries saeculum obscurum in his Annales Ecclesiastici</span></li><li><span class="rf-year">1679</span><span class="rf-text">Gilbert Burnet writes of the 'later and darker ages' in his History of the <a class="enc-link" href="/encyclopedia/protestant-reformation">Reformation</a> of the <a class="enc-link" href="/encyclopedia/church-of-england">Church of England</a></span></li><li><span class="rf-year">1857</span><span class="rf-text">Henry Thomas Buckle's work gives the earliest capitalised 'Dark Ages' in the Oxford English Dictionary</span></li><li><span class="rf-year">1977</span><span class="rf-text">The historian Denys Hay writes ironically of 'the lively centuries which we call dark'</span></li><li><span class="rf-year">2008</span><span class="rf-text">Peter S. Wells publishes Barbarians to Angels: The Dark Ages Reconsidered</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim holds that the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a> in <a class="enc-link" href="/encyclopedia/western-europe">Western Europe</a>, the centuries after the fall of the <a class="enc-link" href="/encyclopedia/western-roman-empire">Western Roman Empire</a>, were a Dark Age. In its usual form the whole period, from about the 5th to the 15th century, is pictured as a time of ignorance, barbarism and superstition, with learning lost until the <a class="enc-link" href="/encyclopedia/renaissance">Renaissance</a> revived it. The science historian David C. Lindberg describes this as a widespread popular belief, and notes that blame is most often laid on the Christian church. The historian Andrew B. R. Elliott found that the most common use of 'Dark Ages' today signals a general sense of backwardness or lack of technological sophistication, as when an insurance industry still reliant on paper is said to be in the 'Dark Ages'.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The claim is mostly false. Most modern historians do not use the term and prefer 'Early <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>'; the majority avoid it altogether because of its negative connotations, finding it misleading and inaccurate. Three points can be separated.</p><p>First, the extent. The term is sometimes applied to the entire Middle Ages, but from the 19th and 20th centuries scholars restricted it to the Early Middle Ages (c. 5th–10th centuries), and today's scholars maintain that restriction. The later centuries, which overlap with the <a class="enc-link" href="/encyclopedia/renaissance">Renaissance</a>, are not described as dark by those who use it at all.</p><p>Second, the character. Lindberg and the historian Edward Grant reject the picture of an age of ignorance. Lindberg noted that the late medieval scholar rarely experienced the coercive power of the church and would have regarded himself as free, particularly in the natural sciences, to follow reason and observation wherever they led.</p><p>Third, a grain of truth. Baronius meant something narrower: a scarcity of written records. The volumes of Migne's Patrologia Latina show a sharp drop between the 9th century and the 10th, and an earlier shortage in the 7th and 8th centuries. In that sense there were two 'dark ages' in <a class="enc-link" href="/encyclopedia/western-europe">Western Europe</a>, with the <a class="enc-link" href="/encyclopedia/carolingian-renaissance">Carolingian Renaissance</a> between them.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The idea began in the 1330s with the Tuscan scholar <a class="enc-link" href="/encyclopedia/petrarch">Petrarch</a>. Christian writers had long used light and darkness for good and evil. Petrarch gave the metaphor a secular meaning by reversing it: classical antiquity, long called dark for lacking <a class="enc-link" href="/encyclopedia/christianity">Christianity</a>, shone for its cultural achievements, while his own time seemed the age of darkness. Around 1343 he wrote in <a class="enc-link" href="/encyclopedia/africa">Africa</a> that 'this sleep of forgetfulness will not last forever'. In the 15th century <a class="enc-link" href="/encyclopedia/leonardo-bruni">Leonardo Bruni</a> and Flavio Biondo added a third age, a better modern one, and the middle period was named media tempestas (1469) and later medium aevum (1604).</p><p>The <a class="enc-link" href="/encyclopedia/latin">Latin</a> phrase saeculum obscurum comes from Caesar Baronius, who used it in the Annales Ecclesiastici for the period between 888 and 1046, for its lack of writers. In the 17th century the term spread into European languages. Some used it neutrally of the thin written record, others as an insult. Protestants of the <a class="enc-link" href="/encyclopedia/protestant-reformation">Reformation</a>, in works such as the <a class="enc-link" href="/encyclopedia/magdeburg">Magdeburg</a> Centuries, called the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a> dark because of corruption in the <a class="enc-link" href="/encyclopedia/catholic-church">Catholic Church</a>. <a class="enc-link" href="/encyclopedia/age-of-enlightenment">Enlightenment</a> writers, among them <a class="enc-link" href="/encyclopedia/voltaire">Voltaire</a>, <a class="enc-link" href="/encyclopedia/jean-jacques-rousseau">Rousseau</a> and Gibbon, who wrote of the 'rubbish of the Dark Ages', attacked the period as dominated by religion, and the period they condemned stretched to include early modern times. The Oxford English Dictionary's earliest capitalised 'Dark Ages' is in Buckle's History of Civilization in <a class="enc-link" href="/encyclopedia/england">England</a> in 1857.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The evidence for the term's neutral sense is the record itself. Baronius's 'lack of writers' can be measured in the volumes of the Patrologia Latina: 34 for the 9th century, 8 for the 10th, 13 for the 11th and 40 for the 12th, which surpasses the 9th.</p><p>For the wider claim, historians point to what later study found. The term was increasingly questioned from the middle of the 20th century as archaeological, historical and literary studies led to greater understanding of the period. In 2020 John Blair, Stephen Rippon and Christopher Smart observed that the material culture produced between the fifth and tenth centuries shows a high degree of sophistication. Peter S. Wells, in Barbarians to Angels (2008), concluded that these centuries were far from bleak and violent: they were a time of dynamic development, cultural creativity and long-distance networking. He traced the popular picture largely to Gibbon's image of barbarian invaders.</p><p>Some scholars still defend a limited use. Robert Sallares wrote that the epithet remains appropriate where sources are too few to say whether the plague pandemic of 541 to 750 reached <a class="enc-link" href="/encyclopedia/northern-europe">Northern Europe</a>. Other historians object that readers may not take the term neutrally, and that the period is no longer really dark to modern viewers.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The Romantics of the late 18th and early 19th centuries reversed the <a class="enc-link" href="/encyclopedia/age-of-enlightenment">Enlightenment</a> verdict. After mid-18th-century English admirers such as Horace Walpole began the Gothic Revival, the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a> took on the image of an 'Age of Faith' and a golden age of chivalry, set against rationalism, the <a class="enc-link" href="/encyclopedia/french-revolution">French Revolution</a> and the <a class="enc-link" href="/encyclopedia/industrial-revolution">Industrial Revolution</a>. That view survives in modern fairs and festivals with 'merrie' costumes.</p><p>The darker picture persists as well. Jacob Burckhardt in 1860 contrasted the medieval 'dark ages' with the more enlightened <a class="enc-link" href="/encyclopedia/renaissance">Renaissance</a>. In 2021 Howard Williams of Chester University described the Early Middle Ages as still popularly considered the European 'Dark Ages', a label he found rife in newspaper articles and media debates, and he argued that nationalists and others had used historical myths for modern political ends. Elliott calls many uses 'banal medievalisms', unconscious tropes that carry a criticism about lack of progress, and links them to a modern 'Myth of Progress'. Joseph Tainter adds that there is a genuine bias against such periods because complexity is expected to grow, whereas he counters that complexity is rare and costly to maintain. Elliott also notes that 'Middle Ages' and 'Dark Ages' have come to be synonymous with religious persecution and scientific ignorance.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The belief that the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a> were a Dark Age goes back to <a class="enc-link" href="/encyclopedia/petrarch">Petrarch</a> in the 1330s and to Baronius's phrase of 1602, which meant a scarcity of writers. Most modern historians now reject the term as misleading, though it is still common in popular speech.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-middle-ages-were-the-dark-ages"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Gilbert Burnet writes of the 'later and darker ages' in his History of the Reformation of the Church of England","o":["1857","1602","1343","1679"],"a":3,"w":"1679: Gilbert Burnet writes of the 'later and darker ages' in his History of the Reformation of the Church of England."},{"p":"Which came first?","q":"","o":["Peter S. Wells publishes Barbarians to Angels: The Dark Ages Reconsidered","Gilbert Burnet writes of the 'later and darker ages' in his History of the Reformation of the Church of England"],"a":1,"w":"2008: Peter S. Wells publishes Barbarians to Angels: The Dark Ages Reconsidered · 1679: Gilbert Burnet writes of the 'later and darker ages' in his History of the Reformation of the Church of England."},{"p":"In which year?","q":"Peter S. Wells publishes Barbarians to Angels: The Dark Ages Reconsidered","o":["1977","1679","2008","1857"],"a":2,"w":"2008: Peter S. Wells publishes Barbarians to Angels: The Dark Ages Reconsidered."},{"p":"Which came first?","q":"","o":["Peter S. Wells publishes Barbarians to Angels: The Dark Ages Reconsidered","Petrarch hopes in his epic Africa that the darkness will be dispersed and a better age follow"],"a":1,"w":"2008: Peter S. Wells publishes Barbarians to Angels: The Dark Ages Reconsidered · 1343: Petrarch hopes in his epic Africa that the darkness will be dispersed and a better age follow."},{"p":"In which year?","q":"Henry Thomas Buckle's work gives the earliest capitalised 'Dark Ages' in the Oxford English Dictionary","o":["1602","1679","1857","2008"],"a":2,"w":"1857: Henry Thomas Buckle's work gives the earliest capitalised 'Dark Ages' in the Oxford English Dictionary."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>W. P. Ker, The Dark Ages (C. Scribner's Sons, 1904)</li>
+        <li>Paul Fouracre (ed.), The New Cambridge Medieval History: c.500-c.700 (Cambridge University Press, 2005)</li>
+        <li>Joseph Gies, Cathedral, Forge, and Waterwheel: Technology and Invention in the Middle Ages (HarperCollins Publishers, 1994)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/king-arthur-was-a-real-king"><img src="/logos/thumbs/King%20Arthur%20was%20a%20real%20king.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">King Arthur was a real king</span><span class="related-card-dates">c. 500–537</span></a><a class="related-card" href="/myths/medieval-people-believed-the-earth-was-flat"><img src="/logos/thumbs/Medieval%20people%20believed%20the%20Earth%20was%20flat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Medieval people believed the Earth was flat</span><span class="related-card-dates">c. 600–1500</span></a><a class="related-card" href="/myths/three-centuries-of-the-middle-ages-never-happened"><img src="/logos/thumbs/Three%20centuries%20of%20the%20Middle%20Ages%20never%20happened.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Three centuries of the Middle Ages never happened</span><span class="related-card-dates">614–911</span></a><a class="related-card" href="/myths/the-council-of-nicaea-chose-the-books-of-the-bible"><img src="/logos/thumbs/The%20Council%20of%20Nicaea%20chose%20the%20books%20of%20the%20Bible.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Council of Nicaea chose the books of the Bible</span><span class="related-card-dates">325</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/king-arthur-was-a-real-king"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/King%20Arthur%20was%20a%20real%20king.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">King Arthur was a real king</span><span class="related-card-dates">c. 500–537</span></a><a class="related-card" href="/myths/medieval-people-believed-the-earth-was-flat"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Medieval%20people%20believed%20the%20Earth%20was%20flat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Medieval people believed the Earth was flat</span><span class="related-card-dates">c. 600–1500</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Middle Ages were the Dark Ages",slug="the-middle-ages-were-the-dark-ages",url="https://the-epoch-institute.org/myths/the-middle-ages-were-the-dark-ages";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Middle Ages were the Dark Ages on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/the-middle-ages-were-the-dark-ages #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/the-middle-ages-were-the-dark-ages"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Middle Ages were the Dark Ages",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Middle Ages were the Dark Ages",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

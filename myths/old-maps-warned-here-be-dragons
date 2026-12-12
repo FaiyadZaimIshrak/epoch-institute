@@ -1,0 +1,170 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Old maps warned Here be dragons: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that medieval mapmakers wrote 'Here be dragons' on unexplored lands is mostly false: the phrase appears on one known globe of 1508, though old…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Old maps warned Here be dragons: True or False?">
+<meta property="og:description" content="The claim that medieval mapmakers wrote 'Here be dragons' on unexplored lands is mostly false: the phrase appears on one known globe of 1508, though old…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/old-maps-warned-here-be-dragons">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/old-maps-warned-here-be-dragons.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/old-maps-warned-here-be-dragons.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/old-maps-warned-here-be-dragons">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Old maps warned Here be dragons"}]},{"@type":"Article","headline":"Old maps warned Here be dragons","description":"The claim that medieval mapmakers wrote 'Here be dragons' on unexplored lands is mostly false: the phrase appears on one known globe of 1508, though old…","url":"https://the-epoch-institute.org/myths/old-maps-warned-here-be-dragons","mainEntityOfPage":"https://the-epoch-institute.org/myths/old-maps-warned-here-be-dragons","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Old maps warned Here be dragons"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/old-maps-warned-here-be-dragons.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Old maps warned Here be dragons</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Old%20maps%20warned%20Here%20be%20dragons.png" alt="Old maps warned Here be dragons" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Misconception · Europe</p>
+        <h1 class="profile-detail-name">Old maps warned Here be dragons</h1>
+        <p class="myth-verdict v-mostly-false"><span class="myth-verdict-k">Verdict</span> <strong>Mostly false</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i class="on" title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 1250–1539</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Mostly false. The <a class="enc-link" href="/encyclopedia/latin">Latin</a> phrase HIC SUNT DRACONES is found on the Hunt-Lenox Globe of 1508 and one other globe, not on medieval maps generally, although dragons and other creatures were drawn on some maps.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a misconception about medieval and early modern maps</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">the only known historical use of the phrase is on the Hunt-Lenox Globe, dated 1508; when the English phrase became a saying is not recorded</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">medieval and early modern European maps and globes, from about 1250 to 1539</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">that medieval cartographers marked unknown lands with 'Here be dragons'; that dragons filled the blank edges of old maps; that the phrase is a real map inscription; its use as a joking warning in modern speech</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The phrase 'here be dragons' is largely an anachronism: its only known historical use, in <a class="enc-link" href="/encyclopedia/latin">Latin</a>, is on the Hunt-Lenox Globe of 1508.</li><li>Old maps did show dragons, sea monsters, lions, elephants and other creatures, but as decoration, symbols or reports of what travellers were thought to have seen, not as a standard phrase for unknown land.</li><li>The classical phrase used by medieval cartographers was HIC SUNT LEONES, 'here are lions', for unknown territories.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The Hunt-Lenox Globe of 1508 is the only known map to bear the <a class="enc-link" href="/encyclopedia/latin">Latin</a> phrase HIC SUNT DRACONES, and it places it at the extreme periphery of the Asian continent. A second globe, the Ostrich Egg Globe, is also named as carrying it.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">c. 1250</span><span class="rf-text">The T-O Psalter world map shows dragons as symbols of sin in a frame below the world, not on the map itself</span></li><li><span class="rf-year">c. 1430</span><span class="rf-text">The Borgia map in the <a class="enc-link" href="/encyclopedia/vatican-library">Vatican Library</a> names serpents large enough to eat an ox whole in <a class="enc-link" href="/encyclopedia/asia">Asia</a></span></li><li><span class="rf-year">c. 1450</span><span class="rf-text">The Fra Mauro map shows an imaginary Island of Dragons in the <a class="enc-link" href="/encyclopedia/atlantic-ocean">Atlantic Ocean</a> and expresses scepticism about dragons and basilisks</span></li><li><span class="rf-year">1508</span><span class="rf-text">The Hunt-Lenox Globe carries the inscription HIC SUNT DRACONES at the edge of <a class="enc-link" href="/encyclopedia/asia">Asia</a>, the only known historical use of the phrase</span></li><li><span class="rf-year">1516</span><span class="rf-text">Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern <a class="enc-link" href="/encyclopedia/norway">Norway</a>, a walrus</span></li><li><span class="rf-year">1539</span><span class="rf-text">Olaus Magnus's Carta Marina fills the northern sea with monsters and labels the Moskstraumen whirlpool as Charybdis</span></li><li><span class="rf-year">2002</span><span class="rf-text">Michael Livingston's essay on modern medieval map myths treats the dragons on maps as one of them</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim is that medieval mapmakers marked the edges of the known world with the warning 'Here be dragons', or in <a class="enc-link" href="/encyclopedia/latin">Latin</a> hic sunt dracones, writing it over uncharted lands where danger was thought to wait. It is usually joined to a picture of old maps whose blank corners are filled with dragons and sea monsters. The phrase is used as a figure of speech for dangerous or unexplored territory, and it has also become a general term for legal disclaimers that caution against potentially dangerous actions.</p><p>It is told as a fact about how medieval people mapped the unknown, and as an example of their fear of what lay beyond their knowledge. In this form it imagines a standard medieval practice: illustrations of dragons, sea monsters and other mythological creatures placed on uncharted areas of maps, where potential dangers were thought to exist.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>Mostly false. The pictures are real; the phrase is not a medieval habit. Several early maps, among them the Theatrum Orbis Terrarum, have illustrations of mythological creatures, but the phrase itself is largely an anachronism. Its only known historical use, in the <a class="enc-link" href="/encyclopedia/latin">Latin</a> form HIC SUNT DRACONES, is on the Hunt-Lenox Globe, dated 1508, and it is the only known map to bear it. A further source names a second globe, the Ostrich Egg Globe, with the phrase beside a coast in <a class="enc-link" href="/encyclopedia/southeast-asia">Southeast Asia</a>, as it is on the Hunt-Lenox Globe.</p><p>So the claim fails as a general statement: medieval cartographers did not regularly write it on their maps. It holds in a small way, since the words exist on one globe and on one other, and since maps of the period did occasionally carry illustrations of mythical or real animals. The classical phrase used by medieval cartographers was HIC SUNT LEONES, 'here are lions', for unknown territories.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The sources give the first and only historical record of the phrase as the inscription on the Hunt-Lenox Globe of 1508, set at the extreme periphery of the Asian continent. They do not say who coined the English wording 'here be dragons' or when it passed into common speech, and they give no account of how the myth that old maps regularly carried it spread. Outside <a class="enc-link" href="/encyclopedia/cartography">cartography</a>, the phrase became a general term for legal disclaimers.</p><p>The idea that old maps were full of dragons has a basis in real maps. Mapmakers drew dragons, sea monsters and other creatures in places, some for decoration, some as symbols, some in good faith as reports. The step from these pictures to a standard written warning is the part the sources identify as an anachronism. The essay 'Modern Medieval Map Myths: The Flat World, Ancient Sea-Kings, and Dragons' by Michael Livingston, published in 2002 in Strange Horizons, is listed among the sources on the subject.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The maps themselves show a varied record. The T-O Psalter world map of about 1250 has dragons as symbols of sin in a lower frame below the world, balancing <a class="enc-link" href="/encyclopedia/jesus">Jesus</a> and angels at the top, but the dragons do not appear on the map proper. The Borgia map of about 1430, in the <a class="enc-link" href="/encyclopedia/vatican-library">Vatican Library</a>, carries a dragon-like figure in Asia and an inscription reading that there are men with large horns four feet long and serpents so large that they could eat an ox whole. The Fra Mauro map of about 1450 shows an imaginary Island of Dragons in the Atlantic. Near <a class="enc-link" href="/encyclopedia/herat">Herat</a>, Fra Mauro writes of mountain dragons with a healing stone in the forehead, thought to rest on <a class="enc-link" href="/encyclopedia/albertus-magnus">Albertus Magnus</a>. Elsewhere on the map he expresses scepticism about the serpents, dragons and basilisks mentioned by some historiographers.</p><p>Other creatures were named more often than dragons. Ptolemy's atlas warns of elephants, hippos and cannibals. The Tabula Peutingeriana has 'in his locis elephanti nascuntur' and 'hic cenocephali nascuntur'. A 10th-century map in the British Library has 'hic abundant leones' and a text-only reference to serpents in southern <a class="enc-link" href="/encyclopedia/africa">Africa</a>. The Ebstorf map of the 13th century has a dragon in the south-east of Africa with an asp and a basilisk. Waldseemüller's Carta marina navigatoria of 1516 shows an elephant-like creature in northern <a class="enc-link" href="/encyclopedia/norway">Norway</a> that stands for a walrus, which would have seemed monstrous at the time. Olaus Magnus's Carta Marina of 1539 has many monsters in the northern sea; its phrase HEC EST HORRRENDA CHARIBDIS, 'this is the terrible Charybdis', marks a dangerous whirlpool, the Moskstraumen, in the form of a sea monster.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The phrase has outlived its supposed source. It is used to indicate dangerous or unexplored territory, in imitation of a medieval practice of putting dragons, sea monsters and other mythological creatures on uncharted areas, and it has passed into general speech as a warning and as a legal disclaimer. Writers on map myths, among them Michael Livingston, have placed it beside other popular beliefs about medieval maps, such as the flat world.</p><p>The creatures themselves had a life in art. A 19th-century Japanese map, the Jishin-no-ben, in the shape of an ouroboros, shows a dragon associated with causing earthquakes. The monsters of Olaus Magnus and the dragons of other mapmakers remain among the best-known features of old maps, which helps the phrase persist: it fits what people expect an old map to look like, and the pictures are real even though the standard wording is not.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The saying that medieval mapmakers wrote 'Here be dragons' over unexplored lands is mostly false. Its only known historical use is on the Hunt-Lenox Globe of 1508. Old maps did carry dragons and other creatures, but usually as decoration or symbols, and lions were the classical marker.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="old-maps-warned-here-be-dragons"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus","o":["1539","2002","1516","1508"],"a":2,"w":"1516: Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus."},{"p":"Which came first?","q":"","o":["Olaus Magnus's Carta Marina fills the northern sea with monsters and labels the Moskstraumen whirlpool as Charybdis","Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus"],"a":1,"w":"1539: Olaus Magnus's Carta Marina fills the northern sea with monsters and labels the Moskstraumen whirlpool as Charybdis · 1516: Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus."},{"p":"In which year?","q":"Olaus Magnus's Carta Marina fills the northern sea with monsters and labels the Moskstraumen whirlpool as Charybdis","o":["1508","1539","2002","1516"],"a":1,"w":"1539: Olaus Magnus's Carta Marina fills the northern sea with monsters and labels the Moskstraumen whirlpool as Charybdis."},{"p":"Which came first?","q":"","o":["Michael Livingston's essay on modern medieval map myths treats the dragons on maps as one of them","Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus"],"a":1,"w":"2002: Michael Livingston's essay on modern medieval map myths treats the dragons on maps as one of them · 1516: Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus."},{"p":"In which year?","q":"Michael Livingston's essay on modern medieval map myths treats the dragons on maps as one of them","o":["1516","1539","2002","1508"],"a":2,"w":"2002: Michael Livingston's essay on modern medieval map myths treats the dragons on maps as one of them."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/others-settled-new-zealand-before-the-maori"><img src="/logos/thumbs/Others%20settled%20New%20Zealand%20before%20the%20M%C4%81ori.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Others settled New Zealand before the Māori</span><span class="related-card-dates">c. 1250–1350</span></a><a class="related-card" href="/myths/the-tigris-ran-black-with-the-ink-of-baghdads-books"><img src="/logos/thumbs/The%20Tigris%20ran%20black%20with%20the%20ink%20of%20Baghdad's%20books.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Tigris ran black with the ink of Baghdad's books</span><span class="related-card-dates">1258</span></a><a class="related-card" href="/myths/the-pied-piper-led-away-the-children-of-hamelin"><img src="/logos/thumbs/The%20Pied%20Piper%20led%20away%20the%20children%20of%20Hamelin.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Pied Piper led away the children of Hamelin</span><span class="related-card-dates">1284</span></a><a class="related-card" href="/myths/medieval-people-died-at-thirty"><img src="/logos/thumbs/Medieval%20people%20died%20at%20thirty.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Medieval people died at thirty</span><span class="related-card-dates">1200–1500</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/robin-hood-was-a-real-outlaw"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Robin%20Hood%20was%20a%20real%20outlaw.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Robin Hood was a real outlaw</span><span class="related-card-dates">13th–14th century</span></a><a class="related-card" href="/myths/others-settled-new-zealand-before-the-maori"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Others%20settled%20New%20Zealand%20before%20the%20M%C4%81ori.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Others settled New Zealand before the Māori</span><span class="related-card-dates">c. 1250–1350</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Old maps warned Here be dragons",slug="old-maps-warned-here-be-dragons",url="https://the-epoch-institute.org/myths/old-maps-warned-here-be-dragons";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Old maps warned Here be dragons on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/old-maps-warned-here-be-dragons #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/old-maps-warned-here-be-dragons"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Old maps warned Here be dragons",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Old maps warned Here be dragons",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

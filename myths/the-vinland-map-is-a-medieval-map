@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Vinland Map is a medieval map: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The Vinland Map, shown to the world in 1965 as a 15th-century map with a Norse landmass called Vinland, is a 20th-century forgery, as Yale concluded in…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Vinland Map is a medieval map: True or False?">
+<meta property="og:description" content="The Vinland Map, shown to the world in 1965 as a 15th-century map with a Norse landmass called Vinland, is a 20th-century forgery, as Yale concluded in…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/the-vinland-map-is-a-medieval-map">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-vinland-map-is-a-medieval-map.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-vinland-map-is-a-medieval-map.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/the-vinland-map-is-a-medieval-map">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"The Vinland Map is a medieval map"}]},{"@type":"Article","headline":"The Vinland Map is a medieval map","description":"The Vinland Map, shown to the world in 1965 as a 15th-century map with a Norse landmass called Vinland, is a 20th-century forgery, as Yale concluded in…","url":"https://the-epoch-institute.org/myths/the-vinland-map-is-a-medieval-map","mainEntityOfPage":"https://the-epoch-institute.org/myths/the-vinland-map-is-a-medieval-map","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Vinland Map is a medieval map"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-vinland-map-is-a-medieval-map.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">The Vinland Map is a medieval map</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Vinland%20Map%20is%20a%20medieval%20map.png" alt="The Vinland Map is a medieval map" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Forgery · Americas</p>
+        <h1 class="profile-detail-name">The Vinland Map is a medieval map</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1423–1445</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. The map's ink contains anatase, a pigment manufactured since the 1920s, and its errors repeat those of an eighteenth-century engraving; Yale declared it a modern forgery in 2018.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a forgery presented as a medieval world map showing Norse exploration of <a class="enc-link" href="/encyclopedia/north-america">North America</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">1957, when it surfaced bound with the Tartar Relation; presented to the public in 1965</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">a map claimed to be of the 15th century, on <a class="enc-link" href="/encyclopedia/parchment">parchment</a> that <a class="enc-link" href="/encyclopedia/radiocarbon-dating">radiocarbon dating</a> placed between 1423 and 1445</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">the Yale map called the earliest map showing America; the claim that it proves Norse voyages before <a class="enc-link" href="/encyclopedia/christopher-columbus">Columbus</a>; the 1965 Columbus Day publicity; arguments that its ink could be medieval</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The <a class="enc-link" href="/encyclopedia/parchment">parchment</a> is old, probably from between 1423 and 1445, but the ink lines that make the map contain anatase, a pigment manufactured since the 1920s.</li><li>The map copies errors found in an eighteenth-century printed facsimile of a map of 1436, so it cannot be older than that facsimile.</li><li>The map's existence says nothing for or against Norse voyages: <a class="enc-link" href="/encyclopedia/lanse-aux-meadows">L'Anse aux Meadows</a>, found in 1960, is the confirmed Norse site in <a class="enc-link" href="/encyclopedia/north-america">North America</a> outside <a class="enc-link" href="/encyclopedia/greenland">Greenland</a>.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The map was announced the day before <a class="enc-link" href="/encyclopedia/christopher-columbus">Columbus</a> Day in 1965, and it was valued at over $750,000 for insurance in the 1960s and said in 1996 to be worth $25,000,000, although Yale's own scientists later found its ink to be modern.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1436</span><span class="rf-text">Andrea Bianco makes the world map on which the Vinland Map's content was later found to rest</span></li><li><span class="rf-year">1782</span><span class="rf-text">A printed facsimile of the Bianco map is made, whose copying mistakes later reappear on the Vinland Map</span></li><li><span class="rf-year">1957</span><span class="rf-text">The Vinland Map comes to light bound with the Tartar Relation and is offered unsuccessfully to the <a class="enc-link" href="/encyclopedia/british-museum">British Museum</a></span></li><li><span class="rf-year">1960</span><span class="rf-text">The Norse site at <a class="enc-link" href="/encyclopedia/lanse-aux-meadows">L'Anse aux Meadows</a> in <a class="enc-link" href="/encyclopedia/newfoundland">Newfoundland</a> is discovered</span></li><li><span class="rf-year">1965</span><span class="rf-text">Yale and the book The Vinland Map and the Tartar Relation present the map to the world as genuine</span></li><li><span class="rf-year">1966</span><span class="rf-text">A conference at the <a class="enc-link" href="/encyclopedia/smithsonian">Smithsonian</a> Institution raises questions about the map's authenticity</span></li><li><span class="rf-year">1972</span><span class="rf-text">Walter McCrone's team finds anatase, a pigment manufactured since the 1920s, in the map's ink</span></li><li><span class="rf-year">2018</span><span class="rf-text">Yale specialists declare the map a modern forgery</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim is that the Vinland Map is a genuine mappa mundi of the 15th century, and so the earliest map unambiguously showing America. Besides <a class="enc-link" href="/encyclopedia/africa">Africa</a>, <a class="enc-link" href="/encyclopedia/asia">Asia</a> and <a class="enc-link" href="/encyclopedia/europe">Europe</a>, it shows a landmass south-west of <a class="enc-link" href="/encyclopedia/greenland">Greenland</a> labelled Vinland (Vinlanda Insula), and it says that Europeans visited this region in the 11th century. For those who accepted it, the map was unique evidence that the Norse had reached <a class="enc-link" href="/encyclopedia/north-america">North America</a> and that people in medieval Europe knew of it. It was presented in 1965 with a scholarly book by <a class="enc-link" href="/encyclopedia/british-museum">British Museum</a> and <a class="enc-link" href="/encyclopedia/yale-university">Yale University</a> librarians, and the claim was repeated wherever the map was shown or discussed as a record of pre-Columbian exploration, in the press and in scholarly reviews alike.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>False. The Vinland Map is a 20th-century forgery, and in 2018 specialists at Yale declared that the latest scientific and historical research had conclusively established this. Some parts of the story are right. The <a class="enc-link" href="/encyclopedia/parchment">parchment</a> itself is old: <a class="enc-link" href="/encyclopedia/radiocarbon-dating">radiocarbon dating</a> begun in 1995 placed its origin somewhere between 1423 and 1445. The Norse did reach <a class="enc-link" href="/encyclopedia/north-america">North America</a>, since the site at <a class="enc-link" href="/encyclopedia/lanse-aux-meadows">L'Anse aux Meadows</a> in <a class="enc-link" href="/encyclopedia/newfoundland">Newfoundland</a> is confirmed. The part that fails is the map's own claim to be a medieval document. The ink lines contain anatase in a form manufactured for pale pigments since the 1920s, and the map reproduces copying errors from an eighteenth-century engraving of the 1436 Bianco map. A medieval parchment bearing a modern drawing is not a medieval map.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The map first came to light in 1957, bound in a slim volume with a short medieval text called the Hystoria Tartarorum, usually called the Tartar Relation. The <a class="enc-link" href="/encyclopedia/london">London</a> book dealer Irving Davis offered it unsuccessfully to the <a class="enc-link" href="/encyclopedia/british-museum">British Museum</a> on behalf of a Spanish-Italian dealer named Enzo Ferrajoli de Ry. Ferrajoli then sold the volume for $3,500 to the American dealer Laurence C. Witten II, who offered it to his alma mater, Yale. In 1958 Thomas Marston, a Yale librarian, acquired a medieval copy of books 21 to 24 of Vincent of <a class="enc-link" href="/encyclopedia/beauvais">Beauvais</a>'s Speculum historiale, whose wormholes showed that it had once had the map at its beginning and the Relation at its end. Paul Mellon agreed to buy the map for a price later stated to be about $300,000, and to donate it to Yale if it could be authenticated, on condition that its existence be kept secret until a scholarly book had been written. The three authors were chosen from the few people who had seen the map, and the secrecy almost completely ruled out consultation with specialists. The book was published, and the map revealed, the day before <a class="enc-link" href="/encyclopedia/christopher-columbus">Columbus</a> Day in 1965. Witten refused to reveal where the map came from, and who made it has never been established.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>Doubts began at once. Historians of geography and medieval document specialists suspected a fake as soon as photographs were available, and the <a class="enc-link" href="/encyclopedia/british-museum">British Museum</a>'s Keeper of Manuscripts had already detected elements of handwriting style not developed until the nineteenth century. At the Vinland Map Conference of 1966 reviewers pointed to a <a class="enc-link" href="/encyclopedia/latin">Latin</a> form of Leif Ericson's name, Erissonius, more consistent with 17th-century norms, to the ligature æ, which is found only in humanist minuscule and never with a Gothic script like the map's, and to a caption naming <a class="enc-link" href="/encyclopedia/bishop">Bishop</a> Eirik of <a class="enc-link" href="/encyclopedia/greenland">Greenland</a> and neighbouring regions, a phrase Peter Foote traced to the scholar Luka Jelić. In 1972 Walter McCrone's team found anatase, a titanium dioxide manufactured for pale pigments since the 1920s, in the yellowish lines. A 1980s study by Thomas Cahill's team found only trace amounts of titanium, but later data showed their figures were at least a thousand times too small. In 2002 Katherine Brown and Robin Clark confirmed significant anatase by Raman <a class="enc-link" href="/encyclopedia/spectroscopy">spectroscopy</a>. <a class="enc-link" href="/encyclopedia/radiocarbon-dating">Radiocarbon dating</a>, begun in 1995, placed the <a class="enc-link" href="/encyclopedia/parchment">parchment</a> between 1423 and 1445. Yale's Richard Hark reported in 2018 that the ink lines of the map contain varying amounts of anatase consistent with modern manufacture, as do two patches on the first page of the Tartar Relation where the original ink seems to have been erased and replaced. John Paul Floyd noted that the Vinland Map reproduces copying errors of Vincenzio Formaleoni's 18th-century engraving of the 1436 Bianco map, which Raymond Clemens of the Beinecke Library describes as a printed facsimile of 1782. Kenneth Towe answered defences of the ink, among them a Danish team's 2009 suggestion that anatase came from sand, by noting that crystal size and shape distinguish commercial anatase from sand and that the crystals had not been examined.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>The maker and the motive probably cannot be named from what is known. Kirsten Seaver proposed the Austrian cartographer Father Josef Fischer, but later work on the provenance suggests the documents were unlikely to have spent time in his possession, and the handwriting analyst Robert Baier found that the map text and Fischer's correspondence were not by the same writer. The <a class="enc-link" href="/encyclopedia/parchment">parchment</a> is probably genuinely old while the ink is modern, which would suggest that the maker drew on old material, such as the leaves of a medieval volume, and added the drawing later. The <a class="enc-link" href="/encyclopedia/zaragoza">Zaragoza</a> evidence reported by Floyd, that a volume of the Speculum and the Tartar Relation was lent in 1892 and that Ferrajoli was convicted of theft from the Cathedral Library of La Seo, likely points to the volume's route but does not show who drew the map.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The Vinland Map became well known through the publicity campaign that accompanied its revelation in 1965, timed for the day before <a class="enc-link" href="/encyclopedia/christopher-columbus">Columbus</a> Day, as a genuine pre-Columbian map. Its value rose with its fame: it had been valued for insurance at over $750,000 in the 1960s and was claimed in 1996 to be worth $25,000,000. The 30th anniversary edition of the official book, The Vinland Map and the Tartar Relation, excluded most of the evidence against the map's authenticity. Years of argument followed, with scientists, handwriting experts and historians disputing each analysis; Kirsten Seaver's Maps, Myths, and Men (2004) reviewed the evidence to that date, and Floyd's book A Sorry Saga appeared in 2018. Yale did not comment on authenticity for decades, and after 2018 the map remained in the Beinecke Rare Book and Manuscript Library. Raymond Clemens said it would stay there, as it had become a historical object in and of itself.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Vinland Map, a <a class="enc-link" href="/encyclopedia/parchment">parchment</a> world map showing Vinland and shown by Yale in 1965 as a 15th-century original, is a 20th-century forgery. Its ink contains modern anatase and its errors come from an 18th-century engraving. Yale said so in 2018.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-vinland-map-is-a-medieval-map"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"A conference at the Smithsonian Institution raises questions about the map's authenticity","o":["1966","1782","1436","1972"],"a":0,"w":"1966: A conference at the Smithsonian Institution raises questions about the map's authenticity."},{"p":"Which came first?","q":"","o":["Andrea Bianco makes the world map on which the Vinland Map's content was later found to rest","A printed facsimile of the Bianco map is made, whose copying mistakes later reappear on the Vinland Map"],"a":0,"w":"1436: Andrea Bianco makes the world map on which the Vinland Map's content was later found to rest · 1782: A printed facsimile of the Bianco map is made, whose copying mistakes later reappear on the Vinland Map."},{"p":"In which year?","q":"Andrea Bianco makes the world map on which the Vinland Map's content was later found to rest","o":["1965","1966","1960","1436"],"a":3,"w":"1436: Andrea Bianco makes the world map on which the Vinland Map's content was later found to rest."},{"p":"Which came first?","q":"","o":["Yale specialists declare the map a modern forgery","A printed facsimile of the Bianco map is made, whose copying mistakes later reappear on the Vinland Map"],"a":1,"w":"2018: Yale specialists declare the map a modern forgery · 1782: A printed facsimile of the Bianco map is made, whose copying mistakes later reappear on the Vinland Map."},{"p":"In which year?","q":"Walter McCrone's team finds anatase, a pigment manufactured since the 1920s, in the map's ink","o":["1960","1972","1965","1966"],"a":1,"w":"1972: Walter McCrone's team finds anatase, a pigment manufactured since the 1920s, in the map's ink."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Raleigh A. Skelton, The Vinland Map and the Tartar Relation (Yale University Press, 1995)</li>
+        <li>Wilcomb E. Washburn (ed.), Proceedings of the Vinland Map Conference (University of Chicago Press, 1971)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/the-chinese-reached-america-in-1421"><img src="/logos/thumbs/The%20Chinese%20reached%20America%20in%201421.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Chinese reached America in 1421</span><span class="related-card-dates">1421–1423</span></a><a class="related-card" href="/myths/knights-in-armour-had-to-be-winched-onto-their-horses"><img src="/logos/thumbs/Knights%20in%20armour%20had%20to%20be%20winched%20onto%20their%20horses.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Knights in armour had to be winched onto their horses</span><span class="related-card-dates">c. 1420–1700</span></a><a class="related-card" href="/myths/medieval-crusaders-locked-their-wives-in-chastity-belts"><img src="/logos/thumbs/Medieval%20crusaders%20locked%20their%20wives%20in%20chastity%20belts.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Medieval crusaders locked their wives in chastity belts</span><span class="related-card-dates">1405 to the early 1930s</span></a><a class="related-card" href="/myths/millions-of-witches-were-burned-in-the-middle-ages"><img src="/logos/thumbs/Millions%20of%20witches%20were%20burned%20in%20the%20Middle%20Ages.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Millions of witches were burned in the Middle Ages</span><span class="related-card-dates">c. 1400–1775</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/the-chinese-reached-america-in-1421"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Chinese%20reached%20America%20in%201421.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Chinese reached America in 1421</span><span class="related-card-dates">1421–1423</span></a><a class="related-card" href="/myths/richard-iii-murdered-the-princes-in-the-tower"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Richard%20III%20murdered%20the%20princes%20in%20the%20Tower.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Richard III murdered the princes in the Tower</span><span class="related-card-dates">1483</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Vinland Map is a medieval map",slug="the-vinland-map-is-a-medieval-map",url="https://the-epoch-institute.org/myths/the-vinland-map-is-a-medieval-map";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Vinland Map is a medieval map on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/the-vinland-map-is-a-medieval-map #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/the-vinland-map-is-a-medieval-map"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Vinland Map is a medieval map",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Vinland Map is a medieval map",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

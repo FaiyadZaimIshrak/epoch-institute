@@ -30,7 +30,7 @@ for (const slug of args) {
   const n = s.name;
   if (!REGIONS.includes(s.region)) bad.push(n + ': region ' + s.region);
   if (!Number.isInteger(s.start) || !(s.end === null || Number.isInteger(s.end))) bad.push(n + ': start/end');
-  for (const k of SECS) if (!s.sections || !/^<p>[\s\S]*<\/p>$/.test(s.sections[k] || '')) bad.push(n + ': section ' + k);
+  for (const k of SECS) if (!(kind === 'myth' && k === 'inference' && s.sections && s.sections[k] === '') && (!s.sections || !/^<p>[\s\S]*<\/p>$/.test(s.sections[k] || ''))) bad.push(n + ': section ' + k);   // a myth whose record is clear has no inference section
   for (const k of Object.keys(s.sections || {})) if (!SECS.includes(k)) bad.push(n + ': unknown section ' + k);
   for (const k of FACTS) if (!s.facts || !s.facts[k]) bad.push(n + ': fact ' + k);
   if (!Array.isArray(s.t) || s.t.length !== 3) bad.push(n + ': t');
@@ -64,6 +64,7 @@ for (const s of srcs) {
   const row = { name: n, region: s.region, kind, start: s.start, end: s.end };
   if (s.circa) row.circa = true; if (s.endCirca) row.endCirca = true; if (s.span) row.span = s.span;   // the years in words, where they are a tradition (profileSpanText)
   if (kind === 'fiction') { row.form = s.form; row.setIn = s.setIn; row.kids = s.kids ? 1 : 0; }   // its form, the years it tells, fit for Kids mode
+  if (kind === 'myth') { row.form = s.form; row.verdict = s.verdict; row.kids = s.kids ? 1 : 0; }   // its form, its verdict, fit for Kids mode
   const rowS = '{' + Object.entries(row).map(([k, v]) => J(k) + ': ' + J(v)).join(', ') + '}';
   if (replace) files.sd = files.sd.replace(new RegExp('\\{"name": ' + J(n).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ', [^}]*\\}'), () => rowS);
   else { const i = files.sd.indexOf('];', files.sd.indexOf('const EMPIRES = [')); files.sd = files.sd.slice(0, i) + ', ' + rowS + files.sd.slice(i); }

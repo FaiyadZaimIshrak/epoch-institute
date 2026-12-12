@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>One in two hundred men descends from Genghis Khan: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that about one man in two hundred descends from Genghis Khan rests on a 2003 genetic finding that is real, but the studies name two rival…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="One in two hundred men descends from Genghis Khan: True or False?">
+<meta property="og:description" content="The claim that about one man in two hundred descends from Genghis Khan rests on a 2003 genetic finding that is real, but the studies name two rival…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/one-in-two-hundred-men-descends-from-genghis-khan">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/one-in-two-hundred-men-descends-from-genghis-khan.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/one-in-two-hundred-men-descends-from-genghis-khan.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/one-in-two-hundred-men-descends-from-genghis-khan">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"One in two hundred men descends from Genghis Khan"}]},{"@type":"Article","headline":"One in two hundred men descends from Genghis Khan","description":"The claim that about one man in two hundred descends from Genghis Khan rests on a 2003 genetic finding that is real, but the studies name two rival…","url":"https://the-epoch-institute.org/myths/one-in-two-hundred-men-descends-from-genghis-khan","mainEntityOfPage":"https://the-epoch-institute.org/myths/one-in-two-hundred-men-descends-from-genghis-khan","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"One in two hundred men descends from Genghis Khan"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/one-in-two-hundred-men-descends-from-genghis-khan.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">One in two hundred men descends from Genghis Khan</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/One%20in%20two%20hundred%20men%20descends%20from%20Genghis%20Khan.png" alt="One in two hundred men descends from Genghis Khan" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Misconception · Central &amp; East Asia</p>
+        <h1 class="profile-detail-name">One in two hundred men descends from Genghis Khan</h1>
+        <p class="myth-verdict v-mixed"><span class="myth-verdict-k">Verdict</span> <strong>Mixed</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i class="on" title="Mixed"></i><i title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 1162–1206</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Mixed. A Y-chromosome lineage shared by almost 8% of men in the former <a class="enc-link" href="/encyclopedia/mongol-empire">Mongol Empire</a> was reported in 2003, but later studies propose two different haplogroups as <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a>'s, so the link to him is a candidate and not a proof.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a popular claim about genetic descent from a historical ruler</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">a 2003 report by an international group of geneticists studying Y-chromosome data</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a> (born c. 1162), who established the <a class="enc-link" href="/encyclopedia/mongol-empire">Mongol Empire</a> in 1206, and his male-line descendants</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">that one man in two hundred is his descendant; that 16 million men carry his Y chromosome; that his genes spread through conquest; that the lineage is proven to be his</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>In 2003 geneticists reported that almost 8% of men living within the former Mongolian Empire, about 0.5% of the world's population, had almost identical Y chromosomes.</li><li>Later studies propose two different Y-chromosome haplogroups as candidates for <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a>'s lineage, so the identification is not settled.</li><li>Many men also have a documented claim: the Chinggisid principle made descent from <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a> and his chief wife <a class="enc-link" href="/encyclopedia/borte">Börte</a> the basis of rule for centuries.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Seven men from branches descended from different sons of <a class="enc-link" href="/encyclopedia/dayan-khan">Dayan Khan</a> (1474–1517), each with a written pedigree, were tested and all seven shared the same downstream mutations.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">c. 1162</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a> is born</span></li><li><span class="rf-year">1206</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a> establishes the <a class="enc-link" href="/encyclopedia/mongol-empire">Mongol Empire</a></span></li><li><span class="rf-year">1474</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/dayan-khan">Dayan Khan</a>, a direct descendant of <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a>, is born; he is later Great <a class="enc-link" href="/encyclopedia/khagan">Khagan</a> of <a class="enc-link" href="/encyclopedia/northern-yuan">Northern Yuan</a></span></li><li><span class="rf-year">1847</span><span class="rf-text">The Kazakh Khanate, the last state ruled by Chinggisid monarchs, falls</span></li><li><span class="rf-year">1930</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/maqsud-shah">Maqsud Shah</a>, one of the last ruling Chinggisids, ends his rule as Khan of <a class="enc-link" href="/encyclopedia/hami">Kumul</a></span></li><li><span class="rf-year">1937</span><span class="rf-text">Navaanneren Setsen Khan, the last ruling Chinggisid and <a class="enc-link" href="/encyclopedia/borjigin">Borjigin</a> aristocrat with princely status, is executed</span></li><li><span class="rf-year">2003</span><span class="rf-text">Geneticists report a Y-chromosome lineage in almost 8% of men within the former Mongolian Empire</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim is usually put as a figure: about one man in two hundred alive today is descended from <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a>, or sixteen million men carry his Y chromosome. It is often added that the Mongol conquests spread his line across <a class="enc-link" href="/encyclopedia/eurasia">Eurasia</a>, and that genetics has shown it. The wording varies, but the figure of 0.5%, one in two hundred, comes from a finding about the share of the world's population that carries a particular Y-chromosome lineage. The claim is heard in conversation, in popular accounts of the <a class="enc-link" href="/encyclopedia/mongols">Mongols</a> and in discussions of how conquerors leave their mark on a population, and it is usually told as a settled fact about one man's family.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The verdict is mixed. The genetic finding is real as reported: in 2003 an international group of geneticists studying Y-chromosome data found that almost 8% of men living within the former Mongolian Empire, about 0.5% of the world's population, had almost identical Y chromosomes, and about 16 million were counted as claimed descendants of <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a>. What does not follow is that the lineage is shown to be his. Later work has named two different haplogroups as candidates for his Y-chromosome lineage, C2c1a1a1-M407 and C2b1a1b1-F1756, which cannot both be his. The figure also counts male-line descent only, and the phrase 'claimed descendants' marks it as an estimate and not a count of proven heirs.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The claim comes from the 2003 report by an international group of geneticists studying Y-chromosome data. They found an almost identical Y chromosome in almost 8% of men within the former Mongolian Empire, which they put at 0.5% of the world's population, and the figure of about 16 million claimed descendants followed from it. A simple reading was then spread more widely: that this lineage was <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a>'s own and that it had been carried so far by conquest. The report itself speaks of claimed descendants, so the step from a shared lineage to one named ancestor was made by those who repeated it and not by the figure.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>Two later studies bear on the question. Geneticists Sabitov and Batbayar used verified historical pedigrees, such as the Altan Tobchi and the Erdeniin Tobchi, to find modern Mongolian men who held paperwork claiming unbroken male-line descent from <a class="enc-link" href="/encyclopedia/dayan-khan">Dayan Khan</a> (1474–1517), a direct descendant of <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a>. They tested seven male-line families descended from completely different branches of Dayan Khan's sons. All seven matched, sharing the same downstream mutations, and Dayan Khan was found to have the haplogroup C2c1a1a1-M407, which the study treated as one candidate for the lineage of Genghis Khan.</p><p>A second study used molecular genealogy on the Lu clan of north-western <a class="enc-link" href="/encyclopedia/china">China</a>, who claim descent from Genghis Khan's sixth son, Toghan. Most of them belong to haplogroup C2b1a1b1-F1756, which is widely distributed among Altaic-speaking populations and is closely related to the lineage of the Tore clan of <a class="enc-link" href="/encyclopedia/kazakhstan">Kazakhstan</a>, who claim descent from his first son, Jochi. The most recent common ancestor of that cluster lived about 1000 years ago. Members of the Huo and Tuo clans, who by oral tradition were close male relatives of the Lu clan, do not share common Y-chromosome lines with them. The study therefore proposed F1756 as another candidate for his true lineage.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>No study has shown which haplogroup, if either, was carried by <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a> himself. Because the two studies reach different candidates from different families, at most one of them is likely to be his, and it is possible that neither is. The figure of one man in two hundred would then probably describe the spread of a successful male lineage in the region and not the descendants of one named man. The wide use of claimed descent from him, discussed below, may also mean that some men who now carry the lineage count themselves among his heirs on weak evidence, though the sources do not measure this.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>Descent from <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a> was a matter of law and politics long before genetics. The Chinggisid principle, or golden lineage, was that only male-line descendants of Genghis Khan and his chief wife <a class="enc-link" href="/encyclopedia/borte">Börte</a> could be legitimate rulers of the Mongol or post-Mongol world. It lasted for centuries, until the fall of the Kazakh Khanate in 1847, and it shaped rule in the <a class="enc-link" href="/encyclopedia/yuan-dynasty">Yuan dynasty</a>, the <a class="enc-link" href="/encyclopedia/ilkhanate">Ilkhanate</a>, the <a class="enc-link" href="/encyclopedia/golden-horde">Golden Horde</a> and other successor states. A ruler without the descent had to govern through others: <a class="enc-link" href="/encyclopedia/mamai">Mamai</a> could not take the title of khan because he lacked Chinggisid lineage, and ruled through a series of puppet khans. <a class="enc-link" href="/encyclopedia/babur">Babur</a> and <a class="enc-link" href="/encyclopedia/humayun">Humayun</a>, founders of the <a class="enc-link" href="/encyclopedia/mughal-empire">Mughal Empire</a> in <a class="enc-link" href="/encyclopedia/india">India</a>, asserted their authority as Chinggisids through their maternal line. These long-held claims of descent, together with the genetic finding, help explain why the figure of one in two hundred is easily repeated and why it often appears as a fact about a single man's family.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The idea that one man in two hundred descends from <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a> comes from a 2003 finding of a shared Y-chromosome lineage in almost 8% of men within the former Mongolian Empire. Later studies name two different candidate lineages, so the link to Genghis Khan himself is not settled.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="one-in-two-hundred-men-descends-from-genghis-khan"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Navaanneren Setsen Khan, the last ruling Chinggisid and Borjigin aristocrat with princely status, is executed","o":["1937","2003","1206","1930"],"a":0,"w":"1937: Navaanneren Setsen Khan, the last ruling Chinggisid and Borjigin aristocrat with princely status, is executed."},{"p":"Which came first?","q":"","o":["Dayan Khan, a direct descendant of Genghis Khan, is born; he is later Great Khagan of Northern Yuan","Genghis Khan establishes the Mongol Empire"],"a":1,"w":"1474: Dayan Khan, a direct descendant of Genghis Khan, is born; he is later Great Khagan of Northern Yuan · 1206: Genghis Khan establishes the Mongol Empire."},{"p":"In which year?","q":"Geneticists report a Y-chromosome lineage in almost 8% of men within the former Mongolian Empire","o":["1937","2003","1847","1474"],"a":1,"w":"2003: Geneticists report a Y-chromosome lineage in almost 8% of men within the former Mongolian Empire."},{"p":"Which came first?","q":"","o":["Dayan Khan, a direct descendant of Genghis Khan, is born; he is later Great Khagan of Northern Yuan","Maqsud Shah, one of the last ruling Chinggisids, ends his rule as Khan of Kumul"],"a":0,"w":"1474: Dayan Khan, a direct descendant of Genghis Khan, is born; he is later Great Khagan of Northern Yuan · 1930: Maqsud Shah, one of the last ruling Chinggisids, ends his rule as Khan of Kumul."},{"p":"In which year?","q":"The Kazakh Khanate, the last state ruled by Chinggisid monarchs, falls","o":["2003","1937","1847","1930"],"a":2,"w":"1847: The Kazakh Khanate, the last state ruled by Chinggisid monarchs, falls."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/marco-polo-brought-pasta-from-china"><img src="/logos/thumbs/Marco%20Polo%20brought%20pasta%20from%20China.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Marco Polo brought pasta from China</span><span class="related-card-dates">12th–14th century</span></a><a class="related-card" href="/myths/prester-john-ruled-a-christian-kingdom-in-the-east"><img src="/logos/thumbs/Prester%20John%20ruled%20a%20Christian%20kingdom%20in%20the%20East.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Prester John ruled a Christian kingdom in the East</span><span class="related-card-dates">1145–1520</span></a><a class="related-card" href="/myths/the-blood-libel"><img src="/logos/thumbs/The%20blood%20libel.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The blood libel</span><span class="related-card-dates">from 1144</span></a><a class="related-card" href="/myths/medieval-people-died-at-thirty"><img src="/logos/thumbs/Medieval%20people%20died%20at%20thirty.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Medieval people died at thirty</span><span class="related-card-dates">1200–1500</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/marco-polo-brought-pasta-from-china"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Marco%20Polo%20brought%20pasta%20from%20China.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Marco Polo brought pasta from China</span><span class="related-card-dates">12th–14th century</span></a><a class="related-card" href="/myths/medieval-people-died-at-thirty"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Medieval%20people%20died%20at%20thirty.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Medieval people died at thirty</span><span class="related-card-dates">1200–1500</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="One in two hundred men descends from Genghis Khan",slug="one-in-two-hundred-men-descends-from-genghis-khan",url="https://the-epoch-institute.org/myths/one-in-two-hundred-men-descends-from-genghis-khan";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring One in two hundred men descends from Genghis Khan on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/one-in-two-hundred-men-descends-from-genghis-khan #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/one-in-two-hundred-men-descends-from-genghis-khan"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"One in two hundred men descends from Genghis Khan",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"One in two hundred men descends from Genghis Khan",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

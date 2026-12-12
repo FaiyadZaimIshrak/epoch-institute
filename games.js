@@ -1931,13 +1931,16 @@ initNav('games');
       var won = K.p[K.p.length - 1] === K.pz[1] && !K.gave, par = K.pz[2], s = !won ? 0 : K.c <= par ? 3 : K.c <= par + 2 ? 2 : 1;
       var sk = best('sixd-streak') || { n: 0, last: 0 };
       if (won && !K.practice && K.num === TODAY && sk.last !== QDAY) { var nb = sk.last === QDAY - 1 ? sk.n + 1 : 1; sk = { n: nb, last: QDAY, b: Math.max(sk.b || 0, nb) }; setBest('sixd-streak', sk); }
-      board.innerHTML = goal() + (won ? '<p class="gm-six-count">Your route, in ' + K.c + ' click' + (K.c === 1 ? '' : 's') + ':</p>' + trail(K.p, true) : '') +
-        '<p class="gm-six-count">A shortest route, in ' + par + ' clicks:</p>' + trail(K.pz[3], true);
+      var steps = K.p.length - 1;
+      board.innerHTML = goal() + (won ? '<p class="gm-six-count">Your route, in ' + K.c + ' click' + (K.c === 1 ? '' : 's') + ':</p>' + trail(K.p, true)
+        : steps ? '<p class="gm-six-count">How far you got, ' + steps + ' step' + (steps === 1 ? '' : 's') + ' from the start:</p>' + trail(K.p, true) : '') +
+        '<p class="gm-six-count">' + (won ? 'A shortest route' : 'The shortest route') + ', in ' + par + ' clicks (each step is an entry named in the description of the one before it):</p>' + trail(K.pz[3], true);
       var dn = $('six-done');
-      dn.innerHTML = '<div class="gm-done-card">' + stars(s) + '<p class="gm-done-t">' + (won ? (K.c <= par ? 'The shortest route!' : 'You got there in ' + K.c + ' clicks') : 'A route is shown above') + '</p>' +
+      dn.innerHTML = '<div class="gm-done-card' + (won ? '' : ' gm-six-shown') + '">' + (won ? stars(s) : '') + '<p class="gm-done-t">' + (won ? (K.c <= par ? 'The shortest route!' : 'You got there in ' + K.c + ' clicks') : 'Here is the way through') + '</p>' +
+        (won ? '' : '<p class="gm-done-s">You asked to see a route, so this puzzle is not scored. Follow the steps above to see how ' + escHtml(name(K.pz[0])) + ' leads to ' + escHtml(name(K.pz[1])) + '.</p>') +
         '<p class="gm-done-s">Six Degrees #' + K.num + (K.practice ? ' (an earlier one)' : (sk.n > 1 && won ? ' · played ' + sk.n + ' days in a row' : '')) + ' · a new puzzle in <span data-countdown></span></p>' +
-        '<div class="gm-done-row">' + shareBtn() + '</div>' + (K.practice ? '' : newsletterPrompt('six')) + '</div>';
-      share(dn, 'Epoch Six Degrees #' + K.num + ': ' + (won ? name(K.pz[0]) + ' to ' + name(K.pz[1]) + ' in ' + K.c + ' clicks (shortest ' + par + ')' : 'not this time'), 'six',
+        '<div class="gm-done-row">' + (won ? shareBtn() : '<a class="gm-share gm-six-more" href="/past-games#six">Try an earlier puzzle</a>') + '</div>' + (K.practice ? '' : newsletterPrompt('six')) + '</div>';
+      if (won) share(dn, 'Epoch Six Degrees #' + K.num + ': ' + (won ? name(K.pz[0]) + ' to ' + name(K.pz[1]) + ' in ' + K.c + ' clicks (shortest ' + par + ')' : 'not this time'), 'six',
         { title: 'Six Degrees #' + K.num, score: won ? String(K.c) : '-', unit: won ? (K.c === 1 ? 'click' : 'clicks') + ' (shortest ' + par + ')' : 'route shown', stars: s, cta: 'From one entry to another, a new pair every day', url: 'the-epoch-institute.org/games#six' });
       dn.classList.add('gm-done-inline'); dn.hidden = false;
       if (!again && won) { confetti(dn); Sfx.play('win'); }

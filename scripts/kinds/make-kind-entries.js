@@ -18,11 +18,11 @@ function lede(t) {
   return t.slice(0, cut).trim();
 }
 const out = [];
-for (const [name, [slug, subtype, links]] of Object.entries(rows)) {
+for (const [name, [slug, subtype, links, ename]] of Object.entries(rows)) {   // ename: the entry's own name where the profile's is a claim (Myths and Conspiracies)
   const e = SD.EMPIRES.find(x => x.name === name && x.kind === (KIND || subtype)); if (!e) throw new Error('no ' + (KIND || subtype) + ' profile ' + name);
   const p = P[name]; if (!p || !p.summary) throw new Error('no summary ' + name);
   if (new RegExp('slug:\\s*"' + slug + '"').test(ED) && !JSON.parse(rd('scripts/added-entries.json')).entries.some(x => x.slug === slug)) throw new Error('the encyclopedia has an entry ' + slug);
-  out.push({ slug, name, type: TYPE || 'idea', subtype, dates: SD.profileSpanText(e), desc: lede(String(p.summary).replace(/<[^>]+>/g, '')), links, kindEntry: wave });
+  out.push({ slug, name: ename || name, type: TYPE || 'idea', subtype, dates: SD.profileSpanText(e), desc: lede(String(p.summary).replace(/<[^>]+>/g, '')), links, kindEntry: wave });
 }
 const AE = path.join(R, 'scripts', 'added-entries.json'); let txt = fs.readFileSync(AE, 'utf8'); const A = JSON.parse(txt), nl = txt.includes('\r\n') ? '\r\n' : '\n';
 const add = out.filter(o => !A.entries.some(x => x.slug === o.slug));

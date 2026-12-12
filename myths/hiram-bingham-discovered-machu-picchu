@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Hiram Bingham discovered Machu Picchu: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that the American explorer Hiram Bingham discovered Machu Picchu in 1911 is mostly false: local families farmed the site and a Peruvian…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Hiram Bingham discovered Machu Picchu: True or False?">
+<meta property="og:description" content="The claim that the American explorer Hiram Bingham discovered Machu Picchu in 1911 is mostly false: local families farmed the site and a Peruvian…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/hiram-bingham-discovered-machu-picchu">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/hiram-bingham-discovered-machu-picchu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/hiram-bingham-discovered-machu-picchu.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/hiram-bingham-discovered-machu-picchu">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Hiram Bingham discovered Machu Picchu"}]},{"@type":"Article","headline":"Hiram Bingham discovered Machu Picchu","description":"The claim that the American explorer Hiram Bingham discovered Machu Picchu in 1911 is mostly false: local families farmed the site and a Peruvian…","url":"https://the-epoch-institute.org/myths/hiram-bingham-discovered-machu-picchu","mainEntityOfPage":"https://the-epoch-institute.org/myths/hiram-bingham-discovered-machu-picchu","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Hiram Bingham discovered Machu Picchu"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/hiram-bingham-discovered-machu-picchu.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Hiram Bingham discovered Machu Picchu</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Hiram%20Bingham%20discovered%20Machu%20Picchu.png" alt="Hiram Bingham discovered Machu Picchu" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Misconception · Americas</p>
+        <h1 class="profile-detail-name">Hiram Bingham discovered Machu Picchu</h1>
+        <p class="myth-verdict v-mostly-false"><span class="myth-verdict-k">Verdict</span> <strong>Mostly false</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i class="on" title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1911</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Mostly false. Local people knew and farmed the site, and Agustín Lizárraga reached it in 1902; Bingham's part was to bring it to international attention in 1911.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a misconception about the finding of an <a class="enc-link" href="/encyclopedia/inca-empire">Inca</a> site</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">in Bingham's own publications and speeches after 1911, hardening in his book of 1952</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">the rediscovery of the <a class="enc-link" href="/encyclopedia/inca-empire">Inca</a> citadel of <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a>, 1911</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">Bingham as the discoverer of the lost city of the <a class="enc-link" href="/encyclopedia/inca-empire">Incas</a>; the lost city found by an explorer in the jungle; the Yale explorer who found <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a> in 1911</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>On 24 July 1911 a local farmer, Melchor Arteaga, led Hiram Bingham to <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a>, where two families were already farming the old terraces.</li><li>Agustín Lizárraga, a Peruvian explorer, had reached the ruins in 1902 and written his name and the year in <a class="enc-link" href="/encyclopedia/charcoal">charcoal</a> on a temple window; Bingham saw it and noted that Lizárraga was the discoverer.</li><li>Bingham did bring the site to international attention and is described as its scientific discoverer, but his own wording of the story changed between 1911 and 1952.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Bingham wrote in his pocket field journal that Agustín Lizárraga &quot;is discoverer of <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a>&quot;, yet in his book of 1952 he claimed to have found the site himself.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1450</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a> is built, by the older estimate, as a royal estate for the <a class="enc-link" href="/encyclopedia/inca-empire">Inca</a> ruler <a class="enc-link" href="/encyclopedia/pachacuti">Pachacuti</a></span></li><li><span class="rf-year">1530</span><span class="rf-text">The site is abandoned around the time of the Spanish conquest, with occupation dated by radiocarbon to between about 1420 and 1530</span></li><li><span class="rf-year">1902</span><span class="rf-text">Agustín Lizárraga reaches the citadel and marks his name and the year in <a class="enc-link" href="/encyclopedia/charcoal">charcoal</a> on the Temple of the Three Windows</span></li><li><span class="rf-year">1911</span><span class="rf-text">Melchor Arteaga leads Hiram Bingham to the site on 24 July</span></li><li><span class="rf-year">1912</span><span class="rf-text">Bingham returns under Yale and the National Geographic Society and clears and excavates the site</span></li><li><span class="rf-year">1922</span><span class="rf-text">Bingham writes that it is fair to say he discovered <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a> in the sense that <a class="enc-link" href="/encyclopedia/christopher-columbus">Columbus</a> discovered America</span></li><li><span class="rf-year">1952</span><span class="rf-text">Bingham's Lost City of the <a class="enc-link" href="/encyclopedia/inca-empire">Incas</a> claims that he found the site himself</span></li><li><span class="rf-year">2012</span><span class="rf-text">Yale delivers the third and final batch of artifacts back to <a class="enc-link" href="/encyclopedia/peru">Peru</a></span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim is that the American explorer Hiram Bingham discovered <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a>, the <a class="enc-link" href="/encyclopedia/inca-empire">Inca</a> citadel above the Urubamba River in southern <a class="enc-link" href="/encyclopedia/peru">Peru</a>, in 1911. It is usually put in the form of the "lost city of the Incas", a place hidden under the jungle for centuries until a Yale lecturer found it. Machu Picchu is often called by that name, and the idea of a single moment of discovery is repeated in popular accounts of the site and in descriptions of its history for visitors.</p><p>The claim is a simplification rather than an invention from nothing. Bingham did lead the expedition that brought the site to international attention. What is disputed is the word "discovered".</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>Mostly false. In the sense of being the first person to reach the ruins, or the first to know of them, Bingham did not discover <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a>. The site was known locally, and when he arrived two families, Richarte and Alvarez, were farming some of its terraces, which they had cleared four years earlier. A Peruvian explorer, Agustín Lizárraga, had reached the citadel in 1902 and left his name and the year on a temple. Bingham himself noted this at the time.</p><p>What holds is narrower. Before his visit and report, the site was not known to the geographical and historical societies in <a class="enc-link" href="/encyclopedia/peru">Peru</a> or to the Peruvian government, as Bingham put it in 1922, and he made it known to the wider world. He is therefore described as the scientific discoverer, the person who brought Machu Picchu to international attention. That is a claim about publicity and study, not about first sight.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The sources trace the claim largely to Bingham's own accounts. In his early writings and speeches, including <a class="enc-link" href="/encyclopedia/inca-empire">Inca</a> Land (1922), he acknowledged Lizárraga as the discoverer. He gradually downplayed Lizárraga's role until, in his final version of the story, Lost City of the Incas (1952), he claimed to have found the site himself.</p><p>In a letter of 1922 to the head of the school he had attended in <a class="enc-link" href="/encyclopedia/honolulu">Honolulu</a>, Bingham wrote that it was fair to say he discovered <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a> in the same sense as the expression "<a class="enc-link" href="/encyclopedia/christopher-columbus">Columbus</a> discovered America". He argued that the Norsemen and French fishermen had visited <a class="enc-link" href="/encyclopedia/north-america">North America</a> before Columbus, but that Columbus made it known to the civilised world, and that in the same way he had made Machu Picchu known to the geographical and historical societies and government of <a class="enc-link" href="/encyclopedia/peru">Peru</a>.</p><p>The name also spread through his work. A 2021 study suggests the site was probably called "Huayna Picchu", or simply "Picchu", by its builders, and that the name Machu Picchu was probably first attached to the ruins in Bingham's publications of 1911.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>Several lines of evidence show earlier knowledge of the site. Maps referred to <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a> as early as 1874, and a 1904 atlas labelled it as Huayna Picchu. The German engineer Augusto Berns may have rediscovered and exploited the site in the late nineteenth century; some suggest that J. M. von Hassel arrived earlier, though there is no solid evidence. Bingham later learned that Charles Wiener had also heard of ruins at Huayna Picchu and Machu Picchu but was unable to reach them.</p><p>In 1902 Agustín Lizárraga led an expedition to the area, and after several hours of clearing undergrowth the party reached the stone structures. He marked "A. Lizárraga 1902" in <a class="enc-link" href="/encyclopedia/charcoal">charcoal</a> on the central window of the Temple of the Three Windows. Bingham found the name and date there and wrote in his pocket field journal: "Agustín Lizárraga is discoverer of Machu Picchu and lives at San Miguel Bridge just before passing."</p><p>On 24 July 1911 the farmer and innkeeper Melchor Arteaga led Bingham and Sergeant Carrasco to the site. At the top they found a small hut occupied by Richarte and Alvarez, who were farming the terraces. Richarte's 11-year-old son, Pablito, led Bingham along the ridge to the main ruins, which were mostly covered with vegetation except for the cleared terraces and gardens.</p><p>Bingham was unsure of the site's purpose and concluded that it did not match the description of <a class="enc-link" href="/encyclopedia/vitcos">Vitcos</a>, the <a class="enc-link" href="/encyclopedia/inca-empire">Inca</a> capital he was seeking. He believed that Machu Picchu was the last Inca refuge, but later research placed Vilcabamba at <a class="enc-link" href="/encyclopedia/espiritu-pampa">Espíritu Pampa</a>, as Gene Savoy argued in 1964.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The story of a lost city found by an explorer has shaped how the site is described. It is often called the "Lost City of the <a class="enc-link" href="/encyclopedia/inca-empire">Incas</a>", and Bingham's book of that title, in its edition of 1952, presents him as its finder. The site is one of the most visited places in <a class="enc-link" href="/encyclopedia/peru">Peru</a>, receiving over 1.5 million visitors in 2025, so the title attached to Bingham reaches many people.</p><p>The expeditions also brought disputes. After Bingham's work of 1912, 1914 and 1915, local institutions accused him of legal and cultural malpractice, and rumours arose that artifacts were being smuggled out through <a class="enc-link" href="/encyclopedia/bolivia">Bolivia</a>. The sources state that he removed many artifacts openly and legally under the Civil Code of Peru of 1852, which gave finds to the discoverer except on private land. He took thousands of objects to Yale, supposedly for 18 months. Yale kept them until 2012, arguing that Peru lacked the means to care for them. The dispute turned in part on who held the title of discoverer. In 2010 Yale agreed to return the artifacts, and the last batch was delivered in November 2012. They are exhibited at the <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a> Museum, Casa Concha, in <a class="enc-link" href="/encyclopedia/cusco">Cusco</a>.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Hiram Bingham did not find <a class="enc-link" href="/encyclopedia/machu-picchu">Machu Picchu</a> in the plain sense: local families farmed it, and Agustín Lizárraga left his name there in 1902. Bingham brought it to international attention in 1911, and later told the story as if he alone had found it.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="hiram-bingham-discovered-machu-picchu"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Machu Picchu is built, by the older estimate, as a royal estate for the Inca ruler Pachacuti","o":["1911","1902","2012","1450"],"a":3,"w":"1450: Machu Picchu is built, by the older estimate, as a royal estate for the Inca ruler Pachacuti."},{"p":"Which came first?","q":"","o":["Melchor Arteaga leads Hiram Bingham to the site on 24 July","The site is abandoned around the time of the Spanish conquest, with occupation dated by radiocarbon to between about 1420 and 1530"],"a":1,"w":"1911: Melchor Arteaga leads Hiram Bingham to the site on 24 July · 1530: The site is abandoned around the time of the Spanish conquest, with occupation dated by radiocarbon to between about 1420 and 1530."},{"p":"In which year?","q":"Bingham returns under Yale and the National Geographic Society and clears and excavates the site","o":["1952","1912","1530","2012"],"a":1,"w":"1912: Bingham returns under Yale and the National Geographic Society and clears and excavates the site."},{"p":"Which came first?","q":"","o":["Bingham writes that it is fair to say he discovered Machu Picchu in the sense that Columbus discovered America","Machu Picchu is built, by the older estimate, as a royal estate for the Inca ruler Pachacuti"],"a":1,"w":"1922: Bingham writes that it is fair to say he discovered Machu Picchu in the sense that Columbus discovered America · 1450: Machu Picchu is built, by the older estimate, as a royal estate for the Inca ruler Pachacuti."},{"p":"In which year?","q":"Melchor Arteaga leads Hiram Bingham to the site on 24 July","o":["2012","1912","1911","1922"],"a":2,"w":"1911: Melchor Arteaga leads Hiram Bingham to the site on 24 July."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Alfred M. Bingham, Portrait of an Explorer: Hiram Bingham, Discoverer of Machu Picchu (Iowa State University Press, 1989)</li>
+        <li>Richard Burger (ed.), Machu Picchu: Unveiling the Mystery of the Incas (Yale University Press, 2004)</li>
+        <li>Hermann Buse, Machu Picchu (Universo, 1978)</li>
+        <li>Amy Cox Hall, Framing a Lost City: Science, Photography, and the Making of Machu Picchu (University of Texas Press, 2017)</li>
+        <li>Christopher Heaney, Cradle of gold: the story of Hiram Bingham, a real-life Indiana Jones and the search for Machu Picchu (MacMillan, 2011)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/piltdown-man-was-the-missing-link"><img src="/logos/thumbs/Piltdown%20Man%20was%20the%20missing%20link.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Piltdown Man was the missing link</span><span class="related-card-dates">1912–1953</span></a><a class="related-card" href="/myths/princip-was-eating-a-sandwich-when-he-shot-franz-ferdinand"><img src="/logos/thumbs/Princip%20was%20eating%20a%20sandwich%20when%20he%20shot%20Franz%20Ferdinand.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Princip was eating a sandwich when he shot Franz Ferdinand</span><span class="related-card-dates">28 June 1914</span></a><a class="related-card" href="/myths/rasputin-survived-poison-and-bullets-before-he-drowned"><img src="/logos/thumbs/Rasputin%20survived%20poison%20and%20bullets%20before%20he%20drowned.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Rasputin survived poison and bullets before he drowned</span><span class="related-card-dates">1916</span></a><a class="related-card" href="/myths/the-cottingley-fairies-were-photographed"><img src="/logos/thumbs/The%20Cottingley%20Fairies%20were%20photographed.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Cottingley Fairies were photographed</span><span class="related-card-dates">1917–1920</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/the-protocols-of-the-elders-of-zion"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Protocols%20of%20the%20Elders%20of%20Zion.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Protocols of the Elders of Zion</span><span class="related-card-dates">1902–1903</span></a><a class="related-card" href="/myths/piltdown-man-was-the-missing-link"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Piltdown%20Man%20was%20the%20missing%20link.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Piltdown Man was the missing link</span><span class="related-card-dates">1912–1953</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Hiram Bingham discovered Machu Picchu",slug="hiram-bingham-discovered-machu-picchu",url="https://the-epoch-institute.org/myths/hiram-bingham-discovered-machu-picchu";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Hiram Bingham discovered Machu Picchu on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/hiram-bingham-discovered-machu-picchu #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/hiram-bingham-discovered-machu-picchu"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Hiram Bingham discovered Machu Picchu",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Hiram Bingham discovered Machu Picchu",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

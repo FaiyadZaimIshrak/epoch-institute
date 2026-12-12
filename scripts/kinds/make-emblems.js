@@ -123,6 +123,19 @@ const EMBLEMS = [
   // the title; a letter of the Russian title (Война и мир, Борис Годунов, Чорнобиль) or a character of the original title for
   // the works of East Asia and Tamil Nadu (水滸傳, 影武者, 英雄, 赤壁, 溥儀, 명량, பொன்னியின்). The six public-domain paintings
   // take a crop of themselves (life-emblems.ps1), Guernica, in copyright, its initial.
+  // Myths and Conspiracies (wave myths1, 12 Dec 2026): a myth takes a crop of its own entry's picture, or its subject's
+  // (life-emblems.ps1); a letter where none fits: the hateful forgeries and the denial of the Holocaust (never a picture of
+  // the forgery's pages, of Hitler or of the camps), a fascist salute, a modern statue or keypad, a present-day city. The
+  // letter is the subject's, not the claim's first word; the word itself where it is the subject (危機, 神風, Hindu numerals).
+  ['Betsy Ross made the first American flag', 'B'], ['The blood libel', 'B'], ['The king of Denmark wore the yellow star', 'C'],
+  ['The Chinese word for crisis means danger and opportunity', '危機', 'serif-cjk', 170], ['African civilisations were founded by Hamites', 'H'],
+  ['Old maps warned Here be dragons', 'D'], ['The Hitler Diaries', 'D'], ['Holocaust denial', 'H'], ['May you live in interesting times is a Chinese curse', 'I'],
+  ['Kamikaze pilots were given fuel for one way only', '神風', 'serif-cjk', 170], ['Kumari Kandam was a sunken Tamil continent', 'குமரி', 'Nirmala UI, Latha, sans-serif', 110],
+  ['Lady Godiva rode naked through Coventry', 'G'], ["Mrs O'Leary's cow started the Great Chicago Fire", 'C'], ['Recorded history is a thousand years too long', 'N'],
+  ['Ancient Greek and Roman statues were white', 'P'], ['Three centuries of the Middle Ages never happened', 'P'], ['Polish cavalry charged German tanks', 'K'],
+  ['Others settled New Zealand before the Māori', 'M'], ['The Priory of Sion guarded a secret bloodline', 'S'], ['The Protocols of the Elders of Zion', 'P'],
+  ['The War of the Worlds broadcast caused a mass panic', 'W'], ['Millions of witches were burned in the Middle Ages', 'W'], ['The Romans saluted with an outstretched arm', 'R'],
+  ['The Romans sowed salt over Carthage', 'C'], ['The Chinese reached America in 1421', '1421', null, 120], ['Arabic numerals were invented by the Arabs', '१२३', 'Nirmala UI, Mangal, sans-serif', 150],
   ['Gladiator (2000 film)', 'G'], ['Braveheart', 'B'], ["Schindler's List", 'S'], ['Saving Private Ryan', 'S'], ['300 (film)', '300', null, 150],
   ['Chernobyl (2019 miniseries)', 'Ч'], ['War and Peace', 'В'], ['A Tale of Two Cities', 'T'], ['The Three Musketeers', 'M'], ['Les Misérables', 'M'],
   ['Ivanhoe', 'I'], ['Wolf Hall', 'W'], ['Macbeth', 'M'], ['Julius Caesar (play)', 'J'], ['Henry V (play)', 'H'], ['Richard III (play)', 'R'],

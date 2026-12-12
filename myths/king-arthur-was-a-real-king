@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>King Arthur was a real king: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that King Arthur was a historical king of Britain who fought the Saxons; most specialists now treat him as a legendary figure, and the title of…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="King Arthur was a real king: True or False?">
+<meta property="og:description" content="The claim that King Arthur was a historical king of Britain who fought the Saxons; most specialists now treat him as a legendary figure, and the title of…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/king-arthur-was-a-real-king">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/king-arthur-was-a-real-king.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/king-arthur-was-a-real-king.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/king-arthur-was-a-real-king">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"King Arthur was a real king"}]},{"@type":"Article","headline":"King Arthur was a real king","description":"The claim that King Arthur was a historical king of Britain who fought the Saxons; most specialists now treat him as a legendary figure, and the title of…","url":"https://the-epoch-institute.org/myths/king-arthur-was-a-real-king","mainEntityOfPage":"https://the-epoch-institute.org/myths/king-arthur-was-a-real-king","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"King Arthur was a real king"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/king-arthur-was-a-real-king.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">King Arthur was a real king</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/King%20Arthur%20was%20a%20real%20king.png" alt="King Arthur was a real king" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Legend · Europe</p>
+        <h1 class="profile-detail-name">King Arthur was a real king</h1>
+        <p class="myth-verdict v-unproven"><span class="myth-verdict-k">Verdict</span> <strong>Unproven</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 500–537</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Unproven. No contemporary source names Arthur, the current consensus of specialists holds him to be mythological or folkloric, and the earliest texts call him a war leader, not a king.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a legend about a British ruler of the 5th to 6th century</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">c. 829 in the <a class="enc-link" href="/encyclopedia/historia-brittonum">Historia Brittonum</a>, as a commander of battles; styled a king in c. 1136</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">Arthur, said to have fought the <a class="enc-link" href="/encyclopedia/saxons">Saxons</a> in Sub-Roman <a class="enc-link" href="/encyclopedia/britain">Britain</a>, c. 500 to 537</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">Arthur as the king of Camelot; Arthur as a Roman officer in films; Arthur as a Dark Age warlord; a historical Arthur behind the tales</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The first definite mention of Arthur appears around 828 or 829 in the <a class="enc-link" href="/encyclopedia/historia-brittonum">Historia Brittonum</a>, more than three centuries after the battles it describes, and it calls him a commander of battles, not a king.</li><li>Arthur was first styled a king of the Britons in <a class="enc-link" href="/encyclopedia/geoffrey-of-monmouth">Geoffrey of Monmouth</a>'s Historia Regum Britanniae of about 1136, a work that is largely fictional.</li><li>Since the 21st century the academic consensus rejects a historical Arthur, though some scholars hold that proving he did not exist is as impossible as proving that he did.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p><a class="enc-link" href="/encyclopedia/gildas">Gildas</a>, the 6th-century writer who describes the British victory at Badon, never names Arthur, and the <a class="enc-link" href="/encyclopedia/annales-cambriae">Annales Cambriae</a>, composed in the mid-10th century, are the first to date Badon to 516 and Arthur's death to 537.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">c. 500</span><span class="rf-text">Britons win the Battle of Badon, a victory that <a class="enc-link" href="/encyclopedia/gildas">Gildas</a> describes without naming a leader</span></li><li><span class="rf-year">516</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/annales-cambriae">Annales Cambriae</a> date Badon to this year and place Arthur's death in 537 at Camlann</span></li><li><span class="rf-year">829</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/historia-brittonum">Historia Brittonum</a> names Arthur as commander of battles and lists twelve of his battles</span></li><li><span class="rf-year">1136</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/geoffrey-of-monmouth">Geoffrey of Monmouth</a> styles Arthur a king of the Britons in the Historia Regum Britanniae</span></li><li><span class="rf-year">1191</span><span class="rf-text">The monks of <a class="enc-link" href="/encyclopedia/glastonbury-abbey">Glastonbury Abbey</a> report finding the tomb of <a class="enc-link" href="/encyclopedia/king-arthur">King Arthur</a> and Queen Guinevere</span></li><li><span class="rf-year">1936</span><span class="rf-text">R. G. Collingwood and J. N. L. Myres write that the historicity of Arthur can hardly be called into question</span></li><li><span class="rf-year">1977</span><span class="rf-text">David Dumville argues that there is no historical evidence about Arthur and that he should be rejected from histories</span></li><li><span class="rf-year">2018</span><span class="rf-text">Nicholas J. Higham dismisses all the outstanding claims for a historical Arthur</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim is that <a class="enc-link" href="/encyclopedia/king-arthur">King Arthur</a> was a real ruler of <a class="enc-link" href="/encyclopedia/britain">Britain</a>, a historical king who led the Britons against the invading <a class="enc-link" href="/encyclopedia/saxons">Saxons</a> in the 5th to 6th century, after the end of Roman rule. In its popular forms he holds court at Camelot with his knights of the Round Table, or he appears as a Dark Age warlord, a Roman commander or a leader of Sarmatian cavalry, with the legend of Merlin, Guinevere and the Grail treated as later decoration around a true core. The claim is heard in books, films and games, and in the many places that advertise a link with him, from <a class="enc-link" href="/encyclopedia/tintagel">Tintagel</a> to Glastonbury, and it is often put as a plain question of whether the king of the stories really lived.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The verdict is unproven, with the weight of scholarly opinion against the claim as it is usually put. The historian Guy Halsall reported in 2013 that among the academic community the sceptics had decisively carried the day, and the current consensus of specialists on the period holds Arthur to be a mythological or folkloric figure. Yet Francis Pryor, who dismissed the evidence that Arthur existed, also said that proving he did not exist is as impossible as proving that he did.</p><p>Two parts of the claim can be separated. That Arthur was a king is the weakest part: the earliest texts depict him solely as a warrior or a leader of warriors, and the title of king of the Britons appears first in <a class="enc-link" href="/encyclopedia/geoffrey-of-monmouth">Geoffrey of Monmouth</a>'s work of about 1136. That a war leader of that name lived in the 5th or 6th century has not been shown, and the earliest sources are too late and too uncertain to settle it. The Camelot of the tales belongs to the medieval romances.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The first definite mention of Arthur appears around 828 in the <a class="enc-link" href="/encyclopedia/historia-brittonum">Historia Brittonum</a>, a work attributed to a Welsh ecclesiastic called Nennius, which presents him as a military leader fighting alongside the kings of the Britons against the <a class="enc-link" href="/encyclopedia/saxons">Saxons</a> and lists twelve battles. It was written more than three centuries after the events. <a class="enc-link" href="/encyclopedia/bede">Bede</a>, in his history of about 731, does not mention him, nor does any other surviving work before about 829. The <a class="enc-link" href="/encyclopedia/annales-cambriae">Annales Cambriae</a>, in their earliest version composed in the mid-10th century, give 516 for Badon and 537 for Arthur's death at Camlann. Early Welsh poems also mention a hero called Arthur, among them Y Gododdin, which says of a warrior that he was no Arthur, though these sources are preserved in later manuscripts and cannot be dated with accuracy.</p><p>The step to kingship came later. The historian Nicholas Higham observes that in the central <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a> it was a king's role to head the army, so that it was a small step from commander of battles to a quasi-imperial figure commanding the Welsh kings. William of Malmesbury treated Arthur as historical in 1124, and about 1136 <a class="enc-link" href="/encyclopedia/geoffrey-of-monmouth">Geoffrey of Monmouth</a>, in a pseudo-historical chronicle, made him a king of the Britons and the son of Uther Pendragon. Historians have since proposed a range of real figures behind him, perhaps as a composite character.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>No source from the period names Arthur. <a class="enc-link" href="/encyclopedia/gildas">Gildas</a>, writing in the 6th century in De Excidio et Conquestu Britanniae, describes a British victory over the <a class="enc-link" href="/encyclopedia/saxons">Saxons</a> at the Badonic mount, in the year of his own birth, but names no leader of the battle. He does discuss <a class="enc-link" href="/encyclopedia/ambrosius-aurelianus">Ambrosius Aurelianus</a> as a great scourge of the Saxons. Most scholars accept a date around 500 for Badon, and numerous locations have been proposed. As the <a class="enc-link" href="/encyclopedia/annales-cambriae">Annales Cambriae</a> note, all other sources that name Arthur were written at least 400 years after the events they describe.</p><p>Historians have disagreed about what to make of this. In 1936 Collingwood and Myres wrote that his historicity could hardly be called into question, and in 1971 Leslie Alcock claimed acceptable historical evidence. David Dumville in 1977 took the opposite position, and by 1986 Myres himself said it was inconceivable that Gildas should not have mentioned Arthur's part. In 2018 Higham concluded that there is no historical fire beneath the stories, only highland mist.</p><p>Several candidates have been put forward. Lucius Artorius Castus was a Roman commander in <a class="enc-link" href="/encyclopedia/britain">Britain</a> in the late 2nd or early 3rd century, two to three centuries before the usual period, and the Sarmatian connection built on him rests, critics say, on conjecture and weak evidence. Riothamus, a king of the Britons who crossed into <a class="enc-link" href="/encyclopedia/gaul">Gaul</a> with 12,000 soldiers about 470, was suggested by Geoffrey Ashe. Ambrosius Aurelianus and Artuir mac Áedán have also been proposed, but Artuir was killed in 596, too late for Badon. Andrew Breeze argued in 2015 and 2020 for a historical Arthur, though his conclusions were disputed.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>The silence of <a class="enc-link" href="/encyclopedia/gildas">Gildas</a> and <a class="enc-link" href="/encyclopedia/bede">Bede</a>, together with the lateness of every source that names Arthur, probably means that he held no place in the memory of the writers closest to Badon, though a silence alone cannot show that he did not exist. The likeliest reading is that the name gathered stories over centuries, as Higham's remark about smoke suggests, and that the figure may be a composite of several leaders. Whether a real war leader lies beneath it would remain open, because the sources that could settle it are missing.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>From the 12th century Arthur developed into a legendary figure in what became known as the <a class="enc-link" href="/encyclopedia/matter-of-britain">Matter of Britain</a>, following <a class="enc-link" href="/encyclopedia/geoffrey-of-monmouth">Geoffrey of Monmouth</a>'s influential but largely fictional history. The verse romances of <a class="enc-link" href="/encyclopedia/chretien-de-troyes">Chrétien de Troyes</a> shaped the legends, and his Perceval contains the earliest story of the Grail. The medieval tradition tied Arthur to real places: <a class="enc-link" href="/encyclopedia/tintagel">Tintagel</a> became the place of his conception, <a class="enc-link" href="/encyclopedia/caerleon">Caerleon</a> one of his courts, and in 1191 the monks of <a class="enc-link" href="/encyclopedia/glastonbury-abbey">Glastonbury Abbey</a> reported finding the tomb of Arthur and Guinevere. At Winchester the Great Hall has displayed <a class="enc-link" href="/encyclopedia/king-arthur">King Arthur</a>'s Round Table since at least 1463, although the table dates from the 13th century and was painted for <a class="enc-link" href="/encyclopedia/henry-viii-of-england">Henry VIII</a> in 1522.</p><p>The legend continued in later literature, in <a class="enc-link" href="/encyclopedia/henry-purcell">Henry Purcell</a>'s King Arthur of 1691 and in <a class="enc-link" href="/encyclopedia/mark-twain">Mark Twain</a>'s A Connecticut Yankee in King Arthur's Court of 1889. The Sarmatian theory is the basis of the 2004 film King Arthur, and the Brian David review of 2019 noted that for academics the question of a factual Arthur has been largely banished to popular books, video games and movies, where the claim keeps its appeal.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em><a class="enc-link" href="/encyclopedia/king-arthur">King Arthur</a> is said to have been a real king who fought the <a class="enc-link" href="/encyclopedia/saxons">Saxons</a> in the 5th to 6th century. No source from the period names him, the earliest mentions come centuries later, and most specialists now treat him as legendary, though his non-existence cannot be proved.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="king-arthur-was-a-real-king"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Historia Brittonum names Arthur as commander of battles and lists twelve of his battles","o":["516","829","1977","1136"],"a":1,"w":"829: The Historia Brittonum names Arthur as commander of battles and lists twelve of his battles."},{"p":"Which came first?","q":"","o":["The Annales Cambriae date Badon to this year and place Arthur's death in 537 at Camlann","The Historia Brittonum names Arthur as commander of battles and lists twelve of his battles"],"a":0,"w":"516: The Annales Cambriae date Badon to this year and place Arthur's death in 537 at Camlann · 829: The Historia Brittonum names Arthur as commander of battles and lists twelve of his battles."},{"p":"In which year?","q":"Nicholas J. Higham dismisses all the outstanding claims for a historical Arthur","o":["829","2018","1936","1136"],"a":1,"w":"2018: Nicholas J. Higham dismisses all the outstanding claims for a historical Arthur."},{"p":"Which came first?","q":"","o":["The monks of Glastonbury Abbey report finding the tomb of King Arthur and Queen Guinevere","R. G. Collingwood and J. N. L. Myres write that the historicity of Arthur can hardly be called into question"],"a":0,"w":"1191: The monks of Glastonbury Abbey report finding the tomb of King Arthur and Queen Guinevere · 1936: R. G. Collingwood and J. N. L. Myres write that the historicity of Arthur can hardly be called into question."},{"p":"In which year?","q":"Geoffrey of Monmouth styles Arthur a king of the Britons in the Historia Regum Britanniae","o":["829","1136","516","1977"],"a":1,"w":"1136: Geoffrey of Monmouth styles Arthur a king of the Britons in the Historia Regum Britanniae."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Leslie Alcock, Arthur's Britain: History and Archaeology, AD 367–634 (Penguin, 1971)</li>
+        <li>O. J. Padel, Arthur (supp. fl. in or before 6th cent.) (Oxford University Press, 2007)</li>
+        <li>O. J. Padel, Arthur (Blackwell Publishing, 2014)</li>
+        <li>Guy Halsall, Worlds of Arthur: Facts and Fictions of the Dark Ages (Oxford University Press, 2014)</li>
+        <li>Rachel Bromwich (ed.), The Arthur of the Welsh: the Arthurian legend in medieval Welsh literature (Univ. of Wales Press, 1999)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/the-middle-ages-were-the-dark-ages"><img src="/logos/thumbs/The%20Middle%20Ages%20were%20the%20Dark%20Ages.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Middle Ages were the Dark Ages</span><span class="related-card-dates">c. 5th–15th centuries</span></a><a class="related-card" href="/myths/medieval-people-believed-the-earth-was-flat"><img src="/logos/thumbs/Medieval%20people%20believed%20the%20Earth%20was%20flat.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Medieval people believed the Earth was flat</span><span class="related-card-dates">c. 600–1500</span></a><a class="related-card" href="/myths/three-centuries-of-the-middle-ages-never-happened"><img src="/logos/thumbs/Three%20centuries%20of%20the%20Middle%20Ages%20never%20happened.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Three centuries of the Middle Ages never happened</span><span class="related-card-dates">614–911</span></a><a class="related-card" href="/myths/the-council-of-nicaea-chose-the-books-of-the-bible"><img src="/logos/thumbs/The%20Council%20of%20Nicaea%20chose%20the%20books%20of%20the%20Bible.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Council of Nicaea chose the books of the Bible</span><span class="related-card-dates">325</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/the-council-of-nicaea-chose-the-books-of-the-bible"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Council%20of%20Nicaea%20chose%20the%20books%20of%20the%20Bible.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Council of Nicaea chose the books of the Bible</span><span class="related-card-dates">325</span></a><a class="related-card" href="/myths/the-middle-ages-were-the-dark-ages"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Middle%20Ages%20were%20the%20Dark%20Ages.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Middle Ages were the Dark Ages</span><span class="related-card-dates">c. 5th–15th centuries</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="King Arthur was a real king",slug="king-arthur-was-a-real-king",url="https://the-epoch-institute.org/myths/king-arthur-was-a-real-king";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring King Arthur was a real king on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/king-arthur-was-a-real-king #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/king-arthur-was-a-real-king"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"King Arthur was a real king",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"King Arthur was a real king",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

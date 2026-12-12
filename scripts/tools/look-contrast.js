@@ -9,6 +9,8 @@ const P = {
  'illum-l': {bg:'#f3e9cf',surface:'#e9dcba',border:'#c9b27e',field:'#8a7340',text:'#2b1d10',muted:'#63502b',gold:'#8c2f14',goldL:'#6f230e',error:'#a81f12',success:'#2f6b45'},
  'marble-d': {bg:'#13110e',surface:'#1c1915',border:'#39322a',field:'#7b6d59',text:'#ece6da',muted:'#a19785',gold:'#dfa867',goldL:'#f0c896',error:'#dc5f4c',success:'#5fa57c'},
  'marble-l': {bg:'#f3f2ef',surface:'#e7e5e0',border:'#c3bfb6',field:'#827d75',text:'#22201d',muted:'#59554e',gold:'#1d6657',goldL:'#155043',error:'#b3261e',success:'#2a6e4a'},
+ 'ny-d': {bg:'#0a0915',surface:'#131126',border:'#2d2949',field:'#6b6593',text:'#f3eee4',muted:'#a9a3c2',gold:'#e3c16c',goldL:'#f5dca0',error:'#e8705f',success:'#63b183'},
+ 'ny-l': {bg:'#f7f3ea',surface:'#ede6d6',border:'#cbbf9f',field:'#857a5f',text:'#1d1826',muted:'#555064',gold:'#7a5508',goldL:'#634404',error:'#b3261e',success:'#2a6e4a'},
  'hc-d': {bg:'#000000',surface:'#0e0e0e',border:'#5c5c5c',field:'#9a9a9a',text:'#ffffff',muted:'#d0d0d0',gold:'#ffd75e',goldL:'#ffe89a',error:'#ff7b6b',success:'#6fdc9a'},
  'hc-l': {bg:'#ffffff',surface:'#f3f3f3',border:'#767676',field:'#595959',text:'#000000',muted:'#333333',gold:'#5a3d00',goldL:'#4a3200',error:'#a30f05',success:'#0f5a30'},
 };

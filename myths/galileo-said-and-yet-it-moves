@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Galileo said And yet it moves: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Galileo is said to have muttered 'And yet it moves' after the Inquisition made him recant in 1633; the phrase is likely apocryphal, first printed in…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Galileo said And yet it moves: True or False?">
+<meta property="og:description" content="Galileo is said to have muttered 'And yet it moves' after the Inquisition made him recant in 1633; the phrase is likely apocryphal, first printed in…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/galileo-said-and-yet-it-moves">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/galileo-said-and-yet-it-moves.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/galileo-said-and-yet-it-moves.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/galileo-said-and-yet-it-moves">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Galileo said And yet it moves"}]},{"@type":"Article","headline":"Galileo said And yet it moves","description":"Galileo is said to have muttered 'And yet it moves' after the Inquisition made him recant in 1633; the phrase is likely apocryphal, first printed in…","url":"https://the-epoch-institute.org/myths/galileo-said-and-yet-it-moves","mainEntityOfPage":"https://the-epoch-institute.org/myths/galileo-said-and-yet-it-moves","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Galileo said And yet it moves"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/galileo-said-and-yet-it-moves.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Galileo said And yet it moves</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Galileo%20said%20And%20yet%20it%20moves.png" alt="Galileo said And yet it moves" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Quotation · Europe</p>
+        <h1 class="profile-detail-name">Galileo said And yet it moves</h1>
+        <p class="myth-verdict v-unproven"><span class="myth-verdict-k">Verdict</span> <strong>Unproven</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1633</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Unproven. No contemporary record gives the phrase, and it is likely apocryphal, but nothing proves that <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a> never said it.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a misattributed or legendary quotation about <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a>'s trial</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">in English print in 1757, in Giuseppe Baretti's The Italian Library</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo Galilei</a> (1564–1642) and his recantation before the <a class="enc-link" href="/encyclopedia/roman-inquisition">Roman Inquisition</a> in 1633</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">Eppur si muove; E pur si muove; And yet it moves; Still it moves</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The earliest biography of <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a>, written by his disciple Vincenzo Viviani in 1655–1656, does not mention the phrase, and the records of his trial do not cite it.</li><li>The phrase was first reported in English print in 1757, more than a century after <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a>'s death, and is likely apocryphal.</li><li>A painting said to date from about 1643 seemed to show the phrase in circulation early, but many art experts doubt that it was painted before the nineteenth century.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In 1911 the words E pur si muove were found on a painting dated 1643 or 1645, within a year or two of <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a>'s death. It proved to be nearly identical to a painting made in 1837 by Eugene van Maldeghem, and its whereabouts is now unknown.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1633</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/roman-inquisition">Roman Inquisition</a> forces <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a> to recant his claims about the Copernican model of the Solar System</span></li><li><span class="rf-year">1642</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a> dies</span></li><li><span class="rf-year">1655</span><span class="rf-text">Vincenzo Viviani writes the earliest biography of <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a>, which does not mention the phrase</span></li><li><span class="rf-year">1757</span><span class="rf-text">Giuseppe Baretti reports the phrase in English print in The Italian Library</span></li><li><span class="rf-year">1761</span><span class="rf-text">The book becomes widely published in Querelles Littéraires</span></li><li><span class="rf-year">1837</span><span class="rf-text">Eugene van Maldeghem paints a picture nearly identical to the later van Belle painting</span></li><li><span class="rf-year">1911</span><span class="rf-text">The words E pur si muove are found on a painting acquired by the collector Jules van Belle of Roeselare, <a class="enc-link" href="/encyclopedia/belgium">Belgium</a></span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>Eppur si muove, or E pur si muove, is an Italian phrase meaning 'And yet it moves' or 'Although it does move'. It is commonly attributed to the Italian physicist and astronomer <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo Galilei</a> (1564–1642). According to popular legend, Galileo muttered it in 1633, after the <a class="enc-link" href="/encyclopedia/roman-inquisition">Roman Inquisition</a> had forced him to recant his claims. The phrase is told as his private refusal to accept what he had just been made to say. It is heard in English and in the original Italian as a stock example of an individual's stubborn belief in the truth against authority, and the Italian words are often quoted without any account of where they come from.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The story is likely apocryphal, but it is unproven rather than disproved. The setting is real: the <a class="enc-link" href="/encyclopedia/catholic-church">Catholic Church</a> persecuted <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a> for promoting the Copernican model, in which the Earth moves around the Sun, which contradicted the orthodoxy that the Earth remained fixed in the centre of the universe, and the <a class="enc-link" href="/encyclopedia/roman-inquisition">Roman Inquisition</a> forced him to recant. What is missing is any contemporary record of the words. The earliest biography of Galileo, by his disciple Vincenzo Viviani in 1655–1656, does not mention the phrase, and the records of his trial do not cite it. Some authors say it would have been imprudent for Galileo to have said such a thing before the Inquisition. The date and place in the usual telling (1633, at the recantation) are therefore not supported by any early source, while the claim that he said it at some time cannot be shown false.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The first report of the event in English print came in 1757, in Giuseppe Baretti's book The Italian Library. Baretti wrote that the moment <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a> was set at liberty, he looked up to the sky and down to the ground and, stamping with his foot in a contemplative mood, said 'Eppur si muove, that is, still it moves', meaning the Earth. The book became widely published in Querelles Littéraires in 1761. This is more than a century after Galileo's death in 1642. It is not recorded who first told the story or why. According to Stephen Hawking, some historians believe the episode might have happened when Galileo was moved from house arrest under the watch of Archbishop Ascanio Piccolomini to another home in the hills above <a class="enc-link" href="/encyclopedia/florence">Florence</a>. That home was also his own, the Villa Il Gioiello, in <a class="enc-link" href="/encyclopedia/arcetri">Arcetri</a>. This is a suggestion about when he might have said it, not a record that he did.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The evidence of the period is mostly an absence. Viviani's biography of 1655–1656, the earliest life of <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a>, does not mention the phrase, and the records of the trial do not cite it. The one object that seemed to fill the gap is a painting. In 1911 the words E pur si muove were found on a painting that had just been acquired by an art collector, Jules van Belle of Roeselare, <a class="enc-link" href="/encyclopedia/belgium">Belgium</a>. It is dated 1643 or 1645 (the last digit is partly obscured), within a year or two of Galileo's death. The signature is unclear, but van Belle attributed it to the seventeenth-century Spanish painter <a class="enc-link" href="/encyclopedia/bartolome-esteban-murillo">Bartolomé Esteban Murillo</a>. If genuine, it would show that some version of the anecdote was in circulation immediately after Galileo died, when many who had known him were alive to attest to it, and had circulated for over a century before it was printed. However, the painting, whose whereabouts is currently unknown, was found to be nearly identical to one painted in 1837 by Eugene van Maldeghem. Basing their opinions on its style, many art experts doubt that it was painted by Murillo, or even before the nineteenth century.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>No source records <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a> saying the words, and the likeliest reading is that the phrase is a later legend, because the early biography and the trial records are silent and the painting that seemed to date it to 1643 is doubted. The story would also have fitted what readers already knew of his clash with the Church, which may help to explain why it was told. He may well have said something of the kind in private, since no record would be expected of a muttered remark, and for that reason the question probably stays open.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The phrase has outlived its doubtful origin as a short way of saying that a fact does not depend on what authority declares. It is quoted in Italian as it stands, and in English as 'And yet it moves' or 'Still it moves'. It has also passed into the language of institutions: <a class="enc-link" href="/encyclopedia/united-states">United States</a> Supreme Court Justice Antonin Scalia gave an 'E pur si muove' award to district court judges whose opinions were overturned by appellate courts but later vindicated by the Supreme Court. The legend is first known in writing a century after his death. The 1911 painting shows how readily a picture of the scene could be taken for early proof: it appeared to push the anecdote back to the years just after his death, until its likeness to a painting of 1837 was noticed. Other portrayals in books, plays or films are not recorded here.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>'And yet it moves' is said to be <a class="enc-link" href="/encyclopedia/galileo-galilei">Galileo</a>'s muttered answer to the Inquisition in 1633. Viviani's early biography and the trial records do not mention it, and it was first printed in English in 1757. It is likely apocryphal but not disproved.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="galileo-said-and-yet-it-moves"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Galileo dies","o":["1911","1642","1655","1837"],"a":1,"w":"1642: Galileo dies."},{"p":"Which came first?","q":"","o":["The words E pur si muove are found on a painting acquired by the collector Jules van Belle of Roeselare, Belgium","The Roman Inquisition forces Galileo to recant his claims about the Copernican model of the Solar System"],"a":1,"w":"1911: The words E pur si muove are found on a painting acquired by the collector Jules van Belle of Roeselare, Belgium · 1633: The Roman Inquisition forces Galileo to recant his claims about the Copernican model of the Solar System."},{"p":"In which year?","q":"The book becomes widely published in Querelles Littéraires","o":["1633","1837","1655","1761"],"a":3,"w":"1761: The book becomes widely published in Querelles Littéraires."},{"p":"Which came first?","q":"","o":["The Roman Inquisition forces Galileo to recant his claims about the Copernican model of the Solar System","The book becomes widely published in Querelles Littéraires"],"a":0,"w":"1633: The Roman Inquisition forces Galileo to recant his claims about the Copernican model of the Solar System · 1761: The book becomes widely published in Querelles Littéraires."},{"p":"In which year?","q":"The words E pur si muove are found on a painting acquired by the collector Jules van Belle of Roeselare, Belgium","o":["1642","1911","1633","1761"],"a":1,"w":"1911: The words E pur si muove are found on a painting acquired by the collector Jules van Belle of Roeselare, Belgium."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>J. J. Fahie, Memorials of Galileo (1564–1642) (The Courier Press, 1929)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/shah-jahan-cut-off-the-hands-of-the-taj-mahals-builders"><img src="/logos/thumbs/Shah%20Jahan%20cut%20off%20the%20hands%20of%20the%20Taj%20Mahal's%20builders.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Shah Jahan cut off the hands of the Taj Mahal's builders</span><span class="related-card-dates">1631–1653</span></a><a class="related-card" href="/myths/louis-xiv-said-i-am-the-state"><img src="/logos/thumbs/Louis%20XIV%20said%20I%20am%20the%20state.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Louis XIV said I am the state</span><span class="related-card-dates">1655</span></a><a class="related-card" href="/myths/pocahontas-saved-john-smith-for-love"><img src="/logos/thumbs/Pocahontas%20saved%20John%20Smith%20for%20love.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Pocahontas saved John Smith for love</span><span class="related-card-dates">1607–1617</span></a><a class="related-card" href="/myths/an-apple-fell-on-newtons-head"><img src="/logos/thumbs/An%20apple%20fell%20on%20Newton's%20head.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">An apple fell on Newton's head</span><span class="related-card-dates">1666–1687</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/shah-jahan-cut-off-the-hands-of-the-taj-mahals-builders"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Shah%20Jahan%20cut%20off%20the%20hands%20of%20the%20Taj%20Mahal's%20builders.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Shah Jahan cut off the hands of the Taj Mahal's builders</span><span class="related-card-dates">1631–1653</span></a><a class="related-card" href="/myths/louis-xiv-said-i-am-the-state"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Louis%20XIV%20said%20I%20am%20the%20state.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Louis XIV said I am the state</span><span class="related-card-dates">1655</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Galileo said And yet it moves",slug="galileo-said-and-yet-it-moves",url="https://the-epoch-institute.org/myths/galileo-said-and-yet-it-moves";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Galileo said And yet it moves on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/galileo-said-and-yet-it-moves #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/galileo-said-and-yet-it-moves"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Galileo said And yet it moves",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Galileo said And yet it moves",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

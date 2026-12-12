@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Salieri poisoned Mozart: True or False? Origins, Evidence and Legacy</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that the composer Antonio Salieri poisoned Mozart in 1791 is false: Mozart's symptoms did not indicate poisoning.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Salieri poisoned Mozart: True or False? Origins, Evidence and Legacy">
+<meta property="og:description" content="The claim that the composer Antonio Salieri poisoned Mozart in 1791 is false: Mozart's symptoms did not indicate poisoning.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/salieri-poisoned-mozart">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/salieri-poisoned-mozart.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/salieri-poisoned-mozart.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/salieri-poisoned-mozart">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Salieri poisoned Mozart"}]},{"@type":"Article","headline":"Salieri poisoned Mozart","description":"The claim that the composer Antonio Salieri poisoned Mozart in 1791 is false: Mozart's symptoms did not indicate poisoning.","url":"https://the-epoch-institute.org/myths/salieri-poisoned-mozart","mainEntityOfPage":"https://the-epoch-institute.org/myths/salieri-poisoned-mozart","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Salieri poisoned Mozart"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/salieri-poisoned-mozart.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Salieri poisoned Mozart</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Salieri%20poisoned%20Mozart.png" alt="Salieri poisoned Mozart" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Conspiracy theory · Europe</p>
+        <h1 class="profile-detail-name">Salieri poisoned Mozart</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1791</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. The symptoms Mozart showed did not indicate poisoning, and nothing in the record shows Salieri as his enemy in his last months.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a conspiracy theory about a composer's death</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">a rumour recorded by 1824, three decades after Mozart's death in <a class="enc-link" href="/encyclopedia/vienna">Vienna</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">the death of <a class="enc-link" href="/encyclopedia/wolfgang-amadeus-mozart">Wolfgang Amadeus Mozart</a> in <a class="enc-link" href="/encyclopedia/vienna">Vienna</a>, 5 December 1791</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/alexander-pushkin">Pushkin</a>'s play Mozart and Salieri; Peter Shaffer's play Amadeus; the 1984 film Amadeus; a jealous-rival story told of the two composers</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The rumour that Salieri poisoned Mozart began decades after Mozart's death in 1791, and the symptoms of his last illness did not indicate poisoning.</li><li>Mozart's last surviving letter says Salieri attended The Magic Flute and cried &quot;Bravo!&quot; or &quot;Bello!&quot; at every piece, and after Mozart's death Salieri taught his son.</li><li>The story lasts mainly through fiction: <a class="enc-link" href="/encyclopedia/alexander-pushkin">Pushkin</a>'s play of 1832, Peter Shaffer's Amadeus of 1979 and the film of 1984.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In his last surviving letter, of 14 October 1791, Mozart told his wife that Salieri had attended The Magic Flute and cried &quot;Bravo!&quot; or &quot;Bello!&quot; at every piece.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1781</span><span class="rf-text">Mozart writes in December that &quot;the only one who counts in the Emperor's eyes is Salieri&quot;</span></li><li><span class="rf-year">1788</span><span class="rf-text">Salieri, newly appointed <a class="enc-link" href="/encyclopedia/kapellmeister">Kapellmeister</a>, chooses to revive Mozart's Figaro instead of a new opera of his own</span></li><li><span class="rf-year">1791</span><span class="rf-text">Mozart writes to his wife on 14 October that Salieri attended The Magic Flute and cried &quot;Bravo!&quot; at every piece</span></li><li><span class="rf-year">1791</span><span class="rf-text">Mozart dies at his home in <a class="enc-link" href="/encyclopedia/vienna">Vienna</a> on 5 December, aged 35</span></li><li><span class="rf-year">1798</span><span class="rf-text">Niemetschek's biography prints Constanze's account that Mozart said he felt he had been poisoned</span></li><li><span class="rf-year">1824</span><span class="rf-text">Dr Eduard Guldener von Lobes answers the rumour that Salieri poisoned Mozart in a letter to Giuseppe Carpani</span></li><li><span class="rf-year">1832</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/alexander-pushkin">Pushkin</a>'s play Mozart and Salieri dramatises the rumour</span></li><li><span class="rf-year">1979</span><span class="rf-text">Peter Shaffer's play Amadeus makes Salieri Mozart's secret enemy, and the film of 1984 follows</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim is that <a class="enc-link" href="/encyclopedia/antonio-salieri">Antonio Salieri</a>, an Italian composer at the <a class="enc-link" href="/encyclopedia/vienna">Vienna</a> court, poisoned his younger colleague <a class="enc-link" href="/encyclopedia/wolfgang-amadeus-mozart">Wolfgang Amadeus Mozart</a>, who died on 5 December 1791 at the age of 35. It is usually told as a story of professional jealousy: a successful but lesser composer, unable to bear the talent of a rival, kills him. It is heard chiefly through fiction. <a class="enc-link" href="/encyclopedia/alexander-pushkin">Alexander Pushkin</a>'s short play Mozart and Salieri (1832) dramatised it, and Peter Shaffer's play Amadeus (1979) and the film of 1984 carried it to a far larger public. In these versions Salieri appears as the jealous destroyer of Mozart at the court of Joseph II.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>False. The sources give three points. First, Mozart's illness did not show the symptoms of poisoning; the rumour has been disproved on that ground. Second, the cause of his death is not settled, but the explanations historians discuss are diseases and treatments, among them an epidemic illness then affecting many people in <a class="enc-link" href="/encyclopedia/vienna">Vienna</a>, rheumatic fever and subdural haematoma, not murder. Third, the claim of a murderous rivalry is not borne out by the record of the two men. There was some friction, but it was ordinary professional competition, and scholars of both composers do not take Salieri as the instigator of Mozart's death.</p><p>One part of the story is true in a limited way. Mozart himself is reported to have said, in his last weeks, that he felt he had been poisoned. That report is considered below, and it names no suspect in the sources.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The rumour is not recorded in Mozart's lifetime. The earliest evidence in the sources is from 1824, when Dr Eduard Guldener von Lobes, a former public health official in <a class="enc-link" href="/encyclopedia/vienna">Vienna</a>, wrote to the author and journalist Giuseppe Carpani, replying to the rumour that Salieri had poisoned Mozart. Guldener called the accusation a "horrible calumny". Carpani published his report with the letter appended. One of the lists of misconceptions places the origin of the rumour soon after Salieri's death; the sources do not agree on the exact order, and the earliest firm date they give is 1824.</p><p>Two things lay behind it. Mozart and his father Leopold wrote in their letters that cabals of Italians led by Salieri obstructed Mozart's chances of posts and of staging his operas, so a story of enmity had a basis in the composers' own words. And in the account of his widow Constanze, printed in Niemetschek's biography of 1798, Mozart told her during the drive in the Prater that he was sure he had been poisoned. Salieri was greatly affected by the accusations and by the widespread belief that he had contributed to Mozart's death, which contributed to his nervous breakdowns in later life. <a class="enc-link" href="/encyclopedia/alexander-pushkin">Pushkin</a>'s play of 1832 gave the rumour its first lasting literary form.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>On the illness, the primary evidence is small. The historian William Stafford described Mozart's medical history as an inverted pyramid: a small body of primary documentation supports a large body of secondary writing, and the whole eyewitness testimony would not cover ten pages. The parish register gives the cause of death as "severe miliary fever", which is not the name of an actual disease. From 20 November 1791 Mozart was bedridden, with swelling, pain and vomiting. Guldener, who had been in touch with Mozart's doctors Sallaba and Closset, recalled a rheumatic and inflammatory fever then general in <a class="enc-link" href="/encyclopedia/vienna">Vienna</a>. In 2009 Zegers, Weigl and Steptoe studied deaths in Vienna around the time and found deaths from oedema markedly increased among younger men in the weeks around Mozart's death; they judged his last illness consistent with a streptococcal infection. Other proposals include rheumatic fever (Fitzgerald, Mackowiak and Zaslaw, 2000), subdural haematoma (1994), trichinosis (2001) and antimony taken in patent medicines. None of them is poisoning by another person.</p><p>On the rivalry, the record shows friction and also goodwill. In 1781 Mozart wrote that Salieri counted for most with the Emperor, and in 1783 he accused Salieri of trickery. But in 1788 Salieri revived Figaro rather than stage a new opera of his own, in 1790 he took three Mozart masses to the coronation festivities of <a class="enc-link" href="/encyclopedia/leopold-ii-holy-roman-emperor">Leopold II</a>, and in October 1791 he applauded The Magic Flute. Otto Jahn wrote in 1856 that Salieri was among those present at Mozart's funeral, and Salieri afterwards taught Mozart's son Franz Xaver.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>Whom Mozart suspected when he spoke of poison is probably unknowable, since the report comes from Constanze's recollection, printed years later. The likeliest reading is that it records the fear of a sick man, not knowledge of a crime: he is also reported to have said, after the successful premiere of his cantata, that he had been ill to have had such an idea. Cliff Eisen notes that the posthumous testimony was prompted by complicated motives, personal and financial, and that it may not be accurate, so it would be unsafe to build a charge against any named person on it.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The story lives almost wholly in fiction. <a class="enc-link" href="/encyclopedia/alexander-pushkin">Pushkin</a>'s Mozart and Salieri (1832) was later used by <a class="enc-link" href="/encyclopedia/nikolai-rimsky-korsakov">Nikolai Rimsky-Korsakov</a> as the libretto of an opera. Peter Shaffer wrote Amadeus in 1979, inspired by Pushkin; it opened at the National <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> in <a class="enc-link" href="/encyclopedia/london">London</a> that year with Paul Scofield as Salieri and Simon Callow as Mozart, and the Broadway production of 1980 ran for 1,181 performances. The 1984 film followed. In the play an old Salieri confesses that he was Mozart's enemy all along, and Mozart collapses and dies. Shaffer used artistic licence, and the idea of Salieri as the instigator of Mozart's demise is not taken seriously by scholars of the two men's lives and careers. Scholars including Cairns and Robbins Landon criticised the play's picture of Mozart, Constanze and Salieri; Robbins Landon wrote that it might be hard to dissuade the public from the view of Mozart as "a divinely gifted drunken lout, pursued by a vengeful Salieri". The play also gives Salieri a failed old age. In fact he was <a class="enc-link" href="/encyclopedia/kapellmeister">Kapellmeister</a> for thirty-six years and a sought-after teacher, though he did attempt suicide in November 1823 and suffered dementia for the last year and a half of his life. His music was largely forgotten from the 19th century until the late 20th century.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The claim that <a class="enc-link" href="/encyclopedia/antonio-salieri">Antonio Salieri</a> poisoned Mozart in 1791 is false. Mozart's symptoms did not indicate poisoning, and the record shows rivalry and respect, not murder. The rumour appears by 1824 and lasts through <a class="enc-link" href="/encyclopedia/alexander-pushkin">Pushkin</a>'s play, Shaffer's Amadeus and the 1984 film.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="salieri-poisoned-mozart"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Niemetschek's biography prints Constanze's account that Mozart said he felt he had been poisoned","o":["1979","1791","1798","1788"],"a":2,"w":"1798: Niemetschek's biography prints Constanze's account that Mozart said he felt he had been poisoned."},{"p":"Which came first?","q":"","o":["Peter Shaffer's play Amadeus makes Salieri Mozart's secret enemy, and the film of 1984 follows","Mozart dies at his home in Vienna on 5 December, aged 35"],"a":1,"w":"1979: Peter Shaffer's play Amadeus makes Salieri Mozart's secret enemy, and the film of 1984 follows · 1791: Mozart dies at his home in Vienna on 5 December, aged 35."},{"p":"In which year?","q":"Salieri, newly appointed Kapellmeister, chooses to revive Mozart's Figaro instead of a new opera of his own","o":["1824","1788","1781","1791"],"a":1,"w":"1788: Salieri, newly appointed Kapellmeister, chooses to revive Mozart's Figaro instead of a new opera of his own."},{"p":"Which came first?","q":"","o":["Mozart writes to his wife on 14 October that Salieri attended The Magic Flute and cried \"Bravo!\" at every piece","Dr Eduard Guldener von Lobes answers the rumour that Salieri poisoned Mozart in a letter to Giuseppe Carpani"],"a":0,"w":"1791: Mozart writes to his wife on 14 October that Salieri attended The Magic Flute and cried \"Bravo!\" at every piece · 1824: Dr Eduard Guldener von Lobes answers the rumour that Salieri poisoned Mozart in a letter to Giuseppe Carpani."},{"p":"In which year?","q":"Pushkin's play Mozart and Salieri dramatises the rumour","o":["1824","1788","1832","1791"],"a":2,"w":"1832: Pushkin's play Mozart and Salieri dramatises the rumour."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Piero Melograni, Wolfgang Amadeus Mozart (University of Chicago Press, 2007)</li>
+        <li>Julian Rushton, Mozart (Oxford University Press, 2006)</li>
+        <li>Simon P. Keefe (ed.), Mozart Studies (Cambridge University Press, 2006)</li>
+        <li>Herrmann Abert, W. A. Mozart (Yale University Press, 2007)</li>
+        <li>Otto Erich Deutsch, Mozart: A Documentary Biography (Stanford University Press, 1965)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/napoleons-soldiers-shot-off-the-sphinxs-nose"><img src="/logos/thumbs/Napoleon's%20soldiers%20shot%20off%20the%20Sphinx's%20nose.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon's soldiers shot off the Sphinx's nose</span><span class="related-card-dates">1798–1801</span></a><a class="related-card" href="/myths/the-romans-saluted-with-an-outstretched-arm"><img src="/logos/thumbs/The%20Romans%20saluted%20with%20an%20outstretched%20arm.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Romans saluted with an outstretched arm</span><span class="related-card-dates">1784–1945</span></a><a class="related-card" href="/myths/african-civilisations-were-founded-by-hamites"><img src="/logos/thumbs/African%20civilisations%20were%20founded%20by%20Hamites.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">African civilisations were founded by Hamites</span><span class="related-card-dates">1799 to the 1960s</span></a><a class="related-card" href="/myths/napoleon-was-unusually-short"><img src="/logos/thumbs/Napoleon%20was%20unusually%20short.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon was unusually short</span><span class="related-card-dates">1799–1821</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/the-romans-saluted-with-an-outstretched-arm"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Romans%20saluted%20with%20an%20outstretched%20arm.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Romans saluted with an outstretched arm</span><span class="related-card-dates">1784–1945</span></a><a class="related-card" href="/myths/napoleons-soldiers-shot-off-the-sphinxs-nose"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Napoleon's%20soldiers%20shot%20off%20the%20Sphinx's%20nose.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Napoleon's soldiers shot off the Sphinx's nose</span><span class="related-card-dates">1798–1801</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Salieri poisoned Mozart",slug="salieri-poisoned-mozart",url="https://the-epoch-institute.org/myths/salieri-poisoned-mozart";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Salieri poisoned Mozart on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/salieri-poisoned-mozart #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/salieri-poisoned-mozart"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Salieri poisoned Mozart",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Salieri poisoned Mozart",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

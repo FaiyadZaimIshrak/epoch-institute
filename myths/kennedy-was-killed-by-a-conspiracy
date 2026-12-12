@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Kennedy was killed by a conspiracy: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that President Kennedy was killed in 1963 by a plot, not by Lee Harvey Oswald alone, rests on a 1979 House committee finding that later review…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Kennedy was killed by a conspiracy: True or False?">
+<meta property="og:description" content="The claim that President Kennedy was killed in 1963 by a plot, not by Lee Harvey Oswald alone, rests on a 1979 House committee finding that later review…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/kennedy-was-killed-by-a-conspiracy">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/kennedy-was-killed-by-a-conspiracy.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/kennedy-was-killed-by-a-conspiracy.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/kennedy-was-killed-by-a-conspiracy">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Kennedy was killed by a conspiracy"}]},{"@type":"Article","headline":"Kennedy was killed by a conspiracy","description":"The claim that President Kennedy was killed in 1963 by a plot, not by Lee Harvey Oswald alone, rests on a 1979 House committee finding that later review…","url":"https://the-epoch-institute.org/myths/kennedy-was-killed-by-a-conspiracy","mainEntityOfPage":"https://the-epoch-institute.org/myths/kennedy-was-killed-by-a-conspiracy","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Kennedy was killed by a conspiracy"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/kennedy-was-killed-by-a-conspiracy.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Kennedy was killed by a conspiracy</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Kennedy%20was%20killed%20by%20a%20conspiracy.png" alt="Kennedy was killed by a conspiracy" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Conspiracy theory · Americas</p>
+        <h1 class="profile-detail-name">Kennedy was killed by a conspiracy</h1>
+        <p class="myth-verdict v-unproven"><span class="myth-verdict-k">Verdict</span> <strong>Unproven</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">22 November 1963</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Unproven. The Warren Commission found Oswald acted alone; the House Select Committee on Assassinations in 1979 found a conspiracy probable on acoustic evidence later judged flawed; the Justice Department then found no persuasive evidence of one.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a conspiracy theory about the assassination of a <a class="enc-link" href="/encyclopedia/united-states">United States</a> president</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">within days of the shooting in Dallas in November 1963; in print from December 1963</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">the assassination of <a class="enc-link" href="/encyclopedia/john-f-kennedy">John F. Kennedy</a> in Dallas, <a class="enc-link" href="/encyclopedia/texas">Texas</a>, on 22 November 1963</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">a second gunman on the grassy knoll; the CIA, the Mafia or Cuban exiles behind it; the 'magic bullet'; suspicious deaths of witnesses; the film <a class="enc-link" href="/encyclopedia/john-f-kennedy">JFK</a></span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Warren Commission concluded in 1964 that Lee Harvey Oswald acted alone and that no credible evidence supported a conspiracy.</li><li>In 1979 the House Select Committee on Assassinations agreed that Oswald fired at Kennedy but called a conspiracy probable; its chief reason, an acoustic analysis of a police radio recording, was later found to be seriously flawed.</li><li>No plot by any named group has been established, though it is documented that the CIA withheld information about Oswald from the investigators.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The lawyer Vincent Bugliosi estimated that 42 groups, 82 assassins and 214 individuals had been accused at one time or another in the various conspiracy scenarios.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1963</span><span class="rf-text">President Kennedy is shot in an open car in Dallas on 22 November; Lee Harvey Oswald is arrested and, on 24 November, shot dead by Jack Ruby</span></li><li><span class="rf-year">1964</span><span class="rf-text">The Warren Commission concludes that Oswald acted alone and that no credible evidence supports a conspiracy</span></li><li><span class="rf-year">1966</span><span class="rf-text">Mark Lane publishes Rush to Judgment, a point-by-point rebuttal of the Commission's report</span></li><li><span class="rf-year">1969</span><span class="rf-text">A <a class="enc-link" href="/encyclopedia/new-orleans">New Orleans</a> jury finds Clay Shaw not guilty of conspiring to assassinate Kennedy, the one criminal prosecution connected with the assassination</span></li><li><span class="rf-year">1976</span><span class="rf-text">Congress creates the House Select Committee on Assassinations</span></li><li><span class="rf-year">1979</span><span class="rf-text">The Committee agrees that Oswald killed Kennedy but concludes that a conspiracy was probable</span></li><li><span class="rf-year">1982</span><span class="rf-text">A panel of the National Academy of Sciences finds the Committee's acoustic evidence seriously flawed</span></li><li><span class="rf-year">2017</span><span class="rf-text">The National Archives begins releasing records withheld under the 1992 <a class="enc-link" href="/encyclopedia/john-f-kennedy">JFK</a> Records Act</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim holds that President <a class="enc-link" href="/encyclopedia/john-f-kennedy">John F. Kennedy</a>, shot in an open car in Dallas, <a class="enc-link" href="/encyclopedia/texas">Texas</a>, on 22 November 1963, was killed not by one man acting alone but as the result of a plot. The versions differ widely. The people and bodies accused include the <a class="enc-link" href="/encyclopedia/central-intelligence-agency">Central Intelligence Agency</a>, organised crime, anti-Castro Cuban exiles, the Cuban government of <a class="enc-link" href="/encyclopedia/fidel-castro">Fidel Castro</a>, the Soviet KGB, parts of the military and industry, and various combinations of these. Many versions add a cover-up by federal agencies or by the Warren Commission. The lawyer Vincent Bugliosi estimated that 42 groups, 82 assassins and 214 individuals had been accused at one time or another. The claim is heard in books, films, television and online, and in opinion polls: Gallup found that 65% of US adults in 2023 did not believe Oswald had acted alone.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The verdict is unproven, because the official bodies reached different conclusions and the evidence has not established any plot. Some points are not in dispute: Kennedy was assassinated on 22 November 1963, Lee Harvey Oswald was arrested, and on 24 November Jack Ruby shot and killed him.</p><p>In 1964 the Warren Commission concluded that Oswald had acted alone and that no credible evidence supported the contention that he was involved in a conspiracy. In 1979 the House Select Committee on Assassinations agreed that Oswald killed Kennedy, but concluded that at least four shots were fired, that there was a "high probability" that two gunmen fired at Kennedy and that a conspiracy was probable. Four of its twelve members wrote dissenting opinions on that point. According to the report's dissent, the chief reason was an acoustic analysis of a police radio recording, later subjected to review. After that review the Justice Department concluded "that no persuasive evidence can be identified to support the theory of a conspiracy".</p><p>The same Committee found that the Soviet government, the national syndicate of organised crime and anti-Castro Cuban groups, each as a group, were not involved, while not excluding individual members, and that the CIA was not involved. No named plot has been established.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>Immediately after Kennedy was shot, many people suspected a larger plot, and broadcasters speculated that Dallas right-wingers were involved. Ruby's killing of Oswald compounded the suspicion. Within the government there was fear of the opposite kind: President <a class="enc-link" href="/encyclopedia/lyndon-b-johnson">Lyndon B. Johnson</a> worried that the public might come to believe the Soviet leader or <a class="enc-link" href="/encyclopedia/fidel-castro">Fidel Castro</a> had been implicated, a situation he said might lead to "a war that [could] kill 40 million Americans in an hour". Deputy Attorney General Katzenbach wrote that "the public must be satisfied that Oswald was the assassin" and proposed a commission of people of "impeccable integrity"; Johnson formed the Warren Commission four days after his memorandum.</p><p>The author Mark Lane has been described as firing "the first literary shot" with an article, "Defense Brief for Oswald", in the National Guardian of 19 December 1963. Thomas Buchanan's Who Killed Kennedy?, published in May 1964, has been credited as the first book to allege a conspiracy. Lane's Rush to Judgment followed in 1966, and in the same year the newspaper editor Penn Jones Jr. began the claims about the suspicious deaths of witnesses. Calvin Trillin's article "The Buffs" in The New Yorker in June 1967 has been credited as the first to address the "conspiracy phenomenon".</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The Warren Commission based its conclusions on the "cumulative evidence of eyewitnesses, firearms and ballistic experts and medical authorities": three spent cartridges near an open window on the sixth floor of the <a class="enc-link" href="/encyclopedia/texas">Texas</a> School Book Depository, an Italian Mannlicher-Carcano rifle owned by Oswald, and tests in which the Army test-fired the rifle 47 times and an army specialist reproduced the feat of three shots in the time given. It and the later committee both concluded that one bullet passed through Kennedy and wounded Governor John Connally, the "single-bullet theory". Critics, among them Josiah Thompson and Anthony Summers, dispute the number and origin of the shots, and several witnesses reported shots from the grassy knoll.</p><p>The Zapruder film, which the Committee called the best available photographic evidence of the shots, was examined in 1996 by the Kodak engineer Roland Zavada for the Assassination Records Review Board; he found no detectable evidence of manipulation. The Committee's acoustic finding was reviewed in 1982 by a National Academy of Sciences panel of twelve scientists, which unanimously found it "seriously flawed". The Committee's research chief reported that the evidence did not show the deaths of people linked to the case were connected with it. The one criminal prosecution, Jim Garrison's case against Clay Shaw, ended in an acquittal on 29 January 1969.</p><p>One concern is documented. The CIA withheld information from the Commission: David Slawson, a Commission investigator, expressed shock at how much it had refused to share, and in 2015 the CIA historian David Robarge wrote that it had withheld much about its observation of Oswald. By 2023 the National Archives had made 99% of the records public.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>No source records any evidence tying the CIA's withholding of information about Oswald to the killing itself, and the likeliest reading is that the gaps reflect agencies protecting their own conduct, which is not the same as concealing a plot. Doubt would probably persist for as long as the record stayed incomplete, because the Commission relied on the FBI and the CIA to investigate themselves, and it may be strengthened by the fact that two official inquiries reached different conclusions. A question that the investigators did not settle to every reader's satisfaction would likely leave room for many rival accounts, which fits the very large number of persons and groups accused.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>Rush to Judgment (1966) was also made as a documentary film by Lane and Emile de Antonio. The theatrical film Executive Action (1973) brought the claims of suspicious witness deaths to a national audience, Don DeLillo dramatised the version about anti-Castro Cuban exiles in his novel Libra (1988), and Oliver Stone's film <a class="enc-link" href="/encyclopedia/john-f-kennedy">JFK</a> (1991), partly adapted from Garrison's book, popularised, in the words of the Assassination Records Review Board, a version in which agents of the FBI, the CIA and the military were conspirators. The assassination has been called "the mother of all conspiracies".</p><p>Between 1,000 and 2,000 books have been written on it, and Bugliosi put the share that favour a conspiracy at 95 per cent; few were written by historians. The historian Colin Kidd described the study of the assassination as a counterculture in which "extravagant theories tend to trump sound scholarship". Public belief has been high: 62 per cent of those interviewed by the National Opinion Research Center in the days after the shooting believed that others were involved, and Gallup found between 74 and 81 per cent from 1976 to 2003. A 2021 article in Frontiers in Psychology said discrepancies in what witnesses thought they heard had contributed to the persistence of the theories. Releases of records in 2017, 2022 and 2025 have kept the subject in the news.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Kennedy was shot in Dallas on 22 November 1963. The Warren Commission found that Oswald acted alone; the House committee of 1979 called a conspiracy probable, but its acoustic evidence was later found flawed and no plot has been established.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="kennedy-was-killed-by-a-conspiracy"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Mark Lane publishes Rush to Judgment, a point-by-point rebuttal of the Commission's report","o":["1982","1979","1966","2017"],"a":2,"w":"1966: Mark Lane publishes Rush to Judgment, a point-by-point rebuttal of the Commission's report."},{"p":"Which came first?","q":"","o":["The National Archives begins releasing records withheld under the 1992 JFK Records Act","President Kennedy is shot in an open car in Dallas on 22 November; Lee Harvey Oswald is arrested and, on 24 November, shot dead by Jack Ruby"],"a":1,"w":"2017: The National Archives begins releasing records withheld under the 1992 JFK Records Act · 1963: President Kennedy is shot in an open car in Dallas on 22 November; Lee Harvey Oswald is arrested and, on 24 November, shot dead by Jack Ruby."},{"p":"In which year?","q":"President Kennedy is shot in an open car in Dallas on 22 November; Lee Harvey Oswald is arrested and, on 24 November, shot dead by Jack Ruby","o":["1979","1963","1964","1969"],"a":1,"w":"1963: President Kennedy is shot in an open car in Dallas on 22 November; Lee Harvey Oswald is arrested and, on 24 November, shot dead by Jack Ruby."},{"p":"Which came first?","q":"","o":["The National Archives begins releasing records withheld under the 1992 JFK Records Act","A New Orleans jury finds Clay Shaw not guilty of conspiring to assassinate Kennedy, the one criminal prosecution connected with the assassination"],"a":1,"w":"2017: The National Archives begins releasing records withheld under the 1992 JFK Records Act · 1969: A New Orleans jury finds Clay Shaw not guilty of conspiring to assassinate Kennedy, the one criminal prosecution connected with the assassination."},{"p":"In which year?","q":"Congress creates the House Select Committee on Assassinations","o":["1976","1964","1982","1963"],"a":0,"w":"1976: Congress creates the House Select Committee on Assassinations."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Vincent Bugliosi, Reclaiming History: The Assassination of President John F. Kennedy (W. W. Norton &amp; Company, 2007)</li>
+        <li>Michael L. Kurtz, The JFK Assassination Debates: Lone Gunman versus Conspiracy (University of Kansas Press, 2006)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/the-moon-landings-were-faked"><img src="/logos/thumbs/The%20Moon%20landings%20were%20faked.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Moon landings were faked</span><span class="related-card-dates">1969–1972</span></a><a class="related-card" href="/myths/recorded-history-is-a-thousand-years-too-long"><img src="/logos/thumbs/Recorded%20history%20is%20a%20thousand%20years%20too%20long.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Recorded history is a thousand years too long</span><span class="related-card-dates">c. 1970–1999</span></a><a class="related-card" href="/myths/the-priory-of-sion-guarded-a-secret-bloodline"><img src="/logos/thumbs/The%20Priory%20of%20Sion%20guarded%20a%20secret%20bloodline.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Priory of Sion guarded a secret bloodline</span><span class="related-card-dates">1956–1993</span></a><a class="related-card" href="/myths/rosa-parks-sat-in-the-white-section-of-the-bus"><img src="/logos/thumbs/Rosa%20Parks%20sat%20in%20the%20white%20section%20of%20the%20bus.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Rosa Parks sat in the white section of the bus</span><span class="related-card-dates">1 December 1955</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/the-priory-of-sion-guarded-a-secret-bloodline"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Priory%20of%20Sion%20guarded%20a%20secret%20bloodline.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Priory of Sion guarded a secret bloodline</span><span class="related-card-dates">1956–1993</span></a><a class="related-card" href="/myths/the-moon-landings-were-faked"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Moon%20landings%20were%20faked.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Moon landings were faked</span><span class="related-card-dates">1969–1972</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Kennedy was killed by a conspiracy",slug="kennedy-was-killed-by-a-conspiracy",url="https://the-epoch-institute.org/myths/kennedy-was-killed-by-a-conspiracy";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Kennedy was killed by a conspiracy on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/kennedy-was-killed-by-a-conspiracy #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/kennedy-was-killed-by-a-conspiracy"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Kennedy was killed by a conspiracy",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Kennedy was killed by a conspiracy",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

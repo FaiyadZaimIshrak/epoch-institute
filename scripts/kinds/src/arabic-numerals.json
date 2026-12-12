@@ -1,0 +1,78 @@
+{
+ "name": "Arabic numerals were invented by the Arabs",
+ "region": "South & Southeast Asia",
+ "form": "misconception",
+ "verdict": "Mostly false",
+ "start": -300,
+ "end": 1202,
+ "span": "c. 300 BCE–1202",
+ "circa": true,
+ "endCirca": false,
+ "kids": true,
+ "info": "The digits 0 to 9 are called Arabic numerals, but the positional system behind them was invented by Indian mathematicians; Arabic writers extended it and carried it to Europe, where the name arose.",
+ "facts": {
+  "verdict": "Mostly false. The decimal place-value system was invented by Indian mathematicians between the 1st and 4th centuries; Arabic mathematicians adopted it, extended it to fractions and passed it on to Europe.",
+  "kind": "a misconception about the origin of the number system and its digits",
+  "first": "in medieval Europe, where a few influential sources credited the numerals to the Arabs",
+  "about": "the Brahmi numerals and the Hindu–Arabic system, from about 300 BCE to Fibonacci's Liber Abaci of 1202",
+  "known": "school lessons on why the digits are called Arabic; quiz answers crediting the Arabs; the name itself; the contrast with Roman numerals"
+ },
+ "t": [
+  "The system of ten digits with a place value and a zero was invented by Indian mathematicians, and the Arabs who adopted it called it Indian arithmetic.",
+  "Arab and Persian mathematicians did add something real: they extended the system to fractions, and their books carried it across the Islamic world and on to Europe.",
+  "Europeans came to call the numerals Arabic because they met them through Arabic writings, though medieval and Renaissance mathematicians mostly knew they were Indian in origin."
+ ],
+ "dyk": "When medieval Arabs and Persians adopted the system, they called it al-ḥisāb al-hindī, Indian arithmetic. The first dated and undisputed inscription with a symbol for zero is at the Chaturbhuja Temple at Gwalior in India, dated 876 CE.",
+ "ev": [
+  [
+   "300 BCE",
+   "Buddhist inscriptions use the symbols that became 1, 4 and 6; a century later the symbols that became 2, 4, 6, 7 and 9 are recorded"
+  ],
+  [
+   "224",
+   "The earliest leaves of the Bakhshali manuscript, which uses a place-value system, are radiocarbon dated to the period 224 to 383 CE"
+  ],
+  [
+   "500",
+   "The astronomer Aryabhata uses the word kha, \"emptiness\", to mark zero in tables of digits"
+  ],
+  [
+   "825",
+   "Al-Khwarizmi writes On the Calculation with Hindu Numerals; Al-Kindi's On the Use of the Hindu Numerals follows around 830"
+  ],
+  [
+   "876",
+   "The Gwalior inscription gives the first dated and undisputed written zero"
+  ],
+  [
+   "976",
+   "The Codex Vigilanus, written in Spain, contains the first mention and representation of the numerals in Christian Europe"
+  ],
+  [
+   "1202",
+   "Fibonacci's Liber Abaci presents the method of the Indians to the Latin world"
+  ],
+  [
+   "1522",
+   "Adam Ries's arithmetic book, aimed at apprentices, spreads understanding of decimal notation among the general population"
+  ]
+ ],
+ "sections": {
+  "claim": "<p>The claim is that the ten digits used almost everywhere today, 0 to 9, are Arabic numerals because the Arabs invented them. It is heard in school lessons, in quiz questions and in popular accounts of the Islamic Golden Age, and it is helped by the name itself. The system in question is a base ten, or decimal, positional system: ten glyphs for the numbers from zero to nine allow any natural number to be written as a unique sequence of them. Sometimes the claim is made in a looser form, that the Arabs invented zero or the whole system of counting. In its commonest form it rests on a simple inference: the name says Arabic, so the origin must be Arabic.</p>",
+  "verdict": "<p>The verdict is mostly false. The system was invented by Indian mathematicians between the 1st and 4th centuries; it was not invented by the Arabs. Three parts of the claim can be separated. First, the origin: the place-value system, including the use of zero, grew out of Indian mathematics, and the glyphs descend from the Brahmi numerals, which predate the Common Era. Second, the Arab contribution: by the 9th century Arabic mathematicians had adopted the system and extended it to include fractions, and the Muslims, according to J. L. Berggren, were the first to represent numbers as people do now by writing parts of a unit as decimal fractions, which the Hindus had not done. Third, the name: Europe called the numerals Arabic because they arrived through Arabic writings. The grain of truth is therefore real, since the Arabic extension and transmission mattered, but the invention was not Arabic.</p>",
+  "origins": "<p>The name arose in Europe, not in the Islamic world. When medieval Arabs and Persians adopted the Indian system, they called it al-ḥisāb al-hindī, Indian arithmetic. In Europe the numerals were gradually adopted from around the 10th century, probably transmitted by Arab merchants. Medieval and Renaissance European mathematicians generally recognised them as Indian in origin, but a few influential sources credited them to the Arabs, and they eventually came to be generally known as Arabic numerals. Fibonacci's Liber Abaci called the method Modus Indorum, the method of the Indians, and the numeral system came to be called Arabic by the Europeans. Two books in Arabic did much to spread the system through the Islamic world and ultimately to Europe: al-Khwarizmi's On the Calculation with Hindu Numerals, written in about 825, and Al-Kindi's On the Use of the Hindu Numerals, written around 830.</p>",
+  "evidence": "<p>The evidence runs from India through the Islamic world to Europe. Brahmi numerals appear on the 3rd century BCE edicts of Ashoka, alongside Kharosthi numerals, and Buddhist inscriptions from around 300 BCE use the symbols that became 1, 4 and 6. These were not yet a positional system with a zero: there were separate numerals for each of the tens. The place-value system appears in the Bakhshali manuscript, whose earliest leaves are radiocarbon dated to the period 224 to 383 CE. Around 500 Aryabhata used the word kha for zero in tables, and the 7th century Brahmasphuta Siddhanta shows a comparatively advanced understanding of the mathematical role of zero. The first dated and undisputed inscription with a symbol for zero stands at the Chaturbhuja Temple at Gwalior and is dated 876 CE. The Indian developments were taken up in Islamic mathematics in the 8th century, as recorded in al-Qifti's Chronology of the scholars, and in the 10th century Abu'l-Hasan al-Uqlidisi described positional decimal fractions. In Europe the first representation is in the Codex Vigilanus of 976, written in Spain, and Gerbert of Aurillac, later Pope Sylvester II, studied Arab science in the Catalan abbeys and introduced an abacus using the numerals. Fibonacci's Liber Abaci of 1202 brought the system, with zero, to the Latin world. The familiar shapes of the Western glyphs are the product of the late 15th to early 16th century, when they entered early typesetting. According to some sources, the system may have originated in Chinese Shang numerals (1200 BCE), which also formed a decimal positional system.</p>",
+  "inference": "",
+  "culture": "<p>The name Arabic numerals is an everyday term in European languages and in school teaching, and it shapes how the system is remembered: as an Arab gift to Europe rather than an Indian invention that passed through Arabic hands. Scholars prefer the name Hindu–Arabic, which Berggren defended as accurate because the Muslims extended the system to decimal fractions. Today the glyphs fall into three families: the Eastern Arabic numerals used with the Arabic script, developed mainly in what is now Iraq; the Indian numerals used with the Brahmic scripts; and the Western Arabic numerals, developed in al-Andalus and the Maghreb and used everywhere else. The Western forms spread worldwide with the Latin alphabet and beyond it, and Chinese and Japanese adopted the Hindu–Arabic numerals in the 19th century, abandoning counting rods. The name therefore records the route by which Europe received the system. It lasts partly because the Europeans who gave the name met the numerals in Arabic books, and partly because the Western glyphs are named for that route while the Eastern Arabic forms are used with Arabic script today.</p>"
+ },
+ "summary": "The ten digits called Arabic numerals come from a decimal place-value system invented by Indian mathematicians between the 1st and 4th centuries. Arabic and Persian mathematicians adopted it, extended it to fractions and wrote the books that carried it to Europe, which is how it acquired its European name.",
+ "references": [
+  "Stephen Chrisomalis, Numerical Notation: A Comparative History (Cambridge University Press, 2010)"
+ ],
+ "notes": [
+  "The Wikipedia article says the Brahmi numerals predate the Common Era but also that the modern system is significantly younger; I dated the system by the 1st to 4th centuries (lead) and the Bakhshali leaves (224 to 383). The article's note that the system 'may have originated in Chinese Shang numerals' is reported only as 'some sources', not as fact.",
+  "The article says both 'used in European mathematics from the 12th century' and Gerbert's earlier abacus; the page gives both without reconciling them.",
+  "start -300 is the Buddhist inscriptions, the earliest symbols the article names that became the digits; end 1202 is Liber Abaci.",
+  "site/arabic-numerals.md: the capitalism entry and /ideology/capitalism say that Arabs 'promulgated' free trade and banking and that 'their use of Indo-Arabic numerals' eased bookkeeping, which treats the numerals as Arab property; /empire/hammadid-emirate says Fibonacci 'brought the Arabic numerals to Europe'. These repeat the name rather than the myth outright. The Pope Sylvester II entry says 'probably without the numeral zero' which fits the sources."
+ ]
+}

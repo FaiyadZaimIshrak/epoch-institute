@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Library of Alexandria burned in a single fire: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that the great Library of Alexandria was lost in one blaze is mostly false: it declined over centuries, and the sources name several possible…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Library of Alexandria burned in a single fire: True or False?">
+<meta property="og:description" content="The claim that the great Library of Alexandria was lost in one blaze is mostly false: it declined over centuries, and the sources name several possible…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/the-library-of-alexandria-burned-in-a-single-fire">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-library-of-alexandria-burned-in-a-single-fire.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-library-of-alexandria-burned-in-a-single-fire.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/the-library-of-alexandria-burned-in-a-single-fire">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"The Library of Alexandria burned in a single fire"}]},{"@type":"Article","headline":"The Library of Alexandria burned in a single fire","description":"The claim that the great Library of Alexandria was lost in one blaze is mostly false: it declined over centuries, and the sources name several possible…","url":"https://the-epoch-institute.org/myths/the-library-of-alexandria-burned-in-a-single-fire","mainEntityOfPage":"https://the-epoch-institute.org/myths/the-library-of-alexandria-burned-in-a-single-fire","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Library of Alexandria burned in a single fire"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-library-of-alexandria-burned-in-a-single-fire.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">The Library of Alexandria burned in a single fire</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Library%20of%20Alexandria%20burned%20in%20a%20single%20fire.png" alt="The Library of Alexandria burned in a single fire" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Misconception · Egypt &amp; North Africa</p>
+        <h1 class="profile-detail-name">The Library of Alexandria burned in a single fire</h1>
+        <p class="myth-verdict v-mostly-false"><span class="myth-verdict-k">Verdict</span> <strong>Mostly false</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i class="on" title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">c. 283 BCE–391 CE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Mostly false. Caesar's fire of 48 BCE damaged something, but the Library or its <a class="enc-link" href="/encyclopedia/mouseion">Mouseion</a> was still in use afterwards and faded over centuries.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a misconception about the end of an ancient library</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">Roman writers of the first and second centuries CE on Caesar's fire; the story of the <a class="enc-link" href="/encyclopedia/caliphate">caliph</a> Omar is first recorded about 500 years after the event</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">the <a class="enc-link" href="/encyclopedia/library-of-alexandria">Library of Alexandria</a> and its <a class="enc-link" href="/encyclopedia/mouseion">Mouseion</a>, founded under the Ptolemies in the third century BCE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">that <a class="enc-link" href="/encyclopedia/julius-caesar">Julius Caesar</a> burned it; that the <a class="enc-link" href="/encyclopedia/caliphate">caliph</a> Omar burned it; that Christians burned it; that the whole of ancient knowledge was lost in one night</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>No source describes one fire that ended the Library: its influence declined gradually over several centuries.</li><li>Caesar's fire of 48 BCE burned something near the docks, but the geographer <a class="enc-link" href="/encyclopedia/strabo">Strabo</a> visited the <a class="enc-link" href="/encyclopedia/mouseion">Mouseion</a> about 20 BCE.</li><li>The tale that the <a class="enc-link" href="/encyclopedia/caliphate">caliph</a> Omar ordered the books burned first appears about 500 years after the conquest and is doubted by later scholars.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The scholar Didymus Chalcenterus, who worked in <a class="enc-link" href="/encyclopedia/alexandria">Alexandria</a> in the decades after Caesar's fire, is said to have produced somewhere between 3,500 and 4,000 books, which Lionel Casson holds would have been impossible without a good part of the Library's resources.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">283 BCE</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/ptolemy-ii-philadelphus">Ptolemy II Philadelphus</a> begins his reign, under which the Library probably became a physical institution</span></li><li><span class="rf-year">145 BCE</span><span class="rf-text">Ptolemy VIII expels foreign scholars from <a class="enc-link" href="/encyclopedia/alexandria">Alexandria</a>, and the Library begins to lose respect and prestige</span></li><li><span class="rf-year">48 BCE</span><span class="rf-text">Fire spreads from ships burned during Caesar's siege of <a class="enc-link" href="/encyclopedia/alexandria">Alexandria</a></span></li><li><span class="rf-year">20 BCE</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/strabo">Strabo</a> visits the <a class="enc-link" href="/encyclopedia/mouseion">Mouseion</a>, which still exists but is no longer as prestigious</span></li><li><span class="rf-year">260s</span><span class="rf-text">The last known references to scholars as members of the <a class="enc-link" href="/encyclopedia/mouseion">Mouseion</a></span></li><li><span class="rf-year">272</span><span class="rf-text">Aurelian's forces destroy the Broucheion quarter while retaking <a class="enc-link" href="/encyclopedia/alexandria">Alexandria</a> from <a class="enc-link" href="/encyclopedia/zenobia">Zenobia</a>'s forces</span></li><li><span class="rf-year">391</span><span class="rf-text">The Serapeum, the Library's daughter library, is vandalised and demolished under <a class="enc-link" href="/encyclopedia/bishop">Bishop</a> Theophilus</span></li><li><span class="rf-year">642</span><span class="rf-text">An Arab army under <a class="enc-link" href="/encyclopedia/amr-ibn-al-as">Amr ibn al-As</a> captures <a class="enc-link" href="/encyclopedia/alexandria">Alexandria</a>, the setting of the later story of the <a class="enc-link" href="/encyclopedia/caliphate">caliph</a> Omar</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The usual form of the claim is that the Great <a class="enc-link" href="/encyclopedia/library-of-alexandria">Library of Alexandria</a>, the largest collection of books in the ancient world, was lost in a single catastrophe, and that with it perished much of ancient knowledge. The culprit differs between tellers. Some name <a class="enc-link" href="/encyclopedia/julius-caesar">Julius Caesar</a> and the fire of his civil war; others name Christians, or the <a class="enc-link" href="/encyclopedia/caliphate">caliph</a> Omar and the Arab conquest of <a class="enc-link" href="/encyclopedia/egypt">Egypt</a>. In each version the Library is imagined as a flourishing institution at the moment of its destruction, and its loss as a sudden turning point after which learning declined.</p><p>The Library was one of the largest and most significant libraries of the ancient world and part of a research institution called the <a class="enc-link" href="/encyclopedia/mouseion">Mouseion</a>. Estimates of the number of scrolls it held range from 40,000 to 700,000, and the true figure at any time is unknown.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The verdict is mostly false, because the sources do not support a single fire at a single moment. Some parts of the claim hold. <a class="enc-link" href="/encyclopedia/julius-caesar">Julius Caesar</a>'s war in 48 BCE did start a fire in <a class="enc-link" href="/encyclopedia/alexandria">Alexandria</a>, and ancient authors say it damaged books. The Library did cease to exist at some point, and several later events are proposed as the end of whatever remained.</p><p>What fails is the idea of one fire that ended a flourishing Library. The sources say the Library's influence declined gradually over the course of several centuries, beginning with the expulsion of scholars in 145 BCE. It is unclear how much was destroyed in 48 BCE, and the Library appears to have survived or been rebuilt soon afterwards. Mention of both the Library and the <a class="enc-link" href="/encyclopedia/mouseion">Mouseion</a> disappears after the middle of the third century CE. The story of the <a class="enc-link" href="/encyclopedia/caliphate">caliph</a> Omar is doubted by later scholars, partly because both the Library and the Mouseion were likely long gone by 642 CE.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The Caesar story rests on ancient writers, who do not agree. The Roman playwright and Stoic philosopher <a class="enc-link" href="/encyclopedia/seneca-the-younger">Seneca the Younger</a> quotes <a class="enc-link" href="/encyclopedia/livy">Livy</a> as saying that the fire started by Caesar destroyed 40,000 scrolls. <a class="enc-link" href="/encyclopedia/plutarch">Plutarch</a>, writing in the first and second centuries CE, says in his Life of Caesar that the fire, after burning the docks, spread on and destroyed the great library. <a class="enc-link" href="/encyclopedia/cassius-dio">Cassius Dio</a>, writing later still, says only that the dockyards and storehouses of grain and books, said to be great in number and of the finest, were burned. Florus and Lucan mention only the fleet and some houses near the sea.</p><p>The Omar story is later. The earliest account is by al-Qifti, in a biographical dictionary written before 1248, and Bar-Hebraeus in the thirteenth century quotes the <a class="enc-link" href="/encyclopedia/caliphate">caliph</a> as saying that books in agreement with the <a class="enc-link" href="/encyclopedia/quran">Quran</a> were not needed and books opposed to it should be destroyed. Al-Qifti recounts that the books were burned to heat the city's baths, enough for six months. Father Eusèbe Renaudot, in his 1713 translation of the <a class="enc-link" href="/encyclopedia/history-of-the-patriarchs-of-alexandria">History of the Patriarchs of Alexandria</a>, was among the first to doubt it. Diana Delia suggests the tale may have served as a moral example for Muslims in later, uncertain times. Bernard Lewis suggests it arose in the reign of <a class="enc-link" href="/encyclopedia/saladin">Saladin</a> to justify the <a class="enc-link" href="/encyclopedia/sunni-islam">Sunni</a> <a class="enc-link" href="/encyclopedia/ayyubid-empire">Ayyubid dynasty</a>'s auction of the Shia Fatimid collections.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/cassius-dio">Cassius Dio</a>'s wording leads scholars to read the fire of 48 BCE as destroying one or more warehouses near the docks, not necessarily the Library itself. The geographer <a class="enc-link" href="/encyclopedia/strabo">Strabo</a> mentions visiting the <a class="enc-link" href="/encyclopedia/mouseion">Mouseion</a> about 20 BCE, which shows that it survived the fire or was rebuilt, although he treats it as far less prestigious than before. He does not mention the Library separately, which may mean it had shrunk in significance. <a class="enc-link" href="/encyclopedia/plutarch">Plutarch</a> records a rumour that <a class="enc-link" href="/encyclopedia/mark-antony">Mark Antony</a> gave Cleopatra 200,000 scrolls from the Library of Pergamum; he doubted his source, and the story may be propaganda. Casson argues that it would not have been believable unless the Library still existed, while Edward J. Watts suggests the gift may have replenished a collection damaged by Caesar's fire.</p><p>Further evidence comes from Didymus Chalcenterus, who worked in <a class="enc-link" href="/encyclopedia/alexandria">Alexandria</a> and whose commentaries are modern scholars' most important sources for the earlier scholars of the Library. Under the Roman principate the Library's fortunes followed those of the city. The emperor <a class="enc-link" href="/encyclopedia/claudius">Claudius</a> is recorded as building an extension, but the last known references to scholars as members of the Mouseion date to the 260s. In 272 the emperor Aurelian's forces destroyed the Broucheion quarter, where the main library stood, and it was destroyed again in the siege by <a class="enc-link" href="/encyclopedia/diocletian">Diocletian</a> in 297.</p><p>The Serapeum, a daughter library, may have survived the main Library. It was vandalised and demolished in 391 under <a class="enc-link" href="/encyclopedia/bishop">Bishop</a> Theophilus. Whether a library still existed there is not recorded; Jonathan Theodore states that there was by then no Great Library in the sense of a vast collection, and only <a class="enc-link" href="/encyclopedia/orosius">Orosius</a> explicitly mentions books being destroyed. Modern scholars also note that much of the Library's material may have survived through other collections.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>The sources do not say when the main Library ceased to function, and a likely reading is that no single date applies. A collection kept going by royal funding would probably have suffered once that funding and support lapsed, as the sources report under the later Ptolemies and the <a class="enc-link" href="/encyclopedia/roman-empire">Romans</a>. Fires and the destruction of 272 may then have done harm to something already diminished, which would explain why no ancient writer describes the end of the Library as an event.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The image of one great fire has been more durable than the record. It offers a single villain and a single moment, which suits popular accounts of lost knowledge, and different groups have attached it to Caesar, to Christians or to the <a class="enc-link" href="/encyclopedia/caliphate">caliph</a> Omar. Some modern portrayals link the death of the philosopher <a class="enc-link" href="/encyclopedia/hypatia">Hypatia</a> in 415 to the destruction of the Library, although the Library no longer existed in her lifetime.</p><p>The Library has also become a symbol of learning. In 1974 the idea of reviving it was first proposed, and the Bibliotheca Alexandrina, designed by the Norwegian firm Snøhetta and completed in 2002, now functions as a modern library and cultural centre commemorating the original. Historians also point to the survival of ancient texts through repeated copying, and to the Graeco-Arabic translation movement under the <a class="enc-link" href="/encyclopedia/abbasid-caliphate">Abbasid Caliphate</a>, which preserved works of <a class="enc-link" href="/encyclopedia/aristotle">Aristotle</a>, <a class="enc-link" href="/encyclopedia/hippocrates">Hippocrates</a> and <a class="enc-link" href="/encyclopedia/galen">Galen</a>.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The <a class="enc-link" href="/encyclopedia/library-of-alexandria">Library of Alexandria</a> did not end in one fire. Caesar's blaze of 48 BCE damaged something, yet the <a class="enc-link" href="/encyclopedia/mouseion">Mouseion</a> was visited afterwards, and its fading ran over centuries through lost support, Aurelian's attack and the Serapeum's fall. The story of the <a class="enc-link" href="/encyclopedia/caliphate">caliph</a> Omar is a late and doubted tale.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-library-of-alexandria-burned-in-a-single-fire"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"An Arab army under Amr ibn al-As captures Alexandria, the setting of the later story of the caliph Omar","o":["272","642","283 BCE","48 BCE"],"a":1,"w":"642: An Arab army under Amr ibn al-As captures Alexandria, the setting of the later story of the caliph Omar."},{"p":"Which came first?","q":"","o":["Ptolemy VIII expels foreign scholars from Alexandria, and the Library begins to lose respect and prestige","Fire spreads from ships burned during Caesar's siege of Alexandria"],"a":0,"w":"145 BCE: Ptolemy VIII expels foreign scholars from Alexandria, and the Library begins to lose respect and prestige · 48 BCE: Fire spreads from ships burned during Caesar's siege of Alexandria."},{"p":"In which year?","q":"Ptolemy VIII expels foreign scholars from Alexandria, and the Library begins to lose respect and prestige","o":["391","272","642","145 BCE"],"a":3,"w":"145 BCE: Ptolemy VIII expels foreign scholars from Alexandria, and the Library begins to lose respect and prestige."},{"p":"Which came first?","q":"","o":["Fire spreads from ships burned during Caesar's siege of Alexandria","Aurelian's forces destroy the Broucheion quarter while retaking Alexandria from Zenobia's forces"],"a":0,"w":"48 BCE: Fire spreads from ships burned during Caesar's siege of Alexandria · 272: Aurelian's forces destroy the Broucheion quarter while retaking Alexandria from Zenobia's forces."},{"p":"In which year?","q":"Ptolemy II Philadelphus begins his reign, under which the Library probably became a physical institution","o":["145 BCE","48 BCE","283 BCE","642"],"a":2,"w":"283 BCE: Ptolemy II Philadelphus begins his reign, under which the Library probably became a physical institution."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Mostafa El-Abbadi (ed.), What Happened to the Ancient Library of Alexandria? (Brill, 2008)</li>
+        <li>Lionel Casson, Libraries in the Ancient World (Yale University Press, 2001)</li>
+        <li>Konstantinos Sp. Staikos, The Great Libraries: From Antiquity to the Renaissance (Oak Knoll Press &amp; The British Library, 2000)</li>
+        <li>Kelly Trumble, The Library of Alexandria (Houghton Mifflin Harcourt, 2003)</li>
+        <li>Edward J. Watts, City and School in Late Antique Athens and Alexandria (University of California Press, 2008)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/arabic-numerals-were-invented-by-the-arabs"><img src="/logos/thumbs/Arabic%20numerals%20were%20invented%20by%20the%20Arabs.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Arabic numerals were invented by the Arabs</span><span class="related-card-dates">c. 300 BCE–1202</span></a><a class="related-card" href="/myths/atlantis-was-a-real-lost-civilisation"><img src="/logos/thumbs/Atlantis%20was%20a%20real%20lost%20civilisation.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Atlantis was a real lost civilisation</span><span class="related-card-dates">c. 360 BCE</span></a><a class="related-card" href="/myths/the-romans-sowed-salt-over-carthage"><img src="/logos/thumbs/The%20Romans%20sowed%20salt%20over%20Carthage.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Romans sowed salt over Carthage</span><span class="related-card-dates">146 BCE</span></a><a class="related-card" href="/myths/only-three-hundred-spartans-fought-at-thermopylae"><img src="/logos/thumbs/Only%20three%20hundred%20Spartans%20fought%20at%20Thermopylae.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Only three hundred Spartans fought at Thermopylae</span><span class="related-card-dates">480 BCE</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/arabic-numerals-were-invented-by-the-arabs"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Arabic%20numerals%20were%20invented%20by%20the%20Arabs.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Arabic numerals were invented by the Arabs</span><span class="related-card-dates">c. 300 BCE–1202</span></a><a class="related-card" href="/myths/the-romans-sowed-salt-over-carthage"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Romans%20sowed%20salt%20over%20Carthage.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Romans sowed salt over Carthage</span><span class="related-card-dates">146 BCE</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Library of Alexandria burned in a single fire",slug="the-library-of-alexandria-burned-in-a-single-fire",url="https://the-epoch-institute.org/myths/the-library-of-alexandria-burned-in-a-single-fire";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Library of Alexandria burned in a single fire on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/the-library-of-alexandria-burned-in-a-single-fire #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/the-library-of-alexandria-burned-in-a-single-fire"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Library of Alexandria burned in a single fire",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Library of Alexandria burned in a single fire",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Louis XIV said I am the state: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The saying &quot;L'État, c'est moi&quot; (&quot;I am the state&quot;) is attributed to Louis XIV before the Parlement of Paris in 1655.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Louis XIV said I am the state: True or False?">
+<meta property="og:description" content="The saying &quot;L'État, c'est moi&quot; (&quot;I am the state&quot;) is attributed to Louis XIV before the Parlement of Paris in 1655.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/louis-xiv-said-i-am-the-state">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/louis-xiv-said-i-am-the-state.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/louis-xiv-said-i-am-the-state.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/louis-xiv-said-i-am-the-state">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Louis XIV said I am the state"}]},{"@type":"Article","headline":"Louis XIV said I am the state","description":"The saying \"L'État, c'est moi\" (\"I am the state\") is attributed to Louis XIV before the Parlement of Paris in 1655.","url":"https://the-epoch-institute.org/myths/louis-xiv-said-i-am-the-state","mainEntityOfPage":"https://the-epoch-institute.org/myths/louis-xiv-said-i-am-the-state","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Louis XIV said I am the state"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/louis-xiv-said-i-am-the-state.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Louis XIV said I am the state</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Louis%20XIV%20said%20I%20am%20the%20state.png" alt="Louis XIV said I am the state" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Quotation · Europe</p>
+        <h1 class="profile-detail-name">Louis XIV said I am the state</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1655</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. The words do not appear in the registers of the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a>, and the phrase is traced to an essay published in 1818, long after the king's death.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a misattributed saying about <a class="enc-link" href="/encyclopedia/absolute-monarchy">absolute monarchy</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">in Pierre-Édouard Lémontey's essay of 1818, <a class="enc-link" href="/encyclopedia/france">France</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val"><a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a> and his dispute with the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a> in 1655</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">&quot;L'État, c'est moi&quot;; &quot;I am the state&quot;; a short form of <a class="enc-link" href="/encyclopedia/absolute-monarchy">absolute monarchy</a>; a line said to have been spoken to the Parlement</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The saying is said to have been spoken on 13 April 1655 before the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a>, but the sentence does not appear in the parliament's registers.</li><li>The phrase is attributed to Pierre-Édouard Lémontey, who printed it in 1818, well after the reign.</li><li>A statement recorded for <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a> on his deathbed, &quot;I die, but the state will always remain&quot;, seems to say the opposite.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The words most often quoted to sum up the <a class="enc-link" href="/encyclopedia/absolute-monarchy">absolute monarchy</a> first appear in print in an essay of 1818. Historians Olivier Chaline and Edmond Dziembowski note that the forger is well forgotten, but his invention is still in use.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1655</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a>'s edicts are taken in a lit de justice on 20 March, and the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a> contests them</span></li><li><span class="rf-year">1655</span><span class="rf-text">On 13 April the king is supposed to have answered the Parlement with &quot;L'État, c'est moi&quot;</span></li><li><span class="rf-year">1818</span><span class="rf-text">Pierre-Édouard Lémontey publishes the phrase in his essay on the monarchy of <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a></span></li><li><span class="rf-year">19th century</span><span class="rf-text">The saying is denounced as apocryphal</span></li><li><span class="rf-year">2005</span><span class="rf-text">Lucien Bély's biography of <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a>, listed among the works on the saying, is published</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>"L'État, c'est moi" ("I am the state", literally "the state, it is I") is attributed to King <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a>. According to the usual story, he said it on 13 April 1655 before the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a>. The setting is a quarrel: the Parlement contested royal edicts that had been taken in a lit de justice on 20 March 1655, and the king is supposed to have answered by asserting the primacy of royal authority in a single sentence.</p><p>The phrase has come to symbolise <a class="enc-link" href="/encyclopedia/absolute-monarchy">absolute monarchy</a> and absolutism. It is repeated as a short form of what such rule meant.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The verdict is false, in the sense that there is no good reason to think <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a> ever said it. Several points hold together. The sentence does not appear in the registers of the parliament, where a statement made before it would be expected to have been recorded. Historians contest whether it was really said by the king at all, and it is described as an apocryphal saying.</p><p>A second point is the king's own recorded words at the end of his life. It is attested that on his deathbed he pronounced a statement that seems to contradict the famous phrase: "I die, but the state will always remain." A man who had declared himself to be the state would hardly have spoken of the state as outliving him.</p><p>What is right in the claim is the setting. A dispute between the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a> and the crown over edicts taken in a lit de justice on 20 March 1655 is part of the story as the sources give it. What fails is the attribution of the words to the king, and the date of 13 April 1655 attached to them.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The origin of the phrase is attributed to Pierre-Édouard Lémontey. In his Essai sur l'établissement monarchique de <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a> et sur les altérations qu'il éprouva pendant la vie de ce prince ("Essay on the Monarchical Establishment of Louis XIV and on the Alterations It Experienced During the Life of that Prince"), published in 1818, he wrote: "The Koran of <a class="enc-link" href="/encyclopedia/france">France</a> was contained in four syllables and Louis XIV pronounced them one day: 'L'État, c'est moi!'"</p><p>The first record of the sentence is therefore a text written long after the king's death, and it does not cite any record of the occasion. The sources do not say why Lémontey wrote it as he did. The historians Olivier Chaline and Edmond Dziembowski call the author a forger and remark that if he is well forgotten today, his invention has not finished being used. By the early 19th century the saying was being denounced as apocryphal.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The principal evidence is negative but specific. The registers of the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a>, which would record what was said to it in 1655, do not contain the sentence. No contemporary account supplying it is named in the sources. The earliest text that gives it is Lémontey's essay of 1818, and it appears there as an anecdote attached to the king, not as a quotation from a record.</p><p>Against it stands a statement that is attested, the one made on the king's deathbed: "I die, but the state will always remain." It is set beside the famous phrase by historians as evidence that <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a> distinguished himself from the state. The historian Lucien Bély, whose biography of the king (2005) is cited for the saying, is among the works the sources list on the question. Historians of the king treat the saying as apocryphal, as it was recognised to be by the early 19th century.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The phrase symbolises <a class="enc-link" href="/encyclopedia/absolute-monarchy">absolute monarchy</a> and absolutism, and it is repeated for that reason. Its four words make a compact image of a ruler for whom the state and his person were one. Lémontey's own comparison, calling it "the Koran of <a class="enc-link" href="/encyclopedia/france">France</a>", shows the use he intended: a single sentence in which the whole system of government could be read.</p><p>Chaline and Dziembowski note that the invention remains in use even though its author is forgotten. The entry on absolute monarchy says that in France the king concentrated legislative, executive and judicial powers in himself, and that <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a> is said to have proclaimed the phrase, while the entry on the king calls the saying apocryphal. The same entry mentions that he patronised <a class="enc-link" href="/encyclopedia/moliere">Molière</a>, <a class="enc-link" href="/encyclopedia/jean-racine">Racine</a>, Lully and Le Brun, which is the part of his legacy the saying tends to hide.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>&quot;L'État, c'est moi&quot; is said to have been spoken by <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a> before the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a> on 13 April 1655. It is not in the registers, his deathbed words say the opposite, and the phrase is traced to Pierre-Édouard Lémontey's essay of 1818.</em></p>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/an-apple-fell-on-newtons-head"><img src="/logos/thumbs/An%20apple%20fell%20on%20Newton's%20head.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">An apple fell on Newton's head</span><span class="related-card-dates">1666–1687</span></a><a class="related-card" href="/myths/the-man-in-the-iron-mask-was-the-kings-brother"><img src="/logos/thumbs/The%20Man%20in%20the%20Iron%20Mask%20was%20the%20king's%20brother.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Man in the Iron Mask was the king's brother</span><span class="related-card-dates">1669–1703</span></a><a class="related-card" href="/myths/galileo-said-and-yet-it-moves"><img src="/logos/thumbs/Galileo%20said%20And%20yet%20it%20moves.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Galileo said And yet it moves</span><span class="related-card-dates">1633</span></a><a class="related-card" href="/myths/shah-jahan-cut-off-the-hands-of-the-taj-mahals-builders"><img src="/logos/thumbs/Shah%20Jahan%20cut%20off%20the%20hands%20of%20the%20Taj%20Mahal's%20builders.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Shah Jahan cut off the hands of the Taj Mahal's builders</span><span class="related-card-dates">1631–1653</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/galileo-said-and-yet-it-moves"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Galileo%20said%20And%20yet%20it%20moves.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Galileo said And yet it moves</span><span class="related-card-dates">1633</span></a><a class="related-card" href="/myths/an-apple-fell-on-newtons-head"><span class="related-card-label">Later →</span><img src="/logos/thumbs/An%20apple%20fell%20on%20Newton's%20head.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">An apple fell on Newton's head</span><span class="related-card-dates">1666–1687</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Louis XIV said I am the state",slug="louis-xiv-said-i-am-the-state",url="https://the-epoch-institute.org/myths/louis-xiv-said-i-am-the-state";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Louis XIV said I am the state on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/louis-xiv-said-i-am-the-state #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/louis-xiv-said-i-am-the-state"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Louis XIV said I am the state",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Louis XIV said I am the state",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

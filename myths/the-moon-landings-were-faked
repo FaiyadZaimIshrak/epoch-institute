@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The Moon landings were faked: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The claim that NASA staged the six crewed Apollo Moon landings of 1969–1972 is false: independent tracking, Moon rocks, retroreflectors and orbiter…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The Moon landings were faked: True or False?">
+<meta property="og:description" content="The claim that NASA staged the six crewed Apollo Moon landings of 1969–1972 is false: independent tracking, Moon rocks, retroreflectors and orbiter…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/the-moon-landings-were-faked">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-moon-landings-were-faked.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-moon-landings-were-faked.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/the-moon-landings-were-faked">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"The Moon landings were faked"}]},{"@type":"Article","headline":"The Moon landings were faked","description":"The claim that NASA staged the six crewed Apollo Moon landings of 1969–1972 is false: independent tracking, Moon rocks, retroreflectors and orbiter…","url":"https://the-epoch-institute.org/myths/the-moon-landings-were-faked","mainEntityOfPage":"https://the-epoch-institute.org/myths/the-moon-landings-were-faked","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The Moon landings were faked"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-moon-landings-were-faked.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">The Moon landings were faked</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20Moon%20landings%20were%20faked.png" alt="The Moon landings were faked" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Conspiracy theory · Americas</p>
+        <h1 class="profile-detail-name">The Moon landings were faked</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1969–1972</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. Third-party evidence confirms the landings, and scientists regard the hoax claims as pseudoscience and demonstrably false.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a conspiracy theory about the Apollo programme</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">ideas in circulation by December 1968; a self-published book by Bill Kaysing in 1976</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">the six crewed Apollo Moon landings, 1969–1972</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">that the photographs were taken in a studio; that the flag fluttered in a vacuum; that there are no stars in the pictures; that Stanley Kubrick filmed the landings; that radiation made the journey impossible</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The theory says that some or all of the six crewed Apollo landings were staged, and its main early book was self-published in 1976, after the landings had ended.</li><li>The evidence for the landings comes from outside NASA: the <a class="enc-link" href="/encyclopedia/soviet-union">Soviet Union</a> tracked the missions, laboratories worldwide analysed the Moon rocks, and later probes from <a class="enc-link" href="/encyclopedia/japan">Japan</a>, <a class="enc-link" href="/encyclopedia/india">India</a> and <a class="enc-link" href="/encyclopedia/china">China</a> photographed the sites.</li><li>Each claimed anomaly in the photographs and film has an explanation in the physics of the Moon or in how the pictures were copied and published, and the number of people who would have had to keep silent is very large.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Retroreflectors left on the Moon by <a class="enc-link" href="/encyclopedia/apollo-11">Apollo 11</a>, 14 and 15 are still targets for laser ranging from Earth, and the McDonald Observatory detected the Apollo 14 reflector on the day it was set up, 5 February 1971.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1957</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/soviet-union">Soviet Union</a> launches <a class="enc-link" href="/encyclopedia/sputnik-1">Sputnik 1</a>, the first artificial satellite, opening the period of the <a class="enc-link" href="/encyclopedia/space-race">Space Race</a></span></li><li><span class="rf-year">1961</span><span class="rf-text">President Kennedy sets the goal of landing a man on the Moon before the decade is out</span></li><li><span class="rf-year">1969</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/apollo-11">Apollo 11</a> makes the first crewed landing on the Moon; the first of six landings</span></li><li><span class="rf-year">1972</span><span class="rf-text">The last of the six crewed landings takes place, with Apollo 17</span></li><li><span class="rf-year">1976</span><span class="rf-text">Bill Kaysing self-publishes We Never Went to the Moon: America's Thirty Billion Dollar Swindle</span></li><li><span class="rf-year">1977</span><span class="rf-text">NASA issues a fact sheet answering the claims that the landings were hoaxed</span></li><li><span class="rf-year">2001</span><span class="rf-text">The Fox network broadcasts Conspiracy Theory: Did We Land on the Moon?</span></li><li><span class="rf-year">2009</span><span class="rf-text">The Lunar Reconnaissance Orbiter photographs the landers and astronauts' tracks at the Apollo sites</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim is that some or all elements of the Apollo programme and its Moon landings were hoaxes staged by NASA, possibly with the aid of other organisations. In its most widely heard form, the six crewed landings made between 1969 and 1972 were faked and the twelve Apollo astronauts who are said to have walked on the Moon never did so. Since the mid-1970s, various groups and individuals have claimed that NASA and others knowingly misled the public by manufacturing, tampering with or destroying evidence, including photographs, telemetry tapes, radio and television transmissions and Moon rock samples. Some versions are narrower: that the landings did occur but not in the way that has been reported. The claim is heard in documentaries, books, online videos and conversation, and in polls taken between 1994 and 2009 between 6% and 20% of Americans, 25% of Britons and 28% of Russians who were surveyed said they believed the crewed landings were faked.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>False. Experts in science and astronomy regard the claims as pseudoscience and demonstrably false. The central assertion, that no human being has landed on the Moon, is contradicted by evidence from sources outside NASA, among them the <a class="enc-link" href="/encyclopedia/soviet-union">Soviet Union</a>'s own tracking and press, independent analyses of the rocks and laser measurements to the reflectors left on the surface.</p><p>The individual points raised by believers fare no better. The apparent oddities in the photographs, such as crosshairs behind objects, missing stars, odd shadows and a flag that seems to move, are consistent with a real landing and not with studio imagery, as <a class="enc-link" href="/encyclopedia/photography">photography</a> experts including some unrelated to NASA have replied. A few of the points have a grain of fact behind them, and the sources say so: the original high-quality <a class="enc-link" href="/encyclopedia/apollo-11">Apollo 11</a> telemetry tapes are indeed missing, and Grumman appears to have destroyed most of its Lunar Module documentation. But the missing tapes were erased and reused, as NASA's 2009 report concluded, and the loss does not show that the landing never occurred.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>Ideas of this kind were already in circulation at the time of <a class="enc-link" href="/encyclopedia/apollo-8">Apollo 8</a>'s lunar-orbit mission in December 1968, as Andrew Chaikin mentions in A Man on the Moon, first published in 1994. The early and influential book on the subject was We Never Went to the Moon: America's Thirty Billion Dollar Swindle, self-published in 1976 by Bill Kaysing, a former <a class="enc-link" href="/encyclopedia/united-states-navy">US Navy</a> officer with a Bachelor of Arts in English. He had been hired in 1956 as a senior technical writer at Rocketdyne, the company that built the F-1 engines for the Saturn V rocket, and headed its technical publications unit at the Propulsion Field Laboratory until 1963. His book claimed that the chance of a successful crewed landing was calculated to be 0.0017%, and that it would have been easier for NASA to fake the landings than to go.</p><p>In 1980 the Flat Earth Society accused NASA of faking the landings, arguing that Hollywood had staged them with Walt Disney sponsorship, from a script by Arthur C. Clarke and directed by Stanley Kubrick. The folklorist Linda Dégh suggests that the film Capricorn One (1978), which shows a hoaxed journey to Mars in a craft resembling the Apollo craft, may have boosted the theory in the post-<a class="enc-link" href="/encyclopedia/vietnam-war">Vietnam War</a> and post-Watergate period, when many Americans were inclined to distrust official accounts. Believers have named several motives: winning the <a class="enc-link" href="/encyclopedia/space-race">Space Race</a>, protecting NASA's funding and prestige, and distracting attention from the Vietnam War.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The evidence for the landings is largely from third parties. The <a class="enc-link" href="/encyclopedia/soviet-union">Soviet Union</a>, which ran its own lunar programme and had extensive tracking and intelligence facilities, tracked the Apollo missions. The third edition of the Great Soviet Encyclopedia (1970–1979) reports the landings as fact. The writer Phil Plait argues in Bad Astronomy (2002) that the Soviets would have denounced a fake, since proof of a hoax would have been a large propaganda gain for them. Others tracked the flights by <a class="enc-link" href="/encyclopedia/radar">radar</a> and <a class="enc-link" href="/encyclopedia/telescope">telescope</a>.</p><p>The Apollo programme brought back 380 kg of Moon rocks. Scientists worldwide agree that the rocks came from the Moon, and no peer-reviewed paper disputes this. They lack hydrous alteration products, show impact effects on an airless body and have distinct geochemistry, and most are more than 200 million years older than the oldest Earth rocks. Lunar meteorites could not account for them, as only about 30 kg had been found. Retroreflectors placed by <a class="enc-link" href="/encyclopedia/apollo-11">Apollo 11</a>, 14 and 15 were detected by Lick and McDonald Observatories. Later probes photographed the sites: <a class="enc-link" href="/encyclopedia/japan">Japan</a>'s SELENE detected the exhaust halo of the Apollo 15 lander in 2008, <a class="enc-link" href="/encyclopedia/india">India</a>'s Chandrayaan-1 imaged the Apollo 15 site and rover tracks in 2009, and the Lunar Reconnaissance Orbiter photographed landers, an experiment package and astronaut footpaths in 2009.</p><p>On the size of the supposed conspiracy, James Longuski argues that more than 400,000 people worked on Apollo, and that it would have been easier to land than to keep so many silent. The physicist David Robert Grimes estimated that a hoax needing 411,000 people would be exposed within 3.68 years, though his study counted only exposure from inside the conspiracy. No one from the US government or NASA linked to Apollo has said the landings were hoaxes.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The theory has fed on popular media. Capricorn One (1978) showed a hoaxed spaceflight and, in Linda Dégh's view, may have helped the theory. The Fox network documentary Conspiracy Theory: Did We Land on the Moon?, broadcast on 15 February 2001 and seen by about 15 million viewers, is regarded as having promoted the claims, and Fox officials said doubt rose to about 20% afterwards. NASA reissued its 1977 fact sheet the day before the broadcast.</p><p>Stanley Kubrick is often named as the supposed film-maker, because he had just directed 2001: A Space Odyssey, though that film was released before the first landing and its depiction of the Moon and of movement and dust differs from the Apollo footage. A French mockumentary, Opération Lune (2002), parodied the claims but is still taken seriously by some believers, as a 1995 Usenet spoof about Kubrick's invented brother was. A video of 2015 that purported to show Kubrick confessing was an extract from a mockumentary. NASA granted James Oberg $15,000 in 2002 to write a rebuttal and cancelled it after complaints that it would dignify the accusations. The MythBusters programme of August 2008 and a 2004 lecture by Martin Hendry and Ken Skeldon of the University of <a class="enc-link" href="/encyclopedia/glasgow">Glasgow</a> addressed the claims. Outside the <a class="enc-link" href="/encyclopedia/united-states">United States</a>, a 1970s survey by the US Information Agency found many respondents in <a class="enc-link" href="/encyclopedia/latin-america">Latin America</a>, Asia and <a class="enc-link" href="/encyclopedia/africa">Africa</a> unaware of the landings or dismissing them as propaganda or science fiction.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The claim that the six crewed Apollo landings of 1969 to 1972 were staged by NASA is false. It spread from the mid-1970s, notably through Bill Kaysing's 1976 book, while independent tracking, Moon rocks, retroreflectors and orbiter photographs confirm the landings.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-moon-landings-were-faked"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"NASA issues a fact sheet answering the claims that the landings were hoaxed","o":["1957","1976","1977","1961"],"a":2,"w":"1977: NASA issues a fact sheet answering the claims that the landings were hoaxed."},{"p":"Which came first?","q":"","o":["The Soviet Union launches Sputnik 1, the first artificial satellite, opening the period of the Space Race","NASA issues a fact sheet answering the claims that the landings were hoaxed"],"a":0,"w":"1957: The Soviet Union launches Sputnik 1, the first artificial satellite, opening the period of the Space Race · 1977: NASA issues a fact sheet answering the claims that the landings were hoaxed."},{"p":"In which year?","q":"The last of the six crewed landings takes place, with Apollo 17","o":["1961","1969","2009","1972"],"a":3,"w":"1972: The last of the six crewed landings takes place, with Apollo 17."},{"p":"Which came first?","q":"","o":["Apollo 11 makes the first crewed landing on the Moon; the first of six landings","The Fox network broadcasts Conspiracy Theory: Did We Land on the Moon?"],"a":0,"w":"1969: Apollo 11 makes the first crewed landing on the Moon; the first of six landings · 2001: The Fox network broadcasts Conspiracy Theory: Did We Land on the Moon?."},{"p":"In which year?","q":"President Kennedy sets the goal of landing a man on the Moon before the decade is out","o":["1972","1976","1961","2001"],"a":2,"w":"1961: President Kennedy sets the goal of landing a man on the Moon before the decade is out."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Philip C. Plait, Bad Astronomy: Misconceptions and Misuses Revealed, from Astrology to the Moon Landing &quot;Hoax&quot; (John Wiley &amp; Sons, 2002)</li>
+        <li>Andrew Chaikin, A Man on the Moon: The Voyages of the Apollo Astronauts (Penguin Books, 2007)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/recorded-history-is-a-thousand-years-too-long"><img src="/logos/thumbs/Recorded%20history%20is%20a%20thousand%20years%20too%20long.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Recorded history is a thousand years too long</span><span class="related-card-dates">c. 1970–1999</span></a><a class="related-card" href="/myths/kennedy-was-killed-by-a-conspiracy"><img src="/logos/thumbs/Kennedy%20was%20killed%20by%20a%20conspiracy.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kennedy was killed by a conspiracy</span><span class="related-card-dates">22 November 1963</span></a><a class="related-card" href="/myths/tartaria-was-a-hidden-world-empire"><img src="/logos/thumbs/Tartaria%20was%20a%20hidden%20world%20empire.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Tartaria was a hidden world empire</span><span class="related-card-dates">mid-1970s to the present</span></a><a class="related-card" href="/myths/the-hitler-diaries"><img src="/logos/thumbs/The%20Hitler%20Diaries.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Hitler Diaries</span><span class="related-card-dates">1981–1983</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/kennedy-was-killed-by-a-conspiracy"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Kennedy%20was%20killed%20by%20a%20conspiracy.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kennedy was killed by a conspiracy</span><span class="related-card-dates">22 November 1963</span></a><a class="related-card" href="/myths/recorded-history-is-a-thousand-years-too-long"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Recorded%20history%20is%20a%20thousand%20years%20too%20long.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Recorded history is a thousand years too long</span><span class="related-card-dates">c. 1970–1999</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The Moon landings were faked",slug="the-moon-landings-were-faked",url="https://the-epoch-institute.org/myths/the-moon-landings-were-faked";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The Moon landings were faked on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/the-moon-landings-were-faked #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/the-moon-landings-were-faked"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The Moon landings were faked",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The Moon landings were faked",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

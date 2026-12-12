@@ -1293,6 +1293,18 @@ contrast (pure black / white). Kids mode keeps its own colours (:not([data-kids=
   vellum shading on body. Marble: faint veins (body gradients) and bronze or verdigris heading rules. Winter: a cold
   light from the top and a frosted header. Contrast: links in text underlined, a 3 px focus ring, no shadows in main.
   The look menu's swatches show each look's dark page, accent and light page. Kids mode and print unchanged.
+- **New Year (11 Dec 2026; the user: "make a New Year theme, that will only be valid for Dec 31 to January 2. make it
+  beautifully"):** html[data-skin="newyear"], never stored and not in the panel's list: with Seasonal chosen (nothing
+  stored) the head snippet and shared-nav.js seasonal() set it from 31 December to 2 January by the READER'S OWN clock
+  (their midnight; winter stays UTC), in place of winter; a stored look wins. Midnight and champagne (palettes in
+  look-contrast.js: ny-d, ny-l), a champagne glow and faint stars over the head of the page, a twinkling gold spark beside
+  the name, and fireworks: one canvas (.fw-canvas, as the snow) with a rocket every 2.6-6 s bursting in the upper part of
+  the window, faint enough to read through; never under reduced motion or Save-Data, in a hidden tab or print; the panel's
+  "Fireworks" switch (epoch-fireworks 'off'). The home page's #home-newyear ("Happy New Year 2027", the coming year
+  written by its inline script, links to 1 January and 31 December in history, Hogmanay, Auld Lang Syne, Ōmisoka and the
+  Gregorian calendar) stands above the season row on those days. The snippet went into 44,831 pages by one byte-exact
+  replace (generator.html holds it with escaped quotes). scripts/tests/new-year.js (15 checks: 31 December, 2 and 3
+  January, 30 December, a stored look, reduced motion, the switch, a phone).
 - Ideas kept for later, not built: Papyrus, Silk Road (indigo and saffron), Lapis Night, Terracotta, and seasonal
   Spring (Nowruz to Easter) and Harvest looks, which would reuse the date switch.
 - Cloudflare (11 Nov 2026): after the looks' deploy, entry and profile pages showed no look: the edge still served
@@ -4588,6 +4600,82 @@ The atlas showed states only as dots at their seats ("Seats, not borders"). It n
 - **Still to do (the plan's Phase 3):** the territory at its height on the profiles (data/borders-peak.json), borders
   on the century pages' world maps and on world-turn.js, country histories; the register's missing states (the German
   Democratic Republic, the Greek junta, the Free City of Danzig of 1920-1939, the Ukrainian People's Republic).
+
+## Myths and Conspiracies (/myths/, 11-12 Dec 2026; wave myths1)
+The user asked for a check of "historical elements and facts that are loosely researched in sources throughout the
+internet", checked against the site, and for a section on "myths, conspiracies … whether they are true or not, how much
+is it accurate, how it originated, and how it is portrayed … and pop culture implications", with reasoned speculation
+where evidence is missing. Their answers: the check is of what circulates online, not only our pages; historical
+conspiracy theories only (nothing on living people or present-day politics); a first wave of about 120; the name
+"Myths and Conspiracies".
+- **The harvest** (work folder %LOCALAPPDATA%\epoch-tools\myths1: lists/, harvest.js, claims.tsv, cands.tsv, wave.tsv,
+  fetch.tsv, wp/, kw.tsv, packs.js, lines/, site/, audit.tsv): Wikipedia's lists of misconceptions, misquotations, hoaxes
+  and conspiracy theories split into 586 claims; 120 chosen across regions and ages. packs.js searched every built page
+  for each claim's patterns (kw.tsv) and wrote audit.tsv (1,241 lines), read by the editor.
+- **The kind** (PROFILE_KINDS myth, folder myths/): sections claim "The Claim", verdict "True or False?", origins "How It
+  Began", evidence "What the Evidence Shows", inference "What We Can Reasonably Infer", culture "In Culture"; facts
+  verdict, kind, first, about, known. An EMPIRES row carries `form` (misconception, quotation, legend, hoax, forgery,
+  pseudohistory: an invented past such as ancient astronauts or a lost race of builders, conspiracy theory), `verdict`
+  (True, Mostly true, Mixed, Unproven, Mostly false, False), `span` and `kids` (1 only for a harmless misconception).
+  The profile's name is the claim itself ("Vikings wore horned helmets"), so its address is long and reads as the query.
+  - **Inference is the Institute's own reasoning**, always hedged (check-drafts.js flags a sentence without "likely",
+    "probably", "may" …) and said to be ours; a myth whose record is clear has none, and generator.html leaves the
+    section out (never "Description coming soon").
+  - generator.html: mythVerdictHtml, the badge under the title (the word, and a scale of five from True to False,
+    aria-hidden; Unproven lights no step); "Myths about this" chips after a profile's legacy section (MYTH_LINKS); the
+    title "<claim>: True or False? Origins, Evidence and Legacy", else "<claim>: True or False?", else the claim;
+    data-kids-work="0" and a Kids-mode note (shared-nav.js) on a myth not marked for children.
+- **Writing:** scripts/kinds/MYTHS-GUIDE.md and the job sheet JOB-MYTH.md; one Sonnet writer per myth from its saved
+  article, the list's line and the site's own sentences on the subject (site/<slug>.md); check-drafts.js myth. 114
+  written, 6 skips (the Freemasons and the French Revolution, Burke's "evil triumphs", the Koh-i-Noor curse, Shaka and the
+  iklwa, Mussolini's trains, Voltaire's "defend to the death": too little in their articles). The editor read every
+  verdict and every inference section; edits-*.json through apply-edits.js; sweep.js (US spellings, asides).
+  - **What the read caught:** event labels with a full stop or without "BCE" (Atlantis), "the sources used here do not
+    say …" (an argument from silence about our sources, not the past: taken out or turned into "no record shows"), and
+    sentences that spoke of "the Institute's own pages" (taken out: the page must stand on its own and stays true when
+    the site is corrected).
+- **Corrections to our own pages** (scripts/kinds/myths1/site-fixes.js, idempotent; corrections.tsv; make-method.js lists
+  them on /corrections, "Popular myths our own pages repeated"): Fibonacci's "Arabic numerals" and the "Indo-Arabic"
+  numerals credited to the Arabs, Weems's biography dated 1809 (first published 1800), "the Monomotapa kings built Great
+  Zimbabwe", Shaka "designed" the iklwa, "Louis XIV is said to have proclaimed L'état, c'est moi", Mansa Musa's
+  "significant inflation" in Egypt, the Tigris that "ran black" stated as fact, the Templo Mayor dedicated in 1484 (1487),
+  the Krojanty charge that "wiped out" German infantry (dispersed). Looked at and left: Quetzalcoatl and Moctezuma (their
+  pages already say most scholars call it a myth), the Goitaca's poisoned blankets (that entry's own article gives it).
+- **Entries:** 40 for the myths that are subjects of their own (Piltdown Man, the Protocols, Atlantis, Pope Joan, the
+  Illuminati, Thuggee, the Hitler Diaries, the blood libel …; make-kind-entries.js now takes the entry's own name as a
+  fourth element, as a myth profile's name is a claim); scripts/kinds/myths1/entries.json, self.tsv. Link patterns only
+  for names that mean the subject (pattern-count read: every match right).
+- **Links:** scripts/kinds/myths1/about.tsv (the editor's: each myth's subject entries, or p:<profile>);
+  scripts/tools/make-myth-links.js (run by build-pages.ps1 before the entry pages) writes scripts/myth-links.js and
+  scripts/myth-entries.tsv: "Myths about this" on the subject's profile (whose own entry is listed) and entry page
+  (EntryMyths).
+- **/myths/** (make-kind-indexes.js): grouped by kind (Misconceptions, Misquotations, Legends with a disputed core, Hoaxes,
+  Forgeries, Invented pasts, Conspiracy theories), verdict buttons (li data-v), the verdict on every line, Kids mode lists
+  only the myths for children. Wired as fiction: .htaccess and myths/.htaccess, deploy.sh PROFILES, the builder's kind
+  lists, check-site, split-css, shared-nav, passport, crawl tools, lib.js, make-worlds KL, make-discover (only the
+  myths for children), update-counts, llms.txt, the hub card (Ideas), SEARCH_PAGES. Menu Ideas: Myths and Conspiracies
+  (New until 11 Jan); Faiths Side by Side moved to the footer's Ideas column (FOOT_MORE) so the column stays at eight.
+  scripts/tests/myths.js.
+- **Next waves:** about 460 harvested claims wait in claims.tsv; the six skips need a second article each.
+
+## Pages the Epoch Battles game waits for (wave eb1, 11 Dec 2026)
+The game in E:\epoch-battles links every item to a page of the site, and its tools/import-institute.mjs writes
+institute-backlog.md: the works and buildings it wants that the site lacks, and works whose entry has no date (it takes a
+work's year from the entry's dates; firstYear reads the first number, a century or a millennium). The user asked for them.
+- **31 entries** (work folder %LOCALAPPDATA%\epoch-tools\eb1: list.tsv, wp/, out/, links.json, fixes.json, picks.txt):
+  24 sites and works (Eridu, the Royal Cemetery at Ur, the Great Bath, Çatalhöyük, Alaca Höyük, the Varna Necropolis,
+  Lepenski Vir, the Carnac stones, Newgrange, Skara Brae, Chavín de Huántar, Poverty Point, Watson Brake, Budj Bim, Kofun,
+  Jōmon pottery, Sannai-Maruyama, Ban Chiang, Dujiangyan, Nabta Playa, Blombos Cave, the Maikop kurgan, Ugarit, the ruins of
+  Liangzhu City) and 7 general terms for the game's buildings (granary, palace, defensive wall, courthouse, library,
+  marketplace, barracks; no link patterns: the bare words mean too much). The scribal school is the existing eduba.
+  Three writers, every entry read; 28 pictures by eye (none for the Royal Cemetery, Maikop or Budj Bim). Ugarit is the
+  Kingdom of Ugarit's own entry (self.tsv). 27 profiles naming them rescanned.
+- **15 dates** ("dates" rows): the 13 undated works of the backlog, Eanna (the game's Uruk temple) and Kurgan, each from
+  its article or the site's own pages (the dogū from the Jōmon profile's Middle Jōmon, the Houmuwu ding from Wu Ding's
+  century). Blombos Cave (about 100,000 years ago) and Budj Bim ("6,600 years old") stay undated: no date form the
+  site's readers take, and no arithmetic of our own.
+- **The game:** tools/civ/works.json and buildings.json point their former "want" rows at the new pages; then
+  `node tools/import-institute.mjs --institute=C:/Users/OMEN 16/Documents/epoch-institute` after a full build.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

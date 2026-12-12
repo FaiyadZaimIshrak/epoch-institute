@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Richard III murdered the princes in the Tower: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Edward V and his brother vanished from the Tower of London in 1483, and many say their uncle Richard III had them killed.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Richard III murdered the princes in the Tower: True or False?">
+<meta property="og:description" content="Edward V and his brother vanished from the Tower of London in 1483, and many say their uncle Richard III had them killed.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/richard-iii-murdered-the-princes-in-the-tower">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/richard-iii-murdered-the-princes-in-the-tower.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/richard-iii-murdered-the-princes-in-the-tower.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/richard-iii-murdered-the-princes-in-the-tower">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Richard III murdered the princes in the Tower"}]},{"@type":"Article","headline":"Richard III murdered the princes in the Tower","description":"Edward V and his brother vanished from the Tower of London in 1483, and many say their uncle Richard III had them killed.","url":"https://the-epoch-institute.org/myths/richard-iii-murdered-the-princes-in-the-tower","mainEntityOfPage":"https://the-epoch-institute.org/myths/richard-iii-murdered-the-princes-in-the-tower","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Richard III murdered the princes in the Tower"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/richard-iii-murdered-the-princes-in-the-tower.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Richard III murdered the princes in the Tower</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Richard%20III%20murdered%20the%20princes%20in%20the%20Tower.png" alt="Richard III murdered the princes in the Tower" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Conspiracy theory · Europe</p>
+        <h1 class="profile-detail-name">Richard III murdered the princes in the Tower</h1>
+        <p class="myth-verdict v-unproven"><span class="myth-verdict-k">Verdict</span> <strong>Unproven</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1483</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Unproven. Apart from the princes' disappearance, the only evidence is circumstantial, and historians who suspect <a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a> disagree with those who name others or argue that a prince survived.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">an accusation of murder against a king, from a disappearance never solved</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">rumours in <a class="enc-link" href="/encyclopedia/france">France</a> and <a class="enc-link" href="/encyclopedia/england">England</a> in the months after the disappearance in 1483, and in January 1484 at the Estates General at <a class="enc-link" href="/encyclopedia/tours">Tours</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">Edward V and Richard, Duke of York, aged 12 and 9 in April 1483, and their uncle <a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a>, who took the throne in 1483</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">that <a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a> had his nephews smothered; that Sir James Tyrrell did it on his orders; that the bones found in 1674 are the princes; that Henry VII or the Duke of Buckingham was the killer; that a prince escaped</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Apart from the princes' disappearance after the summer of 1483, the only evidence of their fate is circumstantial, and no body has been proven to be theirs.</li><li>Many historians, among them David Starkey, Michael Hicks, Helen Castor and A. J. Pollard, regard <a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a> as the likeliest culprit; others name Buckingham or Henry VII, and some argue that a prince survived.</li><li>The best known account of the murder, <a class="enc-link" href="/encyclopedia/thomas-more">Thomas More</a>'s, was written about 30 years later by a Tudor loyalist, and no confession by Sir James Tyrrell has ever been found.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In 1674 workmen at the Tower of <a class="enc-link" href="/encyclopedia/london">London</a> found a wooden box holding two small skeletons under a staircase, and the bones were buried in <a class="enc-link" href="/encyclopedia/westminster-abbey">Westminster Abbey</a> as the princes'. They were examined in 1933, and no scientific examination has been made since.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1483</span><span class="rf-text">Edward IV dies on 9 April, and his son Edward V and then Prince Richard are lodged in the Tower of <a class="enc-link" href="/encyclopedia/london">London</a></span></li><li><span class="rf-year">1483</span><span class="rf-text">The princes are last recorded alive in the summer, and an attempt to rescue them in late July fails</span></li><li><span class="rf-year">1484</span><span class="rf-text">Guillaume de Rochefort, Chancellor of <a class="enc-link" href="/encyclopedia/france">France</a>, urges the Estates General to take warning from the princes' fate</span></li><li><span class="rf-year">1487</span><span class="rf-text">Lambert Simnel is crowned in <a class="enc-link" href="/encyclopedia/dublin">Dublin</a> as Edward VI after first claiming to be Prince Richard</span></li><li><span class="rf-year">1491</span><span class="rf-text">Perkin Warbeck begins to claim to be Richard, Duke of York, until his capture in 1497</span></li><li><span class="rf-year">1513</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/thomas-more">Thomas More</a> writes his History of King <a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a>, naming Sir James Tyrrell as the murderer</span></li><li><span class="rf-year">1674</span><span class="rf-text">Workmen at the Tower of <a class="enc-link" href="/encyclopedia/london">London</a> find two small skeletons in a wooden box under a staircase</span></li><li><span class="rf-year">1933</span><span class="rf-text">The bones are examined at <a class="enc-link" href="/encyclopedia/westminster-abbey">Westminster Abbey</a> and judged to be those of two children of about the right ages</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The claim is that <a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a>, Duke of <a class="enc-link" href="/encyclopedia/gloucester">Gloucester</a>, had his nephews Edward V and Richard, Duke of York, killed in the Tower of <a class="enc-link" href="/encyclopedia/london">London</a> in 1483 to secure the throne he had taken. In its best known form two agents smothered the boys in their beds on the orders of Sir James Tyrrell, who acted for the king, and the bodies were buried at the foot of a staircase. It is heard in school history, in Shakespeare's play, in novels and in television dramas, and the boys themselves are known as the <a class="enc-link" href="/encyclopedia/princes-in-the-tower">Princes in the Tower</a>.</p><p>It is generally assumed that the princes were murdered, and a common hypothesis is that the murder was commissioned by Richard III in an attempt to secure his hold on the throne.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>Unproven. Some points are firm. Edward IV died on 9 April 1483, the two boys were in the Tower, they were declared illegitimate, Richard was crowned on 6 July, and there are no recorded sightings of either boy after the summer of 1483. The claim that they were murdered is the commonest view among historians, but apart from their disappearance the only evidence is circumstantial, and there are said to be no reliable, well-informed, independent or impartial sources for the events.</p><p>The part naming Richard is supported by many historians, including David Starkey, Michael Hicks, Helen Castor and A. J. Pollard. It rests on his control of the Tower, the insecurity of his hold on the throne and the rumours of the time, not on proof. The detail of Tyrrell and the smothering comes from More alone. Other suspects have been named, and some argue that one or both princes survived. The question is open.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>Rumours that the princes had been murdered spread in <a class="enc-link" href="/encyclopedia/france">France</a> after their disappearance. In January 1484 Guillaume de Rochefort, Chancellor of France, urged the Estates General to take warning from their fate, since the French king, Charles VIII, was only 13. The early reports, from Rochefort, Philippe de Commines, the German chronicler Caspar Weinreich and Jan Allertz, the Recorder of <a class="enc-link" href="/encyclopedia/rotterdam">Rotterdam</a>, all state that Richard killed the princes before he seized the throne, which would mean before June 1483. De Commines' Memoirs, written about 1500, name the Duke of Buckingham as the man who put them to death.</p><p>The fuller story came in the Tudor period. Robert Fabyan's Chronicles of <a class="enc-link" href="/encyclopedia/london">London</a> names Richard as the murderer. <a class="enc-link" href="/encyclopedia/thomas-more">Thomas More</a>, who had grown up in the household of John Morton, an avowed foe of <a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a>, wrote about 1513 that Tyrrell was the murderer and that two of his agents, Miles Forrest and John Dighton, smothered the boys. Polydore Vergil also named Tyrrell. The historian A. J. Pollard thinks Holinshed's later account reflected the accepted version, by which time propaganda had been transformed into historical fact.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>Dominic Mancini, an Italian visitor who was in <a class="enc-link" href="/encyclopedia/london">London</a> in 1483, wrote that the princes were taken into the inner apartments of the Tower and seen less and less until they disappeared. His account, written before November 1483, is the only contemporary narrative, and it was not discovered until 1934. The Croyland Chronicle and de Commines were written later, after Richard's death. Later accounts, written after <a class="enc-link" href="/encyclopedia/henry-vii-of-england">Henry Tudor</a>'s accession, are usually biased or influenced by Tudor propaganda. Tyrrell's confession is known only from More, and no actual confession has ever been found. A registry copy of a will of 1516 mentions a gold chain that had belonged to Edward V, which has revived interest in More's account.</p><p>In 1674 workmen found two small skeletons in a wooden box, ten feet under a staircase that had not been built in Richard's time. They were examined in 1933 and judged to be those of two children of around the right ages, though the examination has been criticised and did not try to establish sex. No further scientific examination has followed, and no DNA analysis has been attempted. Pollard points out that even if testing proved the bones were the princes', it would not prove who killed them.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>No source records who ordered the boys' deaths or whether they died. The likeliest reading is that they died while in Richard's custody, because the Tower was controlled by his men and, as Pollard observes, it is unlikely they could have been murdered without his knowledge. That would be a probability, not a proof. The rebellion of 1483 at first aimed to rescue them, and it rallied round <a class="enc-link" href="/encyclopedia/henry-vii-of-england">Henry Tudor</a>, which may mean that its leaders thought them dead. Henry VII's silence would then probably be explained by political calculation. Survival stories may rest on claims that historians generally doubt, and they would need documents that have not been shown to hold.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The story has been told and retold in the Tudor period. <a class="enc-link" href="/encyclopedia/richard-iii-play">Shakespeare's Richard III</a>, which drew on More and Holinshed, portrays Richard as the murderer, in the sense that he commissions Tyrrell to have the boys killed. Horace Walpole argued in 1768 that Richard had been blamed unjustly, and Clements Markham in 1906 suggested that Henry VII was responsible. Josephine Tey's novel The Daughter of Time (1951) and Philippa Gregory's Cousins' War novels have also kept the mystery in view, as have Sharon Kay Penman's The Sunne in Splendour (1982) and Alison Weir's non-fiction <a class="enc-link" href="/encyclopedia/the-prince">The Princes</a> in the Tower (1992).</p><p>On television, the first series of Blackadder imagines that the princes survived. In 1984 Channel 4 held a four-hour mock trial of <a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a>, in which the jury found for the defendant. In 2023 Channel 4 broadcast a programme with Robert Rinder and Philippa Langley about her claims of the princes' survival, which are disputed by many historians. The fate of two children, and the question of a king's guilt, may help to explain why it endures.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Edward V and his brother Richard vanished from the Tower of <a class="enc-link" href="/encyclopedia/london">London</a> in 1483, and many have held that their uncle <a class="enc-link" href="/encyclopedia/richard-iii-of-england">Richard III</a> had them killed. Apart from their disappearance the evidence is circumstantial, the fullest account is Tudor, and the question remains unproven.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="richard-iii-murdered-the-princes-in-the-tower"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Guillaume de Rochefort, Chancellor of France, urges the Estates General to take warning from the princes' fate","o":["1513","1484","1487","1933"],"a":1,"w":"1484: Guillaume de Rochefort, Chancellor of France, urges the Estates General to take warning from the princes' fate."},{"p":"Which came first?","q":"","o":["Guillaume de Rochefort, Chancellor of France, urges the Estates General to take warning from the princes' fate","Workmen at the Tower of London find two small skeletons in a wooden box under a staircase"],"a":0,"w":"1484: Guillaume de Rochefort, Chancellor of France, urges the Estates General to take warning from the princes' fate · 1674: Workmen at the Tower of London find two small skeletons in a wooden box under a staircase."},{"p":"In which year?","q":"Thomas More writes his History of King Richard III, naming Sir James Tyrrell as the murderer","o":["1484","1487","1513","1674"],"a":2,"w":"1513: Thomas More writes his History of King Richard III, naming Sir James Tyrrell as the murderer."},{"p":"Which came first?","q":"","o":["The bones are examined at Westminster Abbey and judged to be those of two children of about the right ages","Guillaume de Rochefort, Chancellor of France, urges the Estates General to take warning from the princes' fate"],"a":1,"w":"1933: The bones are examined at Westminster Abbey and judged to be those of two children of about the right ages · 1484: Guillaume de Rochefort, Chancellor of France, urges the Estates General to take warning from the princes' fate."},{"p":"In which year?","q":"The princes are last recorded alive in the summer, and an attempt to rescue them in late July fails","o":["1483","1487","1513","1491"],"a":0,"w":"1483: The princes are last recorded alive in the summer, and an attempt to rescue them in late July fails."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Philippa Langley, The Princes in the Tower: Solving History's Greatest Cold Case (The History Press, 2023)</li>
+        <li>A.J. Pollard, Richard III and the princes in the tower (Alan Sutton Publishing, 1991)</li>
+        <li>Michael Hicks, Richard III (History Press, 2003)</li>
+        <li>Alison Weir, The Princes in the Tower (Vintage, 2008)</li>
+        <li>Annette Carson, Richard III: The Maligned King (The History Press, 2013)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/ninjas-were-assassins-dressed-in-black"><img src="/logos/thumbs/Ninjas%20were%20assassins%20dressed%20in%20black.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ninjas were assassins dressed in black</span><span class="related-card-dates">1485–1638</span></a><a class="related-card" href="/myths/the-aztecs-sacrificed-tens-of-thousands-in-four-days"><img src="/logos/thumbs/The%20Aztecs%20sacrificed%20tens%20of%20thousands%20in%20four%20days.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Aztecs sacrificed tens of thousands in four days</span><span class="related-card-dates">1487</span></a><a class="related-card" href="/myths/the-aztecs-took-cortes-for-the-god-quetzalcoatl"><img src="/logos/thumbs/The%20Aztecs%20took%20Cort%C3%A9s%20for%20the%20god%20Quetzalcoatl.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Aztecs took Cortés for the god Quetzalcoatl</span><span class="related-card-dates">1519</span></a><a class="related-card" href="/myths/the-vinland-map-is-a-medieval-map"><img src="/logos/thumbs/The%20Vinland%20Map%20is%20a%20medieval%20map.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Vinland Map is a medieval map</span><span class="related-card-dates">1423–1445</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/the-vinland-map-is-a-medieval-map"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Vinland%20Map%20is%20a%20medieval%20map.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Vinland Map is a medieval map</span><span class="related-card-dates">1423–1445</span></a><a class="related-card" href="/myths/ninjas-were-assassins-dressed-in-black"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Ninjas%20were%20assassins%20dressed%20in%20black.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Ninjas were assassins dressed in black</span><span class="related-card-dates">1485–1638</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Richard III murdered the princes in the Tower",slug="richard-iii-murdered-the-princes-in-the-tower",url="https://the-epoch-institute.org/myths/richard-iii-murdered-the-princes-in-the-tower";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Richard III murdered the princes in the Tower on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/richard-iii-murdered-the-princes-in-the-tower #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/richard-iii-murdered-the-princes-in-the-tower"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Richard III murdered the princes in the Tower",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Richard III murdered the princes in the Tower",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

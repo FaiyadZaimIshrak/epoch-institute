@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>The blood libel: True or False? Origins, Evidence and Legacy</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The blood libel is the false accusation that Jews murder Christians to use their blood in ritual; it is wholly untrue, first told of Norwich in 1144 and…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="The blood libel: True or False? Origins, Evidence and Legacy">
+<meta property="og:description" content="The blood libel is the false accusation that Jews murder Christians to use their blood in ritual; it is wholly untrue, first told of Norwich in 1144 and…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/the-blood-libel">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/the-blood-libel.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/the-blood-libel.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/the-blood-libel">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"The blood libel"}]},{"@type":"Article","headline":"The blood libel","description":"The blood libel is the false accusation that Jews murder Christians to use their blood in ritual; it is wholly untrue, first told of Norwich in 1144 and…","url":"https://the-epoch-institute.org/myths/the-blood-libel","mainEntityOfPage":"https://the-epoch-institute.org/myths/the-blood-libel","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"The blood libel"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/the-blood-libel.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">The blood libel</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/The%20blood%20libel.png" alt="The blood libel" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Forgery · Europe</p>
+        <h1 class="profile-detail-name">The blood libel</h1>
+        <p class="myth-verdict v-false"><span class="myth-verdict-k">Verdict</span> <strong>False</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i title="Mostly false"></i><i class="on" title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">from 1144</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">False. No Jewish ritual uses human blood, and every case examined ended in acquittal, a proven fabrication or an unsolved death.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">an antisemitic falsehood about <a class="enc-link" href="/encyclopedia/jews">Jews</a> and ritual murder</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">1144, Norwich, <a class="enc-link" href="/encyclopedia/england">England</a>, in the account of Thomas of Monmouth</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">accusations against Jewish communities in <a class="enc-link" href="/encyclopedia/europe">Europe</a> and beyond, from the 12th century to the present</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">a Christian slander of the <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>; a charge in 19th-century trials; Nazi propaganda; state media and sermons in some countries today; online conspiracy theories</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The blood libel falsely accuses <a class="enc-link" href="/encyclopedia/jews">Jews</a> of murdering Christians, especially children, to use their blood in religious rituals.</li><li>It began in <a class="enc-link" href="/encyclopedia/england">England</a> in 1144 and spread across <a class="enc-link" href="/encyclopedia/europe">Europe</a>, leading to trials, massacres and expulsions, although popes and rulers repeatedly rejected it.</li><li>It was used by the Nazi newspaper Der Stürmer and still appears in propaganda, which is why it counts as a lasting antisemitic falsehood.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In 1529 at Pezinok, thirty <a class="enc-link" href="/encyclopedia/jews">Jews</a> confessed under torture to bleeding a nine-year-old boy to death and were burned; the child was later found alive in <a class="enc-link" href="/encyclopedia/vienna">Vienna</a>, taken there by the man who had accused them.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1144</span><span class="rf-text">William of Norwich is found dead; Thomas of Monmouth later claims <a class="enc-link" href="/encyclopedia/jews">Jews</a> killed him in a ritual, and the first medieval blood libel begins</span></li><li><span class="rf-year">1171</span><span class="rf-text">At Blois, about 31 to 33 <a class="enc-link" href="/encyclopedia/jews">Jews</a> are burned after a blood libel, the first known case outside <a class="enc-link" href="/encyclopedia/england">England</a></span></li><li><span class="rf-year">1235</span><span class="rf-text">At <a class="enc-link" href="/encyclopedia/fulda">Fulda</a>, 34 <a class="enc-link" href="/encyclopedia/jews">Jews</a> are burned after five boys are found dead; <a class="enc-link" href="/encyclopedia/frederick-ii-grand-duke-of-baden">Frederick II</a> investigates and clears the Jews</span></li><li><span class="rf-year">1247</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/pope-innocent-iv">Pope Innocent IV</a> orders the prelates of <a class="enc-link" href="/encyclopedia/germany">Germany</a> and <a class="enc-link" href="/encyclopedia/france">France</a> to annul measures taken because of the ritual murder libel</span></li><li><span class="rf-year">1255</span><span class="rf-text">Henry III has Copin executed and 91 <a class="enc-link" href="/encyclopedia/jews">Jews</a> of Lincoln seized after the death of Hugh of Lincoln; 18 are executed in <a class="enc-link" href="/encyclopedia/london">London</a></span></li><li><span class="rf-year">1475</span><span class="rf-text">Simon of Trent disappears and fifteen <a class="enc-link" href="/encyclopedia/jews">Jews</a> are sentenced to death and burned</span></li><li><span class="rf-year">1840</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/damascus">Damascus</a> affair; the Ottoman sultan then issues a firman declaring the accusation baseless</span></li><li><span class="rf-year">1913</span><span class="rf-text">Menahem Mendel Beilis is acquitted by an all-Christian jury in <a class="enc-link" href="/encyclopedia/kyiv">Kiev</a></span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The blood libel, also called the ritual murder libel, is the accusation that <a class="enc-link" href="/encyclopedia/jews">Jews</a> murder Christians in order to use their blood in religious rituals. In medieval versions the victim was said to be killed in a re-enactment of the crucifixion; later versions say that the blood is needed for the unleavened bread eaten at <a class="enc-link" href="/encyclopedia/passover">Passover</a>. The accusation almost always centres on a child, and it has been made to explain a death for which no cause was known.</p><p>It was told in churches, chronicles and law courts of medieval <a class="enc-link" href="/encyclopedia/europe">Europe</a>, in the press and trials of the 19th and early 20th centuries, and in propaganda since. It is also heard today in broadcasts, sermons and online posts, sometimes in new dress, such as conspiracy theories about the harvesting of children.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>False, in every part. <a class="enc-link" href="/encyclopedia/judaism">Judaism</a> does not use human blood in any ritual, and no case has been shown to be a ritual murder. In the cases examined the sources record acquittals (the <a class="enc-link" href="/encyclopedia/kutaisi">Kutaisi</a> trial of 1879, the trial of Menahem Mendel Beilis in 1913), proofs of fabrication (the child at Pezinok found alive in 1529, the contradicted testimony at Badia in 1855) or deaths that were never explained (Leopold Hilsner's case, 1899).</p><p>The claim also fails as history. Confessions were obtained by torture; at Trnava in 1494 the accused admitted everything they were asked, including absurdities. Rulers and popes who investigated, among them <a class="enc-link" href="/encyclopedia/frederick-ii-holy-roman-emperor">Frederick II</a> in 1235, Innocent IV in 1247 and Gregory X, rejected the charge. Nothing in the sources supports the idea that the accusation described a real practice.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The sources record ancient precedents, including claims by Apion that <a class="enc-link" href="/encyclopedia/jews">Jews</a> sacrificed Greek captives, and an accusation which, according to <a class="enc-link" href="/encyclopedia/tertullian">Tertullian</a>, was first made against the early Christian community. The medieval Christian form begins in <a class="enc-link" href="/encyclopedia/england">England</a> in 1144, when William of Norwich was found dead in the woods with stab wounds. His hagiographer, Thomas of Monmouth, falsely claimed that Jews met each year to choose a country in which a child would be killed. A cult grew around William, with pilgrims bringing offerings to the church.</p><p>The story spread to Blois in 1171 and across <a class="enc-link" href="/encyclopedia/france">France</a> and <a class="enc-link" href="/encyclopedia/germany">Germany</a>. Thomas of Cantimpré, writing around 1260, added the notion that Jews needed Christian blood as a cure, and credited converts such as Nicholas Donin and Theobald of Cambridge with spreading it. Historians offer several reasons: the hostility to Jews stirred by the <a class="enc-link" href="/encyclopedia/crusade">Crusades</a> and the <a class="enc-link" href="/encyclopedia/fourth-council-of-the-lateran">Fourth Lateran Council</a>, the competition of churches for saints' cults and their income, and the economic and political interests of those who made the accusations. Israel Yuval proposed that Christian views of Jewish martyrdom in the <a class="enc-link" href="/encyclopedia/first-crusade">First Crusade</a> also played a part.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The evidence against the libel is the record of cases themselves. At Blois in 1171 the child's body was never found. At Fulda in 1235 Emperor <a class="enc-link" href="/encyclopedia/frederick-ii-holy-roman-emperor">Frederick II</a> held an investigation and cleared the <a class="enc-link" href="/encyclopedia/jews">Jews</a>, yet the accusations persisted. At Bern, Jakob Stammler showed in 1888 that the story told by the chronicler Konrad Justinger was historically impossible. At Pezinok in 1529 the supposed victim turned up alive in <a class="enc-link" href="/encyclopedia/vienna">Vienna</a>, taken there by Count Wolf of Bazin, who had Jewish creditors. The case of the Holy Child of La Guardia, in which eight men were executed, is now believed to have been constructed by the <a class="enc-link" href="/encyclopedia/spanish-inquisition">Spanish Inquisition</a> to help expel the Jews from <a class="enc-link" href="/encyclopedia/spain">Spain</a>.</p><p>Church and state authorities rejected it repeatedly. Innocent IV in 1247 wrote that those who made the charge ascribed every murder to Jews, and ordered the prelates to annul measures taken because of it. Gregory X issued a similar letter. <a class="enc-link" href="/encyclopedia/suleiman-the-magnificent">Suleiman the Magnificent</a> denounced blood libels in a firman of 1553 or 1554, and <a class="enc-link" href="/encyclopedia/sultan">Sultan</a> Abdulmejid I declared in 1840 that the charge had no foundation in truth. In modern times judges and scholars also rejected it: the <a class="enc-link" href="/encyclopedia/kutaisi">Kutaisi</a> trial of 1879 ended in acquittal and Daniel Chwolson published a refutation, and <a class="enc-link" href="/encyclopedia/tomas-garrigue-masaryk">Tomas Masaryk</a> spoke against the libel in the Hilsner trial of 1899. DNA testing of remains from a well in Norwich, probably of Jews killed in an anti-Jewish pogrom, is a reminder that the libel killed real people.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The libel entered religion, literature and art. Victims became saints: William of Norwich, Hugh of Lincoln, Simon of Trent and Gabriel of Bialystok were venerated, and Hugh was supported by Henry III and Edward I. Simon was removed from the Roman Martyrology in 1965, and Gabriel was canonised in 1820 by the <a class="enc-link" href="/encyclopedia/russian-orthodox-church">Russian Orthodox Church</a>. Chaucer's Prioress's Tale, based on the story, helped it become part of English literary tradition, and the Sir Hugh ballads survive. In Jewish lore the libel is said to have prompted the creation of the Golem of <a class="enc-link" href="/encyclopedia/prague">Prague</a>.</p><p>Persecution followed. In <a class="enc-link" href="/encyclopedia/england">England</a> the libel was linked to massacres at <a class="enc-link" href="/encyclopedia/london">London</a> and York in 1189 and 1190 and to the expulsion of 1290. In <a class="enc-link" href="/encyclopedia/germany">Germany</a> and central <a class="enc-link" href="/encyclopedia/europe">Europe</a> whole communities were burned. In the 20th century the Beilis trial in <a class="enc-link" href="/encyclopedia/kyiv">Kiev</a> and the <a class="enc-link" href="/encyclopedia/chisinau">Kishinev</a> pogrom of 1903, in which around 49 <a class="enc-link" href="/encyclopedia/jews">Jews</a> were killed, rested on it. Der Stürmer, a newspaper of Nazi Germany, repeatedly printed such accusations. In <a class="enc-link" href="/encyclopedia/poland">Poland</a> it figured in the Kielce pogrom of 1946.</p><p>Since then it has appeared in books and television series produced in the <a class="enc-link" href="/encyclopedia/middle-east">Middle East</a>, in statements by clerics and politicians, and, as the sources note, in the motives given by the gunman at Poway synagogue in 2019. Scholars treat it as a lasting antisemitic myth. Its persistence is documented even in places where Jews are few or absent.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The blood libel is a false accusation that <a class="enc-link" href="/encyclopedia/jews">Jews</a> murder Christians to use their blood in religious ritual. It began at Norwich in 1144 and spread through <a class="enc-link" href="/encyclopedia/europe">Europe</a>, causing trials and massacres, and was condemned by popes, rulers and courts; yet it remains in propaganda.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="the-blood-libel"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Damascus affair; the Ottoman sultan then issues a firman declaring the accusation baseless","o":["1255","1913","1840","1171"],"a":2,"w":"1840: The Damascus affair; the Ottoman sultan then issues a firman declaring the accusation baseless."},{"p":"Which came first?","q":"","o":["Menahem Mendel Beilis is acquitted by an all-Christian jury in Kiev","Simon of Trent disappears and fifteen Jews are sentenced to death and burned"],"a":1,"w":"1913: Menahem Mendel Beilis is acquitted by an all-Christian jury in Kiev · 1475: Simon of Trent disappears and fifteen Jews are sentenced to death and burned."},{"p":"In which year?","q":"Henry III has Copin executed and 91 Jews of Lincoln seized after the death of Hugh of Lincoln; 18 are executed in London","o":["1171","1475","1255","1247"],"a":2,"w":"1255: Henry III has Copin executed and 91 Jews of Lincoln seized after the death of Hugh of Lincoln; 18 are executed in London."},{"p":"Which came first?","q":"","o":["At Blois, about 31 to 33 Jews are burned after a blood libel, the first known case outside England","Simon of Trent disappears and fifteen Jews are sentenced to death and burned"],"a":0,"w":"1171: At Blois, about 31 to 33 Jews are burned after a blood libel, the first known case outside England · 1475: Simon of Trent disappears and fifteen Jews are sentenced to death and burned."},{"p":"In which year?","q":"Simon of Trent disappears and fifteen Jews are sentenced to death and burned","o":["1247","1475","1913","1171"],"a":1,"w":"1475: Simon of Trent disappears and fifteen Jews are sentenced to death and burned."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Alan Dundes (ed.), The Blood Libel Legend: A Casebook in Anti-Semitic Folklore (University of Wisconsin Press, 1991)</li>
+        <li>Eugene Avrutin, The Velizh Affair: Blood Libel in a Russian Town (Oxford University Press, 2017)</li>
+        <li>Elissa Bemporad, Legacy of Blood: Jews, Pogroms, and Ritual Murder in the Lands of the Soviets (Oxford University Press, 2019)</li>
+        <li>Hillel J. Kieval, Blood Inscriptions: Science, Modernity, and Ritual Murder at Europe's Fin de Siecle (University of Pennsylvania Press, 2022)</li>
+        <li>Magda Teter, Blood Libel: On the Trail of an Antisemitic Myth (Harvard University Press, 2020)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/prester-john-ruled-a-christian-kingdom-in-the-east"><img src="/logos/thumbs/Prester%20John%20ruled%20a%20Christian%20kingdom%20in%20the%20East.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Prester John ruled a Christian kingdom in the East</span><span class="related-card-dates">1145–1520</span></a><a class="related-card" href="/myths/marco-polo-brought-pasta-from-china"><img src="/logos/thumbs/Marco%20Polo%20brought%20pasta%20from%20China.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Marco Polo brought pasta from China</span><span class="related-card-dates">12th–14th century</span></a><a class="related-card" href="/myths/one-in-two-hundred-men-descends-from-genghis-khan"><img src="/logos/thumbs/One%20in%20two%20hundred%20men%20descends%20from%20Genghis%20Khan.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">One in two hundred men descends from Genghis Khan</span><span class="related-card-dates">c. 1162–1206</span></a><a class="related-card" href="/myths/the-assassins-were-named-after-hashish"><img src="/logos/thumbs/The%20Assassins%20were%20named%20after%20hashish.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Assassins were named after hashish</span><span class="related-card-dates">1090–1256</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/the-assassins-were-named-after-hashish"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/The%20Assassins%20were%20named%20after%20hashish.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Assassins were named after hashish</span><span class="related-card-dates">1090–1256</span></a><a class="related-card" href="/myths/prester-john-ruled-a-christian-kingdom-in-the-east"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Prester%20John%20ruled%20a%20Christian%20kingdom%20in%20the%20East.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Prester John ruled a Christian kingdom in the East</span><span class="related-card-dates">1145–1520</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="The blood libel",slug="the-blood-libel",url="https://the-epoch-institute.org/myths/the-blood-libel";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring The blood libel on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/the-blood-libel #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/the-blood-libel"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"The blood libel",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"The blood libel",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

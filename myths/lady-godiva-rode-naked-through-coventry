@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Lady Godiva rode naked through Coventry: True or False?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Lady Godiva is said to have ridden naked through Coventry to win a tax remission from her husband; she was real, but the ride is first recorded in the…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Lady Godiva rode naked through Coventry: True or False?">
+<meta property="og:description" content="Lady Godiva is said to have ridden naked through Coventry to win a tax remission from her husband; she was real, but the ride is first recorded in the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/myths/lady-godiva-rode-naked-through-coventry">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/lady-godiva-rode-naked-through-coventry.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/lady-godiva-rode-naked-through-coventry.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/myths/lady-godiva-rode-naked-through-coventry">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Myths and conspiracies","item":"https://the-epoch-institute.org/profiles?kind=myth"},{"@type":"ListItem","position":4,"name":"Lady Godiva rode naked through Coventry"}]},{"@type":"Article","headline":"Lady Godiva rode naked through Coventry","description":"Lady Godiva is said to have ridden naked through Coventry to win a tax remission from her husband; she was real, but the ride is first recorded in the…","url":"https://the-epoch-institute.org/myths/lady-godiva-rode-naked-through-coventry","mainEntityOfPage":"https://the-epoch-institute.org/myths/lady-godiva-rode-naked-through-coventry","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Lady Godiva rode naked through Coventry"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/lady-godiva-rode-naked-through-coventry.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=myth">Myths and conspiracies</a></li><li aria-current="page">Lady Godiva rode naked through Coventry</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Lady%20Godiva%20rode%20naked%20through%20Coventry.png" alt="Lady Godiva rode naked through Coventry" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Legend · Europe</p>
+        <h1 class="profile-detail-name">Lady Godiva rode naked through Coventry</h1>
+        <p class="myth-verdict v-mostly-false"><span class="myth-verdict-k">Verdict</span> <strong>Mostly false</strong><span class="myth-scale" aria-hidden="true"><i title="True"></i><i title="Mostly true"></i><i title="Mixed"></i><i class="on" title="Mostly false"></i><i title="False"></i></span></p>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">1043–1057</span></div>
+          <div class="info-stat"><span class="info-stat-label">Verdict</span><span class="info-stat-val">Mostly false. Godiva was a real and well-documented noblewoman, but no source records the ride until the 13th century, and modern historians do not consider it plausible.</span></div>
+          <div class="info-stat"><span class="info-stat-label">Kind</span><span class="info-stat-val">a legend about an <a class="enc-link" href="/encyclopedia/anglo-saxons">Anglo-Saxon</a> noblewoman and the town of Coventry</span></div>
+          <div class="info-stat"><span class="info-stat-label">First recorded</span><span class="info-stat-val">in the Flores Historiarum and Roger of Wendover's adaptation of it, 13th century</span></div>
+          <div class="info-stat"><span class="info-stat-label">About</span><span class="info-stat-val">Godiva, wife of <a class="enc-link" href="/encyclopedia/leofric-earl-of-mercia">Leofric, Earl of Mercia</a>, and her husband's foundation of the Coventry monastery in 1043 and death in 1057</span></div>
+          <div class="info-stat"><span class="info-stat-label">Still heard as</span><span class="info-stat-val">the naked ride covered only by her long hair; the tax her husband would not lift; Peeping Tom the tailor; the Godiva Procession; the Godiva Clock in Coventry</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Godiva herself is well documented: she was the wife of <a class="enc-link" href="/encyclopedia/leofric-earl-of-mercia">Leofric, Earl of Mercia</a>, and a generous patron of churches and monasteries.</li><li>The naked ride is first recorded in the 13th century, and no known source mentions it in the two centuries after her death.</li><li>Peeping Tom is later still: the oldest document that names him is a Coventry record of 11 June 1773.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The oldest document that mentions Peeping Tom by name is a record in Coventry's annals dated 11 June 1773, which notes that the city issued a new wig and paint for his wooden effigy.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1043</span><span class="rf-text">Leofric founds and endows a Benedictine monastery at Coventry</span></li><li><span class="rf-year">1057</span><span class="rf-text">Leofric dies and is buried at the monastery of St Mary in Coventry</span></li><li><span class="rf-year">1086</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/domesday-book">Domesday Book</a> lists Godiva's former lands as held by others</span></li><li><span class="rf-year">13th century</span><span class="rf-text">The ride is first recorded, in the Flores Historiarum and Roger of Wendover's version of it</span></li><li><span class="rf-year">1586</span><span class="rf-text">Adam van Noort paints Lady Godiva for the County of the City of Coventry</span></li><li><span class="rf-year">1678</span><span class="rf-text">The first Godiva Procession is held on 31 May as part of Coventry fair</span></li><li><span class="rf-year">1773</span><span class="rf-text">Coventry's annals name Peeping Tom for the first time in an official record</span></li><li><span class="rf-year">1842</span><span class="rf-text">Alfred, Lord Tennyson publishes his poem Godiva</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="claim">
+        <h2 class="profile-section-title">The Claim</h2>
+        <div class="profile-section-body"><p>The usual story runs as follows. Lady Godiva took pity on the people of Coventry, who were suffering under the heavy taxes of her husband, Leofric. She appealed to him again and again, and at last, weary of her requests, he said that he would lower the taxes if she stripped naked and rode on a horse through the streets of the town. She took him at his word. After a proclamation that everyone should stay indoors and shut their windows, she rode through the town clothed only in her long hair, and the tax was lifted.</p><p>In most tellings a single tailor, Peeping Tom, disobeyed the order and looked. He is usually struck blind or dead for it. The tale is heard in Coventry, where it is part of the city's identity, and in books, paintings, films, songs and everyday speech, where her name stands for nakedness.</p></div>
+      </div>
+      <div class="profile-section-block" id="verdict">
+        <h2 class="profile-section-title">True or False?</h2>
+        <div class="profile-section-body"><p>The claim is a mixture, and the sources judge most of it false. Lady Godiva was a real person. She was the wife of <a class="enc-link" href="/encyclopedia/leofric-earl-of-mercia">Leofric, Earl of Mercia</a>, and she is relatively well documented: her name occurs in charters and the <a class="enc-link" href="/encyclopedia/domesday-book">Domesday Book</a>, and she and her husband were benefactors of several religious houses. Leofric founded a monastery at Coventry in 1043.</p><p>The ride is another matter. The legend is first recorded in the 13th century, and modern historians do not consider it plausible. No known source mentions it in the two centuries after Godiva's death, although her gifts to the church are mentioned several times. The chroniclers of the 11th and 12th centuries describe her as a respectable, religious woman and do not allude to any public nakedness. Peeping Tom is later again, and the story of him probably came from local lore in Coventry, not from any chronicle. The sources say nothing that would show Leofric taxed Coventry harshly or lifted a tax because of his wife.</p></div>
+      </div>
+      <div class="profile-section-block" id="origins">
+        <h2 class="profile-section-title">How It Began</h2>
+        <div class="profile-section-body"><p>The earliest record of the legend is in the Flores Historiarum and in an adaptation of it by Roger of Wendover, who died in 1236 and is described as a somewhat gullible collector of anecdotes. This oldest form has Godiva passing through Coventry market from one end to the other while the people were assembled, attended only by two knights. In a chronicle written in the 1560s, Richard Grafton claimed that the Flores Historiarum version came from a lost chronicle written between 1216 and 1235 by the Prior of the monastery of Coventry.</p><p>Grafton's own version, in his Chronicle of <a class="enc-link" href="/encyclopedia/england">England</a> (1569), altered the story. In it Leofric had already exempted Coventry from every toll except one on horses, so Godiva rode to win relief for that horse tax, and the officials ordered the townspeople to shut themselves in. The ballad Leoffricus in the Percy Folio (c. 1650) follows Grafton. Grafton was an ardent Protestant and made the earlier story more decorous.</p><p>Historians have offered several explanations. Some see elements of pagan fertility rituals, with a young May Queen led to a sacred tree. Others think the story may be a memory of a penitent's procession in a shift. Some suggest the nudity came from Puritan propaganda meant to blacken a notably pious woman, and some that the tale was made up to attract pilgrims, and revenue, to Coventry. The sources do not decide among these.</p></div>
+      </div>
+      <div class="profile-section-block" id="evidence">
+        <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <div class="profile-section-body"><p>The evidence for Godiva herself is good. The Old English form of her name, Godgifu, means gift of God, and Godiva is its Latinised form. Charters and the <a class="enc-link" href="/encyclopedia/domesday-book">Domesday Book</a> name her; she is coupled with Leofric on a grant of land to the monastery of St Mary, Worcester, in the 1050s; and she and her husband are commemorated as benefactors at Leominster, Chester, <a class="enc-link" href="/encyclopedia/much-wenlock">Much Wenlock</a> and Evesham. After Leofric's death in 1057 she lived on, and she died between 1066 and 1086. The Domesday Book names her as one of the few <a class="enc-link" href="/encyclopedia/anglo-saxons">Anglo-Saxons</a>, and the only woman, to remain a major landholder shortly after the Conquest.</p><p>For the ride there is no contemporary evidence. The 11th- and 12th-century chroniclers who mention her do not describe it, and the first account comes in the 13th century. The Peeping Tom tale has a still later record. Paul de Rapin reported the Coventry lore in 1732, Thomas Pennant gave the tailor's peep in 1782, and the Coventry annals name Tom in 1773. The Godiva Procession began in 1678, and the oak effigy of Tom has been dated by its armour to the reign of Charles II. A later wooden effigy, probably an image of Saint George, was long taken for Tom.</p><p>Pennant also noted that the woman playing Godiva in the procession wore close-fitting <a class="enc-link" href="/encyclopedia/silk">silk</a> the colour of skin, and not nothing.</p></div>
+      </div>
+      <div class="profile-section-block" id="inference">
+        <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <div class="profile-section-body"><p>No source records what, if anything, lies behind the ride. If the story keeps a memory of a real event, the likeliest candidate is the one some historians suggest: a public procession by a noblewoman in her shift, as penitents then walked. That would explain how an unadorned and unusual appearance by a noblewoman might later have been remembered as nakedness. This reading would also fit the later records, which show the story growing, but it is probably impossible to prove, because no document names a tax or a ride in her lifetime.</p></div>
+      </div>
+      <div class="profile-section-block" id="culture">
+        <h2 class="profile-section-title">In Culture</h2>
+        <div class="profile-section-body"><p>The legend has been retold in many forms. The oldest painting in the collection of the Herbert Art Gallery and Museum in Coventry was made in 1586 for the County of the City of Coventry by Adam van Noort. Victorian painters followed, and John Collier's Lady Godiva (1897) now hangs in the same gallery. Sculptures include William Calder Marshall's marble nude, shown at the Royal Academy in 1854. Alfred, Lord Tennyson wrote the poem Godiva (1842), and Vítězslav Novák composed a concert overture on the story in 1907. Films range from silent shorts in 1911 and 1921 to Lady Godiva of Coventry (1955), and songs from the 1960s onwards mention her, among them one by Queen.</p><p>In Coventry the Godiva Procession, begun in 1678, ran until the 1960s and often drew controversy. In 1854 the <a class="enc-link" href="/encyclopedia/bishop">Bishop</a> of Worcester protested at the woman who played her. In 1974 a play at the Belgrade <a class="enc-link" href="/encyclopedia/theatre">Theatre</a> had her appear naked on a motorcycle. A Godiva Clock with an animated Peeping Tom stands in Broadgate, and the city council's logo of 2000 features Godiva and her horse, even though councillors considered dropping her in 1999. Her name has also given the <a class="enc-link" href="/encyclopedia/english-language">English language</a> Peeping Tom, a word for a voyeur.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Lady Godiva was a real and well-documented 11th-century noblewoman, but the story that she rode naked through Coventry to win a tax remission is first recorded in the 13th century and is not thought plausible by modern historians. Peeping Tom came later still, from local lore.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="lady-godiva-rode-naked-through-coventry"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Coventry's annals name Peeping Tom for the first time in an official record","o":["1086","1043","1057","1773"],"a":3,"w":"1773: Coventry's annals name Peeping Tom for the first time in an official record."},{"p":"Which came first?","q":"","o":["Alfred, Lord Tennyson publishes his poem Godiva","Leofric founds and endows a Benedictine monastery at Coventry"],"a":1,"w":"1842: Alfred, Lord Tennyson publishes his poem Godiva · 1043: Leofric founds and endows a Benedictine monastery at Coventry."},{"p":"In which year?","q":"Alfred, Lord Tennyson publishes his poem Godiva","o":["1586","1043","1842","1773"],"a":2,"w":"1842: Alfred, Lord Tennyson publishes his poem Godiva."},{"p":"Which came first?","q":"","o":["The Domesday Book lists Godiva's former lands as held by others","Leofric dies and is buried at the monastery of St Mary in Coventry"],"a":1,"w":"1086: The Domesday Book lists Godiva's former lands as held by others · 1057: Leofric dies and is buried at the monastery of St Mary in Coventry."},{"p":"In which year?","q":"The Domesday Book lists Godiva's former lands as held by others","o":["1057","1043","1678","1086"],"a":3,"w":"1086: The Domesday Book lists Godiva's former lands as held by others."}]</script>
+    </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Daniel Donoghue, Lady Godiva: A Literary History of the Legend (John Wiley &amp; Sons, 2008)</li>
+      </ul>
+    </div>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other myths</p>
+      <div class="related-grid"><a class="related-card" href="/myths/king-canute-thought-he-could-command-the-tide"><img src="/logos/thumbs/King%20Canute%20thought%20he%20could%20command%20the%20tide.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">King Canute thought he could command the tide</span><span class="related-card-dates">c. 1028</span></a><a class="related-card" href="/myths/foreigners-built-great-zimbabwe"><img src="/logos/thumbs/Foreigners%20built%20Great%20Zimbabwe.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Foreigners built Great Zimbabwe</span><span class="related-card-dates">11th to 15th century</span></a><a class="related-card" href="/myths/the-assassins-were-named-after-hashish"><img src="/logos/thumbs/The%20Assassins%20were%20named%20after%20hashish.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Assassins were named after hashish</span><span class="related-card-dates">1090–1256</span></a><a class="related-card" href="/myths/columbus-was-the-first-european-in-the-americas"><img src="/logos/thumbs/Columbus%20was%20the%20first%20European%20in%20the%20Americas.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Columbus was the first European in the Americas</span><span class="related-card-dates">c. 985–1021</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/myths/king-canute-thought-he-could-command-the-tide"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/King%20Canute%20thought%20he%20could%20command%20the%20tide.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">King Canute thought he could command the tide</span><span class="related-card-dates">c. 1028</span></a><a class="related-card" href="/myths/the-assassins-were-named-after-hashish"><span class="related-card-label">Later →</span><img src="/logos/thumbs/The%20Assassins%20were%20named%20after%20hashish.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">The Assassins were named after hashish</span><span class="related-card-dates">1090–1256</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Lady Godiva rode naked through Coventry",slug="lady-godiva-rode-naked-through-coventry",url="https://the-epoch-institute.org/myths/lady-godiva-rode-naked-through-coventry";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Lady Godiva rode naked through Coventry on The Epoch Institute — true or false? origins, evidence and legacy. https://the-epoch-institute.org/myths/lady-godiva-rode-naked-through-coventry #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/myths/lady-godiva-rode-naked-through-coventry"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Lady Godiva rode naked through Coventry",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Lady Godiva rode naked through Coventry",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>
