@@ -1702,6 +1702,8 @@ foreach ($n in $POL['nodes']) {
   if ($n['p']) { $redirects.Add('Redirect 301 /state/' + $id + ' ' + $SITE + $n['p']); continue }
   $d = $STX[$id]; if (-not $d) { $d = @{} }
   $path = '/state/' + $id; $url = $SITE + $path; $name = [string]$n['n']; $rg = [string]$n['rg']; $rgl = if ($rg) { RegionLabel $rg } else { [string]$n['b'] }
+  # a state told in more detail is gold-linked only in full builds, so a -SkipEntries build keeps its page as it is (as the ladders)
+  if ($SkipEntries -and $SMORE.ContainsKey([string]$id) -and (Test-Path "$Repo\state\$id")) { $WROTE[(Join-Path $Repo ('state\' + $id)).ToLowerInvariant()] = 1; $SMNEW[$path] = if ($SM.ContainsKey($path)) { $SM[$path] } else { @('', $TODAY) }; $nState++; continue }
   $yrs = (Span $n) + $(if ($n['x']) { ' (approx.)' } else { '' })
   # lineage
   $preds = New-Object System.Collections.Generic.List[object]; $succs = New-Object System.Collections.Generic.List[object]
@@ -5263,10 +5265,10 @@ function WnDate([string]$d) { ([datetime]::ParseExact($d, 'yyyy-MM-dd', $INV)).T
 $crumb = Crumbs @(@('Home', '/'), @("What's new", $null))
 $wb = New-Object Text.StringBuilder(30000)
 [void]$wb.Append('<main id="main" class="wn-page ref-page">' + "`n<div class=`"wn-wrap`">`n" + $crumb[0] + "`n")
-[void]$wb.Append('<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">What&#8217;s new</h1><p class="ref-lede">What the Institute has added and changed, newest first, with the smaller changes of each week in a line, and how many pages appeared in the last 30 days. Follow it with the <a href="/whats-new.xml">feed</a>.</p></header>' + "`n")
+[void]$wb.Append('<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">What&#8217;s new</h1><p class="ref-lede">What the Institute has added, newest first, and how many pages appeared in the last 30 days. Follow it with the <a href="/whats-new.xml">feed</a>.</p></header>' + "`n")
 if ($wnNotes.Count) {
   [void]$wb.Append('<section class="wn-notes" aria-labelledby="wn-notes-t"><h2 class="ref-sec-title" id="wn-notes-t">Release notes</h2><ol class="wn-list">')
-  $wnSmall = @{}; foreach ($n in $wnNotes) { if ($n.k -ne 'feature') { $wnWk = WnWeek $n.d; if (-not $wnSmall.ContainsKey($wnWk)) { $wnSmall[$wnWk] = @{} }; $wnSmall[$wnWk][$n.k] = 1 } }
+  $wnSmall = @{}; foreach ($n in @()) { if ($n.k -ne 'feature') { $wnWk = WnWeek $n.d; if (-not $wnSmall.ContainsKey($wnWk)) { $wnSmall[$wnWk] = @{} }; $wnSmall[$wnWk][$n.k] = 1 } }
   $wnDone = @{}; $wnCur = ''
   # the week's one general line stands after that week's features (when the list moves on to an older week, and at the end)
   function WnSmallLine([string]$wk) {
@@ -5279,7 +5281,7 @@ if ($wnNotes.Count) {
     $wnWk = WnWeek $n.d; if ($wnCur -and $wnWk -lt $wnCur) { [void]$wb.Append((WnSmallLine $wnCur)) }; if (-not $wnCur -or $wnWk -lt $wnCur) { $wnCur = $wnWk }
     if ($n.k -ne 'feature') { continue }
     $lk = @(($n.l -split ' ; ') | Where-Object { $_ -match '\|' } | ForEach-Object { $q = $_ -split '\|', 2; '<a href="' + (Hx $q[1].Trim()) + '">' + (Hx $q[0].Trim()) + '</a>' })
-    [void]$wb.Append('<li class="wn-note"><p class="wn-d"><time datetime="' + $n.d + '">' + (WnDate $n.d) + '</time></p><h3 class="wn-t">' + (Hx $n.t) + '</h3><p class="wn-s">' + (Hx $n.s) + '</p>' + $(if ($lk.Count) { '<p class="wn-links">' + ($lk -join ' ') + '</p>' } else { '' }) + '</li>')
+    [void]$wb.Append('<li class="wn-note"><p class="wn-d"><time datetime="' + $n.d + '">' + (WnDate $n.d) + '</time></p><h3 class="wn-t">' + (Hx $n.t) + '</h3>' + $(if ($n.s) { '<p class="wn-s">' + (Hx $n.s) + '</p>' } else { '' }) + $(if ($lk.Count) { '<p class="wn-links">' + ($lk -join ' ') + '</p>' } else { '' }) + '</li>')
   }
   [void]$wb.Append((WnSmallLine $wnCur))
   foreach ($wnWk2 in @($wnSmall.Keys | Sort-Object -Descending)) { [void]$wb.Append((WnSmallLine $wnWk2)) }   # a week left out by notes out of order
@@ -5291,17 +5293,17 @@ if (-not $wnTotal) { [void]$wb.Append('<p>The list starts with the next pages to
 # counts by section only (17 Nov 2026: single new pages are not announced one by one)
 if ($wnTotal) { [void]$wb.Append('<ul class="wn-counts">' + (($wnGrp.Keys | ForEach-Object { '<li><span class="n">' + $wnGrp[$_].Count.ToString('N0', $INV) + '</span> ' + (Hx $_) + '</li>' }) -join '') + '</ul>') }
 [void]$wb.Append("</section>`n</div>`n</main>`n")
-$wnDesc = 'What is new at The Epoch Institute: new features and major additions, newest first, with the smaller changes of each week in brief.'
+$wnDesc = 'What is new at The Epoch Institute: the profiles, entries, songs, pages and games added, newest first, and the pages of the last 30 days.'
 Emit '/new' (Page @{ title = "What's New — The Epoch Institute"; desc = $wnDesc; path = '/new'; type = 'website'; img = (Poster 'default'); imgW = 1200; imgH = 630; ld = ($crumb[1] + ',{"@type":"WebPage","name":"What' + "'" + 's new","description":' + (Js $wnDesc) + ',"url":' + (Js "$SITE/new") + '}'); nav = 'new'; body = $wb.ToString() })
 # whats-new.xml: the release notes as a feed (guid = the date and title)
 $wx = New-Object Text.StringBuilder
-[void]$wx.Append('<?xml version="1.0" encoding="UTF-8"?>' + "`n" + '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">' + "`n  <channel>`n    <title>The Epoch Institute — What's new</title>`n    <link>$SITE/new</link>`n    <description>What the Institute has added and changed.</description>`n    <language>en-gb</language>`n    <atom:link href=`"$SITE/whats-new.xml`" rel=`"self`" type=`"application/rss+xml`"/>`n")
+[void]$wx.Append('<?xml version="1.0" encoding="UTF-8"?>' + "`n" + '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">' + "`n  <channel>`n    <title>The Epoch Institute — What's new</title>`n    <link>$SITE/new</link>`n    <description>What the Institute has added.</description>`n    <language>en-gb</language>`n    <atom:link href=`"$SITE/whats-new.xml`" rel=`"self`" type=`"application/rss+xml`"/>`n")
 foreach ($n in $wnNotes) {
   if ($n.k -ne 'feature') { continue }   # the feed carries the features only
   $first = @(($n.l -split ' ; ') | Where-Object { $_ -match '\|' } | ForEach-Object { ($_ -split '\|', 2)[1].Trim() })
   $lnk = if ($first.Count) { $SITE + $first[0] } else { "$SITE/new" }
   $pub = ([datetime]::ParseExact($n.d, 'yyyy-MM-dd', $INV)).ToString('ddd, dd MMM yyyy 08:00:00 +0000', $INV)
-  [void]$wx.Append("    <item><title>" + (Hx $n.t) + "</title><link>" + (Hx $lnk) + "</link><guid isPermaLink=`"false`">" + (Hx ($n.d + ' ' + $n.t)) + "</guid><pubDate>$pub</pubDate><description>" + (Hx $n.s) + "</description></item>`n")
+  [void]$wx.Append("    <item><title>" + (Hx $n.t) + "</title><link>" + (Hx $lnk) + "</link><guid isPermaLink=`"false`">" + (Hx ($n.d + ' ' + $n.t)) + "</guid><pubDate>$pub</pubDate>" + $(if ($n.s) { "<description>" + (Hx $n.s) + "</description>" } else { "" }) + "</item>`n")
 }
 [void]$wx.Append("  </channel>`n</rss>`n")
 if ([EpochBuild.W]::WriteIfChanged("$Repo\whats-new.xml", $wx.ToString())) { $NWRITE++ }

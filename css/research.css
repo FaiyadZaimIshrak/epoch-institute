@@ -1184,12 +1184,12 @@ html[data-kids="1"] .page-useful { display: none; }
 .essay-body p { font-size: 18.5px; line-height: 1.7; }
 .essay-body > h2:first-child + p::first-letter { font-size: 3em; }
 }
-.hub-group .hub-grid.hub-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.hub-group .hub-grid.hub-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 @media (max-width: 980px) {
-.hub-group .hub-grid.hub-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hub-group .hub-grid.hub-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 560px) {
-.hub-group .hub-grid.hub-6 { grid-template-columns: minmax(0, 1fr); }
+.hub-group .hub-grid.hub-5 { grid-template-columns: minmax(0, 1fr); }
 }
 @media print {
 @page { size: A4; margin: 13mm 13mm 14mm; }

@@ -2688,6 +2688,12 @@ and the host drops a connection now and then, more so while a deploy reads the w
   week on /new ("Smaller changes: content additions and improvements across the site; corrections and bug fixes."), never
   in the feed or "New here" (make-now.js). The new-pages section of /new shows counts by section, no list of single pages.
   A wave of the entry campaign updates the count in its one feature note; it gets no note of its own.
+- **Additions only, one line each (12 Dec 2026; the owner: "just phrase things like addition of profiles or entries. things like
+  that. nothing more", with a new game or section counting as an addition).** This replaces the paragraph above. Every note
+  of scripts/whats-new.tsv is one plain line of what was added ("114 myth profiles added: Myths and Conspiracies", "True or
+  False?, a daily game, added", "72 state pages expanded"), with an empty summary, one link (the thing added) and kind feature.
+  Looks, tools, redesigns, fixes and links get no note at all, and /new has no weekly "Smaller changes" line. The 158 notes were
+  rewritten so (122 kept). /new, whats-new.xml, "New here" and the newsletter read the same file.
 - **Release notes carry their real day.** The notes of 11-12 Nov had each been dated the day after the one before and ran
   to 27 November, which "New here" (home, /now, /new, whats-new.xml) showed. scripts/tools/whats-new-dates.js [--write]
   sets a note dated after today to the day its row was first committed; check-site.ps1 fails on a future-dated note.
