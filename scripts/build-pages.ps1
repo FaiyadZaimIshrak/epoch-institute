@@ -4754,7 +4754,6 @@ $SECTIONS = [ordered]@{
   passport     = @{ t = 'My Passport'; h = '/passport'; k = 'Your stamps'; d = 'The pages you read, the centuries you visit and the games you play, with stamps to collect. Kept in your own browser.'; pic = @('xuanzang') }
   kids         = @{ t = 'Kids corner'; h = '/kids'; k = 'For young explorers'; d = 'Pyramids, knights, Vikings and explorers: picture stories, a fact of the day and games for younger readers.'; pic = @('great-pyramid-of-giza') }
   start        = @{ t = 'Find Your Way In'; h = '/start'; k = 'Four questions'; d = 'Tell us what draws you to history and get the reading paths and tools that suit you.'; pic = @('piri-reis-map', 'cantino-planisphere', 'tabula-rogeriana') }
-  discord      = @{ t = 'The House on Discord'; h = '/discord'; k = 'Eight rooms'; d = 'The Institute''s Discord server: walk its rooms, from the Debate Room to the Archive, and step inside.'; pic = @('roman-senate', 'house-of-wisdom') }
   community    = @{ t = 'Community'; h = '/community'; k = 'Readers and writers'; d = 'Essays and opinions from the Institute''s readers, and a place to share your own.'; pic = @('althing', 'roman-forum') }
   contributors = @{ t = 'Write for Us'; h = '/contributors'; k = 'Contribute'; d = 'Research, write or check facts with the Institute: three ways to take part.'; pic = @('book-of-kells', 'johannes-gutenberg') }
   series       = @{ t = 'Research Series'; h = '/research-series'; k = "$($ESSAYS.Count) essays"; d = 'Essays on how states rose and fell, and how people ruled, ranked, worshipped, wrote, invented and sang.'; pic = @('thucydides', 'ibn-khaldun', 'edward-gibbon') }
@@ -4871,7 +4870,7 @@ SetBlock "$Repo\atlas" 'atlas-centuries' ('<ul class="cty-chips atl-cents">' + (
 $HUBGROUPS = @(@('People', @('lives', 'people', 'dynasties', 'cultures', 'societies', 'quotations', 'speeches')), @('Places', @('atlas', 'worlds', 'cities', 'countries', 'states', 'journeys', 'connections', 'explorer')),
   @('Events', @('today', 'battles', 'wars', 'timeline', 'centuries', 'years', 'now')), @('Ideas', @('religions', 'faiths', 'governance', 'ideologies', 'movements', 'works', 'inventions', 'songs', 'fiction', 'myths')),
   @('Play', @('games', 'quiz', 'todayinst', 'flashcards', 'write', 'race', 'kids', 'passport')), @('Read', @('discover', 'encyclopedia', 'profiles', 'paths', 'series', 'glossary', 'compare', 'start')),
-  @('The Institute', @('new', 'teachers', 'dataset', 'community', 'discord', 'contributors')))
+  @('The Institute', @('new', 'teachers', 'dataset', 'community', 'contributors')))
 SetBlock "$Repo\research" 'hub' (($HUBGROUPS | ForEach-Object { '<section class="hub-group" id="hub-' + (($_[0].ToLower()) -replace '[^a-z]+', '-') + '" aria-label="' + $_[0] + '"><h2 class="hub-group-t">' + $_[0] + '</h2><ul class="hub-grid' + $(switch (@($_[1]).Count) { 5 { ' hub-5' } 6 { ' hub-6' } 9 { ' hub-6' } default { '' } }) + '">' + (($_[1] | ForEach-Object { HubCard $SECTIONS[$_] 'hub-card' }) -join '') + '</ul></section>' }) -join '')
 # the home page's doors: read, explore, and the lighter ways in (a day's events, speeches, games, the Kids corner)
 SetBlockIf "$Repo\index" 'home-doors' ('<ul class="doors">' + ((@('profiles', 'encyclopedia', 'states', 'atlas', 'countries', 'centuries', 'people', 'paths') | ForEach-Object { HubCard $SECTIONS[$_] 'door' }) -join '') + '</ul>')

@@ -1350,7 +1350,7 @@ blockquote.dsc-prompt-q { font-style: italic; }
 .dsc-kids-note { display: none; }
 [data-kids="1"] .dsc-door-wrap { display: none; }
 [data-kids="1"] .dsc-kids-note { display: block; }
-[data-kids="1"] .footer-discord, [data-kids="1"] .footer-link[href="/discord"], [data-kids="1"] .comm-discord { display: none; }
+[data-kids="1"] .home-discord, [data-kids="1"] .footer-discord { display: none; }
 .dsc-all { margin-top: 30px; }
 .dsc-room-text { margin: 0 0 18px; }
 .dsc-room-text h3 { margin: 0 0 4px; font-size: 20px; }

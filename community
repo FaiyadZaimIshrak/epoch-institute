@@ -207,30 +207,6 @@
     <p class="explorer-description">A space for readers, researchers, and thinkers to read, write, and reflect on history and its implications.</p>
   </div>
 
-  <!-- The Institute on Discord (Dec 2026): a link to /discord, which holds the invite (scripts/discord.json; a permanent
-       invite: Server Settings, Invites, "Never expire"). Hidden in Kids mode. -->
-  <div class="community-share-band comm-discord" id="discord-band">
-    <div class="share-band-text">
-      <h3 class="community-section-title">The House on Discord</h3>
-      <p class="community-section-sub">The Institute's Discord server has a room for every way of talking about the past: a debate room, a library, a thinking room, an archive and two rooms for talking aloud.</p>
-    </div>
-    <a class="hero-cta" href="/discord">Walk through the house →</a>
-  </div>
-
-  <!-- Newsletter -->
-  <div class="community-share-band" id="newsletter-band">
-    <div class="share-band-text">
-      <h3 class="community-section-title">Stay Informed</h3>
-      <p class="community-section-sub">A weekly letter: what is new on the site, the anniversaries of the week and the daily puzzles.</p>
-    </div>
-    <div id="newsletter-form-wrap">
-      <form class="newsletter-form" id="newsletter-form" novalidate>
-        <input class="form-input" id="nl-email" type="email" placeholder="your@email.com" autocomplete="email" aria-label="Your email address">
-        <button type="submit" class="form-submit" style="white-space:nowrap;">Subscribe →</button>
-      </form>
-      <p class="form-success" id="nl-success" style="display:none;">Thank you. We'll be in touch.</p>
-    </div>
-  </div>
 
   <!-- Blogs -->
   <div class="community-section" id="community-blogs">

@@ -201,6 +201,16 @@
   </div>
 </section>
 
+<!-- The Institute on Discord (12 Dec 2026): the one entry to /discord, which holds the invite. Static, loads nothing from
+     Discord; hidden in Kids mode (Discord is for 13 and over). -->
+<section class="home-section home-discord" aria-labelledby="hdsc-title">
+  <a class="hdsc" href="/discord">
+    <svg class="hdsc-house" viewBox="0 0 64 56" aria-hidden="true"><path d="M6 26 32 5l26 21" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M12 22v31h40V22" fill="none" stroke="currentColor" stroke-width="3"/><rect x="18" y="29" width="9" height="8" rx="1" class="hdsc-win"/><rect x="37" y="29" width="9" height="8" rx="1" class="hdsc-win"/><path d="M27 53V43a5 5 0 0 1 10 0v10" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+    <span class="hdsc-t"><b id="hdsc-title">Talk history with us on Discord</b><span>Our server is a house of eight rooms: debates, books, big questions and the archive. Look inside before you join.</span></span>
+    <span class="hdsc-go">Step inside &rarr;</span>
+  </a>
+</section>
+
 <!-- Newsletter section -->
 <section id="newsletter-section">
   <h2 class="newsletter-heading">Stay Informed</h2>

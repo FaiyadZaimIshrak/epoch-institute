@@ -1,14 +1,14 @@
 // /discord, "The House on Discord" (Dec 2026): every room opens its panel (click, Enter, the arrow keys), the prompts
 // link to pages that exist, "Which room is yours?" ends in a room, the door opens on the configured invite, nothing is
 // wider than the screen, no request leaves the site, and Kids mode shows a note instead of the door and hides the
-// footer's Discord link.
+// footer's Discord link. Entry points: the home page's band and the footer's icon, nothing else (the owner, 12 Dec 2026).
 const { serve, edge } = require(process.argv[2] + '/scripts/tools/lib.js'); const path = require('path'), fs = require('fs'), R = process.argv[2], out = process.argv[3];
 let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n + (x !== undefined ? '  ' + JSON.stringify(x).slice(0, 300) : '')); if (!c) fails++; };
 const read = f => fs.readFileSync(path.join(R, f), 'utf8');
 (async () => {
   const C = JSON.parse(read('scripts/discord.json')), page = read('discord');
   ok('the page carries the invite from scripts/discord.json, every room and channel', page.includes('href="' + C.invite + '"') && C.rooms.every(r => page.includes('id="room-' + r.id + '"') && r.channels.every(c => page.includes(c[0]))));
-  ok('served, deployed, in the footer and on /community', /\|discord\|/.test(read('.htaccess')) && / discord /.test(read('scripts/deploy.sh')) && /'\/discord', 'The Institute on Discord'/.test(read('shared-nav.js')) && /href="\/discord"/.test(read('community')));
+  ok('served, deployed, linked from the home page and the footer only (the owner, 12 Dec 2026)', /\|discord\|/.test(read('.htaccess')) && / discord /.test(read('scripts/deploy.sh')) && /<a class="hdsc" href="\/discord">/.test(read('index')) && /footer-discord" href="\/discord"/.test(read('shared-nav.js')) && !/\/discord/.test(read('community')) && !/href="\/discord"/.test(read('research')) && !/'\/discord', 'The Institute on Discord'\]/.test(read('shared-nav.js')));
   const srv = await serve(8849), b = await edge(), errs = [], base = 'http://localhost:8849', away = [];
   for (const vp of [{ width: 1280, height: 900 }, { width: 390, height: 820 }]) {
     const phone = vp.width < 500, ctx = await b.newContext({ viewport: vp, isMobile: phone, hasTouch: phone });
