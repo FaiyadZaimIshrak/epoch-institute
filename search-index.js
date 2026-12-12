@@ -34945,7 +34945,23 @@ var SEARCH_INDEX = [
 [0,"Varna Necropolis","place","Varna Cemetery",1,1],
 [0,"Vinland Map","idea","",3,1],
 [0,"Vomitorium","idea","",3,1],
-[0,"Watson Brake","place","",4,1]
+[0,"Watson Brake","place","",4,1],
+[0,"Aurelian Walls","work","Mura aureliane",3,1],
+[0,"Ding (vessel)","work","ding|fang ding",1,1],
+[0,"Esquiline Hill","place","Esquiline|Collis Esquilinus",3,1],
+[0,"Forum of Augustus","work","Forum Augustum",4,1],
+[0,"Jade","term","jadeite|nephrite",1,1],
+[0,"Kiln","term","",0],
+[0,"Llama","term","",1,1],
+[0,"Maya stelae","work","Maya stela",1,1],
+[0,"Nijō Castle","work","Nijō-jō|Nijo Castle",3,1],
+[0,"Obsidian","term","",1,1],
+[0,"Phnom Bakheng","work","",3,1],
+[0,"Pig","term","Domestic pig|swine|hog",1,1],
+[0,"Quirinal Hill","place","Quirinal|Collis Quirinalis|Monte Cavallo",1,1],
+[0,"Sidi Yahya Mosque","work","Mosque of Muhammad-n-Allah",3,1],
+[0,"Travertine","term","",1,1],
+[0,"Viminal Hill","place","Viminal|Collis Viminalis",1,1]
 ];
 (function () { for (var i = 0, r; i < SEARCH_INDEX.length; i++) { r = SEARCH_INDEX[i]; if (r[0] === 0) r[0] = r[1].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); } })();   // packed by scripts/build-pages.ps1: a slug written 0 is made from its name
 // states (register, /state/<id>): [id, name, type, aliases, 1 if it has a picture]. Generated from data/polities.json.
