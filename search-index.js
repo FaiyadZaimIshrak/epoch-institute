@@ -34961,7 +34961,19 @@ var SEARCH_INDEX = [
 [0,"Quirinal Hill","place","Quirinal|Collis Quirinalis|Monte Cavallo",1,1],
 [0,"Sidi Yahya Mosque","work","Mosque of Muhammad-n-Allah",3,1],
 [0,"Travertine","term","",1,1],
-[0,"Viminal Hill","place","Viminal|Collis Viminalis",1,1]
+[0,"Viminal Hill","place","Viminal|Collis Viminalis",1,1],
+[0,"Alpaca","term","Alpacas",7,1],
+[0,"Andean textiles","term","Inca textiles|Qompi|Cumbi",1,1],
+[0,"Barley","term","Hordeum vulgare",1,1],
+[0,"Chicha","term","Chicha de jora|Aqha",5,1],
+[0,"Chuño","term","Chuno|Ch'uñu|Tunta",1,1],
+[0,"Horreum","term","Horrea|Roman granary",1,1],
+[0,"Insula","term","Insulae|Roman insula",3,1],
+[0,"Ostia Antica","place","Ostia|Ancient Ostia",6,1],
+[0,"Qullqa","term","Colca|Collca|Qolca|Qollca",0],
+["tambo-inca","Tambo","term","Tambos|Tampu",2],
+[0,"Thermae","term","Roman baths|Roman bath|Balneae",3,1],
+[0,"Watermill","term","Water mill|Watermills",1,1]
 ];
 (function () { for (var i = 0, r; i < SEARCH_INDEX.length; i++) { r = SEARCH_INDEX[i]; if (r[0] === 0) r[0] = r[1].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); } })();   // packed by scripts/build-pages.ps1: a slug written 0 is made from its name
 // states (register, /state/<id>): [id, name, type, aliases, 1 if it has a picture]. Generated from data/polities.json.
