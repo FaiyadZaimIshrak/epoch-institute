@@ -345,7 +345,7 @@
    "k": "infantry",
    "name": "Kutuzov's IV Corps",
    "short": "Kutuzov",
-   "leader": "Kutuzov",
+   "leader": "Kutuzov", "leaderEntry": "mikhail-kutuzov",
    "w": 10,
    "quote": "Kutuzov's IV Corps stopped at the Pratzen Heights and stayed still."
   },
@@ -365,7 +365,7 @@
    "k": "cavalry",
    "name": "Liechtenstein's cavalry",
    "short": "Liechtenst",
-   "leader": "Liechtenstein",
+   "leader": "Liechtenstein", "leaderEntry": "johann-i-joseph-prince-of-liechtenstein",
    "w": 8,
    "quote": "cavalry detachments under Liechtenstein on the Allied left flank had to be placed on the right flank"
   },
@@ -375,7 +375,7 @@
    "k": "guard",
    "name": "Russian Imperial Guard",
    "short": "Rus Guard",
-   "leader": "Grand Duke Constantine",
+   "leader": "Grand Duke Constantine", "leaderEntry": "grand-duke-konstantin-pavlovich-of-russia",
    "w": 8,
    "quote": "The Russian Imperial Guard was held in reserve"
   }

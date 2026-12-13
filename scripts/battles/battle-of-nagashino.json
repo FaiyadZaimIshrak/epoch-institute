@@ -22,7 +22,7 @@
   {"id": "tok", "side": "a", "k": "infantry", "name": "Tokugawa army", "short": "Tokugawa", "leader": "Tokugawa Ieyasu", "w": 9, "quote": "Ieyasu set up camp on Mount Takamatsu in the front facing the Rengo River.", "leaderEntry": "tokugawa-ieyasu"},
   {"id": "sakai", "side": "a", "k": "infantry", "name": "Sakai's flying column", "short": "Sakai", "leader": "Sakai Tadatsugu", "w": 6, "quote": "Sakai set out in the middle of the night with a flying column of about 4,000 men."},
   {"id": "guns", "side": "a", "k": "archers", "name": "Matchlock corps", "short": "Matchlocks", "leader": "Sassa Narimasa", "w": 8, "quote": "He then deployed a matchlock corps led by five bugyō to the front line."},
-  {"id": "katsu", "side": "t", "k": "cavalry", "name": "Takeda main force", "short": "Takeda", "leader": "Takeda Katsuyori", "w": 14, "quote": "Takeda Katsuyori marched to the east of Shitaragahara with his main force of 12,000"},
+  {"id": "katsu", "side": "t", "k": "cavalry", "name": "Takeda main force", "short": "Takeda", "leader": "Takeda Katsuyori", "leaderEntry": "takeda-katsuyori", "w": 14, "quote": "Takeda Katsuyori marched to the east of Shitaragahara with his main force of 12,000"},
   {"id": "siege", "side": "t", "k": "infantry", "name": "Takeda besiegers", "short": "Besiegers", "w": 8, "quote": "leaving 3,000 men to maintain the siege around Nagashino Castle"},
   {"id": "fort", "side": "t", "k": "infantry", "name": "Takeda fort garrison", "short": "Fort", "w": 5, "quote": "against the Takeda forces defending the fort from behind Mount Tobigasu"}
  ],
