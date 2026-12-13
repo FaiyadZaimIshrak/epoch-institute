@@ -3710,6 +3710,12 @@ then declutter. Answers: about 100 each; all sections; menus by subject plus hub
     a page of the repository, not the work folder's prototype (its proto-shot.js still draws the first signs).
   - regen-profiles.ps1 may hang after "pages generated" at `Stop-Job` on its server job: stop the child powershell
     of the regen process and the chain goes on.
+  - **Commanders' banners (13 Dec 2026):** of 530 banners 150 linked an entry; the script
+    %LOCALAPPDATA%\epoch-tools\eb3\leaders.js lists name and date candidates for the rest (leaders-cands.tsv). Twelve read
+    against their banners were linked (Kutuzov, Liechtenstein and Constantine at Austerlitz, Taytu at Adwa, Richemont at
+    Agincourt …); the namesakes the list offers were left (Hasdrubal Gisco for Cannae's Hasdrubal, Amalric I for Hattin's
+    Amalric of Lusignan, William V for the Prince of Orange at Jena, the younger Oudinot). About 380 leaders have no entry;
+    the best known twenty wait in %LOCALAPPDATA%\epoch-tools\eb4\titles.txt (Parmenion, Lannes, Soult, Bagration …).
 - **The second wave, 85 battles (23 Nov 2026; 103 in all; scripts/kinds/battles2/):**
   - **Candidates:** 130 ranked from the encyclopedia's battles (editions, article length, mentions, floors by region
     and age). 10 articles were too short to try; of the 120 tried, 85 pass, 9 are held (held.txt: one side's
