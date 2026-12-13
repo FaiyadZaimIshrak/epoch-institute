@@ -4776,6 +4776,15 @@ work's year from the entry's dates; firstYear reads the first number, a century 
   The game's own side: tools/lessons/building-lines.tsv and make-building-lines.mjs give every building a line from an
   Institute page. The commanders named on the battle plans (about 330 with no entry under the name shown) are the next
   gap, for the site and the game alike.
+- **Wave eb3 (13 Dec 2026; the game's economies of Cusco and Rome):** 12 entries their goods, buildings and homes link
+  to: qullqa, chuno, chicha, alpaca, tambo-inca, andean-textiles, barley, watermill, horreum, ostia-antica, insula,
+  thermae (work folder %LOCALAPPDATA%\epoch-tools\eb3; one saved article each, written by the editor). Ten pictures by
+  eye; none for qullqa (a road map) or tambo (Machu Picchu and Tambomachay, which are no tambos); the Chancay tunic's
+  Commons credit said "Wari weaver" and is "Unknown author". Patterns: lower case only where the word is also a name
+  ("tambo": the Tambo River; "insula", "horreum", "chicha"); none for barley or watermill (the waterwheel entry is the
+  wheel). pictures.js apply does not reach entries already applied: they took "pictures" rows. Sixteen profiles that
+  name them rescanned (whoname: a plain regex over the profile texts first, then link-scan on those only). Built with
+  the Website session's uncommitted mythology edits in the tree, by its leave: commit only your own files then.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
