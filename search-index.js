@@ -34973,7 +34973,26 @@ var SEARCH_INDEX = [
 [0,"Qullqa","term","Colca|Collca|Qolca|Qollca",0],
 ["tambo-inca","Tambo","term","Tambos|Tampu",2],
 [0,"Thermae","term","Roman baths|Roman bath|Balneae",3,1],
-[0,"Watermill","term","Water mill|Watermills",1,1]
+[0,"Watermill","term","Water mill|Watermills",1,1],
+[0,"Abu Sufyan ibn Harb","person","Abu Sufyan",4],
+["charles-i-dalbret","Charles I d'Albret","person","Charles d'Albret|Constable d'Albret",3,1],
+[0,"Charles V, Duke of Lorraine","person","Charles V of Lorraine|Charles of Lorraine",3,1],
+[0,"Dabulamanzi kaMpande","person","Dabulamanzi",3,1],
+[0,"Edward Codrington","person","Sir Edward Codrington|Admiral Codrington",3,1],
+[0,"Hamza ibn Abd al-Muttalib","person","Hamza",4,1],
+[0,"Hormuzan","person","Hormazdan",2],
+[0,"J. E. B. Stuart","person","Jeb Stuart|James Ewell Brown Stuart",3,1],
+[0,"Jean Lannes","person","Lannes|Duke of Montebello",5,1],
+[0,"Jean-de-Dieu Soult","person","Soult|Marshal Soult|Duke of Dalmatia",4,1],
+[0,"Mago Barca","person","",0],
+[0,"Makonnen Wolde Mikael","person","Ras Makonnen",5,1],
+[0,"Parmenion","person","Parmenio",5],
+[0,"Pierre-Charles Villeneuve","person","Villeneuve|Admiral Villeneuve",4,1],
+[0,"Pyotr Bagration","person","Bagration|Prince Bagration",3,1],
+[0,"Thomas Erpingham","person","Sir Thomas Erpingham",3,1],
+[0,"Vercassivellaunus","person","Vercassivellaunos",2],
+[0,"Xu Huang","person","Xu Gongming",2],
+[0,"Zhang Shijie","person","張世傑",2]
 ];
 (function () { for (var i = 0, r; i < SEARCH_INDEX.length; i++) { r = SEARCH_INDEX[i]; if (r[0] === 0) r[0] = r[1].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); } })();   // packed by scripts/build-pages.ps1: a slug written 0 is made from its name
 // states (register, /state/<id>): [id, name, type, aliases, 1 if it has a picture]. Generated from data/polities.json.

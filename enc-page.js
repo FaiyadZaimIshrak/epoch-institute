@@ -3,7 +3,7 @@
 // shared-data.js and shared-nav.js. IDX_V is set by the builder: the version of /encyclopedia/index-data.js; MW_V and
 // MWJS_V likewise, of data/meanwhile.json and /meanwhile.js.
 (function () {
-  var IDX_V = '998870728f';
+  var IDX_V = 'c4c237adc4';
   var MW_V = 'b8291dca', MWJS_V = 'b31422fb';
   var WT_V = '1547deed', WGLOBE_V = 'a9637d50b2';
   if (typeof initNav === 'function') initNav(document.body.getAttribute('data-nav') || '');

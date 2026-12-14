@@ -1217,6 +1217,10 @@ One-line teasers shown on profile cards, the homepage and the explorer, fact-che
 - **Maratha Empire**: FACT: the Marathas never 'nearly expelled' the British, who defeated them by 1818; they did break Mughal supremacy (profile).
 - **Aztec Empire**: FACT: Tenochtitlan (founded c. 1325) was not of the 'ancient world'; the calendar was a shared Mesoamerican one, not an Aztec creation; added population estimate (profile).
 
+## Harar
+
+- FACT: Menelik II appointed Ras Makonnen governor in 1887; Makonnen was his first cousin (his mother was a daughter of Negus Sahle Selassie), not his nephew (13 Dec 2026).
+
 ## Today in History corrections (data/history.json, Oct 2026)
 
 Every event was checked against its calendar date; events that did not happen on that day were replaced, facts corrected.

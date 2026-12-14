@@ -13,7 +13,7 @@
   {"id": "o", "name": "Ottoman and Egyptian fleet"}
  ],
  "units": [
-  {"id": "brit", "side": "a", "k": "ships", "name": "British squadron", "short": "British", "w": 12, "leader": "Edward Codrington", "quote": "Codrington's squadron would take up position facing the centre of the Ottoman line"},
+  {"id": "brit", "side": "a", "k": "ships", "name": "British squadron", "short": "British", "w": 12, "leader": "Edward Codrington", "leaderEntry": "edward-codrington", "quote": "Codrington's squadron would take up position facing the centre of the Ottoman line"},
   {"id": "fren", "side": "a", "k": "ships", "name": "French squadron", "short": "French", "w": 9, "leader": "Rigny", "quote": "the French and Russian squadrons would face the Ottoman left and right wings respectively"},
   {"id": "russ", "side": "a", "k": "ships", "name": "Russian squadron", "short": "Russians", "w": 9, "leader": "Van Heiden", "quote": "The Russians under Van Heiden were the last to take up station"},
   {"id": "dart", "side": "a", "k": "ships", "name": "Dartmouth and small vessels", "short": "Dartmouth", "w": 5, "leader": "Thomas Fellowes", "quote": "had been detailed, with six smaller vessels (2 brigs and 4 schooners) to keep watch on the group of Ottoman corvettes and fireships"},

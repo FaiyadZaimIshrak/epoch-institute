@@ -284,7 +284,7 @@
    "k": "infantry",
    "name": "Soult's IV Corps",
    "short": "Soult",
-   "leader": "Soult",
+   "leader": "Soult", "leaderEntry": "jean-de-dieu-soult",
    "w": 12,
    "quote": "The massive thrust through the Allied centre was conducted by 16,000 troops of Soult's IV Corps."
   },
@@ -303,7 +303,7 @@
    "k": "infantry",
    "name": "Lannes's V Corps",
    "short": "Lannes",
-   "leader": "Lannes",
+   "leader": "Lannes", "leaderEntry": "jean-lannes",
    "w": 8,
    "quote": "the V Corps under Lannes guarded the northern sector of the battlefield"
   },
@@ -355,7 +355,7 @@
    "k": "infantry",
    "name": "Bagration's Allied right",
    "short": "Bagration",
-   "leader": "Bagration",
+   "leader": "Bagration", "leaderEntry": "pyotr-bagration",
    "w": 8,
    "quote": "while Russian troops under Bagration guarded the Allied right"
   },
