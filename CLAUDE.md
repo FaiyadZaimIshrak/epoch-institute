@@ -4791,6 +4791,19 @@ work's year from the entry's dates; firstYear reads the first number, a century 
   wheel). pictures.js apply does not reach entries already applied: they took "pictures" rows. Sixteen profiles that
   name them rescanned (whoname: a plain regex over the profile texts first, then link-scan on those only). Built with
   the Website session's uncommitted mythology edits in the tree, by its leave: commit only your own files then.
+- **Wave eb4 (13-14 Dec 2026; the commanders on the battle plans):** 19 entries (work folder
+  %LOCALAPPDATA%\epoch-tools\eb4: titles.txt, wp/, out/batch-1..5.json, links.json, banners.json, picks.txt,
+  set-banners.js, whoname.js): Parmenion, Lannes, Soult, Bagration, Villeneuve, Codrington, Erpingham, Charles I d'Albret,
+  Charles V of Lorraine, J. E. B. Stuart, Hormuzan, Xu Huang, Zhang Shijie, Vercassivellaunus, Hamza, Abu Sufyan,
+  Dabulamanzi, Ras Makonnen, Mago Barca. Where an article gave two versions the entry gives neither (d'Albret's first
+  constableship, Charles V's death day) or both attributed (Mago's death: Livy, Nepos). 12 pictures; none for the
+  ancient and Chinese commanders (later imagined portraits) or Abu Sufyan; Hamza's is his name in calligraphy. 24 banners
+  link them (set-banners.js writes leaderEntry as text); portraits.tsv yes for eight, no for Villeneuve (a later book
+  engraving), Erpingham (the gate's figure, too small), d'Albret (an armorial rider) and Hamza. Patterns: full names,
+  "Soult" and "Abu Sufyan" alone (every match read right), "Mago Barca" only (other Magos). The scan showed the Harar
+  profile calling Makonnen Menelik's nephew, from Wikipedia's Harar article; his own article gives the genealogy (first
+  cousin): corrected, and a FACT line in profile-changes.md. Shimr ibn Dhi al-Jawshan's article never came through the
+  throttle: still to write.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
