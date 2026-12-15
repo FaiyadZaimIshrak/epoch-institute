@@ -655,7 +655,7 @@ function buildPage(emp) {
 
   var canonicalUrl = 'https://the-epoch-institute.org' + profileUrl(emp);
   var encodedName  = encodeURIComponent(logoName(emp));
-  var ogSlug = profileKind(emp) === 'deity' || profileKind(emp) === 'mythology' ? 'default' : slug;
+  var ogSlug = profileKind(emp) === 'deity' ? 'default' : slug;   // a tradition has its poster (make-posters.js profiles)
   // the title's years without "CE" on each ("750–1517", "280–146 BCE", "27 BCE – 1453 CE"), and over 70 characters without
   // the Institute's name, which search results show above the title anyway (31 Oct 2026: 379 of 426 polity titles were longer)
   var A = Math.round(startY), B = Math.round(endY);

@@ -42,7 +42,7 @@ aboriginal	Balayang	Q4850163	2	mythical character	balayang	written
 aboriginal	Iʼwai	Q3146437	2	culture hero	i-wai	written
 aboriginal	Ulanji	Q3547890	2	mythical character	ulanji	written
 aboriginal	Arrange	Q65088983	2	mythical character	arrange	written
-aboriginal	Minawara and Multultu	Q3314744	2	group of mythical characters	minawara-and-multultu	open
+aboriginal	Minawara and Multultu	Q3314744	2	group of mythical characters	minawara-and-multultu	skip	the article names no source and reads like a recent retelling; Aboriginal stories are told only as published sources tell them
 aboriginal	Wollunqua	Q3569725	2	mythological serpent	wollunqua	written
 aboriginal	Akurra	Q4701982	2	mythological serpent	akurra	written
 aboriginal	Ipilja-ipilja	Q108415338	2		ipilja-ipilja	written
@@ -706,7 +706,7 @@ buddhist	Samantabhadri	Q7408622	7	Dakini	samantabhadri	written
 buddhist	Vajrayakṣa	Q11646516	7	Wisdom King	vajrayaksa	written
 buddhist	Thousand-armed Kannon	Q10904910	7	Bodhisattva|Chiliad|incarnation	thousand-armed-kannon	skip	same article as avalokitesvara
 buddhist	Vishnu in Buddhism	Q139577146	7	deity	vishnu-in-buddhism	skip	same article as vishnu
-buddhist	Twelve Heavenly Generals	Q842329	7	group of deities|dodecad|yakṣa	twelve-heavenly-generals	open
+buddhist	Twelve Heavenly Generals	Q842329	7	group of deities|dodecad|yakṣa	twelve-heavenly-generals	written	
 buddhist	Amitayus	Q3614371	7	Sambhogakāya|Buddha	amitayus	skip	redirects to Amitābha, the page of amitabha
 buddhist	Phussa	Q27963922	7	Buddha	phussa	written
 buddhist	Mandāravā	Q3624884	7	human	mandarava	written	
@@ -1743,13 +1743,13 @@ chinese	Shujun	Q7504811	2	mythical character|human	shujun	written
 chinese	Jintong (mythology)	Q104842104	2	mythical character	jintong	written
 chinese	Chen Fu Zhen Ren	Q9009023	2	human	chen-fu-zhen-ren	written
 chinese	Baihe Tongzi	Q106310704	2		baihe-tongzi	written
-chinese	General Baokeng	Q30943474	2		general-baokeng	open
+chinese	General Baokeng	Q30943474	2		general-baokeng	written	
 chinese	Dizhu shen	Q138009953	2	tutelary spirit	dizhu-shen	skip	A class of deities (Dizhu shen, plural) described only by their tablet inscription and rank, not one figure with a story.
 chinese	Gongcao Shizhe	Q109414044	2		gongcao-shizhe	written
 chinese	Yang Ren	Q8048445	2	fictional human|literary character	yang-ren	written
 chinese	Zhao Yu	Q17041190	2	human	zhao-yu	written
 chinese	Jinlong Sida Wang	Q30944842	2	human	jinlong-sida-wang	written
-chinese	Su Quanzhong	Q118905914	2	fictional human|literary character	su-quanzhong	open
+chinese	Su Quanzhong	Q118905914	2	fictional human|literary character	su-quanzhong	written	
 chinese	Luoshan dragon	Q110108456	2	dragon dance	luoshan-dragon	skip	A traditional dragon dance of a Nanjing village, a festival and performance, not a divine being.
 chinese	Li Babai	Q11095520	2	legendary figure	li-babai	written
 chinese	Fuzhu (mythical beast)	Q10047443	2	mythical creature	fuzhu	skip	a creature type of the Shanhaijing (a four-horned deer), no deity or worshipped being; the article is a stub
@@ -6428,7 +6428,7 @@ japanese	Takitsuhiko	Q96407698	2		takitsuhiko	written
 japanese	Kisumimi	Q13257020	2	human	kisumimi	written
 japanese	Shinda	Q7497287	1	deity	shinda	written
 japanese	Raitarō	Q108803368	1	deity	raitaro	written
-japanese	Kuzenbo	Q112762495	1		kuzenbo	open
+japanese	Kuzenbo	Q112762495	1		kuzenbo	skip	a king of the kappa, a yokai-type creature; the article names no worship
 japanese	Princess Shirataki	Q132165362	1	legendary figure	princess-shirataki	written
 kongo	Tokoloshe	Q1758833	14	water spirit	tokoloshe	skip	A folk monster, a mischievous water spirit used to frighten children and blamed for harm; a creature type that no tradition worships.
 kongo	Mbombo	Q2553587	13	God	mbombo	written
@@ -6633,7 +6633,7 @@ meitei	Ngangkha Leima	Q138029623	2		ngangkha-leima	written
 meitei	Chingjen Naran Panganba	Q138503666	2	human	chingjen-naran-panganba	written
 meitei	Lai Phattaba	Q137324923	2	mythical creature	lai-phattaba	skip	A Meitei term for evil spirits as a class, not one figure.
 meitei	Pheiroijamba	Q138029628	2	human whose existence is disputed	pheiroijamba	entry
-meitei	Konthong Lairembi	Q134521411	1	Meitei deities|goddess	konthong-lairembi	open
+meitei	Konthong Lairembi	Q134521411	1	Meitei deities|goddess	konthong-lairembi	skip	the article is almost wholly about attacks on her shrine in a present-day conflict and tells no myth
 meitei	Sentreng Apanpa	Q135225481	1	legendary figure	sentreng-apanpa	written
 meitei	Senu	Q138584723	1	human whose existence is disputed	senu	entry
 meitei	Thongngak Lakpa	Q139260414	1		thongngak-lakpa	written
@@ -6662,7 +6662,7 @@ melanesian	Lutunasobasoba	Q109357446	3	ancestor|deity|human	lutunasobasoba	writt
 melanesian	Ligobubfanu	Q136732802	3	deity	ligobubfanu	written
 melanesian	Motikitik	Q16867753	3	mythical character	motikitik	written
 melanesian	Gurabesi	Q111180995	3	mythical character	gurabesi	written
-melanesian	Ulupoka	Q7880817	3		ulupoka	open
+melanesian	Ulupoka	Q7880817	3		ulupoka	skip	the article gives no source or date and reads like a modern retelling
 melanesian	Lugeilan	Q16866144	3		lugeilan	written
 melanesian	Malara	Q6741329	2	deity	malara	written
 melanesian	Tagroa Siria	Q7675320	2	deity	tagroa-siria	written
@@ -6967,7 +6967,7 @@ mesopotamian	Mammetun	Q6745800	2	goddess	mammetun	skip	redirects to Mamitu, the 
 mesopotamian	Sirara (goddess)	Q7529975	2	water deity	sirara	skip	redirects to Nanshe, the page of nanshe
 mesopotamian	Sirsir	Q7530634	2	nature deity|water deity	sirsir	written
 mesopotamian	Muati	Q10975918	2	deity	muati	written
-mesopotamian	Shuqamuna and Shumaliya	Q22908753	2	deity	shuqamuna-and-shumaliya	open
+mesopotamian	Shuqamuna and Shumaliya	Q22908753	2	deity	shuqamuna-and-shumaliya	skip	the same subject as Suqamuna, which has its page
 mesopotamian	Ḫabūrītum	Q27926266	2	deity	haburitum	written
 mesopotamian	Sisig (god)	Q96405775	2	deity	sisig	written
 mesopotamian	Apladad	Q97213716	2	deity	apladad	written
@@ -7647,7 +7647,7 @@ norse	Fjalar (rooster)	Q12311471	2	rooster|Norse mythical animal	fjalar	written
 norse	Feng (chieftain)	Q3742434	2	human	feng-chieftain	written	
 norse	Sons of Odin	Q7562334	1	Norse deity	sons-of-odin	skip	A list of various gods and men called sons of Odin, not one figure
 norse	Alfadur	Q9602646	1	Norse deity	alfadur	skip	same article as odin
-norse	Ysätters-Kajsa	Q8059816	1	nature deity	ysatters-kajsa	open
+norse	Ysätters-Kajsa	Q8059816	1	nature deity	ysatters-kajsa	skip	a folk creature known almost wholly from Selma Lagerlöf's novel; the article names no worship
 norse	Norse sea gods	Q7053402	1	water deity	norse-sea-gods	skip	same article as gir
 norse	Mjoll	Q111912056	1	goddess	mjoll	written
 norse	Dúrnir	Q385188	1	Norse mythical character	durnir	written
@@ -8410,7 +8410,7 @@ slavic	Yarovit	Q1683693	17	war deity|god|deity	yarovit	written
 slavic	Polevik	Q1325707	17		polevik	skip	A class of field spirits (Polevik or Polewik in the plural), a folk creature type told in a short article, not one divine being.
 slavic	Pan Twardowski	Q551320	17	folklore character|legendary figure|human whose existence is disputed	pan-twardowski	written
 slavic	Deities and fairies of fate in Slavic mythology	Q6965742	16	grouping of characters in Slavic mythology	deities-and-fairies-of-fate-in-slavic-mythology	written
-slavic	Zmei (Russian folklore)	Q48809059	16	Slavic dragon|mythical character	zmei	open
+slavic	Zmei (Russian folklore)	Q48809059	16	Slavic dragon|mythical character	zmei	skip	a folk monster that no tradition worships
 slavic	Goldhorn	Q207205	16	fictional bovid|mythical animal	goldhorn	written
 slavic	Gostomysl	Q1268485	16	legendary figure	gostomysl	entry
 slavic	Porenut	Q2989077	15	Slavic deity	porenut	written
@@ -8525,7 +8525,7 @@ slavic	Rahmans	Q4391190	3	mythical people	rahmans	skip	A mythical nation of righ
 slavic	Zegrze Reservoir Monster	Q11813277	3	fictional character	zegrze-reservoir-monster	skip	a lake monster invented by a journalist in the 1980s, not a figure of a tradition
 slavic	Varpulis	Q279852	2	Slavic deity	varpulis	skip	redirects to List of Slavic pseudo-deities, a list, not one figure
 slavic	Ipabog	Q4202964	2	Slavic deity	ipabog	skip	redirects to List of Slavic pseudo-deities, a list, not one figure
-slavic	Stricha	Q12101880	2	class of mythological entities|mythological humanoid species|goddess	stricha	open
+slavic	Stricha	Q12101880	2	class of mythological entities|mythological humanoid species|goddess	stricha	skip	the article rests on the Book of Veles, a modern forgery
 slavic	Kyi (mythology)	Q104008170	2	Slavic deity	kyi	written
 slavic	Zois (mythology)	Q8073514	2	mythical character	zois	entry
 slavic	Povitrulya	Q12141293	2	mythical character	povitrulya	written
@@ -8702,7 +8702,7 @@ turkic-mongol	Zilant	Q2084326	21	mythological serpent	zilant	written
 turkic-mongol	Aisyt	Q2671904	19	mother goddess	aisyt	written
 turkic-mongol	Abasy	Q304298	18	mythical character	abasy	written
 turkic-mongol	Ülgen	Q2629889	13	deity	ulgen	written
-turkic-mongol	Şüräle	Q2640769	13	mythical character	surale	open
+turkic-mongol	Şüräle	Q2640769	13	mythical character	surale	skip	A kind of forest spirit of Tatar and Bashkir folklore, a creature type that the article does not say any tradition worships, not one divine being.
 turkic-mongol	Gun Ana	Q6698969	12	goddess	gun-ana	written
 turkic-mongol	Alp Er Tunga	Q1086106	12	mythical character	alp-er-tunga	written
 turkic-mongol	Etugen Eke	Q2088035	11	goddess	etugen-eke	written

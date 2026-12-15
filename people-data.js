@@ -2723,7 +2723,7 @@ var PEOPLE = [
 ["cynewulf-of-wessex","Cynewulf of Wessex","d. 786",786,786,3,3,0,0],
 ["cyngen-ap-cadell","Cyngen ap Cadell","d. 854",854,854,3,3,0,4],
 ["cynisca","Cynisca","b. c. 440 BCE",-440,-440,4,3,1,4],
-["cyprian","Cyprian","c. 210–258",210,258,0,1,1,27],
+["cyprian","Cyprian","c. 210–258",210,258,0,1,1,24],
 ["cypselus","Cypselus","c. 657–627 BCE",-657,-627,0,3,0,45],
 ["cyril-and-methodius","Cyril and Methodius","9th century",800,899,5,3,1,41],
 ["cyril-of-turov","Cyril of Turov","c. 1130 – c. 1182",1130,1182,0,3,1,5],

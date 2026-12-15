@@ -78,13 +78,25 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const JOBS = { profiles: [], days: [], countries: [], centuries: [], speeches: [], songs: [], paths: [], societies: [], essays: [], months: [], pages: [] };
 
 // profiles kept out of the home page's featured rotation (scripts/home-pictures.tsv "hide") get no emblem on the poster
+// a Mythology tradition's poster (Dec 2026) shows the picture of its best-known god whose entry has one (Wikipedia
+// editions in scripts/myth/ledger.tsv; the god's entry through scripts/kinds/self.tsv)
+const MYTHPIC = {};
+if (fs.existsSync(path.join(ROOT, 'scripts/myth/deities.js'))) {
+  const mc = {}; vm.createContext(mc); vm.runInContext(read('scripts/myth/deities.js'), mc, { filename: 'deities.js' });
+  const ed = {}; read('scripts/myth/ledger.tsv').split(/\r?\n/).forEach(l => { const c = l.split('\t'); if (c[5]) ed[c[5]] = +c[3] || 0; });
+  const self = {}; read('scripts/kinds/self.tsv').split(/\r?\n/).forEach(l => { const c = l.split('\t'); if (c[1]) self[c[0]] = c[1]; });
+  const best = {};
+  mc.DEITIES.forEach(d => { const sl = self[d.name], e = sl && ENC[sl], n = ed[d.slug || ctx.toSlug(d.name)] || 0; if (!e || !e.img) return;
+    const t = mc.MYTH_TRADITIONS[d.tradition]; if (!best[t] || n > best[t][1]) best[t] = [sl, n]; });
+  Object.keys(best).forEach(t => { MYTHPIC[t] = best[t][0]; });
+}
 const HIDDEN = {}; read('scripts/home-pictures.tsv').split(/\r?\n/).forEach(l => { const c = l.split('\t'); if (c[2] && /\bhide\b/.test(c[2])) HIDDEN[c[0]] = 1; });
 EMPIRES.forEach(e => {
   const slug = ctx.toSlug(e.name), url = ctx.profileUrl(e), html = exists(url) ? read(url.slice(1)) : '';
   const node = BYPROF[url], type = node && node.t && node.t !== 'other' ? node.t.replace(/-/g, ' ') : ctx.profileSubtype(e).toLowerCase();
   const period = text(grab(html, /Period<\/span><span class="info-stat-val">(.*?)<\/span>/)), dur = text(grab(html, /Duration<\/span><span class="info-stat-val">(.*?)<\/span>/));
   const region = text(grab(html, /<p class="profile-detail-region">(.*?)<\/p>/)) || e.region;
-  const hp = HOME_PICS[e.name], pic = hp && hp.slug ? picOf(hp.slug, hp.top) : null;
+  const hp = HOME_PICS[e.name], pic = hp && hp.slug ? picOf(hp.slug, hp.top) : e.kind === 'mythology' && MYTHPIC[e.name] ? picOf(MYTHPIC[e.name], 25) : null;
   const logo = HIDDEN[e.name] ? null : ['/logos-src/' + e.name + '.png', '/logos/' + e.name + '.png'].find(exists);
   const pts = e.points || [], from = pts.length ? yr(pts[0][0]) : '', last = pts.length ? pts[pts.length - 1][0] : 0;
   const pk = e.kind && ctx.PROFILE_KINDS[e.kind];
