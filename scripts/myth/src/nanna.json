@@ -1,0 +1,79 @@
+{
+ "name": "Nanna",
+ "tradition": "norse",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "attested from the 6th or early 7th century CE",
+ "start": 600,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Nanna was a Norse goddess, the wife of Baldr, who died of grief when he died.",
+ "info": "Nanna is a Norse goddess of devotion, peace and harmony, wife of Baldr and mother of Forseti in the Prose Edda, who dies of grief at his funeral.",
+ "facts": {
+  "domains": "devotion; peace; harmony",
+  "symbols": "",
+  "parents": "Nepr (Prose Edda); Nökkvi (Hyndluljóð, possibly another Nanna); King Gevar (Gesta Danorum)",
+  "consorts": "Baldr (Prose Edda); Höðr (Gesta Danorum)",
+  "children": "Forseti",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "In the Prose Edda, Nanna is the wife of Baldr and mother of Forseti.",
+  "She dies of grief at Baldr's funeral and is placed with him on his ship.",
+  "Saxo Grammaticus makes her a human princess loved by both Baldr and Höðr."
+ ],
+ "dyk": "In Hel, Nanna gives Hermóðr a linen robe for Frigg and a finger-ring for Fulla to carry back to Asgard.",
+ "sections": {
+  "who": "<p>In Norse mythology, Nanna or Nána is a goddess associated with devotion, peace and harmony. Accounts of her vary greatly by source. In the Prose Edda, written in the 13th century by Snorri Sturluson, she is married to the god Baldr, and she is frequently mentioned in the poetry of skalds. A Nanna who may or may not be the same figure is mentioned once in the Poetic Edda.</p>",
+  "family": "<p>In chapter 38 of Gylfaginning, Nanna Nepsdóttir, meaning \"Nepr's daughter\", and her husband Baldr produce a son, the god Forseti. Their son is the god Forseti. In the Poetic Edda poem Hyndluljóð, a Nanna is listed as the daughter of Nökkvi and a relative of Óttar; this may or may not be the same Nanna.</p><p>In book III of Gesta Danorum, Nanna is not a goddess but a daughter of the mortal King Gevar, and is the foster-sister of Höðr.</p>",
+  "stories": "<p>In Gylfaginning (chapter 49), Baldr is killed by his blind brother Höðr. When his body is placed on his ship Hringhorni, Nanna collapses and dies of grief. Her body is placed on the ship with Baldr's, the ship is set aflame, and the god Thor hallows the pyre with his hammer Mjölnir. Hermóðr later rides to Hel and finds Baldr in a hall with his wife Nanna. When Baldr and Nanna accompany Hermóðr out of the hall, Baldr gives him the ring Draupnir to return to Odin, and Nanna gives a linen robe for the goddess Frigg, a golden ring for the goddess Fulla and other unspecified gifts.</p><p>In Gesta Danorum, Saxo makes Nanna a human woman. Baldr sees her bathing and desires her, while she is drawn to Höðr. Forest maidens warn Höðr not to challenge Baldr, a demi-god. Baldr claims Nanna, but she argues that the offspring of a deity cannot marry a mortal. Höðr joins forces with Helgi, defeats Baldr and weds Nanna, and they go to Sweden, where Höðr becomes ruler. Baldr later defeats Höðr in Sweden, but is tormented at night by phantoms that mimic the shape of Nanna and wastes away.</p><p>In Gesta Danorum på danskæ, an Old Danish chronicle, Nanna is the queen of Hother's grandson, King Wighlek.</p>",
+  "worship": "",
+  "depiction": "<p>The Setre Comb, a comb of the 6th or early 7th century, carries runic inscriptions that may refer to the goddess. Most experts accept the reading of the Germanic charm word alu and Nanna, but some scholars question whether this is the same Nanna as the goddess of the Eddas.</p>",
+  "legacy": "<p>The etymology of her name is debated. Proposals include a babble word meaning \"mother\", the root *nanþ- giving \"the daring one\", an Old Norse common noun roughly meaning \"woman\", and \"she who empowers\". Some scholars linked her to the Sumerian Inanna or the Phrygian Nana, but Simek and Davidson consider this unlikely.</p>"
+ },
+ "relations": [
+  [
+   "Baldr",
+   "spouse",
+   "Prose Edda",
+   "Nanna is married with the god Baldr and the couple produced a son, the god Forseti"
+  ],
+  [
+   "Forseti",
+   "child",
+   "Prose Edda",
+   "Nanna is married with the god Baldr and the couple produced a son, the god Forseti"
+  ],
+  [
+   "Nepr",
+   "parent",
+   "Prose Edda",
+   "Nanna Nepsdóttir (the last name meaning \"Nepr's daughter\")"
+  ],
+  [
+   "Nökkvi",
+   "parent",
+   "Hyndluljóð, possibly another Nanna",
+   "a figure by the name of Nanna is listed as the daughter of Nökkvi and as a relative of Óttar"
+  ],
+  [
+   "Gevar",
+   "parent",
+   "Gesta Danorum, where she is human; not the Danish Gevar of the gods",
+   "Nanna is not a goddess, but rather a daughter of the mortal King Gevar"
+  ],
+  [
+   "Höðr",
+   "spouse",
+   "Gesta Danorum",
+   "Höðr and Nanna go to Sweden and there Höðr becomes ruler"
+  ]
+ ],
+ "summary": "Nanna is a Norse goddess, wife of Baldr and mother of Forseti in the Prose Edda, who dies of grief at his funeral and sends gifts from Hel. Saxo Grammaticus makes her a human princess courted by Baldr and Höðr.",
+ "notes": [
+  "desc/nanna.txt is about the Sumerian moon god Nanna (Sin) of Ur, a namesake; nothing was taken from it. The slug nanna is the entry of that god, so this page may need another slug.",
+  "Hyndluljóð Nanna may or may not be the same figure (article)."
+ ]
+}

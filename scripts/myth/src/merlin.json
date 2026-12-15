@@ -1,0 +1,97 @@
+{
+ "name": "Merlin",
+ "tradition": "celtic",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "in texts from the 12th century CE (Geoffrey of Monmouth, c. 1130)",
+ "start": 1130,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Merlin is the wizard and prophet of the King Arthur stories, who can change his shape and see the future.",
+ "info": "Merlin is a prophet and magician of the legend of King Arthur, born of a mortal woman and an incubus, who advises Uther Pendragon and the young Arthur before he vanishes from the tale.",
+ "facts": {
+  "domains": "prophecy; magic; shapeshifting; counsel to kings",
+  "symbols": "the stag; the blackbird; forests; the wild man",
+  "parents": "an incubus and a nun, daughter of the King of Dyfed (Geoffrey of Monmouth); Morfryn (Welsh texts); mother sometimes named Adhan",
+  "consorts": "the Lady of the Lake (Viviane, Nimue, Niniane in different versions); sometimes Morgan",
+  "children": "a daughter, the Lady of the High Peak of Mont Dolorous (Second Continuation of Perceval)",
+  "centres": "Carmarthen; Brocéliande; Drumelzier; Bardsey Island",
+  "equivalents": "Myrddin; Myrddin Wyllt; Emrys (Ambrosius); Lailoken"
+ },
+ "t": [
+  "Geoffrey of Monmouth joined the Welsh prophets Myrddin and Emrys into one figure, Merlinus Ambrosius.",
+  "In the French prose romances Merlin engineers Arthur's birth and kingship, and is later sealed away by the Lady of the Lake.",
+  "His supposed prophecies were still used for political purposes in the 15th century and in the reign of James VI and I."
+ ],
+ "dyk": "The Rolls-Royce Merlin engine that powered the Spitfire was named after the bird, not after the Arthurian figure, although many Royal Air Force pilots believed otherwise.",
+ "sections": {
+  "who": "<p>Merlin (Welsh Myrddin) is a figure of the legend of King Arthur, best known as a prophet and a magician. The familiar Merlin was introduced by the 12th-century cleric Geoffrey of Monmouth, who seems to have combined earlier Welsh tales of Myrddin and Emrys (Ambrosius), two Briton prophets with no connection to Arthur, into one figure he called Merlinus Ambrosius. The French poet Robert de Boron and the prose writers who followed him in the 13th century built on that account.</p><p>In the traditional biography Merlin is an often mad cambion, born of a mortal woman and an incubus, from whom he inherits his gifts of prophecy and shapeshifting. He becomes an adviser to Uther Pendragon and then to the young Arthur. The texts remove him from the story in different ways: retirement, confinement or death.</p>",
+  "family": "<p>Geoffrey of Monmouth makes Merlin the child of an incubus demon and a nun, a daughter of the King of Dyfed. The mother is usually not named; the oldest version of the Prose Brut calls her Adhan and names his grandfather as King Conaan. In the Welsh texts Myrddin is the son of Morfryn, whom Claude Sterckx has suggested might have been a sea spirit. In Robert de Boron's account the demonic parentage is meant to make Merlin the Antichrist, but the priest Blaise baptises him at birth and frees him from the power of Satan.</p><p>In the Second Continuation of Perceval, Merlin has a young daughter, the Lady of the High Peak of Mont Dolorous. In Geoffrey's Vita Merlini his sister is Ganieda, a Latinised form of Gwenddydd, who has become queen of the Cumbrians and has prophetic powers. Ulrich Füetrer's Buch der Abenteuer makes Merlin the father of Uter, and in Sir Gowther the half-demon Gowther is his half-brother.</p>",
+  "stories": "<p>In the Historia Brittonum a fatherless boy, Ambrosius, is found when King Vortigern's tower keeps collapsing; he reveals two dragons, one white and one red, fighting beneath it, standing for the Saxons and the Britons. Geoffrey of Monmouth gives this story to Merlin, who is born hairy like a bear and already able to speak. Geoffrey also has Merlin bring the stones of Stonehenge from Mount Killaraus in Ireland as a burial place for Aurelius Ambrosius, and has his magic let Uther Pendragon enter Tintagel Castle in disguise and father Arthur with Igerna.</p><p>In the Vita Merlini Merlin is a Welsh king of Dyfed who loses a battle, goes mad and lives in the woods, rides a stag accompanied by a wolf, and is finally drawn towards Christianity. In Robert de Boron's Merlin he hides the baby Arthur, arranges the drawing of the sword from the stone and has the Round Table made. In the Post-Vulgate Cycle his advice to dispose of the baby Mordred leads to the deaths of many, Arthur among them.</p><p>Most prose romances end with him lusting after a female student, often called Viviane, who confines him with his own spell, in a cave, tree, hole or invisible tower. Other texts tell of a retirement to Bardsey Island, a triple death in Scotland at the hands of shepherds, or a bird's flight into the esplumoir.</p>",
+  "worship": "",
+  "depiction": "<p>Merlin can take the form of a deer, a wild man, a child, a monk, an old man or a talking animal. In the legend he reverts to a hairy, shaggy wild form at certain times of the year. Since the Romantic period he has typically been shown as a wise old man with a long white beard, which became the pattern for the modern wizard. Some scholars link his name with the blackbird (French merle).</p>",
+  "legacy": "<p>Prophecies attributed to Merlin were used by Owain Glyndŵr, by the Tudors, whose Welsh supporters read Arthur's promised return as fulfilled by Henry VII, and by James VI and I, who claimed Merlin had foretold the union of Britain in 1603. Jean Markale suggested that an original Merlin may have been an avatar of the Celtic god Cernunnos. In modern fantasy he stands behind wizards such as Gandalf and Dumbledore. Asteroid 2598 Merlin, the trilobite Merlinia and many British warships are named for him.</p>"
+ },
+ "relations": [
+  [
+   "Ganieda",
+   "sibling",
+   "Vita Merlini",
+   "his own sister Ganieda (a Latinised name of Myrddin's sister Gwenddydd)"
+  ],
+  [
+   "Morfryn",
+   "parent",
+   "Welsh texts",
+   "Myrddin son of Morfryn (Myrddin map Morfryn)"
+  ],
+  [
+   "an incubus",
+   "parent",
+   "Geoffrey of Monmouth",
+   "Geoffrey's Merlin is fathered by an incubus demon through a nun, daughter of the King of Dyfed"
+  ],
+  [
+   "Adhan",
+   "parent",
+   "Prose Brut",
+   "it is given as Adhan in the oldest version of the Prose Brut"
+  ],
+  [
+   "Lady of the High Peak of Mont Dolorous",
+   "child",
+   "Second Continuation of Perceval",
+   "a young daughter of Merlin called the Lady of the High Peak of Mont Dolorous"
+  ],
+  [
+   "Uter",
+   "child",
+   "Füetrer, Buch der Abenteuer",
+   "turns Merlin into father of Uter"
+  ],
+  [
+   "Morgan le Fay",
+   "companion",
+   "apprentice, sometimes lover",
+   "Merlin's apprentice in chivalric romances is often King Arthur's half-sister, Morgan"
+  ],
+  [
+   "Ambrosius",
+   "identified-with",
+   "Geoffrey of Monmouth",
+   "Geoffrey stated that this Ambrosius was also called \"Merlin\" (Merlinus)"
+  ],
+  [
+   "Uther Pendragon",
+   "servant-of",
+   "adviser to the king",
+   "presented Merlin as a prophet and royal advisor to Arthur's father, Uther Pendragon"
+  ]
+ ],
+ "summary": "Merlin is the prophet and magician of the Arthurian legend, built by Geoffrey of Monmouth from the Welsh Myrddin and Emrys and expanded in the French romances as a child of an incubus who guides Uther and Arthur and is finally sealed away.",
+ "notes": [
+  "The article says Merlin is \"born of a mortal woman and an incubus\" in the traditional biography, but in the Historia Brittonum source the fatherless Ambrosius is said to be the son of a Roman consul; the page gives only the Merlin versions.",
+  "Rank hero: no worship is recorded in the article. No desc file exists for this figure."
+ ]
+}

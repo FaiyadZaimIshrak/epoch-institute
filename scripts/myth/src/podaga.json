@@ -1,0 +1,53 @@
+{
+ "name": "Podaga",
+ "tradition": "slavic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Podaga was a Slavic god with a statue in a temple at Plön.",
+ "info": "Podaga is a Polabian deity whose statue stood in a temple at Plön, mentioned only in Helmold's Chronicle, which gives neither a depiction nor a function.",
+ "facts": {
+  "domains": "unknown",
+  "symbols": "",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "the temple at Plön",
+  "equivalents": "Dazhbog (proposed); Perun (epithet, proposed)"
+ },
+ "t": [
+  "Only Helmold's Chronicle mentions him.",
+  "Scholars disagree about how to read the name."
+ ],
+ "dyk": "Helmold contrasts the statues in temples, such as the idol at Plön called Podaga, with gods of groves and forests who had no image, such as Prone of Oldenburg.",
+ "sections": {
+  "who": "<p>Podaga (also Latin: Pogaga, Pogada) is a Polabian deity who had his statue in a temple in Plön. He is mentioned only in Helmold's Chronicle, which does not give a depiction or function of the deity. Helmold writes that among the Slavs there are many modes of idolatry: some make statues of fantastic forms in their temples, such as the idol of Plön, called Podaga, while others live in forests and groves, as with the god Prone of Oldenburg, of whom no image exists.</p>",
+  "family": "",
+  "stories": "",
+  "worship": "<p>According to Henryk Łowmiański, the cult of Podaga was arranged by Prince Kruto and was not a tribal cult, since creating a deity, a temple and a statue would have exceeded the means of a small territorial unit. Michał Łuczyński thinks the new temple was meant to raise the authority of the prince's power, with a parallel in the state cult established in Kyiv by Vladimir the Great.</p>",
+  "depiction": "",
+  "legacy": "<p>Scholars read the name in different ways. Aleksander Brückner held that it is impossible to read. Grigoriy Il'inskiy concluded that Podaga is another form of Dazhbog, and Roman Jakobson that it is a corrupted notation of Dazhbog. Leszek Moszyński linked it with the Polish word potęga, \"power, might\", so that the deity would be a divinized power. Łuczyński reads the form as *Potǫgъ and considers it an epithet of Perun that came to be taken as a separate god.</p>"
+ },
+ "relations": [
+  [
+   "Dazhbog",
+   "identified-with",
+   "Il'inskiy and Jakobson",
+   "Podaga is another form of Dazhbog"
+  ],
+  [
+   "Perun",
+   "aspect-of",
+   "Łuczyński",
+   "Potag should therefore be considered an epithet of Perun"
+  ]
+ ],
+ "summary": "Podaga is a Polabian god with a statue in a temple at Plön, known only from Helmold's Chronicle. Scholars read his name as a form of Dazhbog, as a word for \"power\", or as an epithet of Perun.",
+ "notes": [
+  "Sources disagree on the name: Dazhbog (Il'inskiy, Jakobson), potęga \"might\" (Moszyński), epithet of Perun (Łuczyński); relations are given with these versions."
+ ]
+}

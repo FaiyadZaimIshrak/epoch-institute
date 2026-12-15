@@ -1,0 +1,59 @@
+{
+ "name": "Anaxithea",
+ "tradition": "greek",
+ "rank": "mortal",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Anaxithea was one of the fifty daughters of King Danaus.",
+ "info": "Anaxithea was one of the Danaides, the fifty daughters of King Danaus, and by Zeus the mother of Olenus, namesake of the city of Olenus in Achaea.",
+ "facts": {
+  "domains": "",
+  "symbols": "",
+  "parents": "Danaus",
+  "consorts": "Zeus",
+  "children": "Olenus",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Anaxithea was one of the fifty daughters of King Danaus.",
+  "By Zeus she was the mother of Olenus."
+ ],
+ "dyk": "Her name means \"royal goddess\" or \"master/ruler among goddesses\".",
+ "sections": {
+  "who": "<p>Anaxithea was one of the Danaides, the fifty daughters of King Danaus. Her name means \"royal goddess\" or \"master/ruler among goddesses\".</p>",
+  "family": "<p>By Zeus, she is known as the mother of Olenus, who became the ruler and namesake of the ancient city of Olenus in Achaea. In some alternative accounts, the mother of Olenus is instead named as Hippodamia.</p>",
+  "stories": "",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Danaus",
+   "parent",
+   "",
+   "one of the Danaides, the fifty daughters of King Danaus"
+  ],
+  [
+   "Zeus",
+   "spouse",
+   "",
+   "By Zeus, she is known as the mother of Olenus"
+  ],
+  [
+   "Olenus",
+   "child",
+   "not the Olenus of the Danaid tradition elsewhere",
+   "By Zeus, she is known as the mother of Olenus"
+  ]
+ ],
+ "summary": "Anaxithea was one of the fifty daughters of King Danaus. By Zeus she was the mother of Olenus, ruler and namesake of the city of Olenus in Achaea.",
+ "notes": [
+  "The relation version on Olenus is unneeded; remove if the checker objects."
+ ]
+}

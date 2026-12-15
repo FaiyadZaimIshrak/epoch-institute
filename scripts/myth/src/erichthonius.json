@@ -1,0 +1,74 @@
+{
+ "name": "Erichthonius",
+ "tradition": "greek",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Erichthonius was an early king of Athens, born from the earth and raised by Athena.",
+ "info": "Erichthonius is an early king of Athens in legend, said to have been born of the earth and raised by Athena, who founded the Panathenaic Festival and is honoured in the Erechtheum.",
+ "facts": {
+  "domains": "the early kingship of Athens; chariots",
+  "symbols": "the snake; the quadriga",
+  "parents": "Hephaestus and the Earth (Bibliotheca)",
+  "consorts": "Praxithea",
+  "children": "Pandion I",
+  "centres": "Athens; the Erechtheum on the Acropolis",
+  "equivalents": ""
+ },
+ "t": [
+  "Erichthonius was an early king of Athens, born of the soil and raised by Athena.",
+  "He founded the Panathenaic Festival and set up a wooden statue of Athena on the Acropolis.",
+  "The Erechtheum, the most sacred building on the Acropolis, is dedicated to him."
+ ],
+ "dyk": "Early Greek texts do not tell Erichthonius apart from Erechtheus, his grandson; by the fourth century BCE they are distinct figures.",
+ "sections": {
+  "who": "<p>Erichthonius was an early ruler of Athens in legend. According to some myths he was autochthonous, born of the soil or Earth, and adopted or raised by the goddess Athena. Early Greek texts do not distinguish him from Erechtheus, his grandson, but by the fourth century BCE they were separate figures. His name has an uncertain etymology, possibly from a pre-Greek form; the link with a word for \"shake\" is a late folk-etymology.</p>",
+  "family": "<p>In the Bibliotheca, Athena visited the smith-god Hephaestus to ask for weapons. Overcome by desire, he tried to seduce and then to rape her; she fought him off, and his semen fell on her thigh. Athena wiped it away with a scrap of wool (erion) and flung it to the earth (chthon), and Erichthonius was born from it. He married Praxithea, a naiad, and their son was Pandion I.</p>",
+  "stories": "<p>Athena put the infant in a small box and gave it to the three daughters of Cecrops, king of Athens, Herse, Aglaurus and Pandrosus, warning them never to look inside. Pandrosus obeyed, but Herse and Aglaurus opened the box. They saw either a snake coiled around an infant or an infant half human and half serpent, went mad and threw themselves off the Acropolis; other accounts say the snake killed them. In another version Athena left the box while she fetched a limestone mountain from Pallene for the Acropolis; a crow told her that the box had been opened, and in her rage she dropped the mountain, which became Mount Lycabettus.</p><p>When grown, Erichthonius drove out Amphictyon, who had taken the throne from Cranaus twelve years before, and became king. Athena often protected him. According to the Parian Chronicle he taught his people to yoke horses to chariots. He was said to be lame and to have invented the four-horse chariot (quadriga) to get about more easily. Zeus, impressed by his skill, raised him to the heavens after his death as the constellation of the Charioteer (Auriga). His son Pandion I succeeded him.</p>",
+  "worship": "<p>He founded the Panathenaic Festival in honour of Athena and set up a wooden statue of her on the Acropolis. The Erechtheum, the most sacred building on the Acropolis of Athens, is dedicated to Erichthonius.</p>",
+  "depiction": "<p>The snake is his symbol. He is represented in the statue of Athena in the Parthenon as the snake hidden behind her shield.</p>",
+  "legacy": "<p>Zeus placed him among the stars as the Charioteer.</p>"
+ },
+ "relations": [
+  [
+   "Hephaestus",
+   "parent",
+   "Bibliotheca",
+   "Erichthonius was born from the semen that fell to the earth."
+  ],
+  [
+   "Earth",
+   "born-from",
+   "as autochthonous, born of the Earth",
+   "he was autochthonous (born of the soil, or Earth)"
+  ],
+  [
+   "Athena",
+   "companion",
+   "adopted or raised by her",
+   "adopted or raised by the goddess Athena"
+  ],
+  [
+   "Praxithea",
+   "spouse",
+   "a naiad",
+   "He married Praxithea, a naiad"
+  ],
+  [
+   "Pandion I",
+   "child",
+   "",
+   "with whom he had a son, Pandion I"
+  ]
+ ],
+ "summary": "Erichthonius is an early king of Athens in legend, born of the earth after Hephaestus' encounter with Athena and raised by her. He founded the Panathenaic Festival, and the Erechtheum on the Acropolis is dedicated to him.",
+ "notes": [
+  "Article names \"Earth\" without the name Gaia; relation uses Earth as the figure.",
+  "Article says Erichthonius and Erechtheus are not distinguished in early texts.",
+  "Article does not say how many of the sisters opened the box (\"Sources are unclear\")."
+ ]
+}

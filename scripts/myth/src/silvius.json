@@ -1,0 +1,80 @@
+{
+ "name": "Silvius",
+ "tradition": "roman",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "a king of Alba Longa in Roman tradition",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Silvius was a king of Alba Longa in Roman tradition, born in a forest.",
+ "info": "Silvius, or Silvius Postumus, was a king of Alba Longa in Roman mythology, either the son of Aeneas and Lavinia or the son of Ascanius, from whom later Alban kings took their name.",
+ "facts": {
+  "domains": "kingship of Alba Longa",
+  "symbols": "",
+  "parents": "Aeneas and Lavinia; or Ascanius",
+  "consorts": "",
+  "children": "Aeneas Silvius; Brutus (British mythology)",
+  "centres": "Alba Longa",
+  "equivalents": ""
+ },
+ "t": [
+  "Silvius was a king of Alba Longa who succeeded Ascanius.",
+  "He was named after the forest (silva) where he was born, according to one tradition.",
+  "All later kings of Alba bore his name as a cognomen."
+ ],
+ "dyk": "In British mythology, Brutus is considered a son of Silvius.",
+ "sections": {
+  "who": "<p>In Roman mythology, Silvius (Latin: Silvǐus; Ancient Greek: Σιλούιος, also spelled Sylvius) or Silvius Postumus was either the son of Aeneas and Lavinia or the son of Ascanius. He succeeded Ascanius as King of Alba Longa and reigned 1139-1110 BCE. The kings of Alba appear in Livy, Dionysius of Halicarnassus and Ovid but are generally regarded as invention.</p>",
+  "family": "<p>According to the former tradition, upon the death of Aeneas, Lavinia hid in a forest for fear that Ascanius would harm the child, and he was named after his place of birth, Silva being the Latin word for forest or wood. Dionysius of Halicarnassus calls Silvius the brother of Ascanius. His son, Aeneas Silvius, was also king of Alba Longa, and in British mythology Brutus is considered a son of Silvius.</p>",
+  "stories": "<p>According to Dionysius of Halicarnassus, a dispute arose over who should succeed Ascanius, either Silvius or Iulus, the son of Ascanius. The people decided in favour of Silvius, believing it was his right as the grandson of Latinus, and Iulus was awarded the priesthood. All the kings of Alba who followed Silvius bore the name Silvius as their cognomen.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Aeneas",
+   "parent",
+   "the former tradition",
+   "either the son of Aeneas and Lavinia or the son of Ascanius"
+  ],
+  [
+   "Lavinia",
+   "parent",
+   "the former tradition",
+   "either the son of Aeneas and Lavinia or the son of Ascanius"
+  ],
+  [
+   "Ascanius",
+   "parent",
+   "the other tradition",
+   "either the son of Aeneas and Lavinia or the son of Ascanius"
+  ],
+  [
+   "Ascanius",
+   "sibling",
+   "Dionysius of Halicarnassus",
+   "either Silvius (the brother of Ascanius) or Iulus"
+  ],
+  [
+   "Aeneas Silvius",
+   "child",
+   "not Aeneas the Trojan",
+   "His son, Aeneas Silvius, was also king of Alba Longa."
+  ],
+  [
+   "Brutus",
+   "child",
+   "British mythology; not Lucius Junius Brutus",
+   "In British mythology, Brutus is considered a son of Silvius."
+  ]
+ ],
+ "summary": "Silvius is a king of Alba Longa in Roman tradition, the son of Aeneas and Lavinia or of Ascanius, whom he succeeded. Dionysius of Halicarnassus tells that the people preferred him to Iulus, and all later Alban kings bore his name.",
+ "notes": [
+  "Sources disagree on whether he is the son of Aeneas and Lavinia or of Ascanius; both are listed.",
+  "The article gives the reign as 1139-1110 BCE; desc/silvius.txt says the Alban kings are generally regarded as invention. The page states both as the sources do.",
+  "The Institute desc says \"in most Roman accounts\" the son of Aeneas and Lavinia; the article presents both versions evenly."
+ ]
+}

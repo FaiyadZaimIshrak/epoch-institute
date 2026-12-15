@@ -1,0 +1,85 @@
+{
+ "name": "Hou Yi",
+ "tradition": "chinese",
+ "rank": "hero",
+ "region": "Central & East Asia",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Hou Yi was a mythical Chinese archer who shot down nine of the ten suns when they scorched the earth.",
+ "info": "Hou Yi is a mythological Chinese archer, titled Lord Archer, who shot down suns and slew beasts, portrayed variously as a god, a xian, half-divine or mortal, and whose wife Chang'e is one of the lunar deities.",
+ "facts": {
+  "domains": "archery; slaying monsters",
+  "symbols": "bow; arrows; three-legged crows",
+  "parents": "",
+  "consorts": "Chang'e",
+  "children": "",
+  "centres": "",
+  "equivalents": "Shen Yi; Yi; Lord Archer"
+ },
+ "t": [
+  "Hou Yi was tasked by Emperor Yao to rein in the ten suns that scorched the earth, and shot them down one by one.",
+  "He also slew, maimed or imprisoned beasts such as the Yayu, Zaochi, Jiuying, Dafeng, Fengxi and Xiushe.",
+  "His wife Chang'e swallowed the pill of immortality and flew to the moon."
+ ],
+ "dyk": "Recent research suggests the legend of Hou Yi shooting ten suns originated with a miswriting of Hou Yi shooting Xiang.",
+ "sections": {
+  "who": "<p>Hou Yi is a mythological Chinese archer. He was also known as Shen Yi and simply as Yi, and is typically given the title of \"Lord Archer\". He is sometimes portrayed as a god of archery or a xian descended from heaven to aid humankind; other times he is portrayed as either simply half-divine or fully mortal. His wife, Chang'e, is one of the lunar deities. He is also depicted as a tribal leader of ancient China in classical sources, usually conflated with the figure of legend.</p>",
+  "family": "<p>His wife is Chang'e, one of the lunar deities. In the Chu Ci's Heavenly Questions he is also said to have shot Hebo and taken his wife Luoshen.</p>",
+  "stories": "<p>In Chinese mythology there were originally 10 suns; in some forms of the myth they are the sons or grandsons of the Jade Emperor. They crossed the sky one by one until one day they came out all at once and scorched the earth. Hou Yi was tasked by the mythical Emperor Yao, or in some versions the Jade Emperor, to rein in the suns. He first tried to reason with them, then pretended to shoot at them with his bow, and finally shot them one by one. As each fell it turned into a three-legged crow. Emperor Yao and the sun's mother Xihe asked for the last to be spared for the prosperity of man; in other variants his final arrow was stolen, either by a brave boy or by Emperor Yao himself. He was also known for the slaying, maiming and imprisonment of mythical beasts such as the Yayu, Zaochi, Jiuying, Dafeng, Fengxi and Xiushe, which were causing trouble for humans.</p><p>Hou Yi was gifted the pill of immortality by the gods. His apprentice Feng Meng broke into his house in search of it while he was out hunting, and his wife Chang'e swallowed the pill before Feng Meng could get it, became immortal and flew to the moon. In another version, after shooting down the suns Hou Yi was proclaimed a hero-king but became a tyrant and subjugated his people. He had obtained an immortality elixir from Xiwangmu, and Chang'e, afraid that people would forever be victims of his cruelty, consumed it herself and floated away; he tried to shoot her down but failed. People honour her for her sacrifice during the Mid-Autumn Festival.</p><p>The Heavenly Questions section of the Chu Ci records: \"The Emperor sent Hou Yi to reform the people of Xia. Why did he shoot Hebo and take his wife Luoshen?\" The poem tells how he became arrogant and tyrannical and killed Hebo, the god of the Yellow River, taking his wife Luoshen as his own.</p>",
+  "worship": "",
+  "depiction": "<p>The suns shot by Hou Yi turned into three-legged crows as they fell.</p>",
+  "legacy": "<p>According to the Bamboo Annals, Hou Yi attacked the Xia dynasty in the first year of King Taikang's reign, occupying the Xia capital Zhenxun while Taikang was hunting beyond the Luo River. In the eighth year of the reign of Taikang's nephew Xiang of Xia, Hou Yi was deposed by his lieutenant Han Zhuo. Recent research suggests the legend of Hou Yi shooting 10 suns originated with a miswriting of Hou Yi shooting Xiang.</p>"
+ },
+ "relations": [
+  [
+   "Chang'e",
+   "spouse",
+   "",
+   "His wife, Chang'e, is one of the lunar deities."
+  ],
+  [
+   "Luoshen",
+   "spouse",
+   "Chu Ci: taken from Hebo",
+   "Why did he shoot Hebo and take his wife Luoshen?"
+  ],
+  [
+   "Hebo",
+   "rival",
+   "Chu Ci",
+   "Why did he shoot Hebo and take his wife Luoshen?"
+  ],
+  [
+   "Emperor Yao",
+   "servant-of",
+   "in some versions the Jade Emperor",
+   "Hou Yi was tasked by the mythical Emperor Yao"
+  ],
+  [
+   "Jade Emperor",
+   "servant-of",
+   "in some versions",
+   "Hou Yi was tasked by the mythical Emperor Yao—in some versions, the Jade Emperor—to rein in the suns."
+  ],
+  [
+   "Feng Meng",
+   "rival",
+   "his apprentice, who broke into his house for the pill",
+   "One of Hou Yi's apprentices called Feng Meng broke into Hou Yi's house in search of the pill of immortality while Hou Yi was out hunting."
+  ],
+  [
+   "Han Zhuo",
+   "rival",
+   "Bamboo Annals: his lieutenant, who deposed him",
+   "Hou Yi was deposed by his lieutenant Han Zhuo."
+  ]
+ ],
+ "summary": "Hou Yi is the mythological Chinese archer who shot down suns when ten scorched the earth and killed many beasts. Accounts differ on whether he is a god, a xian, half-divine or mortal, and in some he becomes a tyrant; his wife Chang'e flew to the moon with the pill of immortality.",
+ "notes": [
+  "No desc file for this figure.",
+  "The article gives several versions: Emperor Yao or the Jade Emperor sends him; the last sun spared or its arrow stolen; Chang'e swallowing the pill by accident or to stop a tyrant; the Bamboo Annals tribal leader of Xia, conflated with the myth. All kept as versions."
+ ]
+}

@@ -1,0 +1,59 @@
+{
+  "tradition": "polynesian",
+  "region": "Oceania",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "name": "Pakaʻa",
+  "rank": "god",
+  "kid": "Pakaʻa is the Hawaiian god of the wind who invented the sail.",
+  "info": "In Hawaiian mythology Pakaʻa is the god of the wind and the inventor of the sail, the child of a traveling royal and a woman named Laʻamaomao.",
+  "facts": {
+    "domains": "the wind; the sail",
+    "symbols": "the gourd of Laʻamaomao",
+    "parents": "Kuanuʻuanu and Laʻamaomao",
+    "consorts": "",
+    "children": "Ku-a-Pakaʻa",
+    "centres": "",
+    "equivalents": ""
+  },
+  "t": [
+    "Pakaʻa is the Hawaiian god of the wind and the inventor of the sail.",
+    "He carried the gourd of Laʻamaomao, which gave him control over the winds of Hawaii."
+  ],
+  "dyk": "Pakaʻa was told that Maʻilou was his father, but he doubted it because, despite his youth, he was much taller than Maʻilou.",
+  "sections": {
+    "who": "<p>In Hawaiian mythology Pakaʻa is the god of the wind and the inventor of the sail.</p>",
+    "family": "<p>In the legend Pakaʻa was the child of a traveling royal named Kuanuʻuanu and a beautiful common woman named Laʻamaomao. Kuanuʻuanu was summoned back to his liege Keawenuiaumi before Pakaʻa's birth. Pakaʻa was raised by Laʻamaomao and her elder brother Maʻilou, who Pakaʻa was told was his father. He questioned this because, despite his young age, he was much taller than Maʻilou. He taught his son Ku-a-Pakaʻa to follow in his footsteps.</p>",
+    "stories": "<p>Pakaʻa went traveling with Paiʻea, the king of Kauaʻi, to the other Hawaiian Islands, taking the gourd of Laʻamaomao, which gave him control over the many winds of Hawaii. He later served under Keawenuiaumi.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Kuanuʻuanu",
+      "parent",
+      "",
+      "the child of a traveling royal named Kuanuʻuanu and a beautiful common woman named Laʻamaomao"
+    ],
+    [
+      "Laʻamaomao",
+      "parent",
+      "",
+      "the child of a traveling royal named Kuanuʻuanu and a beautiful common woman named Laʻamaomao"
+    ],
+    [
+      "Ku-a-Pakaʻa",
+      "child",
+      "",
+      "taught his son Ku-a-Pakaʻa to follow in his footsteps"
+    ]
+  ],
+  "summary": "Pakaʻa is a Hawaiian wind god and inventor of the sail, the child of a traveling royal and a commoner, Laʻamaomao. With her gourd he controlled the winds, and he served the chief Keawenuiaumi.",
+  "notes": [
+    "Keawenuiaumi is called a liege and a chief; the servant-of relation may be dropped."
+  ]
+}

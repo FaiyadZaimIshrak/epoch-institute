@@ -1,0 +1,148 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Isetsuhiko in Japanese Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Isetsuhiko-no-mikoto is an obscure Japanese god of the wind who appears in the Fudoki of Ise Province and the Fudoki of Harima Province, and who gave his…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Isetsuhiko in Japanese Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Isetsuhiko-no-mikoto is an obscure Japanese god of the wind who appears in the Fudoki of Ise Province and the Fudoki of Harima Province, and who gave his…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/isetsuhiko">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/isetsuhiko">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Isetsuhiko"}]},{"@type":"Article","headline":"Isetsuhiko","description":"Isetsuhiko-no-mikoto is an obscure Japanese god of the wind who appears in the Fudoki of Ise Province and the Fudoki of Harima Province, and who gave his…","url":"https://the-epoch-institute.org/god/isetsuhiko","mainEntityOfPage":"https://the-epoch-institute.org/god/isetsuhiko","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Isetsuhiko","sameAs":["https://en.wikipedia.org/wiki/Isetsuhiko","https://www.wikidata.org/wiki/Q17193127"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Isetsuhiko</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-I.png" alt="Isetsuhiko" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/japanese-mythology">Japanese mythology</a></p>
+        <h1 class="profile-detail-name">Isetsuhiko</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">the wind</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Iwa-no-ōkami (Harima Fudoki); a kami of Izumo (Ise Fudoki)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Anashi shrine in Iga; Iseno (Harima)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Izumonotakeko-no-mikoto; Amenokushitama-no-mikoto; Takeminakata (identified by some authors since the Edo period)</span></div>
+        </div>
+        <p class="empire-meta">2 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>He gave up his land to Amenohiwake-no-mikoto and left on a great wind from the east.</li><li>Ise took its name from him, as the Ise Fudoki tells.</li><li>Since the Edo period some authors have identified him with Takeminakata.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In the Ise Fudoki he leaves by causing the eight winds to blow over the sea, and the old saying about Ise, the land of the divine wind, comes from this.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Isetsuhiko-no-mikoto (伊勢都彦命 or 伊勢都比古命) is an obscure Japanese god of the wind who appears in the Fudoki of Ise Province, which survives only in excerpts found in other writings, and in the Fudoki of Harima Province.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In the Harima Fudoki he is mentioned in passing as the son of Iwa-no-ōkami, god of Iwa Shrine, and is believed to dwell in Iseno (now part of Hayashida-chō, Himeji City) with his sister, Isetsuhime-no-mikoto. The Ise Fudoki calls him a son of a (or "the") kami of Izumo, and gives his other names as Izumonotakeko-no-mikoto and Amenokushitama-no-mikoto. A god often conflated with Ōkuninushi is Iwa-no-ōkami, and Ōkuninushi is Takeminakata's father in the Kojiki.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 136" width="416" height="136" role="group" aria-label="Relations of Isetsuhiko"><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after Harima Fudoki</text><g class="pt-p pt-x" data-id="n:iwa-no-okami"><title>Iwa-no-ōkami</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Iwa-no-ōkami</text></g><text class="pt-h" x="230" y="18">Isetsuhiko</text><a class="pt-p pt-me" href="/god/isetsuhiko" data-id="isetsuhiko"><title>Isetsuhiko</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Isetsuhiko</text></a><text class="pt-v" x="230" y="89">siblings</text><g class="pt-p pt-x pt-sib" data-id="n:isetsuhime-no-mikoto"><title>Isetsuhime-no-mikoto</title><rect x="230" y="94" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="113">Isetsuhime-no-mikoto</text></g></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><span class="pt-chip">Amenohiwake-no-mikoto<span>Rival of, after Ise Fudoki</span></span><span class="pt-chip">Abeshihiko-no-kami<span>Rival of, after Ise Fudoki</span></span><span class="pt-chip">Izumonotakeko-no-mikoto<span>Identified with, after Ise Fudoki</span></span><span class="pt-chip">Amenokushitama-no-mikoto<span>Identified with, after Ise Fudoki</span></span><a href="/god/takeminakata">Takeminakata<span>Identified with, after Motoori Norinaga and other authors since the Edo period</span></a></p></div><details class="pt-all"><summary>All 7 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> Iwa-no-ōkami <span class="pt-all-v">after Harima Fudoki</span><q>as the son of Iwa-no-ōkami (伊和大神), god of Iwa Shrine</q></li><li><span class="pt-all-w">Sibling</span> Isetsuhime-no-mikoto <span class="pt-all-v">after Harima Fudoki</span><q>with his sister, Isetsuhime-no-mikoto</q></li><li><span class="pt-all-w">Rival</span> Amenohiwake-no-mikoto <span class="pt-all-v">after Ise Fudoki</span><q>Amenohiwake-no-mikoto then dispatched troops to kill that god.</q></li><li><span class="pt-all-w">Rival</span> Abeshihiko-no-kami <span class="pt-all-v">after Ise Fudoki</span><q>Abeshihiko-no-kami (阿倍志彦神) came [to conquer it], but he did not prevail and so retreated.</q></li><li><span class="pt-all-w">Identified with</span> Izumonotakeko-no-mikoto <span class="pt-all-v">after Ise Fudoki</span><q>Izumonotakeko-no-mikoto (出雲建子命), a son of a (or 'the') kami of Izumo, also known as Isetsuhiko-no-mikoto</q></li><li><span class="pt-all-w">Identified with</span> Amenokushitama-no-mikoto <span class="pt-all-v">after Ise Fudoki</span><q>also known as Isetsuhiko-no-mikoto (伊勢都彦命) and Amenokushitama-no-mikoto</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/takeminakata">Takeminakata</a> <span class="pt-all-v">after Motoori Norinaga and other authors since the Edo period</span><q>a number of authors - among them the Kokugaku scholar Motoori Norinaga - have attempted to identify Isetsuhiko with the god Takeminakata</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In the Ise Fudoki, Amenohiwake-no-mikoto, a twelfth-generation descendant of Amenominakanushi-no-mikoto, went east for the Sovereign Kamu-Yamato-Iwarehiko, to pacify a land there. The kami of that land, Isetsuhiko, answered that he had lived there long and would not obey. Amenohiwake sent troops to kill him. Isetsuhiko gave in out of fear and surrendered the whole land to the Heavenly Grandson. To prove his departure he said that on that night he would make the eight winds blow over the sea and ride the waves east. Around midnight a great wind blew from four directions, with waves shining like the sun, and he left. The land was named Ise after him, and given to Amenohiwake to govern. A later hand added that the god was made to live in the nearby province of Shinano.</p><p>A second excerpt from the Ise Fudoki gives the origin of the name Ise as the kami residing at Anashi shrine in Iga, Izumonotakeko-no-mikoto, also known as Isetsuhiko-no-mikoto and Amenokushitama-no-mikoto. Long ago this god made a fortress out of stone and dwelt in it. Abeshihiko-no-kami came to conquer it but did not prevail and retreated.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>Since the Edo period a number of authors, among them the Kokugaku scholar Motoori Norinaga, have tried to identify Isetsuhiko with the god Takeminakata, who briefly appears in the Kojiki, because of perceived parallels. Both are gods of the wind, both are sons of a god of Izumo, and Isetsuhiko's surrender to Amenohiwake resembles Takeminakata's surrender to Takemikazuchi in the Kojiki, both ending with the god in exile in Shinano Province.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Isetsuhiko is an obscure Japanese wind god of the Ise and Harima Fudoki. The Ise Fudoki tells how he surrendered his land to Amenohiwake-no-mikoto and left on a great wind, and the land was named Ise after him. Some authors identify him with Takeminakata.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Japanese mythology</p><p class="pt-more"><a href="/mythology/japanese-mythology">Japanese mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Isetsuhiko",slug="isetsuhiko",url="https://the-epoch-institute.org/god/isetsuhiko";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Isetsuhiko on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/isetsuhiko #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/isetsuhiko"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Isetsuhiko",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Isetsuhiko",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

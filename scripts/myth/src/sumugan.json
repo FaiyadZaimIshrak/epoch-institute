@@ -1,0 +1,73 @@
+{
+  "tradition": "mesopotamian",
+  "region": "Ancient Near East",
+  "circa": false,
+  "start": null,
+  "end": null,
+  "name": "Šumugan",
+  "rank": "god",
+  "span": "",
+  "kids": true,
+  "kid": "Šumugan was a shepherd god of Mesopotamia who looked after animals and the places they drank.",
+  "info": "Šumugan, also Šamagan, Šumuqan or Šakkan, was a god worshipped in Mesopotamia and ancient Syria, a shepherd god of quadrupeds such as donkeys and wild sheep, of their habitat and of prosperity.",
+  "facts": {
+    "domains": "herd animals; grass-eating animals; watering places; agricultural fertility",
+    "symbols": "a ram-headed crook; a fleece; the number 14",
+    "parents": "Utu/Shamash (in some texts)",
+    "consorts": "Ellamesi",
+    "children": "",
+    "centres": "Assur; Kish; Ur; Lagash; Fara; Ebla; Nabada",
+    "equivalents": "Sharshar; Miyatanzipa (Hittite)"
+  },
+  "t": [
+    "Šumugan was a shepherd god associated with donkeys or wild sheep, and with mules at Ebla.",
+    "His main attribute was a ram-headed crook, and his wife was Ellamesi, goddess of wool.",
+    "Under the name Šamagan he was widely worshipped in Syrian polities such as Nagar and Mari."
+  ],
+  "dyk": "In the Epic of Gilgamesh, the not yet civilised Enkidu is at one point described as \"clothed (...) like Šakkan\".",
+  "sections": {
+    "who": "<p>Šumugan, also Šamagan, Šumuqan or Šakkan, was a god worshipped in Mesopotamia and ancient Syria who was associated with animals. He was a shepherd god, associated with various quadrupeds, especially donkeys or alternatively wild sheep, and with mules in Ebla. In literary texts he was also tasked with caring for their habitat and plants growing there. His epithets include \"shepherd of everything\", \"god of wool\", \"god of herd animals\", \"god of grass-eating animals\" and \"god of watering places\". He was regarded as responsible for prosperity and agricultural fertility, often in connection with grain deities such as Ezina and beer deities such as Ninkasi. The name could also be applied metaphorically to a stallion of a herd.</p><p>Because he was believed to dwell in the steppe, which was associated with the netherworld, he sometimes appears in connection with the latter, as in the poem Death of Gilgamesh and in a number of incantations.</p>",
+    "family": "<p>His wife was Ellamesi, regarded as the goddess of wool; unlike another agricultural god, Dumuzi, he was generally not portrayed in a romantic context, according to Frans Wiggermann. He was sometimes associated with Utu/Shamash, either as his son (for example in the god list An = Anum) or as a courtier. According to a seal inscription from Lagash, his sukkal was Edinmugi. In the god list Anu ša amēli multiple gods are described as aspects of Šumugan, including Martu and Šaršar, \"Šumugan of the Suteans\".</p>",
+    "stories": "<p>In the Epic of Gilgamesh, the not yet civilised Enkidu is at one point described as \"clothed (...) like Šakkan\".</p>",
+    "worship": "<p>His cult had a limited scope in Mesopotamia, one exception being Assur in the Iron Age, where he was worshipped in the Urmashtur, \"pen of lions and wild beasts\", alongside the god Urmah (\"lion\"). In earlier periods he is attested in documents from Kish, Ur, Lagash and Fara. Under the name Šamagan he was worshipped west of Mesopotamia, for example in Ebla, where a special type of sacrifice to him was carried out by the overseers of mules; his western cult centre in the Ebla period seems to have been the settlement ME.NE in the kingdom of Nagar, and his cult also flourished at Nabada. Several kings and chiefs bore names containing his own, among them Iku-Šamagan, a king of Mari. Alfonso Archi proposes that, since the worship was widespread in Syrian polities such as Nagar and Mari, he developed in that area, possibly among speakers of \"proto-Akkadian\" who introduced him to southern Mesopotamia.</p>",
+    "depiction": "<p>His main attribute was a ram-headed crook. Another of his attributes was likely a fleece. The number 14 was regarded as connected to him, though it was also associated with Nergal.</p>",
+    "legacy": "<p>In Hittite sources the logographic writing SUMUQAN (or GÌR) designates the deity Miyatanzipa. According to the god list Anu ša amēli, Šamagan is equal to Sharshar, the god of the Sutean nomads.</p>"
+  },
+  "relations": [
+    [
+      "Ellamesi",
+      "spouse",
+      "goddess of wool",
+      "Šumugan's wife was Ellamesi, regarded as the goddess of wool"
+    ],
+    [
+      "Utu",
+      "parent",
+      "father, in the god list An = Anum; elsewhere a courtier",
+      "He was sometimes associated with Utu/Shamash, either as his son (for example in the god list An = Anum) or as a courtier."
+    ],
+    [
+      "Edinmugi",
+      "companion",
+      "his sukkal, according to a seal inscription from Lagash",
+      "According to a seal inscription from Lagash, his sukkal (attendant deity) was Edinmugi"
+    ],
+    [
+      "Sharshar",
+      "identified-with",
+      "god of the Sutean nomads; god list Anu ša amēli",
+      "According to the god list Anu ša amēli, Šamagan is equal to Sharshar, the god of the Sutean nomads."
+    ],
+    [
+      "Miyatanzipa",
+      "identified-with",
+      "in Hittite sources",
+      "In Hittite sources the logographic writing SUMUQAN (or GÌR) designates the deity Miyatanzipa."
+    ]
+  ],
+  "summary": "Šumugan was a shepherd god of Mesopotamia and Syria of herd animals, wild sheep and donkeys, and of the plants and watering places they used. His wife was Ellamesi and his attribute a ram-headed crook. His cult was limited in Mesopotamia but widespread in Syria under the name Šamagan.",
+  "notes": [
+    "The article gives him as son of Utu/Shamash in An = Anum or as a courtier of Utu elsewhere; the parent relation records the first only.",
+    "The article spells Sharshar and Šaršar both; kept as given."
+  ]
+}

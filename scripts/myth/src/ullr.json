@@ -1,0 +1,49 @@
+{
+ "name": "Ullr",
+ "tradition": "norse",
+ "rank": "god",
+ "region": "Europe",
+ "span": "possibly attested from the 3rd century CE (Thorsberg chape) and in Scandinavian place names",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Ullr was a Norse god of skiing, archery and hunting, and many places in Norway and Sweden are named for him.",
+ "info": "Ullr is a Norse god associated with snow, bows, hunting and perhaps the sun; sparse in the texts, he left many place names in Norway and Sweden and was probably a major god in prehistoric Sweden.",
+ "facts": {
+  "domains": "snow; skiing; bows and hunting; perhaps the sun; oaths sworn on a ring",
+  "symbols": "bow; skis; shield (Ullr's ship)",
+  "parents": "Sif (Prose Edda); father unrecorded",
+  "consorts": "",
+  "children": "",
+  "centres": "Lilla Ullevi, Uppland; Ullevi and Ullvi; Norwegian farms such as Ullarhváll",
+  "equivalents": ""
+ },
+ "t": [
+  "Ullr is a god of snow, bows and hunting, son of Sif and stepson of Thor.",
+  "Place names across Norway and Sweden suggest that he was once far more important than the few surviving texts show.",
+  "A shield can be called \"Ullr's ship\" in skaldic verse."
+ ],
+ "dyk": "At Lilla Ullevi, \"little shrine of Ullr\", near Stockholm, excavation found a stone arrangement from the Vendel Period and 65 amulet rings.",
+ "sections": {
+  "who": "<p>In Norse mythology Ullr is a god of the Æsir associated with snow, bows, hunting and potentially the sun. Literary attestations are sparse, but place-name evidence from Scandinavia suggests he was a major god in prehistoric Sweden. His name derives from Proto-Germanic *wulþuz, \"glory\". Snorri Sturluson lists names for him in Skáldskaparmál: ski-god, bow-god, hunting-god and shield-god, and he relates no myths about him.</p>",
+  "family": "<p>In chapter 31 of Gylfaginning Ullr is a son of Sif, with a father unrecorded in surviving sources, and thus a stepson of Sif's husband, the god Thor. The skaldic poems Haustlöng, Þórsdrápa and a fragment by Eysteinn Valdason also call Thor Ullr's stepfather. Some Norwegian place names have the form Ullinn, and it has been suggested that these are the remnant of a pair of divine twins and that a goddess Ullinn once existed. Viktor Rydberg's further speculations about Ullr's kin have, in Rudolf Simek's words, \"no basis in the sources whatsoever\".</p>",
+  "stories": "<p>In Grímnismál Ullr is named with his home Ýdalir, \"yew dales\", the yew being the wood of bows. Another stanza seems to mention a ceremony, and in Atlakviða he appears in the practice of swearing an oath on a ring. In Saxo Grammaticus's Gesta Danorum, where gods are euhemerized, Ullr is Ollerus, a cunning wizard with magical means of transportation who, when Odin was exiled, was chosen to take his place and ruled under the name Odin for ten years.</p>",
+  "worship": "<p>Ullr's name appears in many Norwegian and Swedish place names, though not in Denmark or Iceland: Ullarhváll (\"Ullr's hill\"), an old farm in Oslo, and Ullevaal Stadion; Ullensvang; Ulvik; Ultuna and Ulleråker in Uppland; Ullevi in Västergötland. These names often lie close to names for Njörðr in Sweden and Freyr in Norway. At Lilla Ullevi in Stockholm excavation found the remains of a cult site, with an arrangement of rocks from the Vendel Period and 65 amulet rings.</p>",
+  "depiction": "<p>In skaldic poetry a shield is called \"Ullr's ship\" (askr Ullar, far Ullar, kjóll Ullar), perhaps because early skis or sleds looked like shields. The Laufás-Edda says the ship was called Skjöldr, \"Shield\". His name also appears in warrior kennings such as \"Ullr of the sword\".</p>",
+  "legacy": "<p>A compound owlþu-þewaz on the Thorsberg chape of the 3rd century CE may name him or mean \"who has glorious servants\". Ernst Alfred Philippson suggested that Ullr was one of the Vanir, and some have linked him with Skaði's husband Njörðr. Among European skiers Ullr is considered a patron saint, and his medallion is worn as a talisman. Breckenridge, Colorado, has held an \"Ullr Fest\" each January since 1963.</p>"
+ },
+ "relations": [
+  [
+   "Sif",
+   "parent",
+   "Gylfaginning",
+   "Ullr is referred to as a son of Sif"
+  ]
+ ],
+ "summary": "Ullr is a Norse god of snow, skis, bows and hunting, a son of Sif and stepson of Thor. The few texts about him contrast with many Norwegian and Swedish place names, which suggest he was once a major god.",
+ "notes": [
+  "Span: the article reads the Thorsberg chape inscription as possibly his name, so start 200 is a loose circa.",
+  "Viktor Rydberg's theories are left out except to say Simek rejects them. No desc file."
+ ]
+}

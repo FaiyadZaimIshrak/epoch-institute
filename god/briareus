@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Briareus in Greek Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The Hecatoncheires, or Hundred-Handers, were three monstrous giants, Cottus, Briareus and Gyges, each with fifty heads and one hundred arms, who in the…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Briareus in Greek Mythology: Family, Stories and Worship">
+<meta property="og:description" content="The Hecatoncheires, or Hundred-Handers, were three monstrous giants, Cottus, Briareus and Gyges, each with fifty heads and one hundred arms, who in the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/briareus">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/briareus">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Briareus"}]},{"@type":"Article","headline":"Briareus","description":"The Hecatoncheires, or Hundred-Handers, were three monstrous giants, Cottus, Briareus and Gyges, each with fifty heads and one hundred arms, who in the…","url":"https://the-epoch-institute.org/god/briareus","mainEntityOfPage":"https://the-epoch-institute.org/god/briareus","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Briareus","sameAs":["https://en.wikipedia.org/wiki/Briareus","https://www.wikidata.org/wiki/Q849647"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Briareus</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-B.png" alt="Briareus" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Giant · <a href="/mythology/greek-mythology">Greek mythology</a></p>
+        <h1 class="profile-detail-name">Briareus</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">war; the sea (for Briareus or Aegaeon)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">fifty heads and a hundred arms; boulders</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Uranus and Gaia (Hesiod); Gaia and Pontus (Titanomachy, for Aegaeon); Thalassa (Ion of Chios, for Aegaeon)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Consorts</span><span class="info-stat-val">Cymopolea (Briareus)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">Oeolyca (Briareus, in Ibycus); Euboea (Briareus, in one report)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Carystus (Briareus) and Chalcis (Aegaeon), on Euboea</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Cottus, Briareus and Gyges were three giants with fifty heads and a hundred arms each, children of Uranus and Gaia.</li><li>In Hesiod they were freed by Zeus and fought with boulders against the Titans, whom they then guarded in Tartarus.</li><li>Briareus, also called Aegaeon, is linked with the sea and with Poseidon, and some sources put him on the side of the Titans.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In the Iliad the gods call him Briareus but men call him Aegaeon, and Thetis fetches him to Olympus when the Olympians want to bind Zeus.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>The Hecatoncheires (Hekatóncheires, "Hundred-Handed Ones"), also called Hundred-Handers or Centimanes, were three monstrous giants of enormous size and strength, each with fifty heads and one hundred arms. They were named Cottus, Briareus (or Aegaeon) and Gyges (or Gyes). In the standard tradition they were the offspring of Uranus and Gaia and helped Zeus and the Olympians overthrow the Titans in the Titanomachy. Briareus was the most prominent of the three.</p><p>The collective name is never used in the Theogony, which calls them by their individual names, and the Iliad uses only the adjective hekatoncheiros. The first certain use of the name is in mythographers such as Apollodorus.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>They were among the eighteen offspring of Uranus and Gaia, which also included the twelve Titans and the three one-eyed Cyclopes. In Hesiod they were the last born, while in Apollodorus they were the first. In the lost Titanomachy, Aegaeon was the son of Gaia and Pontus, and Ion of Chios made him a son of Thalassa. In the Iliad, Briareus is said to be mightier than his father, but who is meant is unclear. In Hesiod, Briareus became the son-in-law of Poseidon, who gave him his daughter Cymopolea as wife. According to Ibycus, Oeolyca was a daughter of Briareus, and he was also said to be the father of Euboea.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 646 278" width="646" height="278" role="group" aria-label="Relations of Briareus"><path class="pt-w" d="M224 49V103H230"/><path class="pt-w" d="M224 49V141H230"/><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l pt-alt" d="M168 125C199 125 199 49 230 49"/><path class="pt-l pt-alt" d="M168 185C199 185 199 49 230 49"/><path class="pt-l pt-alt" d="M168 245C199 245 199 49 230 49"/><path class="pt-l" d="M398 49C429 49 429 49 460 49"/><path class="pt-l pt-alt" d="M398 49C429 49 429 87 460 87"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after Hesiod and Apollodorus</text><a class="pt-p" href="/god/uranus" data-id="uranus"><title>Uranus</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Uranus</text></a><text class="pt-v" x="0" y="105">after Hesiod and Apollodorus; also in the Titanomachy</text><a class="pt-p pt-dim" href="/god/gaia" data-id="gaia"><title>Gaia</title><rect x="0" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="129">Gaia</text></a><text class="pt-v" x="0" y="165">after the Titanomachy, for Aegaeon only</text><a class="pt-p pt-dim" href="/god/pontus" data-id="pontus"><title>Pontus</title><rect x="0" y="170" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="189">Pontus</text></a><text class="pt-v" x="0" y="225">after Ion of Chios, for Aegaeon only</text><a class="pt-p pt-dim" href="/god/thalassa" data-id="thalassa"><title>Thalassa</title><rect x="0" y="230" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="249">Thalassa</text></a><text class="pt-h" x="230" y="18">Briareus</text><a class="pt-p pt-me" href="/god/briareus" data-id="briareus"><title>Briareus</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Briareus</text></a><text class="pt-v" x="230" y="83">consorts</text><g class="pt-p pt-x pt-sp" data-id="n:cymopolea"><title>Cymopolea</title><rect x="230" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="107">Cymopolea</text></g><a class="pt-p pt-sp" href="/god/kymopoleia" data-id="kymopoleia"><title>Kymopoleia</title><rect x="230" y="126" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="145">Kymopoleia</text></a><text class="pt-h" x="460" y="18">Children</text><g class="pt-p pt-x" data-id="n:oeolyca"><title>Oeolyca</title><rect x="460" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="53">Oeolyca</text></g><a class="pt-p pt-dim" href="/god/aetna" data-id="aetna"><title>Aetna</title><rect x="460" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="91">Aetna</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/zeus">Zeus<span>Companion of, after in Hesiod they fought for him against the Titans</span></a><a href="/god/cronus">Cronus<span>Rival of, after Apollodorus</span></a><a href="/god/poseidon">Poseidon<span>Rival of, after Cinaethon, for Aegaeon</span></a><a href="/god/ophiotaurus">Ophiotaurus<span>Rival of, after Ovid, Fasti: he killed it to burn its innards</span></a></p></div><details class="pt-all"><summary>All 9 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> <a href="/god/uranus">Uranus</a> <span class="pt-all-v">after Hesiod and Apollodorus</span><q>In the standard tradition, they were the offspring of Uranus (Sky) and of Gaia (Earth)</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/gaia">Gaia</a> <span class="pt-all-v">after Hesiod and Apollodorus; also in the Titanomachy</span><q>In the standard tradition, they were the offspring of Uranus (Sky) and of Gaia (Earth)</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/pontus">Pontus</a> <span class="pt-all-v">after the Titanomachy, for Aegaeon only</span><q>Aegaeon was the son of Gaia and Pontus (Sea), rather than Gaia and Uranus</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/thalassa">Thalassa</a> <span class="pt-all-v">after Ion of Chios, for Aegaeon only</span><q>said that Aegaeon was the son of Thalassa (Sea) and that Thetis</q></li><li><span class="pt-all-w">Consort</span> Cymopolea <span class="pt-all-v">after Hesiod, for Briareus</span><q>Briareus becomes the son-in-law of Poseidon</q></li><li><span class="pt-all-w">Child</span> Oeolyca <span class="pt-all-v">after Ibycus, for Briareus</span><q>belonged to Oeolyca, the daughter of Briareus</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/zeus">Zeus</a> <span class="pt-all-v">after in Hesiod they fought for him against the Titans</span><q>Zeus released them from their captivity and the Hundred-Handers fought alongside the Olympians against the Titans</q></li><li><span class="pt-all-w">Rival</span> <a href="/god/cronus">Cronus</a> <span class="pt-all-v">after Apollodorus</span><q>But Cronus once again bound the six brothers, and reimprisoned them in Tartarus.</q></li><li><span class="pt-all-w">Rival</span> <a href="/god/poseidon">Poseidon</a> <span class="pt-all-v">after Cinaethon, for Aegaeon</span><q>Aegeaon was defeated by Poseidon</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In Hesiod and Apollodorus, Uranus imprisoned the Hundred-Handers and the Cyclopes. Gaia induced Cronus to castrate Uranus, and Cronus swallowed his children, but Zeus was saved by Rhea. When the Titanomachy began, Gaia foretold victory with the help of the Hundred-Handers, so Zeus released them, restored their strength with nectar and ambrosia and asked for their help. Cottus spoke for them and agreed. They hurled three hundred boulders at the Titans, who were bound and sent down beneath the earth into Tartarus, with the Hundred-Handers as their guards. Later in the Theogony, Cottus and Gyges live in mansions on the foundations of Ocean, and Briareus, "since he was good", weds the daughter of Poseidon.</p><p>In Apollodorus, Uranus cast them into Tartarus, the Titans freed them and made Cronus sovereign, Cronus bound them again, and in the tenth year of the war Zeus slew their jailoress Campe and freed them. In a rationalised account by Palaephatus, Cottus and Briareus were men of a city called Hecatoncheiria who came to the aid of the people of Olympia.</p><p>The Iliad tells how Thetis fetched Briareus to Olympus when Hera, Poseidon and Athena wished to bind Zeus, and the gods feared him. In another tradition Aegaeon fought for the Titans: the Titanomachy, attributed to Eumelus, made him a son of Earth and Sea who lived in the sea, and Cinaethon said Poseidon defeated him. Virgil has Aegaeon make war against Jove's thunder with fifty shields and fifty swords, and Ovid has Briareus on the Titans' side, sacrificing a bull whose entrails were prophesied to give power over the gods, until birds snatched them away. Ovid also calls Aegaeon a dark-hued sea god whose arms overpower huge whales.</p><p>Callimachus, confusing Briareus with the Giants, says he lay buried under Mount Etna, his shifting causing earthquakes. An Oxyrhynchus papyrus says Briareos was the first to use metal armour. A Corinthian legend, told by Pausanias, made Briareus the arbitrator between Poseidon and Helios, who awarded the Isthmus to Poseidon and Acrocorinth to Helios.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>According to Solinus, Briareus was worshipped at Carystus and Aegaeon at Chalcis, on the island of Euboea. Aegaeon was said to be a ruler of Carystus, which was named Aigaie after him. Briareus or Aegaeon may be an older, perhaps pre-Greek, sea god displaced by Poseidon, or a many-armed sea monster personifying the power of the sea; it has also been compared with Near-Eastern myths in which the Sea challenged the storm-god.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>Briareus is mentioned twice in Dante's Divine Comedy, first as a giant in the Ninth Circle of Hell and then as an example of pride carved into the pavement of the first terrace of Purgatory. In Chapter 8 of Don Quixote his arms are compared to the sails of a windmill. Plato, in the Laws, says a man gifted like Briareus with a hundred hands should train all of them.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Hecatoncheires, Cottus, Briareus and Gyges, were three giants with fifty heads and a hundred arms. In Hesiod they helped Zeus defeat the Titans; other sources, especially for Briareus or Aegaeon, put them on the Titans' side and link them with the sea.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Greek mythology</p><p class="pt-more"><a href="/mythology/greek-mythology">Greek mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Briareus",slug="briareus",url="https://the-epoch-institute.org/god/briareus";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Briareus on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/briareus #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/briareus"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Briareus",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Briareus",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

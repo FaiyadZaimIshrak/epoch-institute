@@ -1,0 +1,48 @@
+{
+ "name": "Mercury",
+ "tradition": "roman",
+ "rank": "god",
+ "region": "Europe",
+ "span": "temple in Rome dedicated 495 BCE",
+ "start": -495,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Mercury was the Roman messenger god of trade and travel, who wore winged shoes and a winged hat.",
+ "info": "Mercury is a Roman god of boundaries, commerce, communication, eloquence, thieves and travellers and the guide of souls to the underworld, son of Maia and Jupiter and counterpart of the Greek Hermes.",
+ "facts": {
+  "domains": "commerce and financial gain; communication and eloquence; boundaries; travellers; thieves and trickery; guide of souls to the underworld",
+  "symbols": "caduceus; winged shoes (talaria); winged hat (petasos); rooster; ram or goat; tortoise",
+  "parents": "Maia and Jupiter",
+  "consorts": "",
+  "children": "the Lares (by Larunda, in Ovid's Fasti)",
+  "centres": "Temple of Mercury in the Circus Maximus; sacred well near the Porta Capena",
+  "equivalents": "Hermes (Greek); Turms (Etruscan); Lugus (Celtic); Wotan (Germanic)"
+ },
+ "t": [
+  "Mercury was one of the twelve Dii Consentes of Rome, and Pompeii's remains suggest he was among the most popular gods.",
+  "His temple in the Circus Maximus, dedicated in 495 BCE, stood between the plebeian Aventine and the patrician Palatine.",
+  "In Gaul and Britain the Romans matched him to local gods such as Lugus, and Wednesday and the French mercredi come from his name."
+ ],
+ "dyk": "On the Mercuralia, merchants sprinkled water from his sacred well near the Porta Capena on their heads.",
+ "sections": {
+  "who": "<p>Mercury is a major god in Roman religion and one of the twelve Dii Consentes. He is the god of boundaries, commerce, communication including divination, eloquence, financial gain, languages, luck, thieves, travellers and trickery, and the guide of souls to the underworld. In earliest forms he appears related to the Etruscan Turms, and both share traits with the Greek Hermes. He is often shown holding the caduceus in his left hand, a staff of intertwined snakes that, like his Greek counterpart, he received from Apollo as a magic wand. His name is possibly related to the Latin words merx, merchandise, and mercari, to trade, or to a Proto-Indo-European root for boundary.</p>",
+  "family": "<p>In Roman mythology Mercury was the son of Maia, daughter of the Titan Atlas, and Jupiter. In Ovid's Fasti, Mercury is told to escort the nymph Larunda to the underworld, but he falls in love with her on the way, and she becomes the mother of two children, the Lares, invisible household gods.</p>",
+  "stories": "<p>In Virgil's Aeneid, Mercury reminds Aeneas of his mission to found Rome. In Ovid's Fasti he is sent to escort Larunda and becomes the father of the Lares. Ovid also wrote that Mercury carried the dreams of Morpheus from the valley of Somnus to sleeping humans. Like Hermes, he was credited with inventing the lyre from a tortoise shell.</p>",
+  "worship": "<p>Mercury was not among the early gods of the Roman Kingdom, so he had no flamen. He entered Roman religion as one of the Di Novensides, the new gods of Greek origin, from around the 4th century BCE, and took over the earlier Dei Lucrii. His temple in the Circus Maximus, between the Aventine and the Palatine, was dedicated on 15 May 495 BCE by Marcus Laetorius, awarded the honour by the people over the consuls during a period of strife between patricians and plebeians. It was a fit place for a god of trade and travel, a major centre of commerce as well as a racetrack. His festival, the Mercuralia, fell on 15 May.</p>",
+  "depiction": "<p>From the beginning Mercury had essentially the same traits as Hermes: winged shoes (talaria) and a winged hat (petasos), and the caduceus. He was often accompanied by a rooster, herald of the new day, a ram or goat, a sign of fertility, and a tortoise recalling the lyre. Two early bronze coins of the Roman Republic, the sextans and the semuncia, show him.</p>",
+  "legacy": "<p>By interpretatio romana, Romans treated Celtic and Germanic gods as local forms of their own. Julius Caesar wrote that Mercury was the most popular god in Britain and Gaul, thought of as inventor of all the arts. He was equated with the Celtic god Lugus, often with the goddess Rosmerta, and with Wotan, which survives in Wednesday and the French mercredi. Epithets such as Mercurius Visucius and Mercurius Cissonius record such mergers. In modern culture the so-called Mercury dime shows a Winged Liberty, and Jack Kirby's first published comic story featured the god.</p>"
+ },
+ "relations": [
+  ["Maia", "parent", "", "he was the son of Maia, daughter of the Titan Atlas, and Jupiter"],
+  ["Jupiter", "parent", "", "he was the son of Maia, daughter of the Titan Atlas, and Jupiter"],
+  ["Hermes", "identified-with", "", "Similar to his Greek equivalent Hermes"],
+  ["Turms", "identified-with", "Etruscan", "he appears to have been related to the Etruscan deity Turms"],
+  ["Lugus", "identified-with", "Celtic", "Mercury was equated with the Celtic god Lugus"],
+  ["Wotan", "identified-with", "Germanic", "Romans associated Mercury with the Germanic god Wotan"],
+  ["Rosmerta", "companion", "Celtic", "commonly accompanied by the Celtic goddess Rosmerta"],
+  ["Lares", "child", "Ovid's Fasti", "has sex with her on the way. Larunda thereby becomes mother to two children, referred to as the Lares"]
+ ],
+ "summary": "Mercury is the Roman god of trade, travel, eloquence and thieves, and guide of souls to the underworld, son of Maia and Jupiter. His temple in the Circus Maximus was dedicated in 495 BCE, and in Gaul and Britain he was matched to local gods.",
+ "notes": ["The article's lead says the caduceus came from Apollo; the History section says the same of Hermes.", "The mother of the Lares is Larunda in Ovid's Fasti; the Jupiter article (Larunda's tongue torn out) tells a different treatment of her and is not repeated here."]
+}

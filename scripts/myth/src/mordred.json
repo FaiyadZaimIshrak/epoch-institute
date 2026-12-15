@@ -1,0 +1,121 @@
+{
+ "name": "Mordred",
+ "tradition": "celtic",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "in texts from the 10th century CE (Annales Cambriae entry for 537)",
+ "start": 960,
+ "end": null,
+ "circa": true,
+ "kids": false,
+ "kid": "Mordred is the knight who turns against King Arthur and fights him in the last battle at Camlann.",
+ "info": "Mordred is the figure of Arthurian legend who fights Arthur at the Battle of Camlann, a nephew and traitor in Geoffrey of Monmouth and, in the French romances, Arthur's own son by his half-sister.",
+ "facts": {
+  "domains": "treason; the fall of Arthur's kingdom; the Battle of Camlann",
+  "symbols": "",
+  "parents": "Lot and Anna or Gwyar (Geoffrey of Monmouth); Arthur and Morgause (Vulgate Cycle and Malory)",
+  "consorts": "Guinevere (Geoffrey of Monmouth); Gwenhwy(f)ach (late Welsh tradition)",
+  "children": "two sons, the elder named Melehan or Melian",
+  "centres": "",
+  "equivalents": "Medraut (Welsh); Modredus (Latin); Mordret (French)"
+ },
+ "t": [
+  "The earliest mention is the Annales Cambriae entry for the year 537, which says only that Arthur and Medraut fell at Camlann.",
+  "Welsh tradition never calls him Arthur's son and sometimes praises him; the French romances made him Arthur's incestuous son.",
+  "His name became a byword for treason, and Dante puts him in the lowest circle of Hell."
+ ],
+ "dyk": "In some tellings Mordred and Arthur wound each other at Camlann, and in Malory Mordred impales himself further on Arthur's spear to come within reach and strike the mortal blow.",
+ "sections": {
+  "who": "<p>Mordred (Welsh Medraut) is a major figure in the legend of King Arthur. The earliest known mention is in the Annales Cambriae for the year 537: \"The strife of Camlann, in which Arthur and Medraut fell\". It does not say whether they fought as enemies. In Geoffrey of Monmouth's Historia Regum Britanniae he is Arthur's traitorous nephew, who crowns himself king while Arthur is abroad. In the 13th-century French romances and in Malory he is Arthur's own villainous son, born of an incestuous union, destined to bring Britain to ruin.</p>",
+  "family": "<p>Welsh texts never make Medraut Arthur's son, only his nephew, and the Dream of Rhonabwy says Arthur was his foster father. In Geoffrey and the texts derived from him he is the legitimate son of Arthur's sister or half-sister, named Anna or Gwyar, and King Lot of Lothian or Orkney. The Vulgate Cycle introduced the version now best known, in which he is Arthur's illegitimate son by his half-sister Morgause, Lot's wife, queen of Orkney. His brother Gawain appears from the Historia on; Agravain, Gaheris and later Gareth join them in the French tradition. Geoffrey and some other texts have him marry Guinevere after taking the throne; a late Welsh tradition gives him Guinevere's sister Gwenhwy(f)ach as wife. He is said to have two sons, usually unnamed; the elder is Melehan or Melian.</p>",
+  "stories": "<p>In Geoffrey, Arthur leaves Modredus in charge while he fights Lucius Tiberius of Rome. Modredus crowns himself and lives with Guinevere; Arthur returns and they fight at Camlann, where Modredus is slain and Arthur gravely wounded and taken to Avalon. A Welsh Triad lists him among the Three Unrestrained Ravagings of the Isle of Britain, for dragging Gwenhwyfar from her throne and beating her; another praises his gentle words.</p><p>In the Post-Vulgate Cycle and Malory, Merlin warns Arthur of a child born on May Day who will be his undoing, and Arthur has all May Day newborns put on a ship that sinks. Mordred survives, is raised by a fisherman and later joins his brothers in the Round Table. He helps Agravain expose the affair of Lancelot and Guinevere and seizes the throne while Arthur is abroad. In the Vulgate Mort Artu the final battle begins by accident during a peace meeting; in Malory Arthur runs a spear through Mordred, who drives himself further along it to strike Arthur on the head. The Post-Vulgate has Bleoberis drag his corpse around the field. Other texts have Ywain, Lancelot or Arthur alone kill him, or let him survive.</p>",
+  "worship": "",
+  "depiction": "<p>The Prose Lancelot describes him at the age of 20 as a large, tall knight with curly, blond hair who would have had a very handsome face if his demeanour had not been so wicked.</p>",
+  "legacy": "<p>Mordred's name is traditionally synonymous with treason; Dante places him in the first round of the lowest circle of Hell. Scottish chroniclers such as John of Fordun and Hector Boece took his side and held that he was the rightful heir. In modern adaptations he usually appears as a villain and Arthur's archenemy, with Morgause often merged into Morgan as his mother, though some works show him as a conflicted opportunist or a victim of fate.</p>"
+ },
+ "relations": [
+  [
+   "Arthur",
+   "parent",
+   "Vulgate Cycle, Malory",
+   "Mordred is a power-hungry son of Arthur from the incest with Morgause"
+  ],
+  [
+   "Morgause",
+   "parent",
+   "Vulgate Cycle, Malory",
+   "Arthur's own illegitimate son by his beautiful half-sister and Lot's wife, known as Morgause"
+  ],
+  [
+   "Lot",
+   "parent",
+   "Geoffrey of Monmouth",
+   "was considered the legitimate son of Arthur's sister or half-sister queen named Anna or Gwyar and her husband Lot"
+  ],
+  [
+   "Anna",
+   "parent",
+   "Geoffrey of Monmouth",
+   "was considered the legitimate son of Arthur's sister or half-sister queen named Anna or Gwyar and her husband Lot"
+  ],
+  [
+   "Gawain",
+   "sibling",
+   "",
+   "Her eldest son Gawain has been Mordred's brother already in the Historia"
+  ],
+  [
+   "Agravain",
+   "sibling",
+   "French romances",
+   "Mordred's other brothers or half-brothers often appearing in literature include Agravain and Gaheris"
+  ],
+  [
+   "Gaheris",
+   "sibling",
+   "French romances",
+   "Mordred's other brothers or half-brothers often appearing in literature include Agravain and Gaheris"
+  ],
+  [
+   "Gareth",
+   "sibling",
+   "later versions",
+   "Another of the brothers, Gareth, joined them in the later versions"
+  ],
+  [
+   "Guinevere",
+   "spouse",
+   "Geoffrey of Monmouth",
+   "Mordred marries his aunt Guinevere consensually after taking over the throne"
+  ],
+  [
+   "Gwenhwy(f)ach",
+   "spouse",
+   "late Welsh tradition",
+   "Another late Welsh tradition tells of Medrawd's marriage with Guinevere's sister, Gwenhwy(f)ach"
+  ],
+  [
+   "Melehan",
+   "child",
+   "",
+   "The elder of Mordred's sons is named Melehan or Melian"
+  ],
+  [
+   "Arthur",
+   "rival",
+   "",
+   "the motif of Arthur and Mordred striking down each other in a duel"
+  ],
+  [
+   "Lancelot",
+   "companion",
+   "Prose Lancelot",
+   "He becomes a protege and companion of the eponymous great knight Lancelot"
+  ]
+ ],
+ "summary": "Mordred is the Arthurian figure who fights Arthur at Camlann. Early Welsh sources are neutral or admiring; Geoffrey of Monmouth makes him a traitorous nephew, and the French romances and Malory make him Arthur's incestuous son and the cause of the kingdom's fall.",
+ "notes": [
+  "The article gives Mordred's parentage in two versions (Lot and Anna/Gwyar; Arthur and Morgause); both are drawn.",
+  "The article says Mordred is Arthur's nephew in Welsh texts and that the Alliterative Morte Arthure shows him sympathetically; the page keeps the versions apart."
+ ]
+}

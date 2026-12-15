@@ -1,0 +1,55 @@
+{
+  "tradition": "chinese",
+  "region": "Central & East Asia",
+  "name": "Nine-headed bird",
+  "rank": "being",
+  "span": "worshipped in the Warring States period",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "The nine-headed bird was a sacred bird of the Chu people, said to have had nine heads.",
+  "info": "The nine-headed bird, also called the Nine Phoenix, is one of the earliest forms of the fenghuang, worshipped in Hubei as the totem of the Chu people and later demonised.",
+  "facts": {
+    "domains": "a totem of the Chu people; an omen",
+    "symbols": "nine heads",
+    "parents": "",
+    "consorts": "",
+    "children": "",
+    "centres": "Hubei Province",
+    "equivalents": "the Nine Phoenix; an early form of the fenghuang"
+  },
+  "t": [
+    "It was the totem creature of the Chu people in what is now Hubei Province.",
+    "Because Chu was hostile to the Zhou dynasty, the bird was demonised.",
+    "Stories say it once had ten heads, and a dog bit one off."
+  ],
+  "dyk": "Legends say the bird's blood still drips from the wounded neck, and that blood falling on a home was a disaster.",
+  "sections": {
+    "who": "<p>The nine-headed bird, also called the Nine Phoenix, is one of the earliest forms of the fenghuang, worshipped by ancient natives in Hubei Province, which during the Warring States period was part of the kingdom of Chu. Because of the hostile relationship between Chu and its former overlord, the reigning Zhou dynasty, the bird, as the totem creature of the Chu people, was demonised.</p>",
+    "family": "",
+    "stories": "<p>In the 16th-century novel Journey to the West the bird appears as the Nine-Headed Beast or Nine-Headed Prince Consort, son-in-law of the Wansheng Dragon King, who wields a monk's spade and conspires with his father-in-law to steal the sarira from the pagoda. Sun Wukong calls on celestial forces; Erlang Shen's hound Xiaotian Quan bites off one of its heads, but it escapes to the North Sea. Legends still say the bird drips blood, rooted in the belief that it originally had ten heads and one was bitten off by a dog. Ouyang Xiu wrote that after three failed attempts to shoot it a celestial dog was sent from the heavens, and that blood has dripped from the severed head since. A novel of the Southern Liang writer Yin Yun records that the Duke of Zhou, living in the east, despised its cry and ordered Tingshi to shoot it; one head was wounded and nine remained.</p>",
+    "worship": "<p>The Chu people worshipped the bird as their totem. Lu Changyuan, in Records of Doubtful Matters, noted that it was an evil omen: a harsh call on a night of light rain was taken to be the nine-headed bird carrying ghosts, and blood falling on someone's home was considered a disaster. Families huddled at the door, barking like dogs to scare it away.</p>",
+    "depiction": "<p>The bird has nine heads; one of them is said to have been crushed against a closed door, and its blood has been dripping ever since.</p>",
+    "legacy": "<p>In modern China \"nine-headed bird\" is a derogatory term for Hubei people, used to mock them as cunning and deceitful. A proverb says \"Above heaven there are nine-headed birds, on earth there are cunning Hubei people\".</p>"
+  },
+  "relations": [
+    [
+      "Fenghuang",
+      "aspect-of",
+      "one of the earliest forms of the fenghuang",
+      "one of the earliest forms of the fenghuang"
+    ],
+    [
+      "Erlang Shen",
+      "rival",
+      "Journey to the West: his hound bites off a head",
+      "Erlang Shen's hound, Xiaotian Quan, bites off one of the beast's heads"
+    ]
+  ],
+  "summary": "The nine-headed bird, also called the Nine Phoenix, was the totem creature of the Chu people of Hubei and one of the earliest forms of the fenghuang. Chu's hostility to the Zhou led to its demonisation, and later texts treat it as an evil omen.",
+  "notes": [
+    "The third relation is a son-in-law tie in Journey to the West, not child; the editor should drop it from the tree (no fitting relation exists).",
+    "Rank \"being\": the article treats it as a totem worshipped by the Chu."
+  ]
+}

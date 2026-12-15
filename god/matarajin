@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Matarajin in Japanese Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Matarajin is a Buddhist god chiefly venerated in the Tendai school of Japanese Buddhism, first a wrathful god of obstacles to rebirth, later a protector…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Matarajin in Japanese Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Matarajin is a Buddhist god chiefly venerated in the Tendai school of Japanese Buddhism, first a wrathful god of obstacles to rebirth, later a protector…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/matarajin">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/matarajin">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Matarajin"}]},{"@type":"Article","headline":"Matarajin","description":"Matarajin is a Buddhist god chiefly venerated in the Tendai school of Japanese Buddhism, first a wrathful god of obstacles to rebirth, later a protector…","url":"https://the-epoch-institute.org/god/matarajin","mainEntityOfPage":"https://the-epoch-institute.org/god/matarajin","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Matarajin","sameAs":["https://en.wikipedia.org/wiki/Matarajin","https://www.wikidata.org/wiki/Q6380689"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Matarajin</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-M.png" alt="Matarajin" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/japanese-mythology">Japanese mythology</a></p>
+        <h1 class="profile-detail-name">Matarajin</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">documented from the late Heian period to the present</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">obstacles; protection against demons, tengu and epidemics; the performing arts; destiny; dream techniques</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">a drum; the okina mask; eboshi and kariginu robes; the Northern Dipper</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Enryaku-ji on Mount Hiei; Tō-ji; Tōnomine; Mōtsū-ji; Gakuen-ji; Kōryū-ji; Tōshō-gū in Nikkō</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Mahakala; Dakiniten; Susanoo; Gozu Tennō; Kōjin; Okina; Mañjuśrī; Shinra Myōjin; Madarajin</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>He began as a wrathful god of obstacles and came to be seen as a protector of Tendai adherents and of performing arts such as noh and sarugaku.</li><li>He was identified with many figures, among them Mahakala, Dakiniten, Susanoo and Gozu Tennō.</li><li>The ox festival at Kōryū-ji in Kyoto, held on 12 October, still honours him.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>A hidden statue of Matarajin at Mōtsū-ji can be seen only once every thirty-three years. It was last displayed in 2000.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Matarajin (Madarajin) is a Buddhist god chiefly venerated in the Tendai school of Japanese Buddhism. He was originally regarded as a wrathful deity obstructing rebirth in the pure land, a god of obstacles, but with time he also came to be seen as a protector of Tendai adherents, able to ward off demons, especially tengu, and epidemics. He acquired further roles as a protector of performing arts such as noh and sarugaku and as an astral god of destiny.</p><p>Modern scholarship considers him one of the ijin, "heteromorphic" or "eccentric" gods: figures worshipped in medieval Japan that cannot be classed as kami, buddhas or bodhisattvas. He has been described as a yasha, tengu, fox spirit and god.</p></div><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/mahakala">Mahakala<span>Identified with, after in multiple sources, or one of the dakinis accompanying him</span></a><span class="pt-chip">Dakiniten<span>Identified with, after conflation better attested in Shingon than Tendai</span></span><span class="pt-chip">Susanoo<span>Identified with, after in a text from Gakuen-ji and Sanmon sources</span></span><a href="/god/gozu-tenno">Gozu Tennō<span>Identified with, after through his link with Susanoo</span></a><a href="/god/kojin">Kōjin<span>Identified with, after as deities associated with causing obstacles</span></a><span class="pt-chip">Okina<span>Identified with, after in the Muromachi period</span></span><span class="pt-chip">Mañjuśrī<span>Identified with, after according to Eison and later tradition</span></span><span class="pt-chip">Amida Buddha<span>An aspect of, after his wrathful &quot;wheel-commanding body&quot;</span></span><a href="/god/shinra-myojin">Shinra Myōjin<span>Companion of, after they exchanged attributes</span></a><span class="pt-chip">Chōreita Dōji<span>Companion of, after one of two acolytes in images</span></span><span class="pt-chip">Nishita Dōji<span>Companion of, after one of two acolytes in images</span></span><a href="/god/sekizan-myojin">Sekizan Myōjin<span>Companion of, after Faure's &quot;implicit triad&quot;</span></a></p></div><details class="pt-all"><summary>All 11 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Identified with</span> <a href="/god/mahakala">Mahakala</a> <span class="pt-all-v">after in multiple sources, or one of the dakinis accompanying him</span><q>Identification between him and Mahakala, most likely based on the similarity between their names, is known from multiple sources.</q></li><li><span class="pt-all-w">Identified with</span> Dakiniten <span class="pt-all-v">after conflation better attested in Shingon than Tendai</span><q>Dakiniten and Matarajin could be associated with each other</q></li><li><span class="pt-all-w">Identified with</span> Susanoo <span class="pt-all-v">after in a text from Gakuen-ji and Sanmon sources</span><q>A further deity who could be identified with Matarajin was Susanoo</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/gozu-tenno">Gozu Tennō</a> <span class="pt-all-v">after through his link with Susanoo</span><q>Matarajin also developed a similar connection with the epidemic deity Gozu Tennō</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/kojin">Kōjin</a> <span class="pt-all-v">after as deities associated with causing obstacles</span><q>Matarajin and Kōjin could be identified with each other as well</q></li><li><span class="pt-all-w">Identified with</span> Okina <span class="pt-all-v">after in the Muromachi period</span><q>During the Muromachi period, Matarajin came to be merged with Okina</q></li><li><span class="pt-all-w">Identified with</span> Mañjuśrī <span class="pt-all-v">after according to Eison and later tradition</span><q>According to Eison, the founder of the Shingon Ritsu, Matarajin had the face of Mañjuśrī</q></li><li><span class="pt-all-w">An aspect of</span> Amida Buddha <span class="pt-all-v">after his wrathful &quot;wheel-commanding body&quot;</span><q>Matarajin could also be regarded as a manifestation of Amida Buddha</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/shinra-myojin">Shinra Myōjin</a> <span class="pt-all-v">after they exchanged attributes</span><q>A network of connections leading to exchange of attributes existed between Matarajin, Shinra Myōjin</q></li><li><span class="pt-all-w">Companion</span> Chōreita Dōji <span class="pt-all-v">after one of two acolytes in images</span><q>Many such images of Matarajin show two acolytes accompanying him, Chōreita Dōji</q></li><li><span class="pt-all-w">Companion</span> Nishita Dōji <span class="pt-all-v">after one of two acolytes in images</span><q>Nishita Dōji (爾子多童子) who holds bamboo leaves and dances</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>A tale of the origin of his veneration in Japan is preserved in the Keiran shūyōshū, composed about 1311 to 1347. When the teacher Jikaku (Ennin) returned from China to transmit the ritual for the extended vocalised nenbutsu, he heard a voice in the empty sky on his ship say: "My name is Matarajin, and I am a god of obstacles. Those who do not worship me will not be able to attain rebirth." Matarajin was then enshrined in the Constantly Walking Samadhi Hall. According to Sujung Kim the narrative was most likely modelled on an earlier tale about Enchin meeting Shinra Myōjin, and variants name Saichō as the first monk to meet him.</p><p>In a ritual called "Placating the Tengu", he was treated as a kind of tengu and pacified by frantic behaviour patterned on his own, such as dancing, shouting and reading randomly chosen scriptures, while his presence was also believed to ward off other tengu and demons. In one reinterpretation of the myths of Susanoo, Matarajin and a horde of demons under his command help Susanoo when he attacks Amaterasu.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>There is little evidence for shrines, temples or mandalas dedicated to him, but he was commonly worshipped through the medieval and early modern periods. At Enryaku-ji on Mount Hiei he was the guardian of the Jōgyō Zanmai-dō, the Hall of Constant Perambulation, and he was venerated in similar halls at Tōnomine, Mōtsū-ji in Hiraizumi and Gakuen-ji in Izumo. The monk Shukaku Hōshinō (1150 to 1202) reported a protective figure at Tō-ji, which is the oldest known reference to him. At Tōshō-gū in Nikkō he is a tutelary deity of the Tokugawa clan, enshrined by Tenkai in 1617. Sarugaku performers regarded him as protector of the backstage.</p><p>He was an important figure, possibly the honzon, in Genshi Kimyōdan, a Tendai ritual that originated on Mount Hiei. Few primary sources survive. Texts mention the dance of Matarajin and his entourage.</p><p>Reikū Kōken's Repudiation of Heresies, published in 1698, criticised his worship as part of an effort to reform Tendai, and his veneration was prohibited on Mount Hiei, though it continued in peripheral Tendai centres such as Hiraizumi. By the 1720s he was obscure even to Tendai clergy. The ox festival at Kōryū-ji in Kyoto lapsed for a few years after the early Meiji separation of Buddhism and Shinto and has been held again since 1887, at night on 12 October. A priest wearing a Matarajin mask rides a black ox, accompanied by four monks dressed as red and green demons. A hidden statue in Mōtsū-ji can be seen once every thirty-three years.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>Shukaku Hōshinō's Shūyōshū describes a statue of Matarajin as a "strange deity" and a yasha deity with six arms and three faces: the white face of Dakiniten on the left, the golden face of Shoten in the centre and the red face of Benzaiten on the right. No known work showing him as a typical wrathful deity survives.</p><p>A different image developed of an old man deity, wearing an eboshi and kariginu, striking a drum and typically smiling. Many images show two acolytes: Chōreita Dōji, who holds ginger leaves and strikes a drum, and Nishita Dōji, who holds bamboo leaves and dances. The Big Dipper is sometimes shown above them. One example is Tenkai's painting from Rinnō-ji of 1617, and the oldest preserved depiction comes from Kiyomizu-dera. A sixteenth-century document from the Kanze Shinkurō house identifies the okina mask as a representation of Matarajin.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>Matarajin was identified with many figures. He was linked with Mahakala, probably because of their similar names, and with Dakiniten, and the Edo period work Reflections on Inari Shrine lists both among names for fox spirits. He exchanged attributes with Shinra Myōjin and Sekizan Myōjin, and through the latter with Taizan Fukun. He was identified with Susanoo, and through him with the epidemic deity Gozu Tennō, and with Kōjin as a deity of obstacles. In the Muromachi period he merged with Okina, a figure of sarugaku and noh. He could be regarded as the wrathful aspect of Amida Buddha, and according to Eison he had the face of Mañjuśrī.</p><p>The art historian Kageyama Haruki proposed in 1954 that he developed in China, and today his name is thought to derive from mata and matara, Japanese transcriptions of the Sanskrit mātṛkā, labels for deities associated with pestilence.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Matarajin is a Japanese Buddhist god of obstacles, chiefly of the Tendai school, who came to protect Tendai adherents, the performing arts and the stars of destiny. He was identified with Mahakala, Susanoo, Gozu Tennō and Okina, and the ox festival at Kōryū-ji still celebrates him.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Japanese mythology</p><p class="pt-more"><a href="/mythology/japanese-mythology">Japanese mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Matarajin",slug="matarajin",url="https://the-epoch-institute.org/god/matarajin";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Matarajin on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/matarajin #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/matarajin"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Matarajin",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Matarajin",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

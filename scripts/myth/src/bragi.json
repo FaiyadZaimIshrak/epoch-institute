@@ -1,0 +1,61 @@
+{
+ "name": "Bragi",
+ "tradition": "norse",
+ "rank": "god",
+ "region": "Europe",
+ "span": "attested in 10th-century skaldic poetry and the 13th-century Eddas",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Bragi was the Norse god of poetry, and the husband of Iðunn, who kept the apples of youth.",
+ "info": "Bragi is the Norse god of poetry, husband of the goddess Iðunn, known for eloquence and wisdom; most scholars think he grew out of the 9th-century skald Bragi Boddason.",
+ "facts": {
+  "domains": "poetry; eloquence; wisdom",
+  "symbols": "",
+  "parents": "Odin (Skáldskaparmál)",
+  "consorts": "Iðunn",
+  "children": "",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Snorri Sturluson presents Bragi as the Æsir's god of poetry and the husband of Iðunn.",
+  "Most scholars see the god as a later construct from the skald Bragi Boddason, the first skald, elevated to divine status.",
+  "In skaldic poems he welcomes dead kings to Valhalla."
+ ],
+ "dyk": "In Lokasenna Loki taunts Bragi as shy of war and calls him \"the bench-ornament\", and only Iðunn's plea ends the quarrel.",
+ "sections": {
+  "who": "<p>Bragi is a figure of Norse mythology and, according to Snorri Sturluson, the god of poetry. In the Prose Edda he is known for wisdom and above all for eloquence and command of language, and poetry is said to be named after him. Snorri also gives him as the husband of the goddess Iðunn. In the Poetic Edda he is only sparsely attested: Grímnismál calls him \"the most pre-eminent of poets\", Lokasenna shows him at Ægir's feast, and Sigrdrífumál mentions runes cut on his tongue.</p><p>Modern scholarship generally understands Bragi as a figure that emerged through the posthumous mythologization of the 9th-century skald Bragi Boddason, traditionally reckoned as the first skald, rather than from an originally independent pre-Christian cult.</p>",
+  "family": "<p>In Skáldskaparmál Snorri lists Bragi as the husband of Iðunn, and calls him the first maker of poetry. The same work adds the line \"Also son of Odin\", giving the god Odin as his father. In Lokasenna the goddess Iðunn is again his wife, and Loki says that Bragi has killed her brother; no other source names that brother. Heinz Klingenberg notes that Lokasenna calls Bragi an áss, but that its wording may allow him to be an adoptive son of Odin.</p>",
+  "stories": "<p>In Gylfaginning Snorri names Bragi as the one among the Æsir whose special concern is poetry. In the first part of Skáldskaparmál he talks with Ægir about the nature of poetry, tells how the mead of poetry came from the blood of Kvasir and how Odin obtained it, and goes on to explain kennings.</p><p>In Lokasenna Bragi is among the first to answer Loki, offering him a horse, a sword and a ring to keep the peace. Loki calls him the wariest of war and shyest of shooting, and Bragi replies that outside the hall he would be holding Loki's head in his hand. Iðunn then asks him to remember the ties of kinship and say nothing against Loki.</p><p>In the skaldic poems Eiríksmál and Hákonarmál Bragi, named among the residents of Valhalla, greets the dead kings Eiríkr Bloodaxe and Hákon the Good as they arrive. Whether these poems mean the god or a dead poet is unclear. In Höfuðlausn the skald Egill Skallagrímsson wishes Eiríkr wealth as Bragi enjoyed the eye of Odin, and Bragi may there be another name for Odin.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>Scholars have read Bragi in several ways: as a deified human skald, as a personification of praise-poetry (Jan de Vries), or as a fertility god linked to Iðunn, a view Klingenberg finds speculative. The skald Bragi Boddason, whose verses Snorri quotes, composed the Ragnarsdrápa, a poem on the scenes of a decorated shield. In the 2002 game Age of Mythology, Bragi is one of nine minor gods Norse players can worship.</p>"
+ },
+ "relations": [
+  [
+   "Iðunn",
+   "spouse",
+   "Prose Edda, Lokasenna, Grettis saga",
+   "The Prose Edda, Lokasenna and Grettis saga all portray him as the husband of the goddess Iðunn."
+  ],
+  [
+   "Odin",
+   "parent",
+   "Skáldskaparmál",
+   "Also son of Odin."
+  ],
+  [
+   "Loki",
+   "rival",
+   "Lokasenna",
+   "where he exchanges insults with Loki and is defended by his wife Iðunn"
+  ]
+ ],
+ "summary": "Bragi is the Norse god of poetry, husband of Iðunn and, in one source, a son of Odin. He is thinly attested in the Poetic Edda and skaldic verse, and most scholars trace him to the 9th-century skald Bragi Boddason.",
+ "notes": [
+  "The article gives Bragi as Odin's son only in Skáldskaparmál (\"Also son of Odin\") and notes that Lokasenna may allow an adoptive son. No desc file for this figure.",
+  "Grímnismál 44 may refer to the skald rather than the god, as the article says."
+ ]
+}

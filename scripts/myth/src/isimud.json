@@ -1,0 +1,38 @@
+{
+ "name": "Isimud",
+ "tradition": "mesopotamian",
+ "rank": "god",
+ "region": "Ancient Near East",
+ "span": "attested from the Early Dynastic to the Late Assyrian periods, and in the Seleucid period at Uruk",
+ "start": null, "end": null,
+ "circa": false,
+ "kids": true, "kid": "Isimud was a two-faced god who served as the helper and messenger of the god Enki.",
+ "info": "Isimud, also called Usmû, was a Mesopotamian god who served as the attendant (sukkal) of the god Enki, acting as his advisor, messenger and doorkeeper, and who was shown with two faces.",
+ "facts": {
+   "domains": "attendant, advisor, messenger and doorkeeper of Enki",
+   "symbols": "two faces; a staff",
+   "parents": "",
+   "consorts": "",
+   "children": "",
+   "centres": "Uruk; Babylon",
+   "equivalents": "Usmû (Akkadian); Izzumi (Hurrian)"
+ },
+ "t": ["Isimud was the sukkal, or divine attendant, of the god Enki (Ea), and acted as his advisor, messenger and doorkeeper.", "He was shown with two faces, and his appearance has been compared to Roman Janus.", "No temples dedicated to him are known, though ritual texts show he was worshiped in Uruk and Babylon."],
+ "dyk": "In Inanna and Enki, Isimud tells his master that he handed over the me to Inanna while he was intoxicated, then tells Inanna to return them or face the consequences.",
+ "sections": {
+  "who": "<p>Isimud (also Isimu; Akkadian Usmû; Hurrian Izzummi) was a Mesopotamian god regarded as the divine attendant (sukkal) of the god Enki (Ea). As a sukkal he was believed to act as an advisor, messenger and doorkeeper of his master. Wilfred G. Lambert noted that the Akkadian name resembles the adjective usumia, \"two-faced,\" used in omen texts, and concluded that the name was understood this way through folk etymology. Isimud was also incorporated into Hurrian religion and Hittite religion.</p>",
+  "family": "<p>No parents, consort or children of Isimud are named. He was the sukkal of Enki. The name Ara (dŠA) was originally considered possibly his variant name, but according to Julia Krul, Old Babylonian texts show that it originally designated a female deity who later came to be conflated with him, possibly due to similar developments pertaining to Ninshubur.</p>",
+  "stories": "<p>In myths Isimud acts as an attendant of Enki. In Inanna and Enki he informs his master that he handed over the me to the goddess while he was intoxicated, and subsequently acts as a messenger, telling Inanna to return the mes to Enki or face the consequences. In Enki and Ninhursag he navigates Enki's boat, acts as his messenger and emissary, and later cuts the plants Enki eats. He also plays a role in Enki's Journey to Nippur, Ninurta and the Turtle, Enūma Eliš, and Atraḫasīs, where he is tasked with informing the protagonist about the fate which will befall the world. In The Heron and the Turtle, presumed to be a fable, he is Enki's servant. In the Hurrian Song of LAMMA, Ea instructs him to visit the eponymous deity, who despite his new status as the King in Heaven held no meetings of the divine assembly.</p>",
+  "worship": "<p>Attestations of Isimud are available from between the Early Dynastic and Late Assyrian periods, but no temples dedicated to him are mentioned. In the first millennium BCE he received offerings in building rituals. He belonged to the local pantheon of Uruk in the Seleucid period, and a cella dedicated to him existed in the Bīt Rēš, a temple dedicated to Anu and Antu. He might have been regarded as one of the divine guards of that complex, alongside Nuska, Papsukkal and Pisangunug. He is mentioned in descriptions of the akītu ceremony, where he forms a trio with Nuska and Papsukkal. He was also worshiped in Babylon, where a ritual text has priests follow him to various temples. The Hurrians received him from Mesopotamia alongside Ea and his wife Damkina, and he was introduced to Hattusa. The Hittites worshiped him alongside Ea, and during the AN.TAḪ.ŠUM festival he received offerings of meat and bread, as well as ritual libations.</p>",
+  "depiction": "<p>In art Isimud was depicted as a figure with two faces, either standing alone or in introduction scenes with his master. Most sukkals can only be identified by their badge of office, a staff, but he is an exception because of his two faces, and he does not always hold this attribute. His appearance has been compared to Roman Janus. Depictions are known from between the Akkadian and Kassite periods, and also from Syria and the Hittite Empire.</p>",
+  "legacy": ""
+ },
+ "relations": [
+  ["Enki", "servant-of", "", "was a Mesopotamian god regarded as the divine attendant (sukkal) of the god Enki (Ea)"],
+  ["Ara", "identified-with", "originally a female deity, later conflated with him (Julia Krul)", "this name originally designated a female deity, who later came to be conflated with Isimud"],
+  ["Nuska", "companion", "a trio in the akītu ceremony", "In this context, he forms a trio with Nuska and Papsukkal."],
+  ["Papsukkal", "companion", "a trio in the akītu ceremony", "In this context, he forms a trio with Nuska and Papsukkal."]
+ ],
+ "summary": "Isimud was a two-faced Mesopotamian god, the sukkal or attendant of Enki, acting as his advisor, messenger and doorkeeper. No temples to him are known, but he was worshiped in Uruk and Babylon and was taken into Hurrian and Hittite religion. In myths he serves Enki.",
+ "notes": ["The article says it was originally uncertain whether Isimud and Ara were two deities, and that Ara may be a variant name; Julia Krul's later reading is that Ara was a female deity later conflated with him.", "The first quote for Ara is from the article's sentence 'based on Old Babylonian texts ... this name originally designated a female deity, who later came to be conflated with Isimud'; if the checker fails, shorten to the exact form."]
+}

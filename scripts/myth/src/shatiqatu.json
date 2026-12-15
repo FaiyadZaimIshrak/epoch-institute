@@ -1,0 +1,54 @@
+{
+  "tradition": "canaanite",
+  "region": "Ancient Near East",
+  "kids": true,
+  "circa": false,
+  "name": "Shatiqatu",
+  "rank": "goddess",
+  "span": "",
+  "start": null,
+  "end": null,
+  "kid": "Shatiqatu was made of clay by the god El to heal the sick king Kirta.",
+  "info": "Shatiqatu was a figure of Ugaritic mythology, most often read as a minor goddess, created by El in the Epic of Kirta to cure the ailing king Kirta.",
+  "facts": {
+    "domains": "healing; driving away illness; exorcism",
+    "symbols": "a wooden staff; possibly a female sphinx",
+    "parents": "El (her creator)",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": ""
+  },
+  "t": [
+    "Shatiqatu is known only from the Epic of Kirta.",
+    "El made her from clay to heal the sick king Kirta.",
+    "Her name means \"she who causes evil to pass away\"."
+  ],
+  "dyk": "Her creation has been compared to Aruru's making of Enkidu in the Epic of Gilgamesh and to later golem stories.",
+  "sections": {
+    "who": "<p>Shatiqatu (Ugaritic šʿtqt, also vocalized Shaʿtiqatu or Shataqat) was a figure in Ugaritic mythology, most commonly interpreted as a minor goddess by modern researchers. She is attested only in the Epic of Kirta, where she is a creation of El tasked with healing the king Kirta. Her name can be translated as \"she who causes evil to pass away\" or \"she who causes illness to pass away\". Some scholars have instead called her another type of supernatural being, analogous to a demon, angel, genie or golem, or a human being.</p>",
+    "family": "<p>In the Epic of Kirta, El creates Shatiqatu from clay. This may reflect his proposed role as the god responsible for apotropaic magic in the Ugaritic pantheon, in a similar capacity as Enki in Mesopotamia.</p>",
+    "stories": "<p>Kirta falls ill, probably as punishment for forgetting a vow to Athirat, and a drought afflicts his kingdom. El tries in vain to find a deity in the divine assembly who could help; since none respond, he decides to create a being himself, an \"expeller of sickness\" and \"banisher of illness\", using clay. A particularly close parallel is the creation of Enkidu by Aruru in the Epic of Gilgamesh. The lines describing the process are fragmentary, but it ends with El tasking the new figure with driving away illness. El speaks a magical formula: \"O Death - be crushed! O Shaʿtiqatu - be powerful!\"</p><p>She either enters Kirta's house after lamenters have arrived or laments his state to be let in. Some have thought that the next passage describes her flying over houses and villages, but according to Theodore J. Lewis this is likely a misreading of a damaged passage. The text does not describe her actions in detail, but she uses a magical staff to remove the illness from his body, washes him from sweat and opens his throat so that he can eat again. The formula is repeated: \"Death is crushed, As Shaʿtiqatu is powerful!\" Lewis and Paolo Matthiae suggest that death may be personified here as the god Mot.</p>",
+    "worship": "<p>Shatiqatu is absent from known ritual texts such as offering lists, so it has been suggested that she was not an object of active worship, but a literary character invented by Ugaritic scribes. It has also been proposed that statuettes of her could be prepared for potters to use in healing rituals, imitating the account of her creation.</p>",
+    "depiction": "<p>Theodore J. Lewis says that she is described as anthropomorphic in the text. Whether she was imagined as winged is debated. The Epic of Kirta describes her as equipped with a wooden staff, which apparently played a role in healing. Paolo Matthiae argues that she might correspond to the female sphinx on cylinder seals from sites in modern Syria, which could be shown winged or wingless.</p>",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "El",
+      "created-by",
+      "",
+      "he eventually decides to create a being capable of it himself"
+    ],
+    [
+      "Kirta",
+      "companion",
+      "she heals him",
+      "she uses a magical staff to remove the illness from his body"
+    ]
+  ],
+  "summary": "Shatiqatu is a figure known only from the Ugaritic Epic of Kirta, usually read as a minor goddess. El makes her from clay to expel the sickness of King Kirta, and she heals him with a staff. Scholars debate whether she was a goddess, another supernatural being or a human, and whether she was worshipped.",
+  "notes": [
+    "The relation to El is that he created her: 'created-by' from her page. Modern scholars disagree on whether she is a deity at all."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+ "name": "Minerva",
+ "tradition": "roman",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "terracotta statues at Lavinium from the 4th century BCE",
+ "start": -350,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Minerva was the Roman goddess of wisdom, crafts and clever war, and her special bird was the owl.",
+ "info": "Minerva is the Roman goddess of wisdom, justice, law, victory and the sponsor of arts, trade and strategy, equated with the Greek Athena and one of the three gods of the Capitoline Triad.",
+ "facts": {
+  "domains": "wisdom; justice and law; victory and strategic warfare; arts, crafts and weaving; trade; medicine",
+  "symbols": "owl; spear; armour; snake; olive tree",
+  "parents": "Jupiter and Metis; she burst from Jupiter's head",
+  "consorts": "",
+  "children": "",
+  "centres": "Capitoline Hill; temple on the Aventine Hill; temple of Minerva Medica on the Esquiline Hill; Lavinium; Bath (as Sulis Minerva)",
+  "equivalents": "Athena (Greek); Menrva (Etruscan); Sulis (Celtic)"
+ },
+ "t": [
+  "Minerva was a virgin goddess of wisdom, crafts and strategic war, and the patron of artisans, poets and actors.",
+  "She was one of the Capitoline Triad with Jupiter and Juno, and from the 2nd century BCE the Romans equated her with Athena.",
+  "At Bath in Roman Britain she was merged with the Celtic goddess Sulis, who presided over the hot springs."
+ ],
+ "dyk": "In the temple of Minerva the Romans drove an annual nail to mark the year, because she was thought to have invented numbers.",
+ "sections": {
+  "who": "<p>Minerva is the Roman goddess of wisdom, justice, law, victory, and the sponsor of arts, trade and strategy. She is also a goddess of warfare, but with a focus on strategic warfare rather than the violence of gods such as Mars. She is a virgin goddess, and her domain also includes medicine, weaving and the crafts. Her sacred creature is the owl, and less often the snake and the olive tree. She is usually shown tall and athletic, armoured and carrying a spear. From the second century BCE the Romans equated her with the Greek goddess Athena, and Varro considered her the ideal and plan of the universe personified. Her name may come from a Proto-Indo-European root for thought, or it may be borrowed from Etruscan.</p>",
+  "family": "<p>Her birth follows that of Athena. Jupiter raped the Titaness Metis, who tried to escape by changing shape; recalling the prophecy that his own child would overthrow him, as he had overthrown his father Saturn, Jupiter swallowed Metis after tricking her into becoming a fly. Inside his body she forged weapons and armour for her child, and the pounding gave Jupiter great pain, so Vulcan split his head with a hammer and Minerva emerged as a grown adult in full armour. The Etruscan Menrva likewise burst from the head of her father.</p>",
+  "stories": "<p>Many of Athena's stories are told of Minerva. In the contest with Neptune over the naming of Athens she created the olive tree. When the mortal Arachne boasted that she could out-weave her, Minerva wove her own cloth and, offended by the scenes Arachne wove, destroyed it; Arachne hanged herself, and Minerva brought her back as a spider. According to Ovid, Neptune raped Medusa in Minerva's temple, and Minerva turned Medusa's hair into snakes. She caught Pegasus when it sprang from Medusa's blood, tamed him and gave him to the Muses, and later brought Bellerophon a golden bridle. She helped Hercules kill the Hydra and often disguised or protected Ulysses. Ovid also tells how she turned Aglauros to stone through Envy. She is thought to have invented the flute, which she threw away when playing made her cheeks puff out, and a satyr found it.</p>",
+  "worship": "<p>The Quinquatria, a festival of artisans, ran from 19 to 23 March; the first day was held to be her birthday, with no blood shed, and the next four had games of drawn swords. A lesser festival, the Minusculae Quinquatria, was held by flute-players on 13 June. In 207 BCE a guild of poets and actors, which included Livius Andronicus, met at her temple on the Aventine Hill. As Minerva Medica she was the goddess of medicine, with a temple on the Esquiline Hill; as Minerva Achaea she was worshipped at Lucera in Apulia. Ovid called her the goddess of a thousand works. Archaeology at Lavinium shows a 4th-century BCE cult of a guardian of young women. In Roman Britain, carpenters owned tools marked with her image, and at Bath she was worshipped as Sulis Minerva, goddess of the hot springs, whose altar fire burned coal.</p>",
+  "depiction": "<p>She often appears on the reverse of imperial coins holding an owl and a spear. Unlike Mars she was sometimes shown with her sword lowered, in sympathy for the dead. Statues and carvings in Roman Britain show her on hairpins, jewellery, coffins and signet rings.</p>",
+  "legacy": "<p>She belongs to the Capitoline Triad of Jupiter, Juno and Minerva, which may reflect an Etruscan triad of Tinia, Uni and Menrva. Her image appears in the arts through the owl of Minerva, a symbol of wisdom and knowledge. At Bath her name was joined with that of the Celtic goddess Sulis. Varro saw her as the plan of the universe personified.</p>"
+ },
+ "relations": [
+  ["Jupiter", "parent", "", "burst from the head of her father, Jupiter"],
+  ["Metis", "parent", "", "who had devoured her mother (Metis) in an unsuccessful attempt to prevent her birth"],
+  ["Athena", "identified-with", "", "the Romans equated her with the Greek goddess Athena"],
+  ["Menrva", "identified-with", "Etruscan", "The Etruscan Menrva was part of a holy triad with Tinia and Uni"],
+  ["Sulis", "identified-with", "Celtic, at Bath", "Minerva became equated with the Celtic goddess Sulis"],
+  ["Arachne", "rival", "", "Arachne boasted that her skills could beat those of Minerva"],
+  ["Neptune", "rival", "contest for Athens", "a competition between Minerva and Neptune"],
+  ["Hercules", "companion", "", "Minerva assisted the hero Hercules"],
+  ["Ulysses", "companion", "", "Minerva assisted the hero Ulysses"]
+ ],
+ "summary": "Minerva is the Roman goddess of wisdom, crafts, law and strategic war, equated with Athena and worshipped with Jupiter and Juno on the Capitol. She is born from Jupiter's head, shown with an owl and spear, and honoured by artisans at the Quinquatria in March.",
+ "notes": ["The article gives two accounts of the Capitoline Triad's origin (Roman or borrowed from the Etruscan Menrva) and of Menrva's priority; reported as scholars' views.", "desc/minerva.txt says her cult spread across the empire and was merged with local deities such as Sulis at Bath; the article confirms Bath and Britain but speaks of no empire-wide spread, so only Britain is said."]
+}

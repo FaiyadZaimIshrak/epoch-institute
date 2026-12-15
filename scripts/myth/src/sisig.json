@@ -1,0 +1,74 @@
+{
+  "name": "Sisig",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the Old Babylonian period to the late first millennium BCE",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Sisig was a Mesopotamian god of dreams, a child of the sun god Shamash.",
+  "info": "Sisig, also known under the Akkadian name Zaqīqu, was a Mesopotamian god of dreams, a son or messenger of the sun god Shamash, after whom the Neo-Assyrian dream compendium Iškar Zaqīqu was named.",
+  "facts": {
+    "domains": "dreams; messenger or mediator",
+    "symbols": "",
+    "parents": "Shamash (Utu) and Aya",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": "Zaqīqu (Akkadian name)"
+  },
+  "t": [
+    "Sisig was regarded as a god of dreams, though not the only Mesopotamian dream deity.",
+    "The Neo-Assyrian dream compendium Iškar Zaqīqu was named after the Akkadian form of his name.",
+    "In the god list An = Anum he is a child of Shamash and Aya."
+  ],
+  "dyk": "The Akkadian word zaqīqu, written without the sign for a god, could also mean ghosts, or a \"puff of air\".",
+  "sections": {
+    "who": "<p>Sisig, also known under the Akkadian name Zaqīqu, was a Mesopotamian god. He was regarded as a god of dreams, though he was not the only Mesopotamian deity associated with them. The Neo-Assyrian oneiromancy compendium Iškar Zaqīqu was named after him. He is also attested in the Old Babylonian myth Death of Gilgamesh, in an incantation from the same period, and in the god list An = Anum.</p><p>His name was written in cuneiform as si-si-ig and was usually prefaced by the determinative dingir, though exceptions are known. Ziqīqu is attested as a variant form, and AN.ZA.GAR3 could function as a logogram read Zaqīqu. Iškar Zaqīqu is an eleven tablet compendium written in Akkadian and known from the library of Ashurbanipal.</p>",
+    "family": "<p>In the god list An = Anum, Sisig is listed alongside Mamu, another dream deity, among the children of Shamash (Utu) and his wife Aya. He is also referred to as a son of Utu in the Old Babylonian myth Death of Gilgamesh. In an incantation from the same period, a forerunner of the later Bīt rimki, he is described as the sun god's messenger or herald.</p>",
+    "stories": "<p>Sisig is mentioned in the myth Death of Gilgamesh. In the Me-Turan version he might be responsible for informing Gilgamesh about the burial and mourning rites that will be held for him after he dies. He is also attested in the version from Nippur, but his role in it is unclear. He is seemingly described as a source of light in the underworld, an ability not attested for him anywhere else, since he was never associated with any celestial bodies. According to Dina Katz this might indicate that the passage is a metaphor, possibly for the easing of mind or more generally for positive values.</p><p>The term sisig also occurs in Gilgamesh, Enkidu, and the Netherworld, but because no divine determinative stands before it and because of the context, the god is unlikely to be meant; like Akkadian zaqīqu it may refer to a gust of wind.</p>",
+    "worship": "<p>In Neo-Assyrian and Neo-Babylonian sources Sisig is attested as a mediator between Sin, the moon god, and human petitioners, which might reflect a broader belief in his ability to mediate with various deities.</p><p>In Hatra in the late first millennium BCE Zaqīqā, a derivative of zaqīqu, is attested as a theonym, but it seemingly functioned as a generic designation for deified ancestors: in a single case it describes two individuals presumed to be deceased members of one family, presumably worshiped in a small shrine. The term might occur in similar contexts at Dura-Europos and earlier in Neo-Assyrian theophoric names such as Bar-zāqê.</p>",
+    "depiction": "",
+    "legacy": "<p>Anette Zgoll suggests that the use of Zaqīqu as the name of a god of dreams might derive from a possible belief that a person's zaqīqu ghost represented them in dreams. It has also been argued that Sisig was primarily understood as a ghost-like underworld god and that his association with dreams was a secondary development. Andrew R. George assumes that the use of zaqīqu for ghosts and for a dream god reflected the perception of both as equally intangible as a gust of wind.</p>"
+  },
+  "relations": [
+    [
+      "Shamash",
+      "parent",
+      "An = Anum",
+      "Sisig is listed alongside Mamu, another dream deity, among the children of Shamash (Utu) and his wife Aya"
+    ],
+    [
+      "Aya",
+      "parent",
+      "An = Anum",
+      "Sisig is listed alongside Mamu, another dream deity, among the children of Shamash (Utu) and his wife Aya"
+    ],
+    [
+      "Mamu",
+      "sibling",
+      "An = Anum",
+      "Sisig is listed alongside Mamu, another dream deity, among the children of Shamash (Utu) and his wife Aya"
+    ],
+    [
+      "Utu",
+      "parent",
+      "Death of Gilgamesh",
+      "He is also referred to as a son of Utu in the Old Babylonian myth Death of Gilgamesh"
+    ],
+    [
+      "Shamash",
+      "servant-of",
+      "an Old Babylonian incantation: messenger or herald",
+      "he is described as his messenger or herald"
+    ]
+  ],
+  "summary": "Sisig, called Zaqīqu in Akkadian, was a Mesopotamian god of dreams and a son or messenger of the sun god Shamash. A Neo-Assyrian dream compendium bears his name, and he appears in the Death of Gilgamesh. In late Hatra a derived word named deified ancestors.",
+  "notes": [
+    "The article's sentence \"this association was new exclusive\" is garbled; I say only that he mediated between Sin and petitioners and might mediate with various deities.",
+    "Shamash and Utu are the same god; the article names both. I listed Shamash for the An = Anum entry and Utu for the Death of Gilgamesh reference.",
+    "The article says Sisig is both \"son\" (Death of Gilgamesh) and \"messenger\" (incantation) of the sun god."
+  ]
+}

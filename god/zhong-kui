@@ -1,0 +1,157 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Zhong Kui in Chinese Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Zhong Kui is a Taoist deity of Chinese mythology, a vanquisher of ghosts and evil beings, shown with a large black beard and wrathful face and painted on…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Zhong Kui in Chinese Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Zhong Kui is a Taoist deity of Chinese mythology, a vanquisher of ghosts and evil beings, shown with a large black beard and wrathful face and painted on…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/zhong-kui">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/zhong-kui">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Zhong Kui"}]},{"@type":"Article","headline":"Zhong Kui","description":"Zhong Kui is a Taoist deity of Chinese mythology, a vanquisher of ghosts and evil beings, shown with a large black beard and wrathful face and painted on…","url":"https://the-epoch-institute.org/god/zhong-kui","mainEntityOfPage":"https://the-epoch-institute.org/god/zhong-kui","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Zhong Kui","sameAs":["https://en.wikipedia.org/wiki/Zhong_Kui","https://www.wikidata.org/wiki/Q1092708"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Zhong Kui</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-Z.png" alt="Zhong Kui" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/chinese-mythology">Chinese mythology</a></p>
+        <h1 class="profile-detail-name">Zhong Kui</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">worship took shape in the Tang dynasty, in the time of Emperor Xuanzong (712 to 756 CE), and continues today</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">vanquishing ghosts and evil beings; guarding the household; fortune</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">a blue robe and battered cap; a vermilion court robe and black gauze cap; a sword or folding fan; five ghost-servants; a bat</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Zhouzhi, Shaanxi (held to be his native county); southern Fujian; Taiwan; Shōki Shrine in Kyoto</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Shōki (in Japanese); Sage Lord Who Bestows Fortune and Guards the Household</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Zhong Kui is a Taoist deity of Chinese mythology who vanquishes ghosts and evil beings and is able to command 80,000 demons.</li><li>In the Tang dynasty tale, Emperor Xuanzong dreams of him catching a ghost, wakes cured and has Wu Daozi paint him.</li><li>His portrait is hung at New Year and on gates, and the Zhong Kui Dance is performed to expel evil.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In the Tang tale he swears to rid the empire of ghosts after dying of shame at failing the military examination, and an army fighter plane of World War II was named Shōki after him.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Zhong Kui (鍾馗, Japanese Shōki) is a Taoist deity in Chinese mythology, traditionally regarded as a vanquisher of ghosts and evil beings. He is depicted as a large man with a big black beard, bulging eyes and a wrathful expression. He can command 80,000 demons and is often associated with the five bats of fortune. His worship and iconography later spread to other East Asian countries. His image is frequently painted on household gates as a guardian spirit, and in places of business where goods of high value are kept.</p><p>His earliest extant mention is in the Supplementary Notes to Dream Pool Essays by the Northern Song scholar Shen Kuo, who describes a Zhong Kui portrait then attributed to the Tang painter Wu Daozi with its inscription. His true origin remains unresolved: his figure and worship result from folk practice, religious ritual and literary and artistic creation over a long time.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In the later folklore of Ming and Qing plays and novellas he travelled with Du Ping, a friend from his hometown, to take the imperial examinations in the capital, Chang’an. The sources name no parents, consort or children. In the Tang tale he is the ghost of a failed candidate in the imperial military examination, of Mount Zhongnan.</p></div><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><span class="pt-chip">Emperor Xuanzong<span>Companion of, after in the Tang tale of the dream</span></span><span class="pt-chip">Du Ping<span>Companion of, after in Ming and Qing folklore</span></span><span class="pt-chip">Xuhao<span>Rival of, after in the Tang Yishi account</span></span></p></div><details class="pt-all"><summary>All 3 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Companion</span> Emperor Xuanzong <span class="pt-all-v">after in the Tang tale of the dream</span><q>Zhong Kui's popularity in folklore can be traced to the reign of Emperor Xuanzong of Tang China (712 to 756)</q></li><li><span class="pt-all-w">Companion</span> Du Ping <span class="pt-all-v">after in Ming and Qing folklore</span><q>Zhong Kui travelled with Du Ping (杜平), a friend from his hometown</q></li><li><span class="pt-all-w">Rival</span> Xuhao <span class="pt-all-v">after in the Tang Yishi account</span><q>he had sworn to rid Great Tang of every Xuhao ghost</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>Shen Kuo recorded the inscription of a dream of Emperor Xuanzong. After returning to the palace from military exercises on Mount Li, the emperor fell ill for more than a month. He dreamed of a small red-trousered ghost that stole Consort Yang’s purple sachet and his jade flute, and of a larger, fearsome ghost in a battered cap and blue robe who seized the thief, gouged out its eyes and swallowed them. The large ghost said: my humble name is Zhong Kui, once a failed candidate in the imperial military examination. Waking, Xuanzong ordered the court painter Wu Daozi to paint the dream, and the emperor found the picture matched his vision in every detail.</p><p>In the Ming anthology Tianzhongji, citing the Tang Yishi, the story takes its standard form. The small ghost calls itself Xuhao, meaning wasteful expenditure and consuming blessings for nothing. The large one announces he is Zhong Kui of Mount Zhongnan, who failed the military examination in the Wude reign of Emperor Gaozu and, shamed, dashed his head against the palace steps and died. Grateful for Gaozu’s gift of a green robe and an honourable burial, he swore to rid the Great Tang of every Xuhao ghost. Xuanzong woke drenched in sweat, his malarial fever cured, and had Wu Daozi paint the dream. In the later folklore, Zhong Kui earned the highest score in the examinations, but the emperor refused him the title of Zhuangyuan because of his disfigured appearance. In works such as Zhong Kui: The Complete Chronicles, The Tale of Quelling Ghosts and The Tale of Slaying Ghosts he is an incorruptible champion of justice who rids the world of evil.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Zhong Kui worship first took shape in the Tang dynasty. From the High Tang onward the emperor customarily gave Zhong Kui portraits to ministers at year’s end, as the memorials of Zhang Yue and Liu Yuxi record, and a Dunhuang manuscript preserves a New-Year’s Eve invocation for performing the nuo rite. In the Song and Yuan periods the Taoist tradition placed him on the divine register as Sage Lord Who Bestows Fortune and Guards the Household. Among ordinary people his portrait is hung at Chinese New Year, house-warmings, shop openings and temple fairs, and the Zhong Kui Dance (跳鍾馗) is performed to drive away evil. A performer in a vermilion court robe and a mask brandishes a sword or holds a symbolic bat. The Ming medical classic Bencao Gangmu records that portraits of Zhong Kui were burnt to ash and combined with other herbs to make pills against obstructed labour, malaria and similar ailments.</p><p>Worship remains active across many regions of China, above all in Zhouzhi, Shaanxi, held to be his native county, in the Jiang–Huai region, southern Fujian and Taiwan. Temples include Zhong Kui Temple in Guanqiao, Hunan, Wu Fu Temple in Wanhua, Taipei, and Shōki Shrine in Higashiyama Ward, Kyoto. The Dance of Zhong Kui developed under the Song and was adapted into opera under the Ming, and survives in Huyi District of Shaanxi, She County of Anhui and Taiwan.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>In ancient depictions he wears a blue robe and a battered cap, summed up by the line cap ragged, robe blue, horned belt at the waist. Today he usually appears in a vermilion court robe and a black gauze cap, sometimes with a sword at his side or a folding fan, standing on a subdued ghost. Five small ghost-servants surround him, bearing a lantern, a seal, a parasol, a horse-lead and a gourd, an image called five-ghost portage. A bat hovers beside him, as the word for bat sounds like the word for fortune. Painters also made Zhong Kui Slaying Ghosts, Zhong Kui Setting Out and Zhong Kui Marrying Off His Sister, in which ghost-servants bear a bridal palanquin.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The idiom Da Gui Jie Zhong Kui, borrow the name of Zhong Kui to smash the ghost, means to finish a task by pretending it is done for someone of greater power. The Imperial Japanese Army Air Force named the Nakajima Ki-44 interceptor Shōki after him in World War II. He is a deity in the video game Smite, and Game Science announced Black Myth: Zhong Kui in 2025. Twentieth-century painter Quan Xianguang painted him as a burly, hairy man holding a sturdy sword.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Zhong Kui is a Chinese Taoist deity who vanquishes ghosts and evil beings, known from a Tang tale in which Emperor Xuanzong dreams of him and has Wu Daozi paint him. His image guards gates and is hung at New Year, and the Zhong Kui Dance survives. His origin remains unresolved.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Chinese mythology</p><p class="pt-more"><a href="/mythology/chinese-mythology">Chinese mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Zhong Kui",slug="zhong-kui",url="https://the-epoch-institute.org/god/zhong-kui";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Zhong Kui on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/zhong-kui #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/zhong-kui"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Zhong Kui",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Zhong Kui",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

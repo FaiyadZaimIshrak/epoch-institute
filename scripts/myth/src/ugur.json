@@ -1,0 +1,60 @@
+{
+  "name": "Ugur",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": false,
+  "kid": "Ugur was a Mesopotamian god of war and death who served the god Nergal.",
+  "info": "Ugur was a Mesopotamian god associated with war and death, originally an attendant deity of Nergal, later replaced in that role by Ishum, and worshiped also by Hurrians and Hittites.",
+  "facts": {
+    "domains": "war; death; attendant deity of Nergal",
+    "symbols": "possibly a sword",
+    "parents": "",
+    "consorts": "Šī-šarrat",
+    "children": "",
+    "centres": "Isin; Girsu; Hattusa; Kaitana",
+    "equivalents": "Nergal (as a logogram); Šulinkatte and Zilipuri (in Hittite sources)"
+  },
+  "t": [
+    "Ugur began as the attendant (sukkal) of Nergal.",
+    "After the Old Babylonian period his name came to be written for Nergal himself.",
+    "Hurrians and Hittites also worshiped him."
+  ],
+  "dyk": "Ugur's name may be an imperative form of the Akkadian nāqaru, \"destroy!\", yet one lexical list explains it as a word for sword and another as \"butcher\".",
+  "sections": {
+    "who": "<p>Ugur was a Mesopotamian god associated with war and death, originally regarded as an attendant deity (sukkal) of Nergal. His name was written in cuneiform as dU.GUR and is alternatively romanized as Uqur or Ukur. According to Manfred Krebernik and Volkert Haas its origin and meaning are not fully certain.</p><p>It has been proposed that the name was the imperative form of Akkadian nāqaru, \"destroy!\". A lexical list explains it as a synonym of the Akkadian word for sword, while another text of the same genre translates it as \"butcher\".</p>",
+    "family": "<p>His spouse is attested in An = Anum and its forerunner, and she bore the name Šī-šarrat (\"she is queen\"). He is explicitly identified there as the sukkal of Nergal, though he does not appear in the proximity of Nergal in the Nippur god list or in An = Anum.</p>",
+    "stories": "<p>Wilfred G. Lambert proposed that Ugur was initially imagined as a personification of Nergal's weapon, specifically a sword, though this proposal is not universally accepted. After the Old Babylonian period, Ishum replaced him as Nergal's attendant. From at least the Middle Babylonian period onward his name was used as a logogram representing the name of Nergal.</p><p>Epithets such as \"the bloody\", applied to Ugur in texts from Anatolia, suggest an association with death and war. In a Hurrian context, under the title Šaum(m)atar, he was associated with two warlike deities, Nupatik and Aštabi.</p>",
+    "worship": "<p>The oldest possible attestation is an entry in the Early Dynastic Abu Salabikh god list, though it may be an unrelated theonym. Further early attestations include two theophoric names from the Ur III period, Puzur-Ugur and Ur-Ukura. The Canonical Temple List names houses of worship dedicated to him in Girsu, including Emeslamnigurru and Esulim-Enlile, and a temple in Isin whose name is lost.</p><p>Ugur was also worshiped in Hurrian religion, where \"Ugur of Teshub\" appears in offering lists (kaluti). In Hittite sources the logogram dU.GUR could represent Šulinkatte, a war god of Hattian origin, or Zilipuri, a household god. Priests in his service are attested in Hattusa, and a festival dedicated to him took place in Kaitana. Instructions for the ḫišuwa festival prescribe clothing a statue of him in a short red robe.</p><p>At Emar a god written dU.GUR appears in rituals alongside the Hurrian goddess Shuwala; whether this is Ugur, Nergal or Resheph is uncertain.</p>",
+    "depiction": "<p>In the Yazılıkaya sanctuary Ugur might be depicted in chamber B, on a relief showing a figure in the form of a sword with a hilt shaped like a human head and four lions. Frans Wiggermann instead interprets it as an unidentified local god of death identified with Nergal.</p>",
+    "legacy": "<p>It is presumed that the name of the goddess Ugurtu, worshiped in Assur, was derived from Ugur's.</p>"
+  },
+  "relations": [
+    [
+      "Nergal",
+      "servant-of",
+      "originally",
+      "originally regarded as an attendant deity (sukkal) of Nergal"
+    ],
+    [
+      "Nergal",
+      "identified-with",
+      "as a logogram, from the Middle Babylonian period",
+      "his name started to function as a logogram representing Nergal"
+    ],
+    [
+      "Šī-šarrat",
+      "spouse",
+      "An = Anum",
+      "His spouse is attested both in An = Anum and its forerunner, and she bore the name Šī-šarrat"
+    ]
+  ],
+  "summary": "Ugur was a Mesopotamian god of war and death, first the attendant of Nergal and later a name written for Nergal himself. Temples stood in Isin and Girsu, and Hurrians and Hittites worshiped him too. His wife was Šī-šarrat.",
+  "notes": [
+    "The article is uncertain whether the Abu Salabikh entry and the Emar dU.GUR are Ugur."
+  ]
+}

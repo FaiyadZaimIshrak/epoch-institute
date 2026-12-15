@@ -1,0 +1,58 @@
+{
+  "name": "Beres",
+  "tradition": "greek",
+  "rank": "mortal",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Beres was a figure named by Theagenes, a son of Makednos.",
+  "info": "Beres is a figure of Greek mythology, son of Makednos according to Theagenes, and father of Mieza, Beroea and Olganos.",
+  "facts": {
+    "domains": "figure of the Makedonika",
+    "symbols": "",
+    "parents": "Makednos",
+    "consorts": "",
+    "children": "Mieza; Beroea; Olganos",
+    "centres": "",
+    "equivalents": ""
+  },
+  "t": [
+    "Beres was the son of Makednos, according to Theagenes."
+  ],
+  "dyk": "Theagenes, in his Makedonika of the 2nd century BCE, is quoted by Stephanus of Byzantium for this family.",
+  "sections": {
+    "who": "<p>Beres (Ancient Greek Βέρης) was, according to Theagenes in his Makedonika, the son of Makednos.</p>",
+    "family": "<p>According to Theagenes (2nd century BCE) in his Makedonika, quoted by Stephanus of Byzantium, Beres was the son of Makednos and the father of Mieza, Beroea and Olganos.</p>"
+  },
+  "relations": [
+    [
+      "Makednos",
+      "parent",
+      "Theagenes",
+      "the son of Makednos, according to Theagenes"
+    ],
+    [
+      "Mieza",
+      "child",
+      "Theagenes",
+      "father of Mieza, Beroea and Olganos"
+    ],
+    [
+      "Beroea",
+      "child",
+      "Theagenes",
+      "father of Mieza, Beroea and Olganos"
+    ],
+    [
+      "Olganos",
+      "child",
+      "Theagenes",
+      "father of Mieza, Beroea and Olganos"
+    ]
+  ],
+  "summary": "Beres is known only from Theagenes' Makedonika, quoted by Stephanus of Byzantium: a son of Makednos and father of Mieza, Beroea and Olganos.",
+  "notes": []
+}

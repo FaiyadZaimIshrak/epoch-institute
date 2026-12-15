@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Vinaya: Body of monastic rules and ethical precepts</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Vinaya is the body of monastic rules and ethical precepts for fully ordained Buddhist monks and nuns, and also the genre of texts that contain them.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://the-epoch-institute.org/encyclopedia/vinaya">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Vinaya: Body of monastic rules and ethical precepts">
+<meta property="og:description" content="Vinaya is the body of monastic rules and ethical precepts for fully ordained Buddhist monks and nuns, and also the genre of texts that contain them.">
+<meta property="og:url" content="https://the-epoch-institute.org/encyclopedia/vinaya">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Encyclopedia","item":"https://the-epoch-institute.org/encyclopedia/"},{"@type":"ListItem","position":3,"name":"V","item":"https://the-epoch-institute.org/encyclopedia/browse/v-6"},{"@type":"ListItem","position":4,"name":"Vinaya"}]},{"@type":"Article","headline":"Vinaya","description":"Vinaya is the body of monastic rules and ethical precepts for fully ordained Buddhist monks and nuns, and also the genre of texts that contain them.","url":"https://the-epoch-institute.org/encyclopedia/vinaya","mainEntityOfPage":"https://the-epoch-institute.org/encyclopedia/vinaya","inLanguage":"en-GB","dateModified":"2026-12-15","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"DefinedTerm","name":"Vinaya","alternateName":["Vinaya Piṭaka"],"sameAs":["https://en.wikipedia.org/wiki/Vinaya","https://www.wikidata.org/wiki/Q848764"]}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body data-nav="encyclopedia">
+
+<main id="main" class="enc-page ref-page">
+<div class="enc-wrap">
+<nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/encyclopedia/">Encyclopedia</a></li><li><a href="/encyclopedia/browse/v-6">V</a></li><li aria-current="page">Vinaya</li></ol></nav>
+<article class="enc-article">
+<header><p class="enc-kicker">Religion / idea · concept</p><h1 class="enc-title">Vinaya</h1><p class="enc-meta">Also known as Vinaya Piṭaka</p></header>
+<div class="enc-body"><p class="enc-desc">Vinaya is the body of monastic rules and ethical precepts for fully ordained Buddhist monks and nuns, and also the genre of texts that contain them. According to tradition the rules developed during the Buddha's life as the sangha grew, and the whole Vinaya Piṭaka was recited by Upāli at the <a class="enc-link" href="/encyclopedia/buddhist-councils">First Buddhist council</a> after the <a class="enc-link" href="/encyclopedia/parinirvana">parinirvana</a>. Its core is the Pāṭimokkha (<a class="enc-link" href="/encyclopedia/sanskrit">Sanskrit</a> Prātimokṣa), recited by the <a class="enc-link" href="/encyclopedia/sangha">Sangha</a> at the new and full moon. Three Vinaya traditions remain in use: the <a class="enc-link" href="/encyclopedia/theravada-buddhism">Theravada</a>, the Mulasarvastivada (Tibetan) and the Dharmaguptaka (East Asian). Tradition places the origins in the Buddha's lifetime, but the existing <a class="enc-link" href="/encyclopedia/manuscript">manuscripts</a> are much later, mostly from around the 5th century.</p></div>
+<section><h2 class="enc-section-title">Mentioned in 1 profile</h2><div class="enc-mentions"><a href="/mythology/buddhist-mythology">Buddhist mythology<span class="secs">sources, Summary</span></a></div></section>
+<section><h2 class="enc-section-title">See also</h2><ul class="enc-seealso"><li><a href="/encyclopedia/ashoka"><img src="/images/encyclopedia/thumbs/ashoka.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Ashoka</span><span class="tp">Person</span></span></a></li><li><a href="/encyclopedia/asia"><img src="/images/encyclopedia/thumbs/asia.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Asia</span><span class="tp">Place</span></span></a></li><li><a href="/encyclopedia/bodhisattva"><img src="/images/encyclopedia/thumbs/bodhisattva.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Bodhisattva</span><span class="tp">Religion / idea</span></span></a></li><li><a href="/encyclopedia/buddhism"><img src="/images/encyclopedia/thumbs/buddhism.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Buddhism</span><span class="tp">Religion / idea</span></span></a></li><li><a href="/encyclopedia/gautama-buddha"><img src="/images/encyclopedia/thumbs/gautama-buddha.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Gautama Buddha</span><span class="tp">Person</span></span></a></li><li><a href="/encyclopedia/maitreya"><img src="/images/encyclopedia/thumbs/maitreya.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Maitreya</span><span class="tp">Religion / idea</span></span></a></li><li><a href="/encyclopedia/sanchi"><img src="/images/encyclopedia/thumbs/sanchi.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Sanchi</span><span class="tp">Work / monument</span></span></a></li><li><a href="/encyclopedia/lalitavistara-sutra"><span class="ph ph-work" aria-hidden="true"></span><span><span class="nm">Lalitavistara Sūtra</span><span class="tp">Work / monument</span></span></a></li></ul></section>
+<nav class="ref-prevnext" aria-label="Neighbouring entries"><a class="prev" rel="prev" href="/encyclopedia/vinata"><span class="lbl">&larr; Previous entry</span><span class="nm">Vinata</span></a><a class="next" rel="next" href="/encyclopedia/vinayak-damodar-savarkar"><span class="lbl">Next entry &rarr;</span><span class="nm">Vinayak Damodar Savarkar</span></a></nav>
+<p class="enc-further"><span class="lbl">Read further</span> <a href="https://en.wikipedia.org/wiki/Vinaya" rel="noopener">Vinaya on Wikipedia</a> <a href="https://www.wikidata.org/wiki/Q848764" rel="noopener">Wikidata Q848764</a></p>
+<details class="ref-cite"><summary>Cite this entry</summary><dl><dt>APA</dt><dd><span>The Epoch Institute. (2026). Vinaya. In <i>The Epoch Institute Encyclopedia</i>. https://the-epoch-institute.org/encyclopedia/vinaya</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>MLA</dt><dd><span>&#8220;Vinaya.&#8221; <i>The Epoch Institute Encyclopedia</i>, The Epoch Institute, 2026, https://the-epoch-institute.org/encyclopedia/vinaya. Accessed <span data-today></span>.</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>Chicago</dt><dd><span>The Epoch Institute. &#8220;Vinaya.&#8221; <i>The Epoch Institute Encyclopedia</i>. 2026. https://the-epoch-institute.org/encyclopedia/vinaya.</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>Harvard</dt><dd><span>The Epoch Institute (2026) &#8216;Vinaya&#8217;, <i>The Epoch Institute Encyclopedia</i>. Available at: https://the-epoch-institute.org/encyclopedia/vinaya (Accessed: <span data-today></span>).</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd></dl></details>
+<p class="ref-updated"><span>Last reviewed October 2026</span><a class="enc-random-link" href="/encyclopedia/" data-random="entry">Random entry &#8635;</a></p>
+</article>
+</div>
+</main>
+
+<script src="/shared-nav.js" defer></script>
+<script src="/enc-page.js" defer></script>
+</body>
+</html>

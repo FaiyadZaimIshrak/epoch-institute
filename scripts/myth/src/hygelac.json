@@ -1,0 +1,88 @@
+{
+ "tradition": "norse",
+ "region": "Europe",
+ "name": "Hygelac",
+ "rank": "mortal",
+ "span": "died c. 516 or 521 CE",
+ "start": null,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Hygelac was the king of the Geats in the poem Beowulf, and Beowulf's uncle.",
+ "info": "Hygelac is the king of the Geats in the Old English poem Beowulf, uncle of the hero, whose death on a raid into Frisia matches a raid recorded by Gregory of Tours in the early 6th century.",
+ "facts": {
+  "domains": "king of the Geats",
+  "symbols": "",
+  "parents": "Hrethel",
+  "consorts": "Hygd",
+  "children": "Heardred; an unnamed daughter, married to Eofor",
+  "centres": "",
+  "equivalents": "Hugleikr (Old Norse); Chlochilaicus (Gregory of Tours)"
+ },
+ "t": [
+  "In Beowulf Hygelac is king of the Geats, son of Hrethel, and the uncle of Beowulf.",
+  "His death in a raid into Frisia matches Gregory of Tours' account of the Scandinavian king Chlochilaicus, killed by the Franks.",
+  "He is one of the few figures of Beowulf generally thought to be historical, and the poem is tentatively dated through him."
+ ],
+ "dyk": "The Liber Monstrorum says no horse could carry Hygelac from the age of twelve and that his bones were kept on an island in the Rhine and shown as a wonder.",
+ "sections": {
+  "who": "<p>Hygelac (Old English Hygelāc; Old Norse Hugleikr; Latin Ch(l)ochilaicus or Hugilaicus) was a king of the Geats according to the poem Beowulf. He died c. 516 or 521. His presence in the poem has allowed scholars to tentatively date the setting of the poem and to infer that it contains some points of historical fact. The Liber historiae Francorum calls him a king of the Goths, agreeing with Beowulf, while Gregory of Tours calls him a king of the Danes.</p>",
+  "family": "<p>Beowulf gives his genealogy. He was the son of Hrethel, with two brothers, Herebeald and Hæþcyn, and an unnamed sister who married Ecgtheow and was the mother of the hero Beowulf. Hygelac married Hygd, and they had a son, Heardred, and an unnamed daughter who married Eofor. Heardred succeeded him as king after his death.</p>",
+  "stories": "<p>When Hygelac's brother Hæþcyn was fighting the Swedes, Hygelac arrived at Hrefnesholt one day too late to save him, but he rescued the surviving Geatish warriors, who were besieged by the Swedish king Ongentheow and his three sons. The Swedes found refuge at a hill fort, which the Geats assaulted, and Eofor slew Ongentheow. After the death of his brother Herebeald, Hygelac ascended the Geatish throne. He was killed during a raid into Frisia.</p><p>Gregory of Tours records a raid into the Frankish kingdoms under a Danish king Chlochilaicus during the reign of Theodericus I. The Franks, led by Theodericus' son Theodebertus, caught the raiders by surprise. The survivors took to sea in haste and left their dead, including their king. The Franks found his corpse so awe-inspiring in its extraordinary height that it was displayed as a curiosity at the nearest Merovingian court.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>N. F. S. Grundtvig used the raid into Frisia to approximate Hygelac's death to c. 516. Two theories explain how the account reached the English epic. By one, oral heroic poetry kept it alive; Hygelac was known in England in the early 8th century, since the Liber Monstrorum calls him Higlacus, and Leonard Neidorf argues the two works relied on a shared oral tradition from Scandinavia. By the other, the poem depends on the Liber historiae Francorum and was composed as late as the 10th century, and Walter Goffart estimated that Beowulf could not have been written with these details before 923.</p>"
+ },
+ "relations": [
+  [
+   "Hrethel",
+   "parent",
+   "Beowulf",
+   "he was the son of Hrethel"
+  ],
+  [
+   "Herebeald",
+   "sibling",
+   "Beowulf",
+   "had two brothers Herebeald and Hæþcyn"
+  ],
+  [
+   "Hæþcyn",
+   "sibling",
+   "Beowulf",
+   "had two brothers Herebeald and Hæþcyn"
+  ],
+  [
+   "Hygd",
+   "spouse",
+   "Beowulf",
+   "Hygelac was married to Hygd"
+  ],
+  [
+   "Heardred",
+   "child",
+   "Beowulf",
+   "they had a son Heardred"
+  ],
+  [
+   "Ongentheow",
+   "rival",
+   "Beowulf",
+   "who were besieged by the Swedish king Ongentheow and his three sons"
+  ],
+  [
+   "Chlochilaicus",
+   "identified-with",
+   "Gregory of Tours",
+   "a raid to France under a Danish King Chlochilaicus is mentioned by Gregory of Tours"
+  ]
+ ],
+ "summary": "Hygelac is the king of the Geats in Beowulf, the hero's uncle and lord. His death on a raid into Frisia matches Gregory of Tours' record of the Scandinavian king Chlochilaicus, killed by the Franks, so he is one of the few Beowulf figures taken as historical.",
+ "notes": [
+  "The article gives his death as c. 516 or 521; desc gives d. c. 521. The page gives both years.",
+  "desc says Chlochilaicus was killed by \"the Frankish prince Theudebert\", the article spells it Theodebertus and says Gregory calls him a Danish king; the page follows the article.",
+  "The article gives Gregory of Tours' account as a Danish king while the Liber historiae Francorum says king of the Goths; both are kept.",
+  "Its first paragraph says Hygelac \"ascended the throne after the death of his brother Herebeald\" while also stating that Hæþcyn was fighting the Swedes before his own death; the page does not order these."
+ ],
+ "was": "hero"
+}

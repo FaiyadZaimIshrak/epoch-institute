@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Italic religion: Gods, Stories and Sources — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The religions of the Italic peoples who spoke Umbrian and Oscan, chiefly the Umbrians, Oscans and Sabines, known from the Iguvine Tablets, the Agnone…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Italic religion: Gods, Stories and Sources — The Epoch Institute">
+<meta property="og:description" content="The religions of the Italic peoples who spoke Umbrian and Oscan, chiefly the Umbrians, Oscans and Sabines, known from the Iguvine Tablets, the Agnone…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/mythology/italic-religion">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/mythology/italic-religion">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Mythology","item":"https://the-epoch-institute.org/profiles?kind=mythology"},{"@type":"ListItem","position":4,"name":"Italic religion"}]},{"@type":"Article","headline":"Italic religion","description":"The religions of the Italic peoples who spoke Umbrian and Oscan, chiefly the Umbrians, Oscans and Sabines, known from the Iguvine Tablets, the Agnone…","url":"https://the-epoch-institute.org/mythology/italic-religion","mainEntityOfPage":"https://the-epoch-institute.org/mythology/italic-religion","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Italic religion"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=mythology">Mythology</a></li><li aria-current="page">Italic religion</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Italic%20religion.png" alt="Italic religion" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Mythology · Europe</p>
+        <h1 class="profile-detail-name">Italic religion</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">attested from the 3rd century BCE in the Iguvine Tablets, among the Umbrians, Oscans and Sabines</span></div>
+          <div class="info-stat"><span class="info-stat-label">People</span><span class="info-stat-val">the Umbrians, the <a class="enc-link" href="/encyclopedia/oscan-language">Oscans</a> and the Sabines, Italic peoples of central <a class="enc-link" href="/encyclopedia/italy">Italy</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Main texts</span><span class="info-stat-val">the <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a> (Umbrian); the Tablet of Agnone (<a class="enc-link" href="/encyclopedia/oscan-language">Oscan</a>); Roman writers such as Varro on the Sabines</span></div>
+          <div class="info-stat"><span class="info-stat-label">Chief gods</span><span class="info-stat-val">Iove; Marte; Vofionos (Umbrian); Mamars; iúveí; Kerrí (<a class="enc-link" href="/encyclopedia/oscan-language">Oscan</a>); Sancus; Quirinus (Sabine)</span></div>
+          <div class="info-stat"><span class="info-stat-label">The afterlife</span><span class="info-stat-val">not described in the sources</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Umbrians, <a class="enc-link" href="/encyclopedia/oscan-language">Oscans</a> and Sabines each had their own religion, and the three must not be merged with one another or with Roman religion.</li><li>The Umbrian rites are known in detail from the <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a>, seven bronze tablets found in 1444 near <a class="enc-link" href="/encyclopedia/gubbio">Gubbio</a>.</li><li>Many Italic gods share names with Roman ones, and the Sabines are said to have given <a class="enc-link" href="/encyclopedia/rome">Rome</a> some of its gods, though the ancient claims are disputed.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a> record the yearly purification of the citadel of <a class="enc-link" href="/encyclopedia/gubbio">Iguvium</a>, in which three oxen were sacrificed to each of the three chief gods outside the town gates.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">290 BCE</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/manius-curius-dentatus">Manius Curius Dentatus</a> conquers the Sabines; in 268 BCE they receive the right of suffrage in <a class="enc-link" href="/encyclopedia/rome">Rome</a></span></li><li><span class="rf-year">3rd century BCE</span><span class="rf-text">The earliest <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a> are engraved in the Umbrian alphabet</span></li><li><span class="rf-year">1st century BCE</span><span class="rf-text">The latest <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a>, VI and VII, are written in the <a class="enc-link" href="/encyclopedia/latin">Latin</a> alphabet</span></li><li><span class="rf-year">1444</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a> are found in a farmer's field near Scheggia</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="sources">
+        <h2 class="profile-section-title">Where the Stories Come From</h2>
+        <div class="profile-section-body"><p>Three peoples are treated here, each with its own religion. The Umbrians are known above all from the <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a>, seven bronze tablets from ancient <a class="enc-link" href="/encyclopedia/gubbio">Iguvium</a>, now Gubbio, written in the Umbrian language. The earliest were probably made in the 3rd century BCE and are in the native alphabet, derived from Etruscan; the latest, from the 1st century BCE, are in the <a class="enc-link" href="/encyclopedia/latin">Latin</a> alphabet. They record the acts and rites of the <a class="enc-link" href="/encyclopedia/atiedian-brethren">Atiedian Brethren</a>, a group of 12 priests of Jupiter with municipal functions at Iguvium. They were found in 1444, and they are the longest document of any of the <a class="enc-link" href="/encyclopedia/osco-umbrian-languages">Osco-Umbrian languages</a>. Tablets V, VI and VII were meant to be shown in public, and the others were kept as an archive. Umbrian religion is also known from sanctuaries on mountains and from votive offerings of bronze.</p><p>The <a class="enc-link" href="/encyclopedia/oscan-language">Oscans</a> are known chiefly from the Tablet of Agnone, in which numerous gods are named, and from votive offerings in their temples. The Sabines are known from Roman writers, above all Varro, who was of Sabine origin and gave a list of Sabine gods. Modern writers stress that his claims are not to be taken at face value.</p></div>
+      </div>
+      <div class="profile-section-block" id="cosmos">
+        <h2 class="profile-section-title">Creation and the Cosmos</h2>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a> are ritual texts and tell of the rites and the order of the town, not of the creation of the world. The town is ordered by its gates and its boundaries: the three chief gods receive sacrifice outside three gates, the Trebulan, Tesenacan and Vehiian, and three lesser gods within them. Augury sets out a sacred space, the augural templum, whose limits are fixed, and the augur watches for birds in the west and the east: a parfa and a crow in the west, a woodpecker and a magpie in the east. The Umbrian word for border, tuder, is connected with the goddess Tursa, who stands for the boundaries of the city.</p></div>
+      </div>
+      <div class="profile-section-block" id="pantheon">
+        <h2 class="profile-section-title">The Gods</h2>
+        <div class="profile-section-body"><p>Umbrian. The highest group of gods at <a class="enc-link" href="/encyclopedia/gubbio">Iguvium</a> is the triad of the Grabovii: Iove or Iove Patre, Marte and Vofionos. Scholars compare it with the archaic triad of Roman religion, with Vofionos matching Quirinus or Liber, though the <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a> do not say so. A minor triad is honoured within the town gates: Trebos Iovios, Fisus Sancius and Tefer Iovios, matching the first triad in order. Fisus Sancius corresponds to the Roman Semo Sancus <a class="enc-link" href="/encyclopedia/dius-fidius">Dius Fidius</a>. Other gods include Hondos Iovios, a god of the underworld and of plenty to whom puppies were sacrificed, Çerfos Martios, the goddesses Praestota Çerfia and Tursa Çerfia and Tursa Iovia, who protect the citadel and drive away enemies, and a divine couple, Puemonos Pupricos and Vesuna, who appear only in the oldest tablets. Their names are formed of a god's name and an epithet, often the name of another god, in the manner of the Roman prayers that name Salacia of <a class="enc-link" href="/encyclopedia/neptune">Neptune</a> and Maia of Vulcan. Scholars disagree on whether Çerfos is a god apart from Mars.</p><p><a class="enc-link" href="/encyclopedia/oscan-language">Oscan</a>. The Oscans propitiated Mars, called Mamars, and worshipped the sky god Jupiter, called iúveí, as chief god. In the Tablet of Agnone numerous gods are named with epithets of <a class="enc-link" href="/encyclopedia/ceres">Ceres</a>, called kerrí; the goddess <a class="enc-link" href="/encyclopedia/persephone">Proserpina</a> is presumably the Futreí Kerríiaí, the daughter of Ceres.</p><p>Sabine. Roman sources list gods said to be Sabine, among them Sancus, Quirinus, <a class="enc-link" href="/encyclopedia/mefitis">Mefitis</a>, Feronia, <a class="enc-link" href="/encyclopedia/angitia">Angitia</a>, Vacuna, Luna and Strenia, with Herentas as the equivalent of Venus, the Lares, and the Novensides, a council of thunder gods. Many were shared with <a class="enc-link" href="/encyclopedia/etruscan-religion">Etruscan religion</a> and passed into Samnite and Roman religion. Varro says that most of their altars were set up at <a class="enc-link" href="/encyclopedia/rome">Rome</a> by King Tatius as the result of a vow.</p></div><div class="pt-box" data-pt="whole"><p class="pt-k">Family tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg pt-whole" viewBox="-8 0 186 152" width="186" height="152" role="group" aria-label="Family tree"><text class="pt-h" x="0" y="18">Eldest</text><a class="pt-p" href="/god/angitia" data-id="angitia"><title>Angitia</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Angitia</text></a><a class="pt-p" href="/god/sancus" data-id="sancus"><title>Sancus</title><rect x="0" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="91">Sancus</text></a><a class="pt-p" href="/god/suri" data-id="suri"><title>Śuri</title><rect x="0" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="129">Śuri</text></a></svg></div><p class="pt-note">The best-connected figures, eldest at the left. A tie of a second account is dashed. Each god's page shows its own branch.</p></div><script src="/pantheon.js?v=1" defer></script><div class="pt-figs" id="figures"><p class="pt-k">All 11 figures with a page</p><h3 class="pt-figs-h">Gods <span>3</span></h3><p class="pt-figs-l"><a href="/god/anxurus">Anxurus</a><a href="/god/sancus">Sancus</a><a href="/god/suri">Śuri</a></p><h3 class="pt-figs-h">Goddesses <span>8</span></h3><p class="pt-figs-l"><a href="/god/angitia">Angitia</a><a href="/god/cupra">Cupra</a><a href="/god/luna">Luna</a><a href="/god/mefitis">Mefitis</a><a href="/god/quiritis">Quiritis</a><a href="/god/reitia">Reitia</a><a href="/god/strenua">Strenua</a><a href="/god/vacuna">Vacuna</a></p></div>
+      </div>
+      <div class="profile-section-block" id="heroes">
+        <h2 class="profile-section-title">Demigods, Heroes and Other Beings</h2>
+        <div class="profile-section-body"><p>Among the Sabines, Cato held that the people were named after Sabus, the son of Sancus, a god of the area sometimes called Jupiter Fidius. Little is told of heroes or other beings among the Umbrians and <a class="enc-link" href="/encyclopedia/oscan-language">Oscans</a>.</p></div>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">The Great Stories</h2>
+        <div class="profile-section-body"><p>The sources give rites rather than stories. For the Sabines there is a Roman legend, told by <a class="enc-link" href="/encyclopedia/livy">Livy</a> among others, that the <a class="enc-link" href="/encyclopedia/roman-empire">Romans</a> abducted Sabine women to populate the new city; the women ended the war that followed by throwing themselves and their children between the armies. In Livy's account the two states then merged and the Sabine king <a class="enc-link" href="/encyclopedia/titus-tatius">Titus Tatius</a> ruled jointly with <a class="enc-link" href="/encyclopedia/romulus">Romulus</a> until his death five years later. The Sabine <a class="enc-link" href="/encyclopedia/numa-pompilius">Numa Pompilius</a>, second king of <a class="enc-link" href="/encyclopedia/rome">Rome</a>, is credited with many of its religious institutions. Modern writers call the claims of Varro and <a class="enc-link" href="/encyclopedia/cicero">Cicero</a> that augury, divination by dreams and the worship of <a class="enc-link" href="/encyclopedia/minerva">Minerva</a> and Mars began with the Sabines disputable, as these were general Italic and <a class="enc-link" href="/encyclopedia/latin">Latin</a> customs.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Worship and Legacy</h2>
+        <div class="profile-section-body"><p>The Umbrian rites are recorded in great detail. The main yearly rite is the purification of the citadel of <a class="enc-link" href="/encyclopedia/gubbio">Iguvium</a>: sacrifices to the major triad outside the gates and the minor triad within, sacrifices to Marte Hodie and Hondos Çerfios in two sacred groves, a review of the people in arms, the execration and ritual expulsion of the town's traditional enemies, and final sacrifices to Çerfios Martios, Praestita Çerfia and the two Tursae. The ritual includes three circumambulations with fire and the victims, libations, kneelings and a dance. The main sacrifices are of oxen, pregnant sows, suckling pigs and ewe lambs. Priestly offices included the arsfertur, who carried out the ceremonial.</p><p>Umbrian sanctuaries usually stood on mountains, often the highest peak of the area, and used open-air spaces with few buildings. Votives, mostly bronze, often show body parts, warriors and animals. The <a class="enc-link" href="/encyclopedia/oscan-language">Oscans</a> offered ceramics, weapons and, from the 4th century BCE, terracotta female statuettes; animal sacrifice was likely a prominent part of their worship. The yearly Festival of Ceri in Gubbio, held on 15 May for <a class="enc-link" href="/encyclopedia/bishop">Bishop</a> Ubaldo, shares features with the rites of the tablets and may be a survival of that old custom. After <a class="enc-link" href="/encyclopedia/rome">Rome</a> conquered them the Oscans assimilated quickly to Roman culture, and their legacy survived chiefly in place names and literary references.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Umbrians, <a class="enc-link" href="/encyclopedia/oscan-language">Oscans</a> and Sabines of ancient <a class="enc-link" href="/encyclopedia/italy">Italy</a> each had their own religion, known from the <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a>, the Tablet of Agnone, votive offerings and Roman writers. The Umbrian rites show a triad of Jupiter, Mars and Vofionos, much like the archaic Roman triad.</em></p>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other mythologys</p>
+      <div class="related-grid"><a class="related-card" href="/mythology/buddhist-mythology"><img src="/logos/thumbs/Buddhist%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Buddhist mythology</span><span class="related-card-dates">from the earliest texts to the present</span></a><a class="related-card" href="/mythology/tibetan-and-bon-mythology"><img src="/logos/thumbs/Tibetan%20and%20Bon%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Tibetan and Bon mythology</span><span class="related-card-dates">c. 100 BCE – present</span></a><a class="related-card" href="/mythology/turkic-and-mongol-mythology"><img src="/logos/thumbs/Turkic%20and%20Mongol%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Turkic and Mongol mythology</span><span class="related-card-dates">first recorded in Chinese annals of the Xiongnu; some practices continue today</span></a><a class="related-card" href="/mythology/angels-and-demons"><img src="/logos/thumbs/Angels%20and%20Demons.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Angels and Demons</span><span class="related-card-dates">from the post-exilic period of Jewish writing to the present</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/mythology/turkic-and-mongol-mythology"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Turkic%20and%20Mongol%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Turkic and Mongol mythology</span><span class="related-card-dates">first recorded in Chinese annals of the Xiongnu; some practices continue today</span></a><a class="related-card" href="/mythology/buddhist-mythology"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Buddhist%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Buddhist mythology</span><span class="related-card-dates">from the earliest texts to the present</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Italic religion",slug="italic-religion",url="https://the-epoch-institute.org/mythology/italic-religion";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Italic religion on The Epoch Institute — gods, stories and sources. https://the-epoch-institute.org/mythology/italic-religion #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/mythology/italic-religion"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Italic religion",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Italic religion",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

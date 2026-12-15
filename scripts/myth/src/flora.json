@@ -1,0 +1,61 @@
+{
+  "name": "Flora",
+  "tradition": "roman",
+  "rank": "goddess",
+  "region": "Europe",
+  "span": "festival instituted in 240 BCE; the cult was evidently ancient",
+  "start": -240,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Flora was the Roman goddess of flowers and spring, honoured with a festival of flowers.",
+  "info": "Flora is a Roman goddess of flowers and spring and youth, one of the twelve deities of traditional Roman religion who had their own flamen, honoured at the festival of the Floralia.",
+  "facts": {
+    "domains": "flowers; spring; youth; fertility",
+    "symbols": "flowers",
+    "parents": "",
+    "consorts": "Favonius (in the Hellenized account)",
+    "children": "",
+    "centres": "a temple in Rome (from 238 BCE); an altar attributed to Titus Tatius",
+    "equivalents": "Chloris in Greek religion; Fluusa among the Oscans"
+  },
+  "t": [
+    "Flora is a Roman goddess of flowers and spring and one of the twelve deities who had their own flamen, the Floralis.",
+    "Her festival, the Floralia, was first instituted in 240 BCE and held between 28 April and 3 May.",
+    "Her Greek counterpart is the nymph Chloris, whose myths were assimilated to her."
+  ],
+  "dyk": "In the Hellenized story Flora ran away from the wind god Favonius, but he caught her, married her and gave her dominion over the flowers.",
+  "sections": {
+    "who": "<p>Flora (Latin Flōra) is a Roman goddess of flowers and spring. She was one of the twelve deities of traditional Roman religion who had their own flamen, the Floralis, one of the flamines minores. Her association with spring gave her particular importance at its coming, as did her role as goddess of youth. She is one of several fertility goddesses and a relatively minor figure in Roman mythology. Her name descends from Proto-Italic *flōsā ('goddess of flowers'), from *flōs ('flower'), and is cognate with the Oscan goddess of flowers Fluusa, which shows that the cult had spread across the Italic peoples.</p>",
+    "family": "<p>Her Greek counterpart is the nymph Chloris, whose myths were assimilated to Flora in mythological narratives (interpretatio graeca). The Hellenized Flora was married to Favonius, the wind god also known as Zephyr, and her companion was Hercules.</p>",
+    "stories": "<p>According to the legend of the Hellenized Flora, she ran away from Favonius, but he caught her, married her and gave her dominion over the flowers. Ovid describes a purported brief lapse in the popularity of her cult, in response to which Flora supposedly decided to withdraw her protection of agriculture from any misfortune.</p>",
+    "worship": "<p>Her festival, the Floralia, was held between 28 April and 3 May with drinking, flowers and entertainments (ludi). It was first instituted in 240 BCE and, on the advice of the Sibylline books, she was given a temple in 238 BCE. The men were decked in flowers and the women wore normally forbidden gay costumes; five days of farces and mimes, ithyphallic and including nudity when called for, were followed by a sixth day of the hunting of goats and hares. Another flower festival, the Rosalia, was held on 23 May.</p><p>Her cult was evidently ancient: Varro reports that King Titus Tatius dedicated an altar to her in Rome, and that, according to Ennius, King Numa Pompilius created the office of the flamen floralis. Lucretius describes a procession of the seasons in which Flora has an important role in spring.</p>",
+    "depiction": "",
+    "legacy": "<p>Flora is the main character of the 1894 ballet The Awakening of Flora. There are many monuments to her, for example in Rome, Valencia and Szczecin.</p>"
+  },
+  "relations": [
+    [
+      "Chloris",
+      "identified-with",
+      "her Greek counterpart",
+      "Her Greek counterpart is Chloris."
+    ],
+    [
+      "Favonius",
+      "spouse",
+      "in the Hellenized account",
+      "The Hellenized Flora was married to Favonius, the wind god also known as Zephyr"
+    ],
+    [
+      "Hercules",
+      "companion",
+      "in the Hellenized account",
+      "The Hellenized Flora was married to Favonius, the wind god also known as Zephyr, and her companion was Hercules."
+    ]
+  ],
+  "summary": "Flora is a Roman goddess of flowers, spring and youth, honoured at the Floralia, first instituted in 240 BCE. Her Greek counterpart is the nymph Chloris, and in the Hellenized story she married the wind god Favonius.",
+  "notes": [
+    "The Mars article tells, from Ovid, that Flora gave Juno a magic flower so she could conceive Mars without Jupiter; the Flora article does not mention this, and no Flora–Mars relation is drawn on this page.",
+    "The article's sections on painting and sculpture are empty or give only monument locations, so depiction is empty. The article calls her both an ancient cult figure and 'relatively minor'. No desc file exists for this figure; start -240 is the firm date of the festival, not of the cult."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+ "tradition": "greek",
+ "region": "Europe",
+ "circa": false,
+ "span": "",
+ "start": null,
+ "end": null,
+ "name": "Pheme",
+ "rank": "goddess",
+ "kids": true,
+ "kid": "Pheme was the Greek goddess of fame and rumour; the Romans called her Fama.",
+ "info": "Pheme, also known as Ossa in Homeric literature, was the divine personification of fame, renown and rumours in Greek mythology; her Roman equivalent was Fama.",
+ "facts": {
+  "domains": "fame; renown; rumour",
+  "symbols": "wings and a trumpet (Fama)",
+  "parents": "Elpis (in Sophocles); Gaia (Fama, in Virgil)",
+  "consorts": "",
+  "children": "",
+  "centres": "the agora of Athens",
+  "equivalents": "Fama (Roman)"
+ },
+ "t": [
+  "Pheme personified fame and rumour, a two-sided force of praise and scandal.",
+  "She had an altar in the agora of Athens from the 5th century BCE.",
+  "Virgil's Fama is a monstrous winged creature covered in eyes, ears and mouths."
+ ],
+ "dyk": "The orator Aeschines called on Pheme as his witness against Timarchus because he had no concrete proof.",
+ "sections": {
+  "who": "<p>In Greek mythology, Pheme (Greek Φήμη), also known as Ossa (\"Rumor\") in Homeric literature, was the divine personification of fame, renown and rumours. Her Roman equivalent, Fama, was likewise the personification of fame. Both goddesses represented the two-sided nature of fame: those in their favour received notability and praise, while those subject to their wrath were haunted by scandal and rumours. The Greek word pheme means \"fame\", \"report\" or \"rumor\" and is related to the verb \"to speak\".</p>",
+  "family": "<p>Sophocles described Pheme as a daughter of Elpis, a minor goddess of hope. In Virgil, Fama is a Titan and daughter of Gaia, borne as an act of revenge against the Olympians. Some scholars have proposed a connection between Pheme and Hermes, as both acted as messenger gods.</p>",
+  "stories": "<p>As an allegorical deity, Pheme did not have associated mythology nor a place in the pantheon. The orator Aeschines discussed her role as a goddess in his speech Against Timarchus, describing her as able to reveal a man's true character, whether they be dead or alive, and called on her as his witness. Hesiod, in Works and Days, describes her as a mischievous figure whose gossip never truly dies away.</p><p>In the Iliad, Ossa acts as a messenger of Zeus, urging men to take up arms at the behest of Agamemnon and Nestor. In the Odyssey, she spreads through the city the news of Odysseus' massacre of Penelope's suitors.</p><p>In Book 4 of the Aeneid, Virgil describes Fama as a monstrous creature and a \"great ill\" who spreads news of Dido and Aeneas' relationship. She moves across the earth, so tall that her head is hidden by the clouds, with wings and a massive body covered in feathers, eyes, ears and mouths. She never sleeps, and her favourite thing to spread is news of current or future misfortunes. In Ovid's Metamorphoses her home is the focus: it lies where land, sea and heavens meet, with walls of brass that capture and echo rumours, true and false, thousands of windows and no doors. In Statius' Thebaid, Fama is a messenger who inflames relations between Argos and Thebes, and later works with Mars to rouse the Argives to arms.</p>",
+  "worship": "<p>Pheme was worshipped in Athens, although scholars do not know to what extent. An altar to the goddess was established in the agora as early as the 5th century BCE, and remained active until the imperial era. It may have been dedicated to commemorate the news of a victory of Cimon's over the Persians in Pamphylia, which travelled so quickly that it was attributed to the goddess. Procopius of Gaza claimed instead that the altar was erected to celebrate the Greek victory in the Battle of Mykale in 479 BCE. Like Pheme, Fama was not the subject of a cult.</p>",
+  "depiction": "<p>There is no surviving ancient art depicting Pheme. Fama was often pictured with wings and a trumpet.</p>",
+  "legacy": "<p>In English Renaissance theatre, Rumour was a stock personification, best known from William Shakespeare's Henry IV, Part 2 (\"Open your ears; for which of you will stop The vent of hearing, when loud Rumour speaks?\"). The English word \"fame\" comes through French from Latin fama.</p>"
+ },
+ "relations": [
+  [
+   "Elpis",
+   "parent",
+   "Sophocles",
+   "Sophocles described Pheme as a daughter of Elpis"
+  ],
+  [
+   "Gaia",
+   "parent",
+   "Virgil, as Fama",
+   "She is a Titan and daughter of Gaia, borne as an act of revenge against the Olympians."
+  ],
+  [
+   "Fama",
+   "identified-with",
+   "Roman",
+   "Her equivalent in Roman mythology, Fama"
+  ],
+  [
+   "Ossa",
+   "identified-with",
+   "Homeric name",
+   "also known as Ossa (\"Rumor\") in Homeric literature"
+  ]
+ ],
+ "summary": "Pheme was the Greek personification of fame and rumour, called Ossa in Homer and Fama by the Romans. She had an altar in the agora of Athens and appears in Hesiod, Homer, Virgil, Ovid and Statius.",
+ "notes": [
+  "The article says Fama in Virgil is a Titan daughter of Gaia, a version that belongs to Virgil's Fama only.",
+  "Pheme in the Iliad is called Ossia in the article, Ossa in the lede."
+ ]
+}

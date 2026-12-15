@@ -1,0 +1,60 @@
+{
+  "name": "Arsay",
+  "tradition": "canaanite",
+  "rank": "goddess",
+  "region": "Ancient Near East",
+  "span": "worshipped at Ugarit in the late Bronze Age",
+  "start": -1400,
+  "end": -1200,
+  "circa": true,
+  "kids": true,
+  "kid": "Arsay was a goddess of Ugarit, probably a daughter of the weather god Baal.",
+  "info": "Arsay was a goddess worshipped at Ugarit in the late Bronze Age, most likely a daughter of the weather god Baal, whose role in Ugaritic religion remains uncertain.",
+  "facts": {
+    "domains": "uncertain; proposed links with the underworld or groundwater",
+    "symbols": "",
+    "parents": "Baal (most likely)",
+    "consorts": "",
+    "children": "",
+    "centres": "Ugarit",
+    "equivalents": "Allatu (in a syllabic cuneiform list)"
+  },
+  "t": [
+    "Arsay was a goddess of Ugarit whose role remains uncertain.",
+    "She was most likely a daughter of Baal, with Pidray and Tallay.",
+    "Her name is typically translated as \"Earthy\"."
+  ],
+  "dyk": "In a list of deities in the Ugaritic alphabetic script Arsay appears between Shapash and Išḫara, but the equivalent syllabic cuneiform list has Allatu in her place.",
+  "sections": {
+    "who": "<p>Arsay (Ugaritic ‘arṣy) was a goddess worshipped in the city of Ugarit in the late Bronze Age. Her standing in the Ugaritic pantheon and her role in Ugaritic religion remain uncertain. It has been proposed that she was associated with the underworld or with groundwater, though neither theory found universal support. Her name derives from the Ugaritic word ‘arṣ, \"earth\" or \"underworld\", with a feminine suffix, and is typically translated as \"Earthy\". Her epithet bt y y’bdr, found twelve times, is usually translated as \"daughter of y’bdr\", though Aicha Rahmouni suggests \"disperser of y’bdr\"; the meaning of y’bdr is unknown. It is often presumed that she was a water goddess, but no direct reference to weather phenomena is known.</p>",
+    "family": "<p>Arsay was most likely a daughter of the weather god Baal, like Pidray and Tallay. All three are called klt knyt, usually translated \"perfect brides\". It is sometimes assumed that this makes them Baal's wives, but Steve A. Wiggins and Daniel Schwemer find that implausible; neither Anat nor Ashtart was regarded as the mother of the three. Some researchers accept as many as six daughters of Baal.</p>",
+    "stories": "<p>In the Baal Cycle, Arsay appears with Pidray and Tallay when Baal laments that he and his daughters have no place to live. She makes no further appearance there. Their grouping may rest on their shared status as unmarried daughters rather than on similar character, so that they may not have formed a triad.</p>",
+    "worship": "<p>Arsay is attested in offering lists. In one she receives a ram after Shapash and before Ashtart; in another two ewes and a cow. Gregorio del Olmo Lete argues that the second text deals with offerings to deities of the underworld.</p>",
+    "depiction": "",
+    "legacy": "<p>In the syllabic cuneiform version of a list of deities Arsay is replaced by Allatu, a variant spelling of the Hurrian underworld goddess Allani, who corresponded to Mesopotamian Ereshkigal. From this indirect equation it has been proposed that Arsay was an underworld goddess, though Manfred Krebernik is skeptical.</p>"
+  },
+  "relations": [
+    [
+      "Pidray",
+      "sibling",
+      "",
+      "Like Pidray and Tallay, two other goddesses regarded as his daughters"
+    ],
+    [
+      "Tallay",
+      "sibling",
+      "",
+      "Like Pidray and Tallay, two other goddesses regarded as his daughters"
+    ],
+    [
+      "Allatu",
+      "identified-with",
+      "in a syllabic cuneiform list; indirect",
+      "she is replaced by Allatu, a variant spelling of the name of the Hurrian goddess of the underworld, Allani"
+    ]
+  ],
+  "summary": "Arsay was a goddess of Ugarit in the late Bronze Age, most likely a daughter of Baal and sister of Pidray and Tallay. Her role is uncertain: she has been linked with water and the underworld, but neither link is proven.",
+  "notes": [
+    "No desc file. The article is uncertain about her sphere and parentage; hedges kept."
+  ]
+}

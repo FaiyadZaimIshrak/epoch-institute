@@ -1,0 +1,53 @@
+{
+ "name": "Juno",
+ "tradition": "roman",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Juno was the Roman queen of the gods and the goddess of marriage, who watched over Rome.",
+ "info": "Juno is a Roman goddess, protector and counsellor of the state, sister and wife of Jupiter, goddess of marriage and women, and a member of the Capitoline Triad with Jupiter and Minerva.",
+ "facts": {
+  "domains": "marriage; women and childbirth; protection of the state; youth and vital force; kingship and war",
+  "symbols": "peafowl; goatskin cloak; diadem",
+  "parents": "Saturn and Ops; at Praeneste, Fortuna Primigenia",
+  "consorts": "Jupiter",
+  "children": "Mars; Vulcan; Bellona; Lucina; Juventas",
+  "centres": "Capitoline Hill; Lanuvium; Falerii; Tibur; Veii; Carthage (as Juno Caelestis)",
+  "equivalents": "Hera (Greek); Uni (Etruscan)"
+ },
+ "t": [
+  "Juno was patron goddess of Rome and of marriage, and the Romans called her Regina, queen.",
+  "Her many epithets, among them Lucina, Moneta, Sospita and Caprotina, show her roles in fertility, war and kingship.",
+  "She was worshipped in many towns across Italy, and at Carthage she merged with the goddess Tanit as Juno Caelestis."
+ ],
+ "dyk": "In five Latin towns a month of the year was named after Juno, and many people think the best time to marry is June, the month named after her.",
+ "sections": {
+  "who": "<p>Juno is a goddess in the ancient Roman religion, the protector and special counsellor of the state. She equates to Hera, queen of the gods in Greek mythology and a goddess of marriage. As patron goddess of Rome and the Roman Empire she was called Regina, Queen, and with Jupiter and Minerva she belongs to the Capitoline Triad centred on the Capitoline Hill. Her sacred animal is the peafowl. She was often shown armed and wearing a goatskin cloak, a feature taken from Athena, and also wore a diadem. Her Etruscan counterpart is Uni. Her theology is one of the most complex and disputed in Roman religion, and scholars have read her name as linked to youth, vital force and renewal.</p>",
+  "family": "<p>Juno is the daughter of Saturn and Ops, the sister and wife of Jupiter, and the mother of Mars, Vulcan, Bellona, Lucina and Juventas. At Praeneste, Jupiter and Juno are shown as twin infants nursed by Fortuna Primigenia, so that the divine pair there have a mother, though an inscription of 1882 calls Fortuna the daughter of Jupiter. Scholars have also argued that every woman had her own juno, as every man had his genius.</p>",
+  "stories": "<p>The festival of the Nonae Caprotinae recalls a story set after the Gallic sack of Rome. The Latin leader Livius Postumius asked that the wives and daughters of prominent Roman families be handed over as hostages. A slave girl named Philotis, or Tutela, proposed that she and other slave girls go to the Latin camp disguised as those women. They seduced and fed the Latins until they slept, stole their swords and signalled the Romans with a lit branch from a wild fig tree; the Romans then killed their sleeping enemies, and the women were rewarded with freedom and a dowry. In literature Juno is the main opposing force in Virgil's Aeneid, a cruel goddess who supports first Dido and then Turnus against Aeneas. Ovid explains why the peacock is sacred to her.</p>",
+  "worship": "<p>Her festivals fell mostly on the first day of a month. The Matronalia on 1 March honoured Juno Lucina, she who brings children into light. Juno Moneta was honoured on 1 June, Juno Regina on 1 September and on 13 September as Juno Regina Capitolina, and Juno Sospita, the Saviour, on 1 February. The Nonae Caprotinae fell in July. Juno Curitis, the spearholder, was worshipped at Falerii and Tibur, and Juno Seispes Mater Regina at Lanuvium, where the Roman consuls had sacrificed to her since 388 BCE. Her Veian image was brought to Rome by evocatio. In North Africa she merged with the indigenous goddess Tanit, and her temple at Carthage was one of the biggest holy sites of the Roman Empire.</p>",
+  "depiction": "<p>Her warlike side is clear in her attire: she is often shown armed and in a goatskin cloak, borrowed from Athena's aegis. She also wears a diadem. Her sacred animal is the peafowl.</p>",
+  "legacy": "<p>Ovid and Virgil give her a central place in Roman poetry. Boccaccio included her in De Mulieribus Claris, and Shakespeare briefly uses her as a masque character in The Tempest. In spaceflight, NASA named its probe to Jupiter Juno in 2011, after the god's wife in mythology.</p>"
+ },
+ "relations": [
+  ["Saturn", "parent", "", "A daughter of Saturn and Ops, she is the sister and wife of Jupiter"],
+  ["Ops", "parent", "", "A daughter of Saturn and Ops, she is the sister and wife of Jupiter"],
+  ["Jupiter", "sibling", "", "she is the sister and wife of Jupiter"],
+  ["Jupiter", "spouse", "", "she is the sister and wife of Jupiter"],
+  ["Mars", "child", "", "the mother of Mars, Vulcan, Bellona, Lucina and Juventas"],
+  ["Vulcan", "child", "", "the mother of Mars, Vulcan, Bellona, Lucina and Juventas"],
+  ["Bellona", "child", "", "the mother of Mars, Vulcan, Bellona, Lucina and Juventas"],
+  ["Lucina", "child", "", "the mother of Mars, Vulcan, Bellona, Lucina and Juventas"],
+  ["Juventas", "child", "", "the mother of Mars, Vulcan, Bellona, Lucina and Juventas"],
+  ["Hera", "identified-with", "", "She equates to Hera, queen of the gods in Greek mythology"],
+  ["Uni", "identified-with", "Etruscan", "Her Etruscan counterpart is Uni"],
+  ["Fortuna Primigenia", "parent", "Praeneste", "have a mother who is the primordial goddess Fortuna Primigenia"],
+  ["Tanit", "identified-with", "North Africa", "she was merged with the indigenous Goddess Tanit"]
+ ],
+ "summary": "Juno is the Roman goddess of marriage and women and the protector of the state, sister and wife of Jupiter and equal of Hera. She was worshipped as Regina, Lucina, Moneta and Sospita in towns across Italy, and in North Africa she merged with Tanit.",
+ "notes": ["The article gives two accounts of her mother: Ops (as Saturn's daughter) and Fortuna Primigenia at Praeneste, where the same inscription of 1882 reverses it by calling Fortuna Jupiter's daughter.", "The article gives Nonae Caprotinae both on 5 July and 7 July: the text prints neither date alone.", "The article is inconsistent on whether the name Juno ever links to Jove or to iuven-; it prefers iuven- (Wissowa)."]
+}

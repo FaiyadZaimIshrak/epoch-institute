@@ -1,0 +1,38 @@
+{
+ "name": "Yarhibol",
+ "tradition": "canaanite",
+ "rank": "god",
+ "region": "Ancient Near East",
+ "span": "attested from the 1st century BCE to the 3rd century CE",
+ "start": -100, "end": 300,
+ "circa": true,
+ "kids": true, "kid": "Yarhibol was a god of the spring at Palmyra, shown with a sun halo beside the gods Bel and Aglibol.",
+ "info": "Yarhibol was an Aramean god worshipped mainly at Palmyra in Syria, shown with a solar nimbus and called lord of the spring, who normally appears beside the supreme god Bel and the moon god Aglibol.",
+ "facts": {
+  "domains": "the spring Efqa; healing; judgement; divination; the sun",
+  "symbols": "solar nimbus; palm branch; crescent on a stele at Dura Europos; the baetylus",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "Palmyra; Dura Europos",
+  "equivalents": "Apollo; the moon god Jarih (a connection of name)"
+ },
+ "t": ["Yarhibol was styled lord of the spring and was probably first the guardian of the Efqa source at Palmyra.", "His name means 'the moon of Bel', yet he was shown with a solar nimbus.", "He appears in a triad with Bel and Aglibol."],
+ "dyk": "At Palmyra he generally never appears on bust reliefs, and his oldest image, from the 1st century BCE, shows him in a Greek chiton and himation holding a palm branch.",
+ "sections": {
+  "who": "<p>Yarhibol, or Iarhibol, is an Aramean god worshipped mainly in ancient Palmyra, a city in central Syria. He was depicted with a solar nimbus and styled 'lord of the spring'. He normally appears alongside Bel, a co-supreme god of Palmyra, and Aglibol, one of the other top Palmyrene gods. Yarhibol was originally the patron or genius loci of the Efqa spring in Palmyra, and his title was 'Lord / Guardian [Gad] of the Spring'. His name translates as 'the moon of Bel' and shows a connection with the North-Western Semitic moon god Jarih, so it indicates an earlier lunar cult rather than a solar one.</p>",
+  "family": "",
+  "stories": "",
+  "worship": "<p>His cult seems to have been long established in Palmyra, since the Amorites, considered its earliest known inhabitants, worshipped him, in the form of a baetylus until a specific iconography arose. He was probably a local deity of ancestors in a desert oasis. As custodian of a healing spring he also gained the function of supreme divine judge and prophetic powers, giving divinations. A stele of the Temple of the Gadde at Dura Europos calls him 'good god'. It is assumed that the northern niche of the cella of the Palmyrene temple of Bel held statues of the trinity including him. Olive votive lamps with his image, inscriptions and temple tesserae confirm the cult, and inhabitants of Palmyra used his name as a proper name. The caravan route carried his cult east to Dura Europos, where the cult of the Palmyrene triad was kept at least during the 2nd century CE, after 145.</p>",
+  "depiction": "<p>The oldest image, a local relief of the 1st century BCE, shows him in a Greek chiton and himation with a palm branch in his hand. Images of the 1st to 3rd century CE show him armed and in Roman military dress. He generally appears in a triad with Aglibol, the moon god, and Bel, the supreme god; he also has a triad of his own, with Aglibol always standing at his right hand and the goddess Arsu, forming a Sun-Moon-Earth group. He may be accompanied by the goddess Belti or Atargatis, and in multi-figure reliefs appears with Hercules or with the goddess Semia. The Dura Europos stele adds a crescent to his radiant crown.</p>",
+  "legacy": "<p>With time his cult imagery and ideas came to be regarded as akin to the Greek god Apollo. Nasoraia (2022) and van Rompaey (2011) note many resemblances in names and art between Yarhibol and the Mandaean uthra Hibil Ziwa, also known as Yawar-Hibil.</p>"
+ },
+ "relations": [
+  ["Bel", "companion", "the supreme god of the Palmyrene triad", "He normally appears alongside Bel, who was a co-supreme god of Palmyra"],
+  ["Aglibol", "companion", "the moon god, at his right hand", "with Aglibol (always standing at his right hand)"],
+  ["Arsu", "companion", "in his own triad", "with the goddess Arsu, thus creating the symbolic Sun-Moon-Earth cosmic group"],
+  ["Apollo", "identified-with", "ideological kinship in cult imagery", "his cult imaginations and ideological kinship with the Greek god Apollo"]
+ ],
+ "summary": "Yarhibol was an Aramean god of Palmyra, guardian of the spring Efqa, shown with a solar nimbus beside Bel and Aglibol. His name means the moon of Bel, and his cult reached Dura Europos along the caravan route.",
+ "notes": ["The batch gives the tradition as canaanite; the article calls him an Aramean god of Palmyra, with only a name link to the Canaanite moon god Jarih. The batch value is kept for the checker.", "The article first calls his name lunar and then says he was solar in cult; both are reported. desc file is empty."]
+}

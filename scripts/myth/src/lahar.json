@@ -1,0 +1,78 @@
+{
+ "name": "Lahar",
+ "tradition": "mesopotamian",
+ "rank": "god",
+ "region": "Ancient Near East",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Lahar was the Mesopotamian god or goddess of sheep, who argued with the grain goddess Ashnan.",
+ "info": "Lahar was a Mesopotamian deity of flocks, especially sheep, whose gender is debated, best known from the debate poem Lahar and Ashnan and from a different version in the Theogony of Dunnu.",
+ "facts": {
+  "domains": "flocks; sheep; clothing (less commonly)",
+  "symbols": "the ewe",
+  "parents": "Šumugan and the sea, dA.AB.BA (in the Theogony of Dunnu); created by Ea (in a building incantation)",
+  "consorts": "the sea, dA.AB.BA (in the Theogony of Dunnu)",
+  "children": "",
+  "centres": "",
+  "equivalents": "Aya (in a god list); Ninsig (according to Lambert)"
+ },
+ "t": [
+  "Lahar was a Mesopotamian deity of flocks, especially sheep, written with the logogram for \"ewe\".",
+  "Scholars debate whether Lahar was male or female.",
+  "In Lahar and Ashnan, Enlil settles a drunken quarrel between the sheep and the grain goddess in favour of grain."
+ ],
+ "dyk": "In the Theogony of Dunnu, Lahar kills his father Šumugan, marries the sea and has a son whose name is damaged.",
+ "sections": {
+  "who": "<p>Lahar was a Mesopotamian deity associated with flocks of animals, especially sheep. His gender is a topic of debate in scholarship, though it is agreed that the name refers to a female deity in a god list from the Middle Babylonian period and to a male one in the myth Theogony of Dunnu. The name was written syllabically as dLa-ḫa-ar or dLa-ḫar, or logographically as dU8, \"ewe\", and derives from Akkadian laḫru, also \"ewe\". The same logogram could write the names of other deities of herding, such as Šunidug, his father Ga'u and Dumuzi's mother Duttur.</p><p>Wilfred G. Lambert argues that the deity should be considered male, since the only evidence for a female Lahar is a god list of the Middle Babylonian period or later and the astronomical compendium MUL.APIN. Frans Wiggermann assumes a female deity, with the Theogony of Dunnu an exception. Lahar was less commonly connected with clothing.</p>",
+  "family": "<p>The text Lahar and Ashnan does not say who created Lahar and Ashnan, though since they come from the Apsu Lambert considered Enki (Ea) a plausible candidate, and a building incantation attributes the creation to Ea. In the Theogony of Dunnu Lahar is the son of Šumugan and the personified sea, dA.AB.BA. He kills his father, marries the sea and has a son whose name is damaged; Wiggermann suggests he is the divine shepherd Gayu.</p><p>Lambert holds that the deity Ninsig of the god list An = Anum, whose name he translates \"lord wool\", is identical with Lahar, though Dina Katz thinks this deity female.</p>",
+  "stories": "<p>The main source is the text Lahar and Ashnan, also called Ewe and Wheat or Debate between Sheep and Grain. After drinking alcohol Lahar starts to bicker with Ashnan over which of them gives humans more useful goods, and the conflict has to be settled by Enlil, who at Enki's suggestion proclaims the grain goddess the winner. According to Markham J. Geller, the passage on the origin of Ashnan and Lahar is directly quoted in the incantation series Udug Hul.</p><p>The Theogony of Dunnu, also called the Harab Myth, is known from a single tablet of the Neo-Babylonian or Achaemenid period which, according to its colophon, was copied from older examples. It probably represents a local tradition about the early days of the world, from a settlement named Dunnu, \"fortified place\". Lambert thought any date between 2000 BCE and 614 BCE plausible, and Wiggermann, because of Hurrian loanwords, assumes it was composed between 1500 BCE and 1350 BCE.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>A god list of the Middle Babylonian period equates Lahar with Aya as the goddess of caring for things, and the astronomical compendium MUL.APIN names a star of the same goddess.</p>"
+ },
+ "relations": [
+  [
+   "Ashnan",
+   "rival",
+   "the grain goddess in the debate Lahar and Ashnan",
+   "Lahar starts to bicker with Ashnan over which one of them provides humans with more useful goods"
+  ],
+  [
+   "Ea",
+   "created-by",
+   "attributed in a building incantation",
+   "The creation of Lahar and Ashnan is also attributed to Ea in a building incantation."
+  ],
+  [
+   "Šumugan",
+   "parent",
+   "the Theogony of Dunnu",
+   "Lahar is a son of Šumugan and the personified sea, dA.AB.BA"
+  ],
+  [
+   "dA.AB.BA",
+   "spouse",
+   "the Theogony of Dunnu, in which she is also his mother",
+   "He subsequently kills his father, marries the sea, and has a son"
+  ],
+  [
+   "Aya",
+   "identified-with",
+   "a god list of the Middle Babylonian period, for the female Lahar",
+   "Lahar is Aya (as the goddess) of caring for things"
+  ],
+  [
+   "Ninsig",
+   "identified-with",
+   "in Lambert's view",
+   "the deity Ninsig known from the god list An = Anum"
+  ]
+ ],
+ "summary": "Lahar was a Mesopotamian deity of flocks and sheep whose gender is disputed. Lahar and Ashnan has the sheep and the grain goddess quarrel until Enlil judges for grain, while the Theogony of Dunnu makes Lahar a son of Šumugan and the sea who kills his father.",
+ "notes": [
+  "Gender: the article says scholars disagree; I used the neutral name and \"it\" avoided. In the Theogony of Dunnu the sea is both Lahar's mother and his wife; both are drawn with their version stated. The Ninsig and Aya identifications are one scholar's (Lambert) and a Middle Babylonian god list respectively."
+ ]
+}

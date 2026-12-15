@@ -1,0 +1,66 @@
+{
+ "name": "Svarozhits",
+ "tradition": "slavic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Svarozhits was a Slavic god of fire and the son of Svarog.",
+ "info": "Svarozhits is a Pan-Slavic god of fire, the son of Svarog, most likely identical with Radegast or its regional variant, and less often identified with Dazhbog.",
+ "facts": {
+  "domains": "fire",
+  "symbols": "",
+  "parents": "Svarog",
+  "consorts": "",
+  "children": "",
+  "centres": "Radogost",
+  "equivalents": "Radegast; Dazhbog (some scholars); Agni (comparison)"
+ },
+ "t": [
+  "Svarozhits is one of the few Pan-Slavic gods.",
+  "His name means \"son of Svarog\", though the suffix may be a diminutive.",
+  "He is most likely identical with Radegast."
+ ],
+ "dyk": "In the Indo-European comparison Agni is born ignited by Indra from the friction of two querns, Heaven and Earth, a motif the Svarozhits tradition is compared with, as the son of Svarog the smith.",
+ "sections": {
+  "who": "<p>Svarozhits (Latin: Zuarasiz, Zuarasici; Old East Slavic Сварожиць) is a Slavic god of fire, son of Svarog. He is one of the few Pan-Slavic gods and is most likely identical with Radegast or its regional variant. The name comes from Svarog with the suffix -its or -ich, generally a patronymic, so it means \"son of Svarog\"; some scholars take the suffix as a diminutive, \"young, little Svarog\".</p>",
+  "family": "<p>The name makes him the son of Svarog, who is often interpreted as the god of sky and as a culture hero, a blacksmith who wields fire. Some researchers identify Svarozhits with Dazhbog, who in the Primary Chronicle is also the son of Svarog. Others do not, citing the Sermon by Saint John Chrysostom, which mentions both; in that case both gods would be brothers, the sons of Svarog, Svarozhits equivalent to Agni and Dazhbog to Surya.</p>",
+  "stories": "",
+  "worship": "<p>Adam of Bremen mentions Radegast as the chief god of Radogost, where earlier sources have Svarozhits as the chief god; according to Helmold, he was the god of the Obotrites. Bruno's mention of St. Maurice, the patron saint of knighthood and armed struggle, in his letter may mean he considered him the Christian equivalent of Svarozhits.</p>",
+  "depiction": "",
+  "legacy": "<p>In Indo-European mythologies there is a special fire deity endowed with male potency, such as Agni or Atar. A Kuyavian folk song of a smith whose forge never lets the fire go out is associated with the motif of Svarozhits as the son of a blacksmith god.</p>"
+ },
+ "relations": [
+  [
+   "Svarog",
+   "parent",
+   "",
+   "is a Slavic god of fire, son of Svarog"
+  ],
+  [
+   "Radegast",
+   "identified-with",
+   "most likely",
+   "he is most likely identical with Radegast or its regional variant"
+  ],
+  [
+   "Dazhbog",
+   "identified-with",
+   "some scholars",
+   "it is also but much less often identified with Dazhbog"
+  ],
+  [
+   "Dazhbog",
+   "sibling",
+   "if distinct (Sermon of John Chrysostom)",
+   "In that case, both gods would be brothers, the sons of Svarog"
+  ]
+ ],
+ "summary": "Svarozhits is a Pan-Slavic god of fire, the son of Svarog. He is most likely the same as Radegast, and some scholars identify him with Dazhbog, while others make the two brothers.",
+ "notes": [
+  "No desc file. The article says both \"he is most likely identical with Radegast\" and in the Svarozhits-Radegast section \"most likely identical\"; consistent. The Kuyavian song is only quoted in Polish in the article; my line is a loose summary of its content: forge and smith, never extinguishing the fire."
+ ]
+}

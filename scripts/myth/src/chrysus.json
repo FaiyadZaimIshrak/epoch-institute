@@ -1,0 +1,53 @@
+{
+ "tradition": "greek",
+ "region": "Europe",
+ "circa": false,
+ "name": "Chrysus",
+ "rank": "god",
+ "span": "",
+ "start": null,
+ "end": null,
+ "kids": true,
+ "kid": "Chrysus was a minor Greek god who stood for gold.",
+ "info": "Chrysus (Ancient Greek: Χρυσός, \"gold\") is a minor god in Greek mythology and the personification of gold, mentioned by Pindar, with a scholium linking gold to Theia and Helios.",
+ "facts": {
+  "domains": "gold",
+  "symbols": "",
+  "parents": "Helios (according to a scholium on Pindar)",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Chrysus is the personification of gold.",
+  "Pindar calls gold a child of Delos."
+ ],
+ "dyk": "A scholium on Pindar says that Helios the Sun was born of Theia, and gold of Helios.",
+ "sections": {
+  "who": "<p>Chrysus (Ancient Greek: Χρυσός, romanized: Khrusos, lit. \"gold\") in Greek mythology is a minor god and the personification of gold.</p>",
+  "family": "<p>Pindar wrote that gold is a child of Delos, father of metals. In his Isthmian Odes he addressed Theia, the \"mother of the Sun\". A scholium on those lines says that Helios was born of Theia, and gold of Helios, which suggests a special connection of Theia, the goddess of sight and brilliance, with gold as the mother of Helios the Sun.</p>",
+  "stories": "<p>Pindar mentions Chrysus in a fragment: gold is a child of Delos, neither moth nor rust devours it, but the mind of man is devoured by this supreme possession. In the Isthmian Odes he wrote that for the sake of Theia men honour gold as more powerful than anything else.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Helios",
+   "parent",
+   "scholium on Pindar",
+   "ἐκ δὲ Ἡλίου ὁ χρυσός"
+  ],
+  [
+   "Delos",
+   "parent",
+   "Pindar, Fragment 222",
+   "Gold is a child of Delos father of metals"
+  ]
+ ],
+ "summary": "Chrysus is the minor Greek god who personifies gold. Pindar calls gold a child of Delos, and a scholium on his Isthmian Odes derives gold from Helios, born of Theia.",
+ "notes": [
+  "Pindar gives gold as child of Delos; the scholium gives it as from Helios: two versions kept apart."
+ ]
+}

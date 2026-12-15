@@ -4755,6 +4755,58 @@ plan something to increase clicks for the website." Answers: a permanent invite,
     a second source before a state text is changed. Three were checked the same day and the page was right each time: the Portuguese article records 31 death sentences and several executions after the Confederation of the Equator, Yaqub Spata's own article his capture and execution in 1416, and British New Guinea kept its name under Australian rule until Papua in 1906. Most of the other notes are not contradictions: our page says more than the article.
 - scripts/tests/main-pages.js checks the box on every profiled entry and the longer text on every pilot state.
 
+## Mythology (/mythology/, /god/, 13-15 Dec 2026; plan C:\Users\OMEN 16\.claude\plans\1-theme-ideas-for-functional-squid.md)
+The user: "pantheon of all myths, their page will have the family tree, or relation tree. and separate pages for their
+gods, and the relevant entries to explain them … all mythologies, and their generic explanations, and their gods, and
+demigods". Their answers: the name Mythology; a full page for every god; "all traditions, including gnosticism, and all
+gods and demigods. no selectiveness. dataset needs to be complete"; linked from the Ideas menu only. Later: "A mythology
+has gods, events, places, beings … prophets, demigods, and certain mortals. I want their entries and their relation to be
+made clear", and "include satan, angels" (a tradition of its own, Angels and Demons: Abrahamic angels, demons and jinn,
+each text named; God, the prophets, saints and biblical episodes stay out).
+- **Two kinds:** `mythology` (/mythology/<tradition>: sections sources, cosmos, pantheon, heroes, stories, legacy; facts
+  people, texts, chief, afterlife; 58 pages, merged by merge-kinds.js into the public data) and `deity` (/god/<slug>:
+  sections who, family, stories, worship, depiction, legacy; ranks primordial, god, goddess, titan, giant, demigod, hero,
+  spirit, angel, demon, being). The 6,186 gods are NOT in shared-data.js: scripts/myth/merge-deities.js writes
+  scripts/myth/deities.js (DEITIES, DEITY_INFO, DEITY_PROFILES, DEITY_GLANCE, DEITY_FACTS, DEITY_RELATIONS, MYTH_TRADITIONS;
+  24 MB), read only by generator.html (which adds them to EMPIRES in memory) and the builder ($PROFURL, $PROFSLUG).
+  Figures of rank "mortal" get no page: scripts/myth/mortals.json, for entries.
+- **The ledger:** scripts/myth/ledger.tsv (tradition, title, item, editions, classes, slug, state: written, entry, skip with
+  its reason, open), rebuilt by scripts/myth/harvest.js ledger from Wikidata, Wikipedia's category trees and public-domain
+  reference works; scripts/myth/ledger-manual.tsv (title TAB tradition|x) and ledger-add.tsv are the editor's;
+  traditions.tsv names each tradition's page (Gnosticism's is "Gnostic mythology": the religion profile Gnosticism stays);
+  12 rows are open on purpose (W/editor-todo.md says why each is held). The work folder W is
+  %LOCALAPPDATA%\epoch-tools\myth (articles, waves, gather.js, the editor's tools and notes).
+- **Pages:** one Sonnet writer per batch with scripts/myth/DEITY-GUIDE.md (traditions MYTHOLOGY-GUIDE.md): stories as their
+  sources tell them, versions side by side and attributed, living traditions in the present tense, no miracle stated as
+  fact or denied; every relation carries the article's words. scripts/myth/check-deities.js; gather.js copies clean pages
+  into scripts/myth/src. A thin article makes a short page; an empty section is left out.
+- **Trees:** scripts/myth/pantheon-tree.js (PT.ego, PT.whole, PT.ties, PT.all; read by generator.html and Node) draws a
+  god's branch and a tradition's genealogy as inline SVG, a second version dashed and named; pantheon.js lights a figure's
+  relatives. A version holding "not the …" keeps a namesake apart.
+- **Entries (9,772):** scripts/myth/make-entries.js gives every god without one its entry (5,898; 295 take the entry that
+  existed, found by name or by its Wikidata item: Odin's is "woden", Shamash's "utu", via self.tsv) and every mortal one
+  (1,693; 701 have their other sections as the entry's longer text, W/mortal-more.js). A description adds a sentence only
+  when most of its words are new (the page's info and first section often say one thing twice). Link patterns only for
+  names of two words or more that mean nothing else. The terms (2,177 events, places, objects, texts, beings, terms;
+  wave myth-terms) came from W/terms: scripts/myth/terms.js counts what the pages link, readers sorted 7,812 candidates,
+  Sonnet writers wrote from one article each; prep.js drops a term that is a god page (same article or item) and gives
+  link names only where a name cannot mean anything else (BLOCK and LOWOK lists; pcount.js counts the matches first).
+  Wave myth-beings: ghoul, nephilim, ifrit, angels in Islam. W/rebuild-entries.sh redoes all of it from the files as
+  committed. W/wd-rows.js gave every one its article and item ("editor" rows of entry-wikidata.tsv and the manual file).
+- **Emblems and posters:** a god takes one of 26 letter monograms (logos/_letter-A.png …; generator.html mythLetter,
+  logoName), a tradition its initial; both kinds use default.jpg as their share poster for now. make-emblems.js takes
+  name=glyph.
+- **Links:** the tradition pages are link-scanned like any profile (18 exclusions read from the scan: Ras Shamra, Santiago
+  Atitlán, the Caste War, Oxford University Press, Carl Sagan as Zagan, New Britain, Aisha Qandisha …). The god pages have
+  NO gold links in their text yet: link-scan.js reads only shared-data.js, and 6,186 pages through it would take most of
+  a day. Their trees and "Other ties" link the figures. A fast scan for the gods is the next round.
+- **Wiring:** Ideas menu "Mythology" (Movements moved to the footer's Ideas column, FOOT_MORE), .htaccess and both folders'
+  .htaccess, deploy.sh PROFILES, $PROF and $FOLDERS, check-site, split-css, shared-nav (passport, Next to read, Listen,
+  Kids note "hard parts" on pages not for children), the crawl tools, make-mythology-indexes.js (/mythology/ by region,
+  /god/ A to Z with rank buttons). regen-profiles.ps1 now writes each slice as it comes and runs to the end of the list
+  (it had stopped at 2,000 profiles and held every page in one string). scripts/tests/mythology.js.
+- Still to do: gold links on the god pages; pictures (the gods' entries have none); posters; the 12 open ledger rows.
+
 ## Pages the Epoch Battles game waits for (wave eb1, 11 Dec 2026)
 The game in E:\epoch-battles links every item to a page of the site, and its tools/import-institute.mjs writes
 institute-backlog.md: the works and buildings it wants that the site lacks, and works whose entry has no date (it takes a

@@ -1,0 +1,66 @@
+{
+ "name": "Polemos",
+ "tradition": "greek",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Polemos was the Greek spirit of war, who appears in plays and in the writings of philosophers.",
+ "info": "Polemos was a Greek daemon, the divine personification of war, known not from cult or myth but from allegory, comedy and philosophy, including the pre-Socratic thinker Heraclitus.",
+ "facts": {
+  "domains": "war",
+  "symbols": "",
+  "parents": "",
+  "consorts": "Hubris (in an Aesop fable)",
+  "children": "Alala (according to Pindar)",
+  "centres": "",
+  "equivalents": "Bellum (Roman counterpart)"
+ },
+ "t": [
+  "Polemos was a daemon, the personification of war.",
+  "No cult practices or myths are known for him.",
+  "Heraclitus called Polemos \"both the king and father of all\"."
+ ],
+ "dyk": "In Aristophanes' Peace, Polemos threatens to grind the cities of Greece in a mortar, but puns on their names make it sound as if he is preparing a relish for a feast.",
+ "sections": {
+  "who": "<p>Polemos or Polemus, \"war\", was a daemon in Greek mythology, a divine personification or embodiment of war. No cult practices or myths are known for him, and as an abstract representation he figures mainly in allegory and philosophical discourse. His Roman counterpart was Bellum.</p>",
+  "family": "<p>Pindar says that Polemos is the father of Alala, goddess of the war-cry. According to Quintus Smyrnaeus, he was the brother of the war goddess Enyo. In Aesop's fable \"War and his Bride\", told by Babrius, Polemos drew Hubris as his wife in a marriage lottery.</p>",
+  "stories": "<p>In the fable, he has become so fond of Hubris that the two are now inseparable, and Babrius warns that after her War will straightway be at hand. In Aristophanes' Acharnians, Polemos is banned from parties for burning vineyards, emptying the wine and disrupting the singing.</p><p>In the prologue of Aristophanes' Peace he makes a brief speaking appearance. With Tumult (Kudoimos) as his henchman, he has buried Peace under stones in a cave, and announces that he will grind all the cities of Greece in a mortar. A series of puns on the names of the cities undermines the threat. He withdraws to the \"house of Zeus\" and does not reappear. The scenario seems to be an original invention of Aristophanes.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>The pre-Socratic philosopher Heraclitus described Polemos as \"both the king and father of all\", with the capacity to bring all into existence and to annihilate. The fragment leaves it unclear whether Heraclitus thought of Polemos as an abstraction, a god or a generalisation of war. Heidegger interpreted the polemos of Heraclitus as the principle of differentiation or \"setting apart\".</p>"
+ },
+ "relations": [
+  [
+   "Alala",
+   "child",
+   "Pindar",
+   "Pindar says that Polemos is the father of Alala, goddess of the war-cry"
+  ],
+  [
+   "Enyo",
+   "sibling",
+   "Quintus Smyrnaeus",
+   "According to Quintus Smyrnaeus, Polemos was the brother of the war goddess Enyo"
+  ],
+  [
+   "Hubris",
+   "spouse",
+   "Aesop's fable, told by Babrius",
+   "Polemos drew Hubris (insolent arrogance) as his wife in a marriage lottery"
+  ],
+  [
+   "Bellum",
+   "identified-with",
+   "Roman counterpart",
+   "The Roman counterpart of this figure was Bellum"
+  ]
+ ],
+ "summary": "Polemos was a Greek daemon, the personification of war, for whom no cult or myth is known. He appears in Pindar, Aesop's fable, Aristophanes' comedies and the philosophy of Heraclitus.",
+ "notes": [
+  "The article does not say whether Heraclitus meant a god or an abstraction."
+ ]
+}

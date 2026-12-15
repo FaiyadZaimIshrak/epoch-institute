@@ -1,0 +1,41 @@
+{
+ "name": "Chaac",
+ "tradition": "maya",
+ "rank": "god",
+ "region": "Americas",
+ "span": "attested in Classic period Maya sources; honoured by some Maya today",
+ "start": null, "end": null,
+ "circa": false,
+ "kids": true, "kid": "Chaac is the Maya god of rain, who strikes the clouds with a lightning axe to make thunder and rain.",
+ "info": "Chaac, also spelled Chac or Chaahk, is the Maya god of rain and abundance, who with his lightning axe strikes the clouds to cause thunder and rain; he is both one and manifold.",
+ "facts": {
+  "domains": "rain; lightning; abundance; agriculture",
+  "symbols": "lightning axe (K'awiil); shield; reptilian scales; long pendulous nose; shell ear ornament; ocellated turkey; frogs",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "Chichen Itza (title of a king, Late Postclassic Yucatec tradition)",
+  "equivalents": "Tlaloc (Aztec); Cocijo (Zapotec)"
+ },
+ "t": ["Chaac is the Maya god of rain and abundance, striking the clouds with a lightning axe.", "Four Chaacs stand at the cardinal directions, each in its colour: red east, white north, black west, yellow south.", "Classic kings impersonated the rain deity, and Yucatec farmers still hold the Ch'a Cháak ceremony to ask for rain."],
+ "dyk": "In the Late Postclassic Yucatec tradition, Chac Xib Chaac, the rain deity of the east, was also the title of a king of Chichen Itza.",
+ "sections": {
+  "who": "<p>Chaac, also spelled Chac or, in Classic Mayan, Chaahk, is the Maya god of rain and abundance. With his lightning axe he was believed to strike the clouds, causing them to produce thunder and rain. Like other Maya gods, he is both one and manifold: four Chaacs belong to the cardinal directions and wear their colours, red for the east, white for the north, black for the west and yellow for the south, with a fifth colour, green, for the centre. In sixteenth-century Yucatán the Chaac of the east was called Chac Xib Chaac, Red Man Chaac. Contemporary Yucatec Maya farmers distinguish many more aspects of rain and cloud and personify them as hierarchically ordered rain deities. The rain deities had human counterparts, the rainmakers, who needed initiation by them.</p>",
+  "family": "<p>In some versions of the Qʼeqchiʼ myth of Sun and Moon, the rain deity Choc, Cloud, is the brother of Sun. In Tzotzil mythology the rain deity also appears as the father of nubile women representing maize and vegetables.</p>",
+  "stories": "<p>The rain deity is a patron of agriculture. A well-known myth involving the Chaacs, or related rain and lightning deities, tells of the opening of the mountain where the maize was hidden; Classic period sources suggest Chaac was the god who opened it with his lightning axe, K'awiil. In some versions of the Qʼeqchiʼ myth the rain deity and his brother Sun together defeat their aged adoptive mother and her lover; later Chaac commits adultery with his brother's wife and is punished, and his tears of agony give rise to the rain. In other versions he pursues the fleeing Sun and Moon in warlike fury, attacking them with lightning bolts. In some mythologies water and clouds form within the Earth, in caves and cenotes, and are carried into the sky by deities such as Chaac.</p><p>Of his role in Classic narrative little is known. He is present at the resurrection of the Maya maize god from the carapace of a turtle, and with the skeletal Death God, God A, he appears to preside over an initiate's ritual transformation into a jaguar.</p>",
+  "worship": "<p>The Yucatec Chʼa Cháak ceremony for asking rain centres on a ceremonial banquet for the rain deities, with four boys, one for each cardinal point, acting and chanting as frogs. Rituals at the cenotes of Yucatán in the sixteenth century also asked for rain and crops. The ocellated turkey, yuum kuuts, is associated with the deity; one is hunted each year and sacrificed so that its blood can be offered to the fields in hope of a good harvest. The Chorti Maya keep folklore of rain-making in which rain deities strike rain-carrying snakes with their axes.</p><p>Chaac continues to hold importance for some Maya groups in Mexico. In 2024 a statue of the Greek god Poseidon at Progreso, Yucatán, caused controversy among locals who found it offensive to their beliefs in Chaac.</p>",
+  "depiction": "<p>Chaac is usually depicted with a human body showing reptilian or amphibian scales and a non-human head with fangs and a long, pendulous nose; in the Classic style a shell serves as his ear ornament. He often carries a shield and a lightning axe, which is personified by a closely related deity, K'awiil, called Bolon Dzacab in Yucatec. A large part of the Dresden Codex is dedicated to the Chaacs, their locations and activities. In the Classic period the king often impersonated the rain deity or a related rain serpent, and the rain deity's warlike fury is emphasised: the king is then shown carrying war implements and taking prisoners.</p>",
+  "legacy": "<p>Chaac corresponds to Tlaloc among the Aztecs and Cocijo among the Zapotecs, and the Classic Chaac sometimes shows features of the Central Mexican precursor of Tlaloc at Teotihuacan. In the Dresden Codex the Chaacs stand in an intimate relationship with the Bacabs and the aged goddess Ixchel, and Bishop Diego de Landa combines the four Chaacs with the four Bacabs and Pauahtuns into one concept.</p>"
+ },
+ "relations": [
+  ["Tlaloc", "identified-with", "Aztec", "Chaac corresponds to Tlaloc among the Aztecs and Cocijo among the Zapotecs."],
+  ["Cocijo", "identified-with", "Zapotec", "Chaac corresponds to Tlaloc among the Aztecs and Cocijo among the Zapotecs."],
+  ["K'awiil", "companion", "", "the axe being personified by a closely related deity, K'awiil"],
+  ["Ixchel", "companion", "Dresden Codex", "the intimate relationship existing between the Chaacs, the Bacabs, and the aged goddess, Ixchel"],
+  ["Bacabs", "companion", "Dresden Codex", "the intimate relationship existing between the Chaacs, the Bacabs, and the aged goddess, Ixchel"],
+  ["Death God (God A)", "companion", "Classic period", "Together with the skeletal Death God (God A), Chaahk also appears to preside"],
+  ["Sun", "sibling", "Qʼeqchiʼ", "Later, Chaac commits adultery with his brother's wife and is duly punished"]
+ ],
+ "summary": "Chaac is the Maya god of rain and abundance, who strikes the clouds with a lightning axe. He is one and manifold, with four directional Chaacs, and Classic kings impersonated him. Rain ceremonies for him continue among some Yucatec Maya today.",
+ "notes": ["desc says he was especially important in the Puuc region and names the masks at Uxmal and Kabah; the article does not, so these are left out. desc's rain ceremonies today agree with the article's Ch'a Cháak.", "In the Q'eqchi' myth the article names Choc as the brother of Sun and then says Chaac commits adultery with his brother's wife, which treats Chaac and Choc as the same god; the sibling relation follows the second sentence."]
+}

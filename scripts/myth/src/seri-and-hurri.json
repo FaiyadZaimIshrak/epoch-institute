@@ -1,0 +1,67 @@
+{
+  "name": "Šeri and Ḫurri",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the Old Babylonian period",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Šeri and Ḫurri were two divine bulls who pulled the chariot of the Hurrian storm god Teššub.",
+  "info": "Šeri and Ḫurri were a pair of theriomorphic Hurrian gods, the divine bulls who pulled the chariot of the weather god Teššub, later taken up by the Hittites and, in Mesopotamia, associated with Adad.",
+  "facts": {
+    "domains": "the chariot of the weather god; mediation (Šeri)",
+    "symbols": "bulls",
+    "parents": "",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": "in Mesopotamia associated with Adad; Tilla is the second bull in the Song of Ullikummi"
+  },
+  "t": [
+    "They almost always appear together and were believed to pull the chariot of Teššub.",
+    "Šeri could act alone as a mediator between petitioners and his master, but no known source gives Ḫurri an individual role.",
+    "The Hittites took them into their pantheon, and in Assyria Adad-nirari I is credited with their formal introduction."
+  ],
+  "dyk": "In a Hittite curse formula (KUB 7.60) the city of an enemy is turned into a pasture on which Šeri and Ḫurri will eternally graze to prevent its rebuilding.",
+  "sections": {
+    "who": "<p>Šeri and Ḫurri were a pair of theriomorphic Hurrian gods who almost always appear together in known sources. They were believed to pull the chariot of Teššub, the Hurrian weather god, and were regarded as his divine bulls. They were regarded as benevolent deities, and in a single text are jointly called šinurḫina, \"the two righteous ones\". Šeri could also function on his own as a deity mediating between petitioners and his master, but no individual role was ever assigned to Ḫurri.</p><p>It has been proposed that their names might be translated as \"morning\"/\"day\" and \"evening\"/\"night\"; Volkert Haas instead etymologised them as \"guardian of the throne\" and \"irrigator\", but no proposal found universal acceptance.</p>",
+    "family": "<p>They are the bulls of Teššub and belong to his circle. In offering lists they are typically followed by Ḫazzi and Namni, two mountain gods also counted among the members of Teššub's entourage. According to Alfonso Archi, the first references to two bulls drawing the chariot of a weather god come from Ebla, and it is possible that Šeri and Ḫurri were only the Hurrian names of preexisting figures from the circle of Hadda of Halab.</p>",
+    "stories": "<p>In the Kumarbi Cycle, known from Hittite translations, they appear as allies of Teššub. In the Song of Kumarbi, Šeri tells Teššub to abstain from cursing certain deities, with Ea singled out; because of incomplete preservation it is not known whether Ea is a neutral party or a particularly dangerous opponent. In the Song of Ullikummi, when Teššub decides to fight the stone giant, he orders his brother Tašmišu to anoint the horns of Šeri after bringing the bull from his pasture; the second bull is called Tilla in this myth.</p>",
+    "worship": "<p>They commonly appear in Hurrian religious texts such as offering lists and oaths, and songs sung in their honour are known. The oldest theophoric names invoking Šeri, such as Šeriš-adal (\"Šeri is strong\"), come from Upper Mesopotamia in the Old Babylonian period, and Ḫurri appears in names from Nuzi, though less commonly.</p><p>The Hittite Empire incorporated them into its pantheon alongside Teššub. In a prayer of Muwatalli II, Šeri acts as a mediator for the king before the divine assembly, and in other texts both bulls accompany kings in battle and might have functioned as royal tutelary deities. A ritual text from Emar mentions them alongside Allani, Mušītu, Ḫazzi and Namni.</p><p>In Babylonia and Assyria they came to be incorporated into the Mesopotamian pantheon, associated with Adad. Beate Pongratz-Leisten credits Adad-nirari I with their formal introduction to the Assyrian state pantheon. They first appear in a Middle Assyrian coronation ritual, and later among the deities worshipped in the temple of Adad in Assur. In the god list An = Anum, Šeri is named with Māgiru as one of the two bulls of Adad.</p>",
+    "depiction": "<p>Depictions of a weather god in a chariot drawn by two bulls are well attested in the art of northern Syria and Anatolia. At Yazılıkaya, Šeri and Ḫurri might be depicted next to Teššub and his family, though this is not universally accepted; two bull-like figures from the site (reliefs 28 and 29) are partly anthropomorphic and are not regarded as plausible depictions of them. Possible depictions have also been identified on an orthostat relief from Malatya and on the golden bowl of Hasanlu.</p>",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Teššub",
+      "servant-of",
+      "Hurrian texts; they pull his chariot",
+      "They were regarded as the divine bulls of Teššub, the Hurrian weather god."
+    ],
+    [
+      "Adad",
+      "servant-of",
+      "Mesopotamian reception",
+      "in Mesopotamia they instead came to be associated with Adad"
+    ],
+    [
+      "Ḫazzi",
+      "companion",
+      "offering lists",
+      "Ḫazzi and Namni, two mountain gods also counted among the members of Teššub's entourage"
+    ],
+    [
+      "Namni",
+      "companion",
+      "offering lists",
+      "Ḫazzi and Namni, two mountain gods also counted among the members of Teššub's entourage"
+    ]
+  ],
+  "summary": "Šeri and Ḫurri were two Hurrian bull gods who pulled the chariot of the weather god Teššub. The Hittites adopted them, and in Mesopotamia they came to be associated with Adad.",
+  "notes": [
+    "No desc file for this batch.",
+    "Rank set to god; they are theriomorphic gods of the Hurrian pantheon."
+  ]
+}

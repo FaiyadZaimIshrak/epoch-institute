@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Atra-Hasis: Akkadian epic — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Atra-Hasis is an Akkadian epic, dated to the 18th century BCE, named for its protagonist, the priest Atra-Hasis ('exceedingly wise').">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://the-epoch-institute.org/encyclopedia/atra-hasis">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Atra-Hasis: Akkadian epic — The Epoch Institute">
+<meta property="og:description" content="Atra-Hasis is an Akkadian epic, dated to the 18th century BCE, named for its protagonist, the priest Atra-Hasis ('exceedingly wise').">
+<meta property="og:url" content="https://the-epoch-institute.org/encyclopedia/atra-hasis">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Encyclopedia","item":"https://the-epoch-institute.org/encyclopedia/"},{"@type":"ListItem","position":3,"name":"A","item":"https://the-epoch-institute.org/encyclopedia/browse/a-39"},{"@type":"ListItem","position":4,"name":"Atra-Hasis"}]},{"@type":"Article","headline":"Atra-Hasis","description":"Atra-Hasis is an Akkadian epic, dated to the 18th century BCE, named for its protagonist, the priest Atra-Hasis ('exceedingly wise').","url":"https://the-epoch-institute.org/encyclopedia/atra-hasis","mainEntityOfPage":"https://the-epoch-institute.org/encyclopedia/atra-hasis","inLanguage":"en-GB","dateModified":"2026-12-15","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"CreativeWork","name":"Atra-Hasis","alternateName":["Atrahasis","Atra-ḫasīs"],"sameAs":["https://en.wikipedia.org/wiki/Atra-Hasis","https://www.wikidata.org/wiki/Q757719"]}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body data-nav="encyclopedia">
+
+<main id="main" class="enc-page ref-page">
+<div class="enc-wrap">
+<nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/encyclopedia/">Encyclopedia</a></li><li><a href="/encyclopedia/browse/a-39">A</a></li><li aria-current="page">Atra-Hasis</li></ol></nav>
+<article class="enc-article">
+<header><p class="enc-kicker">Work / monument · text</p><h1 class="enc-title">Atra-Hasis</h1><p class="enc-meta"><span class="dates">18th century BCE</span> · <a href="/centuries/18th-century-bce">18th century BCE</a> · Also known as Atrahasis, Atra-ḫasīs · In <a href="/worlds/mesopotamian">the Mesopotamian World</a></p></header>
+<div class="enc-body"><p class="enc-desc">Atra-Hasis is an Akkadian epic, dated to the 18th century BCE, named for its protagonist, the priest Atra-Hasis ('exceedingly wise'). It tells of lesser gods who rebel against hard labour, of the creation of humans from clay and divine blood by Mami and <a class="enc-link" href="/encyclopedia/enki">Enki</a> to serve the gods, of humans multiplying until <a class="enc-link" href="/encyclopedia/enlil">Enlil</a>, disturbed by their noise, sends plague, drought and finally a flood. Enki warns Atra-Hasis, who builds a boat and survives. The oldest copy is dated by colophon to the reign of Ammi-Saduqa (1646–1626 BCE); the most complete Old Babylonian copy was written c. 1650 BCE. The <a class="enc-link" href="/encyclopedia/epic-of-gilgamesh">Epic of Gilgamesh</a> gives the flood hero as <a class="enc-link" href="/encyclopedia/ziusudra">Utnapishtim</a> and the <a class="enc-link" href="/encyclopedia/eridu-genesis">Eridu Genesis</a> as Ziusudra.</p></div>
+<section><h2 class="enc-section-title">Mentioned in 1 profile</h2><div class="enc-mentions"><a href="/mythology/mesopotamian-mythology">Mesopotamian mythology<span class="secs">sources, stories, Summary</span></a></div></section>
+<section class="meanwhile" data-y="-1799" aria-label="Meanwhile in the world"></section>
+<section><h2 class="enc-section-title">See also</h2><ul class="enc-seealso"><li><a href="/encyclopedia/achaemenid-empire"><img src="/images/encyclopedia/thumbs/achaemenid-empire.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Achaemenid Empire</span><span class="tp">State</span></span></a></li><li><a href="/encyclopedia/akkadian-empire"><img src="/images/encyclopedia/thumbs/akkadian-empire.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Akkadian Empire</span><span class="tp">State</span></span></a></li><li><a href="/encyclopedia/assyrian-empire"><img src="/images/encyclopedia/thumbs/assyrian-empire.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Assyrian Empire</span><span class="tp">State</span></span></a></li><li><a href="/encyclopedia/babylonia"><img src="/images/encyclopedia/thumbs/babylonia.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Babylonia</span><span class="tp">Place</span></span></a></li><li><a href="/encyclopedia/babylonians"><img src="/images/encyclopedia/thumbs/babylonians.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Babylonians</span><span class="tp">People / group</span></span></a></li><li><a href="/encyclopedia/cuneiform"><img src="/images/encyclopedia/thumbs/cuneiform.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Cuneiform</span><span class="tp">Term</span></span></a></li><li><a href="/encyclopedia/enki"><img src="/images/encyclopedia/thumbs/enki.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Enki</span><span class="tp">Religion / idea</span></span></a></li><li><a href="/encyclopedia/enlil"><img src="/images/encyclopedia/thumbs/enlil.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Enlil</span><span class="tp">Religion / idea</span></span></a></li></ul></section>
+<nav class="ref-prevnext" aria-label="Neighbouring entries"><a class="prev" rel="prev" href="/encyclopedia/atossa"><span class="lbl">&larr; Previous entry</span><span class="nm">Atossa</span></a><a class="next" rel="next" href="/encyclopedia/atrax"><span class="lbl">Next entry &rarr;</span><span class="nm">Atrax</span></a></nav>
+<p class="enc-further"><span class="lbl">Read further</span> <a href="https://en.wikipedia.org/wiki/Atra-Hasis" rel="noopener">Atra-Hasis on Wikipedia</a> <a href="https://www.wikidata.org/wiki/Q757719" rel="noopener">Wikidata Q757719</a></p>
+<details class="ref-cite"><summary>Cite this entry</summary><dl><dt>APA</dt><dd><span>The Epoch Institute. (2026). Atra-Hasis. In <i>The Epoch Institute Encyclopedia</i>. https://the-epoch-institute.org/encyclopedia/atra-hasis</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>MLA</dt><dd><span>&#8220;Atra-Hasis.&#8221; <i>The Epoch Institute Encyclopedia</i>, The Epoch Institute, 2026, https://the-epoch-institute.org/encyclopedia/atra-hasis. Accessed <span data-today></span>.</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>Chicago</dt><dd><span>The Epoch Institute. &#8220;Atra-Hasis.&#8221; <i>The Epoch Institute Encyclopedia</i>. 2026. https://the-epoch-institute.org/encyclopedia/atra-hasis.</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>Harvard</dt><dd><span>The Epoch Institute (2026) &#8216;Atra-Hasis&#8217;, <i>The Epoch Institute Encyclopedia</i>. Available at: https://the-epoch-institute.org/encyclopedia/atra-hasis (Accessed: <span data-today></span>).</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd></dl></details>
+<p class="ref-updated"><span>Last reviewed October 2026</span><a class="enc-random-link" href="/encyclopedia/" data-random="entry">Random entry &#8635;</a></p>
+</article>
+</div>
+</main>
+
+<script src="/shared-nav.js" defer></script>
+<script src="/enc-page.js" defer></script>
+</body>
+</html>

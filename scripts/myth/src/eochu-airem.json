@@ -1,0 +1,86 @@
+{
+ "tradition": "celtic",
+ "region": "Europe",
+ "name": "Eochu Airem",
+ "rank": "hero",
+ "span": "a High King of Ireland in the first or second century BCE",
+ "start": -200,
+ "end": -1,
+ "circa": true,
+ "kids": false,
+ "kid": "Eochu Airem was a High King of Ireland who lost his queen Étaín to the fairy Midir.",
+ "info": "Eochu Airem, \"the ploughman\", is a High King of Ireland in medieval Irish legend, known from the saga Tochmarc Étaíne for his marriage to Étaín and his contest with Midir of the Tuatha Dé Danann.",
+ "facts": {
+  "domains": "kingship; Tara",
+  "symbols": "the board game fidchell",
+  "parents": "Finn",
+  "consorts": "Étaín",
+  "children": "a daughter, named Mess Búachalla in Togail Bruidne Dá Derga",
+  "centres": "Tara; Fremain",
+  "equivalents": ""
+ },
+ "t": [
+  "Eochu Airem succeeded his brother Eochu Feidlech as High King and was succeeded by Eterscél.",
+  "In Tochmarc Étaíne he wins Étaín as his queen, then loses her to Midir of the Tuatha Dé Danann.",
+  "He was burned to death in Fremain by Sigmall Sithienta."
+ ],
+ "dyk": "The Corlea Trackway, a wooden causeway across a bog in County Longford dated by dendrochronology to 148 BCE, is a real counterpart to the causeway Midir built in the tale.",
+ "sections": {
+  "who": "<p>Eochu Airem (\"the ploughman\"), son of Finn, was, according to medieval Irish legend and historical tradition, a High King of Ireland during the first or second century BCE. He succeeded to the throne after the death of his brother Eochu Feidlech and ruled for twelve or fifteen years, until Sigmall Sithienta burned him to death in Fremain. Eterscél succeeded him. The Lebor Gabála synchronises his reign with the dictatorship of Julius Caesar; Geoffrey Keating dates it to 82 to 70 BCE and the Annals of the Four Masters to 131 to 116 BCE.</p>",
+  "family": "<p>He was the son of Finn and the brother of Eochu Feidlech, whom he succeeded, and of Ailill Angubae. His wife was Étaín. In Tochmarc Étaíne the daughter born to a woman Eochu took home from Midir's síd was in fact Étaín's own daughter by Midir; Eochu ordered the child exposed, and she was raised by a herdsman and his wife, later married Eterscél and became the mother of the High King Conaire Mór. In Togail Bruidne Dá Derga she is named as Mess Búachalla and is the daughter of Étaín and Eochu Feidlech.</p>",
+  "stories": "<p>Tochmarc Étaíne (\"The Wooing of Étaín\") tells of Étaín, the lover of Midir of the Tuatha Dé Danann, who was turned into a fly by Midir's jealous wife and swallowed by the wife of the Ulster warrior Étar, so that she was reborn. When Eochu invited the men of Ireland to the festival of Tara they refused to attend for a king who had no queen. His messengers found Étaín, and he fell in love with her at first sight and married her.</p><p>His brother Ailill Angubae also fell in love with her and wasted away. While Eochu toured Ireland, Étaín promised to meet Ailill on the hill above the house, but each time she met Midir, who had put Ailill to sleep and taken his appearance. On the third occasion Midir revealed himself and told her who she was.</p><p>Later Midir came to Tara and challenged Eochu to play fidchell for ever-increasing stakes. Eochu kept winning, and Midir had to pay up, once by building a causeway across the bog of Móin Lámrige. Finally Midir won a kiss and an embrace from Étaín. A month later, despite a heavy guard, he appeared in the house, embraced her, and the pair flew away through the skylight as swans.</p><p>Eochu told his men to dig up every síd in Ireland. At Brí Léith Midir appeared and promised to return her, but brought fifty women who all looked alike. Eochu chose one, took her home and slept with her, and she bore a daughter. Midir then told him that the woman was his own daughter, born in Midir's síd, and that Étaín had been pregnant when he took her. Out of shame Eochu ordered the child of this incestuous union exposed.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Finn",
+   "parent",
+   "",
+   "Eochu Airem (\"the ploughman\"), son of Finn"
+  ],
+  [
+   "Eochu Feidlech",
+   "sibling",
+   "his predecessor",
+   "He succeeded to the throne after the death of his brother, Eochu Feidlech"
+  ],
+  [
+   "Ailill Angubae",
+   "sibling",
+   "Tochmarc Étaíne",
+   "Eochu's brother, Ailill Angubae, also fell in love with her"
+  ],
+  [
+   "Étaín",
+   "spouse",
+   "Tochmarc Étaíne",
+   "Eochu fell in love with her at first sight and married her."
+  ],
+  [
+   "Mess Búachalla",
+   "child",
+   "the daughter of Tochmarc Étaíne, named Mess Búachalla in Togail Bruidne Dá Derga, where her father is Eochu Feidlech",
+   "in Togail Bruidne Dá Derga she is named as Mess Búachalla"
+  ],
+  [
+   "Midir",
+   "rival",
+   "took Étaín from him",
+   "Midir came to Tara and challenged Eochu to play fidchell with him"
+  ],
+  [
+   "Sigmall Sithienta",
+   "rival",
+   "burned him to death at Fremain",
+   "until he was burned to death in Fremain by Sigmall Sithienta"
+  ]
+ ],
+ "summary": "Eochu Airem is a High King of Ireland in medieval legend. In Tochmarc Étaíne he marries Étaín, loses her to the fairy Midir after a game of fidchell, and wins her back by digging up the síd, only to choose their daughter by mistake.",
+ "notes": [
+  "The article is ambiguous whether Mess Búachalla is Eochu Airem's daughter (Tochmarc Étaíne) or Eochu Feidlech's (Togail Bruidne Dá Derga); both given, Mess Búachalla drawn as child with that version.",
+  "Reign dates: Keating 82-70 BCE, Four Masters 131-116 BCE; the article says first or second century BCE.",
+  "Kids false: incest, exposure of a child, death by burning."
+ ]
+}

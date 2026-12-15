@@ -1,0 +1,73 @@
+{
+  "name": "Zagar",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Zagar was a minor Mesopotamian god who brought dreams to people while they slept.",
+  "info": "Zagar was a minor Mesopotamian god of dreams, a son of the sun god Shamash and his wife Aya, who brought dreams to sleepers and appears in prayers and in literary texts such as Lugalbanda in the Mountain Cave.",
+  "facts": {
+    "domains": "dreams; messenger",
+    "symbols": "",
+    "parents": "Shamash and Aya",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": "Anzagar (a possible reading of the name)"
+  },
+  "t": [
+    "He is listed with Mamu and Sisig among the children of Shamash and Aya in An = Anum.",
+    "A prayer to Nuska says he was responsible for bringing dreams to sleepers.",
+    "He appears in dreams in the Self-praise of Shulgi and in Lugalbanda in the Mountain Cave."
+  ],
+  "dyk": "In Lugalbanda in the Mountain Cave, Zagar appears to Lugalbanda in a dream to instruct him how to prepare the aurochs and goats he hunted as an offering to the gods.",
+  "sections": {
+    "who": "<p>Zagar (also read Anzagar) or Zaqar was a Mesopotamian god associated with dreams. He shared this role with other deities, such as Mamu and Sisig. He was considered a minor deity, a god of dreams and a messenger (Akkadian: ilu ša šutti). According to a prayer to Nuska (KAR 58, reverse), he was responsible for bringing dreams to sleepers, which the Mesopotamians considered to be messages from the gods.</p><p>His role was not exclusive: dreams could also be brought by a major deity, a personal tutelary deity or another dream deity such as Mamu or Sisig. The frequency with which specialised dream deities were referenced grew with time.</p>",
+    "family": "<p>Like Mamu and Sisig he was regarded as a son of the sun god Shamash and his wife Aya, and the god list An = Anum lists the three among their children. Anette Zgoll speculates that placing the dream deities in the circle of the sun god reflected the belief that dreams were as clear to a dreamer as anything seen in daylight; Manfred Krebernik suggests instead that it depended on Shamash's association with divination.</p>",
+    "stories": "<p>In the Self-praise of Shulgi (also known as Shulgi the Avenger or the Epic of Shulgi), Zagar informs the king in a dream that the gods will support him in battle. In the epic Lugalbanda in the Mountain Cave, he appears to Lugalbanda in a dream to instruct him how to prepare the aurochs and goats he hunted as an offering to the gods. A prayer to Sin expresses the wish to receive absolution from past wrongdoings in a dream brought by Zagar on the god's behalf.</p>",
+    "worship": "<p>He is attested in a number of prayers. A prayer to Nuska refers to Zagar as a messenger of Marduk. It is possible that Zagar could be called the \"Shamash of Dreams\" or \"Enlil of Dreams\", though according to Ryan D. Winters the latter title might be a misreading of a passage from An = Anu ša amēli.</p>",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Shamash",
+      "parent",
+      "",
+      "he was regarded as a son of the sun god Shamash and his wife Aya"
+    ],
+    [
+      "Aya",
+      "parent",
+      "",
+      "he was regarded as a son of the sun god Shamash and his wife Aya"
+    ],
+    [
+      "Mamu",
+      "sibling",
+      "An = Anum",
+      "Zagar is listed alongside Mamu and Sisig among the children of Shamash and Aya"
+    ],
+    [
+      "Sisig",
+      "sibling",
+      "An = Anum",
+      "Zagar is listed alongside Mamu and Sisig among the children of Shamash and Aya"
+    ],
+    [
+      "Marduk",
+      "servant-of",
+      "a prayer to Nuska",
+      "A prayer to Nuska refers to Zagar as a messenger of Marduk"
+    ]
+  ],
+  "summary": "Zagar was a minor Mesopotamian god of dreams and a son of Shamash and Aya. He brought dreams to sleepers and appears in dreams in the Self-praise of Shulgi and Lugalbanda in the Mountain Cave.",
+  "notes": [
+    "No desc file for this batch.",
+    "The article's phrase \"messenger of sin\" in the Character section appears to be a slip (probably the god Sin, or a misprint); not repeated."
+  ]
+}

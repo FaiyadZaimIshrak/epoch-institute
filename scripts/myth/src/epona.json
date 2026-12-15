@@ -1,0 +1,55 @@
+{
+ "tradition": "celtic",
+ "region": "Europe",
+ "name": "Epona",
+ "rank": "goddess",
+ "span": "attested from the 1st century BCE to the 3rd century CE and later",
+ "start": -100,
+ "end": 300,
+ "circa": true,
+ "kids": true,
+ "kid": "Epona was the Gaulish goddess of horses, shown riding side-saddle or sitting among foals.",
+ "info": "Epona was the Gaulish and Roman goddess of horses, ponies and mules, also a goddess of fertility, worshipped by cavalrymen across the Roman Empire and shown riding side-saddle or sitting between foals.",
+ "facts": {
+  "domains": "horses, ponies, donkeys and mules; fertility; protection of riders and cavalry; possibly the dead (as some scholars read her)",
+  "symbols": "horse or foals; cornucopia; patera; fruit, bread or grain; sometimes birds or dogs",
+  "parents": "Fulvius Stellus and a mare (Pseudo-Plutarch)",
+  "consorts": "",
+  "children": "",
+  "centres": "eastern and north-eastern Gaul; the Rhineland; Celtiberia; the Roman provinces of Pannonia and Dacia; Rome",
+  "equivalents": "Rhiannon (a parallel drawn by various scholars)"
+ },
+ "t": [
+  "Her name means \"Great Mare\" and comes from the Gaulish word for horse.",
+  "She was the only Celtic divinity ultimately worshipped in Rome itself, as patroness of cavalry.",
+  "Her images usually show her riding side-saddle or seated between horses, holding a cornucopia."
+ ],
+ "dyk": "Apuleius, in The Golden Ass, has the narrator notice a little shrine of Epona on a post in a stable, wreathed with freshly gathered roses.",
+ "sections": {
+  "who": "<p>In Gallo-Roman religion Epona was the goddess of horses and ponies, and also a fertility and mother goddess. Her name, from Gaulish, means \"Great Mare\" and comes from the Gaulish word for horse, epos. In Roman Gaul she was worshipped as a mother goddess who oversaw the welfare of horses, donkeys, mules and their riders.</p><p>Roman writers allude to her cult more often than to that of most Celtic deities, though the information they give is scarce. Juvenal's Satires link her worship and images to stables, and Apuleius mentions her shrine in The Golden Ass. Dedications to her are in Latin, or rarely in Greek, even though the name is Gaulish.</p>",
+  "family": "<p>The Parallela Minora, attributed to Pseudo-Plutarch, gives a euhemeristic account of her origin: Fulvius Stellus hated women and consorted with a mare, which gave birth to a beautiful girl named Epona. It cites Agesilaüs's Italian History. This may preserve a memory of an ancient Indo-European horse sacrifice tied to kingship, and notes a parallel Greek story in which Poseidon, as a stallion, raped Demeter Erinys in the form of a mare.</p>",
+  "stories": "",
+  "worship": "<p>Epona likely stood for the domesticated side of the horse: fertility, abundance and protection. She was a protectress of cavalry soldiers, charioteers and muleteers, and of stable hands, grooms and travellers on horseback. Altars were probably placed in stables across the empire. Iconography suggests that before Roman contact she was a peaceful divinity, not a war goddess.</p><p>As Gaul became Roman, her role grew into that of protector of cavalry, and military units recruited from Gaul, Lower Germany and Pannonia spread her cult across the empire between the 1st and 3rd centuries. A rustic calendar from Guidizzolo gives her feast on 18 December, though this may have been only local. She entered the Roman imperial cult and was invoked for the emperor as Epona Augusta or Epona Regina. Objects dedicated to her are often found near wells, springs and the Moselle, which suggests she was seen as a healer; some scholars think she may also have escorted souls to the afterlife.</p>",
+  "depiction": "<p>Fernand Benoît distinguished five types of sculpture: riding, standing or seated before a horse, between two horses, a tamer of horses in the manner of the potnia theron, and the symbolic mare and foal. Most often she sits side-saddle on a horse (the Equestrian type, common in Gaul) or on a throne flanked by horses or foals (the Imperial type, more common outside Gaul). She usually holds a cornucopia, a patera, or dishes of fruit, bread or corn; the cornucopia may be a Roman addition. A small bronze from England shows her seated between a mare and a stallion, with ears of grain on her lap.</p>",
+  "legacy": "<p>Various scholars point to a parallel between Epona and Rhiannon of the Welsh Mabinogion, who rides a white horse and, wrongly accused of killing her child, must live as a horse for seven years. Ronald Hutton is sceptical, since Rhiannon is a much later literary creation. Folklorists have also claimed that the May Day hobby-horses of Padstow and Minehead and the Welsh Mari Lwyd descend from her cult, but there is no firm evidence for either.</p><p>Epona is the name of Link's horse in The Legend of Zelda, of an Enya track, and of an instrument on the Giotto spacecraft. She is worshipped today by neo-druids and other pagans and polytheists.</p>"
+ },
+ "relations": [
+  [
+   "Fulvius Stellus",
+   "parent",
+   "Pseudo-Plutarch, Parallela Minora",
+   "Fulvius Stellus hated women and used to consort with a mare and in due time the mare gave birth to a beautiful girl and they named her Epona"
+  ],
+  [
+   "Rhiannon",
+   "identified-with",
+   "a parallel drawn by various scholars; Ronald Hutton is sceptical",
+   "Various scholars also point to the parallel between Epona and the Welsh legendary figure Rhiannon"
+  ]
+ ],
+ "summary": "Epona was a Gaulish goddess of horses, mules and fertility, whose name means \"Great Mare\". Soldiers from Gaul and the Rhineland spread her cult across the Roman Empire, and she was the only Celtic divinity ultimately worshipped in Rome itself.",
+ "notes": [
+  "desc/epona.txt and the article agree on the main points; desc names Epona Augusta or Regina as invoked for the emperor, and so does wp/epona.txt.",
+  "wp/epona.txt calls the Pompeii mural only a tentative identification with Epona; I left it out."
+ ]
+}

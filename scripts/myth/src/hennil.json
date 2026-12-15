@@ -1,0 +1,48 @@
+{
+ "name": "Hennil",
+ "tradition": "slavic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "mentioned in a chronicle of 1017",
+ "start": 1017,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Hennil may have been a Slavic god of farmers, shown as a staff holding a ring, or just a stick.",
+ "info": "Hennil or Bendil is an alleged agrarian Slavic god worshipped by the Polabian Slavs, mentioned by Bishop Thietmar as represented by a staff crowned by a hand holding a ring.",
+ "facts": {
+  "domains": "agriculture; fertility (as interpreted)",
+  "symbols": "a staff crowned by a hand holding an iron ring",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": "Goniglis (Ignác Jan Hanuš); Henno (Theodor Siebs)"
+ },
+ "t": [
+  "Hennil appears only in the Chronicle of Thietmar, Bishop of Merseburg, in an account of 1017.",
+  "A shepherd carried a staff crowned by a hand holding an iron circle from house to house, and it was greeted: \"Keep watch, Hennil, keep watch!\"",
+  "Many scholars think he was no deity at all, and a second manuscript gives the name as Bendil."
+ ],
+ "dyk": "A second manuscript of the Chronicle, from the monastery of Corvey, writes the name as Bendil, which would derive from the Proto-Indo-European stem for \"to bind\".",
+ "sections": {
+  "who": "<p>Hennil or Bendil is an alleged agrarian Slavic god worshipped by the Polabian Slavs. Bishop Thietmar mentions him in his Chronicle as a god represented by a staff crowned by a hand holding a ring, which is interpreted as a symbol of fertility. There is no general consensus on the authenticity of the deity.</p>",
+  "family": "",
+  "stories": "",
+  "worship": "<p>Thietmar describes a situation in 1017 in his diocese of Sülfeld, where a woman's house was attacked by demons, and mentions a pagan rite in passing. The inhabitants, who rarely went to church, worshipped their household gods greatly and made sacrifices to them in the hope of some benefit.</p><p>He heard tell of a shepherd's staff, crowned by a hand holding an iron circle, which was carried from house to house by the shepherd of the village. As soon as it entered a house it was hailed by its bearer: \"Keep watch, Hennil, keep watch!\" Afterwards, over a banquet, the people argued amicably about keeping it in their custody.</p>",
+  "depiction": "<p>Hennil was represented by a shepherd's staff crowned by a hand holding an iron circle, a ring, which is interpreted as a symbol of fertility.</p>",
+  "legacy": "<p>Teodor Narbut linked the name with the Lithuanian deity Goniglis, a deity of shepherds mentioned by Maciej Stryjkowski, and Ignác Jan Hanuš concluded that Hennil was the equivalent of Goniglis. Theodor Siebs concluded that Hennil was a diminutive of Henno (-Odin), and Henryk Łowmiański and Władysław Dziewulski also recognised a Germanic god.</p><p>Today Hennil is often thought to be a pseudo-deity, a stick used in a ritual that Thietmar took for a deity. Gerard Labuda saw a misunderstanding of the greeting \"hey-no!\". The historian Stanisław Rosik defends the historicity of the deity, noting that Thietmar regularly linked \"deity\" with \"idol\".</p><p>The philologist Juan Antonio Álvarez-Pedrosa Núñez found that the second manuscript, written at the monastery of Corvey, gives the name as Bendil. The name would derive from the Proto-Indo-European stem *bʰendʰ- \"to bind\", typical for agrarian deities who protect and guarantee oaths, as the staff with a ring suggests. He points out that this theonym has no equivalents among other Slavs.</p>"
+ },
+ "relations": [
+  [
+   "Goniglis",
+   "identified-with",
+   "Ignác Jan Hanuš",
+   "Hennil was the equivalent of Goniglis"
+  ]
+ ],
+ "summary": "Hennil or Bendil is an alleged agrarian Slavic god known only from Bishop Thietmar's Chronicle, which describes a staff with a hand holding a ring greeted from house to house. Many scholars see a ritual object, not a deity.",
+ "notes": [
+  "The article dates the account to 1017. The Henno relation is Siebs's theory; \"aspect-of\" is the nearest type and the editor may drop it. No desc file."
+ ]
+}

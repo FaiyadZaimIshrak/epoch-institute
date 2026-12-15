@@ -1,0 +1,80 @@
+{
+ "name": "Sigurd Ring",
+ "tradition": "norse",
+ "rank": "mortal",
+ "region": "Europe",
+ "span": "a king told of in the sagas",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Sigurd Ring was a king of the Swedes in the sagas who won a great battle against his uncle.",
+ "info": "Sigurd Ring is a king of the Swedes in the sagas, later also of Denmark, who defeated his uncle Harald Wartooth at the Battle of the Brávellir and was the father of Ragnar Lodbrok.",
+ "facts": {
+  "domains": "kingship over the Swedes and Danes; the victor of the Battle of the Brávellir",
+  "symbols": "",
+  "parents": "Randver (Hervarar saga, Hversu Noregr byggdist); Ingjald (Gesta Danorum)",
+  "consorts": "Alfhild; Alfsol (Skjöldunga saga)",
+  "children": "Ragnar Lodbrok",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Sigurd Ring appears in many old Scandinavian sagas as a king of the Swedes.",
+  "He beat his uncle Harald Wartooth at the Battle of the Brávellir.",
+  "He is the father of Ragnar Lodbrok."
+ ],
+ "dyk": "In some sources Odin himself intervened in the Battle of the Brávellir and killed Harald Wartooth.",
+ "sections": {
+  "who": "<p>Sigurd Ring (Old Norse: Sigurðr Hringr, in some sources merely called Hringr) according to legend was a king of the Swedes, mentioned in many old Scandinavian sagas. According to these sources he was granted rulership over Sweden as a vassal king under his uncle Harald Wartooth, and later took up arms against Harald in a bid to take the crown of Denmark. He is also known as the father of the Norse hero and king Ragnar Lodbrok. According to Bósa saga ok Herrauds there was once a saga on Sigurd Ring, but it is now lost.</p>",
+  "family": "<p>In the Hervarar saga he is the son of Randver, the king of Denmark who died in battle in England, and the nephew of Harald Wartooth. Hversu Noregr byggdist likewise makes him the son of Randver, the uterine brother of Harald Wartooth. In Gesta Danorum, Saxo Grammaticus makes him the son of the Swedish king Ingjald and the maternal nephew of Harald. Sögubrot af nokkrum fornkonungum and the Skjöldunga saga give him a wife Alfhild, though they differ on her father: King Gandalf Alfgeirsson of Alfheim in the first, King Alf of Alfheim in the second. Their son was Ragnar Lodbrok. In the Skjöldunga saga he later sees a beautiful girl named Alfsol, the daughter of King Alf of Vendel.</p>",
+  "stories": "<p>In the Hervarar saga, Sigurd Ring becomes king of Denmark after his father's death, presumably as the subking of Harald. Sigurd Ring and Harald fight the Battle of the Brávellir on the plains of Östergötland, where Harald and many of his men die. Sögubrot tells that Harald, at the age of 150, wished to die like a king in battle and challenged Ring. Ring gathered men from Sweden, Västergötland and Norway and beat his uncle, who was bludgeoned to death by his own general Bruni. In Sögubrot, Sigurd later loses territory in England through old age. In the extended Saga of Olaf Tryggvason he sails to Northumbria, defeats Ingjald and his son Ubbe, and makes Olaf Kinriksson tributary king. In the Skjöldunga saga, Alfsol's brothers refuse him her hand; he kills them, and she has been given poison. He places her and her brothers on a large ship and sends it out to sea, burning. Saxo also presents a second Sigurd Ring, Siwardus, who is killed fighting a civil war against his cousin Ring. In Norna-Gests þáttr the very old Sigurd Ring is busy fighting the Curonians and Kœnir, and cannot help the sons of Gandalf against the Gjukungs and Sigurd Fafnisbani.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>It has been suggested that a report of a struggle for the Danish crown after the death of Hemming in 812 may have given rise to the story. Other scholars suggest that the original name was Ring, a historical king of the Swedes who won a battle against a Danish or East Geatic host in the 8th century, and still others regard the battle as purely a matter of story. Modern Swedish historians are skeptical about establishing a chronology from the High Medieval sagas. The name Ring occurs in the Swedish royal clan in the Viking Age, since Adam of Bremen says a ruler in the first half of the 10th century bore it.</p>"
+ },
+ "relations": [
+  [
+   "Randver",
+   "parent",
+   "Hervarar saga",
+   "After Randver's death in battle in England, his son Sigurd Ring became the king of Denmark"
+  ],
+  [
+   "Randver",
+   "parent",
+   "Hversu Noregr byggdist",
+   "Sigurd Ring is the son of Randver"
+  ],
+  [
+   "Ingjald (not Ingjald)",
+   "parent",
+   "Gesta Danorum; not Ingjald of the Ynglings",
+   "Ring was the son of the Swedish king Ingjald"
+  ],
+  [
+   "Ragnar Lodbrok",
+   "child",
+   "",
+   "was succeeded by his son Ragnar Lodbrok"
+  ],
+  [
+   "Alfhild",
+   "spouse",
+   "Sögubrot, Skjöldunga saga",
+   "Sigurd Ring was married to Alfhild"
+  ],
+  [
+   "Harald Wartooth",
+   "rival",
+   "Battle of the Brávellir",
+   "Sigurd Ring and Harald fought the Battle of the Brávellir"
+  ]
+ ],
+ "summary": "Sigurd Ring is a king of the Swedes in Scandinavian sagas, who beats his uncle Harald Wartooth at the Battle of the Brávellir and rules Denmark as well. He is the father of Ragnar Lodbrok. The sources disagree on his parentage and his wives, and scholars debate whether a real ninth-century struggle lies behind him.",
+ "notes": [
+  "Sources disagree on his father (Randver or Ingjald) and on Alfhild's father (Gandalf Alfgeirsson or Alf).",
+  "The article says Harald Wartooth reached 150 years in Sögubrot; the claim is given as the saga's."
+ ],
+ "was": "hero"
+}

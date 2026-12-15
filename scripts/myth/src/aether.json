@@ -1,0 +1,114 @@
+{
+ "name": "Aether",
+ "tradition": "greek",
+ "rank": "primordial",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Aether was the Greek god of the bright, clear upper sky.",
+ "info": "Aether is the Greek personification of the bright upper sky, in Hesiod the son of Erebus and Nyx and brother of Hemera, and in Orphic cosmogony the offspring of Chronos and brother of Chaos and Erebus.",
+ "facts": {
+  "domains": "the bright upper sky",
+  "symbols": "",
+  "parents": "Erebus and Nyx (Hesiod); Chronos (Orphic); Chaos and Caligo (Hyginus)",
+  "consorts": "Dies (Cicero, Hyginus); Terra (Hyginus)",
+  "children": "Eros (some accounts); Uranus (some accounts); Caelus (Cicero, Hyginus)",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Aether is the bright upper sky; in Hesiod he is the son of Erebus (Darkness) and Nyx (Night) and the brother of Hemera (Day).",
+  "In Orphic cosmogony he is the offspring of Chronos, and the cosmic egg is made from or placed in him.",
+  "Roman authors made him the father of Caelus (Sky) with Dies (Day)."
+ ],
+ "dyk": "In Orphic cosmogony, the cosmic egg from which Phanes hatched was made from, or placed in, Aether, so Aether was sometimes called his father.",
+ "sections": {
+  "who": "<p>In Greek mythology Aether (also Aither or Ether, meaning brightness) is the personification of the bright upper sky.</p>",
+  "family": "<p>According to Hesiod's Theogony, which contained the standard Greek genealogy of the gods, Aether was the offspring of Erebus and Nyx and the brother of Hemera. Other early sources differ. In one, the union of Erebus and Nyx produced Aether, Eros and Metis, and in another Aether and Nyx were the parents of Eros. Others say Uranus (Sky) was Aether's son and that everything came from Aether. In Orphic cosmogony Aether was the offspring of Chronus (Time), the first primordial deity, and the brother of Chaos and Erebus. The Orphic Argonautica has Chronus producing Aether and Eros.</p><p>In Roman genealogies Cicero says that Aether and Dies (Day) were the parents of Caelus (Sky), and that according to the so-called theologians Aether was the father of one of the three Jupiters. In Hyginus's possibly confused genealogy, Nox, Dies, Erebus and Aether were the offspring of Chaos and Caligo (Mist). Aether and Dies were the parents of Terra (Earth), Caelus and Mare (Sea), and Aether and Terra were the parents of a long list of personifications such as Pain, Deception and Anger, of Ocean, Themis, Tartarus and Pontus, of the Titans, Briareus, Gyges, Steropes, Atlas, Hyperion and Polus, Saturn, Ops, Moneta and Dione, and of the three Furies, Alecto, Megaera and Tisiphone.</p>",
+  "stories": "<p>In Orphic cosmogony the cosmic egg, from which hatched Phanes or Protogonus, was made from or placed in Aether, so Aether was sometimes said to be his father.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Erebus",
+   "parent",
+   "Hesiod",
+   "According to Hesiod, he was the son of Erebus (Darkness) and Nyx (Night), and the brother of Hemera (Day)."
+  ],
+  [
+   "Nyx",
+   "parent",
+   "Hesiod",
+   "According to Hesiod, he was the son of Erebus (Darkness) and Nyx (Night), and the brother of Hemera (Day)."
+  ],
+  [
+   "Hemera",
+   "sibling",
+   "Hesiod",
+   "According to Hesiod, he was the son of Erebus (Darkness) and Nyx (Night), and the brother of Hemera (Day)."
+  ],
+  [
+   "Chronos",
+   "parent",
+   "Orphic cosmogony",
+   "In Orphic cosmogony, Aether was the offspring of Chronos (Time)"
+  ],
+  [
+   "Chaos",
+   "sibling",
+   "Orphic cosmogony",
+   "the brother of Chaos and Erebus"
+  ],
+  [
+   "Erebus",
+   "sibling",
+   "Orphic cosmogony",
+   "the brother of Chaos and Erebus"
+  ],
+  [
+   "Eros",
+   "sibling",
+   "one early source, with Metis",
+   "the union of Erebus and Nyx resulted in Aether, Eros, and Metis"
+  ],
+  [
+   "Eros",
+   "child",
+   "another early source, with Nyx",
+   "Aether and Nyx were the parents of Eros"
+  ],
+  [
+   "Uranus",
+   "child",
+   "some tellings",
+   "Uranus (Sky) (in Hesiod, the son of Gaia) was Aether's son"
+  ],
+  [
+   "Dies",
+   "spouse",
+   "Cicero, Hyginus",
+   "Aether and Dies (Day) were the parents of Caelus (Sky)"
+  ],
+  [
+   "Caelus",
+   "child",
+   "Cicero, Hyginus, with Dies",
+   "Aether and Dies (Day) were the parents of Caelus (Sky)"
+  ],
+  [
+   "Terra",
+   "spouse",
+   "Hyginus",
+   "Aether and Terra were the parents of"
+  ]
+ ],
+ "summary": "Aether is the Greek personification of the bright upper sky. Hesiod makes him the son of Erebus and Nyx; Orphic texts make him the offspring of Chronos and the home of the cosmic egg.",
+ "notes": [
+  "Genealogies differ by source and are all listed. The article says Hyginus's genealogy is \"possibly confused\". No desc file."
+ ]
+}

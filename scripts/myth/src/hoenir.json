@@ -1,0 +1,78 @@
+{
+ "name": "Hœnir",
+ "tradition": "norse",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Hœnir was a Norse god who helped Odin make the first humans and said \"let others decide\".",
+ "info": "Hœnir is one of the Æsir who, with Odin and Lóðurr, helps create the first humans in Völuspá, is sent as a hostage to the Vanir, and is one of the few gods to survive Ragnarök.",
+ "facts": {
+  "domains": "the creation of humans; reason",
+  "symbols": "swans; the stork (as some read it)",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": "perhaps Vili"
+ },
+ "t": [
+  "Hœnir is one of the three gods who created the first humans.",
+  "Sent as a hostage to the Vanir, he relies on Mímir for every decision."
+ ],
+ "dyk": "In the medieval Faroese ballad Lokka táttur, Hœnir protects a farmer's boy by summoning seven swans.",
+ "sections": {
+  "who": "<p>In Norse mythology Hœnir is one of the Æsir. Völuspá names him as one of three gods, with Odin and Lóðurr, who created the first humans. According to the Prose Edda he gave reason to man. Völuspá says he is one of the few gods who will survive Ragnarök. He also has a minor role in Haustlöng and Reginsmál.</p>",
+  "family": "",
+  "stories": "<p>In Völuspá, at the creation of the first human beings, Ask and Embla, Hœnir and Lóðurr help Odin. In Gylfaginning Vili and Vé are named instead, so Hœnir may be another name for Vili. In Ynglinga saga Hœnir goes with Mímir to the Vanir as a hostage after the Æsir-Vanir War. Described as large, handsome and well suited to be a chief, he is made chief at once, but is indecisive and relies on Mímir for all his decisions, grunting noncommittal answers when Mímir is absent.</p>",
+  "worship": "",
+  "depiction": "<p>Viktor Rydberg and Gudbrand Vigfusson read his epithets langifótr, \"Long-legs\", and aurkonungr, \"mud-king\", together with Greek κύκνος, \"swan\", and Sanskrit śakuna, \"bird of omen\", as connecting him with the stork. This seems supported by his connection with the folklore of the stork delivering babies, and his role in the medieval folktale Loka Táttur.</p>",
+  "legacy": "<p>In the medieval Faroese ballad Lokka táttur Hœnir protects a farmer's boy by summoning seven swans.</p>"
+ },
+ "relations": [
+  [
+   "Odin",
+   "companion",
+   "Völuspá",
+   "Hœnir and Lóðurr help Odin"
+  ],
+  [
+   "Lóðurr",
+   "companion",
+   "Völuspá",
+   "one of the three gods (along with Odin and Lóðurr) that created the first humans"
+  ],
+  [
+   "Mímir",
+   "companion",
+   "Ynglinga saga",
+   "In Ynglinga saga, along with Mímir, he went to the Vanir as a hostage"
+  ],
+  [
+   "Vili",
+   "identified-with",
+   "possibly, as Gylfaginning names Vili and Vé instead",
+   "it is possible that Hœnir was another name for Vili"
+  ],
+  [
+   "Ask",
+   "created",
+   "Völuspá, with Odin and Lóðurr",
+   "at the creation of the first human beings, Ask and Embla, Hœnir and Lóðurr help Odin"
+  ],
+  [
+   "Embla",
+   "created",
+   "Völuspá, with Odin and Lóðurr",
+   "at the creation of the first human beings, Ask and Embla, Hœnir and Lóðurr help Odin"
+  ]
+ ],
+ "summary": "Hœnir is one of the Æsir who helps Odin create the first humans in Völuspá and survives Ragnarök. In Ynglinga saga he is a hostage to the Vanir, who make him chief though he leans on Mímir.",
+ "notes": [
+  "Short article; the legacy section repeats one fact also in the dyk line. No desc file.",
+  "Völuspá and Gylfaginning disagree on who helped Odin create humans (Hœnir and Lóðurr, or Vili and Vé); the page gives both."
+ ]
+}

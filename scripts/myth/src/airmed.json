@@ -1,0 +1,92 @@
+{
+ "name": "Airmed",
+ "tradition": "celtic",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Airmed was an Irish goddess of healing herbs, daughter of the healer Dian Cecht.",
+ "info": "Airmed, also Airmid, was a goddess of the Tuatha Dé Danann in Irish mythology who healed the wounded at the Second Battle of Magh Tuiredh and, after her brother Miach's death, gathered the healing herbs that grew from his grave.",
+ "facts": {
+  "domains": "healing; herbs",
+  "symbols": "a cloak spread with herbs",
+  "parents": "Dian Cecht",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Airmed healed the wounded at the Second Battle of Magh Tuiredh with her father Dian Cecht and brother Miach.",
+  "Healing herbs, 365 in number, grew from Miach's grave where her tears fell.",
+  "Her father scattered the herbs, so no living human knows all the secrets of herbalism."
+ ],
+ "dyk": "In the Irish account the 365 healing herbs matched the number of her brother Miach's joints and veins, and Airmed is the only one who remembers how they were arranged.",
+ "sections": {
+  "who": "<p>In Irish mythology the goddess Airmed, also given as Airmid, was one of the Tuatha Dé Danann. With her father Dian Cecht and brother Miach she healed those injured in the Second Battle of Magh Tuiredh. She is the keeper of the secrets of herbalism.</p>",
+  "family": "<p>Her father is Dian Cecht and her brother Miach. Airmed has multiple siblings: a sister, Etan, and six brothers, Cethan, Cian, Cu, Miach, Ochtriuil and Ormiach. Another passage names Ochtriullach among the enchanters.</p>",
+  "stories": "<p>After Dian Cecht replaced the king Nuada Airgetlám's missing hand with a silver prosthesis, Airmed and Miach made flesh glow over the silver, so that it was as if Nuada had never lost the use of his hand. Dian Cecht was furious at being upstaged and killed Miach in revenge.</p><p>Airmed wept over her brother's grave, and watered by her tears all the healing herbs of the world sprang from the earth over Miach's body: 365 of them, by the number of his joints and veins. She collected and organised them, spreading them on her cloak. Her father crept up behind her and, after waiting for her to finish, scattered the herbs. For this reason no living human knows all the secrets of herbalism; only Airmed remembers. The ancient Irish believed that this loss of knowledge greatly increased humanity's suffering.</p><p>Airmed, Dian Cecht, Ochtriullach and Miach were the enchanters whose incantation, sung over the well of Sláine, was able to resurrect the dead.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Dian Cecht",
+   "parent",
+   "",
+   "With her father Dian Cecht and brother Miach, she healed those injured in the Second Battle of Magh Tuiredh."
+  ],
+  [
+   "Miach",
+   "sibling",
+   "",
+   "Airmed has multiple siblings: A sister named Etan, and six brothers, Cethan, Cian, Cu, Miach, Ochtriuil, and Ormiach."
+  ],
+  [
+   "Etan",
+   "sibling",
+   "",
+   "Airmed has multiple siblings: A sister named Etan, and six brothers, Cethan, Cian, Cu, Miach, Ochtriuil, and Ormiach."
+  ],
+  [
+   "Cethan",
+   "sibling",
+   "",
+   "Airmed has multiple siblings: A sister named Etan, and six brothers, Cethan, Cian, Cu, Miach, Ochtriuil, and Ormiach."
+  ],
+  [
+   "Cian",
+   "sibling",
+   "",
+   "Airmed has multiple siblings: A sister named Etan, and six brothers, Cethan, Cian, Cu, Miach, Ochtriuil, and Ormiach."
+  ],
+  [
+   "Cu",
+   "sibling",
+   "",
+   "Airmed has multiple siblings: A sister named Etan, and six brothers, Cethan, Cian, Cu, Miach, Ochtriuil, and Ormiach."
+  ],
+  [
+   "Ochtriuil",
+   "sibling",
+   "",
+   "Airmed has multiple siblings: A sister named Etan, and six brothers, Cethan, Cian, Cu, Miach, Ochtriuil, and Ormiach."
+  ],
+  [
+   "Ormiach",
+   "sibling",
+   "",
+   "Airmed has multiple siblings: A sister named Etan, and six brothers, Cethan, Cian, Cu, Miach, Ochtriuil, and Ormiach."
+  ]
+ ],
+ "summary": "Airmed is an Irish goddess of the Tuatha Dé Danann who healed with her father Dian Cecht and brother Miach. Healing herbs grew from Miach's grave, and her father scattered them after she had arranged them on her cloak.",
+ "notes": [
+  "The article spells Ochtriuil among the siblings and Ochtriullach in the enchanters list; it may mean the same brother, and the page keeps each spelling where the article uses it.",
+  "The article does not name a source text for the stories. No desc file exists.",
+  "Kids is false because the story includes a father killing his son."
+ ]
+}

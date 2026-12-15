@@ -1,0 +1,66 @@
+{
+  "name": "Haya",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the Early Dynastic period to the reign of Sennacherib",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Haya was a Mesopotamian god of scribes, the husband of the goddess Nisaba.",
+  "info": "Haya was a Mesopotamian god of the scribal arts and possibly of grain, husband of Nisaba and father of Sud, whom he gave in marriage to Enlil.",
+  "facts": {
+    "domains": "the scribal arts; accounting; possibly grain; possibly seals",
+    "symbols": "",
+    "parents": "",
+    "consorts": "Nisaba",
+    "children": "Sud",
+    "centres": "Ur; Umma; Kuara; Nippur; Shaduppum; Assur; Nineveh (possibly)",
+    "equivalents": "Indagara"
+  },
+  "t": [
+    "Haya was a minor god of scribes and accounting and the husband of Nisaba.",
+    "His daughter Sud became the wife of Enlil, making Haya his father-in-law.",
+    "The Assyrian king Sennacherib promoted his worship, perhaps as a replacement for Nabu."
+  ],
+  "dyk": "Only one hymn is dedicated to him, from the reign of Rim-Sîn I of Larsa, and it says Haya writes the years of a king's reign on the \"tablet of life\".",
+  "sections": {
+    "who": "<p>Haya was a Mesopotamian god associated with the scribal arts and possibly with grain. He was a minor god, less well attested than his wife Nisaba, and was described as a wise divine accountant and archivist. An unidentified tool, possibly a writing implement, was named after him, and Francesco Pomponio suggests he also functioned as the god of seals. Marcos Such-Gutiérrez calls him a grain god, but Mark Weeden notes that the only evidence is \"etymological considerations\". His name, written dḪa-ià, is commonly assumed to be of Semitic origin, and a connection with Ea has been proposed but is not universally accepted.</p>",
+    "family": "<p>Haya was regarded as the husband of Nisaba, the goddess of writing, a link well attested in the Old Babylonian period. Their daughter was the goddess Sud, equated with Ninlil and as such the spouse of Enlil, so Haya was regarded as the father-in-law of Enlil. He was also his steward (agrig). An Old Babylonian hymn equates Haya with Indagara, the husband of Kusu, though the god list An = Anum equates Indagara with Ishkur instead. In a list from Emar, Haya corresponds to a poorly known Hurrian deity.</p>",
+    "stories": "<p>Haya is sparsely attested in literature. The only composition focused on him is a hymn from the reign of Rim-Sîn I of Larsa, known only from Ur, which describes his roles as father-in-law of Enlil and as a divine accountant, mentions his connection with Ur and implores him to bless the king. It states that he marks down the years of a king's reign on the \"tablet of life\". In the myth Enlil and Sud he is mentioned as the father of Sud, but unlike Nisaba he does not take part in the consultations before her marriage to Enlil.</p>",
+    "worship": "<p>The earliest reference is on a school tablet from Shuruppak of the Early Dynastic period. He appears in names from Adab in the Old Akkadian period, and in the Ur III period particularly in Ur; he is also attested at Umma and Kuara and in the pantheon of Nippur. A hymn of Rim-Sîn I says he dwelt in the Ekišnugal, the temple of the moon god Nanna. A temple existed in the Old Babylonian period at Shaduppum, near modern Baghdad. After that period his cult declined. It revived in Assyria under Sennacherib, who most likely saw him as a replacement for Nabu and ordered a new temple to him, probably at Nineveh. In Assur he had a shrine in the temple of Ashur and presided over a procession of the \"gods of Subartu\". After Sennacherib he ceased to be worshiped, and Nabu regained the role of main scribal deity under Esarhaddon.</p>",
+    "depiction": "<p>Textual sources indicate that Haya was shown on a relief on the gates of a new akītu temple as one of the deities assisting Ashur in a battle against Tiamat.</p>",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Nisaba",
+      "spouse",
+      "",
+      "He was considered to be husband of Nisaba and father of Sud."
+    ],
+    [
+      "Sud",
+      "child",
+      "",
+      "He was considered to be husband of Nisaba and father of Sud."
+    ],
+    [
+      "Enlil",
+      "servant-of",
+      "steward, and father-in-law",
+      "He was also associated with Enlil, both as his father-in-law and an official in his service."
+    ],
+    [
+      "Indagara",
+      "identified-with",
+      "Old Babylonian hymn",
+      "equates him with Indagara, the husband of the goddess Kusu"
+    ]
+  ],
+  "summary": "Haya was a Mesopotamian god of the scribal arts, husband of Nisaba and father of Sud, the wife of Enlil. He was worshiped in Ur, Umma, Nippur and Shaduppum, and briefly in Assyria under Sennacherib.",
+  "notes": [
+    "The article's claim that he is a grain god is hedged on the page. The reading Hani is no longer considered correct. No desc file. The brief spans \"Early Dynastic period\" and Sennacherib are as the article words them, without numbers."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "name": "Anubis",
+ "tradition": "egyptian",
+ "rank": "god",
+ "region": "Egypt & North Africa",
+ "span": "from the First Dynasty (c. 3100 – c. 2890 BCE) to at least the 2nd century CE",
+ "start": -3100,
+ "end": 200,
+ "circa": true,
+ "kids": true,
+ "kid": "Anubis was the Egyptian god with a jackal's head who guarded graves, helped make mummies and guided the dead.",
+ "info": "Anubis was the ancient Egyptian god of funerary rites, protector of graves and guide to the underworld, shown as a canine or a man with a canine head, who also weighed the hearts of the dead.",
+ "facts": {
+  "domains": "funerary rites; embalming; protection of graves; guiding souls; weighing of the heart",
+  "symbols": "black jackal or dog; jackal-headed man; scales; flail; imiut fetish",
+  "parents": "Osiris and Isis (most commonly); Ra; Ra and Nephthys; Hesat or Bastet (Coffin Texts); Nephthys and Osiris (Plutarch)",
+  "consorts": "Anput (female counterpart)",
+  "children": "Kebechet",
+  "centres": "Cynopolis (Upper Egypt)",
+  "equivalents": "Hermanubis (Hermes); Wepwawet (probably combined)"
+ },
+ "t": [
+  "Anubis was the most important god of the dead in the Old Kingdom, until Osiris took over as lord of the underworld in the Middle Kingdom.",
+  "He was an embalmer, a guardian of tombs and the guide of souls, and he tended the scales at the Weighing of the Heart.",
+  "His black colour stood for regeneration, the soil of the Nile and the discolouration of a corpse after embalming."
+ ],
+ "dyk": "Priests who attended the dead wore leopard skin to recall the victory of Anubis over Set, a tale also told to explain how the leopard got its spots.",
+ "sections": {
+  "who": "<p>Anubis, in Egyptian Inpu or Anpu, is the god of funerary rites, protector of graves and guide to the underworld, usually shown as a canine or a man with a canine head. He is among the most frequently depicted and mentioned gods in the Egyptian pantheon, though few major myths involve him. A jackal god, probably Anubis, appears in stone inscriptions of First Dynasty pharaohs such as Hor-Aha and Djer. In the Old Kingdom he was the most important god of the dead, a role Osiris replaced in the Middle Kingdom. He was also called First of the Westerners and Lord of the Sacred Land.</p>",
+  "family": "<p>The parentage of Anubis varied between myths, times and sources. In early mythology he was a son of Ra. The Coffin Texts make him the son of the cow goddess Hesat or the cat-headed Bastet, and another tradition makes him the son of Ra and Nephthys. More commonly he is the offspring of Osiris and Isis, and in the Ptolemaic era he was sometimes the son of Isis and Serapis. Plutarch reported that he was the child of Nephthys and Osiris, adopted by Isis. In Nubia he was seen as the husband of his mother Nephthys. His female counterpart is Anput and his daughter is the serpent goddess Kebechet.</p>",
+  "stories": "<p>In the Osiris myth, Anubis helped Isis to embalm Osiris, and the organs of Osiris were given to him as a gift. In the Jumilhac papyrus, Set tries to attack the body of Osiris as a leopard, but Anubis subdues him, brands his skin with a hot iron rod, flays him and wears the skin as a warning to anyone who would desecrate tombs. As guide of souls he leads the dead across the threshold to the afterlife, and at the Weighing of the Heart he judges whether a soul may enter the realm of the dead: hearts heavier than the feather of ma'at are devoured by Ammit.</p>",
+  "worship": "<p>Anubis was extremely popular, and most ancient tombs had prayers to him carved on them. His priests wore wooden masks of the god in rituals, and his cult centre was Cynopolis in Upper Egypt, with memorials built everywhere. In the Ptolemaic period he was merged with the Greek god Hermes as Hermanubis, since both guided souls to the afterlife, and worship continued in Rome through at least the 2nd century. The Greeks mocked him as Barker, yet associated him with Sirius, Cerberus and Hades.</p>",
+  "depiction": "<p>In the early dynastic period Anubis was shown in animal form, as a black canine with a jackal head and body, and from the Middle Kingdom often as a man with a jackal head. His black colour symbolised regeneration, the soil of the Nile and the discolouration of the corpse after embalming. He is often shown holding a flail in the crook of his arm, or kneeling with a gold scale at the Weighing of the Heart. The imiut fetish was another of his attributes. Depictions in fully human form are extremely rare, and one was found in a chapel of Ramesses II at Abydos.</p>",
+  "legacy": "<p>Plato has Socrates swear oaths by the dog and by the dog of Egypt, in a way read as an appeal to Anubis as an arbiter of truth in the underworld. Hermanubis also appears in the alchemical and hermetical literature of the Middle Ages and the Renaissance.</p>"
+ },
+ "relations": [
+  ["Ra", "parent", "early mythology", "In early mythology, he was portrayed as a son of Ra."],
+  ["Hesat", "parent", "Coffin Texts, or Bastet", "In the Coffin Texts, which were written in the First Intermediate Period (c. 2181–2055 BC), Anubis is the son of either the cow goddess Hesat or the cat-headed Bastet."],
+  ["Bastet", "parent", "Coffin Texts, or Hesat", "In the Coffin Texts, which were written in the First Intermediate Period (c. 2181–2055 BC), Anubis is the son of either the cow goddess Hesat or the cat-headed Bastet."],
+  ["Nephthys", "parent", "with Ra, in another tradition", "Another tradition depicted him as the son of Ra and Nephthys."],
+  ["Osiris", "parent", "more commonly", "More commonly, however, he is recognized as the offspring of Osiris and Isis."],
+  ["Isis", "parent", "more commonly", "More commonly, however, he is recognized as the offspring of Osiris and Isis."],
+  ["Serapis", "parent", "Ptolemaic era, with Isis", "Anubis was sometimes described as the son of Isis and Serapis, a Hellenized form of Osiris"],
+  ["Nephthys", "spouse", "Nubia", "In Nubia, Anubis was seen as the husband of his mother Nephthys."],
+  ["Anput", "spouse", "female counterpart", "Anubis's female counterpart is Anput."],
+  ["Kebechet", "child", "", "His daughter is the serpent goddess Kebechet."],
+  ["Wepwawet", "identified-with", "historians assume they were combined", "Historians assume that the two figures were eventually combined."],
+  ["Hermes", "identified-with", "Ptolemaic period, as Hermanubis", "Anubis was merged with the Greek god Hermes, becoming Hermanubis."],
+  ["Set", "rival", "Jumilhac papyrus", "Anubis stopped and subdued Set, however, and he branded Set's skin with a hot iron rod."]
+ ],
+ "summary": "Anubis was the ancient Egyptian god of funerary rites, protector of graves and guide of souls, shown as a jackal or a jackal-headed man. He embalmed Osiris, weighed the hearts of the dead, and was joined with the Greek Hermes as Hermanubis.",
+ "notes": ["The desc and the article agree. The article gives several parentages (Ra; Hesat or Bastet; Ra and Nephthys; Osiris and Isis; Isis and Serapis; Nephthys and Osiris, adopted by Isis) and says they varied by period and source.", "The article gives the Middle Kingdom as c. 2055–1650 BC in the lead and 2000–1700 BC in History; the text avoids both ranges."]
+}

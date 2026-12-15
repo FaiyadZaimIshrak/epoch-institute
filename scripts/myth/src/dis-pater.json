@@ -1,0 +1,102 @@
+{
+ "name": "Dis Pater",
+ "tradition": "roman",
+ "rank": "god",
+ "region": "Europe",
+ "span": "worshipped at Rome, with special festivals ordained in 249 and 207 BCE",
+ "start": -249,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Dis Pater was the Roman god of the underworld and of hidden wealth under the ground.",
+ "info": "Dis Pater, also called Rex Infernus or Pluto, is a Roman god of the underworld, once linked with fertile land and mineral wealth, and later equated with Pluto and Orcus.",
+ "facts": {
+  "domains": "the underworld; the dead; wealth under the ground; fertile agricultural land",
+  "symbols": "a round marble altar buried underground",
+  "parents": "Saturn and Ops",
+  "consorts": "Proserpina; Aericura (southern Germany and the Balkans)",
+  "children": "",
+  "centres": "the Altar of Dis Pater and Proserpina in the Tarentum",
+  "equivalents": "Pluto (Hades); Orcus; Soranus; Taranis (a scholium on the Pharsalia)"
+ },
+ "t": [
+  "Dis Pater was originally associated with fertile agricultural land and mineral wealth.",
+  "Equated with Pluto, he became a son of Saturn and Ops who ruled the underworld beside Proserpina.",
+  "His name gave the City of Dis in Dante's Divine Comedy."
+ ],
+ "dyk": "The Altar of Dis Pater and Proserpina is said to have been found 20 feet underground by the servants of a Sabine called Valesius, and was rediscovered in 1886 and 1887 beneath the Corso Vittorio Emanuele in Rome.",
+ "sections": {
+  "who": "<p>Dis Pater (genitive Ditis Patris, literally the \"Rich Patriarch\"), otherwise known as Rex Infernus or Pluto, is a Roman god of the underworld. Dis was originally associated with fertile agricultural land and mineral wealth, and since those minerals came from underground he was later equated with the chthonic deities Pluto (Hades) and Orcus. His name was commonly shortened to Dis, which has since become an alternative name for the underworld or a part of it, such as the City of Dis of Dante's The Divine Comedy, which comprises Lower Hell.</p><p>The name Dis is a contraction of the Latin adjective dives, \"wealthy, rich\", probably derived from divus or dius, \"godlike, divine\". Dis together with Pater may be due to association with Di(e)spiter, a name of Jupiter. Cicero gave a similar etymology in De Natura Deorum, suggesting the meaning \"father of riches\" and comparing the Greek name Pluto, \"the rich one\".</p>",
+  "family": "<p>In being conflated with Pluto, Dis Pater took on some of Pluto's attributes, being one of the three sons of Saturn (Greek Cronus) and Ops (Greek Rhea), along with Jupiter and Neptune. He ruled the underworld and the dead beside his wife, Proserpina. In southern Germany and the Balkans, Aericura was considered a consort of Dis Pater.</p>",
+  "stories": "<p>In literature Dis Pater's name was commonly used as a symbolic and poetic way of referring to death itself. Julius Caesar, in his Commentaries on the Gallic Wars, states that the Gauls all claimed descent from Dis Pater. This is an example of interpretatio romana: Caesar meant that the Gauls claimed descent from a Gaulish god whom he equated with the Roman Dis Pater, and the identification of that Gaulish god has posed problems for scholars. A scholium on the Pharsalia equates Dis Pater with Taranis, the Gaulish god of thunder.</p>",
+  "worship": "<p>In 249 BCE and 207 BCE the Roman Senate under the senator Lucius Catellius ordained special festivals to appease Dis Pater and Proserpina, and every hundred years a festival was held in his name. According to legend, a round marble altar, the Ara Ditis Patris et Proserpinae, was miraculously discovered by the servants of a Sabine called Valesius, the ancestor of the first consul. They were digging in the Tarentum on the edge of the Campus Martius to lay foundations, following instructions given to Valesius's children in dreams, when they found the altar 20 feet (6 m) underground. Valesius reburied it after three days of games. Sacrifices were offered to the altar during the Ludi Saeculares or Ludi Tarentini, and it may have been uncovered for each occasion and reburied afterwards, a clearly chthonic tradition of worship. It was rediscovered in 1886 and 1887 beneath the Corso Vittorio Emanuele in Rome.</p>",
+  "depiction": "",
+  "legacy": "<p>Dis Pater was sometimes identified with the Sabine god Soranus. The name Dis lives on as the City of Dis in Dante's Divine Comedy.</p>"
+ },
+ "relations": [
+  [
+   "Saturn",
+   "parent",
+   "as Pluto",
+   "one of the three sons of Saturn (Greek Cronus) and Ops (Greek Rhea)"
+  ],
+  [
+   "Ops",
+   "parent",
+   "as Pluto",
+   "one of the three sons of Saturn (Greek Cronus) and Ops (Greek Rhea)"
+  ],
+  [
+   "Jupiter",
+   "sibling",
+   "",
+   "along with Jupiter (Greek Zeus) and Neptune (Greek Poseidon)"
+  ],
+  [
+   "Neptune",
+   "sibling",
+   "",
+   "along with Jupiter (Greek Zeus) and Neptune (Greek Poseidon)"
+  ],
+  [
+   "Proserpina",
+   "spouse",
+   "",
+   "He ruled the underworld and the dead beside his wife, Proserpina"
+  ],
+  [
+   "Aericura",
+   "spouse",
+   "southern Germany and the Balkans",
+   "Aericura was considered a consort of Dis Pater"
+  ],
+  [
+   "Pluto",
+   "identified-with",
+   "",
+   "he was later equated with the chthonic deities Pluto (Hades) and Orcus"
+  ],
+  [
+   "Orcus",
+   "identified-with",
+   "",
+   "he was later equated with the chthonic deities Pluto (Hades) and Orcus"
+  ],
+  [
+   "Soranus",
+   "identified-with",
+   "sometimes",
+   "Dis Pater was sometimes identified with the Sabine god Soranus"
+  ],
+  [
+   "Taranis",
+   "identified-with",
+   "a scholium on the Pharsalia",
+   "A scholium on the Pharsalia equates Dis Pater with Taranis"
+  ]
+ ],
+ "summary": "Dis Pater is a Roman god of the underworld, first tied to fertile land and mineral wealth. Equated with Pluto, he became a son of Saturn and Ops who ruled the dead beside Proserpina. Festivals were ordained for him in 249 and 207 BCE.",
+ "notes": [
+  "Caesar's Gaulish Dis Pater is the Roman reading of a Gaulish god, as the article says; no relation to a Gaulish figure is drawn."
+ ]
+}

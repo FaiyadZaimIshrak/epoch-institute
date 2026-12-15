@@ -1,0 +1,48 @@
+{
+ "name": "Venus",
+ "tradition": "roman",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "first Roman temple dedicated 295 BCE",
+ "start": -295,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Venus was the Roman goddess of love and beauty, and the mother of Aeneas, the ancestor of the Romans.",
+ "info": "Venus is the Roman goddess of love, beauty, desire, fertility, prosperity and victory, honoured under many cult titles and claimed as ancestor of the Roman people through her son Aeneas.",
+ "facts": {
+  "domains": "love; beauty; desire; sex; fertility; prosperity; victory",
+  "symbols": "myrtle; roses; the scallop shell; dolphins",
+  "parents": "born from the sea foam made by the severed genitals of Caelus-Uranus",
+  "consorts": "Vulcan; Mars",
+  "children": "Aeneas; Cupid; the Graces",
+  "centres": "temple of Venus Obsequens near the Aventine Hill; temple of Venus Genetrix in the Forum of Caesar; temple of Venus and Roma Aeterna on the Velian Hill; Pompeii",
+  "equivalents": "Aphrodite (Greek); Frijjo (Germanic)"
+ },
+ "t": [
+  "Venus was the ancestor of the Roman people through her son Aeneas, and Julius Caesar claimed her as his own ancestor.",
+  "She was worshipped under many cult titles, such as Venus Verticordia, Venus Victrix and Venus Genetrix.",
+  "The Romans took over the myths and images of the Greek goddess Aphrodite for her, and she is usually shown nude."
+ ],
+ "dyk": "The luckiest throw in a Roman game of knucklebones was called Venus. April was her sacred month, and the day-name Friday comes from dies Veneris.",
+ "sections": {
+  "who": "<p>Venus is a Roman goddess whose functions cover love, beauty, desire, sex, fertility, prosperity and victory. In Roman mythology she was the ancestor of the Roman people through her son Aeneas, who survived the fall of Troy and fled to Italy, and Julius Caesar claimed her as his ancestor. Her name comes from a Proto-Italic form meaning desire. The Romans adapted the myths and images of her Greek counterpart Aphrodite for Roman art and Latin literature. One description calls her perhaps the most original creation of the Roman pantheon, an assimilative native goddess combined with an exotic Aphrodite.</p>",
+  "family": "<p>Venus seems to have had no origin myth until she was linked with Aphrodite. Venus-Aphrodite then emerged, already adult, from the sea foam produced by the severed genitals of Caelus-Uranus. Her place in the Roman pantheon is among its male and female pairs: in some Latin mythology Cupid was the son of Venus and Mars, while at other times she was the consort of Vulcan, or the mother of a second Cupid fathered by Mercury. Virgil makes her the mother of Aeneas, and the Graces are called her daughters.</p>",
+  "stories": "<p>Latin literature borrows most of Venus's myths from Aphrodite. Virgil, to compliment Augustus and the family of the Julii, developed an older tie between Venus and Aeneas: in the Aeneid she guides him to Latium as the morning star, and later she lifts Caesar's soul to heaven. In Ovid's Fasti she came to Rome because she preferred to be worshipped in the city of her own offspring. In Virgil's account of the sea battle of Actium the future emperor is allied with Venus, Neptune and Minerva, against Antony, Cleopatra and their Egyptian gods. Apuleius tells how her envy of Psyche drives the story of Cupid and Psyche.</p>",
+  "worship": "<p>The first known Roman temple to Venus was vowed to Venus Obsequens by Quintus Fabius Gurges in battle against the Samnites and dedicated in 295 BCE near the Aventine Hill. In the Second Punic War the Sibylline oracle advised bringing Venus of Eryx to Rome, and her image was installed on the Capitoline Hill. Sulla, Pompey and Caesar each claimed her favour; Caesar dedicated a temple to Venus Genetrix in 46 BCE. Her festivals included the Veneralia on 1 April, the Vinalia on 23 April and 19 August, and the festival of Venus Genetrix on 26 September. In 135 CE Hadrian inaugurated a temple to Venus and Roma Aeterna, the largest temple in ancient Rome.</p>",
+  "depiction": "<p>Her signs are mostly those of Aphrodite. Myrtle was cultivated for its white, sweet-scented flowers, and her statues and worshippers wore myrtle crowns at her festivals; roses were also offered to her. Venus is usually depicted nude, in types such as Venus Anadyomene, rising from the sea on a scallop shell, and Venus Pudica. Pompeii had its own local types, Venus Pompeiana and Venus Pescatrice, who holds a fishing rod. Images of her stood in household shrines, and Roman and Hellenistic art produced many variations on the Aphrodite of Cnidus.</p>",
+  "legacy": "<p>The Romans identified her with the Germanic goddess Frijjo, which gave the name Friday from dies Veneris. In the later classical tradition she became one of the most widely cited deities of Greek and Roman myth as the embodiment of love and sexuality. Renaissance and later painters, among them Botticelli and Cabanel, made her a subject, and venus came to mean any nude woman in later art.</p>"
+ },
+ "relations": [
+  ["Uranus", "born-from", "", "produced by the severed genitals of Caelus-Uranus"],
+  ["Aphrodite", "identified-with", "", "The Romans adapted the myths and iconography of her Greek counterpart Aphrodite"],
+  ["Aeneas", "child", "", "she was the ancestor of the Roman people through her son, Aeneas"],
+  ["Cupid", "child", "Mars as father", "Cupid was the son of Venus and Mars, the god of war"],
+  ["Mars", "spouse", "", "accompanied by that of his divine consort Venus"],
+  ["Vulcan", "spouse", "", "Venus was understood to be the consort of Vulcan"],
+  ["Graces", "child", "", "the Graces (Venus's daughters)"],
+  ["Frijjo", "identified-with", "Germanic", "Venus became identified with the Germanic goddess Frijjo"]
+ ],
+ "summary": "Venus is the Roman goddess of love, beauty, desire and victory, and the mother of Aeneas, ancestor of the Romans. The Romans gave her the myths of Aphrodite and honoured her under many titles, with festivals in April and temples from 295 BCE.",
+ "notes": ["Order of the article's own accounts: Venus has no origin myth before Aphrodite; the sea-foam birth is the Greek one taken over. Cupid's father is given as Mars, Vulcan or Mercury in different sources, listed in the text and the Cupid page.", "Mars is called her consort only in the passage on Augustus's temple to Mars Ultor, where the image is 'almost certainly' accompanied by Venus."]
+}

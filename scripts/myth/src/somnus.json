@@ -1,0 +1,74 @@
+{
+  "name": "Somnus",
+  "tradition": "roman",
+  "rank": "god",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Somnus was the Roman god of sleep, who lived in a silent cave and had a thousand sons who sent dreams.",
+  "info": "Somnus is the Roman personification of sleep, the counterpart of the Greek Hypnos, who lives in the underworld or in a silent cave and sends dream shapes through his sons the Somnia.",
+  "facts": {
+    "domains": "sleep; dreams",
+    "symbols": "poppies; a black couch; wings (in Ovid)",
+    "parents": "Nox (Night), in the Greek tradition of Hypnos; Ovid does not name her as his mother",
+    "consorts": "",
+    "children": "the Somnia, including Morpheus, Icelos or Phobetor, and Phantasos (in Ovid)",
+    "centres": "",
+    "equivalents": "Hypnos (Greek)"
+  },
+  "t": [
+    "Somnus is the personification of sleep, and his Greek counterpart is Hypnos.",
+    "According to Virgil he was the brother of Death (Mors); according to Ovid he had a thousand sons, the Somnia.",
+    "In Virgil's Aeneid he makes the helmsman Palinurus fall asleep and pushes him overboard."
+  ],
+  "dyk": "Ovid describes the house of Somnus as having no doors, lest some turning hinge should creak.",
+  "sections": {
+    "who": "<p>In Roman mythology, Somnus ('sleep') is the personification of sleep. His Greek counterpart is Hypnos. Somnus resided in the underworld. Poets such as Virgil and Ovid tell of him, and Ovid, like other gods associated with sleep, makes him winged.</p>",
+    "family": "<p>According to Virgil, Somnus was the brother of Death (Mors). According to Ovid, he had a 'thousand' sons, the Somnia ('dream shapes'), who appear in dreams 'mimicking many forms'. Ovid named three of them: Morpheus, who appears in human guise, Icelos or Phobetor, who appears as beasts, and Phantasos, who appears as inanimate objects. In the Greek tradition Hypnos (Sleep) was the brother of Thanatos (Death) and the son of Nyx (Night). Although Ovid connects Night with Sleep, he makes no mention of Night being Sleep's mother as she is in Hesiod.</p>",
+    "stories": "<p>Following the Greek tradition, Virgil makes Sleep and Death brothers and locates their dwellings next to each other, near the entrance of the underworld. In the Aeneid, Somnus causes Palinurus, the helmsman of Aeneas's ship, to fall asleep while steering at night. Somnus appears in the guise of Phorbas, a shipmate, and offers to take over so that Palinurus might rest. Palinurus refuses, so Somnus uses a branch imbued with the power of the river Styx to sprinkle him with water from the river Lethe, the river of forgetfulness. Palinurus falls asleep, and Somnus pushes him overboard.</p><p>In Ovid's Metamorphoses, Somnus lives in a cave near the land of the Cimmerians, where Phoebus the Sun can never enter, no cock crows and no dog barks. His house has no doors, lest some turning hinge should creak. The river Lethe flows from the bottom of the cave, and near the entrance bloom sleep-inducing poppies and other herbs, which Nox (Night) uses to spread sleep over the darkened lands. Somnus lies on a downy-soft black couch, surrounded by his sons. In Book 11, Juno, the queen of the gods, sends her messenger Iris to the cave to command Somnus to send a dream to Alcyone in the form of her husband Ceyx, who has died in a storm at sea. Iris's brightly gleaming clothes wake Somnus, who wakes Morpheus to carry out what Juno has commanded and then goes back to sleep.</p>",
+    "worship": "",
+    "depiction": "<p>Ovid makes Somnus winged. He lies on a black couch in a cave, with poppies growing near its entrance.</p>",
+    "legacy": "<p>The Roman Somnus follows the Greek Hypnos. In the Greek tradition Hesiod places Sleep, with Death, in the underworld, while in the Homeric tradition Sleep himself lived on the island of Lemnos. Virgil and Ovid followed Hesiod in giving him a home in the underworld, though Ovid also places his dwelling near the land of the Cimmerians.</p>"
+  },
+  "relations": [
+    [
+      "Hypnos",
+      "identified-with",
+      "Greek counterpart",
+      "His Greek counterpart is Hypnos."
+    ],
+    [
+      "Mors",
+      "sibling",
+      "Virgil",
+      "According to Virgil, Somnus was the brother of Death (Mors)"
+    ],
+    [
+      "Morpheus",
+      "child",
+      "Ovid",
+      "Ovid named three of the sons of Somnus: Morpheus, who appears in human guise"
+    ],
+    [
+      "Icelos",
+      "child",
+      "Ovid",
+      "Icelos / Phobetor, who appears as beasts"
+    ],
+    [
+      "Phantasos",
+      "child",
+      "Ovid",
+      "and Phantasos, who appears as inanimate objects"
+    ]
+  ],
+  "summary": "Somnus is the Roman personification of sleep and the counterpart of the Greek Hypnos. Virgil makes him the brother of Death and shows him causing the helmsman Palinurus to fall asleep. Ovid places his silent cave near the land of the Cimmerians and gives him a thousand sons, the Somnia, among them Morpheus.",
+  "notes": [
+    "Ovid's Icelos is also called Phobetor; the article writes 'Icelos / Phobetor'. Relation target given as Icelos.",
+    "The article says Somnus resided in the underworld and, in Ovid, near the land of the Cimmerians; both reported with their sources.",
+    "Hypnos's parentage (Nyx) is given for the Greek tradition; Ovid omits it, so no parent relation is drawn for Somnus."
+  ]
+}

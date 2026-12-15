@@ -1,0 +1,59 @@
+{
+  "name": "Kára",
+  "tradition": "norse",
+  "rank": "spirit",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Kára was a Valkyrie in an old Norse poem who was said to be born again as the lover of a hero.",
+  "info": "Kára is a valkyrie in Norse mythology, attested in the prose epilogue of Helgakviða Hundingsbana II, where she is the daughter of Halfdan and a reborn Sigrún, partner of Helgi Haddingjaskati.",
+  "facts": {
+    "domains": "valkyrie",
+    "symbols": "",
+    "parents": "Halfdan",
+    "consorts": "Helgi Haddingjaskati",
+    "children": "",
+    "centres": "",
+    "equivalents": "reborn Sigrún (Helgakviða Hundingsbana II epilogue)"
+  },
+  "t": [
+    "Kára is a valkyrie attested only in the prose epilogue of Helgakviða Hundingsbana II.",
+    "The epilogue says Sigrún was reborn as Halfdan's daughter Kára."
+  ],
+  "dyk": "Her name may mean \"the wild, stormy one\" or \"the curly one\", and Otto Höfler links the second meaning to the Odinic cult name Odinkar.",
+  "sections": {
+    "who": "<p>In Norse mythology, Kára is a valkyrie, attested in the prose epilogue of the Poetic Edda poem Helgakviða Hundingsbana II. The name either means \"the wild, stormy one\" (based on Old Norse afkárr, meaning \"wild\") or \"curl\" or \"the curly one\" (from Old Norse kárr). Otto Höfler theorizes a connection between the \"curl\" etymology and the Odinic cult name Odinkar that appears in runic inscriptions.</p>",
+    "family": "<p>The epilogue says the deceased valkyrie Sigrún and her dead love Helgi Hundingsbane were considered to have been reborn as another Helgi and valkyrie couple: Helgi as Helgi Haddingjaskati and Sigrún as the daughter of Halfdan, the valkyrie Kára.</p>",
+    "stories": "<p>The epilogue says there was a belief in the pagan religion, which the writer reckons an old wives' tale, that people could be reincarnated. It states that further information about the two can be found in the work Káruljóð, which has not survived.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Halfdan",
+      "parent",
+      "Helgakviða Hundingsbana II epilogue",
+      "Sigrún as the daughter of Halfdan—the valkyrie Kára"
+    ],
+    [
+      "Helgi Haddingjaskati",
+      "spouse",
+      "Helgakviða Hundingsbana II epilogue",
+      "Helgi as Helgi Haddingjaskati and Sigrún as the daughter of Halfdan—the valkyrie Kára"
+    ],
+    [
+      "Sigrún",
+      "identified-with",
+      "reincarnation, Helgakviða Hundingsbana II epilogue",
+      "Sigrún as the daughter of Halfdan—the valkyrie Kára"
+    ]
+  ],
+  "summary": "Kára is a valkyrie attested in the prose epilogue of Helgakviða Hundingsbana II, which says Sigrún was reborn as Halfdan's daughter Kára, and Helgi Hundingsbane as Helgi Haddingjaskati. The poem Káruljóð about them is lost.",
+  "notes": [
+    "Reincarnation tie to Sigrún given as identified-with so the tree can show it; an editor may leave it as text."
+  ]
+}

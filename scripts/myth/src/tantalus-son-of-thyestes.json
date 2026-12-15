@@ -1,0 +1,89 @@
+{
+ "name": "Tantalus",
+ "tradition": "greek",
+ "rank": "mortal",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Tantalus was a prince of Argolis in the Greek stories, a son of King Thyestes.",
+ "info": "Tantalus was a prince of the south of Argolis in Greek mythology, a son of King Thyestes, whose fate differs between the sources of Hyginus and of Tzetzes and Apollodorus.",
+ "facts": {
+  "domains": "a prince of Argolis",
+  "symbols": "",
+  "parents": "Thyestes; Aerope (according to Hyginus)",
+  "consorts": "Clytemnestra (according to Tzetzes and Apollodorus)",
+  "children": "",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Tantalus was a prince of the south of Argolis, a son of King Thyestes."
+ ],
+ "dyk": "In one version Tantalus grew up and became the first husband of Clytemnestra, before Agamemnon killed him and their newborn child.",
+ "sections": {
+  "who": "<p>Tantalus was a prince of the south of Argolis, a son of King Thyestes. The tradition gives him more than one fate: in Hyginus he is killed as a child, while in Tzetzes and Apollodorus he grows up and marries the Spartan princess Clytemnestra. He is not the better-known Tantalus who was the father of Broteas.</p>",
+  "family": "<p>Tantalus was the brother of Pleisthenes, Pelopia and Aegisthus, and, according to Hyginus, also of Menelaus and Agamemnon. According to Hyginus, he and Pleisthenes were born to Thyestes and Aerope, wife of Thyestes's brother Atreus. Pausanias describes them as sons of either Thyestes or Broteas, who is typically Tantalus's son. According to Tzetzes and Apollodorus, he became the first husband of Clytemnestra, and Agamemnon killed him together with their newborn child before marrying her against her will.</p>",
+  "stories": "",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Thyestes",
+   "parent",
+   "Hyginus; also given as Broteas by Pausanias; not the son of Broteas",
+   "a prince of the south of Argolis as son of King Thyestes"
+  ],
+  [
+   "Aerope",
+   "parent",
+   "Hyginus",
+   "Tantalus and Pleisthenes were born to Thyestes and Aerope, wife of his brother Atreus"
+  ],
+  [
+   "Pleisthenes",
+   "sibling",
+   "",
+   "He was the brother of Pleisthenes, Pelopia and Aegisthus"
+  ],
+  [
+   "Pelopia",
+   "sibling",
+   "",
+   "He was the brother of Pleisthenes, Pelopia and Aegisthus"
+  ],
+  [
+   "Aegisthus",
+   "sibling",
+   "",
+   "He was the brother of Pleisthenes, Pelopia and Aegisthus"
+  ],
+  [
+   "Menelaus",
+   "sibling",
+   "Hyginus",
+   "according to Hyginus - also of Menelaus and Agamemnon"
+  ],
+  [
+   "Agamemnon",
+   "sibling",
+   "Hyginus",
+   "according to Hyginus - also of Menelaus and Agamemnon"
+  ],
+  [
+   "Clytemnestra",
+   "spouse",
+   "Tzetzes and Apollodorus",
+   "became the first husband of the Spartan princess Clytemnestra"
+  ]
+ ],
+ "summary": "Tantalus was a prince of the south of Argolis and a son of King Thyestes. Hyginus has him killed as a child by Atreus; Tzetzes and Apollodorus make him the first husband of Clytemnestra.",
+ "notes": [
+  "The article says Pausanias names Thyestes or Broteas as his father, and says Broteas is \"typically Tantalus's son\": so Broteas is not drawn as a relation.",
+  "Hyginus says the brother of Atreus killed him as a child; Tzetzes and Apollodorus have him live to adulthood: both are given in the text."
+ ]
+}

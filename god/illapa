@@ -1,0 +1,157 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Illapa in Inca and Andean Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Illapa is the god of lightning, thunder, rain and war in Inca religion, ranked by the chroniclers third in the Inca pantheon after Viracocha and Inti…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Illapa in Inca and Andean Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Illapa is the god of lightning, thunder, rain and war in Inca religion, ranked by the chroniclers third in the Inca pantheon after Viracocha and Inti…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/illapa">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/illapa">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Illapa"}]},{"@type":"Article","headline":"Illapa","description":"Illapa is the god of lightning, thunder, rain and war in Inca religion, ranked by the chroniclers third in the Inca pantheon after Viracocha and Inti…","url":"https://the-epoch-institute.org/god/illapa","mainEntityOfPage":"https://the-epoch-institute.org/god/illapa","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Illapa","sameAs":["https://en.wikipedia.org/wiki/Illapa","https://www.wikidata.org/wiki/Q584318"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Illapa</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-I.png" alt="Illapa" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/inca-and-andean-mythology">Inca and Andean mythology</a></p>
+        <h1 class="profile-detail-name">Illapa</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">lightning; thunder; rain; war; weather; fertility of crops and herds</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">club (maqana); sling (warak'a); stars; puma; falcon; the pale band of the sky as his river</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">twins and children born with marks or during storms were held to be his children</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Cusco (Toqokachi, now the church of San Blas; Pucamarca; Yllapa Cancha); Sacsayhuaman; Llapaywasi in Cajamarca</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Santiago Apostol (syncretism after the conquest); Catequil, Pariacaca, Libiac, Tumayricapac, Pusikaqcha (regional variants)</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Illapa governed lightning, thunder, rain and war, and in the chroniclers' accounts he stood third in rank after Viracocha the creator and Inti the Sun.</li><li>Many Inca peoples worshipped a thunder god under other names, and these gods became regional variants of Illapa as the Tahuantinsuyo expanded.</li><li>After the conquest Illapa was linked with Santiago Apostol, whom people in the Andes still honour at his feast.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Quechua speakers used the word illapa for lightning, and after the conquest they also called the arquebuses of the conquistadors and artillery illapas. In the Vocabulario of Diego Gonzales Holguin the word means lightning, arquebus and artillery.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Illapa, also called Apu Illapa, Ilyapa, Chuquiylla, Catuilla, Intillapa or Liviac, is the god of lightning, thunder, rain and war in Inca religion. His name is Quechua and means lightning. He was one of the highest deities of the pantheon, and the chroniclers put him third, after Viracocha the creator and Inti the Sun. Polo de Ondegardo records that the Inca called the thunder by three names, Chuquiilla, Catu illa and Intuillapa, and pictured a man in the sky with a sling and a club, who held rain, hail, thunder and everything of the region of the air.</p><p>Chroniclers differ on what he was. Bernabe Cobo and Polo de Ondegardo describe a single deity; Guaman Poma de Ayala describes one who divides into several persons. Garcilaso de la Vega is the only chronicler who denies him the status of a god, calling lightning, thunder and the thunderbolt servants of the Sun.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>The chronicles give Illapa no parents, consort or children of his own. The thunder gods of the Andes often divide into a group of three or more. Guaman Poma de Ayala names the persons of Illapa as Yayan Yllapa, the father, Chaupi Churin Yllapa, the middle son, and Sullca Churin Yllapa, the younger son, though in his own text he speaks of a fourth and leaves out the third; this is read as a slip or as a nod to the doctrine of three divine persons, and scholars have suggested that such triads were shaped to match it. The thunder gods of other peoples have similar groups: Yana Raman with Namoc, the father of the lightning, and Uchu Libiac, its son; Catequil with his brother Piguerao and his mother Mamacatequil or Cautaguan.</p><p>Twins were held to be his children, since the lightning was thought to have struck the mother and split the embryo in two. The same name, children of the lightning, was given to people born with a cleft lip, extra fingers, birthmarks, albinism, a sunken nose or feet first, and to children born on a stormy day. The Inca Pachacutec made Illapa his wawqi, his divine brother.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 186 136" width="186" height="136" role="group" aria-label="Relations of Illapa"><text class="pt-h" x="0" y="18">Illapa</text><a class="pt-p pt-me" href="/god/illapa" data-id="illapa"><title>Illapa</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Illapa</text></a><text class="pt-v" x="0" y="89">siblings</text><a class="pt-p pt-sib" href="/god/supay" data-id="supay"><title>Supay</title><rect x="0" y="94" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="113">Supay</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/viracocha">Viracocha<span>Served, after Amaru Aranway</span></a><span class="pt-chip">Wayra<span>Companion of, after Amaru Aranway</span></span><a href="/god/inti">Inti<span>Served, after Garcilaso de la Vega</span></a><span class="pt-chip">Pachacuti<span>Companion of, after as his wawqi (divine brother)</span></span><span class="pt-chip">Santiago Apostol<span>Identified with, after Spanish syncretism</span></span><a href="/god/pariacaca">Pariacaca<span>Identified with, after regional variant among the Yauyos</span></a><span class="pt-chip">Apocatequil<span>Identified with, after regional variant at Cajamarca</span></span><span class="pt-chip">Tumayricapac<span>Identified with, after regional variant among the Yaros of Chinchaycocha</span></span><span class="pt-chip">Pusikaqcha<span>Identified with, after regional variant in the southern highlands</span></span><span class="pt-chip">Yana Raman<span>Identified with, after regional variant among the Yaros or Llacuaces</span></span><span class="pt-chip">Yana Amaru<span>Rival of, after Amaru Aranway</span></span><span class="pt-chip">Yuraq Amaru<span>Rival of, after Amaru Aranway</span></span><span class="pt-chip">Apullayki<span>Rival of, after myth of Llapaywasi</span></span><a href="/god/amaru">Amaru<span>Rival of, after Huanca story; killed it</span></a></p></div><details class="pt-all"><summary>All 13 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Served</span> <a href="/god/viracocha">Viracocha</a> <span class="pt-all-v">after Amaru Aranway</span><q>Es entonces que Wiracocha envió a Illapa (el Rayo) y a Wayra (el Viento) a combatirlos</q></li><li><span class="pt-all-w">Companion</span> Wayra <span class="pt-all-v">after Amaru Aranway</span><q>Es entonces que Wiracocha envió a Illapa (el Rayo) y a Wayra (el Viento) a combatirlos</q></li><li><span class="pt-all-w">Served</span> <a href="/god/inti">Inti</a> <span class="pt-all-v">after Garcilaso de la Vega</span><q>Al relámpago, trueno y rayo tuvieron por criados del Sol</q></li><li><span class="pt-all-w">Companion</span> Pachacuti <span class="pt-all-v">after as his wawqi (divine brother)</span><q>El noveno Inca, Pachacútec, había establecido al dios Illapa como wawqi (hermano divino).</q></li><li><span class="pt-all-w">Identified with</span> Santiago Apostol <span class="pt-all-v">after Spanish syncretism</span><q>A finales del siglo XVI, los conquistadores españoles asemejaban a Illapa con la figura de Santiago Apóstol.</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/pariacaca">Pariacaca</a> <span class="pt-all-v">after regional variant among the Yauyos</span><q>Pariacaca, entre los Yauyos; Apocatequil, entre los pueblos de Cajamarca; Tumayricapac, entre los Yaros de Chinchaycocha</q></li><li><span class="pt-all-w">Identified with</span> Apocatequil <span class="pt-all-v">after regional variant at Cajamarca</span><q>Pariacaca, entre los Yauyos; Apocatequil, entre los pueblos de Cajamarca; Tumayricapac, entre los Yaros de Chinchaycocha</q></li><li><span class="pt-all-w">Identified with</span> Tumayricapac <span class="pt-all-v">after regional variant among the Yaros of Chinchaycocha</span><q>Pariacaca, entre los Yauyos; Apocatequil, entre los pueblos de Cajamarca; Tumayricapac, entre los Yaros de Chinchaycocha</q></li><li><span class="pt-all-w">Identified with</span> Pusikaqcha <span class="pt-all-v">after regional variant in the southern highlands</span><q>y Pusikaqcha en el altiplano sur, entre otras advocaciones</q></li><li><span class="pt-all-w">Identified with</span> Yana Raman <span class="pt-all-v">after regional variant among the Yaros or Llacuaces</span><q>Yana Raman o Liviac entre los Yaros o Llacuaces</q></li><li><span class="pt-all-w">Rival</span> Yana Amaru <span class="pt-all-v">after Amaru Aranway</span><q>Illapa batalló frente a frente a las dos criaturas, dándoles así, el combate definitivo.</q></li><li><span class="pt-all-w">Rival</span> Yuraq Amaru <span class="pt-all-v">after Amaru Aranway</span><q>Illapa batalló frente a frente a las dos criaturas, dándoles así, el combate definitivo.</q></li><li><span class="pt-all-w">Rival</span> Apullayki <span class="pt-all-v">after myth of Llapaywasi</span><q>El vencido Apullayki, quien se hallaba brutalmente herido tras haber sido alcanzado por un rayo</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>Many of his myths were lost after the conquest, which banned Inca religion. The best known is the Amaru Aranway, a Huanca story from Junin that explains the two mountain ranges beside the Mantaro valley. The Huancas lived in caves because beasts roamed round a great lake. They asked Wiracocha for help, and he had the first rainbow, Tulumanya, bring forth from its breast a monstrous being, the dark serpent Yana Amaru. It turned on the people, so a second Amaru, the white serpent Yuraq Amaru, was brought forth, and the two fought until the world was ruined. Wiracocha then sent Illapa and Wayra, the wind; in other versions he sent only Illapa. Illapa broke the shore of the lake, Wayra spilled its water, and Wayra dragged the serpents back from the sky while Illapa fought them face to face. As they died they stretched into the two ranges, the older to the west with fertile land and pasture, the younger to the east with perpetual snow. Farmers still say that when an Amaru rises towards a storm cloud to scatter hail, lightning and wind split it in two and drive it back into the lake. In a later version the Amaru hides from the wrath of Santiago, who stands for Illapa, and its skin tears into hail.</p><p>A second story from Cajamarca tells of the Illapas, led by Llapay Collana, who built the temple Llapaywasi, now the fortress called El Castillo. Invaders under Apullayki beat them, but Illapa came with a new army and the Illapas won. Apullayki was struck by lightning, and his head was set on the temple facing the sky. A simpler version says the lightning turned him to stone.</p><p>Santa Cruz Pachacuti and Sarmiento de Gamboa give an Inca episode. Sarmiento writes that Inca Yupanqui made a gold idol, Chuqui-Ylla, to stand for the lightning, at the left of the Sun, and that the god met him in an empty land and gave him a two-headed snake to carry for protection. The idol is linked to the rainbow, an emblem of the Inca that José de Acosta describes with two snakes at its sides.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Animals were the usual offering, and in times of great need people were offered. Martin de Murua writes that spotted llamas were offered with words to thunder, called Chuquilla, so that water would not fail. In the Citua, an assembly of the gods held in the month of Coya Raymi Quilla, the images of Viracocha, Inti and Illapa were gathered in the Coricancha, and a banquet seated four idols on gold stools: Viracocha, Inti, Illapa and Huanacaure. Cristobal de Molina records the priests' prayer that Viracocha, the Sun and thunder be always young and that the people multiply in peace.</p><p>In war the Inca carried the images of the Sun and the thunder, Murua writes, to destroy the power of the enemy's huacas. Juan de Betanzos tells of a small gold idol, Cacha, that Pachacuti made as the god of battles, and Bernabe Cobo of a gold statue, Intiillapa, in a temple at Totocacha. Cristobal de Albornoz writes that illapas also meant the embalmed bodies of Inca rulers, which in the month of Aya Marcay Quilla were carried in procession with food and dances to help bring rain.</p><p>People struck by lightning who survived were held marked by Illapa and could become ministers, healers, midwives or diviners. A mullu shell was carried against lightning, and at Recuay a house of stones, the Illahuaci, was offered to the lightning for the increase of llamas. In Cusco he had a temple at Toqokachi, where the church of San Blas now stands, and one at Pucamarca; Sacsayhuaman served several gods.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>Illapa is shown as a powerful man in shining clothes holding a golden maqana (club) and warak'a (sling), weapons that express his power over weather and war rather than being its source. Bernabe Cobo writes that people imagined a man in the sky made of stars, with a club in his left hand and a sling in his right, whose clothes gave the flash of lightning as he turned to throw and whose sling's crack caused the thunder. The galaxy seen as a pale band was held to be a great river from which he took the water he poured on the earth. On earth he took the form of a puma or a falcon and lived on the highest mountains. The Qhoa, a celestial feline, is among his appearances. Molina describes the idol Chuqui Ylla Yllapa as a person's form with no visible face, with a gold headband and ear ornaments. Santa Cruz Pachacuti drew him as a double zigzag in a diagram of the Coricancha's gold plate.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>After the conquest the conquistadors likened Illapa to Santiago Apostol, whose galloping horse seemed to thunder; Guaman Poma tells that Santiago fell like lightning at Sacsayhuaman and was called Illapa Santiago. Diego de Avendano's Carta Annua of 1620 says the people of Huayllay worshipped the lightning as Santiago. Today the apostle is honoured in the Andes at his feast as protector of the land, and people ask him for the flocks to multiply and the fields to bear fruit, which are read as echoes of Illapa. His fight with the Amaru is compared to that of Thor and Jormundgander, Indra and Vritra, and Susanoo and Yamata no Orochi.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Illapa is the Inca god of lightning, thunder, rain and war, placed third in the pantheon after Viracocha and Inti. Older thunder gods of the Andes became his regional variants, and after the conquest he was linked with Santiago. Chroniclers differ on whether he was one god, a divided one, or only the Sun's servant.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Inca and Andean mythology</p><p class="pt-more"><a href="/mythology/inca-and-andean-mythology">Inca and Andean mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Illapa",slug="illapa",url="https://the-epoch-institute.org/god/illapa";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Illapa on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/illapa #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/illapa"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Illapa",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Illapa",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

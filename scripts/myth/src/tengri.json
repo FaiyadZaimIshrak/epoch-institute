@@ -1,0 +1,44 @@
+{
+ "name": "Tengri",
+ "tradition": "turkic-mongol",
+ "rank": "god",
+ "region": "Central & East Asia",
+ "span": "attested from the 4th century BCE",
+ "start": -350, "end": null,
+ "circa": true,
+ "kids": true, "kid": "Tengri was the god of the sky for the Turkic and Mongol peoples of the Eurasian steppe.",
+ "info": "Tengri is the all-encompassing God of Heaven in the religious beliefs of nomadic Eurasian steppe peoples, the judge and source of life, eternal and supreme, and a chief deity of early Turkic and Mongolic peoples.",
+ "facts": {
+  "domains": "the sky; heaven; life and death; the khans' right to rule",
+  "symbols": "a white goose (one myth); the Eternal Blue Sky",
+  "parents": "",
+  "consorts": "Umay Ana (Earth Mother) in Tengrism",
+  "children": "Koyash; Ay Tanrı; Umay; Erlik; sometimes Ülgen",
+  "centres": "",
+  "equivalents": "Tengri Ülgen; Tura (Chuvash supreme deity); Dyeus (compared)"
+ },
+ "t": ["Tengri is the God of Heaven of nomadic steppe peoples, the oldest form of whose name is recorded in Chinese annals of the 4th century BCE.", "Göktürk khans based their power on a mandate from Tengri and were accepted as his sons on earth.", "The Orkhon inscriptions of the early 8th century are the most important testimony of his worship."],
+ "dyk": "In the Orkhon inscriptions the Turkic khagan calls himself Tengri-like and Tengri-born, and states that Tengri creates death and gives life again.",
+ "sections": {
+  "who": "<p>Tengri is the all-encompassing God of Heaven in the religious beliefs of various nomadic Eurasian steppe peoples. Qualities such as being the judge and source of life, eternal and supreme, led European and Muslim writers to identify him as a deity of Turkic and Mongolic peoples. According to Mongolian belief, Tengri's will, jayayan, may break its own usual laws and send a chosen person to earth. The worship surrounding him is called Tengrism, whose core beings are the Sky Father, Tenger Etseg, and the Earth Mother, Umay Ana; it involves ancestor worship, shamanism, animism and totemism, and Tengri was thought to be the ancestral progenitor of mankind in Turkic regions and Mongolia.</p><p>The oldest form of the name is the Chinese 撑犁, Cheng-li, in annals of the 4th century BCE describing the beliefs of the Xiongnu; the Turkic form Teŋri is attested in the 8th-century Orkhon inscriptions. The term originally meant sky.</p>",
+  "family": "<p>As Gök Tanrı he was the father of the sun, Koyash, and moon, Ay Tanrı, and also of Umay, Erlik and sometimes Ülgen. In the Turkic myth of the white goose, Tengri flies over an endless expanse of water, which represents time, and beneath the water Ak Ana, the White Mother, calls to him, Create. To overcome his loneliness Tengri creates Er Kishi, who is not as pure or white as Tengri, and together they set up the world.</p>",
+  "stories": "<p>In the myth of the goose, Er Kishi becomes a demonic character who strives to mislead people and draw them into darkness. Tengri takes the name Tengri Ülgen and withdraws into Heaven, from which he tries to guide people through sacred animals that he sends among them. The Ak Tengris occupy the fifth level of Heaven; shaman priests who want to reach Tengri Ülgen never get further than this level, where they pass their wishes to the divine guides, and return to earth in a goose-shaped vessel.</p><p>The Kul Tigin inscription says that when the blue sky above and the brown earth below were created, a human being was created between them, and that the ancestors Bumin Kagan and Istemi Kagan ruled over the human beings. It also says that Tengri creates death, that human beings were created in order to die, and that he gives life again.</p>",
+  "worship": "<p>Tengri was the national god of the Göktürks, called the god of the Turks. The Göktürk khans based their power on a mandate from Tengri and were generally accepted as his sons representing him on earth, bearing titles such as tengrikut, based on the belief that they had attained kut, a heavenly and spiritual force granted by Tengri. He was the chief deity worshipped by the ruling class of the Central Asian steppe peoples, Turkic peoples, Mongols and Hungarians, from the 6th to the 9th centuries, and he lost importance when the Uighur khagans proclaimed Manichaeism the state religion in the 8th century. The Huns and early Bulgars brought his worship into Eastern Europe. Besides him they had minor divinities, the Alps, that served Tengri's purposes.</p>",
+  "depiction": "<p>In one Turkic myth Tengri is a pure, white goose that flies constantly over an endless expanse of water. The original Turkic idea was that of heaven, or of a spirit ruling in heaven, probably imagined as a force like mana, and a personal god developed out of it when Turkic people took over other religions.</p>",
+  "legacy": "<p>Tengri is compared with the Indo-European sky god Dyeus, and with Allah and Khuda. In Christian Turkish usage Tengri is the name for the father of Jesus, called Tengri Oghli, Son of God. In modern Turkish the derived word Tanrı is the generic word for god. The Chuvash supreme deity is Tură. Places bearing the name include Khan Tengri in the Tian Shan, the Tangra Mountains on Livingston Island, Otgontenger in the Khangai Mountains and the Tengger Desert in Inner Mongolia.</p>"
+ },
+ "relations": [
+  ["Koyash", "child", "as Gök Tanrı", "he was the father of the sun (Koyash) and moon (Ay Tanrı) and also Umay, Erlik, and sometimes Ülgen"],
+  ["Ay Tanrı", "child", "as Gök Tanrı", "he was the father of the sun (Koyash) and moon (Ay Tanrı) and also Umay, Erlik, and sometimes Ülgen"],
+  ["Umay", "child", "as Gök Tanrı", "he was the father of the sun (Koyash) and moon (Ay Tanrı) and also Umay, Erlik, and sometimes Ülgen"],
+  ["Erlik", "child", "as Gök Tanrı", "he was the father of the sun (Koyash) and moon (Ay Tanrı) and also Umay, Erlik, and sometimes Ülgen"],
+  ["Ülgen", "child", "sometimes", "he was the father of the sun (Koyash) and moon (Ay Tanrı) and also Umay, Erlik, and sometimes Ülgen"],
+  ["Umay Ana", "spouse", "Tengrism", "The core beings in Tengrism are the Sky Father (Tenger Etseg) and the Earth Mother (Umay Ana)."],
+  ["Er Kishi", "created", "Turkic myth of the goose", "To overcome his loneliness, Tengri creates Er Kishi"],
+  ["Er Kishi", "rival", "Turkic myth of the goose", "Er Kishi becomes a demonic character and strives to mislead people and draw them into its darkness."],
+  ["Tengri Ülgen", "identified-with", "Turkic myth of the goose", "Tengri assumes the name Tengri Ülgen and withdraws into Heaven"],
+  ["Ak Ana", "companion", "Turkic myth of the goose", "Beneath this water, Ak Ana (\"White Mother\") calls out to him saying \"Create\""]
+ ],
+ "summary": "Tengri is the God of Heaven of nomadic steppe peoples, whose name is first recorded in Chinese annals of the 4th century BCE. The Göktürk khans ruled by his mandate, and the Orkhon inscriptions are the chief testimony of his worship. He lost importance among the ruling class when the Uighur khagans took up Manichaeism.",
+ "notes": ["The article calls Umay both his child (as Gök Tanrı) and, as Umay Ana, the Earth Mother who is a core being of Tengrism beside the Sky Father; the page prints both, as the two accounts conflict.", "The article states that Tengri was chief deity of the Turkic peoples, Mongols and Hungarians from the 6th to 9th centuries, while also saying Tengri was national god of the Göktürks; both are kept.", "The Kul Tigin quotation is in a translation by the Kazakh Language Committee as the article gives it; paraphrased, not quoted.", "Whether the figure is worshipped today as Tengrism is not stated in the article, so end is null without a living-tradition span."]
+}

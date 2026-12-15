@@ -1,0 +1,64 @@
+{
+ "name": "Eleutheria",
+ "tradition": "greek",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Eleutheria was the Greek goddess of liberty, and the Romans knew her as Libertas.",
+ "info": "Eleutheria is the Greek personification of liberty. The name was also an epithet of Artemis, who was worshipped under it at Myra in Lycia, and she appears briefly on coins of Alexandria.",
+ "facts": {
+  "domains": "liberty; freedom",
+  "symbols": "",
+  "parents": "Zeus and Hera (Hyginus)",
+  "consorts": "",
+  "children": "",
+  "centres": "Myra in Lycia (as an epithet of Artemis)",
+  "equivalents": "Libertas (Roman)"
+ },
+ "t": [
+  "Eleutheria is the Greek word for liberty and the name of its personification.",
+  "Hyginus describes her as a daughter of Zeus and Hera.",
+  "Artemis was worshipped as Eleutheria at Myra in Lycia."
+ ],
+ "dyk": "Eleutheria personified had a brief career on coins of Alexandria.",
+ "sections": {
+  "who": "<p>Eleutheria (Greek eleutheria, \"freedom\") is the Greek term for liberty and its personification as a goddess. Her Roman equivalent is Libertas, a goddess in her own right.</p>",
+  "family": "<p>Hyginus describes Eleutheria as a daughter of Zeus and Hera. In Roman mythology, Demeter (Ceres) has a daughter named Libera (Liberty or Freedom).</p>",
+  "stories": "",
+  "worship": "<p>In ancient Greece Eleutheria was also an epithet of the goddess Artemis, and as such Artemis was worshipped in Myra of Lycia.</p>",
+  "depiction": "<p>Eleutheria personified had a brief career on coins of Alexandria.</p>",
+  "legacy": "<p>Her Roman equivalent is Libertas. I. F. Stone and Michel Foucault discussed the value the Greeks placed on eleutheria and on free speech in the trial of Socrates.</p>"
+ },
+ "relations": [
+  [
+   "Zeus",
+   "parent",
+   "Hyginus",
+   "Hyginus describes Eleutheria as a daughter of Zeus and Hera."
+  ],
+  [
+   "Hera",
+   "parent",
+   "Hyginus",
+   "Hyginus describes Eleutheria as a daughter of Zeus and Hera."
+  ],
+  [
+   "Libertas",
+   "identified-with",
+   "Roman",
+   "The Roman equivalent of the goddess Eleutheria is Libertas"
+  ],
+  [
+   "Artemis",
+   "aspect-of",
+   "epithet",
+   "Eleutheria was also an epithet for the goddess Artemis"
+  ]
+ ],
+ "summary": "Eleutheria is the Greek personification of liberty, called a daughter of Zeus and Hera by Hyginus. Her name was also an epithet of Artemis at Myra in Lycia, and her Roman equivalent is Libertas.",
+ "notes": []
+}

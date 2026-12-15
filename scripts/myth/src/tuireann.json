@@ -1,0 +1,78 @@
+{
+  "tradition": "celtic",
+  "region": "Europe",
+  "name": "Tuireann",
+  "rank": "god",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": false,
+  "kid": "Tuireann was the father of three brothers who killed Lugh's father and were sent on a deadly quest.",
+  "info": "Tuireann is a figure of Irish mythology, the father of Brian, Iuchar and Iucharba, whose deaths and his own grief make up one of the Three Sorrowful Tales of Erin; he is considered a sky god.",
+  "facts": {
+    "domains": "the sky (considered a sky god)",
+    "symbols": "",
+    "parents": "",
+    "consorts": "Danu or Brigid",
+    "children": "Brian; Iuchar; Iucharba",
+    "centres": "",
+    "equivalents": "Taranis (Gaulish, a linguistic and symbolic connection); Delbáeth mac Ogma (in Lebor Gabála Érenn)"
+  },
+  "t": [
+    "He is the father of Brian, Iuchar and Iucharba, who killed Lugh's father Cian.",
+    "The sons' quest is told in Oidheadh Chlainne Tuireann, one of the Three Sorrowful Tales of Erin.",
+    "He died of grief over their graves."
+  ],
+  "dyk": "The Lebor Gabála Érenn states in various portions that Tuireann is the same person as Delbáeth mac Ogma.",
+  "sections": {
+    "who": "<p>In Irish mythology Tuireann (Old Irish Tuirenn or Tuirill Biccreo) was the father of Brian, Iuchar and Iucharba. He is considered a god associated with the sky, due to his linguistic and symbolic connection to the Gaulish deity Taranis.</p>",
+    "family": "<p>Tuireann is the father, by Danu or Brigid, of Brian, Iuchar and Iucharba. Various portions of Lebor Gabála Érenn state that he is the same person as Delbáeth mac Ogma, who is also credited as their father.</p>",
+    "stories": "<p>Brian, Iuchar and Iucharba killed Lugh's father Cian. As an éraic (a recompense fine) they were sent on a quest recounted as Oidheadh Chlainne Tuireann (The Tragedy of the Sons of Tuireann), one of the Three Sorrowful Tales of Erin. After Lugh had taken his elaborate revenge, Tuireann died of grief over their graves.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Brian",
+      "child",
+      "",
+      "father by Danu (or Brigid) of Brian, Iuchar, and Iucharba"
+    ],
+    [
+      "Iuchar",
+      "child",
+      "",
+      "father by Danu (or Brigid) of Brian, Iuchar, and Iucharba"
+    ],
+    [
+      "Iucharba",
+      "child",
+      "",
+      "father by Danu (or Brigid) of Brian, Iuchar, and Iucharba"
+    ],
+    [
+      "Danu",
+      "spouse",
+      "",
+      "father by Danu (or Brigid) of Brian, Iuchar, and Iucharba"
+    ],
+    [
+      "Brigid",
+      "spouse",
+      "alternative version",
+      "father by Danu (or Brigid) of Brian, Iuchar, and Iucharba"
+    ],
+    [
+      "Delbáeth mac Ogma",
+      "identified-with",
+      "Lebor Gabála Érenn",
+      "to be the same person as Delbáeth mac Ogma"
+    ]
+  ],
+  "summary": "Tuireann is the father of Brian, Iuchar and Iucharba, who killed Lugh's father Cian and were sent on a quest as compensation. After Lugh's revenge he died of grief over their graves. He is considered a sky god through a link to the Gaulish Taranis.",
+  "notes": [
+    "The article is very short and gives the mother as Danu or Brigid; both are listed as consorts. The article says the sons were killed implicitly through Lugh's revenge, not stated outright; the page says only that Lugh took his revenge. No dates are given. The \"kids\" flag is false because the tale involves a killing and revenge."
+  ]
+}

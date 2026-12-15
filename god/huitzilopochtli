@@ -1,0 +1,157 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Huitzilopochtli in Aztec Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Huitzilopochtli is the solar and war god of Aztec religion and the patron god of the Mexica and their capital Tenochtitlan, who wielded the fire serpent…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Huitzilopochtli in Aztec Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Huitzilopochtli is the solar and war god of Aztec religion and the patron god of the Mexica and their capital Tenochtitlan, who wielded the fire serpent…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/huitzilopochtli">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/huitzilopochtli">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Huitzilopochtli"}]},{"@type":"Article","headline":"Huitzilopochtli","description":"Huitzilopochtli is the solar and war god of Aztec religion and the patron god of the Mexica and their capital Tenochtitlan, who wielded the fire serpent…","url":"https://the-epoch-institute.org/god/huitzilopochtli","mainEntityOfPage":"https://the-epoch-institute.org/god/huitzilopochtli","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Huitzilopochtli","sameAs":["https://en.wikipedia.org/wiki/Hu%C4%ABtzil%C5%8Dp%C5%8Dchtli","https://www.wikidata.org/wiki/Q219412"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Huitzilopochtli</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-H.png" alt="Huitzilopochtli" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/aztec-mythology">Aztec mythology</a></p>
+        <h1 class="profile-detail-name">Huitzilopochtli</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">patron god of the Mexica of Tenochtitlan until the Spanish conquest</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">the sun; war; sacrifice; patron of the Mexica and Tenochtitlan</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">the hummingbird; a hummingbird helmet; the fire serpent Xiuhcoatl; a shield of eagle feathers; blue body paint</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Coatlicue (one story); the Ometeotl, Tonacatecuhtli and Tonacacihuatl (another)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">the Templo Mayor at Tenochtitlan; Coatepec</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Huitzilopochtli was the patron god of the Mexica, and the Aztecs believed he needed daily nourishment in human blood and hearts to keep the sun alive.</li><li>In one story he burst from the womb of Coatlicue fully armed and defeated his sister Coyolxauhqui and his four hundred brothers.</li><li>The red shrine on the south side of the Templo Mayor was his, beside the blue shrine of Tlaloc.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The Aztec month of Panquetzaliztli made a statue of Huitzilopochtli from amaranth seeds and honey, which was cut into small pieces at the end of the month so everybody could eat a little of it.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Huitzilopochtli is the solar and war deity of sacrifice in Aztec religion and the patron god of the Aztecs and their capital, Tenochtitlan. He wielded Xiuhcoatl, the fire serpent, as a weapon, which also ties him to fire. The Spaniards recorded his name as Huichilobos. The name has two elements, huitzilin, "hummingbird", and opochtli, "left hand side", and is often translated "Left-Handed Hummingbird" or "Hummingbird of the South", though the full meaning is still disputed.</p><p>He was originally of little importance to the Nahuas. After the rise of the Aztecs, Tlacaelel reformed their religion and put him at the same level as Quetzalcoatl, Tlaloc and Tezcatlipoca, making him a solar god in place of Nanahuatzin, the solar god of the Nahua legend.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In one story he was the smallest of four sons of the creator couple of the Ometeotl, Tonacatecuhtli and Tonacacihuatl, his brothers being Quetzalcoatl, Xipe Totec and Tezcatlipoca. With Quetzalcoatl he was told to bring order to the world, and together they created fire, the first man and woman, the Earth and the Sun.</p><p>In another story his mother was the goddess Coatlicue, who became pregnant as she swept by a ball of feathers on Mount Coatepec. Her other children, already grown, were the four hundred male Centzonuitznaua and the female deity Coyolxauhqui. In a journey story, he left the Aztecs in the charge of his sister Malinalxochitl.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 364" width="416" height="364" role="group" aria-label="Relations of Huitzilopochtli"><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l pt-alt" d="M168 125C199 125 199 49 230 49"/><path class="pt-l pt-alt" d="M168 185C199 185 199 49 230 49"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after one story</text><a class="pt-p" href="/god/coatlicue" data-id="coatlicue"><title>Coatlicue</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Coatlicue</text></a><text class="pt-v" x="0" y="105">after another story, with Tonacacihuatl</text><a class="pt-p pt-dim" href="/god/tonacatecuhtli" data-id="tonacatecuhtli"><title>Tōnacātēcuhtli</title><rect x="0" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="129">Tōnacātēcuhtli</text></a><text class="pt-v" x="0" y="165">after another story, with Tonacatecuhtli</text><a class="pt-p pt-dim" href="/god/tonacacihuatl" data-id="tonacacihuatl"><title>Tōnacācihuātl</title><rect x="0" y="170" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="189">Tōnacācihuātl</text></a><text class="pt-h" x="230" y="18">Huitzilopochtli</text><a class="pt-p pt-me" href="/god/huitzilopochtli" data-id="huitzilopochtli"><title>Huitzilopochtli</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Huitzilopochtli</text></a><text class="pt-v" x="230" y="89">siblings</text><a class="pt-p pt-sib" href="/god/quetzalcoatl" data-id="quetzalcoatl"><title>Quetzalcoatl</title><rect x="230" y="94" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="113">Quetzalcoatl</text></a><a class="pt-p pt-sib" href="/god/xipe-totec" data-id="xipe-totec"><title>Xipe Totec</title><rect x="230" y="132" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="151">Xipe Totec</text></a><a class="pt-p pt-sib" href="/god/tezcatlipoca" data-id="tezcatlipoca"><title>Tezcatlipoca</title><rect x="230" y="170" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="189">Tezcatlipoca</text></a><a class="pt-p pt-sib" href="/god/coyolxauhqui" data-id="coyolxauhqui"><title>Coyolxauhqui</title><rect x="230" y="208" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="227">Coyolxauhqui</text></a><g class="pt-p pt-x pt-sib" data-id="n:centzonuitznaua"><title>Centzonuitznaua</title><rect x="230" y="246" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="265">Centzonuitznaua</text></g><a class="pt-p pt-sib" href="/god/malinalxochitl" data-id="malinalxochitl"><title>Malinalxochitl</title><rect x="230" y="284" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="303">Malinalxochitl</text></a><a class="pt-p pt-sib" href="/god/centzonhuitznahua" data-id="centzonhuitznahua"><title>Centzonhuītznāhua</title><rect x="230" y="322" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="341">Centzonhuītznāhua</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/tlaloc">Tlaloc<span>Companion of, after shared the Templo Mayor</span></a><a href="/god/aztec-creator-gods">Aztec creator gods<span>Identified with, after Blue Tezcatlipoca</span></a><a href="/god/centzonhuitznahua">Centzonhuītznāhua<span>Rival of, after in some versions of his origin story</span></a><a href="/god/copil">Copil<span>Rival of, after his uncle</span></a><a href="/god/coyolxauhqui">Coyolxauhqui<span>Rival of, after he killed her at Coatepec</span></a><a href="/god/mexitli">Mexitli<span>Identified with</span></a><a href="/god/painal">Painal<span>Served by, after as a representative</span></a><a href="/god/xiuhcoatl">Xiuhcōātl<span>Companion of, after a weapon he wields</span></a></p></div><details class="pt-all"><summary>All 10 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> <a href="/god/coatlicue">Coatlicue</a> <span class="pt-all-v">after one story</span><q>a fierce goddess, Coatlicue, being impregnated as she was sweeping by a ball of feathers</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/tonacatecuhtli">Tōnacātēcuhtli</a> <span class="pt-all-v">after another story, with Tonacacihuatl</span><q>his parents being the creator couple of the Ōmeteōtl (Tōnacātēcuhtli and Tōnacācihuātl)</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/tonacacihuatl">Tōnacācihuātl</a> <span class="pt-all-v">after another story, with Tonacatecuhtli</span><q>his parents being the creator couple of the Ōmeteōtl (Tōnacātēcuhtli and Tōnacācihuātl)</q></li><li><span class="pt-all-w">Sibling</span> <a href="/god/quetzalcoatl">Quetzalcoatl</a> <span class="pt-all-v">after in the creator-couple story</span><q>while his brothers were Quetzalcōātl (&quot;Precious Serpent&quot; or &quot;Quetzal-Feathered Serpent&quot;), Xīpe Tōtec (&quot;Our Lord Flayed&quot;), and Tezcatlipōca</q></li><li><span class="pt-all-w">Sibling</span> <a href="/god/xipe-totec">Xipe Totec</a> <span class="pt-all-v">after in the creator-couple story</span><q>while his brothers were Quetzalcōātl (&quot;Precious Serpent&quot; or &quot;Quetzal-Feathered Serpent&quot;), Xīpe Tōtec (&quot;Our Lord Flayed&quot;), and Tezcatlipōca</q></li><li><span class="pt-all-w">Sibling</span> <a href="/god/tezcatlipoca">Tezcatlipoca</a> <span class="pt-all-v">after in the creator-couple story</span><q>while his brothers were Quetzalcōātl (&quot;Precious Serpent&quot; or &quot;Quetzal-Feathered Serpent&quot;), Xīpe Tōtec (&quot;Our Lord Flayed&quot;), and Tezcatlipōca</q></li><li><span class="pt-all-w">Sibling</span> <a href="/god/coyolxauhqui">Coyolxauhqui</a> <span class="pt-all-v">after in the Coatlicue story</span><q>Her other children, who were already fully grown, were the four hundred male Centzonuitznaua and the female deity Coyolxauhqui.</q></li><li><span class="pt-all-w">Sibling</span> Centzonuitznaua <span class="pt-all-v">after the four hundred brothers, in the Coatlicue story</span><q>Her other children, who were already fully grown, were the four hundred male Centzonuitznaua and the female deity Coyolxauhqui.</q></li><li><span class="pt-all-w">Sibling</span> <a href="/god/malinalxochitl">Malinalxochitl</a> <span class="pt-all-v">after in the migration story</span><q>Huitzilopochtli left them in the charge of his sister, Malinalxochitl</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/tlaloc">Tlaloc</a> <span class="pt-all-v">after shared the Templo Mayor</span><q>These two gods were always meant to be together, since they were considered companions of equal power.</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>When Coatlicue was found to be pregnant, her children plotted to kill her. Huitzilopochtli burst from her womb in full armour, or put on his gear at once, and attacked his brothers and sister, beheading Coyolxauhqui and throwing her body from the mountain. His brothers fled and were scattered over the sky. The same story is told of Quetzalcoatl in place of Huitzilopochtli. He is seen as the sun, his brothers as the stars and his sister as the moon, which is why the Sun chases the Moon and the stars; Johanna Broda reads the myth on several levels, from history to astronomy.</p><p>According to the Aubin Codex the Aztecs came from Aztlan, and Huitzilopochtli ordered them to leave, to call themselves Mexica and to follow him. Malinalxochitl, left in charge, was put to sleep and abandoned, and her son Copil later confronted Huitzilopochtli, who killed him and threw his heart into Lake Texcoco. Huitzilopochtli then ordered the Aztecs to build their city over it, where an eagle perched on a cactus ate a serpent, and they came to the island site of Tenochtitlan.</p><p>Warriors who died in battle or as sacrifices, and women who died in childbirth, went to serve him and became hummingbirds. According to the Florentine Codex he was so bright that warrior souls had to shield their eyes.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>The Aztecs believed Huitzilopochtli needed daily nourishment in the form of human blood and hearts, and that as "people of the sun" they had to provide it. They practised self-sacrifice daily, and victims were killed at the Templo Mayor on a sacrificial stone, with the body pushed down toward the Coyolxauhqui stone. Of the 18 especially holy festive days only one was dedicated to him, Toxcatl, but Panquetzaliztli, held from 9 to 28 November, was the month dedicated to him; victims were painted blue and dressed as the god. At the reconsecration of the Great Pyramid in 1487 the Aztecs reported sacrificing about 20,400 prisoners, which some scholars regard as propaganda.</p><p>The Templo Mayor carried twin temples, a red shrine to him on the south and a blue one to Tlaloc on the north. Diego Duran wrote that "These two gods were always meant to be together". It was enlarged eleven times during two hundred years.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>He is shown as a hummingbird or as a figure with hummingbird feathers on the head and left leg, a black face, a snake-shaped sceptre and a mirror. The Florentine Codex says his body was painted blue. The blue-green hummingbird helmet is the one item that always marks him. He usually holds a shield with balls of eagle feathers and the blue snake Xiuhcoatl in the form of an atlatl. His statue in the great temple was dressed in cloth, feathers, gold and jewels and hidden behind a curtain, and the Coyolxauhqui stone lay at the foot of his stairway between two serpent heads.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>After the Spanish conquest the cultivation of amaranth was outlawed, while some of the festivities were absorbed into the Christmas celebration. According to legend his statue was to be destroyed by the soldier Gil Gonzalez de Benavides but was rescued by a man called Tlatolatl; it surfaced during an investigation by Bishop Zummaraga in the 1530s and was lost again. There is speculation that it still exists in a cave somewhere in the Anahuac Valley.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Huitzilopochtli was the solar and war god of the Aztecs and the patron of the Mexica and Tenochtitlan. In one story he was born armed from Coatlicue and defeated Coyolxauhqui and his four hundred brothers; in another he led the Mexica from Aztlan to the site of their capital. He shared the Templo Mayor with Tlaloc.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Aztec mythology</p><p class="pt-more"><a href="/mythology/aztec-mythology">Aztec mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Huitzilopochtli",slug="huitzilopochtli",url="https://the-epoch-institute.org/god/huitzilopochtli";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Huitzilopochtli on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/huitzilopochtli #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/huitzilopochtli"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Huitzilopochtli",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Huitzilopochtli",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Vietnamese Mythology: Gods, Stories and Sources — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Vietnamese mythology is the body of holy narratives about the thần, the spirits, gods and deified heroes worshipped in Vietnamese folk religion, which is…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Vietnamese Mythology: Gods, Stories and Sources — The Epoch Institute">
+<meta property="og:description" content="Vietnamese mythology is the body of holy narratives about the thần, the spirits, gods and deified heroes worshipped in Vietnamese folk religion, which is…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/mythology/vietnamese-mythology">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/mythology/vietnamese-mythology">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Mythology","item":"https://the-epoch-institute.org/profiles?kind=mythology"},{"@type":"ListItem","position":4,"name":"Vietnamese mythology"}]},{"@type":"Article","headline":"Vietnamese mythology","description":"Vietnamese mythology is the body of holy narratives about the thần, the spirits, gods and deified heroes worshipped in Vietnamese folk religion, which is…","url":"https://the-epoch-institute.org/mythology/vietnamese-mythology","mainEntityOfPage":"https://the-epoch-institute.org/mythology/vietnamese-mythology","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Vietnamese mythology"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=mythology">Mythology</a></li><li aria-current="page">Vietnamese mythology</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Vietnamese%20mythology.png" alt="Vietnamese mythology" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Mythology · South &amp; Southeast Asia</p>
+        <h1 class="profile-detail-name">Vietnamese mythology</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">from prehistory to the present; a living folk religion</span></div>
+          <div class="info-stat"><span class="info-stat-label">People</span><span class="info-stat-val">the Vietnamese people</span></div>
+          <div class="info-stat"><span class="info-stat-label">Main texts</span><span class="info-stat-val">oral narratives of the thần; the worship traditions of Vietnamese folk religion</span></div>
+          <div class="info-stat"><span class="info-stat-label">Chief gods</span><span class="info-stat-val">Ngọc Hoàng; Thánh Mẫu <a class="enc-link" href="/encyclopedia/lieu-hanh">Liễu Hạnh</a>; <a class="enc-link" href="/encyclopedia/lac-long-quan">Lạc Long Quân</a>; <a class="enc-link" href="/encyclopedia/au-co">Âu Cơ</a>; Đức Thánh Trần; Sơn Tinh; Thủy Tinh</span></div>
+          <div class="info-stat"><span class="info-stat-label">The afterlife</span><span class="info-stat-val">ancestors are venerated by most Vietnamese; the spirit of the dead is called hương-linh once it has 'gone over'</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Vietnamese folk religion is not an organised system but a set of local worship traditions devoted to the thần, a word that can be translated as spirits, gods or generative powers.</li><li>The thần include nature deities, tutelary deities of villages and kin groups, and deified heroes and ancestors, and ancestor veneration is practised by most Vietnamese to varying degrees.</li><li>Đạo Mẫu, the Mother Religion, gives prominence to mother goddesses, and its supreme goddess is Thánh Mẫu <a class="enc-link" href="/encyclopedia/lieu-hanh">Liễu Hạnh</a>.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Among the most popular deities are <a class="enc-link" href="/encyclopedia/lac-long-quan">Lạc Long Quân</a> and his wife <a class="enc-link" href="/encyclopedia/au-co">Âu Cơ</a>, who are said to have given rise to the Vietnamese people.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1849</span><span class="rf-text">A cholera epidemic kills over a million people; Đoàn Minh Huyên is reputed to cure the sick</span></li><li><span class="rf-year">1926</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/caodaism">Cao Đài</a> faith is formally established in Tây Ninh, bringing together worship of local spirits with <a class="enc-link" href="/encyclopedia/buddhism">Buddhism</a>, <a class="enc-link" href="/encyclopedia/confucianism">Confucianism</a> and <a class="enc-link" href="/encyclopedia/taoism">Taoism</a></span></li><li><span class="rf-year">1970s</span><span class="rf-text">Đạo Mẫu is revived in North <a class="enc-link" href="/encyclopedia/vietnam">Vietnam</a> and then in the newly unified country</span></li><li><span class="rf-year">Early 1980s</span><span class="rf-text">The state returns to policies of preserving religious culture, and the indigenous religion is promoted as part of a progressive culture imbued with national identity</span></li><li><span class="rf-year">1996</span><span class="rf-text">Master Thu inaugurates a shrine to the sage Nguyễn Bỉnh Khiêm in Vĩnh Bảo District</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="sources">
+        <h2 class="profile-section-title">Where the Stories Come From</h2>
+        <div class="profile-section-body"><p>Vietnamese mythology is the body of holy narrative that tells the actions of many of the gods and cultural heroes of Vietnamese folk religion. Most of the religion is carried in worship rather than in a single text: it is a set of local worship traditions devoted to the thần, practised in temples and shrines and in the home. The worship of female goddesses by the Vietnamese is said to date back to prehistory.</p><p>Scholars note that some native narratives were reworked. According to Professor Liam Keelley, during the <a class="enc-link" href="/encyclopedia/tang-dynasty">Tang dynasty</a> native spirits were subsumed into Daoism, and the Daoist view of these spirits completely replaced the original native tales; <a class="enc-link" href="/encyclopedia/buddhism">Buddhism</a> and Daoism replaced native narratives surrounding Mount Yên Tử.</p></div>
+      </div>
+      <div class="profile-section-block" id="cosmos">
+        <h2 class="profile-section-title">Creation and the Cosmos</h2>
+        <div class="profile-section-body"><p>Vietnamese folk religion uses the concept of linh, meaning holy or numen: the power of a deity to affect the world of the living. Linh is the mediating link between âm and dương, disorder and order, with order preferred. Entities that stand between two states, such as goddesses, the snake, the owl, the bat, the rooster that crows between night and morning, and rivers that divide landmasses, are often associated with it. There are âm gods such as Nguyễn Bá Linh and dương gods such as <a class="enc-link" href="/encyclopedia/tran-hung-dao">Trần Hưng Đạo</a>.</p><p>In Đạo Mẫu the Ngọc Hoàng is viewed as the supreme, originating god, but he is regarded as abstract and rarely worshipped. In the <a class="enc-link" href="/encyclopedia/caodaism">Cao Đài</a> faith, Cao Đài, the same as the Ngọc Hoàng, is the highest deity, who created the universe.</p></div>
+      </div>
+      <div class="profile-section-block" id="pantheon">
+        <h2 class="profile-section-title">The Gods</h2>
+        <div class="profile-section-body"><p>A rough classification sorts Vietnamese gods into four categories. Heavenly deities (thiên thần) and nature gods (nhiên thần) rule grottoes, rocks and trees, rivers and oceans, rain and lightning. Tutelary deities, the nhân thần, are deified ancestors or progenitors, including heroes, founding patriarchs and founders of arts and crafts; the thành hoàng is the tutelary deity enshrined in a village's communal temple, who guards the village against disasters and brings it fortune. A third group are the court-like pantheons inherited from Taoist patterns, headed by the Ngọc Hoàng, with the immortals (tiên) and holy sages (thánh). A fourth are deities of <a class="enc-link" href="/encyclopedia/cham">Cham</a>, <a class="enc-link" href="/encyclopedia/khmer-empire">Khmer</a> and indigenous origin, such as Po Yan Inu Nagar (<a class="enc-link" href="/encyclopedia/thien-y-a-na">Thiên Y A Na</a>), the whale god Cá Ông and the rocks Neak Ta.</p><p>Some of the most popular deities are <a class="enc-link" href="/encyclopedia/lac-long-quan">Lạc Long Quân</a>, who with his wife <a class="enc-link" href="/encyclopedia/au-co">Âu Cơ</a> gave rise to the Vietnamese people; the <a class="enc-link" href="/encyclopedia/four-immortals">Four Immortals</a>, <a class="enc-link" href="/encyclopedia/tan-vien-son-thanh">Tản Viên Sơn Thánh</a>, <a class="enc-link" href="/encyclopedia/thanh-giong">Thánh Gióng</a>, <a class="enc-link" href="/encyclopedia/chu-dong-tu">Chử Đồng Tử</a> and <a class="enc-link" href="/encyclopedia/lieu-hanh">Liễu Hạnh</a>; the <a class="enc-link" href="/encyclopedia/four-palaces">Four Palaces</a>' goddesses, <a class="enc-link" href="/encyclopedia/mau-thuong-thien">Mẫu Thượng Thiên</a>, <a class="enc-link" href="/encyclopedia/mau-thuong-ngan">Mẫu Thượng Ngàn</a>, <a class="enc-link" href="/encyclopedia/mau-thoai">Mẫu Thoải</a> and <a class="enc-link" href="/encyclopedia/mau-dia">Mẫu Địa</a>; Đức Thánh Trần; Sơn Tinh and Thủy Tinh; Thần Nông; Quán Thế Âm; the kitchen god Táo Quân; and the <a class="enc-link" href="/encyclopedia/ba-mu">Bà mụ</a>.</p></div><div class="pt-box" data-pt="whole"><p class="pt-k">Family tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg pt-whole" viewBox="-8 0 876 266" width="876" height="266" role="group" aria-label="Family tree"><text class="pt-h" x="0" y="18">Eldest</text><text class="pt-h" x="230" y="18">Generation 2</text><text class="pt-h" x="460" y="18">Generation 3</text><text class="pt-h" x="690" y="18">Generation 4</text><path data-a="kinh-duong-vuong" data-b="lac-long-quan" class="pt-l" d="M168 87C199 87 199 144 230 144"/><path data-a="lac-long-quan" data-b="tan-vien-son-thanh" class="pt-l" d="M398 144C429 144 429 144 460 144"/><path data-a="tan-vien-son-thanh" data-b="mau-thuong-ngan" class="pt-l" d="M628 144C659 144 659 144 690 144"/><a class="pt-p" href="/god/au-co" data-id="au-co"><title>Âu Cơ</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Âu Cơ</text></a><a class="pt-p" href="/god/kinh-duong-vuong" data-id="kinh-duong-vuong"><title>Kinh Dương Vương</title><rect x="0" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="91">Kinh Dương Vương</text></a><a class="pt-p" href="/god/lieu-hanh" data-id="lieu-hanh"><title>Liễu Hạnh</title><rect x="0" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="129">Liễu Hạnh</text></a><a class="pt-p" href="/god/ong-troi" data-id="ong-troi"><title>Ông Trời</title><rect x="0" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="167">Ông Trời</text></a><a class="pt-p" href="/god/thu-phi-hoang-phi-yen" data-id="thu-phi-hoang-phi-yen"><title>Thứ phi Hoàng Phi Yến</title><rect x="0" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="205">Thứ phi Hoàng Phi Yến</text></a><a class="pt-p" href="/god/tran-hung-dao" data-id="tran-hung-dao"><title>Trần Hưng Đạo</title><rect x="0" y="224" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="243">Trần Hưng Đạo</text></a><a class="pt-p" href="/god/lac-long-quan" data-id="lac-long-quan"><title>Lạc Long Quân</title><rect x="230" y="129" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="148">Lạc Long Quân</text></a><a class="pt-p" href="/god/tan-vien-son-thanh" data-id="tan-vien-son-thanh"><title>Tản Viên Sơn Thánh</title><rect x="460" y="129" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="148">Tản Viên Sơn Thánh</text></a><a class="pt-p" href="/god/mau-thuong-ngan" data-id="mau-thuong-ngan"><title>Mẫu Thượng Ngàn</title><rect x="690" y="129" width="168" height="30" rx="6"/><text class="pt-n" x="700" y="148">Mẫu Thượng Ngàn</text></a></svg></div><p class="pt-note">The best-connected figures, eldest at the left. A tie of a second account is dashed. Each god's page shows its own branch.</p></div><script src="/pantheon.js?v=1" defer></script><div class="pt-figs" id="figures"><p class="pt-k">All 22 figures with a page</p><h3 class="pt-figs-h">Primordial beings <span>1</span></h3><p class="pt-figs-l"><a href="/god/than-tru-troi">Thần Trụ Trời</a></p><h3 class="pt-figs-h">Gods <span>6</span></h3><p class="pt-figs-l"><a href="/god/kim-quy">Kim Quy</a><a href="/god/lac-long-quan">Lạc Long Quân</a><a href="/god/ong-dia">Ong Dia</a><a href="/god/ong-tao">Ông Táo</a><a href="/god/ong-troi">Ông Trời</a><a href="/god/tan-vien-son-thanh">Tản Viên Sơn Thánh</a></p><h3 class="pt-figs-h">Goddesses <span>9</span></h3><p class="pt-figs-l"><a href="/god/au-co">Âu Cơ</a><a href="/god/ba-chua-xu">Bà Chúa Xứ</a><a href="/god/ba-mu">Bà mụ</a><a href="/god/lieu-hanh">Liễu Hạnh</a><a href="/god/mau-dia">Mẫu Địa</a><a href="/god/mau-thoai">Mẫu Thoải</a><a href="/god/mau-thuong-ngan">Mẫu Thượng Ngàn</a><a href="/god/mau-thuong-thien">Mẫu Thượng Thiên</a><a href="/god/thien-y-a-na">Thiên Y A Na</a></p><h3 class="pt-figs-h">Demigods <span>1</span></h3><p class="pt-figs-l"><a href="/god/chu-dong-tu">Chử Đồng Tử</a></p><h3 class="pt-figs-h">Heroes <span>4</span></h3><p class="pt-figs-l"><a href="/god/kinh-duong-vuong">Kinh Dương Vương</a><a href="/god/thanh-giong">Thánh Gióng</a><a href="/god/thu-phi-hoang-phi-yen">Thứ phi Hoàng Phi Yến</a><a href="/god/tran-hung-dao">Trần Hưng Đạo</a></p><h3 class="pt-figs-h">Spirits and nymphs <span>1</span></h3><p class="pt-figs-l"><a href="/god/four-immortals">Four Immortals</a></p></div>
+      </div>
+      <div class="profile-section-block" id="heroes">
+        <h2 class="profile-section-title">Demigods, Heroes and Other Beings</h2>
+        <div class="profile-section-body"><p>Many of the thần are deified heroes. Đạo Mẫu holds that various human heroines who emerged as protectors or healers were deified as manifestations of the Mother Goddess. Local goddesses include Lady Po Nagar of Nha Trang, the Black Virgin of Tây Ninh and the Lady of the Realm of An Giang. Beside these, the folk religion honours the <a class="enc-link" href="/encyclopedia/four-immortals">Four Immortals</a> as models of holy figures, and <a class="enc-link" href="/encyclopedia/tran-hung-dao">Trần Hưng Đạo</a> as a dương god.</p></div>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">The Great Stories</h2>
+        <div class="profile-section-body"><p>Vietnamese mythology is told through its figures. <a class="enc-link" href="/encyclopedia/lac-long-quan">Lạc Long Quân</a> and his wife <a class="enc-link" href="/encyclopedia/au-co">Âu Cơ</a> are said to have given rise to the Vietnamese people. Sơn Tinh and Thủy Tinh, <a class="enc-link" href="/encyclopedia/thanh-giong">Thánh Gióng</a> and <a class="enc-link" href="/encyclopedia/chu-dong-tu">Chử Đồng Tử</a> are among the most popular figures whose actions Vietnamese mythology tells. The Đạo Mẫu pantheon holds Thánh Mẫu <a class="enc-link" href="/encyclopedia/lieu-hanh">Liễu Hạnh</a> to be its supreme goddess.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Worship and Legacy</h2>
+        <div class="profile-section-body"><p>Vietnamese folk religion is practised today, and about 86 per cent of Vietnamese are reported as irreligious although many among them practise folk religious traditions. Ancestor veneration is practised by most Vietnamese to varying degrees. The religion fosters Confucian values, as in the Temples of Literature, and elements of Taoist doctrine have been absorbed into it. The linh of the gods is also used in self-cultivation, and in shamanic practices such as lên đồng, a form of spirit mediumship.</p><p>Temples are called miếu; đình are shrines of a place's tutelary deities, and đền are shrines of deified heroes, emperors and other virtuous historical persons. Family shrines in the north and middle are nhà thờ họ. Đạo Mẫu has its own priesthood of shamans and temples, and was revived from the 1970s. Several movements have grown from it and from related traditions: <a class="enc-link" href="/encyclopedia/caodaism">Cao Đài</a>, established in 1926; Bửu Sơn Kỳ Hương and <a class="enc-link" href="/encyclopedia/hoa-hao">Hòa Hảo</a>; Đạo Tứ Ân Hiếu Nghĩa; the Minh Đạo sects; and Ông Trần on Long Son Island. Since the early 1980s the state has promoted the worship of ancient heroes and long-standing gods and spirits.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Vietnamese mythology is the holy narrative of Vietnamese folk religion, a set of local worship traditions devoted to the thần: nature gods, tutelary deities and deified heroes and ancestors. It is practised today, with Đạo Mẫu, the worship of mother goddesses, as a central feature.</em></p>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other mythologys</p>
+      <div class="related-grid"><a class="related-card" href="/mythology/yoruba-mythology"><img src="/logos/thumbs/Yoruba%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Yoruba mythology</span><span class="related-card-dates">origins undated; a living tradition of the Yoruba people</span></a><a class="related-card" href="/mythology/native-north-american-mythologies"><img src="/logos/thumbs/Native%20North%20American%20mythologies.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Native North American mythologies</span><span class="related-card-dates">oral traditions, first written down in the late 19th and early 20th centuries; living</span></a><a class="related-card" href="/mythology/other-african-mythologies"><img src="/logos/thumbs/Other%20African%20mythologies.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Other African mythologies</span><span class="related-card-dates">origins undated; living oral traditions</span></a><a class="related-card" href="/mythology/melanesian-and-micronesian-mythology"><img src="/logos/thumbs/Melanesian%20and%20Micronesian%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Melanesian and Micronesian mythology</span><span class="related-card-dates">oral traditions of many peoples, undated; an early written account in 1916; cargo cults from the 20th century</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/mythology/yoruba-mythology"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Yoruba%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Yoruba mythology</span><span class="related-card-dates">origins undated; a living tradition of the Yoruba people</span></a><a class="related-card" href="/mythology/other-african-mythologies"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Other%20African%20mythologies.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Other African mythologies</span><span class="related-card-dates">origins undated; living oral traditions</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Vietnamese mythology",slug="vietnamese-mythology",url="https://the-epoch-institute.org/mythology/vietnamese-mythology";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Vietnamese mythology on The Epoch Institute — gods, stories and sources. https://the-epoch-institute.org/mythology/vietnamese-mythology #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/mythology/vietnamese-mythology"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Vietnamese mythology",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Vietnamese mythology",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

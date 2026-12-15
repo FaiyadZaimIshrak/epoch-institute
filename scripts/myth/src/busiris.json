@@ -1,0 +1,80 @@
+{
+  "name": "Busiris",
+  "tradition": "greek",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": false,
+  "kid": "Busiris was a king of Egypt in Greek stories, killed by Heracles.",
+  "info": "Busiris is the king of Egypt of Greek stories who sacrificed visitors to his gods until Heracles broke free and killed him, a figure doubted already in antiquity.",
+  "facts": {
+    "domains": "kingship of Egypt in Greek story",
+    "symbols": "",
+    "parents": "Poseidon and Libya or Lysianassa; or Anippe (versions)",
+    "consorts": "",
+    "children": "Melite",
+    "centres": "",
+    "equivalents": ""
+  },
+  "t": [
+    "In the Greek tale he sacrificed all visitors to his gods until Heracles killed him.",
+    "Isocrates uses him as the founder of Egyptian civilisation with a \"model constitution\" set against Plato's Republic.",
+    "Eratosthenes said there was no such king as Busiris."
+  ],
+  "dyk": "The story of Heracles and Busiris was a comic subject that early 5th century BCE Athenian vase painters represented almost entirely in a narrow set of scenes.",
+  "sections": {
+    "who": "<p>In Greek mythology Busiris was an Egyptian king of the central Delta who was killed by Heracles. The monstrous Busiris sacrificed all visitors to his gods. Isocrates, in his declamation Busiris, treats \"the false tale of Heracles and Busiris\" as a theme unworthy of serious treatment. In Diodorus Siculus he appears as the founder of the line of kings at Thebes.</p>",
+    "family": "<p>Busiris was a son of Poseidon and Libya or Lysianassa, in the account Isocrates gives. Otherwise, his mother was Anippe, daughter of the river god Nilus. According to Hyginus, Busiris was the father of Melite, who became the mother of Metus by her grandfather Poseidon.</p>",
+    "stories": "<p>The story of Heracles and Busiris has a narrow range, according to Niall Livingstone: Heracles is led to sacrifice, escapes, kills Busiris and routs his entourage. Heracles defied Busiris, broke out of his shackles at the last minute, and killed him. Isocrates makes the villainous king the ancient founder of Egyptian civilisation, with an imagined \"model constitution\" that he sets up as a parodic contrast to Plato's Republic. Eratosthenes doubted the story, saying there was no such king and that it simply smears Egyptians for protecting their borders, as the Carthaginians did too, and was made up to insult the city that bears the name Busiris.</p><p>This part of the mythology of Heracles appears to have origins in a corruption of an Egyptian myth concerning the sacrifice of Osiris by Set and his subsequent resurrection.</p>",
+    "worship": "",
+    "depiction": "<p>The tale was a comic subject represented almost entirely in the repertory of early 5th century BCE Athenian vase painters.</p>",
+    "legacy": "<p>Busiris appears as the leader of a revolt in Lucian's True History, written in the 2nd century CE. In Paradise Lost, John Milton uses \"Busiris\" as the name of the Pharaoh of the Exodus, which suggests a comparison between the escape of Heracles and that of the Israelites. In Don Quixote the bandit Roque Guinart calls himself \"not some cruel Osiris\", meaning Busiris.</p>"
+  },
+  "relations": [
+    [
+      "Poseidon",
+      "parent",
+      "Isocrates",
+      "a son of Poseidon and Libya or Lysianassa"
+    ],
+    [
+      "Libya",
+      "parent",
+      "Isocrates; one version",
+      "a son of Poseidon and Libya or Lysianassa"
+    ],
+    [
+      "Lysianassa",
+      "parent",
+      "Isocrates; other version",
+      "a son of Poseidon and Libya or Lysianassa"
+    ],
+    [
+      "Anippe",
+      "parent",
+      "otherwise",
+      "Otherwise, Busiris's mother was Anippe, daughter of the river-god Nilus."
+    ],
+    [
+      "Melite (not the nymph who bore Hyllus)",
+      "child",
+      "Hyginus; not the nymph who bore Hyllus",
+      "Busiris was the father of Melite, who became the mother of Metus by her grandfather Poseidon."
+    ],
+    [
+      "Heracles",
+      "rival",
+      "",
+      "was an Egyptian king of the central Delta who was killed by Heracles"
+    ]
+  ],
+  "summary": "Busiris is the king of Egypt of Greek stories who sacrificed visitors until Heracles escaped and killed him. Isocrates made him a founder of Egyptian civilisation in a parody, and Eratosthenes denied that any such king had existed.",
+  "notes": [
+    "Isocrates gives Poseidon with Libya or Lysianassa as parents; another account gives Anippe, daughter of Nilus. Both kept.",
+    "The text says Diodorus Siculus makes Busiris founder of the line of kings at Thebes, which it says historically would have been the 11th Dynasty; this is left out as the text's own gloss.",
+    "kids is false because the figure is a killer of guests."
+  ]
+}

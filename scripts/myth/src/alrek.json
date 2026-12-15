@@ -1,0 +1,97 @@
+{
+  "tradition": "norse",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": false,
+  "facts": {
+    "domains": "traditional kingship of Sweden; horsemanship",
+    "symbols": "horse bridles",
+    "parents": "Agni (Ynglinga saga, Gautreks saga); Skjálf (Gautreks saga)",
+    "consorts": "",
+    "children": "Yngvi and Alf (sons of Alrek, Ynglinga saga); Thornbjörg (daughter of Eirík, Hrólfs saga Gautrekssonar)",
+    "centres": "",
+    "equivalents": ""
+  },
+  "relations": [
+    [
+      "Agni",
+      "parent",
+      "Ynglinga saga",
+      "Alaric and Eric were sons and heirs of the previous king Agni."
+    ],
+    [
+      "Skjálf",
+      "parent",
+      "Gautreks saga",
+      "Gautreks saga also makes Alrek and Eirík sons of Agni by Skjálf"
+    ],
+    [
+      "Yngvi",
+      "child",
+      "Ynglinga saga; sons of Alaric",
+      "They were succeeded by Alaric's sons Yngvi and Alf."
+    ],
+    [
+      "Alf",
+      "child",
+      "Ynglinga saga; sons of Alaric",
+      "They were succeeded by Alaric's sons Yngvi and Alf."
+    ],
+    [
+      "Thornbjörg",
+      "child",
+      "daughter of Eirík, Hrólfs saga Gautrekssonar",
+      "the daughter of King Eirík and Queen Ingigerd"
+    ],
+    [
+      "Ingigerd",
+      "spouse",
+      "wife of Eirík, Hrólfs saga Gautrekssonar",
+      "the daughter of King Eirík and Queen Ingigerd"
+    ],
+    [
+      "Starkad",
+      "companion",
+      "Gautreks saga",
+      "Starkad served them first as a companions on their viking expeditions"
+    ],
+    [
+      "Gunthiovus",
+      "child",
+      "Saxo, son of Alrik",
+      "slew Alrik's son Gunthiovus"
+    ],
+    [
+      "Erik the Eloquent",
+      "rival",
+      "Saxo: Erik slays Alrik in single combat",
+      "Alrik was slain and Erik seemed to be fatally wounded"
+    ]
+  ],
+  "notes": [
+    "The article on Alaric and Eric treats the two brothers together. It says Alrek and Eirík are variously said to die together or only Alrek to die.",
+    "The quote for Skjálf reads \"Alrek and Eirík\" in the article; the Ynglinga saga spelling differs elsewhere. The slug is kept as given."
+  ],
+  "name": "Alrek and Eirík",
+  "rank": "hero",
+  "kid": "Alrek and Eirík were two traditional kings of Sweden.",
+  "info": "Alrek and Eirík (Alaric and Eric) were, according to legend, two kings of Sweden, sons of the previous king Agni, who in the Ynglinga saga died after they quarrelled over their horses.",
+  "t": [
+    "In the Ynglinga saga the two brothers shared the kingship and died together, battered with horse bridles.",
+    "Other sources say only Alrek died, struck by Eirík with a bridle.",
+    "Saxo Grammaticus tells of a Swedish king Alrik who is killed in single combat by Erik the Eloquent."
+  ],
+  "dyk": "In the Ynglinga saga the brothers were found dead with their heads battered and no weapons but the bridle bits of their horses.",
+  "sections": {
+    "who": "<p>Alaric and Eric (Old Norse Alrekr and Eiríkr) were, according to legend, two kings of Sweden. The Ynglinga saga makes them the sons and heirs of the previous king Agni, who shared the kingship and were mighty both in war and sport, especially skilful horsemen.</p>",
+    "family": "<p>According to the Ynglinga saga, Alaric and Eric were sons and heirs of the previous king Agni. Gautreks saga also makes them sons of Agni by Skjálf. In the Ynglinga saga they were succeeded by Alaric's sons Yngvi and Alf. Gautreks saga and Hrólfs saga Gautrekssonar give Eirík a daughter, Thornbjörg, with Queen Ingigerd. In Saxo Grammaticus, Alrik has a son, Gunthiovus.</p>",
+    "stories": "<p>In the Ynglinga saga the two rode off from their retinue one day and did not return. They were found dead with their heads battered but no weapons save the bridle bits of their horses, so it was believed that they had quarrelled and slain each other with them. In other sources only Alaric died, and in the piece of Ynglingatal quoted by Snorri Sturluson it is only Alaric who dies explicitly. Gautreks saga has Eirík strike Alrek dead with a bridle when they were out to train their horses, after which Eirík ruled as sole ruler of Sweden. The warrior Starkad fled to them after slaying King Vikar and served them first as a companion on their viking expeditions. Hrólfs saga Gautrekssonar tells of Thornbjörg, a skilful shieldmaiden who called herself King Thorberg, until she fell in love with Hrólf son of Gautrek and took up embroidery.</p><p>Historia Norwegiæ gives Dagr as Alrekr's predecessor, and Íslendingabók gives the same line of succession. In Book 5 of the Gesta Danorum, Saxo Grammaticus brings in a king of the Swedes named Alricus (Alrik), at war with Gestiblindus, king of the Gautar. Erik the Eloquent, son of a champion named Regnerus, fought a single combat with Alrik. Alrik was slain, and Erik was long in recovering. Saxo says this Erik was the first Swedish king to be called Erik.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>It is not clear whether the accounts in the Gesta Danorum and the Ynglinga saga are related. Traditions of twin brothers connected with horses are a commonplace in Indo-European cultures, as are foundation legends about two twin brothers, one of whom kills the other. It is possible that Alrek and Eirik are reflexes of such traditions. Saxo's identification of the traditional Eirík the Eloquent with the traditional Swedish king Eirík probably originated as a flourish by a pro-Danish or pro-Norwegian story teller.</p>"
+  },
+  "summary": "Alrek and Eirík are traditional Swedish kings, sons of Agni, who in the Ynglinga saga kill each other with horse bridles. Other sources have only Alrek die at Eirík's hand, and Saxo has Erik the Eloquent kill a Swedish king Alrik."
+}

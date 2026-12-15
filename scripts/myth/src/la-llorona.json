@@ -1,0 +1,68 @@
+{
+  "name": "La Llorona",
+  "tradition": "mesoamerican",
+  "rank": "spirit",
+  "region": "Americas",
+  "span": "recorded from about 1550; told today",
+  "start": 1550,
+  "end": null,
+  "circa": true,
+  "kids": false,
+  "kid": "La Llorona is a ghost in Latin American stories who weeps by rivers and is said to search for her lost children.",
+  "info": "La Llorona, the Crying Woman, is a vengeful ghost of Hispanic American folklore said to roam near water mourning the children she drowned, told in Mexico, Central America and northern South America.",
+  "facts": {
+    "domains": "rivers and water; mourning; omens of misfortune; warnings to children",
+    "symbols": "a white dress; long dark hair; a wail at night",
+    "parents": "",
+    "consorts": "",
+    "children": "Juan de la Cruz (Guatemala)",
+    "centres": "Lake Texcoco (Mexican versions); the Río Grande de Tárcoles (Costa Rica)",
+    "equivalents": "Cihuacóatl (identified by Sahagún); La Malinche (in some versions)"
+  },
+  "t": [
+    "La Llorona is a ghost who roams near water weeping for children she drowned.",
+    "Her legend is told across Mexico, Central America and northern South America, with a different story in each region.",
+    "Scholars see in it the mix of Indigenous and Spanish traditions that followed the conquest."
+  ],
+  "dyk": "The Florentine Codex lists among the omens before the Spanish arrival a woman heard weeping at night and crying, Oh my children, we are about to go forever.",
+  "sections": {
+    "who": "<p>La Llorona, the Crying Woman, Weeping Woman or Wailer, is a vengeful ghost in Hispanic American folklore, said to roam near bodies of water mourning her children, whom she drowned in the river. Whoever hears her is said to suffer misfortune, death, or great failure in life. Her legend is well known in Mexico and the southwestern United States and is traditionally told throughout Mexico, Central America and northern South America.</p><p>She is sometimes conflated with La Malinche, the Nahua woman who served as Hernán Cortés's interpreter and bore his son. Most accounts describe her as a woman dressed in white with long dark hair, combing her hair while crying; the terror she causes comes from her chilling wail more than from any direct contact.</p>",
+    "family": "<p>La Llorona is a ghost, not a deity, and her family depends on the version told. In a typical version a beautiful woman named María marries a rich ranchero or conquistador and bears him two children. In Guatemala she takes the name María and drowns her son, Juan de la Cruz. In the Mexican tale an Indigenous woman named Luisa, abandoned by don Nuño de Montes Claros, stabs the three children they had together. In the Costa Rican tale she is the daughter of a Huetar king who bears the child of a Spanish conquistador, and her father kills the child by throwing him from a waterfall.</p>",
+    "stories": "<p>Three approaches have been proposed to explain the legend's origin: a literalist one, in which a Spaniard killed his children by an Indigenous woman; a euhemerist one, in which a myth is laid over a real story, as when the myth of the goddess Cihuacóatl is laid over that of La Malinche; and a parabolic one, in which the story gives voice to silenced Indigenous peoples during the Conquest and colonisation.</p><p>The earliest documentation is the sixth omen of the Florentine Codex, which records a woman heard going along weeping and shouting at night. Around 1550 Friar Bernardino de Sahagún recorded the legend of Chocacíhuatl and identified this figure with the goddess Cihuacóatl, who appeared dressed in white with her hair arranged in little crossed horns over the forehead. A published reference of the 19th century is a sonnet by the Mexican poet Manuel Carpio, in which she is the ghost of a woman named Rosalia who was murdered by her husband.</p><p>The versions differ by region. In Mexico some accounts identify her with La Malinche, who returns from the afterlife in remorse for betraying the Indigenous peoples, or weeps for her son Martín Cortés, whom Cortés took to Spain, or for the mestizo people of Mexico. In El Salvador she enters rural towns by the main street, and anyone who looks at her and follows her wanders for all eternity. In Ecuador she cuts off the little finger of anyone to whom she appears. In Costa Rica she is harmless in one version, and deadly in another, in which she mistakes the person for her deceiver. In Peru her cry is said to foretell death for those living near farmers who enter huaca ruins. Families in Venezuela place wooden crosses above their doors to ward off such spirits.</p>",
+    "worship": "",
+    "depiction": "<p>Recurring themes are a white, wet dress, nocturnal wailing and an association with water. In some versions from Guatemala and in Aguascalientes, Mexico, she has a horse's face, like the Siguanaba or Cegua. In Costa Rica and Panama the legend has similarities with the Tulevieja, a dirty old woman dressed in rags with bird legs, and the Tepesa, with long tangled hair and a face covered with holes.</p>",
+    "legacy": "<p>Scholars have pointed to similarities between La Llorona and the Cihuacōātl of Aztec mythology, Eve and Lilith, the white lady of Spanish and Central European folklore, the Greek tales of Lamia and of Medea, the Slavic Rusalka and the Celtic banshee. The multiplicity of origins and versions is read as a sign of syncretism between Indigenous and Spanish traditions.</p><p>In the southwestern United States the story is told to keep children away from dangerous water. In the late twentieth century Chicana writers such as Gloria Anzaldúa and Sandra Cisneros retold her as a symbol of resistance and female identity; in Cisneros's short story Woman Hollering Creek her wail becomes a cry of freedom.</p>"
+  },
+  "relations": [
+    [
+      "Cihuacóatl",
+      "identified-with",
+      "Sahagún",
+      "identified this figure with the goddess Cihuacóatl"
+    ],
+    [
+      "Chocacíhuatl",
+      "identified-with",
+      "Sahagún",
+      "Friar Bernardino de Sahagún recorded the legend of Chocacíhuatl"
+    ],
+    [
+      "La Malinche",
+      "identified-with",
+      "in some versions",
+      "La Llorona is sometimes conflated with La Malinche"
+    ],
+    [
+      "Juan de la Cruz",
+      "child",
+      "Guatemala",
+      "She then decides to drown her son, named Juan de la Cruz"
+    ]
+  ],
+  "summary": "La Llorona is a ghost of Hispanic American folklore who roams near water weeping for the children she drowned. Her legend is told from Mexico to northern South America in many regional versions, and scholars read it as a product of Indigenous and Spanish traditions meeting after the conquest.",
+  "notes": [
+    "Batch gives tradition aztec; the article treats La Llorona as Hispanic American folklore of the viceroyal period, with Aztec parallels (Cihuacóatl). Kept as given.",
+    "The article has an empty heading Mesoamerican myths.",
+    "The article gives the story of the Mexican version twice with different mothers: Luisa (Mexico) and La Malinche; both are printed as versions."
+  ]
+}

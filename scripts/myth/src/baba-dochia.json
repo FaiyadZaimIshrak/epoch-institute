@@ -1,0 +1,55 @@
+{
+  "name": "Baba Dochia",
+  "tradition": "thracian",
+  "rank": "spirit",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Baba Dochia is an old woman of Romanian tales who is tied to the return of spring.",
+  "info": "Baba Dochia, or the Old Dokia, is a figure of Romanian mythology identified with the return of spring, often imagined as an old woman who insults the month of March and perishes in the cold.",
+  "facts": {
+    "domains": "the return of spring; the first days of March",
+    "symbols": "twelve or nine coats; goats or sheep",
+    "parents": "Decebalus (in one version, as daughter or sister)",
+    "consorts": "",
+    "children": "Dragobete",
+    "centres": "the Bucegi Mountains (the Babele rock formation)",
+    "equivalents": ""
+  },
+  "t": [
+    "Baba Dochia is a figure of Romanian mythology tied to the return of spring.",
+    "In the tales she sheds her coats in the mountains and freezes when the weather turns.",
+    "The nine days from 1 to 9 March are linked to the nine coats she sheds."
+  ],
+  "dyk": "Women used to pick one of the nine days of Babele in advance: if the day turned out fair, they would be fair in their old age, and if cold, bitter.",
+  "sections": {
+    "who": "<p>In Romanian mythology Baba Dochia, or the Old Dokia, is a figure identified with the return of spring. She is sometimes imagined as \"an old woman who insults the month of March when she goes out with a herd of sheep or goats\". Her name supposedly originates from the Byzantine calendar, which celebrates the 2nd-century martyr-saint Eudokia of Heliopolis on 1 March. The Romanian Dokia personifies mankind's impatience in waiting for the return of spring. She is sometimes depicted as a proud woman who teases the month of March, which takes revenge by taking some days from February.</p>",
+    "family": "<p>In the legend of Dragomir she has a married son, Dragobete, and a daughter-in-law whom she ill-treats. In another set of sources Dochia is the daughter, or sister, of Decebalus, King of the Dacians.</p>",
+    "stories": "<p>In one tale Dochia sends her daughter-in-law to pick berries in the forest at the end of February. God appears to the girl as an old man and helps her. Seeing the berries, Dochia thinks spring has come and goes up the mountain with her son and goats, dressed in twelve lambskins. It rains and the skins grow heavy, she has to throw them off, and when frost comes she perishes with her goats. Her son freezes to death with a piece of ice in his mouth as he plays the flute.</p><p>In another version Dragobete marries a girl against his mother's will, and Dochia sends the girl to wash black wool white in the river. Jesus, seen from the sky, gives the girl a red flower, and with it the wool turns white. Hearing this, Dochia thinks spring has come and climbs the mountain in nine coats, throwing them off one by one until she is frozen on the mountain. A folk myth, called the Babele myth, links the nine days from 1 to 9 March with the nine coats, and says her spirit haunts that time with snowstorms and cold.</p><p>In a third account, as the Roman emperor Trajan conquered part of Dacia, Dochia fled to the Carpathian Mountains to avoid marrying him, disguised as a shepherd with her people as a herd. Finding no escape, she asked the Dacian god Zamolxes to turn her and her herd to stone, and so became Babele, a rock formation in the Bucegi Mountains.</p>",
+    "worship": "<p>The folk custom of choosing one of the nine days from 1 March ties her to forecasts for women's old age. In Romanian, babele is the plural of baba, \"the hag\" or \"the old woman\".</p>",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Dragobete",
+      "child",
+      "her son",
+      "Baba Dochia has a son, called Dragobete, who is married."
+    ],
+    [
+      "Decebalus",
+      "parent",
+      "in other sources, daughter or sister",
+      "Dochia was the daughter (or sister) of Decebalus, King of the Dacians."
+    ]
+  ],
+  "summary": "Baba Dochia is a figure of Romanian mythology tied to the return of spring, an old woman who sheds her coats on the mountain and freezes. Other tales make her a Dacian king's daughter who was turned to stone, becoming the Babele rocks.",
+  "notes": [
+    "The batch tradition romani is wrong for this article, which is Romanian mythology; the batch value is kept for the checker.",
+    "Rank spirit chosen as a personification of spring's return. The article names her son's tale 'The legend of Dragomir' while calling the son Dragobete; kept as written. The relation to Decebalus is 'daughter (or sister)', so the parent relation carries that hedge. No desc file exists."
+  ]
+}

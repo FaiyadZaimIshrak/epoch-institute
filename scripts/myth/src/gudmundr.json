@@ -1,0 +1,67 @@
+{
+  "tradition": "norse",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "name": "Guðmundr",
+  "rank": "being",
+  "kids": true,
+  "kid": "Guðmundr was a king in Norse sagas who ruled a land called the warrior's paradise.",
+  "info": "Guðmundr is a Norse king of the sagas in Jotunheim ruling over Glæsisvellir, \"the warrior's paradise\", who appears in several sagas and whom some scholars see as a cult god or death-demon.",
+  "facts": {
+    "domains": "Glæsisvellir; possibly death and fertility",
+    "symbols": "a wolf form; a horse form; the mane (faxi)",
+    "parents": "a father also named Guðmundr",
+    "consorts": "",
+    "children": "Höfund (Hervarar saga); Heiðrekr Úlfhamr (some sources)",
+    "centres": "Glæsisvellir in Jotunheim",
+    "equivalents": "Guthmundus (Saxo Grammaticus)"
+  },
+  "t": [
+    "He rules Glæsisvellir, called the warrior's paradise.",
+    "Hervarar saga says the Norwegians came to see him as a god.",
+    "Scholars debate whether he was a cult god or a death-demon."
+  ],
+  "dyk": "Saxo Grammaticus calls him a giant and the brother of Geirröðr, while other sources make him a king.",
+  "sections": {
+    "who": "<p>Guðmundr (sometimes anglicised as Godmund) is a Norse king of the sagas in Jotunheim, ruling over a land called Glæsisvellir, which was known as the warrior's paradise. He appears in the sagas Bósa saga ok Herrauðs, Helga þáttr Þórissonar, Hervarar saga ok Heiðreks, Norna-Gests þáttr and Þorsteins þáttr bæjarmagns, and in Saxo Grammaticus' Gesta Danorum (Book VIII) and Samsons saga fagra. According to Hervarar saga ok Heiðreks, the Norwegians came to see Guðmundr as a god.</p>",
+    "family": "<p>Guðmundr shared the name of his father, and Úlfhéðinn was added to the son's name to tell them apart. In Hervarar saga ok Heiðreks his son is Höfund, who married Hervor, and their sons were Angantýr and Heiðrekr; according to some sources Guðmundr Úlfhéðinn's son was Heiðrekr Úlfhamr. Saxo calls him Guthmundus, a giant and the brother of Geruthus (Geirröðr).</p>",
+    "stories": "<p>Guðmundr and the Lombards are said to have battled Helgi and Sinfjötli, and in Helgakviða Hundingsbana I it is Guðmundr who engages in the flyting with Sinfjötli from the shore. Helgi's and Sinfjötli's side are called the Ylfings, the \"wolf clan\". Otto Höfler noted that both armies are spoken of as animals, and Paulus Diaconus identifies the Lombards with mares with white bands round their legs, and since Óðinn is patron of the Lombards this is another Odinic connection.</p>",
+    "worship": "<p>Ingemar Nordgren regards the first Guðmundr as \"a cult-god\" and the Guðmundr of the sagas, his son, as portraying him in animal form. He suggests that the figure is either an earlier fertility god who came to be identified with Óðinn, with Glæsisvellir influenced by Valhalla, or a local variant of a precursor of Óðinn.</p>",
+    "depiction": "<p>He is sometimes given the epithet faxi, \"the one with a mane\", i.e. a horse, which suggests a connection with the army of the dead that roams Norway at Yule, the Oskorei. Höfler argued instead that the word is the Norwegian fax or faxe, a kind of grass, referring to the sheaf as a fertility symbol in Norwegian Yule celebrations. He saw Guðmundr, in the wolf form suggested by Úlfhéðinn and the horse form suggested by faxi, as a death-demon whose death-horse was the prototype of Sleipnir on the Gotland picture stones.</p>",
+    "legacy": "<p>Einar Ólafur Sveinsson thought Guðmundr was Irish in origin while Geirröðr was native Scandinavian.</p>"
+  },
+  "relations": [
+    [
+      "Höfund",
+      "child",
+      "Hervarar saga ok Heiðreks",
+      "in Hervarar saga ok Heiðreks Guðmundr's son was Höfund"
+    ],
+    [
+      "Heiðrekr Úlfhamr",
+      "child",
+      "some sources, not the Heidrek of Hervarar saga",
+      "According to some sources, Guðmundr Úlfhéðinn's son was Heiðrekr Úlfhamr."
+    ],
+    [
+      "Geirröðr",
+      "sibling",
+      "Saxo Grammaticus",
+      "calling him a giant and the brother of Geruthus (Geirröðr)"
+    ],
+    [
+      "Sinfjötli",
+      "rival",
+      "",
+      "Guðmundr and the Lombards are said to have battled Helgi and Sinfjötli"
+    ]
+  ],
+  "summary": "Guðmundr is a king of the sagas ruling Glæsisvellir in Jotunheim in several sagas and in Saxo. Hervarar saga says the Norwegians came to see him as a god, and scholars have read him as a fertility god or death-demon.",
+  "notes": [
+    "The article gives different sons: Höfund in Hervarar saga, Heiðrekr Úlfhamr in other sources; both are listed as versions.",
+    "Saxo calls him a giant; the sagas a king. Rank \"being\" is the editor's choice since the article gives no single category."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+ "name": "Nabu",
+ "tradition": "mesopotamian",
+ "rank": "god",
+ "region": "Ancient Near East",
+ "span": "prominent from the 1st millennium BCE; worshipped until the 2nd century",
+ "start": -1000,
+ "end": 200,
+ "circa": true,
+ "kids": true,
+ "kid": "Nabu was the Babylonian god of writing and wisdom, the patron of scribes and the son of the god Marduk.",
+ "info": "Nabu was the Babylonian patron god of literacy, scribes, wisdom and the rational arts, son of Marduk, worshipped at Borsippa and linked with the planet Mercury.",
+ "facts": {
+  "domains": "literacy; scribes; wisdom; the rational arts; vegetation",
+  "symbols": "stylus resting on a tablet; wedge; horned cap; winged dragon Sirrush",
+  "parents": "Marduk",
+  "consorts": "Tashmet",
+  "children": "",
+  "centres": "Borsippa; Babylon (his statue visited each New Year); Elephantine and Aswan",
+  "equivalents": "Ninurta; Apollo; Hermes; Mercury; Thoth"
+ },
+ "t": [
+  "Nabu gained prominence among the Babylonians in the 1st millennium BCE as the son of Marduk.",
+  "Each New Year his statue was taken from Borsippa to Babylon to pay respects to his father.",
+  "He was worshipped until the 2nd century, when cuneiform became a lost art."
+ ],
+ "dyk": "In Mandaean cosmology the name for Mercury is ʻNbu, which comes from the name Nabu.",
+ "sections": {
+  "who": "<p>Nabu was the Babylonian patron god of literacy, scribes, wisdom and the rational arts, and was associated with the planet Mercury in Babylonian astronomy. His name is the Akkadian nabû, meaning announcer or authorised person, from a Semitic root also found in the words for prophet in Syriac, Arabic and Hebrew. He was worshipped by the Babylonians and the Assyrians. He was also the inventor of writing, a divine scribe and a god of vegetation, and as god of writing he inscribed the fates assigned to men.</p>",
+  "family": "<p>Nabu gained prominence among the Babylonians in the 1st millennium BCE when he was identified as the son of the god Marduk. When Marduk took over the role of king of the gods from Enlil, the role of the most important son of the father of the gods, which had belonged to Ninurta as son of Enlil, passed to Nabu. His wife was the Akkadian goddess Tashmet.</p>",
+  "stories": "",
+  "worship": "<p>Nabu was worshipped in Borsippa, the sister city of Babylon, and each New Year his statue was taken from there to Babylon so that he could pay his respects to his father. Clay tablets showing special calligraphic skill were offered at his temple. King Nabonidus, whose name refers to Nabu, had a royal sceptre topped with Nabu's wedge. His cult spread to ancient Egypt, where names containing Nabu are the most common theophoric names among Semitic speakers, as they were in the Neo-Babylonian texts. He was also one of the deities worshipped at Elephantine and Aswan alongside Yahweh, Nanay, Bethel, Anat and the Queen of Heaven. The Hebrew Bible mentions him as Nəḇo in Isaiah 46:1 and Jeremiah 48:1. His worship continued until the 2nd century, when cuneiform became a lost art.</p>",
+  "depiction": "<p>Nabu's symbols included a stylus resting on a tablet and a simple wedge shape. He wore a horned cap and stood with his hands clasped in the ancient gesture of priesthood. He rode on a winged dragon known as Sirrush, which had originally belonged to his father Marduk.</p>",
+  "legacy": "<p>As god of writing Nabu was equated with the scribe god Ninurta, and as an oracle he was associated with the moon god Sin; in the astronomical text MUL.APIN Mercury is the planet of Ninurta, and Nabu inherited the planet when he took over Ninurta's place beside Marduk. In the Hellenistic period he was sometimes identified with Apollo as a giver of prophecies, and as a god of wisdom and divine messenger he was linked with the Greek god Hermes, the Roman god Mercury and the Egyptian deity Thoth. In Mandaean cosmology the name for Mercury, ʻNbu, derives from his name.</p>"
+ },
+ "relations": [
+  ["Marduk", "parent", "", "he was identified as the son of the god Marduk"],
+  ["Tashmet", "spouse", "", "His wife was the Akkadian goddess Tashmet."],
+  ["Ninurta", "identified-with", "as god of writing", "he was equated with the scribe god Ninurta"],
+  ["Apollo", "identified-with", "Hellenistic period, as a giver of prophecies", "Nabu was sometimes identified with Apollo as a giver of prophecies"],
+  ["Hermes", "identified-with", "linked with, as divine messenger", "Nabu was linked with the Greek god Hermes"],
+  ["Mercury", "identified-with", "the Roman god, linked with", "the Roman god Mercury, and the Egyptian deity Thoth"],
+  ["Thoth", "identified-with", "linked with", "the Roman god Mercury, and the Egyptian deity Thoth"],
+  ["Sirrush", "companion", "the winged dragon he rode, originally his father's", "He rode on a winged dragon known as Sirrush that originally belonged to his father Marduk."]
+ ],
+ "summary": "Nabu was the Babylonian patron god of scribes, literacy and wisdom, who rose to prominence in the 1st millennium BCE as the son of Marduk. His statue travelled from Borsippa to Babylon each New Year. He was linked with Mercury, Apollo, Hermes and Thoth.",
+ "notes": [
+  "No desc file exists for Nabu, so there is nothing to compare.",
+  "The article contradicts itself on the Ninurta link: it says Nabu 'was equated with the scribe god Ninurta' and also that Nabu took over the place Ninurta held as the son of Enlil; both are given without choosing.",
+  "The article says Nabu was worshipped 'until the 2nd century' without saying BCE or CE; end 200 assumes CE (cuneiform ended as a living art in the 2nd century CE) and the page keeps the article's wording."
+ ]
+}

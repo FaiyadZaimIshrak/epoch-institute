@@ -1,0 +1,53 @@
+{
+  "name": "Wecta",
+  "tradition": "norse",
+  "rank": "mortal",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Wecta was an ancestor of the Saxon kings in old family trees, and a son of Woden.",
+  "info": "Wecta is a figure in the Anglo-Saxon Chronicle and the Historia Brittonum, considered mythological, who stands in genealogies as an ancestor of Hengest and Horsa and of the kings of Kent.",
+  "facts": {
+    "domains": "Saxon ancestor and king of tradition",
+    "symbols": "",
+    "parents": "Woden",
+    "consorts": "",
+    "children": "Witta",
+    "centres": "",
+    "equivalents": "Wægdæg (Old English); Vegdagr (Old Norse); Vegdeg (Prose Edda)"
+  },
+  "t": [
+    "Wecta is an ancestor of tradition in Anglo-Saxon genealogies.",
+    "The Prose Edda calls him Vegdeg, a son of Woden who ruled East Saxony."
+  ],
+  "dyk": "The Prose Edda and the Anglian collection of genealogies put Witta and Wihtgils in the reverse order to the Anglo-Saxon Chronicle and the Historia Brittonum.",
+  "sections": {
+    "who": "<p>Wecta (Old English Wægdæg, Old Norse Vegdagr) is a figure mentioned in the Anglo-Saxon Chronicle and the Historia Brittonum. He is considered mythological, though he shows up in the genealogies as a Saxon ancestor of Hengest and Horsa and the kings of Kent, as well as of Aella of Deira and his son Edwin of Northumbria.</p>",
+    "family": "<p>In the Prologue to the Prose Edda he appears as Vegdeg, one of Woden's sons, a mighty king who ruled East Saxony. The Anglo-Saxon Chronicle and the Historia Brittonum make him the father of Witta and grandfather of Wihtgils; the Prose Edda and the Anglian collection of Anglo-Saxon genealogies reverse the order of Witta and Wihtgils.</p>",
+    "stories": "",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Woden",
+      "parent",
+      "Prologue to the Prose Edda",
+      "Wecta appears in the Prologue to the Prose Edda as Vegdeg, one of Woden's sons"
+    ],
+    [
+      "Witta",
+      "child",
+      "Anglo-Saxon Chronicle and Historia Brittonum",
+      "Wecta is mentioned as the father of Witta and the grandfather of Wihtgils"
+    ]
+  ],
+  "summary": "Wecta is a Saxon ancestor of tradition in the Anglo-Saxon Chronicle and Historia Brittonum, and in the Prose Edda a son of Woden called Vegdeg. The sources disagree on the order of Witta and Wihtgils below him.",
+  "notes": [
+    "The two traditions order Witta and Wihtgils differently; the page prints both and the relation to Witta follows the Chronicle and Historia Brittonum only."
+  ]
+}

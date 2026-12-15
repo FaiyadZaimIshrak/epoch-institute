@@ -1,0 +1,66 @@
+{
+ "name": "Gaulish Dis Pater",
+ "tradition": "celtic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "described by Julius Caesar in the 1st century BCE",
+ "start": -50,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Julius Caesar wrote that the Gauls said they all came from one father god, whom he called Dis Pater.",
+ "info": "Gaulish Dis Pater is the unnamed god from whom, Julius Caesar reports, the druids held that all the Gauls were descended; he calls him by the Roman name Dis Pater, and scholars debate which Celtic god he was.",
+ "facts": {
+  "domains": "ancestor of the Gauls; the underworld and prosperity (as Dis Pater)",
+  "symbols": "the mallet (if he was Sucellus)",
+  "parents": "",
+  "consorts": "",
+  "children": "the Gauls (as ancestors)",
+  "centres": "",
+  "equivalents": "Dis Pater (Roman); candidates include Sucellus, Taranis and Cernunnos"
+ },
+ "t": [
+  "Caesar says the Gauls claimed descent from a common father, Dis Pater, as the druids taught.",
+  "The god behind the name is unknown; Sucellus, Taranis and Cernunnos are the leading candidates.",
+  "The passage links this descent to the Celtic habit of counting time by nights."
+ ],
+ "dyk": "Elias Bickerman called Caesar's report of a native Gaulish origin tradition a \"Copernican discovery\" in the history of Greco-Roman ethnography.",
+ "sections": {
+  "who": "<p>In Book 6 of his Commentaries on the Gallic War, Julius Caesar refers to a Gaulish god from whom the druids believed all the Gauls were descended. He does not give the god's name but, following the practice of interpretatio romana, calls him by the name of a Roman god he thought comparable: Dis Pater, the Roman god of prosperity and of the underworld. Caesar writes that the Gauls affirm they are all descended from a common father, Dis Pater, and say this is the tradition of the Druids; for that reason they reckon time by nights rather than days. Which Celtic god lies behind the description has been a long-standing subject of research. It is not clear whether the link between date-keeping and this god is Caesar's surmise or a druidic tradition.</p>",
+  "family": "<p>The Gauls were said to be descended from this god as their common father. Earlier Greek writers explained the origins of barbarian peoples through Greek myth: Timaeus made the Galatians descendants of Galates, a son of Polyphemus, and Parthenius made the Celts descendants of Keltus, a son of Heracles. Caesar instead reproduced a native Gaulish tradition.</p>",
+  "stories": "<p>Several candidates have been proposed for the god. The most often cited is Sucellus, a mallet-wielding god of the Gauls, on the basis of iconographic parallels with mallet-wielding figures such as the Etruscan Charun, from whom the Greek ferryman Charon was adapted. Tertullian records that at Roman games a slave dressed as Dis Pater used a mallet to drag corpses from the arena; Stéphanie Boucher doubts the value of this comparison. De Vries objected that Sucellus is absent from the west of Gaul and that the epigraphic evidence favours his interpretation as Jupiter; Boucher replies that all representations of gods are rare in the west.</p><p>Taranis, the only Celtic god elsewhere identified with Dis Pater in classical literature, is another candidate: the Commenta Bernensia, notes on Lucan's Pharsalia, says some sources identify him with Jupiter and others with Dis Pater. Cernunnos, a Celtic god who perhaps had chthonic or fertility associations, was proposed by Phyllis Pray Bober and Robert Mowat. Camille Jullian and Émile Linckenheld proposed the tribal god Teutates. Francisco Marco Simón suggested the \"nameless god\" of the Celtiberians mentioned by Strabo, and Salomon Reinach the ram-horned serpent.</p><p>In Irish tradition, Donn, \"the Dark One\", whose house was the island Tech Duinn, has been compared as a possible god of the dead and ancestor god, as have the Dagda, Beli Mawr, Bilé and the Welsh prince Pwyll.</p>",
+  "worship": "<p>The archaeological evidence for worship of Dis Pater in the Celtic provinces is very limited, so if the god was as important as Caesar made out, his interpretatio cannot have been much adopted. An inscription from Bregenz perhaps identifies the Celtic god Smertrios with Dis Pater, but the reading is uncertain, and Smertrios is more usually identified with Mars. In the western provinces Dis Pater is frequently paired with the goddess Erecura rather than with Proserpina.</p>",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Dis Pater",
+   "identified-with",
+   "Caesar's interpretatio romana",
+   "refers to him under the name of a Roman god he deemed comparable: Dis Pater"
+  ],
+  [
+   "Sucellus",
+   "identified-with",
+   "the most often cited candidate, proposed",
+   "Sucellus, a mallet-wielding god of the Gauls"
+  ],
+  [
+   "Taranis",
+   "identified-with",
+   "a proposed candidate; the Commenta Bernensia",
+   "Taranis, the only Celtic god elsewhere identified with Dis Pater in classical literature"
+  ],
+  [
+   "Cernunnos",
+   "identified-with",
+   "a proposed candidate",
+   "Cernunnos, a Celtic god who perhaps had chthonic/fertility associations"
+  ]
+ ],
+ "summary": "Gaulish Dis Pater is the god Julius Caesar says the druids held to be the father of all the Gauls, named by him with a Roman god's name. Scholars debate who he was, proposing Sucellus, Taranis, Cernunnos and others.",
+ "notes": [
+  "Article is about a scholarly problem, not a single known god; the identifications are candidates, not facts. Article says Dionysius where the god is Dionysus; omitted. The article puts Dis Pater's Roman origin at the Tarentine Games of 249 BCE; not used. No desc file. Possible skip as \"not one deity\"; kept as a figure because it names one god of Caesar's report."
+ ]
+}

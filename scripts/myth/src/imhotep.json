@@ -1,0 +1,48 @@
+{
+ "name": "Imhotep",
+ "tradition": "egyptian",
+ "rank": "demigod",
+ "region": "Egypt & North Africa",
+ "span": "lived in the late 27th century BCE; his cult is attested from the time of Amenhotep III (c. 1391–1353 BCE) and his image lasted well into the Roman period",
+ "start": -2650,
+ "end": 200,
+ "circa": true,
+ "kids": true,
+ "kid": "Imhotep was an official of the pharaoh Djoser who may have designed his step pyramid, and was later worshipped as a god of healing.",
+ "info": "Imhotep was a chancellor of the pharaoh Djoser and possible architect of the step pyramid, who in the three thousand years after his death was gradually glorified and worshipped as a god of medicine.",
+ "facts": {
+  "domains": "medicine and healing; architecture; wisdom",
+  "symbols": "",
+  "parents": "Ptah (the Son of Ptah) and Khereduankh, or Sekhmet",
+  "consorts": "",
+  "children": "",
+  "centres": "Memphis; Thebes",
+  "equivalents": "Thoth; Asklepios"
+ },
+ "t": [
+  "Imhotep was a real chancellor to Djoser, known from two contemporary inscriptions, and Egyptologists credit him with the design of the step pyramid.",
+  "He is among fewer than a dozen non-royal Egyptians who were deified after their deaths.",
+  "His reputation as a healer is not found before the Thirtieth Dynasty, about 2,200 years after his death."
+ ],
+ "dyk": "Though the Greeks equated Imhotep with Asklepios, there is no evidence that he himself was a physician.",
+ "sections": {
+  "who": "<p>Imhotep, whose name meant \"(the one who) comes in peace\", lived in the late 27th century BCE. He was chancellor to the pharaoh Djoser, a possible architect of Djoser's step pyramid, and high priest of the sun god Ra at Heliopolis. Very little is known of him as a historical figure, but in the 3,000 years after his death he was gradually glorified and deified. Later traditions treated him as an author of wisdom texts and as a physician, though no text from his lifetime says so. The location of his tomb remains unknown.</p>",
+  "family": "<p>According to myth, Imhotep's mother was a mortal named Khereduankh, who was herself eventually revered as a demi-goddess, daughter of Banebdjedet. Since he was known as the Son of Ptah, his mother was sometimes said to be Sekhmet, whose consort was Ptah. A demotic papyrus names his father as the god Ptah and his younger sister as Renpetneferet.</p>",
+  "stories": "<p>The Famine Stela, from the Ptolemaic period, tells of a famine of seven years in the reign of Djoser which Imhotep helped to end: one of his priests explained to the pharaoh the link between the god Khnum and the rise of the Nile, and the Nile god then spoke to the pharaoh in a dream. A demotic papyrus of the 2nd century CE from Tebtunis tells of Djoser desiring Imhotep's sister Renpetneferet, and of Imhotep disguising himself to rescue her. It includes an anachronistic battle between Old Kingdom and Assyrian armies, in which Imhotep fights an Assyrian sorceress in a duel of magic.</p>",
+  "worship": "<p>The first surviving text to name Imhotep is from the time of Amenhotep III, and invites a wab-priest to pour libations to him. Such offerings were made regularly, as papyri associated with statues of Imhotep show, until the Late Period. Gardiner thought his New Kingdom cult distinct enough from offerings to other commoners to justify the word \"demigod\". The first references to his healing power come from the Thirtieth Dynasty. His cult centre was Memphis, and he was revered near Thebes as the \"brother\" of the deified architect Amenhotep, son of Hapu, in temples to Thoth. His cult merged with that of Thoth.</p>",
+  "depiction": "",
+  "legacy": "<p>The Greeks equated Imhotep with Asklepios, their own god of health, who was also a deified mortal. The priest and historian Manetho credited him with inventing the method of a stone-dressed building, though stone had been used before and the Egyptians themselves never credited him with the stepped pyramid. His name is shared by the antagonist of the 1932 film The Mummy and its later remakes.</p>"
+ },
+ "relations": [
+  ["Ptah", "parent", "as the Son of Ptah", "his father the god Ptah, his mother Khereduankh, and his younger sister Renpetneferet"],
+  ["Khereduankh", "parent", "a mortal", "According to myth, Imhotep's mother was a mortal named Khereduankh"],
+  ["Sekhmet", "parent", "an alternative version", "his mother was sometimes claimed to be Sekhmet, the patron of Upper Egypt whose consort was Ptah"],
+  ["Renpetneferet", "sibling", "younger sister, in a demotic papyrus", "his father the god Ptah, his mother Khereduankh, and his younger sister Renpetneferet"],
+  ["Djoser", "servant-of", "as chancellor", "an Egyptian chancellor to the King Djoser"],
+  ["Thoth", "identified-with", "his cult merged", "Imhotep was equated with Thoth, the god of architecture, mathematics, and medicine, and patron of scribes"],
+  ["Asklepios", "identified-with", "Greek equation", "the Greeks equated Imhotep with Asklepios, their own god of health who also was a deified mortal"],
+  ["Amenhotep, son of Hapu", "companion", "revered as his brother", "He was revered in the region of Thebes as the \"brother\" of Amenhotep, son of Hapu"]
+ ],
+ "summary": "Imhotep was a real chancellor of the pharaoh Djoser and a possible architect of the step pyramid at Saqqara. He was gradually deified, became a god of medicine and was equated with Thoth and with the Greek Asklepios.",
+ "notes": ["No desc file exists for this figure.", "The article says no text names him in his first 1,200 years and that two thousand years after his death he was a god of medicine, while also dating the first healing references to the Thirtieth Dynasty some 2,200 years after his death; the page follows the Thirtieth Dynasty date.", "The article gives his father as Ptah (a god) in the myth of the Tebtunis papyrus, yet the section on deification says his mother was mortal Khereduankh; both kept. Whether he was a real son of a mortal father is not stated."]
+}

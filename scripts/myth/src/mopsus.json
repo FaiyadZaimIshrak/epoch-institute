@@ -1,0 +1,62 @@
+{
+ "name": "Mopsus",
+ "tradition": "greek",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "earliest evidence c. 600–575 BCE",
+ "start": -600,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Mopsus was a seer who sailed with the Argonauts and understood the language of birds.",
+ "info": "Mopsus was a Lapith seer and augur of Greek legend, one of two seers among the Argonauts, who died of a viper's bite in the Libyan desert.",
+ "facts": {
+  "domains": "prophecy; augury",
+  "symbols": "",
+  "parents": "Ampyx and a nymph (named Chloris or Aregonis)",
+  "consorts": "",
+  "children": "",
+  "centres": "Titaressa; Mopsion in Thessaly",
+  "equivalents": ""
+ },
+ "t": [
+  "Mopsus was a Lapith seer, born at Titaressa in Thessaly.",
+  "He understood the language of birds, having learned augury from Apollo.",
+  "He died of a viper's bite, and the Argonauts buried him with a monument by the sea."
+ ],
+ "dyk": "The earliest evidence of Mopsus is inscribed on the strap of a soldier's shield found at Olympia and dated c. 600–575 BCE.",
+ "sections": {
+  "who": "<p>In Greek mythology Mopsus, or Mopsos, was the Lapith son of Ampyx and a nymph, sometimes named as Chloris and sometimes as Aregonis. He was born at Titaressa in Thessaly and was a seer and augur. In Thessaly the place name Mopsion recalled his own. The earliest evidence of him is inscribed on the strap of a soldier's shield, found at Olympia and dated c. 600–575 BCE.</p>",
+  "family": "<p>Mopsus was the son of Ampyx and a nymph, who is sometimes named as Chloris and sometimes as Aregonis.</p>",
+  "stories": "<p>This Mopsus was one of two seers among the Argonauts, and was said to understand the language of birds, having learned augury from Apollo. He had competed at the funeral-games for Jason's father and was among the Lapiths who fought the Centaurs.</p><p>While fleeing across the Libyan desert from the angry sisters of the slain Gorgon Medusa, Mopsus died from the bite of a viper that had grown from a drop of Medusa's blood. Medea was unable to save him, even by magical means. The Argonauts buried him with a monument by the sea, and a temple was later erected on the site.</p><p>Ovid places him also at the hunt of the Calydonian Boar, although that hunt occurred after the Argonauts' return and Mopsus' supposed death.</p>",
+  "worship": "<p>A temple was later erected at the site of his burial by the sea.</p>",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Ampyx",
+   "parent",
+   "",
+   "the Lapith son of Ampyx and a nymph"
+  ],
+  [
+   "Chloris",
+   "parent",
+   "one naming of his mother",
+   "sometimes named as Chloris and sometimes named Aregonis"
+  ],
+  [
+   "Aregonis",
+   "parent",
+   "one naming of his mother",
+   "sometimes named as Chloris and sometimes named Aregonis"
+  ]
+ ],
+ "summary": "Mopsus was a Lapith seer of Thessaly and one of the Argonauts, said to understand the language of birds through Apollo. He died of a viper's bite in the Libyan desert and was buried by the sea, where a temple was later built.",
+ "notes": [
+  "desc/mopsus.txt is about a different Mopsus, the seer who led migrants into southern Anatolia after the Trojan War; the article here is the Argonaut and does not mention that figure. The page keeps to the Argonaut; the editor may need a distinct slug.",
+  "The article says he died on the voyage yet Ovid places him at the Calydonian Boar hunt."
+ ],
+ "role": "seer"
+}

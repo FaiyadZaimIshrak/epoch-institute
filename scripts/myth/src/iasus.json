@@ -1,0 +1,98 @@
+{
+ "tradition": "greek",
+ "region": "Europe",
+ "name": "Iasus",
+ "rank": "mortal",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Iasus was a king of Argos whose daughter Io is known in many stories.",
+ "info": "Iasus was a king of Argos, in most accounts the father of Io by Leucane, whose parentage differs between Hellanicus, Apollodorus, Pausanias and a scholion on Euripides.",
+ "facts": {
+  "domains": "",
+  "symbols": "",
+  "parents": "versions: Phoroneus (Hellanicus); Argus and Ismene (Apollodorus); Triopas (Pausanias, scholia)",
+  "consorts": "Leucane",
+  "children": "Io; possibly Arestor",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Iasus was a king of Argos.",
+  "Most scholars agree he was the father of Io by Leucane."
+ ],
+ "dyk": "Authors disagree on his father: Phoroneus, Argus or Triopas.",
+ "sections": {
+  "who": "<p>Iasus, or Iasius, was a king of Argos. After the death of Phoroneus or Triopas, the two elder brothers, Pelasgus and Iasus, divided his dominions: Pelasgus received the country about the river Erasmus and built Larissa, and Iasus the country about Elis. After the death of these two, Agenor, the youngest, invaded their dominions and thus became king of Argos. According to Pausanias, Iasus was the successor of his father Triopas on the throne of Argos, and his brother Agenor succeeded him afterwards.</p>",
+  "family": "<p>According to Hellanicus of Lesbos, Phoroneus had at least three sons: Agenor, Iasus and Pelasgus. According to Apollodorus, Iasus was the son of Argus and Ismene, daughter of Asopus, and thus brother of Argus Panoptes. A scholia on Euripides' Orestes names Triopas and Sosis as his parents and Pelasgus as his brother. Pausanias describes Iasus as the son of Triopas, son of Phorbas, and brother of Agenor. Most scholars agree that Iasus was the father of Io by Leucane, and possibly by her he also fathered Arestor, father of the Pelasgus who migrated to Arcadia.</p>"
+ },
+ "relations": [
+  [
+   "Phoroneus",
+   "parent",
+   "Hellanicus",
+   "Phoroneus had at least three sons: Agenor, Jasus (Iasus) and Pelasgus."
+  ],
+  [
+   "Argus",
+   "parent",
+   "Apollodorus; not Argus Panoptes",
+   "Iasus was the son of Argus and Ismene (daughter of Asopus)"
+  ],
+  [
+   "Ismene",
+   "parent",
+   "Apollodorus; not the daughter of Oedipus",
+   "Iasus was the son of Argus and Ismene (daughter of Asopus)"
+  ],
+  [
+   "Triopas",
+   "parent",
+   "scholia on Euripides; Pausanias",
+   "Triopas and Sosis are called his parents"
+  ],
+  [
+   "Sosis",
+   "parent",
+   "scholia on Euripides",
+   "Triopas and Sosis are called his parents"
+  ],
+  [
+   "Pelasgus",
+   "sibling",
+   "Hellanicus; scholia",
+   "Pelasgus is his brother"
+  ],
+  [
+   "Agenor",
+   "sibling",
+   "Hellanicus; Pausanias; not the Phoenician king",
+   "brother of Agenor"
+  ],
+  [
+   "Io",
+   "child",
+   "by Leucane",
+   "Iasus was the father of Io by Leucane"
+  ],
+  [
+   "Leucane",
+   "spouse",
+   "",
+   "Iasus was the father of Io by Leucane"
+  ],
+  [
+   "Arestor",
+   "child",
+   "possibly, by Leucane",
+   "Possibly by the latter, he also fathered Arestor"
+  ]
+ ],
+ "summary": "Iasus was a king of Argos, most often named father of Io by Leucane. Ancient authors give him different parents and place him in the line of Phoroneus and Triopas.",
+ "notes": [
+  "Article gives Agenor as youngest brother who invaded, and in Pausanias as Iasus's successor; versions kept apart.",
+  "Article oddly has Iasus receive the country about Elis."
+ ]
+}

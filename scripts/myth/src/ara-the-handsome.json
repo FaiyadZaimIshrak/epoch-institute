@@ -1,0 +1,74 @@
+{
+  "name": "Ara the Handsome",
+  "tradition": "armenian",
+  "rank": "hero",
+  "region": "Ancient Near East",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Ara the Handsome was a Armenian king of the old stories whom the Assyrian queen Semiramis wanted to marry.",
+  "info": "Ara the Handsome is an Armenian hero and king of the old stories, son of Aram and descendant of Hayk, whom scholars believe was originally a dying-and-rising agricultural god.",
+  "facts": {
+    "domains": "agriculture; the seasonal death and rebirth of nature; fertility",
+    "symbols": "",
+    "parents": "Aram",
+    "consorts": "Nuard (Nvard)",
+    "children": "Cardos, later renamed Ara",
+    "centres": "Lezk, near Van (place of his resurrection, in tradition)",
+    "equivalents": "Tammuz; Adonis; Attis; Ari Armaneli"
+  },
+  "t": [
+    "Ara is an Armenian king of the old stories, son of Aram and descendant of Hayk.",
+    "Scholars believe he and his forebears were originally deities, and that he was a dying-and-rising god of agriculture.",
+    "In the legend told by Movses Khorenatsi the Assyrian queen Semiramis wages war to take him alive, he is killed, and she tries to bring him back to life."
+  ],
+  "dyk": "A village called Lezk, near Van, was held to be the place of Ara's resurrection, and the tradition was still current among its inhabitants in the 19th century.",
+  "sections": {
+    "who": "<p>Ara the Handsome (or Ara the Beautiful, Armenian Արա Գեղեցիկ) is an Armenian hero and king of the old stories. He is the son of King Aram and a descendant of the Armenian patriarch Hayk. Scholars believe that Ara, Aram and Hayk were originally deities who were later reinterpreted as human heroes of the stories. Ara represented a dying-and-rising agricultural god and is thought to have embodied fertility within the Indo-European triad of sovereignty, war and fertility, along with Hayk and Aram.</p><p>The etymology of the name is uncertain, but it is phonologically similar to Armenian descendants of Proto-Indo-European *h₂nḗr, such as ayr, \"man\". In the Armenian tradition the name is connected with Mount Ararat, the province of Ayrarat and Mount Aragats.</p>",
+    "family": "<p>In Movses Khorenatsi's History of Armenia, Ara is the son of Aram and a descendant of Hayk, the forefather of the Armenians. The line given there runs Hayk, Aramaneak, Aramayis, Amasia, Gegham, Harmay, Aram, Ara. Khorenatsi writes that Ara had a son called Cardos by his wife Nuard (Nvard). Cardos was later renamed Ara by Semiramis because of her love for the late Ara, was twelve years old at his father's death, was appointed ruler of Armenia by Semiramis and later died in a war against her.</p>",
+    "stories": "<p>According to the legend as told by Movses Khorenatsi, and in the anonymous Primary History formerly attributed to Sebeos, Semiramis (Shamiram in Armenian) fell in love with the handsome Armenian king and asked him to marry her. When Ara refused, she gathered the armies of Assyria and marched against Armenia. She won the battle, but Ara was slain despite her orders to capture him alive. To avoid continuous warfare, Semiramis, reputed to be a sorceress, took his body and prayed to the gods, the arlezes, to raise him from the dead. When the Armenians advanced to avenge their leader, she disguised one of her lovers as Ara and spread the rumour that the gods had brought him back to life, convincing the Armenians not to continue the war. In one persistent tradition her prayers are successful and Ara returns to life.</p><p>The arlezes are said to have licked his wounds; the Armenian root lez, as in lizel, \"to lick\", is clear in the name of the village of Lezk.</p>",
+    "worship": "<p>After the Christianization of Armenia, the reverence of Sargis the General took on aspects of the earlier cult of Ara.</p>",
+    "depiction": "",
+    "legacy": "<p>Ara is considered the Armenian version of a common Near Eastern figure, the beautiful son or lover of a goddess, as in Ishtar and Tammuz (Inanna and Dumuzid), Aphrodite and Adonis, and Cybele and Attis. Ari Armaneli, a popular folk-tale hero, is considered a version of Ara, as is Little Mher of the epic Daredevils of Sassoun, who enters a rock or cave to be reborn one day. In the War of Persia, known from the 5th-century Buzandaran Patmutʻiwnkʻ, Mushegh Mamikonian corresponds to Ara.</p><p>Since the 19th century scholars have connected the story to the Myth of Er in Plato's Republic, in which Er, son of Armenios of Pamphylia, dies in battle, remains undecomposed and revives on his funeral pyre to tell of the afterlife. Armen Petrosyan suggests that Plato's version reflects the original form of the story; James R. Russell thinks it draws on a version changed to fit Zoroastrian beliefs. The legend may also reflect conflicts between Assyria and Urartu, though the historical associations are regarded as later accretions onto a mythological core.</p>"
+  },
+  "relations": [
+    [
+      "Aram",
+      "parent",
+      "",
+      "He is the son of the legendary king Aram"
+    ],
+    [
+      "Nuard",
+      "spouse",
+      "Movses Khorenatsi",
+      "Ara the Handsome had a son called Cardos by his wife, Nuard (Nvard)."
+    ],
+    [
+      "Cardos",
+      "child",
+      "Movses Khorenatsi; later renamed Ara by Semiramis; not Ara the Handsome himself",
+      "Ara the Handsome had a son called Cardos by his wife, Nuard (Nvard)."
+    ],
+    [
+      "Shamiram",
+      "rival",
+      "also called Semiramis",
+      "Ara's rival Shamiram, on the other hand"
+    ],
+    [
+      "Ari Armaneli",
+      "identified-with",
+      "popular folk-tale version",
+      "Ari Armaneli, a popular version of Ara, is also confined to a rock"
+    ]
+  ],
+  "summary": "Ara the Handsome is an Armenian king of the old stories, son of Aram, whom scholars take to have been a dying-and-rising god of agriculture. In Movses Khorenatsi's telling the Assyrian queen Semiramis makes war to win him, he is killed, and she tries to bring him back to life.",
+  "notes": [
+    "No desc file existed.",
+    "Khorenatsi's Cardos is renamed Ara, so a second figure called Ara appears in the family; the relation is marked as not Ara the Handsome himself.",
+    "Whether Ara returns to life is told two ways in the legend (a disguised lover, or a successful prayer)."
+  ]
+}

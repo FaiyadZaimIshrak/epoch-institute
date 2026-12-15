@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Melanion: Arcadian prince — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Melanion was an Arcadian prince who married Atalanta, the huntress who killed the Calydonian boar, and is often conflated with her husband Hippomenes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://the-epoch-institute.org/encyclopedia/melanion">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Melanion: Arcadian prince — The Epoch Institute">
+<meta property="og:description" content="Melanion was an Arcadian prince who married Atalanta, the huntress who killed the Calydonian boar, and is often conflated with her husband Hippomenes.">
+<meta property="og:url" content="https://the-epoch-institute.org/encyclopedia/melanion">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Encyclopedia","item":"https://the-epoch-institute.org/encyclopedia/"},{"@type":"ListItem","position":3,"name":"M","item":"https://the-epoch-institute.org/encyclopedia/browse/m-17"},{"@type":"ListItem","position":4,"name":"Melanion"}]},{"@type":"Article","headline":"Melanion","description":"Melanion was an Arcadian prince who married Atalanta, the huntress who killed the Calydonian boar, and is often conflated with her husband Hippomenes.","url":"https://the-epoch-institute.org/encyclopedia/melanion","mainEntityOfPage":"https://the-epoch-institute.org/encyclopedia/melanion","inLanguage":"en-GB","dateModified":"2026-12-15","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"DefinedTerm","name":"Melanion","sameAs":["https://en.wikipedia.org/wiki/Melanion_(son_of_Amphidamas)","https://www.wikidata.org/wiki/Q12755124"]}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body data-nav="encyclopedia">
+
+<main id="main" class="enc-page ref-page">
+<div class="enc-wrap">
+<nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/encyclopedia/">Encyclopedia</a></li><li><a href="/encyclopedia/browse/m-17">M</a></li><li aria-current="page">Melanion</li></ol></nav>
+<article class="enc-article">
+<header><p class="enc-kicker">Religion / idea · mythological figure</p><h1 class="enc-title">Melanion</h1></header>
+<div class="enc-body"><p class="enc-desc">Melanion was an Arcadian prince who married Atalanta, the huntress who killed the Calydonian boar, and is often conflated with her husband Hippomenes. In ancient sources he is often conflated with Atalanta's husband Hippomenes, but is not entirely interchangeable with him, and the two likely originated from independent traditions.</p></div>
+<section class="enc-more"><h2 class="enc-more-h">Family and Origins</h2><p>Melanion was the son of Amphidamas, a prince of <a class="enc-link" href="/encyclopedia/arcadia">Arcadia</a>, and so the brother of Antimache. Amphidamas was the brother of Iasus, Atalanta's father in the Arcadian version, which makes Melanion and his wife first cousins.</p><h2 class="enc-more-h">Stories</h2><p>The Boeotian story of Atalanta and Hippomenes' footrace, already recorded in the archaic poem <a class="enc-link" href="/encyclopedia/catalogue-of-women">Catalogue of Women</a>, tells that Atalanta would accept only the man who beat her in a footrace. Hippomenes, given three <a class="enc-link" href="/encyclopedia/golden-apple">golden apples</a> by <a class="enc-link" href="/encyclopedia/aphrodite">Aphrodite</a>, dropped them during the race so that Atalanta stopped to pick them up, and he won. He neglected to thank Aphrodite, and the goddess inspired uncontrollable lust in them; they had sex inside a temple dedicated to <a class="enc-link" href="/encyclopedia/zeus">Zeus</a> or <a class="enc-link" href="/encyclopedia/cybele">Cybele</a>, and the offended deity turned them both into lions. In some versions the Arcadian Melanion supplants the Boeotian Hippomenes as the man who marries Atalanta, although his way of wooing her is often overlooked by ancient testimonies. Melanion is sometimes presented as the winner of the footrace. One of the earliest accounts is in <a class="enc-link" href="/encyclopedia/aristophanes">Aristophanes</a>' comedy Lysistrata, which differs significantly: the male chorus says that Melanion avoided marriage and withdrew to the mountains, hunting wild game with nets he wove and never returning home out of hatred for women. As a hunter who avoided marriage, Melanion can be seen as a male counterpart to Atalanta.</p><h2 class="enc-more-h">Symbols and Depiction</h2><p>According to Pausanias, one of the scenes on the chest that <a class="enc-link" href="/encyclopedia/cypselus">Cypselus</a> dedicated at <a class="enc-link" href="/encyclopedia/olympia">Olympia</a> showed Atalanta holding a deer, standing next to Melanion. A fragmentary dinos excavated in the ancient <a class="enc-link" href="/encyclopedia/agora">agora</a> of <a class="enc-link" href="/encyclopedia/athens">Athens</a> shows Atalanta in the presence of a man whose name starts with &quot;Mel-&quot;, identified with Melanion, though Meleager is another possibility.</p><p class="enc-more-src">This account follows the Wikipedia article “Melanion (son of Amphidamas)” (CC BY-SA 4.0), linked under Read further below.</p></section>
+<nav class="ref-prevnext" aria-label="Neighbouring entries"><a class="prev" rel="prev" href="/encyclopedia/melaneus"><span class="lbl">&larr; Previous entry</span><span class="nm">Melaneus</span></a><a class="next" rel="next" href="/encyclopedia/melanippe"><span class="lbl">Next entry &rarr;</span><span class="nm">Melanippe (daughter of Aeolus)</span></a></nav>
+<p class="enc-further"><span class="lbl">Read further</span> <a href="https://en.wikipedia.org/wiki/Melanion_(son_of_Amphidamas)" rel="noopener">Melanion (son of Amphidamas) on Wikipedia</a> <a href="https://www.wikidata.org/wiki/Q12755124" rel="noopener">Wikidata Q12755124</a></p>
+<details class="ref-cite"><summary>Cite this entry</summary><dl><dt>APA</dt><dd><span>The Epoch Institute. (2026). Melanion. In <i>The Epoch Institute Encyclopedia</i>. https://the-epoch-institute.org/encyclopedia/melanion</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>MLA</dt><dd><span>&#8220;Melanion.&#8221; <i>The Epoch Institute Encyclopedia</i>, The Epoch Institute, 2026, https://the-epoch-institute.org/encyclopedia/melanion. Accessed <span data-today></span>.</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>Chicago</dt><dd><span>The Epoch Institute. &#8220;Melanion.&#8221; <i>The Epoch Institute Encyclopedia</i>. 2026. https://the-epoch-institute.org/encyclopedia/melanion.</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>Harvard</dt><dd><span>The Epoch Institute (2026) &#8216;Melanion&#8217;, <i>The Epoch Institute Encyclopedia</i>. Available at: https://the-epoch-institute.org/encyclopedia/melanion (Accessed: <span data-today></span>).</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd></dl></details>
+<p class="ref-updated"><span>Last reviewed October 2026</span><a class="enc-random-link" href="/encyclopedia/" data-random="entry">Random entry &#8635;</a></p>
+</article>
+</div>
+</main>
+
+<script src="/shared-nav.js" defer></script>
+<script src="/enc-page.js" defer></script>
+</body>
+</html>

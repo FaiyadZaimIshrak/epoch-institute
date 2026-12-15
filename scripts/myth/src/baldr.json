@@ -1,0 +1,51 @@
+{
+ "name": "Baldr",
+ "tradition": "norse",
+ "rank": "god",
+ "region": "Europe",
+ "span": "possibly attested from the 3rd or 4th century CE; main sources of the 12th and 13th centuries",
+ "start": 250,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Baldr was the Norse god of light and kindness, whose death began the chain of events leading to Ragnarök.",
+ "info": "Baldr is a god of Germanic mythology, a son of Odin and Frigg, known in the Prose Edda as the fairest and wisest of the Æsir, and above all for the story of his death, which foreshadows Ragnarök.",
+ "facts": {
+  "domains": "light; wisdom; fairness of judgement",
+  "symbols": "the ship Hringhorni; the ring Draupnir; mistletoe (the cause of his death)",
+  "parents": "Odin and Frigg",
+  "consorts": "Nanna",
+  "children": "Forseti",
+  "centres": "Breidablik (his hall)",
+  "equivalents": "Bældæg (Old English); Balder; Balderus (in Saxo); possibly Phol"
+ },
+ "t": [
+  "Baldr's death, caused through the mistletoe, is seen as the first of a chain of events that ends in Ragnarök.",
+  "In the Prose Edda he is the wisest, the fairest-spoken and the most gracious of the Æsir, and light shines from him.",
+  "Baldr is foretold to return after Ragnarök, to rule the new earth with his brother Höðr."
+ ],
+ "dyk": "When Baldr's funeral ship Hringhorni, the largest of all ships, would not move, the gods sent for the giantess Hyrrokin, who came riding on a wolf and pushed so hard that fire flashed from the rollers.",
+ "sections": {
+  "who": "<p>Baldr (Old Norse; Bældæġ in Old English, Balder or Palter in Old High German) is a god in Germanic mythology. In Norse mythology he is a son of the god Odin and the goddess Frigg, and has numerous brothers, such as Thor and Váli. His name is generally derived from a Proto-Germanic word meaning 'hero' or 'prince', though Rudolf Simek notes that a warlike character is not clearly supported by the mythological sources. Gylfaginning describes him as the second son of Odin, the best of the gods, so fair and bright that light shines from him, the wisest of the Æsir and the fairest-spoken and most gracious, whose judgments none may gainsay. He lives at Breidablik, in heaven, where nothing unclean may be. He is known above all for the story of his death.</p>",
+  "family": "<p>Baldr is a son of Odin and Frigg, and his brothers include Thor, Váli and the blind god Höðr. According to Gylfaginning his wife is Nanna and their son is Forseti. In the Anglo-Saxon Chronicle he is named as the ancestor of the monarchy of Kent, Bernicia, Deira and Wessex through his supposed son Brond. The Prose Edda prologue equates the Anglo-Saxon Beldeg with Baldr. Váli, who avenges Baldr, is born of Odin and Rindr. In Saxo Grammaticus's account Balderus and Høtherus are rival suitors for Nanna, daughter of King Gewar of Norway.</p>",
+  "stories": "<p>In Völuspá the völva sees the fate of Baldr, 'the bleeding god', the mistletoe growing, a shaft hurled by Höðr, and Váli born to avenge him; she also foresees that Baldr will return after the world is renewed. In Baldr's Dreams the gods meet to find out why baleful dreams have come to Baldr, and Odin rides to Hel to awaken a völva, who says that Höðr will kill Baldr and that Váli will avenge him. In Lokasenna Loki tells Frigg that he is the reason Baldr will never ride home again.</p><p>In Gylfaginning Baldr dreams of his own death, and Frigg makes every object on earth vow never to hurt him, leaving out only the mistletoe. Loki makes a spear from it and gives it to Höðr, who unknowingly kills his brother, and Váli, born of Odin and Rindr, grows to adulthood within a day and slays Höðr. Baldr is burnt on his ship Hringhorni with the ring Draupnir, and his wife Nanna dies of grief and is laid on the pyre. Thor blesses the pyre with his hammer. At Frigg's entreaties, delivered by Hermod, Hel promises to release Baldr if all things weep for him; all do, except a giantess Þökk, often presumed to be Loki in disguise, so Baldr remains in the underworld until after Ragnarök. In the 12th-century Gesta Danorum, Saxo tells a euhemerised version in which Balderus, a demigod, is wounded by Høtherus with a magic sword and dies after three days.</p>",
+  "worship": "<p>The sources used here describe no cult of Baldr. The second Merseburg Incantation names Balder in the genitive, and mentions a figure named Phol who is considered a byname for Baldr, though the identification is not conclusive and some modern scholarship suggests that Freyr might be meant. A Latin votive inscription from Utrecht of the 3rd or 4th century has been theorised to contain the dative form Baldruo, although both the reading and the interpretation have been questioned. Place names containing his name include the former parish name Balleshol in Hedmark county.</p>",
+  "depiction": "<p>No surviving image of Baldr is described. In the Prose Edda his brow is likened to a herb that is the whitest of all grasses, and he is said to be fair in hair and body.</p>",
+  "legacy": "<p>Place names in Scandinavia contain his name, among them Baldrsberg in Vestfold, Baldrsheimr in Hordaland and Baldrsnes in Sør-Trøndelag. Streets in Copenhagen (Baldersgade), Reykjavík (Baldursgata) and Stockholm (Baldersgatan) are named for him. The name has been linked to a Baltic word for 'white', and early scholars interpreted him as a light-god in keeping with Snorri's description.</p>"
+ },
+ "relations": [
+  ["Odin", "parent", "", "he is a son of the god Odin and the goddess Frigg"],
+  ["Frigg", "parent", "", "he is a son of the god Odin and the goddess Frigg"],
+  ["Thor", "sibling", "", "has numerous brothers, such as Thor and Váli"],
+  ["Váli", "sibling", "Völuspá and the Prose Edda: avenger of Baldr, born of Odin and Rindr", "has numerous brothers, such as Thor and Váli"],
+  ["Höðr", "sibling", "kills Baldr", "Loki gave the spear to Baldr's brother, the blind god Höðr"],
+  ["Nanna", "spouse", "Gylfaginning", "Baldr's wife is Nanna and their son is Forseti"],
+  ["Forseti", "child", "Gylfaginning", "Baldr's wife is Nanna and their son is Forseti"],
+  ["Brond", "child", "Anglo-Saxon Chronicle, supposed son", "through his supposed son Brond"],
+  ["Loki", "rival", "causes his death", "I'm the one who made it so that Balder will never ride home again"],
+  ["Bældæg", "identified-with", "Old English; the Prose Edda prologue", "Beldeg, whom we call Baldr"],
+  ["Phol", "identified-with", "Merseburg Incantation, not conclusive", "considered to be a byname for Baldr"]
+ ],
+ "summary": "Baldr is the Norse god of light and fair judgement, a son of Odin and Frigg. He is known above all for his death by a mistletoe shaft, told in the Eddas and by Saxo, which begins the chain of events leading to Ragnarök, and for his promised return afterwards.",
+ "notes": ["The article's lead says Baldr's brothers include Thor and Váli; Thor's own article and Odin's list Jörð as Thor's mother, and Váli was born of Odin and Rindr, so 'brother' means half-brother through Odin; not told differently on this page.", "The article says the Merseburg Incantation's Phol may be Baldr, but modern scholarship suggests Freyr might be meant; the relation is marked not conclusive.", "The article calls the identification of the Utrecht inscription questionable; not drawn as a relation.", "Both Saxo (Balderus is a demigod) and the Eddas (a god) are told; the page marks Saxo's version as a euhemerised account."]
+}

@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Nereus in Greek Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Nereus is the Greek Old Man of the Sea, eldest son of Pontus and Gaia, a truthful shapeshifting prophet and the father of the fifty Nereids, among them…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Nereus in Greek Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Nereus is the Greek Old Man of the Sea, eldest son of Pontus and Gaia, a truthful shapeshifting prophet and the father of the fifty Nereids, among them…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/nereus">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/nereus">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Nereus"}]},{"@type":"Article","headline":"Nereus","description":"Nereus is the Greek Old Man of the Sea, eldest son of Pontus and Gaia, a truthful shapeshifting prophet and the father of the fifty Nereids, among them…","url":"https://the-epoch-institute.org/god/nereus","mainEntityOfPage":"https://the-epoch-institute.org/god/nereus","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Nereus","sameAs":["https://en.wikipedia.org/wiki/Nereus","https://www.wikidata.org/wiki/Q189527"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Nereus</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-N.png" alt="Nereus" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/greek-mythology">Greek mythology</a></p>
+        <h1 class="profile-detail-name">Nereus</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">the sea; truthfulness; prophecy</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">a fishlike tail; a staff of authority</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Pontus and Gaia</span></div>
+          <div class="info-stat"><span class="info-stat-label">Consorts</span><span class="info-stat-val">Doris</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">the fifty Nereids, including Thetis and Amphitrite; Nerites</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">the Aegean Sea</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">the Old Man of the Sea; Proteus</span></div>
+        </div>
+        <p class="empire-meta">2 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Nereus is the eldest son of Pontus and Gaia and lives in the Aegean Sea.</li><li>Hesiod calls him truthful and never forgetful of what is right.</li><li>He is the father of the Nereids, including Thetis, mother of Achilles.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>His name is absent from Homer, who calls him only the Old Man of the Sea, and some scholars think the name may derive from that of his daughters, the Nereids.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>In Greek mythology Nereus is the eldest son of Pontus (the Sea) and Gaia (the Earth). He lived with his family in the Aegean Sea. His name is absent from Homer's epics, where the god is the descriptive "Old Man of the Sea", a title also used for other water deities such as Phorcys, Glaucus and perhaps Triton. In Hesiod's Theogony, where the name is first attested, he is the eldest of the sons of Pontus and receives the most attention.</p><p>Nereus is a shapeshifter with the power of prophecy, and he was known for his truthfulness and virtue. Several origins have been proposed for his name, among them Hesiod's play with the idea of "not discord" and a Pre-Greek source favoured by Beekes.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>Nereus and Doris became the parents of 50 daughters, the Nereids, and a son, Nerites. Nereus was father to Thetis, one of the Nereids, who was in turn the mother of the hero Achilles, and to Amphitrite, who married Poseidon. In Aelian's natural history, written in the early third century, Nerites was a watery consort of Aphrodite and lover of Poseidon, and was transformed into a shellfish with a spiral shell.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 646 1198" width="646" height="1198" role="group" aria-label="Relations of Nereus"><path class="pt-w" d="M224 49V103H230"/><path class="pt-l" d="M168 49C199 49 199 49 230 49"/><path class="pt-l" d="M168 87C199 87 199 49 230 49"/><path class="pt-l" d="M398 49C429 49 429 49 460 49"/><path class="pt-l" d="M398 49C429 49 429 87 460 87"/><path class="pt-l" d="M398 49C429 49 429 125 460 125"/><path class="pt-l" d="M398 49C429 49 429 163 460 163"/><path class="pt-l" d="M398 49C429 49 429 201 460 201"/><path class="pt-l" d="M398 49C429 49 429 239 460 239"/><path class="pt-l" d="M398 49C429 49 429 277 460 277"/><path class="pt-l" d="M398 49C429 49 429 315 460 315"/><path class="pt-l pt-alt" d="M398 49C429 49 429 353 460 353"/><path class="pt-l" d="M398 49C429 49 429 391 460 391"/><path class="pt-l" d="M398 49C429 49 429 429 460 429"/><path class="pt-l" d="M398 49C429 49 429 467 460 467"/><path class="pt-l" d="M398 49C429 49 429 505 460 505"/><path class="pt-l" d="M398 49C429 49 429 543 460 543"/><path class="pt-l" d="M398 49C429 49 429 581 460 581"/><path class="pt-l" d="M398 49C429 49 429 619 460 619"/><path class="pt-l" d="M398 49C429 49 429 657 460 657"/><path class="pt-l" d="M398 49C429 49 429 695 460 695"/><path class="pt-l" d="M398 49C429 49 429 733 460 733"/><path class="pt-l" d="M398 49C429 49 429 771 460 771"/><path class="pt-l" d="M398 49C429 49 429 809 460 809"/><path class="pt-l" d="M398 49C429 49 429 847 460 847"/><path class="pt-l" d="M398 49C429 49 429 885 460 885"/><path class="pt-l" d="M398 49C429 49 429 923 460 923"/><path class="pt-l" d="M398 49C429 49 429 961 460 961"/><path class="pt-l" d="M398 49C429 49 429 999 460 999"/><path class="pt-l" d="M398 49C429 49 429 1037 460 1037"/><path class="pt-l" d="M398 49C429 49 429 1075 460 1075"/><path class="pt-l" d="M398 49C429 49 429 1113 460 1113"/><path class="pt-l" d="M398 49C429 49 429 1151 460 1151"/><text class="pt-h" x="0" y="18">Parents</text><a class="pt-p" href="/god/pontus" data-id="pontus"><title>Pontus</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Pontus</text></a><a class="pt-p" href="/god/gaia" data-id="gaia"><title>Gaia</title><rect x="0" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="91">Gaia</text></a><text class="pt-h" x="230" y="18">Nereus</text><a class="pt-p pt-me" href="/god/nereus" data-id="nereus"><title>Nereus</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Nereus</text></a><text class="pt-v" x="230" y="83">consorts</text><a class="pt-p pt-sp" href="/god/doris" data-id="doris"><title>Doris</title><rect x="230" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="107">Doris</text></a><text class="pt-v" x="230" y="143">siblings</text><a class="pt-p pt-sib" href="/god/ceto" data-id="ceto"><title>Ceto</title><rect x="230" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="167">Ceto</text></a><a class="pt-p pt-sib" href="/god/phorcys" data-id="phorcys"><title>Phorcys</title><rect x="230" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="205">Phorcys</text></a><a class="pt-p pt-sib" href="/god/rhea" data-id="rhea"><title>Rhea</title><rect x="230" y="224" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="243">Rhea</text></a><a class="pt-p pt-sib" href="/god/thaumas" data-id="thaumas"><title>Thaumas</title><rect x="230" y="262" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="281">Thaumas</text></a><text class="pt-h" x="460" y="18">Children</text><a class="pt-p" href="/god/nerites" data-id="nerites"><title>Nerites</title><rect x="460" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="53">Nerites</text></a><a class="pt-p" href="/god/thetis" data-id="thetis"><title>Thetis</title><rect x="460" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="91">Thetis</text></a><a class="pt-p" href="/god/amphitrite" data-id="amphitrite"><title>Amphitrite</title><rect x="460" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="129">Amphitrite</text></a><a class="pt-p" href="/god/amatheia" data-id="amatheia"><title>Amatheia</title><rect x="460" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="167">Amatheia</text></a><a class="pt-p" href="/god/amphithoe" data-id="amphithoe"><title>Amphithoe</title><rect x="460" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="205">Amphithoe</text></a><a class="pt-p" href="/god/apseudes" data-id="apseudes"><title>Apseudes</title><rect x="460" y="224" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="243">Apseudes</text></a><a class="pt-p" href="/god/callianassa" data-id="callianassa"><title>Callianassa</title><rect x="460" y="262" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="281">Callianassa</text></a><a class="pt-p" href="/god/callianeira" data-id="callianeira"><title>Callianeira</title><rect x="460" y="300" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="319">Callianeira</text></a><a class="pt-p pt-dim" href="/god/calypso" data-id="calypso"><title>Calypso</title><rect x="460" y="338" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="357">Calypso</text></a><a class="pt-p" href="/god/cranto" data-id="cranto"><title>Cranto</title><rect x="460" y="376" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="395">Cranto</text></a><a class="pt-p" href="/god/creneis" data-id="creneis"><title>Creneis</title><rect x="460" y="414" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="433">Creneis</text></a><a class="pt-p" href="/god/cymatolege" data-id="cymatolege"><title>Cymatolege</title><rect x="460" y="452" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="471">Cymatolege</text></a><a class="pt-p" href="/god/cymo" data-id="cymo"><title>Cymo</title><rect x="460" y="490" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="509">Cymo</text></a><a class="pt-p" href="/god/cymodoce" data-id="cymodoce"><title>Cymodoce</title><rect x="460" y="528" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="547">Cymodoce</text></a><a class="pt-p" href="/god/cymothoe" data-id="cymothoe"><title>Cymothoe</title><rect x="460" y="566" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="585">Cymothoe</text></a><a class="pt-p" href="/god/dero" data-id="dero"><title>Dero</title><rect x="460" y="604" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="623">Dero</text></a><a class="pt-p" href="/god/dexamene" data-id="dexamene"><title>Dexamene</title><rect x="460" y="642" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="661">Dexamene</text></a><a class="pt-p" href="/god/doto" data-id="doto"><title>Doto</title><rect x="460" y="680" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="699">Doto</text></a><a class="pt-p" href="/god/dynamene" data-id="dynamene"><title>Dynamene</title><rect x="460" y="718" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="737">Dynamene</text></a><a class="pt-p" href="/god/eione" data-id="eione"><title>Eione</title><rect x="460" y="756" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="775">Eione</text></a><a class="pt-p" href="/god/euarne" data-id="euarne"><title>Euarne</title><rect x="460" y="794" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="813">Euarne</text></a><a class="pt-p" href="/god/eucrante" data-id="eucrante"><title>Eucrante</title><rect x="460" y="832" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="851">Eucrante</text></a><a class="pt-p" href="/god/eumolpe" data-id="eumolpe"><title>Eumolpe</title><rect x="460" y="870" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="889">Eumolpe</text></a><a class="pt-p" href="/god/eupompe" data-id="eupompe"><title>Eupompe</title><rect x="460" y="908" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="927">Eupompe</text></a><a class="pt-p" href="/god/galene" data-id="galene"><title>Galene</title><rect x="460" y="946" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="965">Galene</text></a><a class="pt-p" href="/god/glauconome" data-id="glauconome"><title>Glauconome</title><rect x="460" y="984" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="1003">Glauconome</text></a><a class="pt-p" href="/god/glaucus" data-id="glaucus"><title>Glaucus</title><rect x="460" y="1022" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="1041">Glaucus</text></a><a class="pt-p" href="/god/hipponoe" data-id="hipponoe"><title>Hipponoe</title><rect x="460" y="1060" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="1079">Hipponoe</text></a><a class="pt-p" href="/god/iaera" data-id="iaera"><title>Iaera</title><rect x="460" y="1098" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="1117">Iaera</text></a><a class="pt-p" href="/god/ianassa" data-id="ianassa"><title>Ianassa</title><rect x="460" y="1136" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="1155">Ianassa</text></a><text class="pt-d" x="460" y="1186">and 21 more, in the list below</text></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/proteus">Proteus<span>Identified with</span></a></p></div><details class="pt-all"><summary>All 6 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> <a href="/god/pontus">Pontus</a><q>the eldest son of Pontus (the Sea) and Gaia (the Earth)</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/gaia">Gaia</a><q>the eldest son of Pontus (the Sea) and Gaia (the Earth)</q></li><li><span class="pt-all-w">Child</span> <a href="/god/nerites">Nerites</a><q>and a son (Nerites), with whom Nereus lived in the Aegean Sea</q></li><li><span class="pt-all-w">Child</span> <a href="/god/thetis">Thetis</a><q>Nereus was father to Thetis, one of the Nereids</q></li><li><span class="pt-all-w">Child</span> <a href="/god/amphitrite">Amphitrite</a><q>Nereus was father to Thetis, one of the Nereids, who in turn was mother to the great Greek hero Achilles, and Amphitrite, who married Poseidon.</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/proteus">Proteus</a><q>Nereus and Proteus (the &quot;first&quot;) seem to be two manifestations of the god of the sea</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In the Iliad the Old Man of the Sea is the father of the Nereids, though Nereus is not named. Like Proteus, he is a shapeshifter and prophet who would aid heroes such as Heracles, if they managed to catch him as he changed shapes. The earliest poet to link Nereus with the labours of Heracles was Pherekydes, according to a scholion on Apollonius of Rhodes. Nereus and Proteus seem to be two manifestations of the god of the sea who was supplanted by Poseidon when Zeus overthrew Cronus.</p><p>Hesiod describes Nereus as truthful, a god who tells no lies, trustworthy and gentle, never forgetful of what is right.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>A fragmentary papyrus tells that Alexander the Great paused at the Syrian seashore before the battle of Issus in 333 BCE and prayed, calling on Thetis, Nereus and the Nereids and on Poseidon, for whom he ordered a four-horse chariot to be cast into the waves.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>Attic vase-painters showed the draped torso of Nereus issuing from a long coiling scaly fishlike tail. The bearded god generally holds a staff of authority. He also appears in scenes of the flight of the Nereids as Peleus wrestled their sister Thetis. During the 5th century BCE vase-painters gradually replaced him with Triton in the scenes of the struggle between Heracles and the sea god.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The name of the Nereids survives in modern Greek folklore as neráides, "fairies".</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Nereus is the Greek Old Man of the Sea, a truthful shapeshifting prophet and eldest son of Pontus and Gaia. With Doris he fathered the fifty Nereids, including Thetis and Amphitrite. Triton gradually replaced him in vase painting from the 5th century BCE.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Greek mythology</p><p class="pt-more"><a href="/mythology/greek-mythology">Greek mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Nereus",slug="nereus",url="https://the-epoch-institute.org/god/nereus";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Nereus on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/nereus #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/nereus"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Nereus",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Nereus",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

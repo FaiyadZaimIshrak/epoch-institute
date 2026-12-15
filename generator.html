@@ -62,6 +62,18 @@
 <script src="scripts/dyk-pics.js"></script>
 <script src="scripts/stats-why.js"></script>
 <script src="scripts/borders-peak.js"></script>
+<script src="scripts/myth/deities.js"></script>
+<script src="scripts/myth/pantheon-tree.js"></script>
+<script>
+// the Mythology section's gods (scripts/myth/deities.js, written by scripts/myth/merge-deities.js) join the profiles here,
+// in the generator only: the public shared-data.js carries no god, so the pages that load it stay small
+if (typeof DEITIES !== 'undefined') {
+  for (var di = 0; di < DEITIES.length; di++) {
+    var dn = DEITIES[di].name; EMPIRES.push(DEITIES[di]);
+    EMPIRE_INFO[dn] = DEITY_INFO[dn]; EMPIRE_PROFILES[dn] = DEITY_PROFILES[dn]; GLANCE[dn] = DEITY_GLANCE[dn]; EMPIRE_FACTS[dn] = DEITY_FACTS[dn];
+  }
+}
+</script>
 <script>
 // ── Encyclopedia links: gold, clickable mentions of encyclopedia entries ──────
 // Wikipedia convention: link the first mention of each entry per section, never inside tags,
@@ -212,12 +224,58 @@ function empireCard(e, label) {
   var y = profileSpan(e);
   return '<a class="related-card" href="' + profileUrl(e) + '">' +
     (label ? '<span class="related-card-label">' + label + '</span>' : '') +
-    '<img src="/logos/thumbs/' + encodeURIComponent(e.name) + '.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility=\'hidden\'">' +
+    '<img src="/logos/thumbs/' + encodeURIComponent(logoName(e)) + '.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility=\'hidden\'">' +
     '<span class="related-card-name">' + esc(e.name) + '</span>' +
     '<span class="related-card-dates">' + (e.points && e.points.length ? formatYear(y[0]) + ' – ' + formatYear(y[1]) : esc(profileSpanText(e))) + '</span></a>';
 }
 // the same kind's other profiles (religions, languages …): the four nearest in time, and the earlier and later ones
+// ── Mythology (scripts/myth/deities.js, scripts/myth/pantheon-tree.js) ──
+// a god's emblem: one of the 26 letter monograms (logos/_letter-A.png …), shared by every god of that initial, so the
+// section's 6,000 figures need no file each; the share poster is the site's own until the gods have posters
+function mythLetter(name) { var m = String(name).normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[A-Za-z]/); return '_letter-' + (m ? m[0].toUpperCase() : 'A'); }
+function logoName(e) { return e && e.kind === 'deity' ? mythLetter(e.name) : e.name; }
+function mythTradName(id) { return (typeof MYTH_TRADITIONS !== 'undefined' && MYTH_TRADITIONS[id]) || id || ''; }
+function mythTradOf(emp) {   // a tradition page's id: the id whose page name is the profile's name
+  if (typeof MYTH_TRADITIONS === 'undefined') return '';
+  for (var k in MYTH_TRADITIONS) if (MYTH_TRADITIONS[k] === emp.name) return k;
+  return '';
+}
+var MYTH_RANKS = [['Primordial being', 'Primordial beings'], ['God', 'Gods'], ['Goddess', 'Goddesses'], ['Titan', 'Titans'], ['Giant', 'Giants'], ['Demigod', 'Demigods'], ['Hero', 'Heroes'], ['Angel', 'Angels'], ['Demon', 'Demons'], ['Spirit', 'Spirits and nymphs'], ['Divine being', 'Other divine beings']];
+function mythTreeHtml(emp, key, keys) {
+  if (typeof PT === 'undefined') return '';
+  var k = profileKind(emp), ks = keys.map(function (s) { return s[0]; });
+  if (k === 'deity' && key === (ks.indexOf('family') >= 0 ? 'family' : ks[0])) {
+    var svg = PT.ego(emp.name), ties = PT.ties(emp.name), all = PT.all(emp.name), out = '';
+    var nm = function (n) { return n.url ? '<a href="' + n.url + '">' + esc(n.name) + '</a>' : esc(n.name); };
+    if (svg) out += '<div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0">' + svg + '</div>' +
+      '<p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer><\/script>';
+    if (ties.length) out += '<div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l">' + ties.map(function (t) {
+      return (t.n.url ? '<a href="' + t.n.url + '">' : '<span class="pt-chip">') + esc(t.n.name) + '<span>' + esc(t.label) + (t.v ? ', after ' + esc(t.v) : '') + '</span>' + (t.n.url ? '</a>' : '</span>'); }).join('') + '</p></div>';
+    if (all.length) out += '<details class="pt-all"><summary>All ' + all.length + ' relations, with the words of the sources</summary><ul>' + all.map(function (r) {
+      return '<li><span class="pt-all-w">' + esc(r.word) + '</span> ' + nm(r.n) + (r.v ? ' <span class="pt-all-v">after ' + esc(r.v) + '</span>' : '') + '<q>' + esc(r.q) + '</q></li>'; }).join('') + '</ul></details>';
+    return out;
+  }
+  if (k === 'mythology' && key === (ks.indexOf('pantheon') >= 0 ? 'pantheon' : ks[0])) {
+    var t = mythTradOf(emp); if (!t) return '';
+    var whole = PT.whole(t, 90), figs = PT.figures(t), html = '';
+    if (whole) html += '<div class="pt-box" data-pt="whole"><p class="pt-k">Family tree</p><div class="pt-wrap" tabindex="0">' + whole + '</div>' +
+      '<p class="pt-note">The best-connected figures, eldest at the left. A tie of a second account is dashed. Each god\'s page shows its own branch.</p></div><script src="/pantheon.js?v=1" defer><\/script>';
+    if (figs.length) html += '<div class="pt-figs" id="figures"><p class="pt-k">All ' + figs.length + ' figures with a page</p>' + MYTH_RANKS.map(function (r) {
+      var list = figs.filter(function (e) { return e.form === r[0]; }).sort(function (a, b) { return a.name.localeCompare(b.name); });
+      return list.length ? '<h3 class="pt-figs-h">' + r[1] + ' <span>' + list.length + '</span></h3><p class="pt-figs-l">' + list.map(function (e) { return '<a href="' + profileUrl(e) + '">' + esc(e.name) + '</a>'; }).join('') + '</p>' : '';
+    }).join('') + '</div>';
+    return html;
+  }
+  return '';
+}
+// a tradition too thin for a page of its own (Romani) is named, not linked
+function mythTradLink(t, html) { return EMPIRES.some(function (e) { return e.kind === 'mythology' && e.name === t; }) ? '<a href="/mythology/' + toSlug(t) + '">' + html + '</a>' : html; }
+function mythMoreHtml(emp) {
+  var t = mythTradName(emp.tradition), has = EMPIRES.some(function (e) { return e.kind === 'mythology' && e.name === t; });
+  return '<section class="related-empires"><p class="profile-references-title">More of ' + esc(t) + '</p><p class="pt-more">' + (has ? '<a href="/mythology/' + toSlug(t) + '">' + esc(t) + ': the tradition, its family tree and every figure &rarr;</a> ' : '') + '<a href="/god/">All gods and divine beings &rarr;</a></p></section>';
+}
 function kindRelatedHtml(emp) {
+  if (profileKind(emp) === 'deity') return mythMoreHtml(emp);
   var k = profileKind(emp), mine = EMPIRES.filter(function (e) { return profileKind(e) === k; }), y = profileSpan(emp)[0];
   var near = mine.filter(function (e) { return e !== emp; }).sort(function (a, b) { return Math.abs(profileSpan(a)[0] - y) - Math.abs(profileSpan(b)[0] - y) || a.name.localeCompare(b.name); }).slice(0, 4);
   var chrono = mine.slice().sort(function (a, b) { return profileSpan(a)[0] - profileSpan(b)[0] || a.name.localeCompare(b.name); });
@@ -275,7 +333,7 @@ function eventYear(s) {
   return bce ? -n : n;
 }
 function riseFallHtml(emp, name, isPolity) {
-  var g = glanceOf(name); if (!g && !isPolity) return '';
+  var g = glanceOf(name); if ((!g || !(g.ev || []).length) && !isPolity) return '';   // a god with no dated events has no timeline
   var svg = '';
   if (isPolity && emp.points && emp.points.length > 1) {
     var W = 760, H = 206, PX = 20, PT = 26, PB = 46, pts = emp.points.slice().sort(function (a, b) { return a[0] - b[0]; });
@@ -522,7 +580,7 @@ function buildPage(emp) {
 
   var sectionKeys = living ? kind.sections.map(function (s) { return s[0] === 'decline' ? ['decline', 'Into the Present'] : s; }) : kind.sections;
   // a myth whose record is clear has no section of reasoned inference: it is left out, never shown as coming soon
-  if (profileKind(emp) === 'myth' && profile) sectionKeys = sectionKeys.filter(function (s) { return profile[s[0]]; });
+  if ((profileKind(emp) === 'myth' || profileKind(emp) === 'deity' || profileKind(emp) === 'mythology') && profile) sectionKeys = sectionKeys.filter(function (s) { return profile[s[0]]; });
 
   var sectionsHtml = '';
   // the inventions and discoveries credited to it (scripts/invention-links.js, written by build-pages.ps1): after its
@@ -570,6 +628,8 @@ function buildPage(emp) {
       // the Worlds of History it belongs to (scripts/world-links.js, written by scripts/tools/make-worlds.js), after the last section
       if (key === sectionKeys[sectionKeys.length - 1][0] && typeof WORLD_LINKS !== 'undefined' && WORLD_LINKS[name])
         journey += '<div class="profile-inv"><p class="profile-inv-k">Part of</p><p class="profile-inv-l">' + WORLD_LINKS[name].map(function (l) { return '<a href="/worlds/' + l[0] + '">' + esc(l[1]) + '<span>' + esc(l[2]) + '</span></a>'; }).join('') + '</p></div>';
+      var tree = mythTreeHtml(emp, key, sectionKeys);
+      journey = tree + journey;
       return '<div class="profile-section-block" id="'+key+'">\n        <h2 class="profile-section-title">'+label+'</h2>\n        '+sectionFigure(name, key)+'<div class="profile-section-body">'+body+'</div>' + secSrc + family + journey + ladder + rulers + inv + songs + essays + '\n      </div>';
     }).join('\n      ');
   }
@@ -594,7 +654,8 @@ function buildPage(emp) {
     : '';
 
   var canonicalUrl = 'https://the-epoch-institute.org' + profileUrl(emp);
-  var encodedName  = encodeURIComponent(name);
+  var encodedName  = encodeURIComponent(logoName(emp));
+  var ogSlug = profileKind(emp) === 'deity' || profileKind(emp) === 'mythology' ? 'default' : slug;
   // the title's years without "CE" on each ("750–1517", "280–146 BCE", "27 BCE – 1453 CE"), and over 70 characters without
   // the Institute's name, which search results show above the title anyway (31 Oct 2026: 379 of 426 polity titles were longer)
   var A = Math.round(startY), B = Math.round(endY);
@@ -611,6 +672,15 @@ function buildPage(emp) {
   if (profileKind(emp) === 'fiction' && pageTitle.replace(/ — The Epoch Institute$/, '').length > 70) pageTitle = name + ': The Real History';
   // a myth's name is its claim, often long: then "True or False?" alone, then the claim alone
   if (profileKind(emp) === 'myth' && pageTitle.replace(/ — The Epoch Institute$/, '').length > 70) pageTitle = name + (name.length + 16 <= 70 ? ': True or False?' : '');
+  // a god: "Zeus in Greek Mythology: Family, Stories and Worship" (the tradition is what readers add to the name), shorter
+  // forms past 70 characters; a tradition: "Greek Mythology: Gods, Stories and Sources"
+  if (profileKind(emp) === 'deity') {
+    var trN = mythTradName(emp.tradition).replace(/\bmythology\b/, 'Mythology').replace(/\breligion\b/, 'Religion');
+    // past 70 characters the Institute's name goes first (search results show it anyway), then the offer, then the tradition
+    var t1 = name + ' in ' + trN + ': ' + kind.title;
+    pageTitle = (t1 + ' — The Epoch Institute').length <= 70 ? t1 + ' — The Epoch Institute' : t1.length <= 70 ? t1 : (name + ' in ' + trN).length <= 70 ? name + ' in ' + trN : name + ': ' + emp.form;
+  }
+  if (profileKind(emp) === 'mythology') pageTitle = name.replace(/\bmythology\b/, 'Mythology') + ': ' + kind.title + ' — The Epoch Institute';
   if (pageTitle.length > 70) pageTitle = pageTitle.replace(/ — The Epoch Institute$/, '');
   // the other name readers search for (profile-meta.js alt: "Chaldean Empire (Neo-Babylonian Empire, 626–539 BCE)"), where
   // the title still fits 70 characters, if need be without ", Rise and Fall"
@@ -634,7 +704,7 @@ function buildPage(emp) {
       dateModified: '2026-10-23', author: ORG, publisher: ORG, isPartOf: { '@type': 'WebSite', name: 'The Epoch Institute', url: 'https://the-epoch-institute.org/' },
       about: Object.assign({ '@type': isPolity ? 'Country' : profileKind(emp) === 'language' ? 'Language' : 'Thing', name: name },
         typeof PROFILE_SAMEAS !== 'undefined' && PROFILE_SAMEAS[name] ? { sameAs: PROFILE_SAMEAS[name] } : {}),
-      image: { '@type': 'ImageObject', url: 'https://the-epoch-institute.org/images/og/' + slug + '.jpg', width: 1200, height: 630 } } ] }).replace(/</g, '\\u003c');
+      image: { '@type': 'ImageObject', url: 'https://the-epoch-institute.org/images/og/' + ogSlug + '.jpg', width: 1200, height: 630 } } ] }).replace(/</g, '\\u003c');
 
   return '<!DOCTYPE html>\n<html lang="en">\n<head>\n' +
 '<script>(function(){try{var t=localStorage.getItem(\'epoch-theme\');if(!t&&window.matchMedia&&matchMedia(\'(prefers-color-scheme: light)\').matches)t=\'light\';if(t===\'light\')document.documentElement.setAttribute(\'data-theme\',\'light\');else if(t===\'dark\')document.documentElement.setAttribute(\'data-theme\',\'dark\');var s=localStorage.getItem(\'epoch-skin\');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s=\'winter\';if((lm===11&&ld===31)||(lm===0&&ld<3))s=\'newyear\'}if(s&&s!==\'classic\')document.documentElement.setAttribute(\'data-skin\',s);if(localStorage.getItem(\'epoch-kids\')===\'1\')document.documentElement.setAttribute(\'data-kids\',\'1\');if(document.documentElement.getAttribute(\'data-kids\')===\'1\')[\'nunito-normal-latin\',\'baloo-2-latin\'].forEach(function(f){var l=document.createElement(\'link\');l.rel=\'preload\';l.as=\'font\';l.type=\'font/woff2\';l.crossOrigin=\'anonymous\';l.href=\'/fonts/\'+f+\'.woff2\';document.head.appendChild(l)});}catch(e){}})()\x3C/script>\n' +
@@ -650,7 +720,7 @@ function buildPage(emp) {
 '<meta property="og:type" content="article">\n' +
 '<meta property="og:url" content="'+canonicalUrl+'">\n' +
 '<meta property="og:site_name" content="The Epoch Institute">\n<meta property="og:locale" content="en_GB">\n' +
-'<meta property="og:image" content="https://the-epoch-institute.org/images/og/'+slug+'.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:site" content="@Epoch_Institute">\n<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/'+slug+'.jpg">\n' +
+'<meta property="og:image" content="https://the-epoch-institute.org/images/og/'+ogSlug+'.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:site" content="@Epoch_Institute">\n<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/'+ogSlug+'.jpg">\n' +
 '<link rel="canonical" href="'+canonicalUrl+'">\n' +
 '<link rel="stylesheet" href="/css/pages.css">\n' +
 '<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>\n' +
@@ -671,7 +741,7 @@ function buildPage(emp) {
 '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g=\'denied\';try{if(localStorage.getItem(\'epoch-consent\')===\'yes\'&&document.documentElement.getAttribute(\'data-kids\')!==\'1\')g=\'granted\'}catch(e){}gtag(\'consent\',\'default\',{analytics_storage:g,ad_storage:\'denied\',ad_user_data:\'denied\',ad_personalization:\'denied\'})})();gtag(\'js\',new Date());gtag(\'config\',\'G-B163TLDMP4\');addEventListener(\'load\',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement(\'script\');s.async=true;s.src=\'https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4\';document.head.appendChild(s)},{timeout:4000})})\x3C/script>\n' +
 '</head>\n<body>\n\n' +
 '<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>\n' +
-'<main id="main" class="empire-page"' + ((profileKind(emp) === 'fiction' || profileKind(emp) === 'myth') && !emp.kids ? ' data-kids-work="0"' : '') + '>\n' +
+'<main id="main" class="empire-page"' + ((profileKind(emp) === 'fiction' || profileKind(emp) === 'myth' || profileKind(emp) === 'deity' || profileKind(emp) === 'mythology') && !emp.kids ? ' data-kids-work="0"' : '') + '>\n' +
 '  <div class="empire-nav-row">\n' +
 '    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="'+esc(regionUrl)+'">'+esc(crumbName)+'</a></li><li aria-current="page">'+esc(name)+'</li></ol></nav>\n' +
 (isPolity ? '    <span class="empire-nav-acts"><a href="/explorer#//'+encodedName+'" class="empire-view-explorer">View on Explorer →</a><a href="/race?p='+slug+'" class="empire-view-explorer">Race its rivals →</a></span>\n' : '') +
@@ -680,14 +750,14 @@ function buildPage(emp) {
 '    <div class="profile-detail-header">\n' +
 '      <img class="profile-detail-logo" id="detail-logo" src="/logos/'+encodedName+'.png" alt="'+esc(name)+'" width="100" height="100" onerror="this.style.display=\'none\'">\n' +
 '      <div>\n' +
-'        <p class="profile-detail-region">'+esc(isPolity ? region : (profileKind(emp) === 'fiction' || profileKind(emp) === 'myth' ? profileSubtype(emp) : kind.single) + ' · ' + region)+'</p>\n' +
+'        <p class="profile-detail-region">'+(profileKind(emp) === 'deity' ? esc(emp.form) + ' · ' + mythTradLink(mythTradName(emp.tradition), esc(mythTradName(emp.tradition))) : esc(isPolity ? region : (profileKind(emp) === 'fiction' || profileKind(emp) === 'myth' ? profileSubtype(emp) : kind.single) + ' · ' + region))+'</p>\n' +
 '        <h1 class="profile-detail-name">'+esc(name)+'</h1>\n' +
 (profileKind(emp) === 'myth' && typeof MYTH_Q !== 'undefined' && MYTH_Q[name] ? '        <p class="myth-q">' + esc(MYTH_Q[name]) + '</p>\n' : '') +
 (mythVerdictHtml(emp) ? '        ' + mythVerdictHtml(emp) + '\n' : '') +
 '        <div class="info-stats" style="margin-top:10px;">\n' +
 (isPolity ? '          <div class="info-stat"><span class="info-stat-label">Peak</span><span class="info-stat-val">'+peakStr+'</span></div>\n' +
 '          <div class="info-stat"><span class="info-stat-label">Duration</span><span class="info-stat-val">'+duration+' yrs</span></div>\n' : '') +
-(kindFact(name, emp, 'period') || kindFact(name, emp, 'date') ? '' : '          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">'+period+'</span></div>\n') +
+(kindFact(name, emp, 'period') || kindFact(name, emp, 'date') || (profileKind(emp) === 'deity' && !emp.span) ? '' : '          <div class="info-stat"><span class="info-stat-label">' + (profileKind(emp) === 'deity' ? 'Attested' : 'Period') + '</span><span class="info-stat-val">'+period+'</span></div>\n') +
 factRows(name, emp) +
 '        </div>\n' +
 (profile ? '        <p class="empire-meta">' + readingMinutes(profile, emp) + ' min read</p>\n' : '') +
@@ -695,7 +765,7 @@ factRows(name, emp) +
 '    </div>\n\n' +
 (kidTaleHtml(name) ? '    ' + kidTaleHtml(name) + '\n\n' : '') +
 (glanceOf(name) ? '    ' + glanceHtml(name) + '\n\n' : '') +
-'    ' + tocHtml(sectionKeys, profile, [].concat(glanceOf(name) ? [['at-a-glance', 'At a glance']] : [], isPolity ? [['empire-stats-panel', 'Historical analysis']].concat(territoryHtml(name) ? [['territory', 'Its lands at its height']] : [], [['timeline', 'Rise &amp; fall']]) : (glanceOf(name) ? [['timeline', 'Timeline']] : []), hasFaithMap(emp) ? [['faith-map', 'Spread through the centuries']] : [], hasBattleMap(emp) ? [['how-it-was-fought', 'How it was fought']] : [], hasScribe(emp) ? [['write', 'Write in ' + esc(name)]] : []), tyHtml ? [['test-yourself', 'Test yourself']] : []) + '\n\n' +
+'    ' + tocHtml(sectionKeys, profile, [].concat(glanceOf(name) ? [['at-a-glance', 'At a glance']] : [], isPolity ? [['empire-stats-panel', 'Historical analysis']].concat(territoryHtml(name) ? [['territory', 'Its lands at its height']] : [], [['timeline', 'Rise &amp; fall']]) : (glanceOf(name) && (glanceOf(name).ev || []).length ? [['timeline', 'Timeline']] : []), hasFaithMap(emp) ? [['faith-map', 'Spread through the centuries']] : [], hasBattleMap(emp) ? [['how-it-was-fought', 'How it was fought']] : [], hasScribe(emp) ? [['write', 'Write in ' + esc(name)]] : []), tyHtml ? [['test-yourself', 'Test yourself']] : []) + '\n\n' +
 (isPolity ? '    <div id="empire-stats-panel" data-empire="'+esc(name)+'"></div>\n\n' : '') +
 (isPolity && statsWhyHtml(name) ? '    ' + statsWhyHtml(name) + '\n\n' : '') +
 (isPolity && territoryHtml(name) ? '    ' + territoryHtml(name) + '\n\n' : '') +

@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Anhangá in Mythologies of South America: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Anhangá is a type of spirit in the cosmovision of several native groups of Brazil, believed to torment the souls of the dead and the living and to guard…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Anhangá in Mythologies of South America: Family, Stories and Worship">
+<meta property="og:description" content="Anhangá is a type of spirit in the cosmovision of several native groups of Brazil, believed to torment the souls of the dead and the living and to guard…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/anhanga">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/anhanga">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Anhangá"}]},{"@type":"Article","headline":"Anhangá","description":"Anhangá is a type of spirit in the cosmovision of several native groups of Brazil, believed to torment the souls of the dead and the living and to guard…","url":"https://the-epoch-institute.org/god/anhanga","mainEntityOfPage":"https://the-epoch-institute.org/god/anhanga","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Anhangá","sameAs":["https://en.wikipedia.org/wiki/Anhang%C3%A1","https://www.wikidata.org/wiki/Q545212"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Anhangá</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-A.png" alt="Anhangá" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Spirit · <a href="/mythology/mythologies-of-south-america">Mythologies of South America</a></p>
+        <h1 class="profile-detail-name">Anhangá</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">the tormenting of the dead; protection of animals from hunters; fever and madness</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">a white deer with fiery eyes; storm noises</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">among the Tupinambá and the Sateré-Mawé of Brazil</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Jurupari in certain contexts; Kaagere</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Anhangá is a spirit of several native groups of Brazil that torments the souls of the dead.</li><li>It also protects wild game, often appearing as a white deer with fiery eyes, and sends fever and madness to hunters who kill mothers with young.</li><li>The Tupinambá feared it more than anything else.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The Tupinambá offered food beside a fire at burials so that Anhangá would eat the food instead of the dead.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Anhangá or Anhanga (Tupi: Anhang, añánga; Sateré-Mawé: Ahiãg) is a type of spirit present in the cosmovision of several native groups of Brazil and in Indianist literature. It is believed to torment the soul of the dead, manifested in nature as tempestuous noises. It also constantly afflicts the living with physical sensations of being beaten, appearing in the forms of birds, beasts and other strange beings. It is also known as Kaagere, and is the same as Jurupari in certain contexts, Jurupari being the name prevalent among the Northern Tupi. A suggested etymology is anho, "alone", with anga, "ghost, spirit".</p></div><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/jurupari">Jurupari<span>Identified with, after in certain contexts; the name prevalent among the Northern Tupi</span></a><span class="pt-chip">Yurupari<span>Served, after the Mawé account</span></span><span class="pt-chip">Sukuyu'wera<span>Rival of, after the Mawé account; the water protecting spirit</span></span></p></div><details class="pt-all"><summary>All 3 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Identified with</span> <a href="/god/jurupari">Jurupari</a> <span class="pt-all-v">after in certain contexts; the name prevalent among the Northern Tupi</span><q>The Anhan is the same as Jurupari in certain contexts</q></li><li><span class="pt-all-w">Served</span> Yurupari <span class="pt-all-v">after the Mawé account</span><q>is portrayed as a demon, a follower of Yurupari (Jurupari)</q></li><li><span class="pt-all-w">Rival</span> Sukuyu'wera <span class="pt-all-v">after the Mawé account; the water protecting spirit</span><q>out of fear for Sukuyu'wera, the water protecting spirit, his enemy</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>According to Couto de Magalhães, writing in the 19th century, Anhangá takes the form of a white deer with fiery eyes and protects the animals of the open fields, guarding them against abusive hunting. It afflicts hunters with fever and sometimes madness, especially if they pursue a female with young. Couto de Magalhães supplied a legend from Santarém in which a Tupinambá hunter pursued a doe and her suckling fawn. He grabbed the fawn, making it squeal to attract the mother, and shot her. He had been confused by the illusions of Anhangá and had in fact shot his own mother to death. Similar guardianship in the forest is assumed by Cahipora, that is Caipora.</p><p>Later commentary, among them Ferreira's Aurélio Dictionary (1986), regards Anhangá as the protector of forest animals. Câmara Cascudo held that the original myth was of Anga, the wandering soul, the phantom, a fear without form, and that the deer with fiery eyes is a later protector of the species.</p><p>To the Mawé, Anhangá (Ahiãg) is portrayed as a demon, a follower of Yurupari (Jurupari), able to take various forms to fool people, curse, possess, kidnap, kill and eat them. It either cannot swim or is afraid of entering the water out of fear for Sukuyu'wera, the water protecting spirit, its enemy.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>The Tupinambá people believed that Anhangá could take many different forms and feared the spirit more than anything else. It was one of the biggest concerns for those preparing a burial, when the dead soul journeyed to the Land Without Evils (Guajupiá). Food offerings were made alongside a fire to warm the body. The food was to sustain the dead and to ensure that Anhangá would eat it instead of the dead, and the fire gave protection by keeping Anhangá away. Only the souls of the most virtuous, those who had killed and eaten many enemies, ascended to the high mountain where this Land Without Evils lies, whereas the souls of those who did not defend their realm ended up with Anhan, the tormenting devil.</p><p>The missionary André Thevet, writing in the 16th century, records that the natives believed the noise of tempests heard while travelling over water was caused by the souls of relatives and friends, associated with the agnan. He stated that reciting the Gospel of St. John assuaged the natives' attacks, and he performed this recitation on a number of occasions.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>Anhangá is said to appear as humans or as various mammals, fish, reptiles or birds, hence subtypes such as the mira-anhanga (human-faced), tatu-anhanga (armadillo), suaçu-anhanga (deer), tapira-anhanga (ox), tapira-pirarucu (pirarucu fish), iurará-anhanga (turtle) and nhambu-anhanga (inambu or tinamou bird). João Barbosa Rodrigues described the form that appears before humans as always a red deer with hair-covered antlers, a fiery gaze and a cross on its forehead, known as Suessú anhanga. The "red devil" (anhangapitã) has been regarded by some authorities as synonymous with the carbuncle creature and the teiniaguá.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The Jesuit missionary José de Anchieta named an angel Anhangupiara, the enemy of the anhangás, and another Jesuit, António Vieira, described "Añangá" in a sermon as a duplicitous entity worshipped by the indigenous folk. Neo-Pentecostal churches with a strong presence in Mawé communities reinterpret Anhangá as an announcement of evil and a demonic manifestation, to be fought by prayers and chants. In the poems of Gonçalves Dias from 1846 Anhangá is a cruel and merciless entity allied with the colonizers; in Santa Rita Durão's Caramuru (1781) the Anhangás take the roles of demons. The bandeirante Bartolomeu Bueno da Silva earned the nickname Anhangüera, "Old Devil", from the name.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Anhangá is a spirit of several native groups of Brazil, above all the Tupinambá and the Mawé. It torments the souls of the dead and afflicts the living with beatings, fever and madness, and in 19th-century accounts also appears as a white deer with fiery eyes that guards game animals against hunters.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Mythologies of South America</p><p class="pt-more"><a href="/mythology/mythologies-of-south-america">Mythologies of South America: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Anhangá",slug="anhanga",url="https://the-epoch-institute.org/god/anhanga";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Anhangá on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/anhanga #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/anhanga"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Anhangá",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Anhangá",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

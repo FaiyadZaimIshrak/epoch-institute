@@ -1,0 +1,73 @@
+{
+ "name": "Mot",
+ "tradition": "canaanite",
+ "rank": "god",
+ "region": "Ancient Near East",
+ "span": "attested in the Ugaritic texts and in Philo of Byblos's Greek version of Sanchuniathon",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Mot was the Canaanite god of death, who fought the storm god Baal.",
+ "info": "Mot, \"Death\", was the Canaanite god of death and the Underworld, a son of El, who in the Ugaritic texts devours and fights Baal and is split, burned and ground to grain by Anat.",
+ "facts": {
+  "domains": "death; the Underworld",
+  "symbols": "a pit as throne; a great appetite",
+  "parents": "El (Ugaritic texts); a son of Cronus and Rhea (Philo of Byblos)",
+  "consorts": "",
+  "children": "",
+  "centres": "the city of hmry (Mirey), his home in the Ugaritic texts",
+  "equivalents": "Thanatos and Pluto (Phoenician accounts); Hebrew Maweth"
+ },
+ "t": [
+  "In the Ugaritic texts Mot is a son of El who lives in a city called hmry, with a pit for a throne.",
+  "He threatens to devour Baal and seemingly does, until Anat splits and grinds him up.",
+  "After seven years he returns and fights Baal, until Shapash warns him that El will turn against him."
+ ],
+ "dyk": "The name Mot is the ordinary Semitic word for death, shared by Hebrew, Arabic, Syriac, Akkadian and many other languages.",
+ "sections": {
+  "who": "<p>Mot, also known as Maweth, was the Canaanite god of death and the Underworld, known to the people of Ugarit and in Phoenicia, where Canaanite religion was widespread. In Ugaritic myth the name, written mt, is a personification of death, and it belongs to a set of cognates meaning \"death\" in other Semitic and Afro-Asiatic languages. The main source of information about him is the texts discovered at Ugarit. He is also mentioned in the fragments of Philo of Byblos's Greek translation of the writings of the Phoenician Sanchuniathon.</p>",
+  "family": "<p>In the Ugaritic texts Mot is a son of El. In the Phoenician account preserved by Eusebius from Philo of Byblos, El, identified with Cronus, has another son by Rhea named Muth, who died and whom he deified, and whom the Phoenicians call Thanatos and Pluto. In an earlier creation account Sanchuniathon says that Mot was produced from the connection of a great wind with its parents, a connection called \"Desire\", and that he is mud or a putrescence of watery compound, from which came every germ of creation; this form Mot is not the same as Muth.</p>",
+  "stories": "<p>According to instructions Hadad (Baal) gives to his messengers, Mot lives in a city named hmry, a pit is his throne and Filth is the land of his heritage. Baal warns them not to come near divine Death, lest he make them like a lamb in his mouth. Hadad seems to be urging Mot to come to his feast and submit himself to him. Death replies that his appetite is that of lions in the wilderness and threatens to devour Baal himself. In a subsequent passage he seemingly makes good his threat, or is deceived into believing he has slain Baal, though gaps make this part obscure. The sun stops shining as its goddess Shapash joins Anat in burying Baal.</p><p>Anat then comes upon Mot, seizes him, splits him with a blade, winnows him in a sieve, burns him in a fire, grinds him under a millstone and throws what remains over a field for birds to devour. El dreams that Baal is alive and sends Shapash to bring him back to life because the land has become dry. After seven years Death returns, seeking vengeance and demanding one of Baal's brothers to feed upon. A single combat breaks out between the two until Shapash upbraids Mot, informing him that his own father, El, will turn against him and overturn his throne if he continues. Mot concedes, and the conflict ends.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>In the Hebrew scriptures Death (Maweth) is sometimes linguistically personified, as in Habakkuk 2:5 and Job 18:13. A few scholars have proposed that the Jewish Passover began as a ritual connected with the myth of Mot killing Baal. Modern scholars have disputed this, pointing instead to a purposeful subversion of the Baal and Mot myth by the authors of the Hebrew Bible, who wrote for an audience familiar with the religious worldview of the surrounding nations.</p>"
+ },
+ "relations": [
+  [
+   "El",
+   "parent",
+   "Ugaritic texts",
+   "He is a son of 'El"
+  ],
+  [
+   "Rhea",
+   "parent",
+   "Philo of Byblos, as mother of Muth",
+   "another of his sons by Rhea, named Muth, having died"
+  ],
+  [
+   "Baal",
+   "rival",
+   "Ugaritic texts",
+   "Death sends back a message that his appetite is that of lions in the wilderness"
+  ],
+  [
+   "Anat",
+   "rival",
+   "Ugaritic texts",
+   "'Anat then comes upon Mot, seizing him, splitting him with a blade"
+  ],
+  [
+   "Thanatos",
+   "identified-with",
+   "Phoenician accounts via Philo of Byblos",
+   "the Phoenicians call him Thanatos ['Death'] and Pluto"
+  ]
+ ],
+ "summary": "Mot, \"Death\", was the Canaanite god of death and the Underworld, a son of El. In the Ugaritic texts he threatens and apparently kills Baal, is destroyed by Anat, and returns after seven years to fight Baal until Shapash makes him yield.",
+ "notes": [
+  "The article names the Phoenician Muth, whom Philo of Byblos makes a son of El/Cronus and Rhea, and says the form Mot (Μώτ) in the creation account is not the same as Muth (Μοὺθ); the page keeps both apart in the text, with identified-with Thanatos tied to Muth as the article gives it.",
+  "Hadad and Baal are used by the article for the same god (Hadad (Ba'al))."
+ ]
+}

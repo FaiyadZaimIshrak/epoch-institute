@@ -1,0 +1,56 @@
+{
+ "tradition": "norse",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "name": "Wiglaf",
+ "rank": "mortal",
+ "kids": true,
+ "kid": "Wiglaf was the brave young warrior who helped Beowulf fight the dragon.",
+ "info": "Wiglaf is a character in the Old English epic Beowulf, the son of Weohstan, who alone stands by Beowulf against the dragon and is named to become the next king.",
+ "facts": {
+  "domains": "loyalty; battle",
+  "symbols": "the sword that was Eanmund's",
+  "parents": "Weohstan",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": "Hjalti (Scandinavian counterpart)"
+ },
+ "t": [
+  "He helps Beowulf kill the dragon after the other thanes retreat.",
+  "Beowulf gives him his rings, helm and mail-shirt.",
+  "Scholars debate whether he is Beowulf's nephew."
+ ],
+ "dyk": "His name means \"battle remainder\", and Beowulf calls him \"the last of the Wægmundings\".",
+ "sections": {
+  "who": "<p>Wiglaf (Proto-Norse *Wīgalaibaz, \"battle remainder\"; Old English Wīġlāf) is a character in the Anglo-Saxon epic poem Beowulf. He is called Scylfing as a metonym for Swede, as the Scylfings were the ruling Swedish clan. Scholars have proposed various interpretations of his role but agree that he is important.</p>",
+  "family": "<p>Wiglaf is the son of Weohstan, a Swede of the Wægmunding clan who had entered the service of Beowulf, king of the Geats. While serving the Scylfing king Onela, Weohstan killed the rebel prince Eanmund and took his sword, which Wiglaf later inherited. Beowulf's father Ecgþeow belonged to the same clan, so Wiglaf is Beowulf's distant cousin and his only living relative at the time of his death. Scholars have proposed that he was Beowulf's nephew, a key relationship in heroic tales of the period, though Norman Eliason notes that the poet leaves the relationship vague.</p>",
+  "stories": "<p>Wiglaf first appears at line 2602 as one of the band of thanes who go with Beowulf to seek out the dragon. When Beowulf's sword fails and he is burned, Wiglaf is the only one of the band to overcome his fear, rebukes the other thanes and goes to Beowulf's aid. His shield is consumed by fire, but he strikes the dragon at the open wound in its throat, so that Beowulf can close and kill it. His hand is badly burned. The poet says of him, \"So should a man be, a thane at need!\" At Beowulf's command he gathers treasure from the lair, and the dying Beowulf tells him to \"watch his people's needs\", meaning that he is to become the next king, gives him his rings, helm and mail-shirt and tells him to build his funeral mound. Wiglaf condemns the other eleven men and declares he will order them exiled, sends a messenger to the Geats and addresses them. At line 3120 he chooses seven thanes to push the dragon's corpse into the sea and lay the treasure on Beowulf's funeral pyre.</p><p>R. R. Lumiansky notes that Wiglaf actually flees along with the cowardly companions, since he must be far from the fight when he addresses them, and then returns out of remorse and kinship duty.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>Wiglaf has a counterpart in Scandinavian sources named Hjalti, the side-kick of Beowulf's counterpart Bödvar Bjarki, whose speeches in Bjarkamál are comparable to Wiglaf's. Richard North revisits the old hypothesis that the poem was commissioned by the historical King Wiglaf of Mercia as a memorial to King Beornwulf. In the 1981 animated film Grendel Grendel Grendel Wiglaf is a thane killed by Grendel, and in the 2007 film Beowulf he is a larger role, the second-in-command and best friend of the hero.</p>"
+ },
+ "relations": [
+  [
+   "Weohstan",
+   "parent",
+   "",
+   "He is the son of Weohstan"
+  ],
+  [
+   "Beowulf",
+   "companion",
+   "distant cousin or, in some readings, nephew",
+   "Wiglaf is Beowulf's distant cousin"
+  ]
+ ],
+ "summary": "Wiglaf is the young Swede who stands by Beowulf against the dragon in the Old English poem Beowulf, receives his arms and is named heir. He has a Scandinavian counterpart in Hjalti, companion of Bödvar Bjarki.",
+ "notes": [
+  "The article says Beowulf and Wiglaf are \"distant cousin\" but also gives a scholarly nephew reading (Benson, Eliason); both are given.",
+  "The relation to Hjalti is a counterpart, not identity; I marked it aspect-of, which the editor may drop."
+ ],
+ "was": "hero"
+}

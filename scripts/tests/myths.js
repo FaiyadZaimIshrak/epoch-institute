@@ -30,7 +30,7 @@ const read = f => fs.readFileSync(path.join(R, f), 'utf8');
   const idx = read('myths/index');
   ok('/myths/ lists every myth, grouped by kind, with verdict buttons', myths.every(e => idx.includes('href="' + SD.profileUrl(e) + '"')) && /class="kx-forms"/.test(idx) && /data-f="false"/.test(idx) && /id="misconceptions"/.test(idx) && /id="conspiracy-theories"/.test(idx));
   ok('/corrections lists the fixes the check found', /Popular myths our own pages repeated \(\d+\)/.test(read('corrections')));
-  ok('served, deployed and in the Ideas menu', /fiction\|myths\)\$ \/\$1\//.test(read('.htaccess')) && fs.existsSync(path.join(R, 'myths', '.htaccess')) && /battle fiction myths logos/.test(read('scripts/deploy.sh')) && /\/myths\/', 'Myths and Conspiracies'/.test(read('shared-nav.js')));
+  ok('served, deployed and in the Ideas menu', /fiction\|myths(\|mythology\|god)?\)\$ \/\$1\//.test(read('.htaccess')) && fs.existsSync(path.join(R, 'myths', '.htaccess')) && /battle fiction myths (mythology god )?logos/.test(read('scripts/deploy.sh')) && /\/myths\/', 'Myths and Conspiracies'/.test(read('shared-nav.js')));
   const srv = await serve(8847), b = await edge(), errs = [], base = 'http://localhost:8847';
   for (const vp of [{ width: 1280, height: 900 }, { width: 390, height: 800 }]) {
     const phone = vp.width < 500, ctx = await b.newContext({ viewport: vp, isMobile: phone, hasTouch: phone }); await ctx.addInitScript("try{localStorage.setItem('epoch-consent','no');localStorage.setItem('epoch-skin','classic')}catch(e){}");

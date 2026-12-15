@@ -1,0 +1,73 @@
+{
+  "name": "Bestla",
+  "tradition": "norse",
+  "rank": "giant",
+  "region": "Europe",
+  "span": "attested in the Eddas of the 13th century CE, from older tradition",
+  "start": 1200,
+  "end": null,
+  "circa": true,
+  "kids": true,
+  "kid": "Bestla was a giantess in Norse myth and the mother of the god Odin and his brothers Vili and Vé.",
+  "info": "Bestla is a jötunn in Norse mythology, the mother of Odin, Vili and Vé by Borr, and the daughter or granddaughter of the jötunn Bölþorn.",
+  "facts": {
+    "domains": "mother of the gods; jötnar",
+    "symbols": "",
+    "parents": "Bölþorn (daughter in Gylfaginning; granddaughter in Hávamál)",
+    "consorts": "Borr",
+    "children": "Odin; Vili; Vé",
+    "centres": "",
+    "equivalents": ""
+  },
+  "t": [
+    "Bestla is the mother of Odin, Vili and Vé by Borr, so Odin is descended from the jötnar on his mother's side.",
+    "Odin is often called \"Bestla's son\" in skaldic verses and the Poetic Edda.",
+    "The meaning of her name is uncertain; scholars have proposed \"wife\" or \"bark, bast\"."
+  ],
+  "dyk": "In Hávamál Odin gains nine magic songs from the unnamed brother of Bestla, whom some scholars think may be the wise being Mímir.",
+  "sections": {
+    "who": "<p>Bestla is a jötunn in Norse mythology, and the mother of Odin, Vili and Vé by Borr. She is attested in the Poetic Edda, compiled in the 13th century from earlier traditional sources, in the Prose Edda, written in the 13th century by Snorri Sturluson, and in the poetry of skalds. Odin is frequently called \"Bestla's son\" in both skaldic verses and the Poetic Edda. Scholars have commented on the obscurity of the figure's name.</p><p>The meaning of the Old Norse name remains uncertain; scholars have proposed meanings such as \"wife\", or \"bark, bast\". According to Rudolf Simek, the name appears to be very old.</p>",
+    "family": "<p>In Gylfaginning she is the daughter of the giant Bölþorn and the spouse of Borr, and the enthroned figure of Hárr tells Gangleri that they had three sons, the first called Odin, the second Vili, the third Vé. Hávamál 140 makes Bölþorn the grandfather of Bestla. She is also the sister of an unnamed man who assisted Odin, from whom Odin gains nine magical songs; some scholars have theorised that this brother may be Mímir.</p>",
+    "stories": "<p>In Gylfaginning, Hárr tells Gangleri the genealogy of the god Odin, naming Bestla as the wife of Borr. In Skáldskaparmál, a poem by the skald Einarr Helgarson refers to Odin as \"Bestla's son\". In Hávamál Odin recounts his gaining of nine magical songs from Bestla's unnamed brother, which may mean he obtained them from his maternal uncle.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>Scholars have offered several readings of her role. Since Odin is descended from the jötnar on his mother's side, the slaying of Ymir by him and his brothers could be seen as an intra-familial killing and, according to John Lindow, \"the slaying or denial of a maternal relation\". Waltraud Hunke has argued that Bestla should be regarded as the bark of the world tree on which Odin was perhaps born. Henry Adams Bellows comments that stanza 140 of Hávamál appears to be a manuscript interpolation and that its meaning is obscure.</p>"
+  },
+  "relations": [
+    [
+      "Borr",
+      "spouse",
+      "Gylfaginning",
+      "the mother of Odin, Vili and Vé by Borr"
+    ],
+    [
+      "Odin",
+      "child",
+      "",
+      "the mother of Odin, Vili and Vé by Borr"
+    ],
+    [
+      "Vili",
+      "child",
+      "",
+      "the mother of Odin, Vili and Vé by Borr"
+    ],
+    [
+      "Vé",
+      "child",
+      "",
+      "the mother of Odin, Vili and Vé by Borr"
+    ],
+    [
+      "Bölþorn",
+      "parent",
+      "Gylfaginning",
+      "she is portrayed as the daughter of the giant Bölþorn"
+    ]
+  ],
+  "summary": "Bestla is a jötunn, the daughter or granddaughter of Bölþorn and the wife of Borr, by whom she is mother of Odin, Vili and Vé. She is named in the Eddas and skaldic verse, and her brother gives Odin nine magic songs in Hávamál.",
+  "notes": [
+    "No desc file for this figure.",
+    "Gylfaginning makes Bölþorn her father, Hávamál 140 her grandfather; both kept. Bellows thinks Hávamál 140 an interpolation."
+  ]
+}

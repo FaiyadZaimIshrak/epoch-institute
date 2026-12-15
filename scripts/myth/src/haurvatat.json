@@ -1,0 +1,78 @@
+{
+  "name": "Haurvatat",
+  "tradition": "persian",
+  "rank": "goddess",
+  "region": "Ancient Near East",
+  "span": "attested in the Gathas, the oldest Zoroastrian texts, and in later Zoroastrian tradition",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Haurvatat is a Zoroastrian divine being of wholeness and health who guards water.",
+  "info": "Haurvatat is the Amesha Spenta of wholeness or perfection in the Zoroastrian religion, linked in later tradition with water, prosperity and health, and closely allied with Ameretat, the Amesha Spenta of immortality.",
+  "facts": {
+    "domains": "wholeness; perfection; water; prosperity; health; the seasons and years",
+    "symbols": "",
+    "parents": "created by Ahura Mazda",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": "Plutus (Plutarch's equation)"
+  },
+  "t": [
+    "Haurvatat is an Amesha Spenta whose name means \"wholeness\" or \"perfection\".",
+    "She is allied with Ameretat, and later tradition ties her to water as Ameretat is tied to plants.",
+    "The third month of the Iranian civil calendar, Khordad, is named after her."
+  ],
+  "dyk": "In Zoroastrian tradition meals were taken in silence out of respect for Haurvatat and Ameretat, and one text sees a man punished in hell for chattering while he chewed.",
+  "sections": {
+    "who": "<p>Haurvatat (Avestan: hauruuatāt) is the Avestan word for the Zoroastrian concept of \"wholeness\" or \"perfection\". In post-Gathic Zoroastrianism she was the Amesha Spenta associated with water, prosperity and health. The Avestan noun is grammatically feminine and in scripture the divinity is a female entity, but in tradition (K)Hordad was considered male, a development attributed to the loss of grammatical gender in Middle Persian. In Middle Persian she is Hordad, in New Persian Khordad.</p>",
+    "family": "<p>In Yasht 4.1 Haurvatat is described as having been created by Ahura Mazda for \"the help, joy, comfort, and pleasure of the ashavan\". In the Bundahishn, a Zoroastrian account of creation completed in the 12th century, she appears together with Ameretat and Spenta Armaiti, the third female Amesha Spenta, on the left hand of Ahura Mazda. In the hierarchy of yazatas she has as her assistants three lesser yazatas: Vata-Vayu of the wind and atmosphere, Manthra Spenta of \"bountiful spells\" and the Fravashis, the hordes of guardian spirits.</p>",
+    "stories": "<p>Haurvatat is already attested in the Gathas, considered to have been composed by Zoroaster himself, where she is not clearly an entity and, unlike four of the other Amesha Spentas, has no standing epithet. She is closely allied with Ameretat: in Yasna 34.11 Zoroaster says \"both Wholeness and Immortality are for sustenance\" in the Kingdom of God. Her antithetical counterpart is the demon (daeva) Tarshna, \"thirst\". In Yasht 1.25 Haurvatat and Ameretat represent the reward of the righteous after death, and at the final renovation of the world they will destroy the demons of hunger and thirst (Yasht 19.95-96). In Yasht 4.4 she is implored to give mankind the power to withstand the seductive attacks of the Pairikas, the devilish sprites of Angra Mainyu.</p>",
+    "worship": "<p>Unlike Ameretat, Haurvatat has a Yasht consecrated to her (Yasht 4), and she is invoked as the protector of the seasons and years. The righteous can put demons to flight by invoking her name. Through the association with plants and water, Ameretat and Haurvatat are identified with food and drink. In the Book of Arda Viraf (23.6-8) the righteous Viraz sees a man punished in hell \"for consuming Hordad and Amurdad while unlawfully chattering while he chewed\". The sixth day of the month and the third month of the year in the Zoroastrian calendar are named after her and are under her protection.</p>",
+    "depiction": "",
+    "legacy": "<p>The Iranian civil calendar of 1925 reinstated Zoroastrian month names, so Khordad is still the third month of the year. In Isis and Osiris 46 Plutarch translates Haurvatat as Πλοῦτος ploutos, \"wealth, riches\", and equates the divinity with Plutus, the Greek god of riches. Haurvatat-Ameretat appears in Sogdian texts, and a relation to Armenian hawrot mawrot has been suggested but not confirmed.</p>"
+  },
+  "relations": [
+    [
+      "Ahura Mazda",
+      "created-by",
+      "Yasht 4.1",
+      "Haurvatat is described as having been created by Ahura Mazda"
+    ],
+    [
+      "Ameretat",
+      "companion",
+      "",
+      "Haurvatat is closely allied with Ameretat, the Amesha Spenta of \"Immortality\""
+    ],
+    [
+      "Spenta Armaiti",
+      "companion",
+      "Bundahishn 26.8",
+      "together with Spenta Armaiti (MP: Spendarmad), the third female Amesha Spenta"
+    ],
+    [
+      "Tarshna",
+      "rival",
+      "",
+      "The antithetical counterpart of Haurvatat is demon (daeva) Tarshna \"thirst,\""
+    ],
+    [
+      "Vata-Vayu",
+      "companion",
+      "one of her three hamkars",
+      "three lesser yazatas: Vata-Vayu of the wind and atmosphere"
+    ],
+    [
+      "Plutus",
+      "identified-with",
+      "Plutarch",
+      "equates the divinity with \"Plutus,\""
+    ]
+  ],
+  "summary": "Haurvatat is the Zoroastrian Amesha Spenta of wholeness, later tied to water, prosperity and health, and closely allied with Ameretat. She has a Yasht of her own, and the third Iranian month, Khordad, is named after her.",
+  "notes": [
+    "The article says the Gathas were composed by Zoroaster himself; the page attributes this to the article's account. It gives her as female in scripture and male in later tradition; both are kept. No desc file exists."
+  ]
+}

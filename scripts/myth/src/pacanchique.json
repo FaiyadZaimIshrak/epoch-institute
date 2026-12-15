@@ -1,0 +1,61 @@
+{
+ "name": "Pacanchique",
+ "tradition": "inca",
+ "rank": "mortal",
+ "region": "Americas",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Pacanchique was a Muisca man in a folk tale who tried to win back his fiancée from a ruler.",
+ "info": "Pacanchique is a figure in Muisca folklore, son of the cacique of Ramiriquí, who used two plants to win back his fiancée Azay from the zaque Quemuenchatocha and led the Spanish to Hunza.",
+ "facts": {
+  "domains": "",
+  "symbols": "",
+  "parents": "Baganique (the cacique of Ramiriquí)",
+  "consorts": "Azay (fiancée)",
+  "children": "",
+  "centres": "Ramiriquí; Soracá; Hunza",
+  "equivalents": ""
+ },
+ "t": [
+  "Pacanchique appears in Muisca folklore as the son of the cacique of Ramiriquí.",
+  "He used two plants to take his fiancée Azay back from the zaque.",
+  "He then led Spanish conquistadors to the zaque."
+ ],
+ "dyk": "One plant sent Azay into a sleep so deep she seemed dead; the other brought her back to life.",
+ "sections": {
+  "who": "<p>Pacanchique was a person in the folklore of the Muisca, said to be the son of the cacique of Ramiriquí, Baganique. His fiancée Azay was kidnapped by the zaque Quemuenchatocha of the northern Muisca Confederation, and Pacanchique did all he could to get her back, eventually leading the Spanish conquistadors to Hunza to defeat Quemuenchatocha.</p>",
+  "family": "<p>Pacanchique is said to have been the son of the cacique of Ramiriquí, Baganique, who is also named Baganchique. His fiancée was Azay, whom other chroniclers call Nagantá.</p>",
+  "stories": "<p>In the time of the zaque Quemuenchatocha, the Muisca made pilgrimages to the Temple of the Sun, built by Goranchacha, where young boys of twelve were offered to Sué, the Sun god. At one celebration the delegation of Ramiriquí, with Baganchique, Pacanchique and Azay, came from Soracá to worship the Sun. The zaque saw Azay and ordered his servants to bring her to his palace that night. The choice was considered a great honour in Muisca tradition.</p><p>To get Azay back, Pacanchique went after consulting his father to the swamps of Soracá, where the Muisca grew medicinal and psychoactive plants, and took two kinds. At the palace he gave Azay one, and she fell asleep. Quemuenchatocha and his shamans failed to revive her, and he brought her body back to Baganique at Ramiriquí, where Pacanchique gave her the second plant and she came back to life. When the zaque learned of it he sent his guecha warriors; Pacanchique fled, but Azay and Baganique were captured, taken to Hunza and hanged on Gallow Hill.</p><p>Soon after, the conquistadores led by Gonzalo Jiménez de Quesada reached Muisca territory and found the hanging bodies. Seeking revenge, Pacanchique led De Quesada's small army to the zaque, found seated on his throne with gold, emeralds and costly cloths, and showed the way to the Temple of the Sun in the sacred city of Sugamuxi. Pacanchique died near Bonza by the sword of one of the Spanish soldiers.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Baganique",
+   "parent",
+   "",
+   "He is said to have been the son of the cacique of Ramiriquí; Baganique."
+  ],
+  [
+   "Azay",
+   "spouse",
+   "fiancée",
+   "Pacanchique's fiancé, Azay, is said to have been kidnapped by Quemuenchatocha"
+  ],
+  [
+   "Quemuenchatocha",
+   "rival",
+   "",
+   "Pacanchique did all to get her back, eventually leading the Spanish conquistadors to Hunza to beat Quemuenchatocha."
+  ]
+ ],
+ "summary": "Pacanchique is a figure of Muisca folklore, son of the cacique of Ramiriquí. When the zaque Quemuenchatocha took his fiancée Azay, he used two plants to win her back, and after the zaque had her and his father hanged he led the Spanish conquistadors to Hunza.",
+ "notes": [
+  "The article spells the father Baganique and Baganchique and calls Azay \"fiancé\" and also \"Nagantá\" in other chronicles. The article says he is \"a person in the folklore\", not a god; rank hero as the central character of a story. kids false: the tale includes human sacrifice, hangings and a killing. The batch file files this under inca; the article says Muisca. No desc file exists."
+ ],
+ "was": "hero"
+}

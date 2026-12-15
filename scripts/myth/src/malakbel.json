@@ -1,0 +1,67 @@
+{
+ "name": "Malakbel",
+ "tradition": "canaanite",
+ "rank": "god",
+ "region": "Ancient Near East",
+ "span": "attested from an inscription of 17 BCE; worshipped at Palmyra and elsewhere in the 2nd century CE",
+ "start": -17,
+ "end": 178,
+ "circa": true,
+ "kids": true,
+ "kid": "Malakbel was a sun god of the ancient city of Palmyra in Syria, often worshipped with the moon god Aglibol.",
+ "info": "Malakbel was a sun god of the ancient Syrian city of Palmyra, \"Messenger of Baal\", worshipped with the moon god Aglibol and the sky god Baalshamin, and sometimes identified with the Roman Sol.",
+ "facts": {
+  "domains": "the sun; messenger of Bel",
+  "symbols": "a sacred cypress",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "the Holy Garden at Palmyra; a shrine in Rome on the right bank of the Tiber",
+  "equivalents": "Sol (Deus Sol Sanctissimus, \"Invictus\")"
+ },
+ "t": [
+  "Malakbel was a sun god worshipped in the Syrian city of Palmyra, often with the moon god Aglibol and the sky god Baalshamin.",
+  "His name means \"Messenger of Baal\", and he was Bel's messenger and acolyte.",
+  "The earliest known mention of him is an inscription of 17 BCE, and he was identified in Rome with the god Sol."
+ ],
+ "dyk": "In 274 CE, after defeating the Palmyrene Empire, the emperor Aurelian dedicated a large temple to Sol Invictus in Rome; most scholars think Aurelian's Sol Invictus was of Syrian origin, though the link to Malakbel is unconfirmed.",
+ "sections": {
+  "who": "<p>Malakbel (Palmyrene Aramaic mlkbl) was a sun god worshipped in the ancient Syrian city of Palmyra, frequently associated and worshipped with the moon god Aglibol as part of a trinity involving the sky god Baalshamin. His name means \"Messenger of Baal\", attesting to his mythological role as Bel's messenger and acolyte.</p>",
+  "family": "",
+  "stories": "",
+  "worship": "<p>The earliest known mention of Malakbel is an inscription of 17 BCE that associates him with Aglibol. Other inscriptions by the Bene Komare also join the two, including a bilingual inscription of 122 CE in which Aglibol and Malakbel sponsor a citizen named Manai for his piety.</p><p>Several 2nd-century CE inscriptions show that Aglibol was venerated with Malakbel in the \"Holy Garden\", one of the four principal sanctuaries of Palmyra, tended by the Bene Komare, well-known devotees of the two gods. It had two altars, a sacred cypress and a bath, for whose construction Thomallachis, daughter of Haddudan, contributed 2500 denarii according to an inscription of 182 CE. A relief in the Temple of Bel shows the sanctuary's two altars and the two gods.</p><p>His worship is attested in Rome, where a shrine from about the early 2nd century CE stood on the right bank of the Tiber near several wine warehouses, and as far as Numidia in north Africa, in an inscription of about 178 CE at El Kantara, where Palmyrene archers were stationed.</p>",
+  "depiction": "",
+  "legacy": "<p>In Rome Malakbel was frequently identified with the Roman divinity Sol, as Deus Sol Sanctissimus, and occasionally bore the epithet \"Invictus\". In 274 CE, after his victory over the Palmyrene Empire, the emperor Aurelian dedicated a large temple to Sol Invictus in Rome. Most scholars consider Aurelian's Sol Invictus to be of Syrian origin, a continuation of the cult of Sol Invictus Elagabalus or of Malakbel. The relation between Malakbel and Sol Invictus, if any, cannot be confirmed and will probably remain unresolved.</p>"
+ },
+ "relations": [
+  [
+   "Aglibol",
+   "companion",
+   "moon god, worshipped together",
+   "frequently associated and worshipped with the moon god Aglibol"
+  ],
+  [
+   "Baalshamin",
+   "companion",
+   "trinity",
+   "as a part of a trinity involving the sky god Baalshamin"
+  ],
+  [
+   "Bel",
+   "servant-of",
+   "",
+   "attesting to his mythological role as Bel's messenger and acolyte"
+  ],
+  [
+   "Sol",
+   "identified-with",
+   "in Rome",
+   "Malakbel was frequently identified with the Roman divinity Sol"
+  ]
+ ],
+ "summary": "Malakbel was a sun god of Palmyra, \"Messenger of Baal\", worshipped with the moon god Aglibol and the sky god Baalshamin and known from inscriptions from 17 BCE. In Rome he was identified with Sol, and a link to Aurelian's Sol Invictus is possible but unconfirmed.",
+ "notes": [
+  "Batch tradition \"canaanite\" kept as given; the article places Malakbel in Palmyra, a Palmyrene Aramaic cult of Syria, so \"canaanite\" is a loose fit.",
+  "No desc file. The article spells the dates as \"17 BC\", \"122 AD\" and \"178 AD\"; the page uses BCE and CE. The \"circa 178\" date is the article's \"circa 178 AD\" for the El Kantara inscription."
+ ]
+}

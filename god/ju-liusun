@@ -1,0 +1,149 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Ju Liusun in Chinese Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Ju Liusun is a Daoist immortal in the 16th-century Chinese novel Investiture of the Gods, one of the Twelve Golden Immortals, who aids the Zhou army and…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Ju Liusun in Chinese Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Ju Liusun is a Daoist immortal in the 16th-century Chinese novel Investiture of the Gods, one of the Twelve Golden Immortals, who aids the Zhou army and…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/ju-liusun">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/ju-liusun">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Ju Liusun"}]},{"@type":"Article","headline":"Ju Liusun","description":"Ju Liusun is a Daoist immortal in the 16th-century Chinese novel Investiture of the Gods, one of the Twelve Golden Immortals, who aids the Zhou army and…","url":"https://the-epoch-institute.org/god/ju-liusun","mainEntityOfPage":"https://the-epoch-institute.org/god/ju-liusun","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Ju Liusun","sameAs":["https://en.wikipedia.org/wiki/Ju_Liusun","https://www.wikidata.org/wiki/Q11073513"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Ju Liusun</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-J.png" alt="Ju Liusun" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Hero · <a href="/mythology/chinese-mythology">Chinese mythology</a></p>
+        <h1 class="profile-detail-name">Ju Liusun</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">a figure of the 16th-century novel Investiture of the Gods</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">the Immortal-Binding Rope; aid to Zhou in the war against Shang</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">the Immortal-Binding Rope (Kunxian Sheng)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Feiyun Cave on Jialong Mountain</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Krakucchanda Buddha (拘留孫佛)</span></div>
+        </div>
+        <p class="empire-meta">2 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Ju Liusun is one of the Twelve Golden Immortals, disciples of Yuanshi Tianzun, in Investiture of the Gods.</li><li>The novel says he will later enter Buddhism and be identified with Krakucchanda Buddha.</li><li>The writer Huang Jiang reads him as a boundary-crossing figure between Buddhist and Daoist traditions.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>When his disciple Tu Xingsun escaped underground, Ju Liusun made the earth as hard as iron to stop him.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Ju Liusun (Chinese 懼留孫) is a Daoist immortal in the 16th-century Chinese novel Investiture of the Gods (Fengshen Yanyi). He is one of the Twelve Golden Immortals, disciples of Yuanshi Tianzun, and lives at Feiyun Cave on Jialong Mountain. He is the Daoist counterpart of the ancient Buddha Krakucchanda.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>He is a disciple of Yuanshi Tianzun and master of Tu Xingsun, whom he teaches to travel underground.</p></div><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/yuanshi-tianzun">Yuanshi Tianzun<span>Served, after master of the Twelve Golden Immortals</span></a><span class="pt-chip">Krakucchanda Buddha<span>Identified with, after in Buddhist tradition</span></span><span class="pt-chip">Tu Xingsun<span>Companion of, after his disciple</span></span><a href="/god/guiling-shengmu">Guiling Shengmu<span>Rival of, after battle of the Myriad Immortal Array</span></a><a href="/god/jiang-ziya">Jiang Ziya<span>Companion of, after he helps him and the Zhou army</span></a><a href="/god/shen-gongbao">Shen Gongbao<span>Rival of, after in Fengshen Yanyi</span></a></p></div><details class="pt-all"><summary>All 5 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Served</span> <a href="/god/yuanshi-tianzun">Yuanshi Tianzun</a> <span class="pt-all-v">after master of the Twelve Golden Immortals</span><q>disciples of Yuanshi Tianzun</q></li><li><span class="pt-all-w">Identified with</span> Krakucchanda Buddha <span class="pt-all-v">after in Buddhist tradition</span><q>He is identified with Krakucchanda Buddha</q></li><li><span class="pt-all-w">Companion</span> Tu Xingsun <span class="pt-all-v">after his disciple</span><q>His disciple Tu Xingsun</q></li><li><span class="pt-all-w">Rival</span> <a href="/god/guiling-shengmu">Guiling Shengmu</a> <span class="pt-all-v">after battle of the Myriad Immortal Array</span><q>He later fights Guiling Shengmu</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/jiang-ziya">Jiang Ziya</a> <span class="pt-all-v">after he helps him and the Zhou army</span><q>He helps Jiang Ziya and the Zhou army</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In Investiture of the Gods he helps Jiang Ziya and the Zhou army in their war against Shang. He owns the Immortal-Binding Rope, a magical rope used to capture enemies, and uses it to defeat Zhao Jiang, master of the Earth-Blazing Array.</p><p>His disciple Tu Xingsun, persuaded by Shen Gongbao to seek wealth and high position, steals the rope and joins the Shang army, capturing several Zhou fighters, among them Nezha and Huang Tianhua. Ju Liusun comes down from Jialong Mountain, makes the earth as hard as iron so that Tu cannot escape underground, and ties him up. Jiang Ziya wants Tu put to death for trying to kill him and King Wu, but Ju Liusun believes his disciple can still be useful to Zhou. Learning that Tu is meant to marry Deng Chanyu, daughter of the Shang general Deng Jiugong, he advises Jiang to arrange the marriage, hoping it will bring Deng Jiugong over to Zhou. Tu is spared and later fights for Zhou.</p><p>Ju Liusun is also caught in the Nine-Bend Yellow River Array by the Sanxiao Sisters and loses his magical powers like the other Chan Sect immortals trapped there. In the battle of the Myriad Immortal Array he fights Guiling Shengmu, whose Sun and Moon Pearl forces him to retreat, and Jieyin Daoren, a leader of the Western Sect, comes to his aid.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The novel says that Ju Liusun will later enter Buddhism and spread its teachings, and he is identified with Krakucchanda Buddha, one of the ancient Buddhas. Other Chan Sect immortals likewise become Buddhist figures: Cihang Daoren as Guanyin, Wenshu Guangfa Tianzun as Manjushri and Puxian Zhenren as Samantabhadra. The writer Huang Jiang reads him as a "boundary-crossing" figure, based on Krakucchanda, the fourth of the Seven Buddhas of the Past, who first appears as a Daoist immortal and later becomes a Buddhist figure.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Ju Liusun is a Daoist immortal of the novel Investiture of the Gods, owner of the Immortal-Binding Rope, who aids Zhou against Shang and spares his wayward disciple Tu Xingsun. The novel says he later becomes a Buddhist figure, identified with Krakucchanda Buddha.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Chinese mythology</p><p class="pt-more"><a href="/mythology/chinese-mythology">Chinese mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Ju Liusun",slug="ju-liusun",url="https://the-epoch-institute.org/god/ju-liusun";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Ju Liusun on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/ju-liusun #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/ju-liusun"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Ju Liusun",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Ju Liusun",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

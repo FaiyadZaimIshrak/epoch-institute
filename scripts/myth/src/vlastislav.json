@@ -1,0 +1,49 @@
+{
+  "name": "Vlastislav",
+  "tradition": "slavic",
+  "rank": "mortal",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Vlastislav was a prince of Lucko in old Czech legend.",
+  "info": "Vlastislav was a mythological prince of Lucko near Žatec in Czech legend, a son of the prince Vojen of legend and a brother of Vnislav.",
+  "facts": {
+    "domains": "prince of Lucko",
+    "symbols": "",
+    "parents": "Vojen",
+    "consorts": "",
+    "children": "",
+    "centres": "Lucko (by Žatec)",
+    "equivalents": ""
+  },
+  "t": [
+    "Vlastislav was a mythological prince of Lucko.",
+    "The Chronicle of Dalimil and Cosmas disagree on his place in the succession."
+  ],
+  "dyk": "In the Slovak novel Radhostov mec, Prince Vlastislov worships the god Cernobon, who gives him the ability to turn into a wolf.",
+  "sections": {
+    "who": "<p>Vlastislav was a mythological prince of Lucko, by Žatec. The Chronicle of Dalimil and Cosmas disagree on what happened after the death of Prince Nezamysl. Dalimil writes that the people of Lucko were a Bohemian tribe by legend and their rulers of the Přemyslid dynasty. In the Slovak novel Radhostov mec, Prince Vlastislov worships the god Cernobon, who bestows the ability to change into a wolf in exchange for his loyalty.</p>",
+    "family": "<p>Vlastislav was a son of the Czech prince Vojen of legend and a brother of another prince, Vnislav. By Dalimil, Vojen divided his land among his sons, giving Lucko to Vlastislav and Bohemia to the administration of Unislav (Vnislav); on that reading Vlastislav would also have been a Přemyslid. Kosmas writes that after Vojen lived out his life the principality was ruled by Vnislav.</p>"
+  },
+  "relations": [
+    [
+      "Vojen",
+      "parent",
+      "",
+      "Son of legendary Czech prince Vojen, a brother of another prince Vnislav."
+    ],
+    [
+      "Vnislav",
+      "sibling",
+      "",
+      "Son of legendary Czech prince Vojen, a brother of another prince Vnislav."
+    ]
+  ],
+  "summary": "Vlastislav was a mythological prince of Lucko by Žatec, a son of the Czech prince Vojen of legend and brother of Vnislav. Dalimil and Cosmas tell the succession differently.",
+  "notes": [
+    "The article is confused about the chronicles: Dalimil and Kosmas are given different accounts, and the name appears as Vlastislav and Vlastislov."
+  ]
+}

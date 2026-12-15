@@ -1,0 +1,90 @@
+{
+  "name": "Snær",
+  "tradition": "norse",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Snær, whose name means \"snow\", appears in old stories as a king of the north.",
+  "info": "Snær (Old Norse Snærr, \"snow\") is seemingly a personification of snow who appears in the texts as a euhemerized Scandinavian king of tradition, in both Icelandic and Danish tradition.",
+  "facts": {
+    "domains": "snow (personified); king of tradition",
+    "symbols": "",
+    "parents": "Frosti (Orkneyinga saga); Jökul (Hversu Noregr byggdist); Sivald (Saxo)",
+    "consorts": "",
+    "children": "Þorri; Fön, Drífa and Mjöl (Hversu); Biorn (Saxo)",
+    "centres": "",
+    "equivalents": "Snow the Old; Sniō; Nix"
+  },
+  "t": [
+    "Snær is a personification of snow told as a king.",
+    "Icelandic and Danish sources give him different fathers and different stories."
+  ],
+  "dyk": "The Hversu Noregr byggdist says Snær's life lasted three hundred years.",
+  "sections": {
+    "who": "<p>In Norse mythology, Snær (Old Norse Snærr, East Norse Sniō, Latin Nix, Nivis, English \"snow\") is seemingly a personification of snow, appearing in extant text as a euhemerized Scandinavian king of tradition.</p>",
+    "family": "<p>In the Orkneyinga saga Snow the Old (Snærr hinn gamli) is the son of Frosti (\"frost\"), son of Kári. In the account Hversu Noregr byggdist in the Flatey Book he is the son of Jökul (\"icicle, ice, glacier\"), son of Kári. This Kári is lord of the wind and brother of Ægir or Hlér and Logi, all three sons of the giant Fornjót. Snow's son in both is Þorri (\"frozen-snow\"). The Hversu also gives him three daughters, Fön (\"snowdrift\"), Drífa (\"snowfall\") and Mjöl (\"powdered snow\"). Þorri's children were Nór, Gór and a daughter Gói. In Saxo's Gesta Danorum Snow is the son of King Sivald and was succeeded by his son Biorn.</p>",
+    "stories": "<p>The Ynglinga saga tells how Vanlandi, ruler of Sweden, visited Snow and married his daughter Drífa, but left in the spring and did not return; Drífa bore Vanlandi a son, Vísbur. Sturlaugs saga brings in King Snow of Finmark and his daughter Mjöl, who flies quickly through the air. In the Danish Chronicon Lethrense and the Annales Ryensis a king Snow (Sniō) reigns between Helgi and Hrólf Kraki. After a small dog sent by King Hākun of Sweden had been made king of the Danes and was torn to death by larger dogs, Lǣ, the giant of Læsø, advised his herdsman Snow, who riddled King Hākun into saying the dog was dead and was made king of Denmark. He was a vicious, oppressive and dishonest king. He sent his servant Roth to Lǣ to ask how he would die, hoping Lǣ would kill him; Lǣ gave Roth two gloves, Snow put them on in an assembly, and lice attacked him and ate him to death. Hrólf was then made king. The Annals of Lund tell the same tale, with Adils as king of Sweden. In Saxo, Snow reigns much later, after Harald War-tooth: a brave Viking in his father's lifetime, he crushed two champions, Eskil and Alkil, and regained Scania, abducted the daughter of a King of Götaland with the help of an accomplice disguised as a beggar, and fought an indecisive war with Sweden. A famine followed bad weather, and he forbade brewing from grain on pain of death, until a lush with clever excuses persuaded him to rescind the law. Saxo then summarises Paul the Deacon's account of the origin of the Lombards.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>The Hversu also mentions, in speaking of Snær's distant descendant Halfdan the Old, that Snær's life lasted three hundred years. The famine in Saxo's account is perhaps an allegory having to do with Snow as a personification.</p>"
+  },
+  "relations": [
+    [
+      "Frosti",
+      "parent",
+      "Orkneyinga saga",
+      "Snow the Old (Snærr hinn gamli) is son of Frosti 'frost', son of Kári"
+    ],
+    [
+      "Jökul",
+      "parent",
+      "Hversu Noregr byggdist",
+      "Snær is son of Jökul"
+    ],
+    [
+      "Sivald",
+      "parent",
+      "Saxo, Gesta Danorum",
+      "Snow is a rightful king of Denmark, son of King Sivald"
+    ],
+    [
+      "Þorri",
+      "child",
+      "Orkneyinga saga and Hversu Noregr byggdist",
+      "Snow's son in Orkneyinga saga and Hversu is Þorri 'frozen-snow'"
+    ],
+    [
+      "Fön",
+      "child",
+      "Hversu Noregr byggdist",
+      "The Hversu also gives Snow three daughters: Fön"
+    ],
+    [
+      "Drífa",
+      "child",
+      "Hversu Noregr byggdist",
+      "The Hversu also gives Snow three daughters: Fön (Fǫnn 'Snowdrift'), Drifa"
+    ],
+    [
+      "Mjöl",
+      "child",
+      "Hversu Noregr byggdist",
+      "Mjöl (Mjǫll, 'powdered snow')"
+    ],
+    [
+      "Biorn",
+      "child",
+      "Saxo, Gesta Danorum",
+      "Snow was succeeded by his son Biorn"
+    ]
+  ],
+  "summary": "Snær is a personification of snow told as a king. Icelandic sources give him Frosti or Jökul as father; Danish sources tell of a Snow made king of Denmark, and Saxo makes him a son of Sivald.",
+  "notes": [
+    "The Hversu and the Orkneyinga saga give different fathers (Jökul and Frosti); Saxo gives Sivald. All three are listed with their sources.",
+    "Drífa as Snow's daughter is from the Hversu; the Ynglinga saga has her marry Vanlandi."
+  ]
+}

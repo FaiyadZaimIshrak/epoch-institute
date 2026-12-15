@@ -1,0 +1,73 @@
+{
+  "name": "Qingu",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the Early Dynastic period (possibly) to the first millennium BCE",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": false,
+  "kid": "Qingu led the monsters of Tiamat in a story of the gods and lost to Marduk.",
+  "info": "Qingu is a Mesopotamian god best known from the Enūma Eliš, where he is the subordinate and spouse of Tiamat and an adversary of Marduk, who defeats him and kills him, and his blood is used to create mankind.",
+  "facts": {
+    "domains": "a defeated adversary of the gods; a primordial god associated with the netherworld",
+    "symbols": "the tablet of destinies, as Tiamat's gift in the Enūma Eliš",
+    "parents": "sometimes assumed to be Tiamat and Apsu",
+    "consorts": "Tiamat (Enūma Eliš)",
+    "children": "seven or forty sons (KAR 307, LKA 73)",
+    "centres": "Ešgar, a cultic seat in the Esagil temple complex in Babylon; the temple of Ea-šarru in Assur",
+    "equivalents": "Enmesharra (in ritual texts); a name of Marduk"
+  },
+  "t": [
+    "In the Enūma Eliš Tiamat appoints Qingu leader of her army and gives him the tablet of destinies.",
+    "Marduk defeats him, and Ea uses his blood to create mankind.",
+    "Qingu was also worshipped, as a defeated enemy of Marduk, with a cultic seat in the Esagil temple complex."
+  ],
+  "dyk": "Qingu is also attested as a title of Marduk: two variants of his name, Irqingu and Qinma, occur among the 50 names given to Marduk after his victory over Tiamat.",
+  "sections": {
+    "who": "<p>Qingu was a Mesopotamian god, best known from the Enūma Eliš, where he acts as a subordinate and spouse of Tiamat. After his defeat he is killed and his blood is used in the creation of mankind. It is presumed that he might originally have been the antagonist of a separate myth unrelated to Tiamat, though that composition does not survive. He is also mentioned in the myth The Defeat of Enutila, Enmešarra, and Qingu.</p><p>The Mesopotamians considered Qingu a defeated adversary of the gods. He could be characterised as a primordial god associated with the netherworld, and a late Assyrian source that groups him with Anzû and Asakku most likely implies that he could be classified as a demon like them. The name is Sumerian in origin and may be connected with the terms kíĝ, \"work\", and kingal, \"leader\".</p>",
+    "family": "<p>The Enūma Eliš gives no direct statement about Qingu's origin and defines him only as Tiamat's spouse. Gösta Gabriel notes that he effectively \"appears out of nowhere\", and Wilfred G. Lambert suggests that the compilers may have incorporated a figure with no earlier connection to Tiamat from a separate source. It is sometimes nonetheless assumed that he was regarded as a son of Tiamat and Apsu.</p><p>Two sources, the tablets KAR 307 and LKA 73, state that Qingu was defeated alongside his sons, though they disagree about their number, with the former giving 7 and the latter 40.</p>",
+    "stories": "<p>In the Enūma Eliš Tiamat appoints Qingu as leader of her army of monsters and affixes the tablet of destinies to his chest, elevating him to a position of \"Anuship\". The text states that the tablet was not his rightful possession. Qingu then uses his new position to declare destinies for Tiamat's children.</p><p>Marduk defeats Qingu after vanquishing Tiamat and takes back the tablet of destinies, which is later presented to Anu. Qingu is killed after the assembly of the gods concludes that the conflict was instigated by him, although the preceding sections of the text do not say that he made her rebel. Ea then uses Qingu's blood to create mankind. No other source connects Qingu with the creation of mankind.</p><p>Other texts allude to his defeat without Tiamat, and a late exercise tablet from Ur reflects a tradition in which he was burned. Scholars compare the plot with the Epic of Anzû, in which the tablet of destinies is also stolen and recovered.</p>",
+    "worship": "<p>Wilfred G. Lambert proposed that the deity dKIN, known only from the Early Dynastic name Ur-dKIN, might be an early form of Qingu. According to Tintir = Babylon, a cultic seat dedicated to Qingu, known as Ešgar, existed in the Esagil temple complex in Babylon, most likely because he was a defeated enemy of Marduk. A ritual for the opening of a canal prescribes offering three silver dishes to Qingu, Mummu and Ešret-nabnīssu. In Assur he was worshipped in the temple of Ea-šarru alongside its primary god.</p>",
+    "depiction": "",
+    "legacy": "<p>Qingu is also attested as a title of Marduk, and a hymn to Nabu describes Nabu as an offspring of Qingu. In Sennacherib's account of the battle of Halule, dated to 691 BCE, his opponent Mushezib-Marduk is implicitly compared to Qingu. A late Babylonian calendar treatise uses Qingu, Tiamat and Marduk as symbols of rulers of Subartu, Elam and Babylonia.</p>"
+  },
+  "relations": [
+    [
+      "Tiamat",
+      "spouse",
+      "Enūma Eliš",
+      "he acts as a subordinate and spouse of Tiamat"
+    ],
+    [
+      "Apsu",
+      "parent",
+      "sometimes assumed; the Enūma Eliš gives no origin",
+      "It is sometimes nonetheless assumed that he was regarded as a son of Tiamat and Apsu."
+    ],
+    [
+      "Marduk",
+      "rival",
+      "Enūma Eliš",
+      "He is overall best attested as an enemy of Marduk."
+    ],
+    [
+      "Enmesharra",
+      "identified-with",
+      "in two ritual texts",
+      "Two apparent cases of equation between Qingu and Enmesharra"
+    ],
+    [
+      "Marduk",
+      "identified-with",
+      "Qingu as a title of Marduk",
+      "Qingu is also attested as a title of Marduk."
+    ]
+  ],
+  "summary": "Qingu is a Mesopotamian god best known as the leader of Tiamat's army in the Enūma Eliš, where Marduk defeats him and the gods use his blood to create mankind. He was also worshipped as a defeated enemy of Marduk, and his name appears as a title of Marduk.",
+  "notes": [
+    "Tiamat is listed both as spouse (the Enūma Eliš) and as an assumed mother (Qingu is \"sometimes assumed\" to be her son); the article itself gives both. Kids set false because the story ends in killing and a death used to make mankind.",
+    "Origins: the article says the Enūma Eliš gives no direct statement about his origin and elsewhere that he is \"defined only as Tiamat's spouse\"."
+  ]
+}

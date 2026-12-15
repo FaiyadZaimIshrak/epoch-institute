@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Ōkuninushi in Japanese Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Ōkuninushi is a kami of Japanese mythology, head of the earthly gods and original ruler of Ashihara no Nakatsukuni, who handed the land to the heavenly…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Ōkuninushi in Japanese Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Ōkuninushi is a kami of Japanese mythology, head of the earthly gods and original ruler of Ashihara no Nakatsukuni, who handed the land to the heavenly…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/okuninushi">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/okuninushi">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Ōkuninushi"}]},{"@type":"Article","headline":"Ōkuninushi","description":"Ōkuninushi is a kami of Japanese mythology, head of the earthly gods and original ruler of Ashihara no Nakatsukuni, who handed the land to the heavenly…","url":"https://the-epoch-institute.org/god/okuninushi","mainEntityOfPage":"https://the-epoch-institute.org/god/okuninushi","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Ōkuninushi","sameAs":["https://en.wikipedia.org/wiki/%C5%8Ckuninushi","https://www.wikidata.org/wiki/Q276944"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Ōkuninushi</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-O.png" alt="Ōkuninushi" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/japanese-mythology">Japanese mythology</a></p>
+        <h1 class="profile-detail-name">Ōkuninushi</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">the earthly gods (kunitsukami); the land of Ashihara no Nakatsukuni; the unseen world</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Ame-no-Fuyukinu and Sashikuniwakahime (Kojiki); Susanoo and Kushinadahime (Nihon Shoki)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Consorts</span><span class="info-stat-val">Suseribime; Yagamihime; Nunakawahime; Takiribime; Kamuyatatehime; Torimimi</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">Kotoshironushi; Takeminakata; Shitateruhime</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Izumo-taisha</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Daikokuten; Ōmononushi (as his mitama)</span></div>
+        </div>
+        <p class="empire-meta">2 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Ōkuninushi is the head of the earthly gods in the Kojiki and the Nihon Shoki and is closely tied to Izumo.</li><li>In the kuni-yuzuri he gave up his rule of the land to the heavenly gods and withdrew to the unseen world.</li><li>Izumo-taisha is his best known shrine, and he was joined with the Buddhist Daikokuten.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Ōkuninushi was killed twice by his brothers and brought back to life each time, once by two clam goddesses sent by Kamimusubi.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Ōkuninushi (大国主), also known as Ōnamuji, Ōnamuchi and other names, is a kami of Japanese mythology and one of the central deities in the myth cycle of the Kojiki (c. 712) and the Nihon Shoki (720), beside the sun goddess Amaterasu and her brother Susanoo. The texts portray him as head of the kunitsukami, the gods of the earth, and the original ruler of Ashihara no Nakatsukuni, the "Central Land of Reed Plains". His name means "Master of the Great Land". He is closely associated with Izumo Province, now Shimane Prefecture, and is known for romances with several goddesses that produced many divine children.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In the Kojiki, Ōnamuji is the son of the god Ame-no-Fuyukinu and his wife Sashikuniwakahime, which makes him a sixth-generation descendant of Susanoo. The main narrative of the Nihon Shoki depicts him as the offspring of Susanoo and Kushinadahime, although a variant in the same text describes him as Susanoo's descendant in the sixth generation, in agreement with the Kojiki.</p><p>His wife Suseribime, Susanoo's daughter, became his chief wife. He also married Yagamihime, who left a newborn child, named Ki(no)mata-no-Kami, wedged in the fork of a tree, and wooed Nunakawahime of Koshi. He took three other wives: Takiribime-no-Mikoto, Kamuyatatehime-no-Mikoto and Torimimi-no-Kami. His children include Kotoshironushi, his son with Kamuyatatehime, Takeminakata, and Shitateruhime, his daughter with Takiribime.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 646 320" width="646" height="320" role="group" aria-label="Relations of Ōkuninushi"><path class="pt-w" d="M224 49V103H230"/><path class="pt-w" d="M224 49V141H230"/><path class="pt-w" d="M224 49V179H230"/><path class="pt-w" d="M224 49V217H230"/><path class="pt-w" d="M224 49V255H230"/><path class="pt-w" d="M224 49V293H230"/><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l" d="M168 103C199 103 199 49 230 49"/><path class="pt-l pt-alt" d="M168 163C199 163 199 49 230 49"/><path class="pt-l pt-alt" d="M168 201C199 201 199 49 230 49"/><path class="pt-l pt-alt" d="M168 261C199 261 199 49 230 49"/><path class="pt-l" d="M398 49C429 49 429 49 460 49"/><path class="pt-l" d="M398 49C429 49 429 87 460 87"/><path class="pt-l" d="M398 49C429 49 429 125 460 125"/><path class="pt-l" d="M398 49C429 49 429 163 460 163"/><path class="pt-l pt-alt" d="M398 49C429 49 429 201 460 201"/><path class="pt-l pt-alt" d="M398 49C429 49 429 239 460 239"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after Kojiki</text><g class="pt-p pt-x" data-id="ame-no-fuyukinu"><title>Ame-no-Fuyukinu</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Ame-no-Fuyukinu</text></g><g class="pt-p pt-x" data-id="n:sashikuniwakahime"><title>Sashikuniwakahime</title><rect x="0" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="107">Sashikuniwakahime</text></g><text class="pt-v" x="0" y="143">after Nihon Shoki, main narrative</text><g class="pt-p pt-x pt-dim" data-id="n:susanoo"><title>Susanoo</title><rect x="0" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="167">Susanoo</text></g><a class="pt-p pt-dim" href="/god/kushinadahime" data-id="kushinadahime"><title>Kushinadahime</title><rect x="0" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="205">Kushinadahime</text></a><text class="pt-v" x="0" y="241">after son in the Nihon Shoki main narrative; other accounts differ</text><a class="pt-p pt-dim" href="/god/susanoo-no-mikoto" data-id="susanoo-no-mikoto"><title>Susanoo-no-Mikoto</title><rect x="0" y="246" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="265">Susanoo-no-Mikoto</text></a><text class="pt-h" x="230" y="18">Ōkuninushi</text><a class="pt-p pt-me" href="/god/okuninushi" data-id="okuninushi"><title>Ōkuninushi</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Ōkuninushi</text></a><text class="pt-v" x="230" y="83">consorts</text><g class="pt-p pt-x pt-sp" data-id="n:suseribime"><title>Suseribime</title><rect x="230" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="107">Suseribime</text></g><g class="pt-p pt-x pt-sp" data-id="n:yagamihime"><title>Yagamihime</title><rect x="230" y="126" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="145">Yagamihime</text></g><g class="pt-p pt-x pt-sp" data-id="n:takiribime"><title>Takiribime</title><rect x="230" y="164" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="183">Takiribime</text></g><g class="pt-p pt-x pt-sp" data-id="n:kamuyatatehime"><title>Kamuyatatehime</title><rect x="230" y="202" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="221">Kamuyatatehime</text></g><a class="pt-p pt-sp" href="/god/nunakawahime" data-id="nunakawahime"><title>Nunakawahime</title><rect x="230" y="240" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="259">Nunakawahime</text></a><a class="pt-p pt-sp" href="/god/tagorihime" data-id="tagorihime"><title>Tagorihime</title><rect x="230" y="278" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="297">Tagorihime</text></a><text class="pt-h" x="460" y="18">Children</text><a class="pt-p" href="/god/kotoshironushi" data-id="kotoshironushi"><title>Kotoshironushi</title><rect x="460" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="53">Kotoshironushi</text></a><a class="pt-p" href="/god/takeminakata" data-id="takeminakata"><title>Takeminakata</title><rect x="460" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="91">Takeminakata</text></a><g class="pt-p pt-x" data-id="n:shitateruhime"><title>Shitateruhime</title><rect x="460" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="129">Shitateruhime</text></g><a class="pt-p" href="/god/ajisukitakahikone" data-id="ajisukitakahikone"><title>Ajisukitakahikone</title><rect x="460" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="167">Ajisukitakahikone</text></a><a class="pt-p pt-dim" href="/god/amenohoakari" data-id="amenohoakari"><title>Amenohoakari</title><rect x="460" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="205">Amenohoakari</text></a><a class="pt-p pt-dim" href="/god/ebisu" data-id="ebisu"><title>Ebisu</title><rect x="460" y="224" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="243">Ebisu</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/sukunabikona">Sukunabikona<span>Companion of</span></a><a href="/god/omononushi">Ōmononushi<span>An aspect of, after Nihon Shoki</span></a><a href="/god/daikokuten">Daikokuten<span>Identified with, after shinbutsu-shūgō</span></a><a href="/god/konpira-gongen">Konpira Gongen<span>Identified with, after sometimes</span></a></p></div><details class="pt-all"><summary>All 14 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> Ame-no-Fuyukinu <span class="pt-all-v">after Kojiki</span><q>is the son of the god Ame-no-Fuyukinu (天之冬衣神) and his wife, Sashikuniwakahime</q></li><li><span class="pt-all-w">Parent</span> Sashikuniwakahime <span class="pt-all-v">after Kojiki</span><q>is the son of the god Ame-no-Fuyukinu (天之冬衣神) and his wife, Sashikuniwakahime</q></li><li><span class="pt-all-w">Parent</span> Susanoo <span class="pt-all-v">after Nihon Shoki, main narrative</span><q>depicts him as the offspring of Susanoo and Kushinadahime</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/kushinadahime">Kushinadahime</a> <span class="pt-all-v">after Nihon Shoki, main narrative</span><q>depicts him as the offspring of Susanoo and Kushinadahime</q></li><li><span class="pt-all-w">Consort</span> Suseribime<q>Suseribime (who had become Ōkuninushi's chief wife)</q></li><li><span class="pt-all-w">Consort</span> Yagamihime<q>he marries Yagamihime and brings her to his palace</q></li><li><span class="pt-all-w">Consort</span> Takiribime<q>Takiribime-no-Mikoto (多紀理毘売命), one of three goddesses</q></li><li><span class="pt-all-w">Consort</span> Kamuyatatehime<q>Kamuyatatehime-no-Mikoto (神屋楯比売命)</q></li><li><span class="pt-all-w">Child</span> <a href="/god/kotoshironushi">Kotoshironushi</a><q>Kotoshironushi-no-Kami (事代主神), his son with Kamuyatatehime</q></li><li><span class="pt-all-w">Child</span> <a href="/god/takeminakata">Takeminakata</a><q>another son, Takeminakata-no-Kami (建御名方神), appears</q></li><li><span class="pt-all-w">Child</span> Shitateruhime<q>Shitateruhime (下照比売), Ōkuninushi's daughter with Takiribime</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/sukunabikona">Sukunabikona</a><q>Ōkuninushi formed and developed the lands with Sukunabikona at his side</q></li><li><span class="pt-all-w">An aspect of</span> <a href="/god/omononushi">Ōmononushi</a> <span class="pt-all-v">after Nihon Shoki</span><q>with Ōmononushi being Ōkuninushi's mitama</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/daikokuten">Daikokuten</a> <span class="pt-all-v">after shinbutsu-shūgō</span><q>the god was conflated with the Buddhist divinity Daikokuten (Mahākāla)</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In the Kojiki, Ōnamuji first appears in the tale of the White Hare of Inaba. His elder brothers, the yasokami, were suitors of Yagamihime. They told a flayed hare to wash in the sea and dry in the wind, which hurt it more; Ōnamuji, who was carrying their bags, told it to wash in fresh water and roll in cattail pollen, and it recovered. The hare foretold that he would win the princess. Furious, his brothers killed him by a heated boulder rolled down Mount Tema and again by a split log; his mother revived him each time, the first time with two clam goddesses sent by Kamimusubi.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Ōkuninushi is enshrined in many shrines throughout Japan, with Izumo-taisha in Shimane the best known and preeminent. The sectarian group Izumo-taishakyo, based at this shrine, considers him its central deity and main focus of worship. In the shinbutsu-shūgō system prevalent before the Meiji era he was syncretised with the Buddhist deity Daikokuten.</p><p>The first two characters of Ōkuninushi, 大国, can also be read as Daikoku, so the god was conflated with Daikokuten (Mahākāla) and came to be popularly called Daikoku-sama.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The Fudoki of Izumo Province, dating from the early 7th century, contains many myths of Ōkuninushi, there named Ōanamochi, and myths featuring him or deities equated with him are found in the Fudoki of other provinces such as Harima. The myth of his surrender may reflect the subjugation and absorption of the Izumo region by the Yamato Kingship.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Ōkuninushi is the head of the earthly gods in the Kojiki and the Nihon Shoki and the original ruler of Ashihara no Nakatsukuni. After the kuni-yuzuri he gave the land to the heavenly gods and withdrew to the unseen world. He is enshrined at Izumo-taisha.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Japanese mythology</p><p class="pt-more"><a href="/mythology/japanese-mythology">Japanese mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Ōkuninushi",slug="okuninushi",url="https://the-epoch-institute.org/god/okuninushi";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Ōkuninushi on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/okuninushi #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/okuninushi"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Ōkuninushi",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Ōkuninushi",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+ "name": "Voluptas",
+ "tradition": "roman",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Voluptas was a Roman goddess of delight, the daughter of Cupid and Psyche.",
+ "info": "Voluptas, also called Volupta, is the daughter of Cupid and Psyche in Apuleius, a Roman goddess of pleasure and delight who keeps company with the Three Graces.",
+ "facts": {
+  "domains": "pleasure; delight; sensual pleasures",
+  "symbols": "",
+  "parents": "Cupid and Psyche (Apuleius)",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": "Hedone (Greek mythology)"
+ },
+ "t": [
+  "In Apuleius, Voluptas is the daughter of Cupid and Psyche.",
+  "Her name is the Latin word for 'pleasure' or 'delight'.",
+  "She is often found in the company of the Three Graces."
+ ],
+ "dyk": "A separate Roman goddess named Volupia, whose name seems to mean 'willingness', had a small shrine on the Via Nova where offerings were made to Diva Angerona.",
+ "sections": {
+  "who": "<p>In Roman mythology, Voluptas or Volupta is the daughter born from the union of Cupid and Psyche, according to Apuleius. The Latin word voluptas means 'pleasure' or 'delight', and Voluptas is known as the goddess of 'sensual pleasures'. She is often found in the company of the Gratiae, or Three Graces. The corresponding goddess in Greek mythology is Hedone.</p>",
+  "family": "<p>According to Apuleius, Voluptas is the daughter of Cupid and Psyche.</p>",
+  "stories": "",
+  "worship": "<p>Some Roman authors mention a goddess named Volupia, a name that appears to signify 'willingness'. She had a temple, the Sacellum Volupiae, on the Via Nova, by the Porta Romana. Sacrifices were offered to Diva Angerona there.</p>",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  ["Cupid", "parent", "Apuleius", "Voluptas or Volupta is the daughter born from the union of Cupid and Psyche, according to Apuleius."],
+  ["Psyche", "parent", "Apuleius", "Voluptas or Volupta is the daughter born from the union of Cupid and Psyche, according to Apuleius."],
+  ["Hedone", "identified-with", "Greek mythology", "The corresponding goddess in Greek mythology is Hedone."],
+  ["the Gratiae", "companion", "", "She is often found in the company of the Gratiae, or Three Graces."]
+ ],
+ "summary": "Voluptas is the Roman goddess of pleasure and delight, the daughter of Cupid and Psyche in Apuleius. She keeps company with the Three Graces and corresponds to the Greek Hedone. A separate goddess Volupia had a shrine on the Via Nova.",
+ "notes": ["No desc file for this batch. The article is a stub with no dates, so span is empty. Whether Volupia is the same goddess is not stated."]
+}

@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Nezha in Chinese Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Nezha is a protection deity in Taoism, Buddhism, Confucianism and Chinese folk religion, a boy hero of the Investiture of the Gods who developed from the…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Nezha in Chinese Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Nezha is a protection deity in Taoism, Buddhism, Confucianism and Chinese folk religion, a boy hero of the Investiture of the Gods who developed from the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/nezha">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/nezha">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Nezha"}]},{"@type":"Article","headline":"Nezha","description":"Nezha is a protection deity in Taoism, Buddhism, Confucianism and Chinese folk religion, a boy hero of the Investiture of the Gods who developed from the…","url":"https://the-epoch-institute.org/god/nezha","mainEntityOfPage":"https://the-epoch-institute.org/god/nezha","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Nezha","sameAs":["https://en.wikipedia.org/wiki/Nezha","https://www.wikidata.org/wiki/Q547105"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Nezha</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-N.png" alt="Nezha" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/chinese-mythology">Chinese mythology</a></p>
+        <h1 class="profile-detail-name">Nezha</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">protection; children and filial piety; drivers</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">the Wind Fire Wheels; the Universe Ring (Qiankun Quan); the Red Armillary Sash; the Fire-tipped Spear; lotus petals</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Li Jing and Lady Yin</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Nalakuvara; Third Lotus Prince; Marshal of the Central Altar; Natha</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Nezha is a protection deity of Taoism, Buddhism, Confucianism and Chinese folk religion.</li><li>In the Fengshen Yanyi he kills the Dragon King's son Ao Bing and, to save his family, returns his flesh and bones to his parents; his teacher then rebuilds his body from lotus roots.</li><li>He developed from Nalakuvara, a Hindu yaksha, as Buddhist Jataka tales spread into China.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In Journey to the West, Nezha was born with the word Ne written on the palm of his left hand and zha on his right, hence his name.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Nezha (哪吒, Nézhā), or Nezha the Crown Prince, or Natha, is a protection deity in Taoism, Buddhism, Confucianism and Chinese folk religion. His official Taoist name is "Marshal of the Central Altar" (中壇元帥), and after he became a deity he was given the title "Third Lotus Prince". The deity developed as a localization of Nalakuvara, a Hindu yaksha, as Buddhist Jataka tales were transmitted into China and began influencing local beliefs. According to Meir Shahar, the name comes from Nalakuvara, depicted as a heroic yaksha general in the Mahamayuri.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>According to the Fengshen Yanyi, Nezha was born during the Shang dynasty in a military fortress at Chentang Pass, as the incarnation of Lingzhu Zi, who is destined to assist King Wu of Zhou in the war against the Shang. His father was the military commander Li Jing, who later became the "Pagoda-wielding Heavenly King". His mother, Lady Yin, gave birth to a ball of flesh after gestating for three years and six months, which Li Jing attacked with his sword; it split open and Nezha jumped out as a boy. He had two older brothers, Jinzha, a disciple of Wenshu Guangfa Tianzun, and Muzha, disciple of Puxian Zhenren. His teacher is the immortal Taiyi Zhenren. Shahar notes that Nalakuvara's father Kubera was absorbed into the Buddhist pantheon as the Heavenly King Vaiśravaṇa, who was somehow connected to the Tang dynasty general Li Jing; this explains the name and position of Nezha's father.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 174" width="416" height="174" role="group" aria-label="Relations of Nezha"><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l" d="M168 103C199 103 199 49 230 49"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after Fengshen Yanyi</text><a class="pt-p" href="/god/li-jing" data-id="li-jing"><title>Li Jing</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Li Jing</text></a><a class="pt-p" href="/god/lady-yin" data-id="lady-yin"><title>Lady Yin</title><rect x="0" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="107">Lady Yin</text></a><text class="pt-h" x="230" y="18">Nezha</text><a class="pt-p pt-me" href="/god/nezha" data-id="nezha"><title>Nezha</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Nezha</text></a><text class="pt-v" x="230" y="89">siblings</text><a class="pt-p pt-sib" href="/god/jinzha" data-id="jinzha"><title>Jinzha</title><rect x="230" y="94" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="113">Jinzha</text></a><a class="pt-p pt-sib" href="/god/muzha" data-id="muzha"><title>Muzha</title><rect x="230" y="132" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="151">Muzha</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/taiyi-zhenren">Taiyi Zhenren<span>Companion of, after his teacher</span></a><span class="pt-chip">Nalakuvara<span>Identified with, after Nezha developed as a localization of him</span></span><span class="pt-chip">Lingzhu Zi<span>An aspect of, after Fengshen Yanyi: Nezha is his incarnation</span></span><a href="/god/ao-bing">Ao Bing<span>Rival of, after Fengshen Yanyi: Nezha kills him</span></a><a href="/god/sun-wukong">Sun Wukong<span>Rival of, after Journey to the West; they later became friends</span></a><a href="/god/ao-guang">Ao Guang<span>Rival of, after Fengshen Yanyi</span></a><a href="/god/deng-zhong">Deng Zhong<span>Rival of, after Investiture of the Gods</span></a><a href="/god/gao-lanying">Gao Lanying<span>Rival of, after killed by him at Mianchi</span></a><a href="/god/huaguang-dadi">Huaguang Dadi<span>Companion of, after Journey to the South</span></a><a href="/god/leizhenzi">Leizhenzi<span>Companion of, after beside Jiang Taigong at Taigong Temple</span></a><a href="/god/li-jing">Li Jing<span>Rival of, after Investiture of the Gods</span></a><a href="/god/nalakubara">Nalakubara<span>Identified with, after Chinese tradition</span></a><a href="/god/shiji-niangniang">Shiji Niangniang<span>Rival of, after Fengshen Yanyi</span></a></p></div><details class="pt-all"><summary>All 8 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> <a href="/god/li-jing">Li Jing</a> <span class="pt-all-v">after Fengshen Yanyi</span><q>His father was the military commander Li Jing, who later became the &quot;Pagoda-wielding Heavenly King&quot;.</q></li><li><span class="pt-all-w">Sibling</span> <a href="/god/jinzha">Jinzha</a> <span class="pt-all-v">after older brother</span><q>He had two older brothers, Jinzha, a disciple of Wenshu Guangfa Tianzun, and Muzha, disciple of Puxian Zhenren.</q></li><li><span class="pt-all-w">Sibling</span> <a href="/god/muzha">Muzha</a> <span class="pt-all-v">after older brother</span><q>He had two older brothers, Jinzha, a disciple of Wenshu Guangfa Tianzun, and Muzha, disciple of Puxian Zhenren.</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/taiyi-zhenren">Taiyi Zhenren</a> <span class="pt-all-v">after his teacher</span><q>He was later accepted by the immortal Taiyi Zhenren as a student.</q></li><li><span class="pt-all-w">Identified with</span> Nalakuvara <span class="pt-all-v">after Nezha developed as a localization of him</span><q>The deity Nezha developed as a localization of Nalakuvara, a Hindu yaksha</q></li><li><span class="pt-all-w">An aspect of</span> Lingzhu Zi <span class="pt-all-v">after Fengshen Yanyi: Nezha is his incarnation</span><q>Nezha was born during the Shang dynasty in a military fortress at Chentang Pass, as the incarnation of Lingzhu Zi</q></li><li><span class="pt-all-w">Rival</span> <a href="/god/ao-bing">Ao Bing</a> <span class="pt-all-v">after Fengshen Yanyi: Nezha kills him</span><q>Nezha slew him in combat, then pulled out his tendons to make a belt for Li Jing.</q></li><li><span class="pt-all-w">Rival</span> <a href="/god/sun-wukong">Sun Wukong</a> <span class="pt-all-v">after Journey to the West; they later became friends</span><q>He fought the Monkey King, Sun Wukong, when the latter rebelled against the Jade Emperor. They later became friends.</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In the Fengshen Yanyi, Nezha at seven years old bathes in the Jiuwan Stream, using his red sash Huntian Ling as a towel, and shakes the undersea palace of the East Sea Dragon King, Ao Guang. He kills the yaksha Li Gen with his golden ring, the Qiankun Quan, and then kills the Dragon King's third son Ao Bing. He later shoots one of the Yellow Emperor's arrows from Chentang Pass, which kills an acolyte of Lady Rock (Shiji). To save his family from the Dragon Kings of the Four Seas, Nezha kills himself, returning his flesh and bones to his parents in repayment for the debt of his birth.</p><p>His mother secretly builds a temple for him, which Li Jing burns down. Taiyi Zhenren then brings Nezha back to life, constructing a body from lotus roots and giving him two new weapons, the Wind Fire Wheels and the Fire-tipped Spear. Nezha and Li Jing fight many battles until Randeng Daoren forces Nezha to submit to his father.</p><p>In Journey to the West, Nezha is a general under his father who fought the Monkey King, Sun Wukong, and later became his friend. After his suicide his soul went to the Buddha, who resurrected him; the Buddha gave Li Jing a golden pagoda, which ended the hatred between father and son and explains why Li Jing is the Pagoda-Bearing Heavenly King.</p><p>In popular culture the killing of Ao Bing is often seen as a result of Ao Guang demanding young boys and girls from Chentang Pass as sacrifices, but this plot is found only in the 1979 film Nezha Conquers the Dragon King, and not in the Fengshen Yanyi or Qing dynasty opera adaptations.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Nezha is worshipped in Chinese folk religion as "Marshal of the Central Altar" or the "Third Prince". As in traditional folklore he flies swiftly on his wind fire wheels, and so he is regarded as the tutelary god of many professional drivers, such as truck, taxi and bus drivers, who tend to place a small statue of him in the vehicle. He is also regarded as the patron god of children and filial piety: parents make an offering to him in the hope that their children will grow up strong, healthy and dutiful.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>According to the Fengshen Yanyi, Nezha wears a lotus petal outfit and is often depicted as a youth, flying on the Wind Fire Wheels, with the Universe Ring around his body, the Red Armillary Sash around his shoulders and a Fire-tipped Spear in his right hand. In Journey to the West he wears armor and is shown in his "three heads and six arms" form, holding six weapons. In the Yuan dynasty Sanjiao Soushen Daquan he has a golden wheel around his head, three heads, nine eyes and eight arms. The two Nezhas of Journey to the West and the Fengshen Yanyi are different figures.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>Nezha is the central character in over 20 films and television programs, from the 1927 or 1928 Nézhā Chūshì to the animated film Nezha Conquers the Dragon King (1979), screened at the 1980 Cannes Film Festival, and the 2019 animated film Ne Zha and its 2025 sequel, which set box office records. He appears in R. F. Kuang's The Poppy War, in the manga Houshin Engi, and in several video games, and is used in films as a byword for a rebellious young person.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Nezha is a protection deity of Chinese folk religion, Taoism and Buddhism, a boy hero of the Fengshen Yanyi who fought the Dragon King and Li Jing before being reborn from lotus roots. He derives from the Hindu yaksha Nalakuvara and is worshipped as a patron of children and drivers.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Chinese mythology</p><p class="pt-more"><a href="/mythology/chinese-mythology">Chinese mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Nezha",slug="nezha",url="https://the-epoch-institute.org/god/nezha";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Nezha on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/nezha #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/nezha"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Nezha",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Nezha",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

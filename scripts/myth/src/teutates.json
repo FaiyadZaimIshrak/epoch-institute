@@ -1,0 +1,67 @@
+{
+ "tradition": "celtic",
+ "region": "Europe",
+ "name": "Teutates",
+ "rank": "god",
+ "span": "attested from the 1st century CE (Lucan) to a 5th-century inscription",
+ "start": 61,
+ "end": 500,
+ "circa": true,
+ "kids": false,
+ "kid": "Teutates was a Celtic god of the tribe, named by a Roman poet and in a few inscriptions.",
+ "info": "Teutates is a Celtic tribal god known from the poet Lucan, who names him with Esus and Taranis as gods receiving human sacrifice, and from inscriptions that pair him with Mars.",
+ "facts": {
+  "domains": "the tribe; protection of the people",
+  "symbols": "the letters TOT on Roman rings, if they abbreviate his name",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "frontier regions of the Roman Empire; Jort and Beauclair in Gaul; Lincolnshire in Britain",
+  "equivalents": "Mars (inscriptions); Mercury (scholia on Lucan)"
+ },
+ "t": [
+  "His name comes from the Celtic word for \"tribe\", so he was probably a tribal protector.",
+  "In inscriptions he is paired with Mars; scholia on Lucan give Mercury.",
+  "Scholia say his victims were drowned headfirst in a small barrel."
+ ],
+ "dyk": "More than sixty Roman finger rings with the letters TOT, mostly found in Lincolnshire, may abbreviate his name, though other readings, such as \"so many years may you live\", have been proposed.",
+ "sections": {
+  "who": "<p>Teutates (also Toutatis, Totatis, Totates) is a Celtic god attested in literary and epigraphic sources. His name derives from proto-Celtic *teutā, \"tribe\", which suggests a tribal deity. It has been proposed (for example by Wolfgang Meid and Patrizia de Bernardo Stempel) that the name was a general title for each tribe's protector, and similar names such as Teutanus, Toutanicus and Toutiorix appear in inscriptions; Jürgen Zeidler argues against this.</p><p>The Roman poet Lucan, in the Pharsalia, names Teutates with Esus and Taranis as gods to whom the Gauls offered human sacrifice. This is one of very few classical passages naming Celtic gods under their native names. Lucan relied on secondary sources, perhaps Posidonius, and no earlier source mentions these gods; Lactantius and Papias, who mention Teutates later, rely on Lucan.</p>",
+  "family": "",
+  "stories": "",
+  "worship": "<p>Scholia on Lucan, early medieval but resting on earlier material, say that victims of Teutates were immersed headfirst in a small barrel and drowned. This has been compared with a scene on the Gundestrup cauldron of a large man dipping a warrior headfirst into a container, with Irish tales of cauldrons and with the death of the Lindow Man, though the meaning of the cauldron scene is unknown. The Commenta Bernensia gives Mercury as the Roman equivalent, the Adnotationes and a third commentary agree, and the Commenta notes that other sources give Mars. In inscriptions the only Roman god paired with Teutates is Mars.</p><p>The stone monuments to him cluster along the military frontier of the Roman Empire, while portable votive objects are found in shrines and homes. In Gaul only a stylus from Jort and five pottery fragments from Beauclair are certain, and both places lie on tribal borders. Altars to \"Jupiter Optimus Maximus Teutanus\", as many as sixteen on Gellért Hill, are found in the Danube valley. Sixty-eight finger rings marked TOT, dated to the 2nd and 3rd centuries and concentrated in Lincolnshire, may abbreviate Totatis; two rings reading DEO TOT support this, though Hübner suggested the letters might mean \"tot (annos vivas)\".</p>",
+  "depiction": "<p>Nothing certain is known about the iconography of Teutates.</p>",
+  "legacy": "<p>As tribal deity he has been compared with the oath of several heroes of medieval Irish mythology, \"I swear by the god by whom my tribe swears\".</p>"
+ },
+ "relations": [
+  [
+   "Mars",
+   "identified-with",
+   "inscriptions; a scholiast's alternative",
+   "In epigraphy, the only Roman god paired with Teutates is Mars."
+  ],
+  [
+   "Mercury",
+   "identified-with",
+   "the three commentaries on Lucan",
+   "All three commentaries offer the interpretatio romana of Teutates as Mercury, Roman god of commerce."
+  ],
+  [
+   "Esus",
+   "companion",
+   "named with him by Lucan",
+   "The Roman poet Lucan's epic Pharsalia mentions Teutates, Esus, and Taranis as gods to whom the Gauls sacrificed humans."
+  ],
+  [
+   "Taranis",
+   "companion",
+   "named with him by Lucan",
+   "The Roman poet Lucan's epic Pharsalia mentions Teutates, Esus, and Taranis as gods to whom the Gauls sacrificed humans."
+  ]
+ ],
+ "summary": "Teutates is a Celtic tribal god named by Lucan alongside Esus and Taranis. Inscriptions along the Roman frontier pair him with Mars, while scholia on Lucan equate him with Mercury and say his victims were drowned headfirst in a barrel.",
+ "notes": [
+  "The article says the three commentaries give Mercury and the Commenta alone mentions Mars; in inscriptions only Mars appears.",
+  "The TOT rings are described in the article as 68 in one place and \"over 60\" in the introduction."
+ ]
+}

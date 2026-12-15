@@ -1,0 +1,108 @@
+{
+ "name": "Hemera",
+ "tradition": "greek",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Hemera was the Greek goddess of day, who left the house of Night each morning as Night came home.",
+ "info": "Hemera is the Greek personification of day, daughter of Erebus and Nyx in Hesiod, who is often identified with the dawn goddess Eos.",
+ "facts": {
+  "domains": "day",
+  "symbols": "",
+  "parents": "Erebus and Nyx (Hesiod); Chronus and Nyx (Bacchylides); Helios (rare versions)",
+  "consorts": "",
+  "children": "Uranus, by Aether (Titanomachy, perhaps); Memnon (Pausanias, as Eos)",
+  "centres": "a small shrine with Helios on Kos",
+  "equivalents": "Dies (Roman); Eos (often identified)"
+ },
+ "t": [
+  "Hemera personifies day; in Hesiod she is the daughter of Erebus (Darkness) and Nyx (Night).",
+  "Hesiod has Day and Night pass each other at the great bronze threshold of Tartarus.",
+  "Hemera and Eos were often identified, and Hemera had a Roman counterpart in Dies."
+ ],
+ "dyk": "In Hesiod's Theogony, Hemera and Nyx never share the house: one goes out as the other comes in, so it never holds them both.",
+ "sections": {
+  "who": "<p>In Greek mythology, Hemera (Greek Ἡμέρα, \"Day\") is the personification of day. According to Hesiod, she was the daughter of Erebus (Darkness) and Nyx (Night), and the sister of Aether. Though separate beings in Hesiod's Theogony, Hemera and Eos (Dawn) were often identified with each other.</p>",
+  "family": "<p>In Hesiod's Theogony, Hemera and her brother Aether were the offspring of Erebus and Nyx. Bacchylides apparently had Hemera as the daughter of Chronus (Time) and Nyx. In the lost epic poem the Titanomachy, Hemera was perhaps the mother, by Aether, of Uranus (Sky). In some rare versions, Hemera was instead the daughter of Helios (the Sun) by an unknown mother.</p>",
+  "stories": "<p>According to Hesiod's Theogony, Hemera left Tartarus just as Nyx entered it, and when Hemera returned, Nyx left. Hesiod describes Night and Day greeting one another as they cross the great bronze threshold: the one is about to go in and the other is going out, and the house never holds them both. One holds much-seeing light for those on the earth, the other holds Sleep in her hands, the brother of Death.</p><p>Elsewhere Eos and Hemera are identified. Pausanias describes depictions on the \"Royal Portico\" at Athens and on the throne of Apollo at Amyclae of Cephalus being carried off by a goddess whom he calls Hemera. He also describes a stone pedestal at Olympia showing Hemera pleading with Zeus for the life of her son Memnon. A scholiast on the Odyssey says that, according to Euphorion, Hemera fell in love with Orion and carried him away.</p>",
+  "worship": "<p>There is little evidence of a cult of Hemera in ancient times, but archaeology has shown that a small shrine to Hemera and Helios, the god of the sun, existed on the island of Kos.</p>",
+  "depiction": "",
+  "legacy": "<p>Hemera's Roman counterpart was Dies (Day), whose genealogy differs. According to the Roman mythographer Hyginus, Chaos and Caligio (Mist) were the parents of Nox (Night), Dies, Erebus and Aether. Cicero says that Aether and Dies were the parents of Caelus (Sky), and that Dies and Caelus were the parents of Mercury. Hyginus adds that Aether and Dies were also the parents of Terra (Earth) and Mare (Sea).</p>"
+ },
+ "relations": [
+  [
+   "Erebus",
+   "parent",
+   "Hesiod",
+   "she was the daughter of Erebus (Darkness) and Nyx (Night)"
+  ],
+  [
+   "Nyx",
+   "parent",
+   "Hesiod",
+   "she was the daughter of Erebus (Darkness) and Nyx (Night)"
+  ],
+  [
+   "Aether",
+   "sibling",
+   "Hesiod",
+   "and the sister of Aether"
+  ],
+  [
+   "Chronus",
+   "parent",
+   "Bacchylides",
+   "Bacchylides apparently had Hemera as the daughter of Chronus (Time) and Nyx"
+  ],
+  [
+   "Helios",
+   "parent",
+   "rare versions",
+   "In some rare versions, Hemera was instead the daughter of Helios (the Sun) by an unknown mother"
+  ],
+  [
+   "Aether",
+   "spouse",
+   "Titanomachy, perhaps",
+   "Hemera was perhaps the mother, by Aether, of Uranus (Sky)"
+  ],
+  [
+   "Uranus",
+   "child",
+   "Titanomachy, perhaps",
+   "Hemera was perhaps the mother, by Aether, of Uranus (Sky)"
+  ],
+  [
+   "Memnon",
+   "child",
+   "Pausanias, as Eos",
+   "Hemera pleading with Zeus for the life of her son Memnon"
+  ],
+  [
+   "Eos",
+   "identified-with",
+   "",
+   "Hemera and Eos (Dawn) were often identified with each other"
+  ],
+  [
+   "Dies",
+   "identified-with",
+   "Roman",
+   "Hemera's Roman counterpart Dies (Day)"
+  ],
+  [
+   "Helios",
+   "companion",
+   "shrine on Kos",
+   "a small shrine to Hemera and Helios, the god of the sun, on the island of Kos"
+  ]
+ ],
+ "summary": "Hemera is the Greek personification of day. In Hesiod she is a daughter of Erebus and Nyx who passes Night at the threshold of Tartarus; she was often identified with Eos, and had a small shrine on Kos.",
+ "notes": [
+  "The article gives Eos as the mother of Memnon in Hesiod and Hemera as his mother in Pausanias; both are kept apart."
+ ]
+}

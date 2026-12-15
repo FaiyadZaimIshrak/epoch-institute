@@ -1,0 +1,67 @@
+{
+  "name": "Aesyetes",
+  "tradition": "greek",
+  "rank": "mortal",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Aesyetes was a Trojan whose tomb gave a lookout over the Greek camp in the Trojan War.",
+  "info": "Aesyetes is a Trojan hero of Greek mythology, father of Alcathous in the Iliad, whose tomb served as the vantage point from which Polites scouted the Greek camp.",
+  "facts": {
+    "domains": "Trojan hero",
+    "symbols": "",
+    "parents": "",
+    "consorts": "Cleomestra (in Dictys Cretensis)",
+    "children": "Alcathous; Assaracus and Antenor (in Dictys Cretensis); Ucalegon (in Eustathius)",
+    "centres": "Tomb used as a lookout",
+    "equivalents": ""
+  },
+  "t": [
+    "Aesyetes was a Trojan hero and father of Alcathous in the Iliad.",
+    "His tomb was the lookout of Polites, son of Priam."
+  ],
+  "dyk": "According to Eustathius, the owner of the tomb and the father of Alcathous were two different men.",
+  "sections": {
+    "who": "<p>Aesyetes (Greek Αἰσυήτης, \"the ruler\", \"the prince\" or \"the chief\") was a Trojan hero and the father of Alcathous in the Iliad. His tomb was the vantage point which Polites, son of Priam, used to scout the Greek camp during the Trojan War.</p>",
+    "family": "<p>In the Iliad Aesyetes is the father of Alcathous. In the account of Dictys Cretensis he was also the father of Assaracus and Antenor by Cleomestra. According to Eustathius, the owner of the tomb and the father of Alcathous were two separate people, the latter being younger and a son of Antenor, while the older Aesyetes was the father of Ucalegon.</p>"
+  },
+  "relations": [
+    [
+      "Alcathous",
+      "child",
+      "Iliad",
+      "father of Alcathous in the Iliad"
+    ],
+    [
+      "Assaracus",
+      "child",
+      "Dictys Cretensis; not the king of Troy unless the article says so",
+      "he was also given as the father of Assaracus and Antenor by Cleomestra"
+    ],
+    [
+      "Antenor",
+      "child",
+      "Dictys Cretensis",
+      "he was also given as the father of Assaracus and Antenor by Cleomestra"
+    ],
+    [
+      "Cleomestra",
+      "spouse",
+      "Dictys Cretensis",
+      "the father of Assaracus and Antenor by Cleomestra"
+    ],
+    [
+      "Ucalegon",
+      "child",
+      "Eustathius (the older Aesyetes)",
+      "The older Aesyetes was father of Ucalegon"
+    ]
+  ],
+  "summary": "Aesyetes is a Trojan hero named in the Iliad as father of Alcathous. His tomb served Polites as a lookout in the Trojan War. Dictys Cretensis gives him other sons, and Eustathius distinguishes an older and a younger Aesyetes.",
+  "notes": [
+    "Eustathius splits Aesyetes into two men; the Iliad and Dictys Cretensis versions differ on his children. Assaracus here is the son named by Dictys, which may not be the Trojan king Assaracus of the Acallaris page; the article does not say."
+  ]
+}

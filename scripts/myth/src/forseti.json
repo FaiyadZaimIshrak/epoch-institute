@@ -1,0 +1,59 @@
+{
+ "name": "Forseti",
+ "tradition": "norse",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Forseti was the Norse god of justice; everyone who came before him left reconciled.",
+ "info": "Forseti is the Norse god of justice and reconciliation, son of Baldr and Nanna, whose hall Glitnir is the seat of justice; he is generally identified with Fosite, a god of the Frisians.",
+ "facts": {
+  "domains": "justice; reconciliation",
+  "symbols": "a golden axe (Frisian legend)",
+  "parents": "Baldr; Nanna",
+  "consorts": "",
+  "children": "",
+  "centres": "Glitnir (his hall); Fositesland, the island of Heligoland; Forsetlund, Norway",
+  "equivalents": "Fosite (Frisian)"
+ },
+ "t": [
+  "Snorri calls Forseti the son of Baldr and Nanna, with the best of courts, where all leave reconciled.",
+  "He is generally identified with Fosite, a Frisian god worshipped on an island with a holy spring."
+ ],
+ "dyk": "Alcuin's Life of St. Willebrord says the saint defiled the holy spring of Fosite by baptizing people in it and killing a cow there.",
+ "sections": {
+  "who": "<p>Forseti is the Norse god of justice and reconciliation, and his name means \"the presiding one\". He is generally identified with Fosite, a god of the Frisians. In the Prose Edda Snorri Sturluson says his is the best of courts, and that all those who come before him leave reconciled; this suggests skill in mediation, in contrast to Týr, who is not called a reconciler of men. Jan de Vries points out, however, that the only basis for linking Forseti with justice seems to be his name.</p>",
+  "family": "<p>According to Snorri Sturluson in the Prose Edda, Forseti is the son of Baldr and Nanna. His hall Glitnir is also a place where Baldr lived. The stories of Baldr and Forseti may have been mixed with legends of king Guðmundr and his son Höfundr, \"the judge\", who lived on Glæsisvellir.</p>",
+  "stories": "",
+  "worship": "<p>The first part of the farm name Forsetlund (Old Norse Forsetalundr) in the parish of Onsøy in eastern Norway seems to be the genitive of Forseti, offering evidence he was worshipped there. Alcuin's Life of St. Willebrord tells of an island between Frisia and Denmark sacred to Fosite and called Fositesland. A holy spring there had to be drawn from in silence; Willebrord baptised people in it and killed a cow there. Altfrid tells the same of St. Liudger, and Adam of Bremen says the island was Heligoland.</p>",
+  "depiction": "<p>A late-medieval legend says that when Charlemagne demanded that twelve Frisian law-speakers recite their laws, a thirteenth man with a golden axe on his shoulder appeared, steered their boat to land, taught them the laws and vanished. A spring rose where the axe landed. The stranger and the spring have traditionally been identified with Fosite and his holy spring, though this has not met with universal acceptance.</p>",
+  "legacy": "<p>Jacob Grimm took Forseti to be the older form of the name and later derived it from fors, a \"whirling stream\", while others think Fosite is older and Forseti a folk etymology. The German neofolk band Forseti named itself after the god, and in the 2002 game Age of Mythology he is one of nine minor gods Norse players can worship.</p>"
+ },
+ "relations": [
+  [
+   "Baldr",
+   "parent",
+   "Prose Edda",
+   "Forseti is the son of Baldr and Nanna."
+  ],
+  [
+   "Nanna",
+   "parent",
+   "Prose Edda",
+   "Forseti is the son of Baldr and Nanna."
+  ],
+  [
+   "Fosite",
+   "identified-with",
+   "Frisian god",
+   "He is generally identified with Fosite, a god of the Frisians."
+  ]
+ ],
+ "summary": "Forseti is the Norse god of justice and reconciliation, son of Baldr and Nanna, whose court sends all away reconciled. He is generally identified with Fosite, worshipped by the Frisians on an island with a holy spring.",
+ "notes": [
+  "The article says the only basis for linking Forseti with justice may be his name (de Vries). No desc file."
+ ]
+}

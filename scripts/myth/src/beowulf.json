@@ -1,0 +1,89 @@
+{
+  "name": "Beowulf",
+  "tradition": "norse",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": false,
+  "kid": "Beowulf was a hero of the Geats who fought the monster Grendel and later a dragon.",
+  "info": "Beowulf is a Geatish hero of the Old English epic poem of that name, who defeats the monster Grendel and Grendel's mother, rules the Geats for fifty years and dies killing a dragon.",
+  "facts": {
+    "domains": "hero of the Geats; slayer of monsters",
+    "symbols": "",
+    "parents": "Ecgþeow (son of); a daughter of King Hreðel (mother)",
+    "consorts": "",
+    "children": "",
+    "centres": "Geatland",
+    "equivalents": "perhaps a continuation of the god Beow (Klaeber)"
+  },
+  "t": [
+    "Beowulf is a Geatish hero who sails to Zealand to help King Hroðgar against the monster Grendel.",
+    "After ruling the Geats for 50 years he is mortally wounded killing a dragon and names Wiglaf his heir.",
+    "Scholars have proposed several meanings for his name, among them \"bee-wolf\", \"war wolf\" and \"woodpecker\"."
+  ],
+  "dyk": "Frederick Klaeber saw Beowulf as a continuation of the mythological character Beow, so that the fight with Grendel stands for the spring struggle against the sea.",
+  "sections": {
+    "who": "<p>Beowulf is a Geatish hero in the eponymous epic poem, one of the oldest surviving pieces of English literature. He belongs to the people of the Wederas, or \"Weather-Geats\", a clan of the Geats. Several origins for the name have been proposed: Henry Sweet read it as \"bee-wolf\", a kenning for \"bear\"; Walter William Skeat as a term for \"woodpecker\"; and the editors of Bosworth's dictionary as beado-wulf, \"war wolf\". Frederick Klaeber saw Beowulf as a continuation of the god Beow, and Leonard Neidorf argues that he was present in lost heroic cycles before the poem was composed.</p>",
+    "family": "<p>In the poem, Hrothgar says Beowulf was the son of Ecgþeow, a warrior of the Swedish Wægmundings, who had slain Heaðolaf of the Wulfings and, banished, took refuge among the Danes, where King Hroðgar paid the weregild. Ecgþeow served the Geatish king Hreðel and married his daughter; they had Beowulf, who grew up with the Geats.</p>",
+    "stories": "<p>In his youth Beowulf knew Breca the Bronding and engaged him in a swimming or rowing contest whose outcome is unclear. He was considered slothful or even cowardly as a youth. When King Hroðgar, his wife Wealhþeow and his court were terrorised by the monster Grendel, Beowulf sailed to Zealand with fourteen warriors to pay his father's debt. He tore off Grendel's arm with his bare hands, and Grendel fled to the bog and died. The next night Grendel's mother came to avenge her son. Beowulf descended into the bog and killed her with an enchanted giant sword taken from her lair.</p><p>Back in Geatland he took part in a raid against the Franks with his king Hygelac, who died in it, and Beowulf swam home in full armour. Queen Hygd offered him the throne but he declined in favour of the young prince Heardred. Heardred was killed in a Swedish invasion, and Beowulf became king and helped Eadgils to become king of Sweden. Onela's death, probably a historic event, is told in Scandinavian sources as the Battle on the Ice of Lake Vänern.</p><p>Beowulf ruled the Geats for 50 years, until a fire-breathing dragon terrorised the realm after a thief stole a golden cup from its hoard. Only his young Swedish relative Wiglaf dared join him; Beowulf's sword broke, but he killed the dragon with his dagger, mortally wounded by its poisonous bite. He named Wiglaf his heir with his last breaths. His body was burned on a funeral pyre and his ashes were buried in a barrow by the sea. The Geats said he was the kindest to his people and \"keenest to win fame\", a phrase that is two-edged.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Ecgþeow",
+      "parent",
+      "",
+      "Beowulf was the son of Ecgþeow"
+    ],
+    [
+      "Hygelac",
+      "servant-of",
+      "",
+      "against the Franks with his king Hygelac"
+    ],
+    [
+      "Hroðgar",
+      "companion",
+      "",
+      "The Danish king Hroðgar paid the weregild"
+    ],
+    [
+      "Breca",
+      "rival",
+      "",
+      "Beowulf knew Breca the Bronding and engaged him in a swimming or rowing contest"
+    ],
+    [
+      "Grendel",
+      "rival",
+      "",
+      "Beowulf fought back with his bare hands and tore off the beast's arm"
+    ],
+    [
+      "Grendel's mother",
+      "rival",
+      "",
+      "Grendel's mother arrived to avenge her son's death"
+    ],
+    [
+      "Wiglaf",
+      "companion",
+      "",
+      "only his young Swedish relative Wiglaf dared join him"
+    ]
+  ],
+  "summary": "Beowulf is the Geatish hero of the Old English epic that bears his name. He kills Grendel and Grendel's mother in Zealand, rules the Geats for fifty years and dies killing a dragon, with Wiglaf at his side.",
+  "notes": [
+    "The article says Heardred was killed and that Beowulf \"was proclaimed king (by Onela)\", which reads oddly beside its own account that Onela was the Swedish king Beowulf later fought; the page says only that Beowulf became king.",
+    "The article places Zealand and also says Geatland is West Götaland; the page uses Zealand and Geatland only.",
+    "The article contradicts itself slightly on Hygelac's raid, called \"a genuine historic event\" and described as part of the story; the page tells it as told.",
+    "The poem's own date is not given in the article, so span is empty. kids set false: the page is largely about monster killing.",
+    "Rank hero: the article calls him a legendary hero, with no worship; the article also says Klaeber treated him as continuing the god Beow, listed as identified-with with that version.",
+    "No desc file for this figure."
+  ]
+}

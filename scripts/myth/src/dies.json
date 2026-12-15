@@ -1,0 +1,101 @@
+{
+  "tradition": "roman",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "name": "Dies",
+  "rank": "goddess",
+  "kids": true,
+  "kid": "Dies was the Roman goddess who stood for the day.",
+  "info": "Dies was the personification of day in Roman mythology, the daughter of Chaos and Caligo and the counterpart of the Greek goddess Hemera.",
+  "facts": {
+    "domains": "day",
+    "symbols": "",
+    "parents": "Chaos and Caligo (mist)",
+    "consorts": "Aether (in Cicero and Hyginus)",
+    "children": "Caelus; Terra; Mare",
+    "centres": "",
+    "equivalents": "Hemera (Greek)"
+  },
+  "t": [
+    "Dies is the personification of day, the counterpart of Hemera.",
+    "Hyginus names her among the children of Chaos and Caligo."
+  ],
+  "dyk": "Her name goes back to the Proto-Indo-European root for the \"diurnal sky\", from which the day god *Dyeus also comes.",
+  "sections": {
+    "who": "<p>In Roman mythology Dies (Latin diēs, \"day\") was the personification of day. She was the daughter of Chaos and Caligo (mist), and the counterpart of the Greek goddess Hemera. The Latin noun diēs is based on the Proto-Italic accusative singular *dijēm, from the Proto-Indo-European root *dyeu-, denoting the \"diurnal sky\" or the \"brightness of the day\", in contrast to the darkness of night. The corresponding Proto-Indo-European day god is *Dyeus.</p>",
+    "family": "<p>According to the Roman mythographer Hyginus, Chaos and Caligo were the parents of Nox (Night), Dies, Erebus (Darkness) and Aether. Cicero says that Aether and Dies were the parents of Caelus (Sky). Hyginus says that, in addition to Caelus, Aether and Dies were also the parents of Terra (Earth) and Mare (Sea). Cicero also says that Dies and Caelus were the parents of Mercury, the Roman counterpart of Hermes.</p>",
+    "stories": "",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Chaos",
+      "parent",
+      "Hyginus",
+      "Chaos and Caligo were the parents of Nox (Night), Dies, Erebus (Darkness), and Aether"
+    ],
+    [
+      "Caligo",
+      "parent",
+      "Hyginus",
+      "Chaos and Caligo were the parents of Nox (Night), Dies, Erebus (Darkness), and Aether"
+    ],
+    [
+      "Nox",
+      "sibling",
+      "Hyginus",
+      "Chaos and Caligo were the parents of Nox (Night), Dies, Erebus (Darkness), and Aether"
+    ],
+    [
+      "Erebus",
+      "sibling",
+      "Hyginus",
+      "Chaos and Caligo were the parents of Nox (Night), Dies, Erebus (Darkness), and Aether"
+    ],
+    [
+      "Aether",
+      "sibling",
+      "Hyginus",
+      "Chaos and Caligo were the parents of Nox (Night), Dies, Erebus (Darkness), and Aether"
+    ],
+    [
+      "Aether",
+      "spouse",
+      "Cicero and Hyginus",
+      "Aether and Dies were the parents of Caelus (Sky)"
+    ],
+    [
+      "Caelus",
+      "child",
+      "Cicero and Hyginus",
+      "Aether and Dies were the parents of Caelus (Sky)"
+    ],
+    [
+      "Terra",
+      "child",
+      "Hyginus",
+      "Aether and Dies were also the parents of Terra (Earth), and Mare (Sea)"
+    ],
+    [
+      "Mare",
+      "child",
+      "Hyginus",
+      "Aether and Dies were also the parents of Terra (Earth), and Mare (Sea)"
+    ],
+    [
+      "Hemera",
+      "identified-with",
+      "Greek counterpart",
+      "the counterpart of the Greek goddess Hemera"
+    ]
+  ],
+  "summary": "Dies is the Roman personification of day, daughter of Chaos and Caligo and counterpart of the Greek Hemera. With Aether she is the mother of Caelus, Terra and Mare in Cicero and Hyginus.",
+  "notes": [
+    "The article makes Aether both Dies' brother (Hyginus) and her partner (Cicero and Hyginus), kept as two relations. Mercury as son of Dies and Caelus (Cicero) is a grandchild line of Caelus, told in text only. No desc file."
+  ]
+}

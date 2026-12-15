@@ -1,0 +1,63 @@
+{
+ "name": "Erythraean Sibyl",
+ "tradition": "greek",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "The Erythraean Sibyl was a prophetess who served Apollo's oracle at Erythrae.",
+ "info": "The Erythraean Sibyl was the prophetess of classical antiquity presiding over the Apollonian oracle at Erythrae in Ionia, whose prophecies Christian writers read as foretelling Christ.",
+ "facts": {
+  "domains": "prophecy; the oracle at Erythrae",
+  "symbols": "prophecies written on leaves, as an acrostic",
+  "parents": "one Chaldean sibyl: Berossus and Erymanthe",
+  "consorts": "",
+  "children": "",
+  "centres": "Erythrae, Ionia",
+  "equivalents": ""
+ },
+ "t": [
+  "She presided over an oracle of Apollo at Erythrae, opposite Chios.",
+  "Her prophecies were said to be written on leaves forming an acrostic.",
+  "In Christian iconography she foretells the Redeemer."
+ ],
+ "dyk": "Her prophecies were written on leaves arranged so that their initial letters always formed a word.",
+ "sections": {
+  "who": "<p>The Erythraean Sibyl was the prophetess of classical antiquity presiding over the Apollonian oracle at Erythrae, a town in Ionia opposite Chios, built by Neleus, the son of Codrus. The word sibyl comes via Latin from the Greek sibylla, meaning prophetess. Sibyls gave answers whose value depended upon good questions, unlike prophets, who typically answered with responses indirectly related to the questions asked.</p>",
+  "family": "<p>Presumably there was more than one sibyl at Erythrae. One is recorded as having been named Herophile. At least one is said to have been from Chaldea, the daughter of Berossus, who wrote the Chaldean history, and Erymanthe.</p>",
+  "stories": "<p>Apollodorus of Erythrae says that one who was his own countrywoman predicted the Trojan War and prophesied to the Greeks both that Troy would be destroyed and that Homer would write falsehoods.</p>",
+  "worship": "<p>The prophecies of the Erythraean Sibyl were written on leaves, arranged so that the initial letters of the leaves always formed a word; the term acrostic has been applied to them.</p>",
+  "depiction": "<p>In Christian iconography she is credited with prophesying the coming of the Redeemer, in an acrostic whose initial letters spelled \"ΙΗΣΟΥΣ ΧΡΕΙΣΤΟΣ ΘΕΟΥ ΥΙΟΣ ΣΩΤΗΡ ΣΤΑΥΡΟΣ\" (\"Jesus Christ, God's Son, Savior, Cross\"). Examples were in mediaeval paintings in Salisbury Cathedral.</p>",
+  "legacy": "<p>She is believed to have made extremely precise statements regarding the coming of Christ.</p>"
+ },
+ "relations": [
+  [
+   "Berossus",
+   "parent",
+   "the Chaldean sibyl",
+   "being the daughter of Berossus (who wrote the Chaldean history) and Erymanthe"
+  ],
+  [
+   "Erymanthe",
+   "parent",
+   "the Chaldean sibyl",
+   "being the daughter of Berossus (who wrote the Chaldean history) and Erymanthe"
+  ],
+  [
+   "Apollo",
+   "servant-of",
+   "",
+   "presiding over the Apollonian oracle at Erythrae"
+  ]
+ ],
+ "summary": "The Erythraean Sibyl was a prophetess presiding over the oracle of Apollo at Erythrae in Ionia. Her prophecies, said to be written as an acrostic on leaves, were read by Christian writers as foretelling Christ.",
+ "notes": [
+  "Rank hero is a judgement: she is a figure of the stories with a tradition, not a deity. The article says there was presumably more than one sibyl at Erythrae; the page tells it so.",
+  "desc/erythraean-sibyl.txt adds that Michelangelo painted her on the Sistine Chapel ceiling and calls her legendary; the article does not say so, so the page leaves it out.",
+  "\"Believed to have made extremely precise statements\" is the article's own hedge, kept."
+ ],
+ "role": "seer"
+}

@@ -1,0 +1,85 @@
+{
+ "name": "Goibniu",
+ "tradition": "celtic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "told in medieval Irish texts and folklore",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Goibniu was the smith of the Irish gods and gave them feasts that kept them from sickness.",
+ "info": "Goibniu is the metalsmith of the Tuatha Dé Danann, believed to have been a smithing god and also associated with hospitality, with a name related to Welsh Gofannon and Gaulish Gobannus.",
+ "facts": {
+  "domains": "smithing; hospitality",
+  "symbols": "the cow Glas Gaibhnenn; a magic bridle in folklore",
+  "parents": "Esarg or Tuirbe Trágmar",
+  "consorts": "an unnamed wife",
+  "children": "",
+  "centres": "Doire-na-tuan; Sliabh an Iarainn (folklore)",
+  "equivalents": "Welsh Gofannon; Gaulish Gobannus (names related)"
+ },
+ "t": [
+  "He forged the weapons the Tuath Dé used against the Fomorians.",
+  "He made Nuada a silver arm.",
+  "His feast protects the Tuatha Dé from sickness and decay."
+ ],
+ "dyk": "A St Gall incantation invokes \"Goibniu's science\" against a thorn.",
+ "sections": {
+  "who": "<p>In Irish mythology Goibniu (Modern Irish Gaibhne) was the metalsmith of the Tuatha Dé Danann. He is believed to have been a smithing god and is also associated with hospitality. His name stems from a reconstructed Proto-Celtic form *Gobeniū or *Gobanniō, from the stem *goben- \"smith\", and is related to the Welsh Gofannon and the Gaulish Gobannus; Govannon, son of the goddess Dôn in Welsh mythology, may suggest a common origin.</p>",
+  "family": "<p>His father's name appears as Esarg or Tuirbe Trágmar, \"thrower of axes\". Goibniu is often grouped with his two brothers Credne the silversmith and Luchta the carpenter as the Trí Dée Dána (\"three gods of art\"), who forged the weapons the Tuath Dé used against the Fomorians; alternatively he is grouped with Credne and Dian Cecht the physician. He is explicitly named as the brother of Dian Cécht and Nuada in the Second Battle of Moytura. His unnamed wife was said to be buried in a cave at Drogheda.</p>",
+  "stories": "<p>When Nuada's arm is cut off in battle, Goibniu crafts him a new one of silver, whence he is Nuada Airgetlám, \"Nuada of the Silver Arm\". He also makes weapons for the gods. In the Lebor Gabála Érenn he is \"not impotent in smelting\" and dies, with Dian Cecht, of a \"painful plague\". In the Second Battle of Moytura he is speared by Brígh's son Ruadán, but removes the spear and kills Ruadán with it.</p><p>He also acts as a hospitaller who furnishes feasts for the gods. According to the Acallam na Senórach and Altram Tige Dá Medar, the feast of Goibniu was given to the warriors of the Tuatha Dé by Manannán to protect them from sickness and decay. He owns the Glas Gaibhnenn, the magical cow of abundance, and in surviving folklore a magical bridle for it. In the St Gall incantations he is invoked against thorns, literal or metaphorical.</p><p>He is believed to have appeared on earth as the Gobán Saor, a master craftsman, and as the enchanted smith Lon mac Liomtha. He may also be the same figure as Culann.</p>",
+  "worship": "<p>No cult as such is recorded, only his invocation in the St Gall incantation, where a charm laid in butter is smeared round the thorn.</p>",
+  "depiction": "",
+  "legacy": "<p>In Irish folklore several figures called Gavida and Gavigan are smiths who own the fabulous cow Glas Gaibhnenn and play a role in the birth of Lugh. In one tale Gavigan's cow is taken by Balor and returned only after Gavigan makes trees grow on Tory Island. In another Gavida is a smith and the brother of Mac Kineely (Cian) and Mac Samthainn. Gaibhlen is another smith of the Tuatha De with a gigantic cow, whose furnace at Doire-na-tuan melted the ore of the iron mountain Sliabh an Iarainn; a forge has stood there since.</p>"
+ },
+ "relations": [
+  [
+   "Esarg",
+   "parent",
+   "one of two names for his father",
+   "The name of his father appears as Esarg or Tuirbe Trágmar"
+  ],
+  [
+   "Tuirbe Trágmar",
+   "parent",
+   "one of two names for his father",
+   "The name of his father appears as Esarg or Tuirbe Trágmar"
+  ],
+  [
+   "Credne",
+   "sibling",
+   "",
+   "Goibniu is often grouped together with his two brothers Credne the silversmith and Luchta the carpenter"
+  ],
+  [
+   "Luchta",
+   "sibling",
+   "",
+   "Goibniu is often grouped together with his two brothers Credne the silversmith and Luchta the carpenter"
+  ],
+  [
+   "Dian Cécht",
+   "sibling",
+   "Second Battle of Moytura",
+   "He is explicitly named as the brother of Dian Cécht and Nuada in the Second Battle of Moytura"
+  ],
+  [
+   "Nuada",
+   "sibling",
+   "Second Battle of Moytura",
+   "He is explicitly named as the brother of Dian Cécht and Nuada in the Second Battle of Moytura"
+  ],
+  [
+   "Ruadán",
+   "rival",
+   "Second Battle of Moytura",
+   "During the Second Battle of Moytura, Goibniu is speared by Brígh's son Ruadán, but he removes the spear and kills Ruadán with it."
+  ]
+ ],
+ "summary": "Goibniu is the smith of the Tuatha Dé Danann in Irish mythology, who forged their weapons, made Nuada a silver arm and gave feasts that kept the gods from sickness. His name is related to Welsh Gofannon and Gaulish Gobannus.",
+ "notes": [
+  "Article calls Dian Cecht both a physician Goibniu's brother (Moytura) and an alternative member of the trio with Credne.",
+  "Article lists \"Brígh's son Ruadán\" without further family."
+ ]
+}

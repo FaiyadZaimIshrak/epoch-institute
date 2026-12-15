@@ -1,0 +1,60 @@
+{
+  "name": "Ilabrat",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the late 3rd millennium BCE, still worshipped in the 1st millennium BCE",
+  "start": -2200,
+  "end": null,
+  "circa": true,
+  "kids": true,
+  "kid": "Ilabrat was a Mesopotamian god who carried messages for Anu, the god of the sky.",
+  "info": "Ilabrat was a Mesopotamian god, regarded in some cases as the sukkal, or attendant and messenger, of the sky god Anu, who was also worshipped as a family god and, in Old Assyrian sources, as an independent deity.",
+  "facts": {
+    "domains": "attendant and messenger of the gods; family god; arbiter of personal conflicts",
+    "symbols": "the constellation Orion (Sipazianna); a golden sun disc offering",
+    "parents": "",
+    "consorts": "",
+    "children": "",
+    "centres": "Larsa; Malgium; Mari; Nerebtum; Assur; Kish and Babylon (possibly)",
+    "equivalents": "Ninshubur (possibly)"
+  },
+  "t": [
+    "Ilabrat was the sukkal, or divine attendant and messenger, of Anu.",
+    "His name may have been written with the logogram of Ninshubur, so the two are hard to tell apart.",
+    "He was worshipped as a family god in Babylonia and Assyria and appears in the myth of Adapa."
+  ],
+  "dyk": "A letter from Kanesh, an Old Assyrian trading colony in Anatolia, mentions a golden sun disc to be made there and delivered to Assur as a votive offering for Ilabrat.",
+  "sections": {
+    "who": "<p>Ilabrat was a Mesopotamian god who in some cases was regarded as the sukkal (attendant deity) of the sky god Anu. Evidence from the Old Assyrian period indicates that he could also be worshiped as an independent deity. Several etymologies of the name have been proposed, among them \"god of (the land/city) Iabrat\" (Ignace Gelb) and \"tutelary god of the simple people\" (Thorkild Jacobsen), but none is universally accepted. Some late lexical lists connect the element -labr with the Sumerian word labar, \"servant\", which led Frans Wiggermann to propose a Sumerian origin and an older form Nin-labrat. Ilabrat is usually male, but Grégoire Nicolet argues that in the northwest of Mesopotamia in the Old Babylonian period the deity was perceived as female at least at times.</p>",
+    "family": "<p>No parents, consorts or children are named. A gloss in the god list An = Anum might indicate that Ninshubur's name could be used as a logographic representation of Ilabrat's. Frans Wiggermann finds many examples in Akkadian texts of the second millennium BCE that treat Ninshubur as a masculine deity, while in the third millennium Ninshubur is invariably female. Joan Goodnick Westenholz also supports reading the male Ninshubur as Ilabrat, and Paul-Alain Beaulieu accepts it at least for personal names from Mari. In the late third millennium Ilabrat and Ninshubur most likely coexisted, though Old Babylonian sources at times equate them. In the first millennium BCE both, with a similar deity, Kakka, were overshadowed by Papsukkal.</p>",
+    "stories": "<p>In the myth of Adapa, Ilabrat is a servant of Anu and his master's informant about events on earth. He explains that Adapa is a mortal man who broke a wing of the personified South Wind, which was then unable to blow for seven days. Like Ninshubur, he could also act as the sukkal of the divine assembly. In an incantation from Ugarit, KTU 1.128, he is the messenger of the local god El, and in the babilili ritual, known from Hurro-Hittite texts from Hattusa, he is the sukkal of Pinikir, there identified with Ishtar and addressed as an \"Elamite goddess\".</p>",
+    "worship": "<p>Ilabrat was worshiped as a family god in Babylonia and Assyria, where he could be asked to act as a divine arbiter in personal conflicts or as a witness, in one case alongside the ghosts of ancestors. A man from Malgium called himself \"servant of Ilabrat and Ušmu\", and an Old Babylonian letter implores Ilabrat for help alongside Ninsianna. Because Ninshubur's name could stand for his, it is uncertain which cities were his cult centres; Larsa, Malgium, Mari, Nerebtum and later Kish and Babylon are named. A town called after Ilabrat existed near Nuzi, and he was apparently still worshiped in Assur, and in Babylon or Borsippa, after Papsukkal became the dominant messenger deity. Many names invoke him, such as Ibbi-Ilabrat, Ilabrat-bani and Šu-Ilabrat; at Sippar he is well attested in personal names but apparently had no formal cult.</p>",
+    "depiction": "<p>The constellation Orion, known in Mesopotamia as Sipazianna, \"the true shepherd of heaven\", was the astral symbol of Ilabrat, as of Ninshubur and Papsukkal. A bird possibly named after him, illabaramušen, which lived in mountainous environments according to Mesopotamian texts, was associated with Nergal.</p>",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Anu",
+      "servant-of",
+      "in some cases",
+      "regarded as the sukkal (attendant deity) of the sky god Anu"
+    ],
+    [
+      "Pinikir",
+      "servant-of",
+      "babilili ritual",
+      "Ilabrat appears as the sukkal of Pinikir"
+    ],
+    [
+      "El",
+      "servant-of",
+      "Ugarit, KTU 1.128",
+      "he acts as the messenger of the local god El"
+    ]
+  ],
+  "summary": "Ilabrat was a Mesopotamian god, in some cases the attendant and messenger of Anu, who was also worshipped as a family god and in Old Assyrian sources as an independent deity. His name may have been written like that of Ninshubur, which makes the two hard to tell apart.",
+  "notes": [
+    "The article's sources disagree on gender: usually male, possibly female in the northwest in the Old Babylonian period. The span rests on the article's \"late third millennium\" and its mention of the first millennium BCE; the start year is an approximation. No desc file exists."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "name": "Eric Anundsson",
+ "tradition": "norse",
+ "rank": "mortal",
+ "region": "Europe",
+ "span": "supposed to have reigned in the 9th century, between 867 and 883 according to Landnámabók",
+ "start": 867,
+ "end": 883,
+ "circa": true,
+ "kids": false,
+ "kid": "Eric Anundsson was a Swedish king in old sagas who fought King Harald Fairhair of Norway.",
+ "info": "Eric Anundsson is a king of Sweden known from the Norse sagas and king-lists, said to have ruled in the 9th century, who extended his rule over the Baltic and clashed with Harald Fairhair, though his historicity is doubtful.",
+ "facts": {
+  "domains": "kingship of Sweden; conquests round the Baltic Sea",
+  "symbols": "",
+  "parents": "Anund (Hervarar saga; Flateyjarbók)",
+  "consorts": "Ingigerd, daughter of Harald Fairhair (Flateyjarbók)",
+  "children": "Björn",
+  "centres": "Uppsala",
+  "equivalents": "Erik Weatherhat (identified with him by some older Swedish historians)"
+ },
+ "t": [
+  "Eric Anundsson is a king known from sagas written in the 13th and 14th centuries, with no near-contemporary evidence for his existence.",
+  "Snorri Sturluson tells that he conquered lands round the Baltic Sea but lost the contest with Harald Fairhair for the western lands.",
+  "The Flateyjarbók gives a different account in which he marries Harald Fairhair's daughter Ingigerd."
+ ],
+ "dyk": "In Heimskringla, the Norwegian king Harald Fairhair is lodged in a splendid new hall and Eric in the old one, and Eric kills his host Åke for pointing out the difference.",
+ "sections": {
+  "who": "<p>Eric Anundsson or Eymundsson was a Swedish king who supposedly ruled during the 9th century and whose historicity is uncertain. The Norse sagas describe him as successful in extending his realm over the Baltic Sea, but unsuccessful in his attempts at westward expansion. There is no near-contemporary evidence for his existence, the sources for his reign dating from the 13th and 14th centuries. These Icelandic sagas are generally not considered reliable sources for the periods and events they describe.</p>",
+  "family": "<p>Hervarar saga gives him as the son of Anund Uppsala, who ruled at Uppsala before him with his brother Björn, and says that he was succeeded by Björn, father of Eric the Victorious and Olof Björnsson. Snorri Sturluson calls him Eymundsson, but since the preceding king Anund is often identified with an Anund of the 840s, Anundsson is probably the correct form. In Harald Fairhair's saga, he was succeeded by his son Björn (III) Eriksson, who ruled the Swedes for 50 years. The Flateyjarbók of the late 14th century says that Anund ruled for at least 40 years and was succeeded by his son Eric, who ruled for 47 years and married Ingigerd, a daughter of Harald Fairhair. A saga about Harald Fairhair's skalds gives him the patronym Björnsson.</p>",
+  "stories": "<p>Thorgny Lawspeaker says in the saga of Olaf Haraldsson that Eric went out every summer on expeditions and conquered Finland, Kirjalaland, Courland, Estonia and the eastern countries around, and made earth-bulwarks and ramparts still to be seen.</p><p>According to Harald Fairhair's saga, Eric wanted to extend Sweden westwards and conquered Värmland and the land south of Svinesund, naming it West Götaland and placing Hrane Gautske as jarl. Harald Fairhair, arriving from Trondheim, was angry and made the people accept his rule. Åke, the most powerful man in Värmland, invited both kings and placed the Swedish king in the old hall and the Norwegian king in the new one. Eric drew his sword and slew Åke, and Harald chased Eric until he reached the wood dividing Värmland from Götaland, then killed the Swedish king's men in Värmland. Harald later invaded Götaland, where Hrane Gautske fell, and there were disturbances until Eric died ten years after Harald's ascension to power.</p><p>In the Flateyjarbók, Ingigerd was to be sacrificed to the gods, but her brother Halfdan the Black rescued her, which provoked long hostilities between Harald and Eric. The 18th-century historian Olov von Dalin held that Eric died young in the early 900s on a failed Viking raid in France.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>Older Swedish historians have identified Eric with Erik Weatherhat, who is mentioned in some medieval king-lists as the predecessor of Eric the Victorious, though Saxo Grammaticus identifies Erik Weatherhat with a son of the Viking Ragnar Lodbrok. The historian Curt Weibull characterised Eric as historically problematic and doubted that the Swedes had anything to do with Värmland or West Götaland in the late 9th century.</p>"
+ },
+ "relations": [
+  [
+   "Anund Uppsale",
+   "parent",
+   "Hervarar saga; the Flateyjarbók also gives Anund; not the Land Clearer",
+   "He is given as the son of Anund Uppsale in the Hervarar saga (13th century):"
+  ],
+  [
+   "Björn",
+   "child",
+   "Harald Fairhair's saga (Björn III Eriksson)",
+   "He was succeeded by his son Björn (III) Eriksson who ruled the Swedes for 50 years."
+  ],
+  [
+   "Ingigerd",
+   "spouse",
+   "Flateyjarbók",
+   "Eric married Ingigerd, a daughter of Harald Fairhair."
+  ],
+  [
+   "Harald Fairhair",
+   "rival",
+   "Heimskringla; Flateyjarbók",
+   "Eric also wanted to extend Sweden westwards"
+  ]
+ ],
+ "summary": "Eric Anundsson is a Swedish king known from sagas of the 13th and 14th centuries, supposed to have ruled in the 9th century. The sagas credit him with conquests round the Baltic and a failed contest with Harald Fairhair for the western lands, but no near-contemporary evidence for him survives.",
+ "notes": [
+  "The article spells the father Anund Uppsale, whom it also (differently) dates to the 840s; the page of Anund (Bröt-Anund, mid-seventh century) is a different king, so the relation is marked \"not the Land Clearer\".",
+  "The article gives two accounts of Eric's age and reign (Snorri; Flateyjarbók; Dalin) that disagree with each other, and the king-lists differ on his father and brother; each is attributed.",
+  "The article calls him semi-legendary in its first sentence; the checker bans the word \"legendary\", so the page says that he is known from sagas and his historicity is doubtful.",
+  "The article says Eymundsson (Snorri) against Anundsson (probably correct).",
+  "Dalin's account is unusual (died in the early 900s, young); the article reports it without comment."
+ ],
+ "was": "hero"
+}

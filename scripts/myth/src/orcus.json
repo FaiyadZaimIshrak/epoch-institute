@@ -1,0 +1,39 @@
+{
+ "name": "Orcus",
+ "tradition": "roman",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null, "end": null,
+ "circa": false,
+ "kids": true, "kid": "Orcus was a Roman god of the underworld, whose name also meant death itself.",
+ "info": "Orcus was a god of the underworld in Roman mythology, a punisher of the wicked whose name also stood for death and the underworld, and who in time merged with Dis Pater and Pluto.",
+ "facts": {
+  "domains": "the underworld; death; punishment of perjurers",
+  "symbols": "devouring jaws; the door of Orcus",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "temple on the Palatine Hill (regarded as apocryphal)",
+  "equivalents": "Pluto; Dis Pater; Hades; Charun; Mantus (as Dis Pater)"
+ },
+ "t": ["Orcus was a god of the underworld whose name was also used for death and for the underworld itself.", "There is almost no evidence that he ever received worship, though his name was everywhere in Latin.", "His name lies behind the Italian orco and the French ogre, and Tolkien's orcs."],
+ "dyk": "Plautus's characters take their leave with \"we shall meet at Orcus\", and to settle accounts with Orcus was a proverb for facing death.",
+ "sections": {
+  "who": "<p>Orcus was a god of the underworld in Roman mythology. As with Hades, the name of the god was also used for the underworld itself. His origins are disputed: some scholars regard him as a native Roman underworld deity, others as derived from Etruscan or Greek tradition, his name being borrowed from the near-homophone Horkos, the son of Eris who punished broken oaths. This association led ancient scholars to describe Orcus himself as a punisher of perjurers. In poetry he is the god who actually executes death, the \"pale Orcus\" of the Georgics, in contrast to Dis Pater, who was conceived rather as the prince of the underworld. In time his figure merged with those of Dis Pater and Pluto.</p>",
+  "family": "<p>From the earliest literary period Orcus was identified with the Greek god of the Underworld: the Euhemerus of Ennius states that \"Pluto is in Latin Dis pater; others call him Orcus\". Varro counted him among the di selecti, attributed to him the rape of Proserpina and made him brother of Jupiter and Neptune, transferring to him the genealogy of Pluto. Augustine summed the doctrine up as \"Dis pater, that is Orcus\". Among the demons in the train of the Etruscan Mantus, Charun, armed with a hammer, is the one whom late glossaries identify outright with Orcus.</p>",
+  "stories": "<p>In Hesiod, Horkos is the son of Eris, borne as a bane to those who swear false oaths, and the Erinyes attend his birth on the fifth day of the month. In the Georgics, Virgil makes the fifth day the birthday of \"pale Orcus and the Eumenides\". Ancient scholarship drew the connection in the opposite direction, making Orcus a god of oaths: the interpolated Servius attributes to Celsus the explanation that the souls of the dead swear in Orcus that they will not help against the Fates those of their own whom they have left behind in life. Virgil places the monsters of the underworld \"in the first jaws of Orcus\".</p>",
+  "worship": "<p>Few Roman divine names are as common in Latin as that of Orcus, yet there is almost no evidence that the god ever received worship. Votive dedications are extremely rare, and an epitaph from Naples with the formula Orco peregrino indicates only that the deceased died far from home. Festus preserves an ancient epithet, Quietalis, \"the god of rest\". Servius reports a festival held jointly for Orcus and Ceres, the \"wedding of Orcus\", which the pontiffs are said to have honoured with their presence; its antiquity is disputed. Wissowa assigned it to a matronal festival of wholly Greek character, and W. Warde Fowler saw in it \"simply the Greek marriage of Pluto and Proserpine\". The temple of Orcus said to have stood on the Palatine Hill is mentioned only in the Historia Augusta and is regarded as apocryphal. According to Richard Bernheimer, Orcus was chiefly worshipped in rural areas and had no official cult in the cities.</p>",
+  "depiction": "<p>A characteristic feature of the imagery attached to Orcus is the representation of the underworld as a devouring mouth. The stone that closed the mundus was \"the door of Orcus\", Plautus calls an ill-omened house a \"door of Orcus\", and Virgil speaks of the \"jaws of Orcus\", an image taken up by Lucretius, Apuleius and Arnobius. The demon Tuchulcha is frescoed in the Tomb of Orcus at Tarquinia, opened in 1869.</p>",
+  "legacy": "<p>From his association with death and the underworld, the name of Orcus came to be used for demons and other underworld monsters, particularly in Italian, where orco refers to a man-eating monster of fairy-tales; the French ogre, first attested in Charles Perrault's tales of 1697, is generally referred to the same Latin word. Boiardo's Orlando Innamorato describes the orco as a hideous tusked creature, and Ariosto's Orlando Furioso (1516) has a bestial, blind, tusk-faced one. Tolkien took the name of his orcs from the Old English word orc, \"evil spirit or bogey\", though he doubted that it was connected with the Latin. The Kuiper belt dwarf planet Orcus is named after the god, and has one known moon, Vanth.</p>"
+ },
+ "relations": [
+  ["Pluto", "identified-with", "Ennius", "Pluto is in Latin Dis pater; others call him Orcus"],
+  ["Dis Pater", "identified-with", "Augustine", "Dis pater, that is Orcus"],
+  ["Jupiter", "sibling", "Varro", "made him brother of Jupiter and Neptune"],
+  ["Neptune", "sibling", "Varro", "made him brother of Jupiter and Neptune"],
+  ["Charun", "identified-with", "late glossaries", "late glossaries identify outright with Orcus"]
+ ],
+ "summary": "Orcus was a Roman god of the underworld who executed death and punished the wicked, and whose name stood for death itself. Though his name was everywhere in Latin, there is almost no sign of his cult, and he merged with Dis Pater and Pluto.",
+ "notes": ["The article gives no dates for his cult, so span and years are empty.", "The article records that scholars disagree whether Orcus is native Roman, Etruscan or Greek in origin, and whether the name comes from Horkos or the other way round."]
+}

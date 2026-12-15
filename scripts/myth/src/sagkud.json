@@ -1,0 +1,66 @@
+{
+  "name": "Saĝkud",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the Early Dynastic period to the first millennium BCE",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Saĝkud was an old Mesopotamian god who may have been a tax collector or a warrior of the heavenly court.",
+  "info": "Saĝkud was a Mesopotamian god who might have been regarded as a divine tax collector or as a warrior deity, belonging to the court of Anu and attested from the Early Dynastic period.",
+  "facts": {
+    "domains": "tax collection (possibly); war (possibly)",
+    "symbols": "the stones pappardilû and engiša (in a ritual text)",
+    "parents": "",
+    "consorts": "Gula (suggested); Ninpamulesi (An = Anum)",
+    "children": "",
+    "centres": "Der; Bubê; Ur",
+    "equivalents": "Ninurta (association); Etallak (late copies of a god list)"
+  },
+  "t": [
+    "His name may mean \"he who collects first\" or \"he who collects best\".",
+    "He belonged to the court of Anu and is sometimes linked with Ninurta.",
+    "Whether the skwt of the Book of Amos is the same god is no longer universally accepted."
+  ],
+  "dyk": "An old theory tied him to the planet Saturn, but it rested on a faulty reading of a list of deities in Šurpu and is no longer accepted.",
+  "sections": {
+    "who": "<p>Saĝkud was a Mesopotamian god who might have been regarded as a divine tax collector or as a warrior deity. He is first attested in the Early Dynastic period and appears in many theophoric names from sites such as Lagash and later Sippar. In the first millennium BCE he was worshiped in Der and Bubê.</p><p>The name, written dSaĝ-kud in cuneiform, may be explained as \"he who collects first\" or \"he who collects best\". Other translations include \"tax collector\" and, in a metaphorical sense, \"shark\", \"cutthroat\" or \"head chopper\". Gebhard J. Selz counts him among deities who are divine representations of a profession, here that of a tax collector, while Ryan D. Winters suggests he functioned as a warrior god. An Old Babylonian seal calls him \"foremost in heaven and earth, wrapped in divine splendour\".</p>",
+    "family": "<p>Manfred Krebernik suggests that the goddess Gula, who appears after Saĝkud in the Early Dynastic god list from Abu Salabikh, might have been viewed as his wife; she is to be distinguished from the homophonous medicine goddess Gula. According to the god list An = Anum, the goddess Ninpamulesi was regarded as his wife; her name can be explained as \"the lady who sparkles red in the Pleiades\".</p><p>It is presumed that Saĝkud belonged to the court of Anu. An = Anum calls him \"zabbardabbû official of Anu\" or \"of heaven\", a title Krebernik explains as \"chamberlain\" or \"cupbearer\". Winters points out that its literal meaning, \"keeper of bronze\", possibly of bronze weapons, might give the post a military character.</p>",
+    "stories": "<p>A text describes him as the resident of a swamp; according to Krebernik most of the other figures in it are likely asakku demons. A text presumably pertaining to rites of the āšipu says that two kinds of stones used in magical rituals, pappardilû and engiša, were associated with him.</p>",
+    "worship": "<p>Saĝkud is already attested in texts from Early Dynastic Fara and Lagash, where he appears in a single theophoric name, Amar-Saĝkud (\"bull calf of Saĝkud\"). Ur-Saĝkud is known from the Ur III period, and many more names, among them Ibni-Saĝkud, Puzur-Saĝkud and Saĝkud-muballiṭ (all from Sippar), come from the Old Babylonian period. A temple dedicated to him existed in Ur during the reign of Rim-Sîn I, but its ceremonial name is not known.</p><p>In the Neo-Assyrian period a hypostasis of Saĝkud associated with the city of Bubê was worshiped in Der. Texts from the reign of Shamshi-Adad V indicate that during a campaign against Der, in 815 or 814 BCE, Assyrian troops carried away the statue of Saĝkud of Bubê with those of other local deities, such as Ištaran, Mār-bīti and Šarrat-Deri. Esarhaddon later returned them.</p>",
+    "depiction": "",
+    "legacy": "<p>It has been suggested that Sakkuth, mentioned in Amos 5:26, might be the same deity. The Masoretic Text vocalizes the name, written skwt in Hebrew, as sikkût, a hapax legomenon, and the conclusion that a deity is meant is not universally accepted. Riekele Borger showed that a Šurpu passage once used to support the identification was misread, and Manfred Krebernik accepts this. In a trilingual version of the Weidner god list from Ugarit the deity corresponding to Saĝkud is Anat in both the Ugaritic and Hurrian columns, but this is not taken to equate the two.</p>"
+  },
+  "relations": [
+    [
+      "Ninpamulesi",
+      "spouse",
+      "An = Anum",
+      "the goddess Ninpamulesi was regarded as Saĝkud's wife"
+    ],
+    [
+      "Anu",
+      "servant-of",
+      "",
+      "It is presumed that Saĝkud belonged to the court of Anu."
+    ],
+    [
+      "Ninurta",
+      "identified-with",
+      "only a single text directly equates them",
+      "An association between Saĝkud and Ninurta is also attested."
+    ],
+    [
+      "Etallak",
+      "identified-with",
+      "two late copies of the Weidner god list",
+      "Two late copies of this text equate him with the god Etallak"
+    ]
+  ],
+  "summary": "Saĝkud was a Mesopotamian god, perhaps a divine tax collector and perhaps a warrior, of the court of Anu. He is attested from the Early Dynastic period, and his statue stood in Der in the Neo-Assyrian period.",
+  "notes": [
+    "The article calls him \"he who collects first\" or \"best\" and lists other renderings; the equation with biblical Sakkuth is disputed."
+  ]
+}

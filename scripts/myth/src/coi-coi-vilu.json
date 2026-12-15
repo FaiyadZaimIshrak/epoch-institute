@@ -1,0 +1,54 @@
+{
+  "name": "Coi Coi-Vilu",
+  "tradition": "inca",
+  "rank": "god",
+  "region": "Americas",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Coi Coi-Vilu is the Mapuche snake who rules the sea and everything that lives in it.",
+  "info": "Coi Coi-Vilu, also Caicai-Vilu, is the Mapuche god of water and supreme ruler of the sea and its creatures, a snake central to the origin of the Chiloé Archipelago.",
+  "facts": {
+    "domains": "water; the sea; sea creatures",
+    "symbols": "the snake",
+    "parents": "Peripillan",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": ""
+  },
+  "t": [
+    "Coi Coi-Vilu is a Mapuche water god in the form of a snake.",
+    "In Chiloé some versions make the figure a goddess.",
+    "The snake was central to the origin of the Chiloé Archipelago."
+  ],
+  "dyk": "The name comes from Mapudungun Kaykayfilu: kaykay is a name and filu means \"snake\".",
+  "sections": {
+    "who": "<p>Coi Coi-Vilu (Caicai-Vilu, Cai Cai Vilu; Mapudungun Kaykayfilu, from kaykay, a name, and filu, \"snake\") is the Mapuche god of water, or goddess in some versions found in Chiloé. According to Mapuche myths, later also found in Chiloé, the figure is supreme ruler of the sea and of all sea-dwellers. This snake was a central figure in the origin of the Chiloean Archipelago.</p>",
+    "family": "<p>In Mapuche mythology Coi Coi-Vilu is the son of Peripillan, a Pillan. Some legends state that Coi Coi-Vilu is a parent of the mythical Trauco.</p>",
+    "stories": "",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>In popular culture, the Caicai rise to the ocean in the final shot of the trailer of Nahuel and the Magic Book, and Titan X, the main adversary of the second season of Monarch: Legacy of Monsters, is referred to as \"Co-Cai\".</p>"
+  },
+  "relations": [
+    [
+      "Peripillan",
+      "parent",
+      "",
+      "In Mapuche mythology, Coi Coi-Vilu is son of Peripillan (a Pillan)."
+    ],
+    [
+      "Trauco",
+      "child",
+      "some legends",
+      "Some legends state that it is a parent of the mythical Trauco."
+    ]
+  ],
+  "summary": "Coi Coi-Vilu is the Mapuche water god, a snake who rules the sea and its creatures and was central to the origin of the Chiloé Archipelago. In Mapuche myth the figure is the son of Peripillan, and some legends make it a parent of the Trauco.",
+  "notes": [
+    "The batch file files this under the inca tradition, though the article says Mapuche. The article calls the figure \"god\" and \"son\" while noting a goddess version in Chiloé. No desc file exists."
+  ]
+}

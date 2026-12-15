@@ -1,0 +1,39 @@
+{
+ "name": "Angitia",
+ "tradition": "italic",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "attested from the late 4th century BCE",
+ "start": -330, "end": null,
+ "circa": true,
+ "kids": true, "kid": "Angitia was a goddess of central Italy of snakes and healing who cured snakebites.",
+ "info": "Angitia was a goddess of the Marsi, the Paeligni and other Oscan-Umbrian peoples of central Italy, a healer and mistress of snakes claimed as ancestor by snake-charmers, later identified with Medea.",
+ "facts": {
+  "domains": "healing; snakes and snakebites; magic and herbal medicine",
+  "symbols": "snakes",
+  "parents": "Aeëtes (per Gnaeus Gellius)",
+  "consorts": "",
+  "children": "",
+  "centres": "Luco dei Marsi (Lucus Angitiae); the Fucine Lake",
+  "equivalents": "Medea (per Servius and Silius Italicus)"
+ },
+ "t": ["She was a goddess among the Marsi, the Paeligni and other Oscan-Umbrian peoples of central Italy.", "She was associated with snake-charmers, who claimed her as their ancestor.", "Ancient writers made her a Greek sorceress: a sister of Medea and Circe, or Medea herself."],
+ "dyk": "A dedication from Luco dei Marsi of the late 4th century BCE gives Angitia's name 'on behalf of the Marsic legions'.",
+ "sections": {
+  "who": "<p>Angitia was a goddess among the Marsi, the Paeligni and other Oscan-Umbrian peoples of central Italy. She was associated in antiquity with snake-charmers who claimed her as their ancestor. Roman interpretations probably obscure her Marsian significance. She lived in the area around the Fucine Lake and specialised in curing snakebites. As snakes were often associated with the healing arts in antiquity, she is believed to have been mainly a goddess of thaumaturgy, with powers of witchcraft, magic and medicine, a master of miraculous and herbal healing, especially of snakebites. She was also credited with a wide range of powers over snakes, including the power to kill them with a touch.</p>",
+  "family": "<p>Angitia's myths vary. According to Gnaeus Gellius (late 2nd century BCE), she was one of the three daughters of Aeëtes, along with Medea and Circe, two of the most famed sorceresses of Greek myth. According to Servius, Angitia was of Greek origin: the Marrubians gave her name to Medea, who, after leaving Colchis, came to Italy with Jason and taught the people the remedies. Silius Italicus identifies her as Medea. In the account of Gellius, Medea ended up in Italy, where her son ruled over the Marsi.</p>",
+  "stories": "",
+  "worship": "<p>Angitia is attested by inscriptions in the territory of the Marsi and elsewhere in the Central Apennines. She is named in three inscriptions from Luco dei Marsi, in antiquity known as Lucus Angitiae ('Sacred Grove of Angitia'). The earliest is a dedication to the goddess 'on behalf of the Marsic legions', dating to the late 4th century BCE. Her name also appears on a dedicatory cippus from Civita d'Antino, in the Umbrian Iguvine Tablets, and in inscriptions in the territories of the Paeligni, Vestini and Sabines. She is mentioned along with Angerona in one inscription, and in another her name appears in the plural. Another indicates that she had a temple and a treasury. The Romans derived her name from anguis, 'serpent', hence the form Anguitia.</p>",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  ["Aeëtes", "parent", "Gnaeus Gellius", "Angitia was one of the three daughters of Aeëtes, along with Medea and Circe"],
+  ["Medea", "sibling", "Gnaeus Gellius", "Angitia was one of the three daughters of Aeëtes, along with Medea and Circe"],
+  ["Circe", "sibling", "Gnaeus Gellius", "Angitia was one of the three daughters of Aeëtes, along with Medea and Circe"],
+  ["Medea", "identified-with", "Servius and Silius Italicus", "Silius Italicus identifies her as Medea."],
+  ["Angerona", "companion", "named together in one inscription", "She is mentioned along with Angerona in one inscription"]
+ ],
+ "summary": "Angitia was a goddess of the Marsi and other peoples of central Italy, a healer of snakebites claimed as ancestor by snake-charmers. Ancient writers made her a sister of Medea and Circe, or Medea herself. Inscriptions from Luco dei Marsi attest her from the late 4th century BCE.",
+ "notes": ["The article gives two versions: a sister of Medea and Circe (Gellius) and Medea herself (Servius, Silius Italicus); both are kept apart.", "The article writes the Marsi's name for Medea as 'Arigitia' in Servius's account; this is left out as a slip, and the text follows the surrounding sense. It also calls the people 'Marrubians', the form kept.", "desc/angitia.txt says nothing that the article contradicts; it adds only that the Romans linked her with the Marsi's reputation as healers."]
+}

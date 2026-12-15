@@ -1,0 +1,86 @@
+{
+ "name": "Ascanius",
+ "tradition": "greek",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "traditional reign 1176 to 1138 BCE",
+ "start": -1176,
+ "end": -1138,
+ "circa": false,
+ "kids": true,
+ "kid": "Ascanius was the son of the Trojan hero Aeneas and became first king of Alba Longa.",
+ "info": "Ascanius, also called Iulus, is the son of the Trojan hero Aeneas and a king of Alba Longa in legend, claimed as an ancestor by the gens Iulia, the family of Julius Caesar.",
+ "facts": {
+  "domains": "the kingship of Alba Longa; the ancestry of the Julian family",
+  "symbols": "",
+  "parents": "Aeneas and Creusa (or, in Livy, Aeneas and Lavinia)",
+  "consorts": "",
+  "children": "Silvius (in one version)",
+  "centres": "Lavinium; Alba Longa",
+  "equivalents": "Iulus (Virgil); Euryleon (Dionysius of Halicarnassus)"
+ },
+ "t": [
+  "Ascanius escaped burning Troy with his father Aeneas and his grandfather Anchises.",
+  "He founded Alba Longa and became its first king.",
+  "Under the name Iulus he was claimed as an ancestor by the family of Julius Caesar and Augustus."
+ ],
+ "dyk": "Virgil's line \"sic itur ad astra\", spoken by Apollo to Ascanius after his first kill, became proverbial.",
+ "sections": {
+  "who": "<p>Ascanius was a traditional king of Alba Longa (traditional reign 1176 to 1138 BCE) and the son of the Trojan hero Aeneas and of Creusa, daughter of Priam. He matters in Roman mythology for his family ties: as the son of Aeneas he stands as ancestor of the Roman people, and under his additional name Iulus he was claimed as the particular ancestor of the gens Iulia, the family of Julius Caesar, and so of the Julio-Claudian emperors. Some Roman genealogies also make him an ancestor of Romulus and Remus. He is a major character in Virgil's Aeneid.</p>",
+  "family": "<p>In Greek and Roman accounts Ascanius was the son of Aeneas and Creusa. After the Trojan War, as the city burned, Aeneas escaped to Latium in Italy with his father Anchises and his child Ascanius, though Creusa died in the escape. Livy mentions another legend in which Ascanius was the son of Aeneas and Lavinia, born in Latium. Aeneas was himself the son of the goddess Venus and the Trojan prince Anchises. Ascanius was succeeded by Silvius, who was either his younger brother or his son. Dionysius of Halicarnassus names a son of Ascanius called Julus.</p>",
+  "stories": "<p>According to Dionysius of Halicarnassus, Ascanius' original name was Euryleon, changed after his flight from Troy. Virgil gives the name Iulus or Julus. After the death of Aeneas, Ascanius became king of Lavinium, and the Etruscan king Mezentius besieged the city and made it pay yearly tribute. Ascanius later fell on Mezentius and his army unaware, defeated them and killed his son Lausus. Exactly thirty years after the founding of Lavinium he founded Alba Longa and became its first king, leaving Lavinia in charge of Lavinium. He died in the 28th year of his reign.</p><p>In the Aeneid, however, Mezentius and Lausus are killed by Aeneas, and Ascanius is a teenager with no war experience. Besieged by the Italians, he shoots Numanus, the husband of the youngest sister of Turnus. Apollo then says to him \"Macte nova virtute, puer: sic itur ad astra, dis genite et geniture deos\", a line that became proverbial. Before the shot Ascanius prays to Jupiter, \"Jupiter omnipotens, audacibus annue coeptis\", whose last words became the United States motto annuit coeptis. Afterwards Apollo orders the Trojans to keep Ascanius out of the war.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>Virgil popularised the name Iulus, and replacing the Greek name Ascanius with it linked the Julian family of Rome to earlier mythology. The emperor Augustus, who commissioned the work, could claim four major Olympian gods in his family tree (Jupiter, Juno, Venus and Mars) and encouraged his poets to stress his supposed descent from Aeneas.</p>"
+ },
+ "relations": [
+  [
+   "Aeneas",
+   "parent",
+   "",
+   "the son of the Trojan hero Aeneas and of Creusa, daughter of Priam"
+  ],
+  [
+   "Creusa",
+   "parent",
+   "",
+   "the son of the Trojan hero Aeneas and of Creusa, daughter of Priam"
+  ],
+  [
+   "Lavinia",
+   "parent",
+   "Livy",
+   "Ascanius may have been the son of Aeneas and Lavinia"
+  ],
+  [
+   "Silvius",
+   "child",
+   "one version",
+   "Ascanius was succeeded by Silvius, who was either his younger brother or his son."
+  ],
+  [
+   "Silvius",
+   "sibling",
+   "one version",
+   "Ascanius was succeeded by Silvius, who was either his younger brother or his son."
+  ],
+  [
+   "Mezentius",
+   "rival",
+   "",
+   "an Etruscan king named Mezentius took advantage of the occasion to besiege the city"
+  ],
+  [
+   "Julus",
+   "child",
+   "Dionysius of Halicarnassus",
+   "Dionysius however, identified Julus as a son of Ascanius"
+  ]
+ ],
+ "summary": "Ascanius is the son of Aeneas, a first king of Alba Longa in legend, and a major figure in Virgil's Aeneid. As Iulus he was claimed as the forebear of the gens Iulia, the family of Julius Caesar and Augustus.",
+ "notes": [
+  "desc/ascanius.txt says he left Lavinium and founded Alba Longa \"about thirty years later\"; the article says exactly thirty years after the founding of Lavinium. Consistent in sense; page follows the article.",
+  "desc says tradition made him ruler of Alba Longa; the article gives a traditional reign of 1176 to 1138 BCE and says he died in the 28th year of his reign.",
+  "Article: Dionysius makes Julus a son of Ascanius, while Virgil gives Iulus as another name for Ascanius; relation to Julus drawn only as child, version flagged."
+ ]
+}

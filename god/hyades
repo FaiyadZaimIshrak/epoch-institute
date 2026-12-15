@@ -1,0 +1,148 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Hyades in Greek Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The Hyades were a sisterhood of nymphs in Greek mythology who bring rain, said to have been changed by Zeus into the star cluster in the head of Taurus…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Hyades in Greek Mythology: Family, Stories and Worship">
+<meta property="og:description" content="The Hyades were a sisterhood of nymphs in Greek mythology who bring rain, said to have been changed by Zeus into the star cluster in the head of Taurus…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/hyades">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/hyades">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Hyades"}]},{"@type":"Article","headline":"Hyades","description":"The Hyades were a sisterhood of nymphs in Greek mythology who bring rain, said to have been changed by Zeus into the star cluster in the head of Taurus…","url":"https://the-epoch-institute.org/god/hyades","mainEntityOfPage":"https://the-epoch-institute.org/god/hyades","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Hyades","sameAs":["https://en.wikipedia.org/wiki/Hyades_(mythology)","https://www.wikidata.org/wiki/Q646049"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Hyades</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-H.png" alt="Hyades" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Spirit · <a href="/mythology/greek-mythology">Greek mythology</a></p>
+        <h1 class="profile-detail-name">Hyades</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">rain; a star cluster</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">star cluster in Taurus</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Atlas by Pleione or Aethra (in most tellings); Hyas and Boeotia (one version)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Nysiads; Lamides; Dodonides; nymphs of Naxos</span></div>
+        </div>
+        <p class="empire-meta">1 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Hyades were nymphs who bring rain; their name is popularly read as &quot;the rainy ones&quot;.</li><li>After their brother Hyas died in a hunting accident they wept, and Zeus turned them into a star cluster.</li><li>In some tellings they were the tutors of the infant Dionysus.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The Greeks believed that the rising and setting of the Hyades star cluster always accompanied rain.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>In Greek mythology the Hyades (Ancient Greek Hyades, popularly "rain-makers" or "the rainy ones") are a sisterhood of nymphs that bring rain. The name comes from the verb meaning "I fall as rain", though it probably derives from the word for swine. Their number varies from three in the earliest sources to fifteen in the late ones, and their names vary with the mythographer.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In most tellings the Hyades were daughters of Atlas, by either Pleione or Aethra, one of the Oceanids, and sisters of Hyas. One version gives their parents instead as Hyas and Boeotia. They are sisters to the Pleiades and the Hesperides. Thyone and Prodice were supposed to be daughters of Hyas by Aethra, and were added to the group of stars.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 294" width="416" height="294" role="group" aria-label="Relations of Hyades"><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l pt-alt" d="M168 125C199 125 199 49 230 49"/><path class="pt-l pt-alt" d="M168 163C199 163 199 49 230 49"/><path class="pt-l pt-alt" d="M168 223C199 223 199 49 230 49"/><path class="pt-l pt-alt" d="M168 261C199 261 199 49 230 49"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after most tellings</text><a class="pt-p" href="/god/atlas" data-id="atlas"><title>Atlas</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Atlas</text></a><text class="pt-v" x="0" y="105">after one of two mothers given for the daughters of Atlas</text><a class="pt-p pt-dim" href="/god/pleione" data-id="pleione"><title>Pleione</title><rect x="0" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="129">Pleione</text></a><a class="pt-p pt-dim" href="/god/aethra" data-id="aethra"><title>Aethra</title><rect x="0" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="167">Aethra</text></a><text class="pt-v" x="0" y="203">after one version</text><a class="pt-p pt-dim" href="/god/hyas" data-id="hyas"><title>Hyas</title><rect x="0" y="208" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="227">Hyas</text></a><g class="pt-p pt-x pt-dim" data-id="n:boeotia"><title>Boeotia</title><rect x="0" y="246" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="265">Boeotia</text></g><text class="pt-h" x="230" y="18">Hyades</text><a class="pt-p pt-me" href="/god/hyades" data-id="hyades"><title>Hyades</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Hyades</text></a><text class="pt-v" x="230" y="89">siblings</text><a class="pt-p pt-sib" href="/god/hyas" data-id="hyas"><title>Hyas</title><rect x="230" y="94" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="113">Hyas</text></a><g class="pt-p pt-x pt-sib" data-id="n:pleiades"><title>Pleiades</title><rect x="230" y="132" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="151">Pleiades</text></g><a class="pt-p pt-sib" href="/god/hesperides" data-id="hesperides"><title>Hesperides</title><rect x="230" y="170" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="189">Hesperides</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/dionysus">Dionysus<span>Companion of, after tutors of the infant god in some tellings</span></a></p></div><details class="pt-all"><summary>All 9 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> <a href="/god/atlas">Atlas</a> <span class="pt-all-v">after most tellings</span><q>The Hyades were daughters of Atlas (by either Pleione or Aethra, one of the Oceanids) and sisters of Hyas in most tellings</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/pleione">Pleione</a> <span class="pt-all-v">after one of two mothers given for the daughters of Atlas</span><q>The Hyades were daughters of Atlas (by either Pleione or Aethra, one of the Oceanids) and sisters of Hyas in most tellings</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/aethra">Aethra</a> <span class="pt-all-v">after one of two mothers given for the daughters of Atlas</span><q>The Hyades were daughters of Atlas (by either Pleione or Aethra, one of the Oceanids) and sisters of Hyas in most tellings</q></li><li><span class="pt-all-w">Sibling</span> <a href="/god/hyas">Hyas</a> <span class="pt-all-v">after most tellings</span><q>The Hyades were daughters of Atlas (by either Pleione or Aethra, one of the Oceanids) and sisters of Hyas in most tellings</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/hyas">Hyas</a> <span class="pt-all-v">after one version</span><q>although one version gives their parents as Hyas and Boeotia</q></li><li><span class="pt-all-w">Parent</span> Boeotia <span class="pt-all-v">after one version</span><q>although one version gives their parents as Hyas and Boeotia</q></li><li><span class="pt-all-w">Sibling</span> Pleiades<q>The Hyades are sisters to the Pleiades and the Hesperides.</q></li><li><span class="pt-all-w">Sibling</span> <a href="/god/hesperides">Hesperides</a><q>The Hyades are sisters to the Pleiades and the Hesperides.</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/dionysus">Dionysus</a> <span class="pt-all-v">after tutors of the infant god in some tellings</span><q>The Hyades also functioned as the tutors of Dionysus in some tellings of the latter's infancy</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>The main myth explains their collective name and their weepy raininess. After Hyas died in a hunting accident, his sisters (or daughters) the Hyades wept from grief, and Jupiter, or Zeus, changed them into the star cluster of the Hyades, set in the head of Taurus.</p><p>The Hyades also functioned as the tutors of Dionysus in some tellings of his infancy, and as such are equated with the Nysiads, the nymphs who also cared for him, and with other reputed nurses of the god: the Lamides, the Dodonides and the nymphs of Naxos. Some sources relate that they were subject to ageing, but Dionysus, to express his gratitude, asked Medea to restore their youth.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The Greeks linked the Hyades star cluster with rain, so the sisters of Hyas and the daughters of Ocean share a name with the constellation of the rainy ones. A well-studied open cluster in Taurus, the open cluster nearest Earth, is named after them. In Tennyson's poem, Ulysses recalls "the rainy Hyades" vexing the dim sea.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Hyades were rain-bringing nymphs, in most tellings daughters of Atlas and sisters of the Pleiades. After the death of their brother Hyas they wept, and Zeus set them in the sky as the star cluster in Taurus.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Greek mythology</p><p class="pt-more"><a href="/mythology/greek-mythology">Greek mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Hyades",slug="hyades",url="https://the-epoch-institute.org/god/hyades";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Hyades on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/hyades #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/hyades"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Hyades",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Hyades",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

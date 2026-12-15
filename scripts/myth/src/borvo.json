@@ -1,0 +1,66 @@
+{
+ "name": "Borvo",
+ "tradition": "celtic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Borvo was a Gaulish god of hot, healing springs, matched with Apollo.",
+ "info": "Borvo, also Bormo, was an ancient Celtic god of thermal and healing springs, known almost only from Latin votive inscriptions at Gallo-Roman spa sites and usually identified with Apollo.",
+ "facts": {
+  "domains": "thermal springs; healing",
+  "symbols": "a goblet; a money bag; a plate of fruit; a bubbling cup",
+  "parents": "",
+  "consorts": "Damona; Bormana (as Bormanus)",
+  "children": "",
+  "centres": "Bourbonne-les-Bains; Bourbon-Lancy; Entrains; Aix-les-Bains; Aix-en-Provence",
+  "equivalents": "Apollo; Hercules (at Aix-en-Provence)"
+ },
+ "t": [
+  "His name means \"hot spring\", from a Celtic root meaning \"boil, brew\".",
+  "Evidence for his worship is almost entirely epigraphic: Latin dedications at spa sites in Gaul.",
+  "Many place names, such as Bourbon and Worms, come from his name."
+ ],
+ "dyk": "Many place names tied to springs derive from Borvo or Bormo, among them Bourbon, Bormes and Worms.",
+ "sections": {
+  "who": "<p>Borvo, also Bormo, was an ancient Celtic god of thermal and healing springs. His cult is attested across a wide area of Roman Gaul and reached the northwest of the Iberian Peninsula. Under the interpretatio romana he was usually identified with Apollo, and at Aix-en-Provence with Hercules.</p><p>The Gaulish theonym Boruo means \"hot spring\" or \"warm source\", and comes from a Proto-Celtic root meaning \"boil, brew\". He is generally taken as a god of the warm, welling waters of thermal springs, which were held to be curative.</p>",
+  "family": "<p>His most frequent divine partner was the goddess Damona, whose name derives from a Celtic word for cattle and has been read as \"divine cow\". She is paired with him at Bourbonne-les-Bains and Bourbon-Lancy, and she also appears beside other gods and received dedications in her own right. Where the god bears the name Bormanus, as at Die and Aix-en-Diois, his partner is instead the goddess Bormana, who was also worshipped alone.</p>",
+  "stories": "",
+  "worship": "<p>The evidence is almost entirely epigraphic, in votive dedications, mostly on altars, set up at Gallo-Roman spa sites. The largest groups come from Bourbonne-les-Bains, in the territory of the Lingones, and from Bourbon-Lancy. The main centres lay in central and eastern Gaul, with further dedications from Entrains and Aix-les-Bains. Two altars from Caldas de Vizela carry the related name Bormanicus.</p><p>The place name Aquae Bormonis, entered on the Tabula Peutingeriana, is formed from the god's name. Whether it means Bourbon-Lancy or Bourbon-l'Archambault is disputed, though recent scholarship generally favours Bourbon-Lancy.</p>",
+  "depiction": "<p>Two figured images are known. A relief from Entrains shows him with a goblet, a money bag and a plate of fruit, features taken to mark a god of plenty and wealth. A relief from Vichy shows him seated naked on a rock, holding a cup from which liquid bubbles over.</p>",
+  "legacy": "<p>Many place names of settlements linked to springs derive from his name, among them Bourbon, Bourbonne, Boulbon, Bormes, Bourbriac, La Bourboule and Worms, as do the names of several small rivers in France.</p>"
+ },
+ "relations": [
+  [
+   "Damona",
+   "spouse",
+   "",
+   "His most frequent divine partner was the goddess Damona"
+  ],
+  [
+   "Bormana",
+   "spouse",
+   "where the god is called Bormanus",
+   "his partner is instead the goddess Bormana"
+  ],
+  [
+   "Apollo",
+   "identified-with",
+   "interpretatio romana, usual",
+   "he was usually identified with Apollo"
+  ],
+  [
+   "Hercules",
+   "identified-with",
+   "at Aix-en-Provence",
+   "at Aix-en-Provence instead with Hercules"
+  ]
+ ],
+ "summary": "Borvo was a Celtic god of thermal and healing springs worshipped across Roman Gaul, known almost only from Latin dedications at spa towns. He was usually identified with Apollo, and his partner was most often Damona.",
+ "notes": [
+  "No desc file for this batch."
+ ]
+}

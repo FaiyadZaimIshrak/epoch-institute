@@ -1,0 +1,85 @@
+{
+ "circa": false,
+ "span": "",
+ "start": null,
+ "end": null,
+ "name": "Dione",
+ "tradition": "greek",
+ "rank": "titan",
+ "region": "Europe",
+ "kids": true,
+ "kid": "Dione was a Greek goddess worshipped with Zeus at Dodona and the mother of Aphrodite in Homer.",
+ "info": "Dione is an oracular Greek goddess and Titaness, known from the fifth book of the Iliad as the mother of Aphrodite by Zeus, and worshipped as a consort of Zeus at the oracle of Dodona.",
+ "facts": {
+  "symbols": "",
+  "parents": "Gaia and Uranus (Apollodorus); an Oceanid (Hesiod)",
+  "consorts": "Zeus",
+  "children": "Aphrodite",
+  "centres": "Dodona; a sacred grove near Lepreon",
+  "equivalents": "sometimes called \"Dionaea\" for Aphrodite",
+  "domains": "oracles"
+ },
+ "t": [
+  "Dione is the mother of Aphrodite by Zeus in Homer's Iliad.",
+  "She was worshipped beside Zeus at the oracle of Dodona.",
+  "Her name is essentially the feminine of the genitive of Zeus."
+ ],
+ "dyk": "Her name means \"she-Zeus\", and a goddess named Di-u-ja found on Linear B tablets was considered by some scholars to be Dione.",
+ "sections": {
+  "who": "<p>Dione (Ancient Greek Diṓnē, \"she-Zeus\") is an oracular goddess and Titaness. She is primarily known from Book V of Homer's Iliad, where she tends to the wounds suffered by her daughter Aphrodite. In the stories she is either an Oceanid nymph, one of the daughters of Oceanus and Tethys, or the thirteenth Titan and a daughter of Gaia and Uranus. Her name is essentially the feminine of the genitive form of Zeus, Dios, \"of Zeus\". After Linear B was deciphered, a goddess named Di-u-ja was found in the tablets and considered by some scholars a female counterpart of Zeus identified with Dione.</p>",
+  "family": "<p>According to Homer, Dione lives on Olympus and is the mother of Aphrodite by Zeus; he gives no lineage for her. The mythographer Apollodorus makes her the thirteenth Titan, child of Gaia and Uranus, and also mother of Aphrodite by Zeus, but describes her as one of his adulterous partners, not a previous wife. Hesiod does not list her among the Titans nor make her Aphrodite's mother, saying Aphrodite was born from the genitals of Uranus; he does list a Dione among the Oceanids. Hyginus lists her among the children of Terra and Aether. Hesychius of Alexandria described her as the mother of Dionysus, as does one of the scholiasts on Pindar. Apollodorus also mentions a Nereid Dione, daughter of Nereus and Doris.</p>",
+  "stories": "<p>In Book V of the Iliad, Diomedes wounds Aphrodite in the hand as she tries to save her son Aeneas. Dione consoles her with examples of gods wounded by mortals, Ares bound by the Aloadae and Hera and Hades shot by Heracles, and warns that Diomedes risks his life by fighting the gods. She heals her wounds, and Zeus calls Aphrodite his daughter. Dione is also among the goddesses present at the birth of Apollo, when Hera was responsible for the prolonged labour.</p>",
+  "worship": "<p>By the time of Strabo (first century BCE), Dione was worshipped at a sacred grove near Lepreon on the west coast of the Peloponnesus. She was also worshipped as a consort at the temples of Zeus, particularly at his oracle at Dodona, which Herodotus called the oldest oracle in Greece. Some scholars propose that Dodona originally served as a cult centre of an earth goddess. Apollodorus of Athens described \"Dione\" as a regional epithet of Hera in Dodona.</p>",
+  "depiction": "<p>On the 2nd-century BCE frieze of the Great Altar of Pergamum, Dione is inscribed above her name in the cornice and appears in the eastern third of the north frieze, among the Olympian family of Aphrodite. She may also appear on the east pediment of the Parthenon.</p>",
+  "legacy": "<p>Because Aphrodite was her daughter, Aphrodite was sometimes called \"Dionaea\" and even \"Dione\".</p>"
+ },
+ "relations": [
+  [
+   "Gaia",
+   "parent",
+   "Apollodorus",
+   "child of Gaia (the Earth) and Uranus"
+  ],
+  [
+   "Uranus",
+   "parent",
+   "Apollodorus",
+   "child of Gaia (the Earth) and Uranus"
+  ],
+  [
+   "Oceanus",
+   "parent",
+   "Hesiod, as an Oceanid",
+   "He does include a Dione among his list of the 3,000 Oceanids, the daughters of Oceanus and Tethys"
+  ],
+  [
+   "Zeus",
+   "spouse",
+   "Homer",
+   "the mother of Aphrodite by Zeus"
+  ],
+  [
+   "Aphrodite",
+   "child",
+   "Homer and Apollodorus; not Hesiod",
+   "the mother of Aphrodite by Zeus"
+  ],
+  [
+   "Dionysus",
+   "child",
+   "Hesychius of Alexandria",
+   "described Dione as the mother of Dionysus"
+  ],
+  [
+   "Hera",
+   "identified-with",
+   "Apollodorus of Athens, at Dodona",
+   "described \"Dione\" as a regional epithet of Hera in Dodona"
+  ]
+ ],
+ "summary": "Dione is a Greek Titaness and oracular goddess, mother of Aphrodite by Zeus in Homer and worshipped beside him at Dodona. Apollodorus makes her the thirteenth Titan, while Hesiod lists a Dione only among the Oceanids and gives Aphrodite another birth.",
+ "notes": [
+  "The encyclopedia entry (desc) says Dione was worshipped with Zeus at Dodona, where she was his consort, and that she is Aphrodite's mother in Homer; the article agrees. The desc says she appears with Zeus on coins of the Epirote League; the article's text does not state this, so I used it only in legacy where the article says nothing on coins: this sentence should be checked or removed.",
+  "Her lineage differs: Homer gives none, Apollodorus Gaia and Uranus, Hesiod an Oceanid, Hyginus Terra and Aether."
+ ]
+}

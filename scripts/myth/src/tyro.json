@@ -1,0 +1,109 @@
+{
+ "tradition": "greek",
+ "region": "Europe",
+ "circa": false,
+ "name": "Tyro",
+ "rank": "hero",
+ "span": "",
+ "start": null,
+ "end": null,
+ "kids": false,
+ "kid": "Tyro was a princess of Elis who became queen of Iolcus and mother of Pelias and Neleus.",
+ "info": "In Greek mythology, Tyro was an Elean princess who became queen of Iolcus, the mother of Pelias and Neleus by Poseidon, and the grandmother of Jason through her son Aeson.",
+ "facts": {
+  "domains": "queen of Iolcus",
+  "symbols": "",
+  "parents": "Salmoneus and Alcidice",
+  "consorts": "Cretheus; Poseidon; Sisyphus",
+  "children": "Aeson; Pheres; Amythaon; Pelias; Neleus; Phalanna; two children by Sisyphus",
+  "centres": "Elis; Iolcus",
+  "equivalents": ""
+ },
+ "t": [
+  "Tyro was the daughter of King Salmoneus of Elis and the wife of her uncle King Cretheus of Iolcus.",
+  "Poseidon, disguised as the river god Enipeus whom she loved, fathered her twin sons Pelias and Neleus.",
+  "Her son Aeson was the father of Jason."
+ ],
+ "dyk": "Ezra Pound refers to Tyro in The Cantos, taking up her rape by Poseidon in Canto 2.",
+ "sections": {
+  "who": "<p>Tyro was an Elean princess of Greek mythology who became the queen of Iolcus. She is the mother, by Cretheus and by Poseidon, of sons whose lines lead to Jason, a central figure in the quest for the Golden Fleece.</p>",
+  "family": "<p>Tyro was the daughter of King Salmoneus of Elis and Alcidice, daughter of King Aleus of Arcadia. She married her uncle King Cretheus of Iolcus and had three sons, Aeson, Pheres and Amythaon, by him, and she also bore twin sons, Pelias and Neleus, to Poseidon. Aeson was the father of Jason. Tyro later married her paternal uncle Sisyphus and had two more children. In some accounts Tyro had a daughter named Phalanna, who gave her name to the city of Phalanna in Thessaly.</p>",
+  "stories": "<p>Tyro was married to her paternal uncle Cretheus but loved the river god Enipeus, who refused her advances. One day Poseidon, filled with lust for Tyro, disguised himself as Enipeus, and from their union were born Pelias and Neleus, twin boys. Tyro exposed her sons on a mountain to die, but a herdsman found and raised them as his own. When the twins reached adulthood they found Tyro and killed her stepmother Sidero for having mistreated their mother. Sidero hid at the temple of Hera but Pelias killed her anyway, violating the sanctity of the temple and causing Hera's undying hatred of him. This resulted in Hera's patronage of Jason and the Argonauts, since Pelias' half-brother Aeson was Jason's father.</p><p>Soon after, Tyro married Sisyphus, another paternal uncle, and had two children. Because it was said that their children would kill Salmoneus, Tyro killed them in order to save her father.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>Ezra Pound refers to Tyro in The Cantos. In Canto 2 he takes up her rape by Poseidon, and in Canto 74 he connects her to Alcmene, imprisoned in the world of the dead; in Canto 90 he sees her ascending, free now.</p>"
+ },
+ "relations": [
+  [
+   "Salmoneus",
+   "parent",
+   "",
+   "Tyro was the daughter of King Salmoneus of Elis and Alcidice"
+  ],
+  [
+   "Alcidice",
+   "parent",
+   "",
+   "Tyro was the daughter of King Salmoneus of Elis and Alcidice"
+  ],
+  [
+   "Cretheus",
+   "spouse",
+   "",
+   "She married her uncle King Cretheus of Iolcus"
+  ],
+  [
+   "Poseidon",
+   "spouse",
+   "by his disguise as Enipeus",
+   "also bore twin sons, Pelias and Neleus, to Poseidon"
+  ],
+  [
+   "Sisyphus",
+   "spouse",
+   "",
+   "Tyro later married her paternal uncle, Sisyphus"
+  ],
+  [
+   "Aeson",
+   "child",
+   "by Cretheus",
+   "three sons (Aeson, Pheres and Amythaon) by him"
+  ],
+  [
+   "Pheres",
+   "child",
+   "by Cretheus",
+   "three sons (Aeson, Pheres and Amythaon) by him"
+  ],
+  [
+   "Amythaon",
+   "child",
+   "by Cretheus",
+   "three sons (Aeson, Pheres and Amythaon) by him"
+  ],
+  [
+   "Pelias",
+   "child",
+   "by Poseidon",
+   "also bore twin sons, Pelias and Neleus, to Poseidon"
+  ],
+  [
+   "Neleus",
+   "child",
+   "by Poseidon",
+   "also bore twin sons, Pelias and Neleus, to Poseidon"
+  ],
+  [
+   "Phalanna",
+   "child",
+   "some accounts",
+   "In some accounts, Tyro had a daughter named Phalanna"
+  ]
+ ],
+ "summary": "Tyro is an Elean princess who became queen of Iolcus. She bore Aeson, Pheres and Amythaon to Cretheus, and the twins Pelias and Neleus to Poseidon, who had taken the form of the river god Enipeus. Her son Aeson was the father of Jason.",
+ "notes": [
+  "No desc file. The article says Tyro killed the two children by Sisyphus to save her father; set kids false because of the rape and killings. Salmoneus' brothers are not drawn (uncle relations).",
+  "The article says in the first Family paragraph that Tyro's husband Cretheus is her uncle, and in Mythology that Salmoneus is the brother of Athamas and Sisyphus; consistent."
+ ]
+}

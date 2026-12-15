@@ -1,0 +1,66 @@
+{
+  "tradition": "celtic",
+  "region": "Europe",
+  "name": "Llefelys",
+  "rank": "hero",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Llefelys was a king of Gaul in a Welsh tale, who told his brother how to beat three plagues.",
+  "info": "Llefelys is a character of Welsh mythology in the medieval tale Cyfranc Lludd a Llefelys, king of Gaul and brother of Lludd, king of Britain, whom he advises against three menaces.",
+  "facts": {
+    "domains": "king of Gaul (France); adviser",
+    "symbols": "",
+    "parents": "Beli",
+    "consorts": "the king's daughter of France",
+    "children": "",
+    "centres": "",
+    "equivalents": "possibly Cligueillus in Geoffrey of Monmouth"
+  },
+  "t": [
+    "In the tale Cyfranc Lludd a Llefelys he is king of Gaul and brother of Lludd, king of Britain.",
+    "He gives his brother solutions to three menaces: the Coraniaid, a scream and the vanishing of the court's provisions."
+  ],
+  "dyk": "The scream heard every May Eve came from two dragons fighting, which Lludd trapped and buried beneath Dinas Emrys.",
+  "sections": {
+    "who": "<p>Llefelys (Middle Welsh Llevelys, Lleuelys or Llefelis) is a character in Welsh mythology in the medieval Welsh tale Cyfranc Lludd a Llefelys. In the tale he is king of Gaul while his brother Lludd is king of Britain. The tale appears in the Red Book of Hergest and the White Book of Rhydderch, the texts from which the Mabinogion is drawn, and is embedded in various versions of the Brut y Brenhinedd, the Welsh adaptation of Geoffrey of Monmouth's Historia Regum Britanniae.</p>",
+    "family": "<p>In the Welsh Brut y Brenhinedd, Geoffrey's Heli son of Cligueillus becomes Beli son of Manogan, father of Lludd, Caswallawn and Nennwy, and Llefelys is added as a fourth son. Llefelys may have been derived from Cligueillus, who in Geoffrey is the father of Heli and grandfather of Lud, Cassibellaunus and Nennius; as such he may have been displaced from his position as Beli's father once the well-known Beli replaced Heli. Lludd helps Llefelys marry the king's daughter of France, and Llefelys becomes King of France.</p>",
+    "stories": "<p>When Britain is beset by three menaces, Lludd asks his brother's aid. The first is the Coraniaid, a mysterious people who can hear everything; Llefelys advises him to mix a potion of crushed insects that will destroy them. The second is a terrible scream heard every May Eve, which terrifies the people and makes pregnant women miscarry; Llefelys reveals that it comes from two dragons fighting, so Lludd must set a trap for them and bury them beneath Dinas Emrys. The third is the continual disappearance of the provisions of the king's court, caused by an enchanter who puts the court to sleep; Lludd must defeat him in combat. Lludd makes good use of his brother's advice and overcomes each obstacle.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>The \"short discussion of Lludd and Llefelys\" (ymarwar Llud a Llefelis) is mentioned in a poem called Ymarwar Llud Bychan from the Book of Taliesin, and the same phrase is repeated in a poem by Llywelyn Fardd. An alternate theory is that the name Llefelys is a compound whose first element derives from Lleu, a major figure in the Fourth Branch of the Mabinogi and counterpart to the Irish Lugh and the Gaulish god Lugus. Elements of the tale bear some similarity to the Irish story of Nuada and Lugh in Cath Maige Tuired.</p>"
+  },
+  "relations": [
+    [
+      "Beli",
+      "parent",
+      "Welsh Brut y Brenhinedd",
+      "Beli is the father of Lludd, Caswallawn, and Nennwy, and Llefelys is added as a fourth son"
+    ],
+    [
+      "Lludd",
+      "sibling",
+      "Cyfranc Lludd a Llefelys",
+      "Llefelys is king of Gaul while his brother Lludd is king of Britain"
+    ],
+    [
+      "Caswallawn",
+      "sibling",
+      "Welsh Brut y Brenhinedd",
+      "Beli is the father of Lludd, Caswallawn, and Nennwy, and Llefelys is added as a fourth son"
+    ],
+    [
+      "Nennwy",
+      "sibling",
+      "Welsh Brut y Brenhinedd",
+      "Beli is the father of Lludd, Caswallawn, and Nennwy, and Llefelys is added as a fourth son"
+    ]
+  ],
+  "summary": "Llefelys is king of Gaul and brother of Lludd, king of Britain, in the Welsh tale Cyfranc Lludd a Llefelys. He tells Lludd how to be rid of the Coraniaid, the scream of the two dragons and the enchanter who steals the court's provisions.",
+  "notes": [
+    "The article's first mention of Lludd as \"king of Britain\" uses Beli's inheritance; the Cligueillus link is a name derivation, not an identity, so the editor may drop the identified-with relation.",
+    "The article says Llefelys becomes \"King of France\" and elsewhere \"king of Gaul\"; both are printed."
+  ]
+}

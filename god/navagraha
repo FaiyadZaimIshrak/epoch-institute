@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Navagraha in Hindu Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The Navagraha, the nine planets, are nine heavenly bodies and deities who, according to Hinduism and Hindu mythology, influence human life on Earth: the…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Navagraha in Hindu Mythology: Family, Stories and Worship">
+<meta property="og:description" content="The Navagraha, the nine planets, are nine heavenly bodies and deities who, according to Hinduism and Hindu mythology, influence human life on Earth: the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/navagraha">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/navagraha">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Navagraha"}]},{"@type":"Article","headline":"Navagraha","description":"The Navagraha, the nine planets, are nine heavenly bodies and deities who, according to Hinduism and Hindu mythology, influence human life on Earth: the…","url":"https://the-epoch-institute.org/god/navagraha","mainEntityOfPage":"https://the-epoch-institute.org/god/navagraha","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Navagraha","sameAs":["https://en.wikipedia.org/wiki/Navagraha","https://www.wikidata.org/wiki/Q1078632"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Navagraha</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-N.png" alt="Navagraha" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/hindu-mythology">Hindu mythology</a></p>
+        <h1 class="profile-detail-name">Navagraha</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">the nine established by the 8th to 9th century CE; worshipped today</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">the planets; the days of the week; planetary influence on human life; eclipses (Rahu and Ketu)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">a chariot of seven horses (Surya); a ram (Mangala); the severed head and the headless torso with a serpent's tail (Rahu, Ketu)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">the nine Navagraha temples near Kumbakonam, Thanjavur district; the navagraha mandapa of Hindu temples</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">the seven classical planets of Babylonia and the Hellenistic world</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The nine are the Sun, the Moon, five planets and the Moon's nodes Rahu and Ketu, which are shadow planets with no physical body.</li><li>Most Hindu temples have a place for them, and a remedial ritual called Grahshanti is performed to ease their adverse effects.</li><li>The nine form the foundation of Jyotisha, Hindu astrology.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The seven days of the week in the Hindu calendar correspond with the seven classical planets, as in European culture.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>The Navagraha, Sanskrit for the nine planets, are nine heavenly bodies and deities that influence human life on Earth according to Hinduism and Hindu mythology. They are the Sun, the Moon, the planets Mercury, Venus, Mars, Jupiter and Saturn, and the two nodes of the Moon, Rahu and Ketu. The term graha means planet, or seizing, laying hold of. Most Hindu temples around the world have a designated place dedicated to their worship.</p><p>The Navagraha form the foundational planetary framework of Jyotisha, one of the six Vedanga. In Jyotisha each graha rules specific signs, governs particular domains of human life and presides over periods called dashas. Jupiter, Venus, Mercury and the waxing Moon are natural benefics; Mars, Saturn, Rahu and Ketu, and the Sun under certain conditions, are natural malefics.</p></div><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/surya">Surya<span>Companion of, after member of the nine</span></a><a href="/god/chandra">Chandra<span>Companion of, after member of the nine</span></a><a href="/god/mangala">Mangala<span>Companion of, after member of the nine</span></a><a href="/god/shani">Shani<span>Companion of, after member of the nine</span></a><a href="/god/rahu">Rahu<span>Companion of, after member of the nine</span></a><a href="/god/ketu">Ketu<span>Companion of, after member of the nine</span></a></p></div><details class="pt-all"><summary>All 6 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Companion</span> <a href="/god/surya">Surya</a> <span class="pt-all-v">after member of the nine</span><q>Surya is typically depicted standing or seated on a chariot drawn by seven horses</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/chandra">Chandra</a> <span class="pt-all-v">after member of the nine</span><q>Chandra rides a chariot pulled by an antelope or is depicted on a hare</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/mangala">Mangala</a> <span class="pt-all-v">after member of the nine</span><q>Mangala rides a ram and is shown with a red complexion</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/shani">Shani</a> <span class="pt-all-v">after member of the nine</span><q>Shani is depicted in dark blue or black</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/rahu">Rahu</a> <span class="pt-all-v">after member of the nine</span><q>Rahu as a severed head riding a chariot or lion</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/ketu">Ketu</a> <span class="pt-all-v">after member of the nine</span><q>Ketu as a headless torso with a serpent's tail</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>The Rigveda and the Atharvaveda mention the Sun, Moon and several stars as cosmic agents on earth, though they do not yet attest a group of nine planetary deities. The Atharvaveda refers to eclipse-causing demons, and the Chandogya Upanishad names Rahu as a shadow entity responsible for eclipses and meteors. The term graha in its astrological sense was not applied to the shadow entities until the later Mahabharata and Ramayana. Contact with Hellenistic culture and Babylonian astronomy changed Indian planetary thought, and after the third century CE Indian calendars adopted the seven-day week. Rahu and Ketu were integrated only gradually; by the 8th to 9th century CE they were firmly established as chaya grahas, shadow planets.</p><p>The story of Surya and Shani is preserved in several Puranas, including the Markandeya Purana, the Vaana Purana and the Vishnu Purana. The story of Brihaspati and Shukra is recounted in the Devi-Bhagawat Purana and the Mahabharat (Shanti Parva).</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Worship takes place at home and within temples. A temple's navagraha mandapa holds the nine deities installed with Surya at the centre and the other eight in the cardinal and intercardinal directions, with no two facing each other. Worshippers believe that circumambulating the Navagraha clockwise increases their positive influence and decreases the negative influence. A remedial ritual, Grahshanti, planetary pacification, is performed by a priest for the person concerned: it involves a ritual altar and kalasha, invoking the nine grahas, reciting their mantras and offering ghee, grains, sesame and specified woods through homa.</p><p>The best-known circuit comprises nine Shaiva shrines within roughly 100 km of Kumbakonam in Thanjavur district, each dedicated to one graha; the exception is Surya Kovil. The present buildings date to the Chola period. In South Indian Shaiva temples the nine stand in a row facing the main sanctum, and in North Indian temples they are carved on door lintels as guardians of the threshold. Their influence extends to Jainism and Buddhism, including Vajrayana ritual in the Newar valley of Nepal.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>Each graha has a distinctive iconography that developed in the early medieval period, with clear Hellenistic influence, and a colour, a vahana, a number of arms, a weapon and a direction. Surya is shown standing or seated on a chariot drawn by seven horses, holding lotus blossoms and wearing northern-style boots and armour. Chandra rides a chariot pulled by an antelope or is shown on a hare with a lotus. Mangala rides a ram, red in complexion, with a trident and mace. Shani is dark blue or black. Rahu and Ketu, the chaya grahas without physical bodies, are shown as serpentine or headless forms: Rahu as a severed head riding a chariot or lion, Ketu as a headless torso with a serpent's tail.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The Carnatic composer Muthuswami Dikshitar (1776–1835) composed the Navagraha Kritis, a prayer to each of the nine planets. The seven-day week of the Hindu calendar follows the seven classical planets, and the system of seven days originated in Babylonia and spread through the Hellenistic world. The Yavanajataka of 120–150 CE is often credited with standardising horoscopic astrology in India by joining Greco-Babylonian elements with the nakshatra system of timekeeping.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Navagraha are the nine planetary deities of Hinduism: the Sun, the Moon, five planets and the shadow planets Rahu and Ketu. They are the foundation of Hindu astrology and are worshipped in a mandapa of most temples and at a circuit of nine temples near Kumbakonam.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Hindu mythology</p><p class="pt-more"><a href="/mythology/hindu-mythology">Hindu mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Navagraha",slug="navagraha",url="https://the-epoch-institute.org/god/navagraha";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Navagraha on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/navagraha #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/navagraha"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Navagraha",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Navagraha",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

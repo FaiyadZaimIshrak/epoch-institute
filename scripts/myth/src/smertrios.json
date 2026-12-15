@@ -1,0 +1,61 @@
+{
+  "name": "Smertrios",
+  "tradition": "celtic",
+  "rank": "god",
+  "region": "Europe",
+  "span": "worshipped in Gaul and Noricum in Roman times",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Smertrios was a god of Gaul, shown on a pillar in Paris facing a snake.",
+  "info": "In Gallo-Roman religion, Smertrios or Smertrius was a god worshipped in Gaul and Noricum, equated with Mars in Roman times and shown on the Pillar of the Boatmen confronting a snake.",
+  "facts": {
+    "domains": "possibly provider (a title rather than a true name)",
+    "symbols": "snake; club or torch",
+    "parents": "",
+    "consorts": "Ancamna",
+    "children": "",
+    "centres": "Möhn near Trier; Grossbach",
+    "equivalents": "Mars; Hercules (modern identification)"
+  },
+  "t": [
+    "Smertrios was a god worshipped in Gaul and Noricum.",
+    "He was equated with Mars in Roman times.",
+    "The Pillar of the Boatmen in Paris shows him confronting a snake."
+  ],
+  "dyk": "The object Smertrius brandishes on the Pillar of the Boatmen is usually read as a club but rather resembles a torch or firebrand.",
+  "sections": {
+    "who": "<p>In Gallo-Roman religion, Smertrios or Smertrius was a god worshipped in Gaul and Noricum. In Roman times he was equated with Mars. His name contains the same root as that of the goddess Rosmerta and may mean \"The Purveyor\" or \"The Provider\", a title rather than a true name. Smertulitanus may be a variant name for the same god.</p>",
+    "family": "<p>At Möhn near Trier, a spring sanctuary was dedicated to Mars Smertrius and his consort Ancamna.</p>",
+    "stories": "",
+    "worship": "<p>At Möhn near Trier a spring sanctuary was dedicated to Mars Smertrius and his consort Ancamna. Coins found there indicate that there was a shrine before the Roman period. Another Treveran inscription links Mars and Smertrius. Smertrius is also known outside Gaul, for example on a fragmentary inscription at Grossbach in Austria.</p>",
+    "depiction": "<p>Smertrius is one of the Gaulish gods depicted on the Pillar of the Boatmen, discovered in Paris. He is shown as a well-muscled bearded man confronting a snake which rears up in front of him. The god brandishes an object which has usually been interpreted as a club but which rather resembles a torch or firebrand.</p>",
+    "legacy": "<p>The normal interpretation of the god's attribute as a club has led modern scholars to identify Smertrius with Hercules.</p>"
+  },
+  "relations": [
+    [
+      "Mars",
+      "identified-with",
+      "In Roman times",
+      "In Roman times he was equated with Mars."
+    ],
+    [
+      "Ancamna",
+      "spouse",
+      "at Möhn",
+      "a spring sanctuary was dedicated to Mars Smertrius and his consort Ancamna"
+    ],
+    [
+      "Hercules",
+      "identified-with",
+      "modern scholars, from the club",
+      "has led to the identification, by modern scholars, of Smertrius and Hercules"
+    ]
+  ],
+  "summary": "Smertrios, or Smertrius, was a god worshipped in Gaul and Noricum and equated with Mars in Roman times. He appears on the Pillar of the Boatmen in Paris and at a spring sanctuary near Trier shared with his consort Ancamna.",
+  "notes": [
+    "desc says he is thought a god of providence or protection and links his name with the Smertae of northern Scotland; the article gives only 'Purveyor' or 'Provider' and does not mention the Smertae. desc says the object is a club; the article says it rather resembles a torch or firebrand.",
+    "The tradition 'roman' comes from the batch file; the article calls it Gallo-Roman."
+  ]
+}

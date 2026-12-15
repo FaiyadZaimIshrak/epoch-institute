@@ -1,0 +1,66 @@
+{
+  "name": "Nabarbi",
+  "tradition": "mesopotamian",
+  "rank": "goddess",
+  "region": "Ancient Near East",
+  "span": "attested in Hurrian and Hittite sources and still in the Neo-Assyrian period",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Nabarbi was a Hurrian goddess, perhaps of pastures, worshiped near the Khabur river.",
+  "info": "Nabarbi or Nawarni was a Hurrian goddess possibly associated with pastures, one of the major deities of Hurrian religion, chiefly worshiped near the river Khabur, especially in Taite.",
+  "facts": {
+    "domains": "pastures (possibly); ritual purification",
+    "symbols": "",
+    "parents": "",
+    "consorts": "Tašmišu; Šuwaliyat (Hittite counterpart of Tašmišu)",
+    "children": "",
+    "centres": "Taite; Hattusa; Emar",
+    "equivalents": "Belet-Nagar (proposed)"
+  },
+  "t": [
+    "Nabarbi was one of the major deities of Hurrian religion, chiefly worshiped near the Khabur.",
+    "She was also received by the Hittites and into the local pantheon of Emar.",
+    "She was still invoked in Taite in the Neo-Assyrian period."
+  ],
+  "dyk": "Her name may mean \"she of the pasture\", and it is structurally similar to that of Kumarbi, \"he of Kumar\".",
+  "sections": {
+    "who": "<p>Nabarbi or Nawarni was a Hurrian goddess possibly associated with pastures. She was one of the major deities in Hurrian religion, and was chiefly worshiped in the proximity of the river Khabur, especially in Taite. She was also incorporated into the beliefs of the Hittites and into the local pantheon of Emar.</p><p>Alfonso Archi interprets her name as \"she of Nawar\", with the toponym derived from Hurrian naw, \"pasture\". Volkert Haas translates it as \"she of the pasture\" and suggests she might have been associated with cattle pastures. She also played a role in ritual purification, as indicated by the itkalzi rituals.</p>",
+    "family": "<p>Tašmišu was regarded as the husband of Nabarbi, as was Šuwaliyat, his Hittite counterpart. Volkert Haas argues that the pairing of Nabarbi and Šuwaliyat was based on their shared connection with vegetation, though Tašmišu had no connection to vegetation.</p><p>Piotr Taracha argues that Nabarbi was identical with the \"lady of Nagar\" attested in Mesopotamian sources from the Ur III period. Alfonso Archi does not consider Nagar and Nawar to be two spellings of the same toponym, but states it is possible she was identified both with the \"lady of Nagar\" and with Ḫabūrītum, a goddess associated with the river Khabur. An early view that Nabar might be a spelling of Nippur led to the proposal that she was related to Ninnibru, \"Lady of Nippur\".</p>",
+    "stories": "<p>In the kaluti (offering lists) dedicated to the circle of Ḫepat, Nabarbi occurs after Šauška's servants Ninatta and Kulitta, and before Shuwala and the dyad Uršui-Iškalli. A connection between her and Shuwala, tutelary goddess of Mardaman, is well attested. Worship of pairs of goddesses as dyads was a common feature of Hurrian religion. In some cases Nabarbi and Shuwala could be grouped with Ayu-Ikalti, the Hurrian form of the Mesopotamian goddess Aya.</p><p>An association between Nabarbi and Šauška is also attested. In some itkalzi (\"purification\") rituals they appear alongside the pairs Hutena and Hutellura, Ea and Damkina, and Ḫepat and Mušuni. One such text refers to \"water of Šauška and Nabarbi\", believed to have purifying qualities.</p>",
+    "worship": "<p>Alfonso Archi considers Nabarbi one of the \"principal deities\" of the Hurrian pantheon. Her cult center was Taite. She appears as one of the divine witnesses in the treaty between Shattiwaza of Mitanni and Šuppiluliuma I of the Hittite Empire, among figures such as Samanminuḫi, Partaḫi of Šuda, Šuruḫḫi, Shala, Bēlat-ekalli, Damkina and Išḫara. It is presumed that the selection of deities in this text was politically motivated.</p><p>From the Middle Hittite period onward the Hittites worshiped her in Hattusa, where she occurs in offering lists dedicated to the entourages of Ḫepat and Šauška. At Emar she occurs in a list of deities who received offerings during the local zukru festival as the 140th entry; she is absent from theophoric names, and there is no indication that a temple dedicated to her existed in the city. She continued to be worshiped in Taite in the Neo-Assyrian period: in a Tākultu ritual she appears alongside Kumarbi and Samnuha, in a version dated to the reign of Ashurbanipal.</p>",
+    "depiction": "<p>She is one of the Hurrian deities depicted in the Yazılıkaya sanctuary, where relief 51 represents her, placed after Allatu (Allani) and Išḫara and before Shalash. The identification is confirmed by an accompanying hieroglyphic Luwian inscription.</p>",
+    "legacy": "<p>It has been proposed that she was associated with the goddess Belet Nagar, linked to the Upper Mesopotamian city of Nagar. Her name has been compared structurally to that of Kumarbi, and the same argument has been used to restore a name in the Ugaritic myth Marriage of Nikkal and Yarikh as Ḫiriḫibi, \"he of the mountain Ḫiriḫ(i)\".</p>"
+  },
+  "relations": [
+    [
+      "Tašmišu",
+      "spouse",
+      "Hurro-Hittite tradition",
+      "Tašmišu was regarded as the husband of Nabarbi"
+    ],
+    [
+      "Šuwaliyat",
+      "spouse",
+      "Hittite counterpart of Tašmišu",
+      "as was Šuwaliyat, his Hittite counterpart"
+    ],
+    [
+      "Shuwala",
+      "companion",
+      "",
+      "A connection between her and Shuwala, who was the tutelary goddess of Mardaman, is well attested."
+    ],
+    [
+      "Šauška",
+      "companion",
+      "itkalzi purification rituals",
+      "An association between Nabarbi and Šauška is also attested."
+    ]
+  ],
+  "summary": "Nabarbi was a Hurrian goddess, possibly of pastures, worshiped chiefly near the Khabur and at Taite. The Hittites and the people of Emar took her up, and she was still invoked in Taite under Ashurbanipal.",
+  "notes": [
+    "Belet-Nagar as identical is only Taracha's proposal, which Archi does not accept in the same form."
+  ]
+}

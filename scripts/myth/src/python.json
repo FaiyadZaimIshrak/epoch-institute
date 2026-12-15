@@ -1,0 +1,68 @@
+{
+ "circa": false,
+ "span": "",
+ "start": null,
+ "end": null,
+ "name": "Python",
+ "tradition": "greek",
+ "rank": "being",
+ "region": "Europe",
+ "kids": true,
+ "kid": "Python was a huge serpent who guarded Delphi until the god Apollo killed it.",
+ "info": "Python was the serpent of Greek mythology that lived at Delphi, the centre of the Earth, and was killed by the god Apollo, who then took over its oracle.",
+ "facts": {
+  "symbols": "a serpent; a dragon",
+  "parents": "Gaia",
+  "consorts": "",
+  "children": "",
+  "centres": "Delphi",
+  "equivalents": "sometimes conflated with Typhon and Delphyne",
+  "domains": "the Delphic oracle; the earth"
+ },
+ "t": [
+  "Python was the serpent that lived at Delphi, believed by the Greeks to be the centre of the Earth.",
+  "Apollo killed it and took over its oracle.",
+  "The Pythian Games and the priestess called the Pythia take their names from the place Pytho."
+ ],
+ "dyk": "The Greeks explained the place name Pytho as coming from the rotting (puthein) of the slain serpent's corpse.",
+ "sections": {
+  "who": "<p>Python was the serpent, sometimes shown as a medieval-style dragon, living at the centre of the Earth, believed by the ancient Greeks to be at Delphi. He was killed by the god Apollo. Python, sometimes written Pytho, presided at the Delphic oracle, which existed in the cult centre of his mother, Gaia. Like many monsters, he was known as Gaia's son.</p>",
+  "family": "<p>Python is called a son of Gaia (\"Earth\"). Some sources confuse him with the serpentine monster Typhon, against whom Zeus fought, and others with the female dragon Delphyne.</p>",
+  "stories": "<p>Greeks considered Delphi the centre of the Earth, marked by the stone called the omphalos, or navel, which Python guarded. Python became the chthonic enemy of the later Olympian god Apollo, who slew it and took over its home and oracle.</p><p>In the Homeric Hymn to Apollo, the god searching for a place for his shrine reached Delphi, saw the Python, a bane to the people, killed it and declared himself the owner of the oracular shrine. Hyginus says that when Leto was pregnant by Zeus, Hera sent Python to pursue her through the lands to prevent the birth of Artemis and Apollo. At four days old, Apollo made for Mount Parnassus and killed Python with his arrows beside the rock cleft where the priestess sat on her tripod. An epigram of 159 BCE suggests that Python in particular meant to rape Leto. Clearchus of Soli wrote that as Python pursued them, Leto stepped on a stone and, holding Apollo, cried \"shoot, child\" to him.</p><p>Zeus ordered Apollo to purify himself for the sacrilege and instituted the Pythian Games, over which Apollo was to preside, as penance. The priestess of the oracle became known as the Pythia, after the place name Pytho, which the Greeks explained as named after the rotting of the serpent's corpse in the strength of Hyperion or Helios.</p>",
+  "worship": "<p>Python guarded the cult centre of Gaia at Delphi, the site of the Delphic oracle, which was among the most revered in the ancient Greek and Roman worlds. Python was the good daemon of the temple as it appears in Minoan religion, though represented as a dragon.</p>",
+  "depiction": "<p>Python is sometimes shown as a medieval-style dragon.</p>",
+  "legacy": "<p>Robert Graves read in the story the capture by Hellenes of a pre-Hellenic shrine, with funeral games instituted for the dead hero Python \"to placate local opinion at Delphi\"; the politics are described as conjectural. Erwin Rohde wrote that Python was an earth spirit conquered by Apollo and buried under the omphalos, a case of one god setting up his temple on the grave of another. The story has also been described as an allegory for the dispersal of the fogs and vapours that rise from ponds and marshes by the rays of the Sun, the arrows of Apollo.</p>"
+ },
+ "relations": [
+  [
+   "Gaia",
+   "parent",
+   "",
+   "Python was known as Gaia's son"
+  ],
+  [
+   "Apollo",
+   "rival",
+   "killed Python",
+   "He was killed by the god Apollo"
+  ],
+  [
+   "Typhon",
+   "identified-with",
+   "in some early accounts, according to Karl Kerenyi",
+   "in some early accounts Python is conflated with Typhon"
+  ],
+  [
+   "Delphyne",
+   "identified-with",
+   "in some sources",
+   "Other sources confuse him with the female dragon Delphyne"
+  ]
+ ],
+ "summary": "Python was the serpent of Delphi, a son of Gaia, who guarded the omphalos and the oracle until Apollo killed it and took over the shrine. The Pythian Games and the priestess Pythia take their names from it.",
+ "notes": [
+  "The article calls Python \"he\" and \"it\" and, in one passage, \"she\" (the good daemon of the temple); I used \"he\" or \"it\".",
+  "Versions differ on when and why Apollo killed Python: the Homeric Hymn, Hyginus (Hera sent it against Leto)."
+ ],
+ "role": "seer"
+}

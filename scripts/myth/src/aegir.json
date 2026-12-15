@@ -1,0 +1,79 @@
+{
+ "name": "Ægir",
+ "tradition": "norse",
+ "rank": "giant",
+ "region": "Europe",
+ "span": "attested in 10th-century skaldic poetry and the 13th-century Eddas",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Ægir was a Norse sea giant who threw feasts for the gods with ale that poured itself.",
+ "info": "Ægir is a jötunn and the personification of the sea in Norse mythology, host of the gods' feasts, brewer of ale, husband of the goddess Rán and father of nine daughters, the waves.",
+ "facts": {
+  "domains": "the sea; hospitality; brewing",
+  "symbols": "a great cauldron; glowing gold",
+  "parents": "Fornjót (Orkneyinga saga; Hversu Noregr byggðist)",
+  "consorts": "Rán",
+  "children": "nine daughters, the waves; possibly Gerðr",
+  "centres": "",
+  "equivalents": "Hlér; Gymir"
+ },
+ "t": [
+  "Ægir is a jötunn who personifies the sea and hosts the gods in his halls.",
+  "He and his wife Rán had nine daughters, personifications of the waves.",
+  "Sources call him Hlér or Gymir too, and scholars debate whether he is a god or a giant."
+ ],
+ "dyk": "The gold that lit Ægir's hall like fire is why skalds call gold \"the fire of Ægir\" or \"fire of the sea\".",
+ "sections": {
+  "who": "<p>In Norse mythology Ægir, whose name means \"sea\", is a jötunn and the personification of the sea. He is also called Hlér and Gymir. In the Old Norse record he hosts the gods in his halls and is associated with brewing ale. His name is also a skaldic noun for sea, so that a ship can be \"Ægir's horse\" and waves \"the daughters of Ægir\". The poems Grímnismál, Hymiskviða and Lokasenna, the Prose Edda and the Sonatorrek of Egill Skallagrímsson all mention him.</p>",
+  "family": "<p>Ægir and his wife, the goddess Rán, who also personified the sea, had nine daughters, the waves. Orkneyinga saga and Hversu Noregr byggðist make him one of the three sons of the jötunn king Fornjót, Hlér (\"sea\"), whom he called Ægir, Logi (\"fire\") and Kári (\"wind\"). The prose of Lokasenna and Skáldskaparmál say that Ægir is also known as Gymir, the father of the jötunn Gerðr, wife of the god Freyr; Gymir and Ægir may also be two figures who share a name. His servers at the feast are Fimafeng and Eldir.</p>",
+  "stories": "<p>In Hymiskviða the gods, thirsty after a hunt, find that Ægir has ample cauldrons. Odin tells him he will often prepare a feast for the Æsir. Ægir, annoyed, asks the god Thor to fetch a cauldron big enough to brew ale for all, and the god Týr names one far away, which sets the rest of the poem going.</p><p>In the prose introduction to Lokasenna Ægir hosts a feast with the great cauldron, with gold shimmering like firelight and ale that serves itself. Loki kills the server Fimafeng, is chased into the woods and returns to quarrel with the gods. In Skáldskaparmál Ægir attends a banquet and asks the god Bragi many questions, which Bragi answers with stories of the gods; Andy Orchard sees this as a possible inversion of Ægir's role as host.</p><p>Skáldskaparmál also explains the kenning \"fire of Ægir\": he lit his hall with glowing gold, and Rán had a net in which she caught everyone who went to sea. Danish chronicles tell of Hler and the giant Lae, who lived on the island of Leshø, and of the king Snyo, who was eaten to death by lice.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>The island Læsø (Old Norse Hlésey, \"Hlér's island\") and perhaps Lejre in Denmark are named after Hlér. Anthony Faulkes observes that Ægir is often called a god of the sea by modern writers but is nowhere called a god in the Prose Edda and appears in a list of jötnar. John Lindow finds the description as a jötunn questionable, since his wife Rán is listed among the Ásynjur. The mineral aegirine, first described in 1821, and the exoplanet Epsilon Eridani b, formally named Ægir, take his name, as do many ships.</p>"
+ },
+ "relations": [
+  [
+   "Rán",
+   "spouse",
+   "Skáldskaparmál; Sonatorrek",
+   "Ægir and his wife, the goddess Rán who also personified the sea"
+  ],
+  [
+   "Fornjót",
+   "parent",
+   "Orkneyinga saga; Hversu Noregr byggðist",
+   "the jötunn king Fornjót had three sons: Hlér ('sea'), whom he called Ægir, a second named Logi ('fire'), and a third called Kári ('wind')"
+  ],
+  [
+   "Logi",
+   "sibling",
+   "Orkneyinga saga; Hversu Noregr byggðist",
+   "the jötunn king Fornjót had three sons: Hlér ('sea'), whom he called Ægir, a second named Logi ('fire'), and a third called Kári ('wind')"
+  ],
+  [
+   "Kári",
+   "sibling",
+   "Orkneyinga saga; Hversu Noregr byggðist",
+   "the jötunn king Fornjót had three sons: Hlér ('sea'), whom he called Ægir, a second named Logi ('fire'), and a third called Kári ('wind')"
+  ],
+  [
+   "Gerðr",
+   "child",
+   "possibly, if Ægir is the same as Gymir",
+   "Ægir may also be the father of the beautiful jötunn Gerðr, wife of the god Freyr"
+  ],
+  [
+   "Loki",
+   "rival",
+   "Lokasenna",
+   "Loki murders Fimafeng, enraging the gods, who chase him out to the woods before returning to drink."
+  ]
+ ],
+ "summary": "Ægir is the jötunn who personifies the sea in Norse myth, host of the gods' feasts and husband of Rán, with nine wave daughters. He is also called Hlér and Gymir, and scholars disagree whether he counts as a god or a giant.",
+ "notes": [
+  "The article says Ægir may or may not be the same as Gymir, father of Gerðr; the relation to Gerðr is marked as possible.",
+  "Whether Ægir is a jötunn or among the Æsir is disputed in the article (Faulkes, Lindow, Orchard, Simek). No desc file."
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "tradition": "roman",
+ "region": "Europe",
+ "span": "venerated at Emesa; in Rome from 218 CE until the cult returned to Emesa after 222",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "notes": [
+  "The Institute's desc/elagabalus.txt is about the emperor (c. 204-222), not the god; the two are different subjects and no fact of the desc is used. The article never says how the god and the emperor's name relate beyond the emperor being the god's hereditary priest.",
+  "The wives (Astarte, Minerva, Urania) were assigned by the emperor and are the Roman-Syrian union as Cassius Dio reports it; shown as spouse with that version."
+ ],
+ "name": "Elagabalus",
+ "rank": "god",
+ "kid": "Elagabalus was a sun god of the city of Emesa in Syria, whose black stone was brought to Rome.",
+ "info": "Elagabalus was an Arab-Roman sun god, first venerated at Emesa in Syria, whose cult stone was taken to Rome and who was assimilated there with Sol Invictus.",
+ "facts": {
+  "domains": "the sun",
+  "symbols": "a black conical meteorite (baetyl)",
+  "parents": "",
+  "consorts": "Astarte, Minerva or Urania (assigned as wife by the emperor, according to Cassius Dio)",
+  "children": "",
+  "centres": "Emesa (modern Homs), Syria; the Elagabalium on the Palatine Hill in Rome",
+  "equivalents": "Ilah al-Jabal; Elagábalos; Sol Invictus"
+ },
+ "t": [
+  "Elagabalus was an Arab-Roman sun god, venerated first at Emesa in Syria, where the Arab Emesan dynasty were his priests.",
+  "His name is the Latinised form of Ilah al-Jabal, \"God of the Mountain\".",
+  "In Rome he was assimilated with Sol Invictus and housed in a temple called the Elagabalium."
+ ],
+ "dyk": "According to Herodian, the god's black stone was paraded at the summer solstice on a six-horse chariot with no driver, while the emperor ran backward in front of it facing the god.",
+ "sections": {
+  "who": "<p>Elagabalus (also Aelagabalus, Heliogabalus or Elagabal) was an Arab-Roman sun god, initially venerated in Emesa (modern Homs), Syria. Although there were many variations of the name, the god was consistently referred to as Elagabalus in Roman coins and inscriptions from 218 CE on, during the reign of Emperor Elagabalus. The name is the Latinised form of the Arabic Ilah al-Jabal, the Emesene manifestation of the deity, which means \"God of the Mountain\". The deity successfully preserved Arab characteristics, both in his names and representations.</p>",
+  "family": "",
+  "stories": "<p>According to Cassius Dio, the Emperor also tried to bring about a union of Roman and Syrian religion under the supremacy of his deity, which he placed even above Jupiter, and to which he assigned either Astarte, Minerva or Urania, or some combination of the three, as wife. The most sacred relics of Roman religion were transferred from their shrines to the Elagabalium, including \"the emblem of the Great Mother, the fire of Vesta, the Palladium, the shields of the Salii, and all that the Romans held sacred\". He reportedly also declared that Jews, Samaritans and Christians must transfer their rites to his temple so that it \"might include the mysteries of every form of worship\".</p>",
+  "worship": "<p>Elagabalus was initially venerated at Emesa, where the Arab Emesan dynasty acted as his priests. The cult spread to other parts of the Roman Empire in the second century, where he was revered as Elagábalos by the Greeks and Elagabalus by the Romans; a dedication has been found as far away as Woerden, in the modern Netherlands.</p><p>The cult stone, or baetyl, was taken to Rome by the Emperor Elagabalus, who before his accession was the hereditary high priest at Emesa and was commonly called Elagabalus after the deity. The Syrian deity was assimilated with the Roman sun god Sol and became known among the Romans as Sol Invictus (\"the unconquered Sun\"). A temple called the Elagabalium was built on the east face of the Palatine Hill to house the holy stone of the Emesa temple.</p><p>Herodian relates that at each summer solstice the emperor held a great festival, popular with the masses because of food distributions, in which the holy stone was placed on a chariot adorned with gold and jewels and paraded through the city. Herodian's description strongly suggests that the Emesene cult was inspired by the Babylonian Akitu festival. According to Herodian, after the emperor was killed in 222 his religious edicts were reversed, and the cult of Elagabalus returned to Emesa.</p>",
+  "depiction": "<p>The cult object was a black conical meteorite. Herodian writes that the stone is worshipped as though it were sent from heaven, and that on it are small projecting pieces and markings which the people would like to believe are a rough picture of the sun.</p>",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Sol Invictus",
+   "identified-with",
+   "",
+   "The Syrian deity was assimilated with the Roman sun god known as Sol and became known as Sol Invictus"
+  ],
+  [
+   "Astarte",
+   "spouse",
+   "Cassius Dio; the emperor's assignment",
+   "assigned either Astarte, Minerva or Urania, or some combination of the three, as wife"
+  ],
+  [
+   "Minerva",
+   "spouse",
+   "Cassius Dio; the emperor's assignment",
+   "assigned either Astarte, Minerva or Urania, or some combination of the three, as wife"
+  ],
+  [
+   "Urania",
+   "spouse",
+   "Cassius Dio; the emperor's assignment",
+   "assigned either Astarte, Minerva or Urania, or some combination of the three, as wife"
+  ]
+ ],
+ "summary": "Elagabalus was an Arab-Roman sun god worshipped at Emesa in Syria, whose black cult stone was taken to Rome by the emperor of the same name and housed in the Elagabalium. There he was assimilated with Sol Invictus until the cult returned to Emesa after 222."
+}

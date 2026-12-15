@@ -1,0 +1,74 @@
+{
+  "name": "Annunitum",
+  "tradition": "mesopotamian",
+  "rank": "goddess",
+  "region": "Ancient Near East",
+  "span": "attested from the Old Akkadian period to the Achaemenid period",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Annunitum was a warlike Mesopotamian goddess who began as a name of Ishtar of Akkad.",
+  "info": "Annunitum was a Mesopotamian goddess of warfare, at first an epithet of Ishtar of Akkad and by the late third millennium BCE a distinct deity, the tutelary goddess of Akkad and Sippar-Amnanum.",
+  "facts": {
+    "domains": "warfare",
+    "symbols": "bow and arrows; a trident-like weapon; lion-griffons",
+    "parents": "Sin (in Nabonidus' inscriptions); also Enlil in one passage",
+    "consorts": "Naram-Sin after his deification",
+    "children": "",
+    "centres": "Akkad; Sippar-Amnanum; Mari; Ur",
+    "equivalents": "Ishtar of Akkad (originally)"
+  },
+  "t": [
+    "Annunitum began as an epithet of Ishtar of Akkad and became a distinct goddess by the late third millennium BCE.",
+    "She was the tutelary goddess of Akkad and of Sippar-Amnanum.",
+    "Nabonidus raised her position and rebuilt her temple E-ulmaš, saying she told him to in a dream."
+  ],
+  "dyk": "In Mesopotamian astronomy her name was used for part of Pisces, the eastern fish.",
+  "sections": {
+    "who": "<p>Annunitum was a Mesopotamian goddess associated with warfare. She was initially an epithet of Ishtar of Akkad exemplifying her warlike aspect, but by the late third millennium BCE she functioned as a distinct deity. She was the tutelary goddess of the cities of Akkad and Sippar-Amnanum and was also worshiped elsewhere in Mesopotamia. Her name is presumed to derive from the root ‘nn, \"warlike\", and can be translated as \"skirmisher\" or \"the martial one\". She could be addressed as the lady of battle.</p>",
+    "family": "<p>Annunitum could be regarded as a daughter of Sin, though references to this are limited to inscriptions of Nabonidus, and probably extend the presentation of Sin as the father of Ishtar. A passage of Nabonidus' Eḫulḫul cylinder names Enlil and Sin together as her fathers, which is presumed to reflect the \"theology of the moon\". When regarded as distinct from Ishtar, she could be a member of Ishtar's entourage, as already in the Ur III period. She was closely associated with Ulmašītum, another martial hypostasis of Ishtar; in Ur III sources they appear together frequently, and Tonia Sharlach compares them to a pair of twins. After his deification Naram-Sin of Akkad was apparently considered to be married to her, and an inscription of Shu-Sin calls her his spouse. A fragmentary omen list calls Eturammi the messenger of Annunitum.</p>",
+    "stories": "",
+    "worship": "<p>Ishtar-Annunitum was considered the tutelary goddess of Akkad in the Old Akkadian period, and Naram-Sin adopted her as a personal deity. By the Ur III period her cult had spread across Mesopotamia. At Sippar-Amnanum she had a temple named E-ulmaš, and the archive of Ur-Utu shows him serving as her chief lamentation priest. She is one of only three goddesses attested as divine witnesses in legal texts from Sippar, with Aya and Mamu. The Kassite kings Shagarakti-Shuriash and Kurigalzu I repaired her temple. According to Nabonidus, Sennacherib destroyed the E-ulmaš and Neriglissar later returned her statue to Sippar-Amnanum. Nabonidus rebuilt the E-ulmaš in the sixteenth year of his reign, saying that Annunitum instructed him in a dream, and held a separate clothing ceremony for her alone. She received offerings under Cyrus and Darius.</p><p>At Mari she was one of the nine deities receiving the most offerings in the reign of Zimri-Lim, had a temple called E-Anunnītim, and, in letters, a prophecy of hers warned the king of a rebellion. She was worshiped at Ur in the Ur III period, where Shu-Sin may have built her temple, and at Uruk, Nippur and Babylon. The Elamite king Atta-hušu dedicated a temple to her in Susa.</p>",
+    "depiction": "<p>An inscription of Nabonidus describes her as armed with a bow and arrows. A cylinder seal from Sippar, assumed to show her with another goddess, likely Aya, shows her holding a trident-like weapon. Another possible depiction shows her standing on the back of two addorsed lion-griffons. Other seals from Sippar show a robe leaving one shoulder and breast exposed, as for Ishtar and Aya. Her name also designated a constellation corresponding to part of Pisces, the eastern fish.</p>",
+    "legacy": "<p>On a Kassite kudurru she is one of the deities who could inflict leprosy on oath-breakers. Spencer J. Allen calls the process by which an epithet becomes a distinct deity \"divine splintering\"; Dīrītu, Urkayītu and Arbilītu are comparable cases of Ishtar.</p>"
+  },
+  "relations": [
+    [
+      "Ishtar",
+      "aspect-of",
+      "originally an epithet of Ishtar of Akkad",
+      "She was initially an epithet of Ishtar of Akkad exemplifying her warlike aspect"
+    ],
+    [
+      "Sin",
+      "parent",
+      "Nabonidus' inscriptions",
+      "Annunitum could be regarded as a daughter of Sin"
+    ],
+    [
+      "Enlil",
+      "parent",
+      "one passage of Nabonidus",
+      "simultaneously referring to Enlil and Sin as Annunitum's fathers"
+    ],
+    [
+      "Ulmašītum",
+      "companion",
+      "",
+      "closely associated with Ulmašītum, another martial hypostasis of Ishtar"
+    ],
+    [
+      "Naram-Sin",
+      "spouse",
+      "after his deification, as the article reports",
+      "after his deification he was considered to be married to her"
+    ]
+  ],
+  "summary": "Annunitum was a warlike Mesopotamian goddess who began as an epithet of Ishtar of Akkad and became a separate deity by the late third millennium BCE. Her main cult places were Akkad and Sippar-Amnanum, and Nabonidus raised her standing.",
+  "notes": [
+    "The article says Sippar-Amnanum was probably not her tutelary city before the Old Babylonian period, and scholars disagree on earlier dating; I kept only the Old Babylonian temple.",
+    "Shu-Sin's inscription calling her his spouse is in the text but I drew only the Naram-Sin relation.",
+    "The article holds a sentence \"Šarrat-Sipparim,:queen of Sippar\" with stray punctuation, not used."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+ "tradition": "polynesian",
+ "region": "Oceania",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "name": "Atea",
+ "rank": "god",
+ "kids": false,
+ "kid": "Atea is the Polynesian god of light, who in the Marquesas drove back the darkness and married the dawn.",
+ "info": "Atea is a deity in several Polynesian cultures: in the Marquesas Islands the giver of light, who with Ono defeated the gods of darkness and married the dawn; in the Tuamotu Islands a god killed by his son Tāne.",
+ "facts": {
+  "domains": "light; the universe (Māori belief as reported by Ratzel)",
+  "symbols": "",
+  "parents": "Toho (in one legend of the Marquesas Islands)",
+  "consorts": "Atanua (the dawn)",
+  "children": "lesser gods and humankind (Marquesas); Tahu and Tāne (Tuamotu)",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Atea is a deity in several Polynesian cultures, including the Marquesas Islands, the Tuamotu Islands and New Zealand.",
+  "In the Marquesas Islands he is the giver of light, who with Ono defeated the gods of darkness and married Atanua, the dawn.",
+  "In the Tuamotu Islands his son Tāne kills him."
+ ],
+ "dyk": "In the Tuamotu story Tāne becomes the first cannibal, and kills Atea with lightning bolts.",
+ "sections": {
+  "who": "<p>Atea is a deity in several Polynesian cultures, including the Marquesas and Tuamotu Islands and New Zealand. In the mythology of the Marquesas Islands he is the giver of light.</p>",
+  "family": "<p>In one legend of the Marquesas Islands Atea and Tāne are brothers, the sons of Toho. Another tradition relates that Atea, as light, evolved himself and then brought forth Ono. Atea married Atanua, the dawn, and their children include the lesser gods and humankind (Tregear 1891). In the Tuamotu Islands his second son is Tāne, who kills him, and his first son is Tahu, who dies of starvation.</p>",
+  "stories": "<p>In the Marquesas Islands, Atea and Ono joined forces and broke up the boundless darkness of the underworld, Po, where Tanaoa, lord of darkness, and Mutu-hei (silence) had lived for eternity. They made war on Tanaoa and Mutu-hei, defeated them and confined the gods of night within set boundaries. Out of the struggle came forth Atanua, the dawn, whom Atea then married.</p><p>In the Tuamotu Islands, Atea is killed by Tāne, his second son. Their first son, Tahu, dies of starvation and the two gods switch sexes. Later Atea tries to kidnap Tāne, but Tāne escapes to earth and eventually becomes so hungry that he eats a man, thus becoming the first cannibal. Tāne declares war on Atea and kills him with the lightning bolts of Fatu-tiri.</p><p>In New Zealand, Friedrich Ratzel, in The History of Mankind (1896), related the Māori belief that creation began with the night, then, after untold periods, desire awoke, then longing, then feeling, and thought followed, and then the wish directed to the sacred mystery of life. Lastly Atea, the universe, floated in space, divided by the difference of sex into Rangi and Papa, Heaven and Earth, and individual creations then began.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Toho",
+   "parent",
+   "Marquesas",
+   "In one legend Atea and Tāne are brothers, the sons of Toho."
+  ],
+  [
+   "Tāne",
+   "sibling",
+   "Marquesas",
+   "In one legend Atea and Tāne are brothers, the sons of Toho."
+  ],
+  [
+   "Ono",
+   "created",
+   "Marquesas",
+   "Atea (as light) evolved himself, and then brought forth Ono."
+  ],
+  [
+   "Atanua",
+   "spouse",
+   "Marquesas",
+   "Atea then married Atanua, and their children include the lesser gods and humankind"
+  ],
+  [
+   "Tanaoa",
+   "rival",
+   "Marquesas",
+   "Atea and Ono made war on Tanaoa and Mutu-hei, and defeated them."
+  ],
+  [
+   "Tāne",
+   "child",
+   "Tuamotu",
+   "Atea is killed by Tāne, his second son"
+  ],
+  [
+   "Tahu",
+   "child",
+   "Tuamotu",
+   "Their first son, Tahu, dies of starvation"
+  ]
+ ],
+ "summary": "Atea is a Polynesian deity. In the Marquesas he is the giver of light who, with Ono, defeated the gods of darkness and married the dawn Atanua. In the Tuamotu Islands his son Tāne kills him, and in a Māori account he is the universe that divides into Rangi and Papa.",
+ "notes": [
+  "The article makes Tāne Atea's brother in one legend of the Marquesas Islands and his second son in the Tuamotu story; both kept with versions.",
+  "The Tuamotu line \"kills him with the lightning bolts of Fatu-tiri, his ancestor\" leaves open whose ancestor; not printed as a relation.",
+  "Kids false: the Tuamotu story includes cannibalism and killing of a father.",
+  "No desc file."
+ ]
+}

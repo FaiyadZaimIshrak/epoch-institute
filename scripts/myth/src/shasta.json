@@ -1,0 +1,72 @@
+{
+  "name": "Shasta",
+  "tradition": "hindu",
+  "rank": "god",
+  "region": "South & Southeast Asia",
+  "span": "earliest inscriptions of the 3rd century CE",
+  "start": 200,
+  "end": null,
+  "circa": true,
+  "kids": true,
+  "kid": "Shasta is a guardian god of villages and clans in South India, son of Shiva and Mohini.",
+  "info": "Shasta is a Hindu deity, the son of Shiva and Mohini, Vishnu's female avatar, identified in South India with Ayyanar and Ayyappan and acting as a clan deity and guardian of a village's boundaries.",
+  "facts": {
+    "domains": "a clan deity (kuladevata); guardian of a village's boundaries",
+    "symbols": "an open-air inner sanctum without a roof",
+    "parents": "Shiva and Mohini (Vishnu's female avatar)",
+    "consorts": "",
+    "children": "",
+    "centres": "Tamil Nadu; Kerala; Tiruvanaikkaval",
+    "equivalents": "Ayyanar; Nattarayan; Sattan (Tamil Nadu); Ayyanayake (Sinhala); Ayyappan (Kerala); Harihara suta"
+  },
+  "t": [
+    "He is the son of Shiva and Vishnu in his female form Mohini.",
+    "In South India he is identified with Ayyanar and Ayyappan.",
+    "The earliest inscriptions to him in Tamil Nadu date to the 3rd and 4th centuries CE."
+  ],
+  "dyk": "Some srikovils (inner sanctums) of Shasta feature an altar and image entirely open to the sky, lacking a roof.",
+  "sections": {
+    "who": "<p>Shasta (Śāstā) is a Hindu deity, described as the son of the deities Shiva and Mohini, Vishnu's female avatar. The name is a generic Sanskrit term meaning \"Teacher, Guide, Lord, Ruler\". In South India he is identified with Ayyanar, Nattarayan or Sattan in Tamil Nadu, Ayyanayake in Sinhala and Ayyappan in Kerala. His principal function is to act as a kuladevata (clan deity) and as a guardian of a village's boundaries, and in the hierarchy of village deities he is considered superior to subordinate guardians such as Madan or Karuppan.</p>",
+    "family": "<p>According to Hindu mythology Shasta is the son of Shiva and Vishnu, the latter in his female avatar as Mohini. A Sanskrit work dated before the 7th century, the Brahmanda Purana, mentions him as Harihara suta, the son of Shiva and Narayana (Vishnu), the oppressor of the asuras. The Tamil song Shasta Varavu states that there are eight important forms of Shasta, the Ashta-Shasta: Aadhi Maha Shasta, Dharma Shasta (Ayyappan), Gnana Shasta, Kalyana Varadha Shasta, Sammohana Shasta, Santhana Prapti Shasta, Veda Shasta and Veera Shasta. Brahma Shasta is another term associated with Kartikeya.</p>",
+    "stories": "<p>The Puranas narrate how Shasta, during his time on earth long ago, conducted discourses on the Vedas and Vedantas to many gods and sages. The sthala purana of Tiruvanaikkaval, first documented by the sage Kashyapa, says that Shasta once served Shiva at that site and, after being blessed with a vision, was instructed to take his abode in the outer sanctum. The saint Sambandar praises Ayyanar as a celibate god, invincible and terrible in warfare, who dwells among the bhootaganas of Shiva. Some ancient hagiographies say Sankara was a deivamsam (divine portion) of Shasta.</p>",
+    "worship": "<p>In some Tamil villages his temple is outside the main habitation to guard the village limits. In the Kerala style of temple architecture some srikovils dedicated to Shasta (and the goddess Kali) have an altar and image entirely exposed to the sky, usually without mandapas, which is thought to relate to an ancient idea that the deity and nature are inseparable.</p><p>In Tamil Nadu the earliest reference to Aiynar-Shasta is from the Arcot district, stones of the 3rd century CE that read \"Ayanappa; a shrine to Cattan\", followed by an inscription at Uraiyur of the 4th century CE. The Silappatikaram, the Sangam classics Purananuru and Akananuru, and later Pallava and Chola inscriptions refer to him; from the Chola period (9th century CE) his popularity grew. In Kerala the earliest inscription is of 855 CE by an Ay king at the Padmanabhapuram Sivan temple, and independent temples are known from the 11th century CE. Since late medieval times the following of the warrior deity Ayyappa has become very popular.</p>",
+    "depiction": "<p>His open-air srikovils are the one distinctive feature recorded; no other attributes are named.</p>",
+    "legacy": "<p>Appar sang of Shasta as the child of Shiva and Tirumal (Vishnu) in a Tevaram in the 7th century, and the hymns of the Alvars Tirumangai Alvar and Nammalvar at Tirumogur near Madurai refer to him. Adi Sankara refers to Ayyanar in a verse of the Sivanandalahari.</p>"
+  },
+  "relations": [
+    [
+      "Shiva",
+      "parent",
+      "",
+      "described as the son of the deities Shiva and Mohini, Vishnu's female avatar"
+    ],
+    [
+      "Mohini",
+      "parent",
+      "Vishnu's female avatar",
+      "described as the son of the deities Shiva and Mohini, Vishnu's female avatar"
+    ],
+    [
+      "Vishnu",
+      "parent",
+      "in his female avatar as Mohini",
+      "Shasta is the son of Shiva and Vishnu, the latter in his female avatar as Mohini"
+    ],
+    [
+      "Ayyanar",
+      "identified-with",
+      "Tamil Nadu",
+      "he is identified with the Ayyanar, Nattarayan or Sattan in Tamil Nadu"
+    ],
+    [
+      "Ayyappan",
+      "identified-with",
+      "Kerala",
+      "as Ayyanayake in Sinhala and the Ayyappan in Kerala"
+    ]
+  ],
+  "summary": "Shasta is a Hindu deity, son of Shiva and Mohini, who guards village boundaries and clans in South India and is identified with Ayyanar and Ayyappan. Inscriptions to him date from the 3rd century CE in Tamil Nadu and the 9th century CE in Kerala.",
+  "notes": [
+    "Desc is absent. The source text contradicts itself slightly: it says Shasta is the son of Shiva and Mohini, and elsewhere of Shiva and Vishnu (in his female avatar); both are kept. It says the Brahmanda Purana is dated prior to the 7th century. The Vishnu parent relation duplicates the Mohini one; the editor may drop one. Tamil Nadu earliest stones are 3rd century CE; Kerala earliest inscription 855 CE (the source text places \"Independent temples\" at 11th century)."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "name": "Marica",
+ "tradition": "roman",
+ "rank": "spirit",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Marica was a Roman nymph, the mother of Latinus, who had a sacred forest near Minturnae.",
+ "info": "Marica was a nymph of Roman mythology, the mother of Latinus, with a sacred forest and a lake near Minturnae, and was said by some authors to be a form of Diana or Venus.",
+ "facts": {
+  "domains": "",
+  "symbols": "",
+  "parents": "",
+  "consorts": "Faunus",
+  "children": "Latinus",
+  "centres": "the sacred forest near Minturnae",
+  "equivalents": "Diana or Venus (various Roman authors)"
+ },
+ "t": [
+  "Marica was a nymph and the mother of Latinus, who was fathered by Faunus.",
+  "A sacred forest near Minturnae was dedicated to her, and a nearby lake bore her name."
+ ],
+ "dyk": "Faunus is said to have fathered her son Latinus, but he was also occasionally called Marica's son.",
+ "sections": {
+  "who": "<p>In Roman mythology Marica was a nymph, the mother of Latinus. The sacred forest near Minturnae was dedicated to her, and a lake nearby was also named after her. Various Roman authors claim that she was a form of Diana or Venus.</p>",
+  "family": "<p>Latinus was fathered by Faunus, who was also occasionally referred to as the son of Marica.</p>",
+  "stories": "",
+  "worship": "<p>The sacred forest near Minturnae was dedicated to Marica.</p>",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Latinus",
+   "child",
+   "",
+   "In Roman mythology, Marica was a nymph, the mother of Latinus."
+  ],
+  [
+   "Faunus",
+   "spouse",
+   "father of Latinus",
+   "Latinus was fathered by Faunus"
+  ],
+  [
+   "Faunus",
+   "child",
+   "occasionally called her son",
+   "Faunus, who was also occasionally referred to as the son of Marica"
+  ],
+  [
+   "Diana",
+   "identified-with",
+   "some Roman authors",
+   "Various Roman authors claims that she was a form of Diana or Venus."
+  ],
+  [
+   "Venus",
+   "identified-with",
+   "some Roman authors",
+   "Various Roman authors claims that she was a form of Diana or Venus."
+  ]
+ ],
+ "summary": "Marica was a Roman nymph, mother of Latinus by Faunus, who was sometimes called her son. A sacred forest near Minturnae and a nearby lake were hers. Some Roman authors took her for a form of Diana or Venus.",
+ "notes": [
+  "Very short text. Faunus is both Latinus's father and, occasionally, Marica's son; both told, the second marked as occasional."
+ ]
+}

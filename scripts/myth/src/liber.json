@@ -1,0 +1,74 @@
+{
+ "name": "Liber",
+ "tradition": "roman",
+ "rank": "god",
+ "region": "Europe",
+ "span": "attested from the Aventine temple dedicated in 493 BCE to the 4th century CE",
+ "start": -493,
+ "end": 400,
+ "circa": true,
+ "kids": false,
+ "kid": "Liber was a Roman god of wine, freedom and growing things, honoured at a spring festival on 17 March.",
+ "info": "Liber, also called Liber Pater, was a Roman god of viticulture, wine, male fertility and freedom, a patron of the plebeians and one of the Aventine Triad, who came to share the myths of Dionysus and Bacchus.",
+ "facts": {
+  "domains": "viticulture and wine; male fertility; freedom",
+  "symbols": "the vine and grape; a phallus; ivy",
+  "parents": "Ceres (according to Cicero)",
+  "consorts": "",
+  "children": "",
+  "centres": "the Aventine temple of Ceres, Liber and Libera in Rome; Lavinium; the Bacchic shrine at Cosa",
+  "equivalents": "Dionysus; Bacchus; Shadrafa (at Leptis Magna)"
+ },
+ "t": [
+  "Liber, \"the free one\", was a god of the vine, wine, male fertility and freedom, and a patron deity of Rome's plebeians.",
+  "With Ceres and Libera he formed the Aventine Triad, whose temple was dedicated in 493 BCE.",
+  "His festival Liberalia on 17 March was the day young men put on the toga virilis."
+ ],
+ "dyk": "After the Bacchanalia of 186 BCE the senate's clampdown was so severe that some 6,000 persons are thought to have been put to death, and the Liberalia games were for a time moved to Ceres' Cerealia.",
+ "sections": {
+  "who": "<p>In ancient Roman religion and mythology, Liber (Latin, \"the free one\"), also known as Liber Pater (\"the free Father\"), was a god of viticulture and wine, male fertility and freedom. He was a patron deity of Rome's plebeians and was part of their Aventine Triad. His festival of Liberalia (17 March) became associated with free speech and the rights attached to coming of age. His cult and functions were increasingly associated with Romanised forms of the Greek Dionysus and Bacchus, whose mythology he came to share.</p>",
+  "family": "<p>Before his official adoption as a Roman deity Liber was companion to two goddesses in two separate archaic Italian fertility cults: Ceres, and Libera, his female equivalent. In the late Republic Cicero could describe Liber and Libera as children of Ceres.</p>",
+  "stories": "<p>Liber has little myth of his own. As he was assimilated to Bacchus he came to share the Romanised Dionysian myths, in which Dionysus was euhemerised as a heroic saviour, world-traveller and founder of cities, conqueror of India, whence he had returned in the first ever triumph, drawn in a golden chariot by tigers and accompanied by satyrs and maenads. Pliny calls him the first to establish buying and selling, and to invent the diadem and the triumphal procession. About the end of the 5th century Orosius took Liber Pater's mythic conquest of India as an historical event.</p>",
+  "worship": "<p>According to Livy the dictator A. Postumius vowed games and a joint public temple to a Triad of Ceres, Liber and Libera on the Aventine Hill about 496 BCE, and in 493 the temple was dedicated and ludi scaenici were held in honour of Liber. Augustus began its restoration and Tiberius re-dedicated it. The official first, sacred pressing of the grape harvest, the sacrima, was offered to him.</p><p>In Lavinium he was a phallic deity, and his month-long festival there, according to St Augustine, carried the phallus on a little trolley around the crossroad shrines and then to the forum for crowning by an honourable matron. In Rome Liberalia was held on 17 March: a portable shrine was carried through the neighbourhoods, and aged, ivy-crowned priestesses offered honey cakes for sale and sacrificed on behalf of those who bought them. Young men cut off and dedicated their first beards to the household Lares and put on their first toga virilis, which Ovid calls a toga libera, and registered at the forum as citizens.</p><p>After the Bacchanalia were regulated by the Senatus consultum de Bacchanalibus of 186 BCE, the Liberalia ludi of 17 March were officially transferred to Ceres' Cerealia of 12 to 19 April, and later restored. The reign of Septimius Severus was inaugurated with games to honour Liber/Shadrafa and Hercules/Melqart. A Bacchic shrine to Liber Pater at Cosa remained in use apparently for decades after the edicts of Theodosius in 391 and 392 CE outlawing paganism.</p>",
+  "depiction": "<p>Liber's temples held the image of a phallus. Vitruvius recommends that his temples follow an Ionic Greek model, a just measure between the Doric and the Corinthian, respectful of the deity's part-feminine characteristics. Pliny describes the Aventine temple as designed by Greek architects and typically Greek in style, though no trace of it remains.</p>",
+  "legacy": "<p>In some cults, and probably in the popular imagination, Liber was gradually assimilated to Bacchus. Cicero could insist on the non-identity of Liber and Dionysus. Gods named Liber and Libera play a major role in the 1999 novel Household Gods by Harry Turtledove and Judith Tarr.</p>"
+ },
+ "relations": [
+  [
+   "Ceres",
+   "parent",
+   "Cicero",
+   "describe Liber and Libera as children of Ceres"
+  ],
+  [
+   "Libera",
+   "sibling",
+   "Cicero; also his female equivalent",
+   "describe Liber and Libera as children of Ceres"
+  ],
+  [
+   "Dionysus",
+   "identified-with",
+   "",
+   "His cult and functions were increasingly associated with Romanised forms of the Greek Dionysus/Bacchus"
+  ],
+  [
+   "Bacchus",
+   "identified-with",
+   "",
+   "Liber was closely, often interchangeably identified with Bacchus, Dionysus and their mythology"
+  ],
+  [
+   "Shadrafa",
+   "identified-with",
+   "at Leptis Magna",
+   "games to honour Liber/Shadrafa and Hercules/Melqart"
+  ]
+ ],
+ "summary": "Liber was a Roman god of the vine, wine, male fertility and freedom, patron of the plebeians and member of the Aventine Triad with Ceres and Libera. His Liberalia on 17 March marked young men's coming of age, and over time he came to share the myths of Bacchus and Dionysus.",
+ "notes": [
+  "The article gives the Aventine vow as c. 496 BC and the dedication as 493; the page uses both as given.",
+  "The article puts Liber as Ceres' child only in Cicero; elsewhere he is her companion.",
+  "The kids flag is false: the cult included a phallic procession and the Bacchanalia, with ritual murder alleged by Livy."
+ ]
+}

@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Lilith in Mesopotamian Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Lilith is a feminine demon of late-antique Mesopotamian and Jewish tradition, named in the Dead Sea Scrolls and in the Talmud, and later told in medieval…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Lilith in Mesopotamian Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Lilith is a feminine demon of late-antique Mesopotamian and Jewish tradition, named in the Dead Sea Scrolls and in the Talmud, and later told in medieval…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/lilith">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/lilith">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Lilith"}]},{"@type":"Article","headline":"Lilith","description":"Lilith is a feminine demon of late-antique Mesopotamian and Jewish tradition, named in the Dead Sea Scrolls and in the Talmud, and later told in medieval…","url":"https://the-epoch-institute.org/god/lilith","mainEntityOfPage":"https://the-epoch-institute.org/god/lilith","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Lilith","sameAs":["https://en.wikipedia.org/wiki/Lilith","https://www.wikidata.org/wiki/Q180627"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Lilith</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-L.png" alt="Lilith" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Spirit · <a href="/mythology/mesopotamian-mythology">Mesopotamian mythology</a></p>
+        <h1 class="profile-detail-name">Lilith</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">attested from c. 40 BCE in the Dead Sea Scrolls, in Jewish and Mandaean sources from late antiquity, and in later folklore</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">night; childbirth and newborn children; lust</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">screech-owl or night bird (in some readings of Isaiah 34:14); hair</span></div>
+          <div class="info-stat"><span class="info-stat-label">Consorts</span><span class="info-stat-val">Adam, in the Alphabet of Sirach; Samael, in Kabbalistic writings; Asmodeus, in folklore</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">multitudes of djinns and lilin (Midrash ABKIR)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">lamia (Vulgate); Lamaštu (conflated with her in Aramaic sources); Qarinah (Arabic folklore); Āl (Armenian folklore)</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Lilith does not appear in the Hebrew Bible; the word lilit occurs once, in Isaiah 34:14, and scholars disagree whether it means a she-demon or a night bird.</li><li>The story of Lilith as Adam's first wife is first found in the Alphabet of Sirach, between about 700 and 1000 CE.</li><li>Medieval folklore gave her two roles, the incarnation of lust and a child-killing witch, which seem to have developed separately.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Jews of Alsace, Switzerland and southern Germany drew a magic circle with a Krasmesser, a circle knife, round a woman in childbirth to protect her from Lilith and the evil eye.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Lilith is a feminine figure in late-antique Mesopotamian and Jewish mythology. She does not appear in the Hebrew Bible or any other biblical source, although the Hebrew word lilit appears in the Book of Isaiah, in 34:14. Scholars debate its meaning, with readings ranging from a primordial she-demon to a night bird, and the King James translation renders it as "screech-owl".</p><p>Her name seems related to the Akkadian lilû and its female forms lilītu and ardat lilî. In the cuneiform texts of Sumer, Assyria and Babylonia the lilû are a class of demonic spirits, made up of adults, and of adolescents in the case of the ardat lilî, who died before they could bear children or marry. Some scholars hold that the Hebrew Lilith derives from this Mesopotamian demonology, while others, such as Lowell K. Handy, find evidence for it in the sources often cited scant, if present at all.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In the Alphabet of Sirach, dated to about 700 to 1000 CE, Lilith appears as Adam's first wife, created at the same time and from the same clay as Adam. In the later Kabbalistic literature, as in the Tuv haAretz, she is not the sole wife of Samael but the first of four, with Naamah, Agrat bat Mahlat and Mahlat. In folk tradition of the early Middle Ages she was identified with Asmodeus, King of Demons, as his queen.</p><p>The Treatise on the Left Emanation, which predates the Zohar by a few decades, makes Samael and Lilith one androgynous, double-faced being born from the emanation of the Throne of Glory, corresponding to Adam and Eve. In the Midrash ABKIR, a lilith named Pizna seduces Adam and gives birth to multitudes of djinns and lilin, the first of them named Agrimas.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 186 206" width="186" height="206" role="group" aria-label="Relations of Lilith"><path class="pt-w" d="M-6 49V103H0"/><path class="pt-w" d="M-6 49V141H0"/><path class="pt-w" d="M-6 49V179H0"/><text class="pt-h" x="0" y="18">Lilith</text><a class="pt-p pt-me" href="/god/lilith" data-id="lilith"><title>Lilith</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Lilith</text></a><text class="pt-v" x="0" y="83">consorts</text><g class="pt-p pt-x pt-sp" data-id="n:adam"><title>Adam</title><rect x="0" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="107">Adam</text></g><a class="pt-p pt-sp" href="/god/samael" data-id="samael"><title>Samael</title><rect x="0" y="126" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="145">Samael</text></a><a class="pt-p pt-sp" href="/god/asmodeus" data-id="asmodeus"><title>Asmodeus</title><rect x="0" y="164" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="183">Asmodeus</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/lamia">Lamia<span>Identified with, after Latin Vulgate</span></a><span class="pt-chip">Lamaštu<span>Identified with, after Aramaic sources, as a scholarly view</span></span><a href="/god/alukah">Alukah<span>Identified with, after another view; the name may be a title for Lilith</span></a><a href="/god/eisheth-zenunim">Eisheth Zenunim<span>Identified with, after the Zohar and later Kabbalah</span></a><a href="/god/mahalath">Mahalath<span>Rival of, after Pardes Rimmonim</span></a><a href="/god/naamah">Naamah<span>Companion of, after Zohar</span></a><a href="/god/senoy-sansenoy-and-semangelof">Senoy, Sansenoy and Semangelof<span>Rival of, after Alphabet of Sirach</span></a><a href="/god/taniniver">Tanin'iver<span>Served by, after Kabbalistic writings: her steed</span></a></p></div><details class="pt-all"><summary>All 5 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Consort</span> Adam <span class="pt-all-v">after Alphabet of Sirach</span><q>Lilith appears as Adam's first wife, who was created at the same time and from the same clay as Adam</q></li><li><span class="pt-all-w">Consort</span> <a href="/god/samael">Samael</a> <span class="pt-all-v">after later Kabbalistic literature</span><q>Lilith is not the sole wife of Samael, but the first of four</q></li><li><span class="pt-all-w">Consort</span> <a href="/god/asmodeus">Asmodeus</a> <span class="pt-all-v">after folk tradition of the early Middle Ages</span><q>Lilith, a dominant female demon, became identified with Asmodeus, King of Demons, as his queen</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/lamia">Lamia</a> <span class="pt-all-v">after Latin Vulgate</span><q>In the Latin Vulgate Book of Isaiah 34:14, Lilith is translated lamia</q></li><li><span class="pt-all-w">Identified with</span> Lamaštu <span class="pt-all-v">after Aramaic sources, as a scholarly view</span><q>Lilith in Aramaic sources is believed to be a conflation of lilītu/ardat-lilî and Lamaštu</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>The Dead Sea Scrolls hold one indisputable reference, in the Songs of the Sage (4Q510 to 4Q511), where the Instructor proclaims God's splendour to terrify the spirits of the destroying angels, among them "demons, Lilith, howlers". The text works as an exorcism hymn, like An Exorcism (4Q560) and Songs to Disperse Demons (11Q11).</p><p>The Babylonian Talmud names lilit five times, among them a passage in which an abortion with the likeness of lilit is a child except that it has wings. In the Alphabet of Sirach an amulet inscribed with the names of three angels, Senoy, Sansenoy and Semangelof, is placed round the neck of newborn boys to protect them from the lilin until their circumcision.</p><p>Two characteristics are seen in the legends: Lilith as the incarnation of lust, who leads men astray, and Lilith as a child-killing witch who strangles helpless newborns. The two aspects seem to have evolved separately. In the school of the RaShBA, Lilith and Agrat disguise themselves as prostitutes to test King Solomon's wisdom, and Lilith strangles children because she is herself barren. In Mandaean scriptures such as the Ginza Rabba and the Qulasta, liliths are inhabitants of the World of Darkness, though the lilith Zahriel helps pregnant women and Sufnai carries the child John the Baptist to a safe place.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Lilith is not a goddess with a cult; the practices that surround her are protective. Jewish incantation bowls from Sassanid Babylon, of the 4th to 6th century CE, were buried upside down beneath houses to trap demons and demonesses, and Lilith and her male form, lilin, feature prominently in their spells. The Krasmesser played a role in Jewish birth rituals in Alsace, Switzerland and southern Germany between the 16th and 20th century.</p><p>In modern occultism her figure remains popular among Wiccans and in some magical orders. Gerald Gardner asserted a continuous historical worship of Lilith, and Doreen Valiente called her a presiding goddess of the Craft.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>On the incantation bowls the centre of the inside depicts a lilith, or a lilin for the male form, surrounded by writing in a spiral. The winged, bird-footed woman of the Burney Relief was once identified with Lilith, but today this identification is questioned, and the figure is generally taken for a main goddess of the Mesopotamian pantheons, most probably Ereshkigal or Inanna. Dante Gabriel Rossetti's painting Lady Lilith, begun in 1863, carries poppies and white roses, which allude to the femme fatale of the Romantic Lilith.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The Latin Vulgate translates lilit as lamia, and the Septuagint as onokentauros. In Arabic folklore recorded around 1953 the jinn Qarinah, rejected by Adam, mates with Iblis and becomes the mother of a host of demons, and folklore about Lilith influenced it. In Armenian tradition the demoness Āl appears as the first wife of Adam. In Goethe's Faust of 1808 Mephistopheles warns Faust against Lilith, Adam's first wife. Later works include Rossetti's sonnet Lilith, George Sterling's dramatic poem of 1919, J. R. Salamanca's novel of 1961 and the role-playing game Vampire the Masquerade.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Lilith is a female demon of late-antique Mesopotamian and Jewish tradition. Named in the Dead Sea Scrolls and the Talmud, she became in medieval folklore Adam's first wife, a seductress and a threat to newborns, and she has lived on in art and literature.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Mesopotamian mythology</p><p class="pt-more"><a href="/mythology/mesopotamian-mythology">Mesopotamian mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Lilith",slug="lilith",url="https://the-epoch-institute.org/god/lilith";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Lilith on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/lilith #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/lilith"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Lilith",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Lilith",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

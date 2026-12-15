@@ -1,0 +1,65 @@
+{
+  "tradition": "roman",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "name": "Aventinus",
+  "rank": "hero",
+  "kids": true,
+  "kid": "Aventinus was a warrior in a Roman poem who wore a lion skin like his father Hercules.",
+  "info": "Aventinus is a son of Hercules in Virgil's Aeneid, an ally of Mezentius and enemy of Aeneas, who appears in a chariot with the Hydra on his shield.",
+  "facts": {
+    "domains": "warrior in the Aeneid",
+    "symbols": "lion skin; Hydra on his shield; chariot",
+    "parents": "Hercules and the priestess Rhea",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": "perhaps a king Aventinus of the Aboriginal Italians (Servius)"
+  },
+  "t": [
+    "Aventinus is mentioned in Aeneid, Book vii, as a son of Hercules.",
+    "He is not mentioned elsewhere in classical literature."
+  ],
+  "dyk": "Many classical scholars assume that Virgil invented the character.",
+  "sections": {
+    "who": "<p>Aventinus was a son of Hercules and the priestess Rhea, mentioned in Virgil's Aeneid, Book vii, as an ally of Mezentius and an enemy of Aeneas. This Aventinus is not mentioned elsewhere in classical literature.</p>",
+    "family": "<p>In the Aeneid, Hercules is the father, having slain the triple Geryon and driven his captive herds from Spain to graze on the banks of the Tiber. On Mount Aventine he found the priestess Rhea. Servius speaks of an Aventinus who was a king of the Aboriginal Italians, killed and buried on the hill afterwards called the Aventine, and an Alban king Aventinus succeeded by Procas; the son of Hercules, Servius holds, took his name from the hill and not the reverse.</p>",
+    "stories": "<p>Virgil shows Aventinus driving his chariot round the Latian plains, crowned with palms and laurels, proud of his steeds. His father's Hydra fills his shield, with a hundred serpents hissing about its rim, and he resembles Hercules in his broad shoulders and gigantic limbs. His men bear long pikes and javelins, and he wears a lion's hide, its teeth and gaping jaws grinning at his shoulders, as he strides into the hall.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>Classical scholars generally assume that Virgil himself invented the character, deriving the name from one of the Roman hills or drawing on an obscure source. A. Grandazzi argues that Virgil meant to include a ruler of tradition buried on the Aventine Hill but, for chronological reasons, could not make him a king of Alba Longa, so presented him as a son of Hercules. R. Parks stresses his duality: a true heir of Hercules, yet his Hydra shield may suggest that he is one of the monsters destined to be defeated by Aeneas. A. Kuznetsov counts him among the unresolved enigmas of the Aeneid. W. Warde Fowler suggested that the lines refer instead to the Sabine hero Ufens.</p>"
+  },
+  "relations": [
+    [
+      "Hercules",
+      "parent",
+      "Aeneid",
+      "a son of Hercules and the priestess Rhea"
+    ],
+    [
+      "Rhea",
+      "parent",
+      "Aeneid; the priestess, not the Titaness",
+      "a son of Hercules and the priestess Rhea"
+    ],
+    [
+      "Aeneas",
+      "rival",
+      "Aeneid",
+      "an ally of Mezentius and enemy of Aeneas"
+    ],
+    [
+      "Mezentius",
+      "companion",
+      "Aeneid",
+      "an ally of Mezentius and enemy of Aeneas"
+    ]
+  ],
+  "summary": "Aventinus is a son of Hercules in Book vii of Virgil's Aeneid, a warrior allied with Mezentius against Aeneas, in a lion skin with the Hydra on his shield. Scholars generally think Virgil invented him.",
+  "notes": [
+    "The article mixes the Aeneid's Aventinus with Servius' Aboriginal and Alban kings of the same name and says this may be a conflation. Fowler's suggestion that the lines concern Ufens is reported, not accepted. \"Rhea\" here is the priestess, flagged with \"not the Titaness\". No desc file."
+  ]
+}

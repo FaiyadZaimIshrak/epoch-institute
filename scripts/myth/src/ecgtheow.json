@@ -1,0 +1,54 @@
+{
+  "name": "Ecgþeow",
+  "tradition": "norse",
+  "rank": "mortal",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Ecgþeow was the father of the hero Beowulf in the Anglo-Saxon poem.",
+  "info": "Ecgþeow is a character in the Anglo-Saxon epic Beowulf, the father of Beowulf, who belonged to the Waegmundings and was helped by the Danish king Hroðgar after he killed Heaðolaf.",
+  "facts": {
+    "domains": "battle-leader",
+    "symbols": "",
+    "parents": "",
+    "consorts": "the daughter of Hreðel",
+    "children": "Beowulf",
+    "centres": "",
+    "equivalents": "Edgetho"
+  },
+  "t": [
+    "Ecgþeow is the father of Beowulf and belonged to the Waegmundings.",
+    "He killed Heaðolaf and was banished, and Hroðgar paid the wergild for him.",
+    "He is not mentioned outside the Beowulf manuscript."
+  ],
+  "dyk": "Ecgþeow's name can be read as \"edge-servant\", meaning a sword-thane.",
+  "sections": {
+    "who": "<p>Ecgþēow, also Edgetho or Ecgtheow, is a character in the Anglo-Saxon epic Beowulf. He is not mentioned outside the Bēowulf manuscript, and it is not known whether he was based on a real person. He belonged to a probably Swedish family called the Waegmundings. His name could be read as \"edge-servant\", that is, sword-thane, or as \"whose servant is the sword\". Beowulf calls him a \"noble battle-leader\" who died after living through \"many winters\".</p>",
+    "family": "<p>Ecgþeow married the only daughter of Hreðel, king of the Geats, and was the father of Bēowulf. Beowulf was fostered and raised in Hreðel's home from the age of seven. The thane Wiglaf is also a Waegmunding, so Wiglaf's father Weohstan was in some way related to Ecgþeow.</p><p>Hroðgar recalls how Ecgtheow once came to him for help. He had slain Heaðolaf, a man from another tribe called the Wulfings. A blood feud could be settled by wergild, the man-price, or by banishment. Either Ecgþēow's people could not pay the wergild or the Wulfings refused it, so he had to leave home and went to Dane-Land. Hrōðgār paid the wergild, and Ecgþeow swore oaths of friendship to him. Hroðgar had married Wealhþeow, a Helming lady who likely belonged to the Wulfings, and may have used these ties to persuade them to accept the wergild. Hroðgar reads Beowulf's journey as a son's gratitude for this.</p>",
+    "stories": "",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Beowulf",
+      "child",
+      "",
+      "He married the daughter of Hreðel, king of the Geats, and was the father of Bēowulf"
+    ],
+    [
+      "Heaðolaf",
+      "rival",
+      "",
+      "he had slain Heaðolaf, a man from another tribe called the Wulfings"
+    ]
+  ],
+  "summary": "Ecgþeow is the father of Beowulf in the Anglo-Saxon epic and a member of the Waegmundings. He killed Heaðolaf of the Wulfings, and the Danish king Hroðgar settled the feud by paying the wergild.",
+  "notes": [
+    "No desc file. The wife is \"the daughter of Hreðel\", unnamed, so no spouse relation is drawn."
+  ]
+}

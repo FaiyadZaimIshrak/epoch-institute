@@ -1,0 +1,52 @@
+{
+ "name": "Lucifer",
+ "tradition": "roman",
+ "rank": "spirit",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Lucifer was the Roman name for the morning star, the planet Venus, shown as a youth bringing the dawn.",
+ "info": "Lucifer, meaning light-bringer, was the Roman name for the morning star, the planet Venus, sometimes personified as a torch-bearing son of Aurora; Christian writers later made the name an epithet of the Devil.",
+ "facts": {
+  "domains": "the morning star; the dawn",
+  "symbols": "torch",
+  "parents": "Aurora and Cephalus",
+  "consorts": "",
+  "children": "Ceyx; Daedalion; the Hesperides (in Servius)",
+  "centres": "",
+  "equivalents": "Phosphoros and Eosphoros (Greek); Hesperus (the same star in the evening); Athtar (Canaanite)"
+ },
+ "t": [
+  "In Roman folklore Lucifer, light-bringer, was the planet Venus seen before dawn, sometimes personified as a man with a torch.",
+  "In the classical Roman period he was not typically regarded as a deity and had few if any myths.",
+  "The name passed to Christian tradition when the Latin Bible rendered the Hebrew Helel in Isaiah 14:12 as Lucifer."
+ ],
+ "dyk": "The Latin word comes from lux and ferre, to bring light, and the same star seen at evening was Hesperus, though the Roman poet Catullus also called it Noctifer, Night-Bringer.",
+ "sections": {
+  "who": "<p>Lucifer was the Roman name for the morning star, that is, the planet Venus. The Latin means light-bringer, and Roman folklore often personified it as a male figure bearing a torch, heralding the dawn. The Greek names for it were Phosphoros, also meaning light-bringer, and Eosphoros, dawn-bringer. In the classical Roman period he was not typically regarded as a deity and had few, if any, myths; Cicero, discussing whether stars are gods, said that if Luna is a goddess then Lucifer must also be counted among the gods. The same star seen in the evening was called Hesperus, or by Catullus Noctifer.</p>",
+  "family": "<p>He was said to be the fabled son of Aurora and Cephalus, and father of Ceyx. Hyginus reports that some said the star represented the son of Aurora and Cephalus, who surpassed many in beauty and even vied with Venus. Ovid makes Lucifer, speaking of Phosphorus and Hesperus as identical, the father of Daedalion, while Servius makes him father of the Hesperides or of Hesperis.</p>",
+  "stories": "<p>In Ovid's Metamorphoses Lucifer orders the stars in marshalled order and leaves his station last as Aurora throws open her crimson doors. In the Book of Isaiah, chapter 14, the king of Babylon is mocked in a taunt as Helel ben Shachar, shining one, son of the dawn, who has fallen from heaven; the Latin Vulgate renders Helel as Lucifer. Christian writers, among them Origen, Tertullian and later Augustine, read this as an allegory of the fall of Satan, and Lucifer became a name for the Devil before his fall. John Calvin and Martin Luther rejected this reading. Comparable stories of a morning star cast down appear in Canaanite myth, where the morning star Athtar tried to occupy Baal's throne, and in Arabian legend.</p>",
+  "worship": "<p>No cult of Lucifer is recorded in the Roman period. Later groups gave the name new meanings: Luciferianism venerates the traits attributed to him, as a bringer of light and enlightenment, and in LaVeyan Satanism he is one of the four crown princes of hell. Freemasons have been accused of worshipping Lucifer in the Taxil hoax, a fraud its author later admitted. In Theosophy he is an inner principle of intellectual enlightenment, and Rudolf Steiner made him a spiritual opposite to Ahriman.</p>",
+  "depiction": "<p>Roman poets often personified the star as a male figure bearing a torch. In modern popular culture Lucifer is often a charismatic and sometimes sympathetic fallen angel, as in the television series Lucifer and The Sandman comics.</p>",
+  "legacy": "<p>As the Latin name for the morning star it matches the Greek Phosphoros and Eosphoros, the Egyptian name Tioumoutiri and the Old English Morgensteorra. In Dante, Vondel and Milton he became the template for the Devil, linked to the sin of pride. Charles Leland's Aradia made Lucifer both brother and consort of Diana and father of Aradia, and Tolkien's Melkor is called analogous to him.</p>"
+ },
+ "relations": [
+  ["Aurora", "parent", "", "the fabled son of Aurora and Cephalus, and father of Ceyx"],
+  ["Cephalus", "parent", "", "the fabled son of Aurora and Cephalus, and father of Ceyx"],
+  ["Ceyx", "child", "", "the fabled son of Aurora and Cephalus, and father of Ceyx"],
+  ["Daedalion", "child", "Ovid", "makes him the father of Daedalion"],
+  ["Hesperides", "child", "Servius", "the Latin grammarian Servius makes him the father of the Hesperides or of Hesperis"],
+  ["Phosphoros", "identified-with", "Greek", "The Greek name for this planet was variously Phosphoros"],
+  ["Hesperus", "identified-with", "the same star at evening", "It is visible both at dawn and sunset, and so properly has been called both Luciferus and Hesperus"],
+  ["the Devil", "identified-with", "Christian tradition", "the name Lucifer has become an epithet for the Devil"],
+  ["Athtar", "identified-with", "Canaanite", "the morning star is personified as the god Athtar"],
+  ["Diana", "sibling", "Leland's Aradia", "the figure of Lucifer is featured prominently as both the brother and consort of the goddess Diana"],
+  ["Diana", "spouse", "Leland's Aradia", "the figure of Lucifer is featured prominently as both the brother and consort of the goddess Diana"],
+  ["Aradia", "child", "Leland's Aradia", "and father of Aradia"]
+ ],
+ "summary": "Lucifer, light-bringer, was the Roman name for the morning star, the planet Venus, sometimes personified as a torch-bearing son of Aurora. The name later passed through the Latin Bible and Christian tradition to the Devil, and into occult and popular writing.",
+ "notes": ["The page is the Roman star-god; the Christian figure is told only as reception, as the article does.", "The Hebrew Helel is in the article either as a star name or a king; Calvin and Luther's view that the passage is about the king of Babylon is reported.", "Diana and Lucifer as siblings and consorts come only from Leland's Aradia, which the Diana article calls questionable.", "The saved article says, of the Isaiah passage, that Rabbinic Judaism rejected fallen angels; left out for length."]
+}

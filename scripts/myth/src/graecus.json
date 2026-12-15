@@ -1,0 +1,65 @@
+{
+  "name": "Graecus",
+  "tradition": "greek",
+  "rank": "mortal",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Graecus was said to be the ancestor of the Graecians, a Greek people.",
+  "info": "In Greek mythology, Graecus was the son of Zeus and Pandora, daughter of Deucalion, and the eponym of the Graecians.",
+  "facts": {
+    "domains": "eponym of the Graecians",
+    "symbols": "",
+    "parents": "Zeus and Pandora, daughter of Deucalion and Pyrrha (Hesiod, Catalogue of Women, per John the Lydian); Thessalus (Stephanus of Byzantium)",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": ""
+  },
+  "t": [
+    "Graecus is the eponym of the Graecians.",
+    "Hesiod, as John the Lydian reports, makes him a son of Zeus and Pandora."
+  ],
+  "dyk": "The Hellenic peoples came to be known collectively as Graeci in Latin, after the Graecians.",
+  "sections": {
+    "who": "<p>In Greek mythology, Graecus (Ancient Greek Graikos, \"Greek\" or \"pertaining to the Greek people\") was the eponym of the Graecians, a group of Hellenic people who lived westwards of the Hellenes mentioned by Homer. The Hellenic peoples collectively came to be known as Graeci in Latin, after the Graecians.</p>",
+    "family": "<p>According to the Byzantine author John the Lydian, Hesiod, in his Catalogue of Women, states that Graecus is the son of Zeus and Pandora, daughter of Deucalion and Pyrrha, and gives him a brother, Latinus. The Byzantine author Stephanus of Byzantium states that Graecus was a son of Thessalus.</p>",
+    "stories": "",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Zeus",
+      "parent",
+      "Hesiod, via John the Lydian",
+      "the son of Zeus and Pandora, daughter of Deucalion"
+    ],
+    [
+      "Pandora (not the first woman)",
+      "parent",
+      "daughter of Deucalion; Hesiod, via John the Lydian; not the first woman",
+      "the son of Zeus and Pandora, daughter of Deucalion"
+    ],
+    [
+      "Latinus",
+      "sibling",
+      "Hesiod, via John the Lydian",
+      "he has a brother, Latinus"
+    ],
+    [
+      "Thessalus",
+      "parent",
+      "Stephanus of Byzantium",
+      "Graecus was a son of Thessalus"
+    ]
+  ],
+  "summary": "Graecus is the eponym of the Graecians, an early Hellenic people. Hesiod, as John the Lydian reports, makes him a son of Zeus and Pandora with a brother Latinus; Stephanus of Byzantium makes him a son of Thessalus.",
+  "notes": [
+    "No desc file exists."
+  ]
+}

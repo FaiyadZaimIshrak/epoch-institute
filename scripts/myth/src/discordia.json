@@ -1,0 +1,114 @@
+{
+  "tradition": "roman",
+  "region": "Europe",
+  "circa": false,
+  "start": null,
+  "end": null,
+  "span": "",
+  "name": "Discordia",
+  "rank": "goddess",
+  "kids": true,
+  "kid": "Discordia was the Roman goddess of strife, who started the quarrel behind the Trojan War.",
+  "info": "Discordia is the Roman equivalent of the Greek Eris, goddess of strife and discord, a literary personification linked especially with war and Roman civil war, and with the Judgement of Paris.",
+  "facts": {
+    "domains": "strife; discord; civil war",
+    "symbols": "snaky locks entwined with bloody ribbons; a torch; the golden apple",
+    "parents": "Nox (Night) and Erebus",
+    "consorts": "",
+    "children": "none",
+    "centres": "no cult",
+    "equivalents": "Eris (Greek)"
+  },
+  "t": [
+    "Discordia is the Roman equivalent of the Greek Eris.",
+    "She was not a cult goddess but a literary personification, especially of Roman civil war.",
+    "In the Judgement of Paris story she throws the apple that starts the quarrel behind the Trojan War."
+  ],
+  "dyk": "Augustine remarked sarcastically that Rome, having built a Temple of Concord, might as well have built a \"temple to Discord\".",
+  "sections": {
+    "who": "<p>In Roman mythology, Discordia is the Roman equivalent of the Greek Eris, goddess of strife and discord. Like Eris, she has no mythology other than her involvement in the Judgement of Paris. Unlike her opposite Concordia, Discordia was not a cult goddess, but simply a literary personification, and like Eris was especially associated with the strife and discord in war, in particular with Roman civil war.</p><p>She is a frequent occurrence in Latin epic poetry, and in particular civil discord and civil war, through the first century CE. In late antiquity Latin Christian literature, Discordia is contrasted with Concordia, becoming a symbol of Christian discord and heresy. Discordia and Eris are an important figure within the new religious movement Discordianism.</p>",
+    "family": "<p>According to the Fabulae, Discordia is the daughter of Nox (Night), and it gives her father as Erebus. In Hesiod's Theogony the Greek Eris is the daughter of Nyx (Night) with no father. The Fabulae lists many siblings of Discordia, similar to but different from the list of siblings of Eris given by Hesiod: both are siblings of Old Age (Greek Geras, Roman Senecus), Death (Greek Thanatos, Roman Mors), the Fates (Greek Moirai, Roman Parcae) and Nemesis. While the siblings of Eris are all negative personified abstractions, some of Discordia's are positive, such as Euphrosyne (\"Cheerfulness\") and Amicitia (\"Friendship\"), while others are not personified abstractions at all, such as the Giant Porphyrion, or Styx, the goddess and river of the Underworld. Unlike Eris, Discordia has no children.</p>",
+    "stories": "<p>As told in the Fabulae, all the gods except Discordia were invited by Jupiter to the wedding of Peleus and Thetis. She came anyway and was refused admission, so she threw an apple through the doorway, saying that the most beautiful should take it. The three goddesses Juno, Venus and Minerva each claimed the apple. This started the quarrel which led to the Judgement of Paris, and ultimately to the outbreak of the Trojan War.</p><p>The poet Ennius seems to have been the first to introduce \"loathsome Discord\" (Discordia taetra) when, in his second-century BCE epic Annales, he describes her as breaking open the \"portals of War\". Virgil, in the Aeneid, has \"maddening Strife\" (Discordia demens), \"her snaky locks entwined with bloody ribbons\", among the evils at the entrance to his Underworld, and makes her one of the divine participants, on the Shield of Aeneas, at the Battle of Actium, where \"in rent robe Discord strides exultant\". She appears under Virgil's influence in Lucan, Silius Italicus, Statius and Valerius Flaccus. In Petronius's Satyricon she urges Julius Caesar, Pompey the Great, Marcellus, Curio and Lentulus to war.</p><p>Augustine, in his City of God, responding to the accusation that the Sack of Rome in 410 CE was the result of Christianity, argues that Rome's pre-Christian history, rife with civil discord, might as well be said to have been the result of Rome's failure to appease Discordia. In Prudentius's early fifth-century allegory Psychomachia, the Vice Discordia is explicitly identified with religious heresy. She enters the camp of the Virtues in disguise, is discovered, and is torn to pieces after Faith drives a javelin through her tongue. Martianus Capella has Discordia, along with Seditio (Sedition), as a deity of the third celestial region.</p>",
+    "worship": "<p>Unlike Concordia, who had a temple in the Roman Forum, Discordia was not a cult goddess and was little more than a literary personification.</p>",
+    "depiction": "",
+    "legacy": "<p>Discordia and Eris are an important figure within the new religious movement Discordianism.</p>"
+  },
+  "relations": [
+    [
+      "Nox",
+      "parent",
+      "Fabulae",
+      "Discordia is the daughter of Nox (Night), although it gives her father as Erebus"
+    ],
+    [
+      "Erebus",
+      "parent",
+      "Fabulae",
+      "Discordia is the daughter of Nox (Night), although it gives her father as Erebus"
+    ],
+    [
+      "Eris",
+      "identified-with",
+      "the Greek equivalent",
+      "Discordia is the Roman equivalent of the Greek Eris, goddess of strife and discord"
+    ],
+    [
+      "Concordia",
+      "rival",
+      "her opposite",
+      "Unlike her opposite Concordia, Discordia was not a cult goddess"
+    ],
+    [
+      "Senecus",
+      "sibling",
+      "Fabulae; Old Age",
+      "both are siblings of \"Old Age\" (the Greek Geras and Roman Senecus)"
+    ],
+    [
+      "Mors",
+      "sibling",
+      "Fabulae; Death",
+      "\"Death\" (the Greek Thanatos and Roman Mors)"
+    ],
+    [
+      "Parcae",
+      "sibling",
+      "Fabulae; the Fates",
+      "the Fates (the Greek Moirai and Roman Parcae), and Nemesis"
+    ],
+    [
+      "Nemesis",
+      "sibling",
+      "Fabulae",
+      "the Fates (the Greek Moirai and Roman Parcae), and Nemesis"
+    ],
+    [
+      "Euphrosyne",
+      "sibling",
+      "Fabulae",
+      "some of Discordia's are positive, such as Euphrosyne (\"Cheerfulness\"), and Amicitia (\"Friendship\")"
+    ],
+    [
+      "Amicitia",
+      "sibling",
+      "Fabulae",
+      "some of Discordia's are positive, such as Euphrosyne (\"Cheerfulness\"), and Amicitia (\"Friendship\")"
+    ],
+    [
+      "Porphyrion",
+      "sibling",
+      "Fabulae; the Giant",
+      "such as the Giant Porphyrion, or Styx, the goddess and river of the Underworld"
+    ],
+    [
+      "Styx",
+      "sibling",
+      "Fabulae",
+      "such as the Giant Porphyrion, or Styx, the goddess and river of the Underworld"
+    ]
+  ],
+  "summary": "Discordia is the Roman counterpart of Eris, goddess of strife, known from literature and not from cult. She throws the apple at the wedding of Peleus and Thetis and haunts Latin poems of civil war.",
+  "notes": [
+    "The article calls her the daughter of Nox and Erebus in its lead, and in the family section says the Fabulae gives Nox as mother and Erebus as father; consistent. It says the Fabulae lists Old Age, Death, the Fates and Nemesis as siblings and places Euphrosyne, Amicitia, Porphyrion and Styx among them. The article uses \"BC\" for Ennius; printed as BCE."
+  ]
+}

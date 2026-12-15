@@ -1,0 +1,61 @@
+{
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "tradition": "norse",
+ "region": "Europe",
+ "name": "Palnatoke",
+ "rank": "mortal",
+ "kid": "Palnatoke was a traditional Danish chief and archer who founded the Jomsvikings.",
+ "info": "Palnatoke was a traditional Danish hero and chieftain of the island of Fyn who, according to the Jómsvíkinga saga, founded the brotherhood of the Jomsvikings and set its laws.",
+ "facts": {
+  "domains": "archery; leadership of the Jomsvikings; the old pagan faith",
+  "symbols": "a single arrow shot at an apple",
+  "parents": "Pálnir Tókason and Íngibjörg (Jómsvíkinga saga)",
+  "consorts": "",
+  "children": "a son in the apple-shot story (Saxo)",
+  "centres": "the island of Fyn",
+  "equivalents": "Toko (Saxo Grammaticus)"
+ },
+ "t": [
+  "In the Jómsvíkinga saga he founded the Jomsvikings and established their laws.",
+  "Saxo Grammaticus tells how King Harald forced him to shoot an apple from his own son's head.",
+  "The apple-shot motif also appears in the story of William Tell."
+ ],
+ "dyk": "The name Palnatoke has been read either as a patronymic, \"Palni's son Tóki\", or as a nickname meaning \"Shaft-Toki\" or \"Toki the Archer\".",
+ "sections": {
+  "who": "<p>Palnatoke, also Palnatoki, Palna-Toki or Pálnatóki, was a traditional Danish hero and chieftain of the island of Fyn. According to the Jómsvíkinga saga, he founded the brotherhood of Jomsvikings and established its laws. He was a staunch supporter of the old pagan faith.</p>",
+  "family": "<p>According to the Jómsvíkinga saga, he was the son of Pálnir Tókason and his wife Íngibjörg, who was the daughter of the Geatish earl Ottar Jarl. In revenge for the death of his grandfather, Jarl Ottar, who was killed when Harald invaded Götaland, he may have been taking action against Harald besides his religious motives.</p>",
+  "stories": "<p>Palnatoke raised king Harald Bluetooth's son Sweyn Forkbeard. Harald had allowed Christian missionaries from the Archbishop of Hamburg-Bremen into Denmark, and was himself baptized once between 960 and 965. Palnatoke convinced Sweyn to wage war on his father. In the mid-980s Sweyn revolted and seized the throne, Harald was driven into exile and died shortly afterwards. According to some accounts, Palnatoki himself slew Harald.</p><p>Saxo Grammaticus relates that Palnatoke, whom he calls Toko, was forced by King Harald to use a single arrow to shoot an apple from his own son's head as the boy ran downhill.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>The motif of the great archer forced to shoot an apple from his son's head appears among other Germanic nations, as the story of Egil in the Þiðrekssaga, William of Cloudesley in an English ballad, Hemming Wolf in Holstein, Puncher in an Upper Rhenish legend in Malleus Maleficarum, and, best known, William Tell in Switzerland.</p><p>Palnatoki was the subject of works by two Danish authors of the early nineteenth century. Adam Oehlenschläger wrote a tragedy called Palnatoke in 1809, and N. F. S. Grundtvig wrote a tale called Palnatoke in 1804 and a two-volume work of poetic drama in 1809–11.</p>"
+ },
+ "relations": [
+  [
+   "Pálnir Tókason",
+   "parent",
+   "Jómsvíkinga saga",
+   "he was the son of Pálnir Tókason and his wife Íngibjörg"
+  ],
+  [
+   "Íngibjörg",
+   "parent",
+   "Jómsvíkinga saga",
+   "he was the son of Pálnir Tókason and his wife Íngibjörg"
+  ],
+  [
+   "Harald Bluetooth",
+   "rival",
+   "some accounts",
+   "According to some accounts, Palnatoki himself slew Harald."
+  ]
+ ],
+ "summary": "Palnatoke was a traditional Danish chieftain of Fyn who, in the Jómsvíkinga saga, founded the Jomsvikings and urged Sweyn Forkbeard to revolt against Harald Bluetooth. Saxo tells of his apple-shot, a motif linked with William Tell.",
+ "notes": [
+  "desc is empty. The article says Palnatoke \"may have been taking revenge\" for his grandfather Ottar; the page keeps that hedge. Years 960 to 965 and mid-980s are about Harald and Sweyn, not Palnatoke's own dates, so span is left empty."
+ ],
+ "was": "hero"
+}

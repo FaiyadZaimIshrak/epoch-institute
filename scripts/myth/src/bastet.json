@@ -1,0 +1,48 @@
+{
+ "name": "Bastet",
+ "tradition": "egyptian",
+ "rank": "goddess",
+ "region": "Egypt & North Africa",
+ "span": "worshipped from at least the Second Dynasty (2890 BCE) through the Ptolemaic period",
+ "start": -2890,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Bastet was the Egyptian goddess shown as a cat or a lioness, who protected homes, mothers and the king.",
+ "info": "Bastet was an ancient Egyptian goddess of Bubastis in the Nile Delta, first a fierce lioness and later a cat-headed woman, protector of the king, of mothers and of homes against disease and evil spirits.",
+ "facts": {
+  "domains": "protection of the king; pregnancy and childbirth; protection from disease and evil spirits; motherhood",
+  "symbols": "cat; lioness; sistrum; aegis with a lioness head; ointment jar; alabaster",
+  "parents": "Ra and Isis",
+  "consorts": "Ptah",
+  "children": "Maahes",
+  "centres": "Bubastis (Per-Bastet); Saqqara",
+  "equivalents": "Ailuros and Artemis (Greek); Sekhmet (two aspects of one goddess)"
+ },
+ "t": [
+  "Bastet began as a fierce lioness warrior and became a gentler cat-headed goddess, while Sekhmet kept the warrior aspect.",
+  "Her temple at Bubastis stood on an island among channels of the Nile, and her yearly festival was the most popular in Egypt, according to Herodotus.",
+  "More than 300,000 mummified cats were found when her temple was excavated."
+ ],
+ "dyk": "Herodotus wrote that some 700,000 visitors came to Bubastis for her festival each year, travelling in crowded ships and drinking more wine than throughout the rest of the year.",
+ "sections": {
+  "who": "<p>Bastet, also called Bast, Ubasti or Bubastis, is a goddess of ancient Egyptian religion, worshipped as early as the Second Dynasty. She was worshipped at Bubastis in Lower Egypt, originally as a lioness, a role shared with other deities such as Sekhmet, and then as a cat-headed woman. As protector of Lower Egypt she defended the king, and so the sun god Ra, and she was associated with the Eye of Ra. She was also a goddess of pregnancy and childbirth, and of protection against contagious diseases and evil spirits. Her name may mean \"She of the ointment jar\", but its meaning is uncertain.</p>",
+  "family": "<p>Bastet was originally a fierce lioness-headed warrior, the daughter of the sun god. Later she was depicted as the daughter of Ra and Isis and the consort of Ptah, with whom she had a son, Maahes. Bastet and Sekhmet were eventually seen as two aspects of one goddess, Sekhmet the powerful warrior and protector and Bastet the gentler. She was also related to Wadjet, one of the oldest goddesses of the Southern Delta.</p>",
+  "stories": "<p>Bastet has been depicted fighting the evil snake Apep, an enemy of Ra. One myth tells how a fiery, wrathful lioness was cooled by the water of the lake around the temple and so became a gentle cat who settled in it. Egyptian sources prescribe that lioness goddesses be appeased with feasts of drunkenness.</p>",
+  "worship": "<p>Her cult centre was Bubastis, later the town near Zagazig, whose Egyptian name Per-Bastet means House of Bastet. Herodotus describes the temple as standing on an island with two channels from the Nile running round it, each a hundred feet wide, with a grove of tall trees round a great shrine and a stone wall carved with figures. Her festival there drew about 700,000 visitors a year, with music, dance and prodigious amounts of wine. A block statue of the priest Nefer-ka records a festival in the New Kingdom attended by Amenhotep III. Cats were revered in Egypt, and more than 300,000 mummified cats were found when her temple was excavated, with other burials at Saqqara and Beni Hasan. In the Ptolemaic period the Greeks sometimes equated her with Artemis.</p>",
+  "depiction": "<p>Bast first appears in the third millennium BCE as a fierce lioness or a woman with a lioness head. In the Third Intermediate Period she began to be shown as a domestic cat or a cat-headed woman with a slender body, sometimes only a cat head, and sometimes with numerous kittens as a good mother. She sometimes holds a sistrum in one hand and an aegis, like a collar with a lioness head, in the other. Images of her were often made of alabaster.</p>",
+  "legacy": "<p>Her town appears as Pibeseth in the Book of Ezekiel, and the name of alabaster may, through Greek, come from the goddess. Turner and Bateson suggest that the status of the cat in Egypt was like that of the cow in modern India.</p>"
+ },
+ "relations": [
+  ["Ra", "parent", "as his daughter", "She was then depicted as the daughter of Ra and Isis, and the consort of Ptah, with whom she had a son, Maahes."],
+  ["Isis", "parent", "later depiction", "She was then depicted as the daughter of Ra and Isis, and the consort of Ptah, with whom she had a son, Maahes."],
+  ["Ptah", "spouse", "later depiction", "She was then depicted as the daughter of Ra and Isis, and the consort of Ptah, with whom she had a son, Maahes."],
+  ["Maahes", "child", "with Ptah", "She was then depicted as the daughter of Ra and Isis, and the consort of Ptah, with whom she had a son, Maahes."],
+  ["Sekhmet", "identified-with", "two aspects of one goddess", "Eventually Bastet and Sekhmet were characterized as two aspects of the same goddess"],
+  ["Apep", "rival", "", "She has been depicted as fighting the evil snake named Apep, an enemy of Ra."],
+  ["Wadjet", "companion", "", "she was also related to Wadjet, one of the oldest Egyptian goddesses from the Southern Delta"],
+  ["Artemis", "identified-with", "Ptolemaic period, Greek equation", "The Greeks sometimes equated Bastet with one of their goddesses, Artemis."]
+ ],
+ "summary": "Bastet was an ancient Egyptian goddess of Bubastis, first a fierce lioness and later a cat-headed woman, who protected the king, mothers and homes. Her festival was among the most popular in Egypt, and mummified cats were buried at her temple.",
+ "notes": ["No desc file exists for this figure.", "The article says she was first a lioness, daughter of the sun god, and later daughter of Ra and Isis; the Anubis page of this wave gives Bastet as a mother of Anubis (Coffin Texts), which this article does not say."]
+}

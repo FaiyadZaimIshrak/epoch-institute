@@ -56,12 +56,12 @@
 <section class="now-sec" id="new" aria-labelledby="now-new-t">
   <h2 class="ref-sec-title" id="now-new-t">New at the Institute</h2>
   <ol class="wn-list">
+    <li class="wn-note"><p class="wn-d"><time datetime="2026-12-15">15 December 2026</time></p><h3 class="wn-t">58 mythology traditions and 6,186 god pages added</h3><p class="wn-s"></p><p class="wn-links"><a href="/mythology/">Mythology</a></p></li>
+    <li class="wn-note"><p class="wn-d"><time datetime="2026-12-15">15 December 2026</time></p><h3 class="wn-t">9,772 encyclopedia entries added</h3><p class="wn-s"></p><p class="wn-links"><a href="/god/">Gods and divine beings</a></p></li>
     <li class="wn-note"><p class="wn-d"><time datetime="2026-12-13">13 December 2026</time></p><h3 class="wn-t">19 encyclopedia entries added</h3><p class="wn-s"></p><p class="wn-links"><a href="/encyclopedia/parmenion">Parmenion</a></p></li>
     <li class="wn-note"><p class="wn-d"><time datetime="2026-12-13">13 December 2026</time></p><h3 class="wn-t">12 encyclopedia entries added</h3><p class="wn-s"></p><p class="wn-links"><a href="/encyclopedia/qullqa">Qullqa</a></p></li>
     <li class="wn-note"><p class="wn-d"><time datetime="2026-12-12">12 December 2026</time></p><h3 class="wn-t">16 encyclopedia entries added</h3><p class="wn-s"></p><p class="wn-links"><a href="/encyclopedia/forum-of-augustus">Forum of Augustus</a></p></li>
     <li class="wn-note"><p class="wn-d"><time datetime="2026-12-12">12 December 2026</time></p><h3 class="wn-t">72 state pages expanded</h3><p class="wn-s"></p><p class="wn-links"><a href="/state/">States</a></p></li>
-    <li class="wn-note"><p class="wn-d"><time datetime="2026-12-12">12 December 2026</time></p><h3 class="wn-t">A daily game added: True or False?</h3><p class="wn-s"></p><p class="wn-links"><a href="/games#truth">True or False?</a></p></li>
-    <li class="wn-note"><p class="wn-d"><time datetime="2026-12-11">11 December 2026</time></p><h3 class="wn-t">114 myth profiles added: Myths and Conspiracies</h3><p class="wn-s"></p><p class="wn-links"><a href="/myths/">Myths and Conspiracies</a></p></li>
   </ol>
   <p class="now-note"><a href="/new">Everything that is new, and every page added in the last thirty days &rarr;</a></p>
 </section>
@@ -70,7 +70,7 @@
 
 <script src="/shared-nav.js"></script>
 <script>initNav('today');</script>
-<script>var NOW_SRC = '/data/now.json?v=467c8e0aae';</script>
+<script>var NOW_SRC = '/data/now.json?v=d59c97e195';</script>
 <script src="/now.js?v=e4adc55c99"></script>
 </body>
 </html>

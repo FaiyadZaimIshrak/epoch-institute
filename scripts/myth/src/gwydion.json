@@ -1,0 +1,78 @@
+{
+ "name": "Gwydion",
+ "tradition": "celtic",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Gwydion was a Welsh magician who tricked kings, changed shapes and made a wife out of flowers.",
+ "info": "Gwydion fab Dôn is a magician in Welsh mythology, appearing most prominently in the Fourth Branch of the Mabinogi, which focuses on his relationship with his young nephew Lleu Llaw Gyffes.",
+ "facts": {
+  "domains": "magic; trickery; poetry",
+  "symbols": "",
+  "parents": "Dôn",
+  "consorts": "",
+  "children": "",
+  "centres": "Gwynedd; Caer Wydion (the Milky Way)",
+  "equivalents": ""
+ },
+ "t": [
+  "Gwydion steals Pryderi's pigs, which starts a war with the south, and kills Pryderi in single combat.",
+  "He tricks his sister Arianrhod to name and arm her son Lleu.",
+  "He helps make Blodeuwedd, and later turns her into an owl."
+ ],
+ "dyk": "Caer Wydion, the castle of Gwydion, was the traditional Welsh name for the Milky Way.",
+ "sections": {
+  "who": "<p>Gwydion fab Dôn is a magician in Welsh mythology, appearing most prominently in the Fourth Branch of the Mabinogi, which focuses largely on his relationship with his young nephew Lleu Llaw Gyffes. He also appears in the Welsh Triads, the Book of Taliesin and the Stanzas of the Graves. His name may be interpreted as \"Born of Trees\".</p>",
+  "family": "<p>His brothers include Gilfaethwy and Amaethon, and his sister is Arianrhod. His uncle is Math fab Mathonwy, king of Gwynedd. Lleu is Arianrhod's son; in the Fourth Branch Gwydion is implied to be Lleu's father, though this is not explicitly stated, and some scholars suggest that in an earlier form he was the father of Arianrhod's sons. Old Welsh genealogies mention a Lou Hen son of Guidgen, whom most scholars identify with Lleu and Gwydion.</p>",
+  "stories": "<p>Gwydion's brother Gilfaethwy becomes obsessed with their uncle's foot-holder Goewin. Gwydion conspires to start a war between north and south, stealing otherworldly pigs from Pryderi, who marches on Gwynedd. Defeated in three battles, Pryderi agrees to single combat with Gwydion and is killed. While Math is distracted, Gilfaethwy rapes Goewin. Math punishes his nephews by turning them into pairs of animals: Gwydion becomes a stag, then a sow and then a wolf, with Gilfaethwy as a hind, a boar and a she-wolf, and each year they bear an offspring.</p><p>Gwydion suggests his sister Arianrhod as new foot-holder. She gives birth to Dylan and drops something small, which Gwydion wraps and hides in a chest, where it becomes a boy. He tricks Arianrhod, who has set tynghedau on the boy, first into naming him Lleu Llaw Gyffes by disguising himself and the boy as cobblers, and then into arming him. When she forbids him a human wife, Math and Gwydion make Blodeuwedd from flowers. After Blodeuwedd and Gronw Pebr kill Lleu, who turns into an eagle, Gwydion lures him from an oak with an englyn, nurses him back to health, reclaims his lands and turns Blodeuwedd into an owl.</p><p>In the Battle of the Trees, Gwydion fights beside his brother Amaethon against Arawn, and with Lleu's help enchants trees and sedges to rise up as warriors. He wins by guessing the name of a warrior whose enemies must guess his name to defeat him, identifying Bran from the sprigs of alder on his shield. The Welsh Triads name Gwydion among the \"Three Golden Shoemakers of the Island of Britain\" with Manawydan fab Llyr and Caswallawn fab Beli, and record that Math taught him one of the \"Three Great Enchantments\". The Stanzas of the Graves record that he was buried at Dinas Dinlle.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>Lloyd Alexander's Chronicles of Prydain have a Prince Gwydion, markedly different in moral character. He also appears in Patricia Kennealy-Morrison's Keltiad series, in Neil Gaiman's American Gods, in the 2003 animated film Y Mabinogi and in Alan Garner's The Owl Service through the character Huw Halfbacon. In The Mists of Avalon Gwydion is the birth name of both King Arthur and Mordred.</p>"
+ },
+ "relations": [
+  [
+   "Dôn",
+   "parent",
+   "implied by the name Gwydion fab Dôn",
+   "Gwydion fab Dôn"
+  ],
+  [
+   "Gilfaethwy",
+   "sibling",
+   "Fourth Branch of the Mabinogi",
+   "His brother Gwydion conspires to start a war between the north and the south"
+  ],
+  [
+   "Arianrhod",
+   "sibling",
+   "Fourth Branch of the Mabinogi",
+   "Gwydion suggests his sister Arianrhod"
+  ],
+  [
+   "Amaethon",
+   "sibling",
+   "Battle of the Trees",
+   "Amaethon, Gwydion's brother"
+  ],
+  [
+   "Pryderi",
+   "rival",
+   "",
+   "Gwydion triumphs and Pryderi is killed"
+  ],
+  [
+   "Arawn",
+   "rival",
+   "Battle of the Trees",
+   "Gwydion fights alongside his brother and, assisted by Lleu, enchants the \"elementary trees and sedges\" to rise up as warriors against Arawn's forces"
+  ]
+ ],
+ "summary": "Gwydion fab Dôn is the magician of the Fourth Branch of the Mabinogi. He starts a war with the south, kills Pryderi, tricks his sister Arianrhod, helps make Blodeuwedd and turns her into an owl. He also fights in the Battle of the Trees.",
+ "notes": [
+  "The article says Gwydion is implied to be Lleu's father but that this is not explicit; the family section hedges so. Not drawn as a parent relation."
+ ]
+}

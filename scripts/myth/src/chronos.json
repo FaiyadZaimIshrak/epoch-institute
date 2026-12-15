@@ -1,0 +1,66 @@
+{
+ "name": "Chronos",
+ "tradition": "greek",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Chronos is the Greek god of time, often shown as an old man with a grey beard.",
+ "info": "Chronos is the personification of time in Greek mythology, discussed in pre-Socratic philosophy and later literature, whose consort is the goddess Ananke and whom the Orphic tradition makes the origin of the first gods.",
+ "facts": {
+  "domains": "time",
+  "symbols": "the zodiac wheel; the harvesting scythe (after the Renaissance)",
+  "parents": "earth and water (Orphic tradition)",
+  "consorts": "Ananke",
+  "children": "Aether; Chaos; an egg (Orphic tradition)",
+  "centres": "",
+  "equivalents": "Cronus (confused or identified); Aion (comparable)"
+ },
+ "t": [
+  "Chronos is the Greek personification of time.",
+  "He is often confused with the Titan Cronus, which gave rise to the image of Father Time with a scythe.",
+  "In the Orphic tradition he produced Aether, Chaos and an egg from which the first gods came."
+ ],
+ "dyk": "The mix-up between Chronos and the Titan Cronus became more widespread during the Renaissance, giving rise to the Father Time who wields a harvesting scythe.",
+ "sections": {
+  "who": "<p>Chronos (Ancient Greek Χρόνος, \"time\") is a personification of time in Greek mythology, who is also discussed in pre-Socratic philosophy and later literature. His consort is the goddess Ananke. He is comparable to the deity Aion as a symbol of cyclical time.</p><p>Chronos is frequently confused with, or perhaps consciously identified with, the Titan Cronus in antiquity, because of the similarity in names. According to Plutarch, the Greeks believed that Cronus was an allegorical name for Chronos.</p>",
+  "family": "<p>His consort is the goddess Ananke. In the Orphic tradition, the unaging Chronos was engendered by earth and water, and produced Aether, Chaos and an egg. The egg produced the hermaphroditic god Phanes, who gave birth to the first generation of gods and is the ultimate creator of the cosmos.</p>",
+  "stories": "<p>In the Orphic tradition, Chronos produced Aether, Chaos and an egg, from which came Phanes, the ultimate creator of the cosmos. Pherecydes of Syros, in his lost Heptamychos around the 6th century BCE, claimed that there were three eternal principles: Chronos, Zas (Zeus) and Chthonie. The semen of Chronos was placed in the recesses of the Earth and produced the first generation of gods.</p>",
+  "worship": "",
+  "depiction": "<p>Greco-Roman mosaics depicted Chronos as a man turning the zodiac wheel. He is usually portrayed as an old, callous man with a thick grey beard, personifying the destructive and stifling aspects of time.</p>",
+  "legacy": "<p>The identification with Cronus became more widespread during the Renaissance, giving rise to the iconography of Father Time wielding the harvesting scythe.</p>"
+ },
+ "relations": [
+  [
+   "Ananke",
+   "spouse",
+   "",
+   "His consort is the goddess Ananke"
+  ],
+  [
+   "Cronus",
+   "identified-with",
+   "confused or identified, in antiquity",
+   "Chronos is frequently confused with, or perhaps consciously identified with, the Titan Cronus in antiquity"
+  ],
+  [
+   "Aether",
+   "child",
+   "Orphic tradition",
+   "produced Aether, Chaos, and an egg"
+  ],
+  [
+   "Chaos",
+   "child",
+   "Orphic tradition",
+   "produced Aether, Chaos, and an egg"
+  ]
+ ],
+ "summary": "Chronos is the Greek personification of time, whose consort is Ananke. The Orphic tradition makes him the origin of Aether, Chaos and the egg from which the first gods came. He is often confused with the Titan Cronus, which produced the image of Father Time.",
+ "notes": [
+  "The article says Chronos is \"frequently confused with, or perhaps consciously identified with\" Cronus, so the relation is given as identified-with with that hedge."
+ ]
+}

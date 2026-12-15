@@ -1,0 +1,52 @@
+{
+ "tradition": "egyptian",
+ "region": "Egypt & North Africa",
+ "circa": false,
+ "name": "Weneg",
+ "rank": "god",
+ "span": "attested in the Pyramid Texts of the Sixth Dynasty",
+ "start": null,
+ "end": null,
+ "kids": true,
+ "kid": "Weneg was an Egyptian sky god who guarded the world against the \"great chaos\".",
+ "info": "Weneg was an ancient Egyptian sky and death deity, a son of Ra, said to protect the earth and its inhabitants against the \"great chaos\", known only from the Pyramid Texts of the Sixth Dynasty.",
+ "facts": {
+  "domains": "the sky; death; protection against the \"great chaos\"",
+  "symbols": "the wng-plant",
+  "parents": "Ra",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": "Shu (in one Pyramid Texts spell)"
+ },
+ "t": [
+  "Weneg was a sky and death deity, called \"Son of Ra\".",
+  "He is known from a few spells of the Pyramid Texts of the Sixth Dynasty, where the dead king is addressed by his name.",
+  "In one spell he is equated with the sky god Shu."
+ ],
+ "dyk": "The name Weneg is otherwise known only as the name of a king of the Second Dynasty, whose place in time and length of reign are uncertain.",
+ "sections": {
+  "who": "<p>Weneg (also read as Uneg) was a sky and death deity of ancient Egyptian religion, who was said to protect the earth and its inhabitants against the arrival of the \"great chaos\". He is only sparsely attested.</p>",
+  "family": "<p>He is addressed as \"Son of Ra\" in the Pyramid Texts.</p>",
+  "stories": "<p>The first known mention of a god named Weneg appears in a spell of the Pyramid Texts of the Sixth Dynasty, where he is described both as a death deity and as the deceased king. The texts contain several prayers asking that the king receive safe travel across the sky together with Ra in his celestial barque, and the king is addressed by the name Weneg. In PT 476 the king is called \"indeed the wng-plant, the son of Ra, which supports the sky, which governs the earth and which will judge the gods\". In another spell of the same dynasty Weneg is identified and equated with the sky god Shu.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>The name Weneg is otherwise known only as that of a king of the Second Dynasty, whose chronological position and length of reign are uncertain.</p>"
+ },
+ "relations": [
+  [
+   "Ra",
+   "parent",
+   "Pyramid Texts",
+   "He is addressed as \"Son of Ra\"."
+  ],
+  [
+   "Shu",
+   "identified-with",
+   "in a Pyramid Texts spell of the Sixth Dynasty",
+   "he is identified and equated with the sky god Shu"
+  ]
+ ],
+ "summary": "Weneg was an Egyptian sky and death deity, a son of Ra, who protected the world against the \"great chaos\". He is known only from Pyramid Texts of the Sixth Dynasty, where the dead king is addressed by his name and he is once equated with Shu.",
+ "notes": []
+}

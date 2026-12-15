@@ -1,0 +1,85 @@
+{
+ "name": "Fand",
+ "tradition": "celtic",
+ "rank": "spirit",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Fand was an otherworldly woman of Irish tales who loved the hero Cúchulainn and then let him go.",
+ "info": "Fand is an otherworldly woman in Irish mythology, wife of Manannán, who appears in the Ulster Cycle tale Serglige Con Culainn and becomes the lover of Cúchulainn.",
+ "facts": {
+  "domains": "the otherworld; the sea (as wife of Manannán)",
+  "symbols": "a sea bird, joined to her sister by a gold chain",
+  "parents": "Áed Abrat; sometimes Flidais as mother (MacKillop)",
+  "consorts": "Manannán; Eochaid Iúil in variant texts; Cúchulainn as lover",
+  "children": "",
+  "centres": "her otherworld island",
+  "equivalents": ""
+ },
+ "t": [
+  "Her name is either \"tear, teardrop of beauty\" or \"weak, helpless person\"; the history of her name is debated.",
+  "In Serglige Con Culainn she first appears as a sea bird, and her sister is Lí Ban.",
+  "She chooses to leave Cúchulainn when she sees that his wife Emer is worthy of him."
+ ],
+ "dyk": "Fand and her sister Lí Ban, in the form of sea birds, are joined to each other by a gold chain, while the rest of the flock are joined by silver ones.",
+ "sections": {
+  "who": "<p>Fand (\"tear\", \"teardrop of beauty\") or Fann (\"weak, helpless person\") is an otherworldly woman in Irish mythology. The two forms of her name are not phonetic variants but two different words of different meaning, and the history of her name is debated.</p><p>She appears most prominently in the Ulster Cycle tale Serglige Con Culainn (\"The Sickbed of Cúchulainn\").</p>",
+  "family": "<p>In Serglige Con Culainn Fand is the daughter of Áed Abrat, sister of Lí Ban and of one Angus, and wife of Manannán. According to MacKillop, her mother is sometimes given as Flidais, the woodland deity, and in variant texts she is the wife of Eochaid Iúil, one of Labraid's enemies vanquished by Cúchulainn.</p><p>The goddess or otherworldly woman Niamh of the Golden Hair is said to be a daughter of Manannán. As Niamh and Fand share some characteristics, it is possible that Niamh is also the daughter of Fand. Another possible daughter of Manannán, Cliodna, has an unclear connection with Fand, since Manannán is known to have partnered with a number of goddesses and mortal women.</p>",
+  "stories": "<p>Fand enters the story of Serglige Con Culainn as an otherworldly sea bird, flying with a flock of enchanted birds in which each pair is joined by a silver chain. She and her sister Lí Ban are joined by a gold chain. The hero Cúchulainn hurls stones at the birds, and one passes through Fand's wing feathers. Later Fand and Lí Ban return as otherworldly women and beat him with horsewhips on the shore of a lake until he falls ill and lies abed for a year.</p><p>Cúchulainn regains his health by Fand's favour when, through negotiators (Lí Ban and his charioteer Láeg), he reluctantly agrees to travel to her otherworld island and help her in a battle against her foes. Cúchulainn and Fand then become lovers.</p><p>The relationship does not last. Cúchulainn's wife Emer is very jealous and comes to attack the couple with a troop of women armed with knives. Fand sees that Emer is worthy of Cúchulainn, and, upset by the affair, chooses to leave him. She chants a poem and returns to her husband Manannán, who shakes his magical cloak of mists between Fand and Cúchulainn so that they may never meet again. Cúchulainn and Emer then drink a drink of forgetfulness provided by the druids.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>Fand inspired William Larminie's Fand and Other Poems (Dublin, 1892) and Arnold Bax's tone poem The Garden of Fand (1916). She also appears as a recurring character in Kevin Hearne's The Iron Druid Chronicles series.</p>"
+ },
+ "relations": [
+  [
+   "Áed Abrat",
+   "parent",
+   "Serglige Con Culainn",
+   "the daughter of Áed Abrat, sister of Lí Ban and one Angus, and wife of Manannán"
+  ],
+  [
+   "Flidais",
+   "parent",
+   "MacKillop: \"sometimes\"",
+   "her mother is sometimes given as Flidais, the woodland deity"
+  ],
+  [
+   "Lí Ban",
+   "sibling",
+   "Serglige Con Culainn",
+   "the daughter of Áed Abrat, sister of Lí Ban and one Angus, and wife of Manannán"
+  ],
+  [
+   "Angus",
+   "sibling",
+   "Serglige Con Culainn; not Aengus mac Óg",
+   "the daughter of Áed Abrat, sister of Lí Ban and one Angus, and wife of Manannán"
+  ],
+  [
+   "Manannán",
+   "spouse",
+   "Serglige Con Culainn",
+   "the daughter of Áed Abrat, sister of Lí Ban and one Angus, and wife of Manannán"
+  ],
+  [
+   "Eochaid Iúil",
+   "spouse",
+   "variant texts",
+   "In variant texts she is described as the wife of Eochaid Iúil"
+  ],
+  [
+   "Cúchulainn",
+   "companion",
+   "lovers for a time, Serglige Con Culainn",
+   "Cúchulainn and Fand then become lovers."
+  ]
+ ],
+ "summary": "Fand is an otherworldly woman of Irish mythology and wife of Manannán. In Serglige Con Culainn she makes Cúchulainn ill, later becomes his lover, and leaves him when she sees that his wife Emer is worthy of him.",
+ "notes": [
+  "Wikipedia calls her an otherworldly woman, not a goddess, so rank is spirit. Wikipedia calls Niamh a daughter of Manannán and only possibly of Fand: told in the text, not drawn. Angus is \"one Angus\", not identified with Aengus mac Óg.",
+  "No desc file."
+ ]
+}

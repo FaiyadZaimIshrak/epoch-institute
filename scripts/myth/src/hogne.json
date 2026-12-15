@@ -1,0 +1,76 @@
+{
+  "tradition": "norse",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "name": "Högne",
+  "rank": "mortal",
+  "kids": true,
+  "kid": "Högne was a king of Östergötland in Norse sagas and poems.",
+  "info": "Högne was a king of Östergötland who appears in the Heimskringla, the Völsunga saga and two poems of the Poetic Edda.",
+  "facts": {
+    "domains": "kingship",
+    "symbols": "",
+    "parents": "",
+    "consorts": "",
+    "children": "Hildur; Hilda; Sigrun; Bragi; Dagr",
+    "centres": "Östergötland",
+    "equivalents": ""
+  },
+  "t": [
+    "In the Poetic Edda he is killed in battle by Helgi Hundingsbane."
+  ],
+  "dyk": "In the Poetic Edda his son Dagr prays to Odin to avenge him, and kills Helgi with a spear that Odin grants him.",
+  "sections": {
+    "who": "<p>Högne was a king of Östergötland who appears in sources of Norse mythology. Snorri Sturluson wrote in the Heimskringla that when Ingjald Ill-ruler murdered most of the sub-kings of Sweden, Högne and Granmar, king of Södermanland, successfully defended their kingdoms. In the Völsunga saga and in the poems Helgakviða Hundingsbana I and II he is killed fighting Helgi Hundingsbane.</p>",
+    "family": "<p>According to Snorri he had a son named Hildur and a daughter Hilda, married to Granmar. In the Völsunga saga his daughter is Sigrun, promised to Granmar's son Hothbrodd, whom she leaves for Helgi Hundingsbane. Helgakviða Hundingsbana II gives him two sons, Bragi and Dagr, and a brother, Sigarr.</p>",
+    "stories": "",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Hildur",
+      "child",
+      "Heimskringla",
+      "he had a son named Hildur and daughter Hilda"
+    ],
+    [
+      "Hilda",
+      "child",
+      "Heimskringla",
+      "he had a son named Hildur and daughter Hilda"
+    ],
+    [
+      "Sigrun",
+      "child",
+      "Völsunga saga",
+      "Högne has a daughter Sigrun"
+    ],
+    [
+      "Bragi",
+      "child",
+      "Helgakviða Hundingsbana II",
+      "Högne has two sons, named Bragi and Dagr"
+    ],
+    [
+      "Dagr",
+      "child",
+      "Helgakviða Hundingsbana II",
+      "Högne has two sons, named Bragi and Dagr"
+    ],
+    [
+      "Sigarr",
+      "sibling",
+      "Helgakviða Hundingsbana II",
+      "and a brother named Sigarr"
+    ]
+  ],
+  "summary": "Högne is a king of Östergötland in the Heimskringla, the Völsunga saga and the Poetic Edda. In the saga and poems he fights beside Hothbrodd against Helgi Hundingsbane, who kills him.",
+  "notes": [
+    "The article's Völsunga saga section says Högne's forces \"joined Hothbrodd\" and Helgi won; his own death is given only in the Edda section (\"Bragi and Högne himself are killed by Helgi\")."
+  ]
+}

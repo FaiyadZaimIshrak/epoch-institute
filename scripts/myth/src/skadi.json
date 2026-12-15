@@ -1,0 +1,79 @@
+{
+ "name": "Skaði",
+ "tradition": "norse",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "attested in 10th-century skaldic poetry and the 13th-century Eddas",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Skaði was a mountain giantess who skied and hunted with a bow, and married the sea god Njörðr.",
+ "info": "Skaði is a jötunn and goddess of bowhunting, skiing, winter and mountains, daughter of Þjazi, who married the god Njörðr as compensation for her father's death and lives in Þrymheimr.",
+ "facts": {
+  "domains": "bowhunting; skiing; winter; mountains",
+  "symbols": "skis; bow; venomous snake",
+  "parents": "Þjazi",
+  "consorts": "Njörðr; Odin (Heimskringla, euhemerized)",
+  "children": "Sæmingr (Heimskringla); Freyr (Skírnismál, as read here)",
+  "centres": "Þrymheimr",
+  "equivalents": ""
+ },
+ "t": [
+  "Skaði is the daughter of the giant Þjazi, and the gods gave her Njörðr as husband for killing him.",
+  "She loved the mountains, Njörðr the sea, so they could not live together.",
+  "In Lokasenna, she fastens the snake above the bound Loki."
+ ],
+ "dyk": "Skaði had to choose her husband by looking only at feet, and picked Njörðr's thinking they were Baldr's.",
+ "sections": {
+  "who": "<p>In Norse mythology Skaði, also anglicized Skadi or Skathi, is a jötunn and goddess associated with bowhunting, skiing, winter and mountains. She is attested in the Poetic Edda, the Prose Edda, Heimskringla and the works of skalds, and is called Öndurguð (\"ski god\") or Öndurdís (\"ski dís\"). In Gylfaginning she lives in her father's old home, Þrymheimr, where she often travels on skis, wields a bow and shoots wild animals. Grímnismál calls her \"the shining bride of the gods\".</p>",
+  "family": "<p>Skaði is the daughter of the jötunn Þjazi, as Gylfaginning and Hyndluljóð both say. She was married to the god Njörðr as part of the compensation the gods gave for killing her father. In the euhemerized account of Ynglinga saga in Heimskringla she once married Njörðr but would not have sex with him, and later married Odin, with whom she had many sons; the only one named is Sæmingr, a king of Norway. In Skírnismál Skírnir says he expects harsh words from \"their son Freyr\" in a poem where Njörðr and Skaði are named, though Gylfaginning does not name the mother of Freyr and Freyja.</p>",
+  "stories": "<p>In Skáldskaparmál Skaði put on a helmet and coat of mail and went to Asgard to claim compensation for her father's death. The gods offered her a husband of her choice, to be picked by the feet alone; she chose the finest feet, expecting Baldr, and they were Njörðr's. She also demanded that the gods make her laugh, which Loki did by tying one end of a cord to a nanny goat's beard and the other round himself. Odin took Þjazi's eyes and made two stars of them.</p><p>In Gylfaginning Skaði wanted to live in Þrymheimr, Njörðr near the sea, so they agreed on nine nights in each. Njörðr found the wolves' howling ugly after the song of the swans, and Skaði could not sleep for the screeching of the gull; she went back to the mountains. In Lokasenna she tells Loki that the gods will bind him, and in Gylfaginning and Lokasenna she places the venomous snake above him, while his wife Sigyn catches the venom in a basin.</p>",
+  "worship": "<p>Hilda Ellis Davidson proposes that Skaði's cult may have thrived in Hålogaland in northern Norway, because she shows characteristics of the Sami people, who were known for skiing, shooting with the bow and hunting. Place names in Scandinavia refer to her.</p>",
+  "depiction": "<p>Art deco covers of the Swedish ski annual På Skidor of 1928 and 1929 show Ullr and Skaði skiing and wielding bows.</p>",
+  "legacy": "<p>Her name may be related to Scandinavia, whose old name Skáney comes from the same root, and to words for \"shadow\" or, alternatively, for \"harm\". Scholars have suggested a link with the god Ullr, who is also associated with skiing, and some have proposed that Skaði was originally a male deity. Saturn's moon Skathi and artworks such as Emil Doepler's Skadi of 1901 take her name.</p>"
+ },
+ "relations": [
+  [
+   "Þjazi",
+   "parent",
+   "Prose Edda; Poetic Edda",
+   "Skaði is the daughter of the jötunn Þjazi"
+  ],
+  [
+   "Njörðr",
+   "spouse",
+   "Prose Edda; Poetic Edda",
+   "was married to the god Njörðr as part of the compensation provided by the gods for having killed her father"
+  ],
+  [
+   "Odin",
+   "spouse",
+   "Heimskringla, euhemerized",
+   "she later remarried to the god Odin and had many sons with him"
+  ],
+  [
+   "Sæmingr",
+   "child",
+   "Heimskringla, euhemerized",
+   "Only one of the names of these sons is provided: Sæmingr, a king of Norway."
+  ],
+  [
+   "Freyr",
+   "child",
+   "Skírnismál",
+   "Skírnir responds that he expects harsh words from their son Freyr."
+  ],
+  [
+   "Loki",
+   "rival",
+   "Lokasenna",
+   "Skaði places a venomous snake above Loki's face."
+  ]
+ ],
+ "summary": "Skaði is a jötunn and goddess of skiing, hunting and mountains, daughter of Þjazi, given to Njörðr as compensation for her father's death. The sea and the mountains kept the couple apart, and in a later account she marries Odin.",
+ "notes": [
+  "The article says in Skírnismál Skírnir expects harsh words from \"their son Freyr\", but Gylfaginning gives no mother for Freyr; the Freyr relation is marked as read here.",
+  "The goat episode is told without detail for the page. Kids kept true. No desc file."
+ ]
+}

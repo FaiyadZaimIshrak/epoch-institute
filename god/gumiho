@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Gumiho in Korean Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The gumiho or kumiho, 'nine-tailed fox', is a creature of Korean legend and the folktales of East Asia, a fox spirit that takes the shape of a beautiful…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Gumiho in Korean Mythology: Family, Stories and Worship">
+<meta property="og:description" content="The gumiho or kumiho, 'nine-tailed fox', is a creature of Korean legend and the folktales of East Asia, a fox spirit that takes the shape of a beautiful…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/gumiho">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/gumiho">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Gumiho"}]},{"@type":"Article","headline":"Gumiho","description":"The gumiho or kumiho, 'nine-tailed fox', is a creature of Korean legend and the folktales of East Asia, a fox spirit that takes the shape of a beautiful…","url":"https://the-epoch-institute.org/god/gumiho","mainEntityOfPage":"https://the-epoch-institute.org/god/gumiho","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Gumiho","sameAs":["https://en.wikipedia.org/wiki/Gumiho","https://www.wikidata.org/wiki/Q718580"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Gumiho</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-G.png" alt="Gumiho" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Divine being · <a href="/mythology/korean-mythology">Korean mythology</a></p>
+        <h1 class="profile-detail-name">Gumiho</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">fox spirits recorded from the 9th century CE; the nine-tailed fox from the Goryeo period</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">fox spirits; deception; transformation</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">nine tails; white fur; a magical marble; the form of a beautiful woman or a heretical Buddhist monk</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">fox passes (yeougogae), a common name for mountain passes in Korea</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">jiuweihu (Chinese); kitsune (Japanese); hồ ly tinh (Vietnamese): similar creatures</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The gumiho is a nine-tailed fox of Korean folktales, similar to the Chinese jiuweihu, the Japanese kitsune and the Vietnamese hồ ly tinh.</li><li>In Korean myth foxes are mostly shown as deceptive, malevolent and tragic, though rare accounts show them as kind to humans or as deities governing mountains.</li><li>The desire to become human is a motif that is rare before the Joseon dynasty and far more common in modern retellings.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The nine-tailed fox does not appear in Korean historical records until the Goryeo period, and the poet Yi Kyubo (1168 to 1241), who disliked foxes, is the first known figure to write the word kumiho.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>A gumiho or kumiho (Korean 구미호; Hanja 九尾狐, 'nine-tailed fox') is a creature that appears in the folktales of East Asia and the legends of Korea. It is similar to the Chinese jiuweihu, the Japanese kitsune and the Vietnamese hồ ly tinh. The term originally referred to a magical fox in novels of the Joseon dynasty, or was used scornfully in records of the period against treacherous officials; today Koreans use it for all fox spirits in traditional sources, a loose conflation. Korean folklore has a variety of fox spirits, among them the bulyeou ('fire fox'), baegyeou ('white fox'), maegu ('fox demon') and hogwi ('fox ghost').</p><p>In South Korea gumiho is the usual word for the mythical nine-tailed fox, with ho (狐) the Sino-Korean reading of the character for 'fox'; North Korea says kumiyŏu. In everyday speech the word is often applied to a person, especially a woman, seen as sly or cunning.</p></div><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><span class="pt-chip">dragons<span>Rival of, after in Korean myth under Buddhist influence</span></span><span class="pt-chip">jiuweihu<span>Identified with, after a similar creature</span></span><span class="pt-chip">kitsune<span>Identified with, after a similar creature</span></span></p></div><details class="pt-all"><summary>All 3 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Rival</span> dragons <span class="pt-all-v">after in Korean myth under Buddhist influence</span><q>the dragon is depicted as a divine being that protects the kingdom, whereas its adversary, the fox, is portrayed as a force that disturbs the kingdom</q></li><li><span class="pt-all-w">Identified with</span> jiuweihu <span class="pt-all-v">after a similar creature</span><q>It is similar to the Chinese jiuweihu, the Japanese kitsune and the Vietnamese hồ ly tinh.</q></li><li><span class="pt-all-w">Identified with</span> kitsune <span class="pt-all-v">after a similar creature</span><q>It is similar to the Chinese jiuweihu, the Japanese kitsune and the Vietnamese hồ ly tinh.</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In Korean myth foxes are mostly shown as deceptive, malevolent and tragic beings, though in rare cases they are kind to humans or are deities governing mountains. They often take the form of heretical Buddhist monks or beautiful women, and are sometimes monsters that torment and threaten dragons, whom Korean mythology, deeply influenced by Buddhism, treats as divine protectors of the kingdom. The fox is their adversary, a force that disturbs the kingdom or foretells its downfall; in one tale a fox spirit defeats several dragons.</p><p>The earliest records come from the Samguk sagi and Samguk yusa. Ancient fox spirits are usually white, able to turn into humans and cunning, but not described as nine-tailed. A poem attributed to Choi Chiwon, a Silla official of the 9th century, says a fox can become a beautiful woman. The Samguk sagi tells of a white fox, a bad omen, met by a king of Goguryeo while hunting; when a shaman called the omen sinister, the king had him executed on the spot. In the Goryeo period most tales show foxes as ominous, and Yi Kyubo's poem on old shamans compares them to thousand-year-old rats or nine-tailed foxes. In the Joseon period, under Confucian thought, the religious status of the fox spirit declined further, but Chinese fantasy novels brought a wider range of fox spirits, among them tricksters, morally neutral foxes, foxes who want to become human and foxes who repent and become kind, with a magical marble and several tails as common features. In the 19th century Yi Gyugyeong wrote that in popular belief the nine-tailed fox is cunning and deceitful, though in Chinese records it was originally thought auspicious.</p><p>In the folktale 'The Mountain Goddess and the Dragon King', collected by Son Jin-tae in 1930, the Mountain Goddess is a thousand-year-old fox spirit; a warrior who freed a three-tailed turtle, the Dragon King, is warned by an old woman of an evil demon woman in the mountains.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>In Korean tradition the fox spirit appears in early state myths in forms that reflect syncretism with Buddhism and indigenous shamanistic beliefs. By the Goryeo period its status had begun to decline; the few myths that show it as sacred are generally taken as preserving earlier Silla belief. Unlike in Japan, where fox spirits were integrated into Buddhism and the state religion, the Goryeo fox does not appear to have been so integrated. Evidence of a religious or divine role for the fox in Korea is limited, with notable examples only in the mythology of Silla.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>Ancient fox spirits are usually described as having white fur, though one account describes a sacred fox spirit with black fur. In Korean place names yeougogae ('fox pass') is among the most common names for mountain passes, often linked to local tales about fox spirits.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>In modern Korea the gumiho is a figure of horror and, increasingly, of sympathy. The horror anthology series Hometown of Legends (Jeonseol-ui Gohyang) has been widely regarded as shaping the modern image of the kumiho from 1979, with a kumiho who wants to become human. From the late 2000s television shows turned to sympathetic female protagonists and later male ones. The kumiho is a boss in the online game Kingdom of the Winds, and the League of Legends champion Ahri (2011) draws on nine-tailed fox lore.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The gumiho, or 'nine-tailed fox', is a fox spirit of Korean legend that turns into a woman or monk and is mostly shown as deceptive, malevolent or tragic. Fox spirits are recorded from the Silla period and the nine-tailed fox from Goryeo, and the creature is now a common figure in Korean television, games and comics.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Korean mythology</p><p class="pt-more"><a href="/mythology/korean-mythology">Korean mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Gumiho",slug="gumiho",url="https://the-epoch-institute.org/god/gumiho";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Gumiho on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/gumiho #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/gumiho"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Gumiho",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Gumiho",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

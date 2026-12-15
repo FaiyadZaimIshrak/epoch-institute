@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Leshy in Slavic Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Leshy is the tutelary deity of the forest in pagan Slavic mythology, a shape-changing guardian of woodland animals who rules hunting and may guide…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Leshy in Slavic Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Leshy is the tutelary deity of the forest in pagan Slavic mythology, a shape-changing guardian of woodland animals who rules hunting and may guide…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/leshy">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/leshy">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Leshy"}]},{"@type":"Article","headline":"Leshy","description":"Leshy is the tutelary deity of the forest in pagan Slavic mythology, a shape-changing guardian of woodland animals who rules hunting and may guide…","url":"https://the-epoch-institute.org/god/leshy","mainEntityOfPage":"https://the-epoch-institute.org/god/leshy","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Leshy","sameAs":["https://en.wikipedia.org/wiki/Leshy","https://www.wikidata.org/wiki/Q1056876"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Leshy</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-L.png" alt="Leshy" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/slavic-mythology">Slavic mythology</a></p>
+        <h1 class="profile-detail-name">Leshy</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">the forest; hunting; woodland animals; grazing of cattle in the forest</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">trees, stumps and mushrooms; a staff or club; wolves and bears; a black dog or goat</span></div>
+          <div class="info-stat"><span class="info-stat-label">Consorts</span><span class="info-stat-val">Leshachikha (also Leszachka, Lesovikha); sometimes the Kikimora of the swamp</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">the leshonki (leszonky)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">old trees, hollows, stumps and secret caves in the forest</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">may be related to the Slavic god Porewit</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Leshy rules the forest, its animals and the success of hunting.</li><li>He can change shape and size, and is told of both as a dangerous misleader of wanderers and as a just and helpful spirit.</li><li>Hunters and shepherds made pacts with him with gifts such as an Easter egg or bread with salt.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Leshy was said to gamble his animals away to another forest spirit in a game of cards, which served as an explanation for mass animal migrations such as those of squirrels and hares.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Leshy is a tutelary deity of the forest in pagan Slavic mythology. As he rules over the forest and hunting, he may be related to the Slavic god Porewit. His name comes from the Common Slavic root *lěsъ, meaning "forest" or "woodland", and the word translates as "[he] from the forest". He is known by many names that reflect the kind of forest he inhabits, among them Borovoy, Gayevoy, Leshak, Lesnik, Lesovik, Lesovoy and Lesun. In the northern regions of Russia, forest spirits of the leshy type were sorted into kinds by size, including guardians of the forest and others akin to mushrooms or mosses.</p><p>Leshy is described both as a hostile and dangerous force, sometimes mistaken for a demon, and as a benevolent and just spirit who would not harm humans without reason. He is often contrasted with "real demons": his aim was to punish improper behaviour in the forest rather than to harm people for no reason.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In some accounts Leshy has a wife, called Leshachikha, Leszachka or Lesovikha and sometimes the Kikimora of the swamp, and children, the leshonki or leszonky. In some tales Leshy live in families, a Leshy's wife being a Leshachikha or a kidnapped maiden, and the children their own offspring or also kidnapped children. The head of the Leshy is called the forest chief, the woodland king or Musail-les. The origins of individual Leshy are unclear: beliefs suggest they may be cursed individuals, children swapped by dark forces, or the offspring of a devil and a witch. In folk Christianity some held that they were fallen angels or creations of the Devil cast down to earth, or descendants of Adam and Eve not acknowledged by God.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 168" width="416" height="168" role="group" aria-label="Relations of Leshy"><path class="pt-w" d="M-6 49V103H0"/><path class="pt-w" d="M-6 49V141H0"/><path class="pt-l" d="M168 49C199 49 199 49 230 49"/><text class="pt-h" x="0" y="18">Leshy</text><a class="pt-p pt-me" href="/god/leshy" data-id="leshy"><title>Leshy</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Leshy</text></a><text class="pt-v" x="0" y="83">consorts</text><g class="pt-p pt-x pt-sp" data-id="n:leshachikha"><title>Leshachikha</title><rect x="0" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="107">Leshachikha</text></g><g class="pt-p pt-x pt-sp" data-id="n:kikimora"><title>Kikimora</title><rect x="0" y="126" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="145">Kikimora</text></g><text class="pt-h" x="230" y="18">Children</text><g class="pt-p pt-x" data-id="n:leshonki"><title>leshonki</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">leshonki</text></g></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><span class="pt-chip">Chort<span>Companion of, after shares traits with him: misguiding wanderers and abducting young ones</span></span><a href="/god/rokita">Rokita<span>Identified with, after in some local tales</span></a></p></div><details class="pt-all"><summary>All 4 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Consort</span> Leshachikha <span class="pt-all-v">after also Leszachka, Lesovikha</span><q>In some accounts, Leshy is described as having a wife (Leshachikha, Leszachka, Lesovikha, and sometimes the Kikimora of the swamp)</q></li><li><span class="pt-all-w">Consort</span> Kikimora <span class="pt-all-v">after sometimes, the Kikimora of the swamp</span><q>In some accounts, Leshy is described as having a wife (Leshachikha, Leszachka, Lesovikha, and sometimes the Kikimora of the swamp)</q></li><li><span class="pt-all-w">Child</span> leshonki <span class="pt-all-v">after also leszonky</span><q>and children (leshonki, leszonky)</q></li><li><span class="pt-all-w">Companion</span> Chort <span class="pt-all-v">after shares traits with him: misguiding wanderers and abducting young ones</span><q>traits he shares with the notorious Chort, the &quot;Black One&quot; or &quot;Devil&quot;</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>Leshy takes care of the forest and acts as the shepherd of all woodland creatures, herding the animals, feeding them and defending them from hunters and fires. He may gamble animals away in a card game to another forest spirit. He is known to misguide wanderers and abduct young ones, traits he shares with the Chort, the "Black One" or "Devil". Those who get lost are held to have fallen under his spell, and a person lured away may be bound to the tree where he lives. He can whisk away children who were mistreated by their kin, especially a child cursed by a parent, and may leave a changeling, an inanimate object such as a log or a bundle of straw. Some legends have Leshy treat captives kindly and teach them hidden knowledge, making them sorcerers; he takes abducted girls as his wives. He can also help gather mushrooms or berries, show the way if asked, or take care of a lost child. People protected themselves with prayers, the sign of the cross, salt, fire, or by undressing and putting their clothes on inside out. In tales told for entertainment he is a humble folk demon who a cunning peasant can outwit, and he appears in stories visiting a pub and drinking vodka, seeking a midwife for his child, or asking to be taught the harmonica.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>According to folk etiquette, a person going into the forest should pray and ask permission from Leshy as the "master of the forest". Hunters made a pact with Leshy, preferably at Easter or on the night of Ivan Kupala, by offering the first Easter egg or bread with salt, or a sacrifice of their own blood. If kept, Leshy guided herds of animals towards the hunter's weapon; a hunter who broke or revealed the agreement lost his protection. Shepherds in the same way made an agreement on St George's Day or around St Nicholas' Day and left a gift under a birch tree; the cow promised to Leshy would die or disappear in the forest during the season. To find lost animals or people, peasants performed a rite known as "turning away", offering eggs, bread, salt, pancakes or porridge at a forest crossroads. Dates in the folk calendar are linked to him: many Leshy were thought to gather before Great Lent, on Palm Sunday and on the night of Ivan Kupala, and on St Erofey's Day, 4 October (17 October), they were believed to sink into the ground for the winter, though other beliefs say they stay in the forest and cause blizzards. On Christmas Eve people asked Leshy about the coming year in fortune-telling rituals in the forest.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>Leshy often appears as a masculine humanoid and can disguise himself as any person and change in size and stature. In ancient tales he is a phytoanthropomorphic being, part plant and part human, appearing as a tree, bush, stump or mushroom, or with green hair like branches, a beard of lichen and skin like bark. He also takes the forms of bears, wolves, owls, hares, frogs, crows, dogs, black cats, horses and black goats, and is portrayed as a half-man half-goat with black fur, small curved horns and hooves. Today the dominant image is more human: a figure from a giant to an average man, with long, disheveled hair and beard in grey, green or red, and a face sometimes as white as birch bark. His clothes are fastened the wrong way round and his shoes worn on the wrong feet. He may be accompanied by a black dog or a small black goat. He may also take the form of a whirlwind, storm-cloud or fog.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>Anton Chekhov's play The Wood Demon (Leshy, 1889) features a character nicknamed after Leshy for his devotion to the forests. Leshy is the prototype for the main character of Vladimir Vysotsky's song "Lukomorye", the inspiration for an antagonist named Leshy in the video game Inscryption, and the guardian of the forest in Mavka, based on Lesya Ukrainka's 1918 play The Forest Song. In Karol Kalinowski's comic Łauma the protagonist is guarded by the Yotvingians' version of Leshy, the Lauma. The name also designates a type of ghillie suit used by military personnel.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Leshy is the tutelary deity of the forest in pagan Slavic mythology, a shape-changing guardian of woodland animals. He misleads wanderers and abducts children, yet helps those who keep to forest etiquette and were bound to him by pacts of hunters and shepherds.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Slavic mythology</p><p class="pt-more"><a href="/mythology/slavic-mythology">Slavic mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Leshy",slug="leshy",url="https://the-epoch-institute.org/god/leshy";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Leshy on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/leshy #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/leshy"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Leshy",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Leshy",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

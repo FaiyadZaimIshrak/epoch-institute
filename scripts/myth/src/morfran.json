@@ -1,0 +1,78 @@
+{
+  "name": "Morfran",
+  "tradition": "celtic",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "attested in Middle Welsh literature, including a 12th century tale",
+  "start": 1100,
+  "end": null,
+  "circa": true,
+  "kids": true,
+  "kid": "Morfran was a warrior of King Arthur's Welsh stories, so ugly that people took him for a devil.",
+  "info": "Morfran, \"sea crow\", is a figure of Welsh mythology, usually a warrior under King Arthur noted for the darkness of his skin and his ugliness, and son of Ceridwen in the Tale of Taliesin.",
+  "facts": {
+    "domains": "warrior in Arthur's service",
+    "symbols": "dark skin; hair like a stag's; the horse Guelwgan Gohoewgein",
+    "parents": "Ceridwen and Tegid Foel",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": "Afagddu (in later versions)"
+  },
+  "t": [
+    "Morfran is a warrior under King Arthur noted for his darkness and ugliness.",
+    "In the Tale of Taliesin he is the son of Ceridwen, for whom she brews a potion of knowledge that Gwion Bach drinks instead.",
+    "He is one of three men said to have survived the Battle of Camlann."
+  ],
+  "dyk": "Morfran survived the Battle of Camlann because his ugliness led everyone to believe he was \"a devil helping\", since there was hair on his face like the hair of a stag.",
+  "sections": {
+    "who": "<p>Morfran (Middle Welsh Moruran, \"cormorant\", literally \"sea crow\", from môr, \"sea\", and brân, \"crow\") is a figure in Welsh mythology. He is usually portrayed as a warrior under King Arthur, noted for the darkness of his skin and his hideousness. He appears in the narratives about the bard Taliesin and in the Welsh Triads, where he is often contrasted with the angelically handsome Sanddef.</p>",
+    "family": "<p>In the Tale of Taliesin Morfran is the son of Ceridwen and Tegid Foel, and has an extremely beautiful sister named Creirwy. In later versions of the tale his ugliness is transferred to a brother, Afagddu (from y fagddu, \"utter darkness\"), though Ifor Williams suggested this name arose as a nickname for Morfran himself.</p>",
+    "stories": "<p>In the Tale of Taliesin, Ceridwen tries to help her son make his way in the world by creating a potion whose first three drops give knowledge of the future. She gives Gwion Bach, the later bard Taliesin, the job of stirring the brew. He splashes three drops on his fingers and licks them, and gains the knowledge meant for Morfran, who remains ugly and despised. The story has a parallel in the Irish tale The Boyhood Deeds of Fionn, in which Fionn mac Cumhaill receives wisdom meant for his master Finn Eces by eating the Salmon of Knowledge.</p><p>As Morfran eil Tegid he appears in several Triads. In Triad 24 he is one of the \"Three Slaughter-Blocks of the Island of Britain\", and in Triad 41 his horse Guelwgan Gohoewgein is one of the \"Three Lover's Horses of the Island of Britain\". A triad preserved in the prose tale Culhwch and Olwen names Morfran and Sanddef as two of the three men who survived the Battle of Camlann, Morfran because of the belief that he was a devil. A 15th century adaptation calls the pair two of the \"Three Irresistible Knights\". He is also mentioned in the 12th century prose tale The Dream of Rhonabwy.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>Rachel Bromwich notes that a 12th century poem by Cynddelw Brydydd Mawr refers to an otherwise forgotten early poet named Morfran, and suggests a connection with the Morfran of the Tale of Taliesin. Caitlin Green further suggests a connection with the character called \"Osfran's Son\", who is buried at Camlann according to the Englynion y Beddau.</p>"
+  },
+  "relations": [
+    [
+      "Ceridwen",
+      "parent",
+      "Tale of Taliesin",
+      "he is depicted as the son of Ceridwen and Tegid Foel"
+    ],
+    [
+      "Tegid Foel",
+      "parent",
+      "Tale of Taliesin",
+      "he is depicted as the son of Ceridwen and Tegid Foel"
+    ],
+    [
+      "Creirwy",
+      "sibling",
+      "Tale of Taliesin",
+      "is given an extremely beautiful sister named Creirwy"
+    ],
+    [
+      "King Arthur",
+      "servant-of",
+      "",
+      "Usually portrayed as a warrior under King Arthur"
+    ],
+    [
+      "Sanddef",
+      "companion",
+      "contrasted in the Triads",
+      "he is often contrasted with the angelically handsome Sanddef"
+    ],
+    [
+      "Gwion Bach",
+      "rival",
+      "drinks the potion meant for him",
+      "She gives Gwion Bach (the bard Taliesin) the job of stirring the brew"
+    ]
+  ],
+  "summary": "Morfran, \"sea crow\", is a Welsh figure remembered for his dark skin and ugliness, a warrior of King Arthur who survives Camlann. In the Tale of Taliesin he is the son of Ceridwen, who brews a potion of knowledge for him that Gwion Bach drinks instead.",
+  "notes": [
+    "Afagddu: later versions make him a brother, while Ifor Williams suggests the name is a nickname of Morfran; listed as identified-with with both noted. The Gwion Bach relation is marked rival loosely. No desc file exists."
+  ]
+}

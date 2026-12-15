@@ -1,0 +1,62 @@
+{
+ "tradition": "canaanite",
+ "region": "Ancient Near East",
+ "circa": false,
+ "name": "Hauron",
+ "rank": "god",
+ "span": "worshipped in Egypt from the New Kingdom; last attested in the second century BCE",
+ "start": null,
+ "end": null,
+ "kids": true,
+ "kid": "Hauron was a god from Canaan worshipped in Egypt, especially at Giza by the Great Sphinx.",
+ "info": "Hauron was an ancient Egyptian god of Canaanite origin, worshipped at Giza and closely tied to Harmachis and the Great Sphinx, and a god of magic and exorcism against snakes in Ugaritic texts.",
+ "facts": {
+  "domains": "magic; exorcism; healing; protection of fields and herds; the desert",
+  "symbols": "a falcon; an armed man; the Sphinx (as Hauron-Harmachis)",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "Giza; Deir el-Medina; Jamnia; Antas in Sardinia",
+  "equivalents": "Horon (Ugaritic and Phoenician); Harmachis; Shed"
+ },
+ "t": [
+  "Hauron came to Egypt from Canaan, where he was known as Horon, and his earliest cult centre was Giza.",
+  "In the Ugaritic text KTU 1.100 he is the god who cures a figure troubled by snakes when the other gods fail.",
+  "His name could be used for the Great Sphinx of Giza, since he was closely tied to Harmachis."
+ ],
+ "dyk": "The last known reference to him is a Greek inscription from Delos of the second century BCE, which says that a god called Auronas was worshipped in Jamnia and that all offerings except goats were appropriate for him.",
+ "sections": {
+  "who": "<p>Hauron, also written Horon, Haurun or Hawran, was an ancient Egyptian god worshipped in Giza. He was closely associated with Harmachis, and his name could be used as a designation of the Great Sphinx of Giza. Today it is agreed that he was the Egyptian form of a god worshipped in Canaan and in the city of Ugarit, conventionally called Horon. In the Ugaritic texts he appears as a deity of magic and exorcisms, and the same role is attested in Egypt and in Phoenician sources of the first millennium BCE. The name may be related to a Semitic root meaning \"the deep one\", or be a cognate of an Arabic word for \"falcon\".</p>",
+  "family": "<p>No parents or children are named. The Ugaritic text KTU 1.100 has him make a marriage proposal, though whom it is aimed at is uncertain; most translators take it to be pḥlt.</p>",
+  "stories": "<p>The best known text about him is KTU 1.100, whose genre is disputed. The sun goddess Shapash appeals to many gods on behalf of pḥlt, a figure troubled by snakes: Baal, Dagan, Anat, Ashtart, Yarikh, Resheph, Milku, Kothar-wa-Khasis and others. All prove ineffective, and it takes Horon to solve the problem, using plants he gathered. Hauron also appears in incantations against snakebite, such as KTU 1.82 and KTU 1.107, and in KTU 1.169 he is asked to expel malevolent sorcerers. A curse invoking him, \"May Hauron break (...) your head\", appears in the Baal Cycle and the Epic of Keret. In the Egyptian Papyrus Harris he is invoked to render a wolf harmless with the help of Anat. Some scholars have called him an earth god or a god of doom; others, such as Wilfred Watson and Gregorio del Olmo Lete, read the texts as showing an effective helper. Whether he was linked to the underworld is disputed.</p>",
+  "worship": "<p>In Ugarit his importance was probably minor, and his name appears in no offering lists. In Egypt his earliest cult centre was Giza; he appears on a stela of a certain Mes, possibly of the reign of Thutmose III, and on foundation tablets from the temple of Harmachis. Limestone doors of a building of Tutankhamun near the Great Sphinx name the pharaoh with Hauron, and Seti I dedicated a stela to Hauron-Harmachis. Under Ramesses II his cult is attested at Deir el-Medina and possibly Pi-Ramesses. He was invoked to protect fields and was a healing deity, and may have been seen as a god of herdsmen who wandered the desert. The Inventory Stela places a temple of Haurun near the Great Sphinx, beside those of Isis and Osiris, and his worship continued as late as the Saite period, though his foreign origin was no longer remembered. In the first millennium BCE his cult spread across the Mediterranean: a Punic inscription from Antas in Sardinia, of the sixth or fifth century BCE, mentions statuettes of him and the healing god Shadrafa in the temple of Sid. The Hebrew Bible names him in the place name Beth-Horon, \"house of Hauron\". The last known reference is the Greek inscription from Delos.</p>",
+  "depiction": "<p>Hauron could be depicted as an armed man or as a falcon, possibly because his name resembles that of Horus. A statue shows the falcon Hauron protecting Ramesses II as a child. As Hauron-Harmachis he could take the form of a sphinx, typically, or a Horus-like falcon; a stela showing the falcon form is in the Egyptian Museum in Cairo.</p>",
+  "legacy": "<p>In Egypt he came to be associated with Harmachis, the form of Horus tied to the Great Sphinx, and the names Hauron, Harmachis and Hauron-Harmachis could be used interchangeably. A prayer of a certain Kheruef uses the formula \"Harmachis in his name of Hauron\". On amulets from Deir el-Medina he appears alongside Shed, and the double names Hauron-Shed and Shed-Hauron are found.</p>"
+ },
+ "relations": [
+  [
+   "Harmachis",
+   "identified-with",
+   "in Egypt, the names could be used interchangeably",
+   "The names Hauron, Harmachis and Hauron-Harmachis could be used interchangeably to designate the same deity."
+  ],
+  [
+   "Shed",
+   "identified-with",
+   "at Deir el-Medina, according to Jacobus van Dijk",
+   "seemingly could be identified with him in this area, as evidenced by use of double names Hauron-Shed and Shed-Hauron"
+  ],
+  [
+   "Shapash",
+   "companion",
+   "appeals to him in KTU 1.100",
+   "The deity who asks the other members of the Ugaritic pantheon for help on pḥlt's behalf is Shapash, the sun goddess."
+  ]
+ ],
+ "summary": "Hauron was a Canaanite god, the Horon of Ugarit, worshipped in Egypt from the New Kingdom, above all at Giza, where he was joined with Harmachis and the Great Sphinx. He was a god of magic and cures for snakebite. The last known reference to him dates from the second century BCE.",
+ "notes": [
+  "The batch file gives tradition egyptian; the article treats him as an Egyptian form of a Canaanite and Ugaritic god, so the editor may prefer canaanite.",
+  "The article gives the possible roles (earth god, god of doom, underworld) as disputed; the page keeps them attributed.",
+  "No desc file exists for this figure."
+ ]
+}

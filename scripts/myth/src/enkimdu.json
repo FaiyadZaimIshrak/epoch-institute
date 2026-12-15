@@ -1,0 +1,37 @@
+{
+ "name": "Enkimdu",
+ "tradition": "mesopotamian",
+ "rank": "god",
+ "region": "Ancient Near East",
+ "span": "",
+ "start": null, "end": null,
+ "circa": false,
+ "kids": true, "kid": "Enkimdu was the Mesopotamian god of farming and irrigation, who lost a contest for Inanna to the shepherd Dumuzi.",
+ "info": "Enkimdu was a Mesopotamian god associated with agriculture and irrigation, best known from the poem Dumuzi and Enkimdu, where he and the shepherd Dumuzi each offer gifts to the goddess Inanna.",
+ "facts": {
+   "domains": "agriculture; irrigation; embankments and ditches",
+   "symbols": "",
+   "parents": "",
+   "consorts": "",
+   "children": "",
+   "centres": "Umma (proposed)",
+   "equivalents": "Lugal-epara (possibly)"
+ },
+ "t": ["Enkimdu was an agricultural god, called the \"lord of embankments and ditches\".", "In the poem Enkimdu and Dumuzi he and Dumuzi each offer Inanna gifts, and they end as friends.", "In laments he was connected with Martu (Amurru), who like Dumuzi could be described and depicted as a shepherd."],
+ "dyk": "Samuel Noah Kramer published the poem in 1944 as Inanna prefers the farmer, but later editions showed that it does not end with Inanna choosing Enkimdu.",
+ "sections": {
+  "who": "<p>Enkimdu was a Mesopotamian god associated with agriculture and irrigation. He was called the \"lord of embankments and ditches.\" The theonym Lugal-epara, \"lord of ditch and dyke,\" listed in the god list An = Anum, might be another name of his. In that list he appears as one of the \"cultivators\" of Nabu, while in its Old Babylonian forerunner he is placed among deities representing various professions in a section focused on Enki and his entourage. His character has been compared to Enbilulu's. It has been proposed that he was worshiped in Umma as the personification of the irrigation system, though the evidence is scarce.</p>",
+  "family": "",
+  "stories": "<p>In the myth Enkimdu and Dumuzi, Inanna's brother Utu urges her to choose Dumuzi, but she is not convinced. Enkimdu mentions many gifts he can give her connected with his sphere of influence, but Dumuzi counters each offer with one of his own. Eventually their argument ends and they become friends. Enkimdu's role has been described as largely passive. In Enki and the World Order, Enkimdu is entrusted with preparing various agricultural constructions, and he is addressed as the \"farmer of Enlil.\" In Death of Ur-Nammu, the god stops fulfilling his tasks after learning of the king's death. The Song of the Plowing Oxen includes a dialogue in which Enkimdu explains to a second party how he irrigates the fields.</p>",
+  "worship": "<p>In laments Enkimdu could be associated with Amurru. One bilingual text of this genre which lists exactly a hundred deities places him near the end of the list alongside Šumugan, Mesanga-Unug, Martu (Amurru), Gubarra (Ašratum) and Latarak. A hymn dedicated to the king Ur-Nammu compares him to Enkimdu.</p>",
+  "depiction": "",
+  "legacy": "<p>A simulation engine developed as part of the Oriental Institute of the University of Chicago's MASS (Modeling Ancient Settlement Systems) project is named ENKIMDU. It is meant to provide models of the development of societies in the Ancient Near East between the late fourth and third millennium BCE, with a focus on staple crop production.</p>"
+ },
+ "relations": [
+  ["Dumuzi", "rival", "Enkimdu and Dumuzi", "Dumuzi counters each offer with one of his own."],
+  ["Amurru", "companion", "in laments", "In laments, Enkimdu could be associated with Amurru."],
+  ["Enlil", "servant-of", "Enki and the World Order", "He is also addressed as the \"farmer of Enlil.\""]
+ ],
+ "summary": "Enkimdu was a Mesopotamian god of agriculture and irrigation, called the lord of embankments and ditches. He is best known from Enkimdu and Dumuzi, where he and Dumuzi each offer gifts to Inanna and end as friends. In laments he is paired with Martu.",
+ "notes": ["The article says early on that Kramer's reading was that Inanna chooses Enkimdu, later abandoned; the printed title is Inanna prefers the farmer.", "The article's text calls the poem both Dumuzi and Enkimdu and Enkimdu and Dumuzi."]
+}

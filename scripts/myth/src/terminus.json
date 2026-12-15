@@ -1,0 +1,57 @@
+{
+  "name": "Terminus",
+  "tradition": "roman",
+  "rank": "god",
+  "region": "Europe",
+  "span": "worshipped from the traditional reign of Romulus (753-717 BCE) to at least 303 CE",
+  "start": -753,
+  "end": 303,
+  "circa": true,
+  "kids": true,
+  "kid": "Terminus was the Roman god of boundary stones, honoured each year at the festival of the Terminalia.",
+  "info": "In Roman religion Terminus was the god who protected boundary markers, whose name was the Latin word for such a marker and whom landowners honoured at the Terminalia on 23 February.",
+  "facts": {
+    "domains": "boundary markers; property limits; peace between neighbours",
+    "symbols": "the boundary stone",
+    "parents": "",
+    "consorts": "",
+    "children": "",
+    "centres": "the Temple of Jupiter Optimus Maximus on the Capitoline Hill; the sixth milestone on the Via Laurentina",
+    "equivalents": "Jupiter Terminalis (as an aspect of Jupiter); the Vedic Bhaga (Dumézil)"
+  },
+  "t": [
+    "Terminus was the god of the boundary stone, and the god could be identified with the stone itself.",
+    "His festival, the Terminalia, fell each year on 23 February.",
+    "A stone of Terminus stood inside the Capitoline Temple of Jupiter, under a hole in the roof, because it would not be moved."
+  ],
+  "dyk": "When the Capitoline Temple was built, Terminus refused to let his altar be moved, so the stone was built into the temple and a hole was left in the ceiling above it.",
+  "sections": {
+    "who": "<p>In Roman religion, Terminus was the god who protected boundary markers; his name was the Latin word for such a marker. Sacrifices were performed to sanctify each boundary stone, and landowners held a festival called the Terminalia in his honour each year on 23 February. The Temple of Jupiter Optimus Maximus on the Capitoline Hill was thought to have been built over a shrine to Terminus, and he was occasionally identified as an aspect of Jupiter under the name \"Jupiter Terminalis\".</p>",
+    "family": "<p>Ancient authors agreed that the worship of Terminus was of Sabine origin, ascribing its introduction to Rome either to Titus Tatius, the Sabine colleague of the founding king Romulus, or to Romulus's successor Numa Pompilius. Those who gave the credit to Numa said he wanted to prevent violent disputes over property. Georges Dumézil regarded Jupiter, Juventas and Terminus as the Roman form of a proto-Indo-European triad, comparing them to the Vedic Mitra, Aryaman and Bhaga.</p>",
+    "stories": "<p>The stone in the Capitoline Temple was believed to have been among the altars on the Capitoline Hill before the Temple was built under Tarquinius Priscus or Tarquinius Superbus. When the augurs took the auspices to discover whether the god or goddess of each altar was content for it to be moved, Terminus refused permission, either alone or along with Juventas, the goddess of youth. The stone was therefore included within the Temple, and its immovability was regarded as a good omen for the permanence of the city's boundaries.</p>",
+    "worship": "<p>Siculus Flaccus, a writer on land surveying, records how the stone was sanctified: the bones, ashes and blood of a sacrificial victim, with crops, honeycombs and wine, were placed in a hole where estates met, and the stone was driven in on top. On 23 February neighbouring families garlanded their sides of the marker and made offerings at an altar; the marker was drenched in the blood of a sacrificed lamb or pig, and a communal feast and hymns followed. Plutarch states that, as a guarantor of peace, Terminus's earliest worship involved no blood sacrifice.</p><p>Ovid refers to the sacrifice of a sheep on the day of the Terminalia at the sixth milestone from Rome on the Via Laurentina, probably marking the early boundary with Laurentum. A stone or altar of Terminus stood in the Capitoline Temple, and because it was believed to need exposure to the sky, there was a small hole in the ceiling above it. When the intercalary month Mercedonius was added it came after 23 or 24 February, and some ancient writers believed the Terminalia had once been the end of the year. Diocletian's decision in 303 CE to begin his persecution of Christians on 23 February has been seen as an attempt to enlist Terminus \"to put a limit to the progress of Christianity\".</p>",
+    "depiction": "<p>Dionysius of Halicarnassus refers to \"Jupiter Terminalis\", and one inscription names a god \"Juppiter Ter.\" In European art a \"terminus\" came to mean a pilaster-like support tapering downwards, topped by a bust or half-figure, often of Hermes; its name comes from the similar markers used in antiquity as milestones and field boundaries.</p>",
+    "legacy": "<p>Modern scholars have variously seen the cult as the survival of an early animistic reverence for the power inherent in the boundary marker, or as the Roman development of a proto-Indo-European belief in a god concerned with the division of property. The older animistic view, dominant in the late 19th and much of the 20th century, took Terminus, with his lack of mythology and his close association with a physical object, as a clear example of a deity who had developed little from that stage.</p>"
+  },
+  "relations": [
+    [
+      "Jupiter",
+      "aspect-of",
+      "as \"Jupiter Terminalis\"",
+      "he was occasionally identified as an aspect of Jupiter under the name \"Jupiter Terminalis\""
+    ],
+    [
+      "Juventas",
+      "companion",
+      "the augurs and the Capitoline altars",
+      "Terminus refused permission, either alone or along with Juventas the goddess of youth"
+    ]
+  ],
+  "summary": "Terminus was the Roman god of boundary stones, honoured by landowners at the Terminalia on 23 February. A stone of his stood in the Capitoline Temple of Jupiter, which tradition said he would not leave. Modern scholars read him as a survival of animism or as part of an Indo-European triad.",
+  "notes": [
+    "The article gives traditional dates in BC (753-717 and 717-673); the page uses BCE.",
+    "Whether Terminus refused permission alone or with Juventas is told both ways in the article.",
+    "The Dumézil identification is with Bhaga as the third of a triad; kept as identified-with with that version.",
+    "desc is absent for this figure."
+  ]
+}

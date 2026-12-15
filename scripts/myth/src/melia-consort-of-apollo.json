@@ -1,0 +1,86 @@
+{
+ "tradition": "greek",
+ "region": "Europe",
+ "name": "Melia",
+ "rank": "spirit",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Melia was a nymph of Thebes whose children with the god Apollo were honoured by the Thebans.",
+ "info": "Melia was a daughter of the Titan Oceanus, the consort of Apollo and mother of the Theban hero and prophet Tenerus, and an important cult figure at Thebes.",
+ "facts": {
+  "domains": "a spring at Thebes; the ancestry of the Thebans",
+  "symbols": "",
+  "parents": "Oceanus (in Pindar and Pausanias); born of Gaia and the blood of Uranus (as Callimachus appears to make her)",
+  "consorts": "Apollo",
+  "children": "Tenerus; Ismenus (or her brother, in other versions)",
+  "centres": "the Ismenion, the Temple of Apollo at Thebes",
+  "equivalents": ""
+ },
+ "t": [
+  "Melia, a daughter of Oceanus, was the consort of Apollo and mother of the hero and prophet Tenerus.",
+  "Pausanias tells how her brother Caanthus burned Apollo's sanctuary and was shot by the god.",
+  "The Thebans traced their descent from Apollo and Melia through Tenerus and Ismenus."
+ ],
+ "dyk": "Pindar calls her \"Melia of the golden spindle\", and he locates her \"immortal couch\" at the Ismenion in Thebes.",
+ "sections": {
+  "who": "<p>Melia or Melie (meliê, \"ash-tree\") was a daughter of the Titan Oceanus, the consort of Apollo, and the mother, by him, of the Theban hero and prophet Tenerus. She was also the mother, or sister, of Ismenus, god of the Theban river of the same name. Melia was an important cult figure at Thebes. She was worshipped at the Ismenion, the Temple of Apollo at Thebes, and was associated with a nearby spring.</p>",
+  "family": "<p>The Theban poet Pindar says that Melia, a daughter of Oceanus, was by Apollo the mother of Tenerus. Pausanias adds that Apollo had another son by her, Ismenus, after whom the Theban river was named. In some traditions Melia and Ismenus were siblings, not mother and son: a scholiast on Pindar says Ismenus was her brother, and the Oxyrhynchus Papyri have Melia's brothers Ismenus and Claaitus fighting over her. Callimachus appears to make her one of the \"earth-born\" Meliae, the ash tree nymphs who, according to Hesiod, were born from Gaia and the blood of Uranus. The mythographer Apollodorus names another Melia, a daughter of Oceanus, as the mother of Phoroneus and Aegialeus by her brother, the river god Inachus.</p>",
+  "stories": "<p>According to Pausanias, Melia was abducted, and her father Oceanus ordered his son Caanthus to find her. Caanthus found her at Thebes, held by Apollo. Unable to get her away, he set fire to Apollo's sanctuary, and Apollo shot and killed him. The story is a close parallel to that of Europa and Cadmus. Pherecydes says that Melia was also the name of a daughter of Amphion and Niobe, and Amphion, like Caanthus, was shot by Apollo for an attack on his temple.</p>",
+  "worship": "<p>Melia was an important object of cult worship at the Ismenion, the major sanctuary of Apollo Ismenios at Thebes. In at least three poems Pindar mentions her in connection with the sanctuary, including \"the splendid hall of Oceanus' daughter\" and her child-bed at the Ismenion. A spring near the Ismenion was identified with Melia, perhaps where the Ismenus river rises. The Thebans traced their descent from the union of Apollo and Melia through the heroes Tenerus and Ismenus. According to Larson, descent from Apollo gave them prestige and links to other Greeks, while descent from Melia, a nymph of the local landscape, tied them to the land they lived in.</p>",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Oceanus",
+   "parent",
+   "Pindar; Pausanias",
+   "Melia, a daughter of Oceanus, was, by Apollo, the mother of the Theban hero and prophet Tenerus"
+  ],
+  [
+   "Apollo",
+   "spouse",
+   "",
+   "the consort of Apollo, and the mother, by the latter, of the Theban hero and prophet Tenerus"
+  ],
+  [
+   "Tenerus",
+   "child",
+   "",
+   "the mother, by the latter, of the Theban hero and prophet Tenerus"
+  ],
+  [
+   "Ismenus",
+   "child",
+   "Pausanias; in other versions he is her brother",
+   "She was also the mother (or sister) of Ismenus, god of the Theban river of the same name"
+  ],
+  [
+   "Ismenus",
+   "sibling",
+   "a scholiast on Pindar",
+   "A scholiast on Pindar says that Ismenus was Melia's brother"
+  ],
+  [
+   "Caanthus",
+   "sibling",
+   "Pausanias",
+   "Oceanus ordered his son Caanthus to find her"
+  ],
+  [
+   "Gaia",
+   "born-from",
+   "Callimachus, if he makes her one of the Meliae",
+   "born, along with the Erinyes and the Giants, from Gaia (Earth) and the blood of Uranus (Sky)"
+  ]
+ ],
+ "summary": "Melia was a daughter of Oceanus and the consort of Apollo at Thebes, mother of the hero and prophet Tenerus and of Ismenus. She was worshipped at the Ismenion beside a spring, and the Thebans traced their descent from her and Apollo.",
+ "notes": [
+  "Article gives Ismenus as Melia's son (Pausanias) and as her brother (scholiast on Pindar, Oxyrhynchus Papyri): both versions kept.",
+  "The article says Callimachus \"appears\" to make her an ash-tree Melia, so the born-from tie to Gaia is hedged.",
+  "The Oxyrhynchus fratricide names Claaitus, which the article queries as a variant of Caanthus."
+ ]
+}

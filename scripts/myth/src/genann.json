@@ -1,0 +1,33 @@
+{
+ "name": "Genann",
+ "tradition": "celtic",
+ "rank": "mortal",
+ "region": "Europe",
+ "span": "",
+ "start": null, "end": null,
+ "circa": false,
+ "kids": true, "kid": "Genann was a king of the Fir Bolg in the tradition of the Fir Bolg who ruled with his brother Gann.",
+ "info": "Genann mac Dala, a son of Dela of the Fir Bolg, was a joint High King of Ireland with his brother Gann, who took the province of Connacht when the Fir Bolg invaded.",
+ "facts": {
+  "domains": "",
+  "symbols": "",
+  "parents": "Dela",
+  "consorts": "Cnucha", "children": "",
+  "centres": "Connacht",
+  "equivalents": ""
+ },
+ "t": ["Genann was a son of Dela and one of five brothers of the Fir Bolg.", "He and Gann were joint High Kings for four years until both died of plague."],
+ "dyk": "Genann and his brother Gann died of plague along with two thousand of their followers.",
+ "sections": {
+  "who": "<p>Genann mac Dala (modern spelling Geanann), son of Dela, of the Fir Bolg, was a joint High King of Ireland with his brother Gann, succeeding their brother Rudraige. Dela was a descendant of Starn, son of Nemed. When the Fir Bolg invaded Ireland, the five sons of Dela divided the island among themselves. Genann landed with Rudraige at Tracht Rudraige (Dundrum Bay, County Down) and took the province of Connacht. When Rudraige died, Gann and Genann became joint High King for four years, until they both died of plague along with two thousand of their followers. They were succeeded by Sengann.</p>",
+  "family": "<p>His father was Dela, a descendant of Starn, son of Nemed. His brothers were Rudraige, Gann and Sengann, and his wife was Cnucha.</p>"
+ },
+ "relations": [
+  ["Dela", "parent", "", "Genann Mac Dala (modern spelling: Geanann), son of Dela"],
+  ["Gann", "sibling", "", "joint High King of Ireland with his brother Gann"],
+  ["Rudraige", "sibling", "", "succeeding their brother Rudraige"],
+  ["Cnucha", "spouse", "", "His wife was Cnucha."]
+ ],
+ "summary": "Genann mac Dala was a joint High King of Ireland of the Fir Bolg, ruling with his brother Gann after their brother Rudraige. He held Connacht and died of plague with Gann.",
+ "notes": ["The article is very short; Genann is given as a mortal of the stories.", "Sengann is named as successor; a brother relation for Sengann is implied by 'five sons of Dela' but Sengann is not stated to be a brother, so not drawn."]
+}

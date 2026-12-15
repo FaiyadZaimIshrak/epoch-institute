@@ -1,0 +1,61 @@
+{
+ "name": "Tuisto",
+ "tradition": "norse",
+ "rank": "god",
+ "region": "Europe",
+ "span": "attested in Tacitus's Germania (98 CE)",
+ "start": 98,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Tuisto was a god, born from the earth, whom the early Germanic peoples sang of as their divine ancestor.",
+ "info": "Tuisto (or Tuisco) is the divine ancestor of the Germanic peoples according to Tacitus's Germania, a god born of the earth who had a son, Mannus.",
+ "facts": {
+  "domains": "divine ancestor of the Germanic peoples",
+  "symbols": "",
+  "parents": "born of the earth",
+  "consorts": "",
+  "children": "Mannus",
+  "centres": "",
+  "equivalents": "compared by some scholars with Ymir"
+ },
+ "t": [
+  "Tacitus reports that \"ancient songs\" of the Germanic peoples sang of him as \"a god, born of the earth\".",
+  "His son Mannus had three sons, from whom three groups of tribes took their names.",
+  "Scholars have compared him with Ymir, though Lindow notes a difference in function."
+ ],
+ "dyk": "In 1498 a monk named Annio da Viterbo published fragments, now considered a forgery, that made Tuiscon the fourth son of Noah.",
+ "sections": {
+  "who": "<p>According to Tacitus's Germania (98 CE), Tuisto (or Tuisco) is the divine ancestor of the Germanic peoples. The figure remains the subject of some scholarly discussion, largely focused upon etymological connections and comparisons to figures in later, particularly Norse, Germanic mythology. The most frequent manuscript reading, Tuisto, is commonly connected to the Proto-Germanic root *twai, \"two\", and its derivative *twis, \"twice\" or \"doubled\", giving the core meaning \"double\". The variant Tuisco, from manuscript E, has been connected with Proto-Germanic *Tiwaz and would mean \"son of Tiu\", making him the son of the sky-god and the earth-goddess.</p>",
+  "family": "<p>Tacitus relates that \"ancient songs\" (Latin carminibus antiquis) of the Germanic peoples sang of Tuisto as \"a god, born of the earth\". The songs attributed to him a son, Mannus, who in turn had three sons. Their offspring were called Ingaevones, Herminones and Istaevones, living near the Ocean, in the interior and in the remaining parts of Germania respectively. On the variant reading Tuisco, one proposed etymology makes him the son of the sky-god and the earth-goddess.</p>",
+  "stories": "<p>Connections have been proposed between Tuisto and the primeval being Ymir in later Norse mythology, attested in 13th-century sources, based upon etymological and functional similarity. Meyer (1907) sees the connection as so strong that he considers the two identical. Lindow (2001) notes an essential functional difference: Ymir is portrayed as an \"essentially... negative figure\", while Tuisto is the subject of song, and Tacitus reports nothing negative about him. Jacob (2005) compares him with the Vedic Tvastr, grandfather of the twins Yama and Yami, and argues that Tuisto must originally have been the grandfather of Ymir.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>The name is also given as Tuitsch or Teutsch, made to derive from the same founder, who was claimed to have led the Germans from the incident of the Tower of Babel into Europe and to be the origin of the name Deutsch. In 1498 a monk named Annio da Viterbo published fragments known as \"Pseudo-Berossus\", now considered a forgery, which claimed that Babylonian records showed Tuiscon or Tuisto, the fourth son of Noah, to have been the first ruler of Scythia and Germany, succeeded by his son Mannus. Johannes Aventinus and others added further details, and James Anderson asserted that this Tuiscon was the biblical Ashkenaz, son of Gomer.</p>"
+ },
+ "relations": [
+  [
+   "the earth",
+   "born-from",
+   "Tacitus",
+   "a god, born of the earth"
+  ],
+  [
+   "Mannus",
+   "child",
+   "Tacitus",
+   "These songs further attributed to him a son, Mannus, who in turn had three sons"
+  ],
+  [
+   "Ymir",
+   "identified-with",
+   "Meyer (1907), disputed by Lindow (2001)",
+   "Meyer (1907) sees the connection as so strong, that he considers the two to be identical."
+  ]
+ ],
+ "summary": "Tuisto is the god born of the earth whom, Tacitus says, the early Germanic peoples sang of in ancient songs as their ancestor. His son Mannus had three sons, ancestors of three groups of tribes. Scholars compare him with Ymir, and later writers fitted him into biblical genealogy.",
+ "notes": [
+  "Tradition is given as norse in the batch file; the figure is attested only in Tacitus, not in Norse sources.",
+  "The article says \"born of the earth\" in Tacitus; the Tuisco reading would make him the son of the sky-god and earth-goddess; both are stated."
+ ]
+}

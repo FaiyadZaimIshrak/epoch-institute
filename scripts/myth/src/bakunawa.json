@@ -1,0 +1,60 @@
+{
+  "name": "Bakunawa",
+  "tradition": "philippine",
+  "rank": "being",
+  "region": "South & Southeast Asia",
+  "span": "pre-colonial belief, still observed in some regions",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "The Bakunawa is a giant moon-eating dragon of the Philippines that people scared away with noise.",
+  "info": "The Bakunawa is a dragon-like serpent of Philippine mythology that causes eclipses by swallowing the moon, whose movements served as a geomantic calendar for ancient Filipinos and figured in the rituals of the babaylan priestess.",
+  "facts": {
+    "domains": "eclipses; the swallowing of the moon",
+    "symbols": "a looped tail; a single horn on the nose",
+    "parents": "",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": "Laho (Tagalog); Láwû (Kapampangan); Naga, Rahu and Ketu (syncretized)"
+  },
+  "t": [
+    "The Bakunawa is a moon-eating dragon that causes eclipses.",
+    "People rushed outside to bang pots and pans so that it would let the moon go.",
+    "It later merged with the Nāga, Rahu and Ketu of Hindu-Buddhist mythology."
+  ],
+  "dyk": "A friar recorded in 1731 that Filipinos struck bells and other objects during a lunar eclipse to protect the moon from the dragon swallowing it.",
+  "sections": {
+    "who": "<p>The Bakunawa, also called the Philippine moon-eating dragon, is a dragon-like serpent in Philippine mythology that causes several natural phenomena, primarily eclipses. Its movements served as a geomantic calendar system for ancient Filipinos and were part of the rituals of the babaylan priestess. It is usually shown with a looped tail and a single horn on the nose, and was believed to live either in the sky or in the underworld. The name is believed to be a compound meaning \"bent snake\", from Proto-Western-Malayo-Polynesian *ba(ŋ)kuq, \"bent\", and *sawa, \"large snake\". It is traditionally described as a fearsome being that also consumes humans.</p>",
+    "family": "<p>In one Cebuano account the Bakunawa has a sister in the form of a sea turtle. The turtle would come ashore on an island to lay eggs, and each time the waters crept further inland; the locals, fearing for their land, killed it, and the Bakunawa then emerged and swallowed the moon.</p>",
+    "stories": "<p>According to Cebuano tales, the supreme god Bathala, or Kaptan in the Visayan tradition, created seven moons to light the night sky. The Bakunawa, amazed by their beauty, rose from the ocean and swallowed them whole, angering Bathala and making them mortal enemies. In another version the Bakunawa fell in love with a human woman of a local tribe; when the tribal leader ordered their dwelling burned, the enraged Bakunawa tried to swallow all seven moons, and the deity banished it from the sea, so that eclipses are its attempts to return home. Some oral traditions describe it as a mobile landmass with communities on its back.</p><p>The West Visayan story of the Bakunawa and the seven moons was first documented in Mga Sugilanong Karaan (1913) by Buyser. There the Bakunawa, driven by envy, consumed six of the moons; Bathala planted bamboo on the last, whose markings are the dark patches seen on the moon. When the serpent reappeared, people struck drums and metal objects and called \"return our moon\", and it was believed to regurgitate the moon.</p>",
+    "worship": "<p>To keep the Bakunawa from swallowing the moon, early Filipinos rushed outdoors clanging pots and pans to startle it into disgorging the moon. In some accounts musical instruments were used to lull it to sleep so that brave villagers could drive it away. A 1731 account by Fr. Tomas Ortiz says that Indians in various districts struck bells and other objects with great force during a lunar eclipse to protect the moon, which they said the dragon, tiger or crocodile was swallowing. Belief in the Bakunawa persisted in some mountain and coastal communities, which still make noise during eclipses.</p>",
+    "depiction": "<p>Figures of the Bakunawa's head decorate the hilts of many ancient Filipino swords from Panay, said to give the sacred warriors, the hangaway or mandirigma, the fearful presence and power of the Bakunawa when they fight. Bakunawa is also the name of a children's circle game, also called Bulan Bulan, in which one player is the moon and another the eclipse.</p>",
+    "legacy": "<p>With increasing trade contacts with South Asia and the Indianization of Southeast Asia, the Bakunawa became syncretized with the Nāga, Rahu and Ketu of Hindu-Buddhist mythology. Related eclipse beings include the Tagalog Laho, derived from Rahu, the Kapampangan Láwû, the Hiligaynon Bawa, Bauta or Olimaw, the Mandaya and Manobo Tambanakua, the Bagobo Minokawa and the Maranao Arimaonga. A Hiligaynon children's song was sung during lunar eclipses. The Bakunawa appears in the 1974 opera The Legend of Bakunawa, in video games and television, and in recent songs.</p>"
+  },
+  "relations": [
+    [
+      "Bathala",
+      "rival",
+      "Cebuano",
+      "angering Bathala and causing them to be mortal enemies"
+    ],
+    [
+      "Rahu",
+      "identified-with",
+      "syncretized",
+      "It was also syncretized with the Hindu-Buddhist navagraha pair, Rahu and Ketu"
+    ],
+    [
+      "Laho",
+      "identified-with",
+      "Tagalog",
+      "The most similar to the Bakunawa is the Tagalog Laho"
+    ]
+  ],
+  "summary": "The Bakunawa is the Philippine moon-eating dragon whose swallowing of the moon causes eclipses. People scared it away with noise, its movements served as a calendar, and it later merged with the Nāga, Rahu and Ketu of Hindu-Buddhist myth.",
+  "notes": [
+    "The article gives several tales (Cebuano and West Visayan) that differ on how many moons it swallowed and why; each is kept apart. The article says the Cebuano sister turtle story and the human-woman version without naming sources. No desc file exists."
+  ]
+}

@@ -1,0 +1,92 @@
+{
+ "name": "Polyidus",
+ "tradition": "greek",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Polyidus was a seer who brought a drowned boy back to life with a magic herb.",
+ "info": "Polyidus, son of Coeranus, was a seer from Argos or Corinth, best known for finding and reviving Glaucus, the son of King Minos of Crete.",
+ "facts": {
+  "domains": "seer; divination",
+  "symbols": "",
+  "parents": "Coeranus",
+  "consorts": "Eurydameia (scholiast)",
+  "children": "Euchenor and Cleitus (scholiast on the Iliad); Coeranus, Manto and Astycrateia (Pausanias)",
+  "centres": "Argos; Corinth; Megara",
+  "equivalents": ""
+ },
+ "t": [
+  "Polyidus was a seer descended from Melampus.",
+  "He found Glaucus, son of Minos, and revived him with a herb.",
+  "He built a sanctuary of Dionysus Patroos at Megara."
+ ],
+ "dyk": "After teaching Glaucus divination, Polyidus asked the boy to spit in his mouth, and Glaucus forgot everything he had been taught.",
+ "sections": {
+  "who": "<p>Polyidus, also known as Polyeidus, is the son of Coeranus and a seer from Argos or Corinth. His name means \"he who sees many things\".</p>",
+  "family": "<p>Polyidus was a descendant of another seer, Melampus, king of Argos. Since Melampus had two sons, Abas and Mantius, different sources made Coeranus son or grandson of either of the two: Melampus, Abas, Coeranus, Polyidus; or Melampus, Mantius, Cleitus, Coeranus, Polyidus. According to a scholiast on Homer's Iliad, Polyidus had two sons, Euchenor and Cleitus, by Eurydameia, daughter of Phyleus. Pausanias makes Polyeidus the father of Coeranus, Manto and Astycrateia, and calls Euchenor his grandson through Coeranus.</p>",
+  "stories": "<p>The best known story of Polyidus tells how he saved the life of Glaucus, son of King Minos and Queen Pasiphaë of Crete, who had disappeared while playing with a mouse. The Kuretes told Minos that whoever found the true likeness for a marvelous creature born among his herd would find the child. They took this to be a newborn calf that changed colour three times a day from white to red to black. Polyidus (or Asclepius) saw the likeness to the ripening of the mulberry, and Minos sent him to find Glaucus. Polyidus saw an owl driving bees from a wine-cellar, where Glaucus lay dead in a cask of honey. Minos ordered Polyidus entombed with the body. When a snake appeared, Polyidus killed it; a second snake returned with an herb that revived the first, and with the herb Polyidus resurrected the child. Minos refused to let him leave Crete until he taught Glaucus divination. At the last second before leaving for Argos he asked Glaucus to spit in his mouth, and Glaucus forgot everything he had been taught. It is also related that Polyidus advised Bellerophon how to find and tame Pegasus, in order to kill the Chimera, and that he came to Megara to purify Alcathous, son of Pelops, for the accidental murder of his son Callipolis. In a story in Pseudo-Plutarch's On Rivers he explains to Lysippe, mother of Teuthras, the cause of her son's insanity.</p>",
+  "worship": "<p>Polyidus built the sanctuary of Dionysus Patroos (Paternal) at Megara and dedicated a wooden image that in Pausanias' day was covered up except the face. The tomb of his two daughters was shown at Megara.</p>",
+  "depiction": "",
+  "legacy": "<p>The story of Polyidus and Glaucus was the subject of a lost play of Euripides, his Bellerophon, and of one by Aeschylus, and of Sophocles' lost The Mantises. Previously unknown fragments of Euripides' Polyidus and another play, Ino, were found in 2022 and publicized in 2024.</p>"
+ },
+ "relations": [
+  [
+   "Coeranus",
+   "parent",
+   "",
+   "also known as Polyeidus, is the son of Coeranus"
+  ],
+  [
+   "Euchenor",
+   "child",
+   "scholiast on the Iliad",
+   "Polyidus had two sons, Euchenor and Cleitus, by Eurydameia, daughter of Phyleus."
+  ],
+  [
+   "Cleitus",
+   "child",
+   "scholiast on the Iliad",
+   "Polyidus had two sons, Euchenor and Cleitus, by Eurydameia, daughter of Phyleus."
+  ],
+  [
+   "Eurydameia",
+   "spouse",
+   "scholiast on the Iliad",
+   "Polyidus had two sons, Euchenor and Cleitus, by Eurydameia, daughter of Phyleus."
+  ],
+  [
+   "Coeranus",
+   "child",
+   "Pausanias; not the father Coeranus",
+   "Pausanias makes Polyeidus the father of Coeranus, Manto and Astycrateia"
+  ],
+  [
+   "Manto (not the daughter of Tiresias)",
+   "child",
+   "Pausanias; not the daughter of Tiresias",
+   "Pausanias makes Polyeidus the father of Coeranus, Manto and Astycrateia"
+  ],
+  [
+   "Astycrateia",
+   "child",
+   "Pausanias",
+   "Pausanias makes Polyeidus the father of Coeranus, Manto and Astycrateia"
+  ],
+  [
+   "Glaucus",
+   "companion",
+   "son of Minos; not the sea god",
+   "him saving the life of Glaucus"
+  ]
+ ],
+ "summary": "Polyidus, son of Coeranus, was a seer of Argos or Corinth descended from Melampus. He found the dead Glaucus, son of Minos, and revived him with an herb, then made him forget the art of divination. He also advised Bellerophon and built a sanctuary of Dionysus at Megara.",
+ "notes": [
+  "The article gives two lineages from Melampus to Coeranus, and says Polyidus or Asclepius found the likeness for Glaucus.",
+  "Pausanias makes Coeranus Polyidus' son, against the article's Coeranus as his father."
+ ],
+ "role": "seer"
+}

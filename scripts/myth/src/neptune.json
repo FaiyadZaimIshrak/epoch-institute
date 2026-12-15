@@ -1,0 +1,48 @@
+{
+ "name": "Neptune",
+ "tradition": "roman",
+ "rank": "god",
+ "region": "Europe",
+ "span": "worshipped as Neptune in Rome from the lectisternium of 399 BCE",
+ "start": -399,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Neptune was the Roman god of fresh water and the sea, and his festival came in the heat of summer.",
+ "info": "Neptune is the Roman god of freshwater and the sea, counterpart of the Greek Poseidon and brother of Jupiter and Pluto, honoured at the Neptunalia in midsummer and as a patron of horse-racing.",
+ "facts": {
+  "domains": "fresh water; springs and rivers; the sea; horses and horse-racing",
+  "symbols": "trident; bull sacrifice",
+  "parents": "",
+  "consorts": "Salacia; Venilia (as paredra)",
+  "children": "Messapus and Halesus (in Faliscan tradition)",
+  "centres": "Temple of Neptune near the Circus Flaminius; Basilica Neptuni on the Campus Martius",
+  "equivalents": "Poseidon (Greek); Nethuns (Etruscan)"
+ },
+ "t": [
+  "Neptune was probably a god of freshwater springs before he was a god of the sea, which is why his festival fell in the dry heat of July.",
+  "Roman theology of Neptune is limited because he was so closely identified with the Greek Poseidon.",
+  "His wife Salacia and his paredra Venilia were explained by ancient and modern writers as the surge and the gentleness of water."
+ ],
+ "dyk": "The Neptunalia was spent under huts of branches in a wood by the Tiber, where people drank spring water and wine to escape the heat, and men and women could mix without the usual Roman constraints.",
+ "sections": {
+  "who": "<p>Neptune is the god of freshwater and the sea in Roman religion, the counterpart of the Greek Poseidon. In the Greek-inspired tradition he is a brother of Jupiter and Pluto, with whom he presides over the realms of heaven, the earthly world and the seas, and his wife is Salacia. He was likely associated with freshwater springs before the sea. Servius names him god of rivers, springs and waters, and one scholar compares him with the Irish god Nechtan. Like Poseidon, the Romans also worshipped him as a god of horses, Neptunus equestris, and a patron of horse-racing.</p>",
+  "family": "<p>He is a brother of Jupiter and Pluto in the Greek-inspired tradition. His wife is Salacia, goddess of saltwater. Neptune's two paredrae, Salacia and Venilia, were read in different ways: Dumezil took them as the overpowering and the tranquil aspects of water, while other scholars saw Salacia as lust and Venilia as longing and love. Venilia was said to be the mother of Turnus and Iuturna by Daunus, and, in another source, the partner of Janus with whom she mothered the nymph Canens. Neptune was also the traditional progenitor of the Falisci, who called themselves Neptunia proles, and Messapus and Halesus were believed to be his sons.</p>",
+  "stories": "<p>Neptune's theology is thin because the Romans tied him closely to Poseidon. Servius, in his commentary on the Aeneid, treats Salacia and Venilia as the same figure, and Augustine mocked the inconsistencies in how the pair were defined. In Etruscan art Nethuns is shown with a double-ended trident, talking to the sun and the dawn on a mirror from Tuscania. Another mirror shows him saving Amymone from a satyr and teaching her to make springs.</p>",
+  "worship": "<p>The festival Neptunalia fell on 23 July at the height of summer, between the Lucaria and the Furrinalia, when freshwater sources were lowest. Participants built shelters of branches in a wood between the Tiber and the Via Salaria and drank spring water and wine, and a bull was sacrificed. Neptune is one of four Roman gods to whom a bull could be sacrificed, with Apollo, Mars and Jupiter. His only temple in Rome stood near the Circus Flaminius and dates to at least 206 BCE; it held a marine group by Scopas Minor and was restored c. 40 BCE by Gnaeus Domitius Ahenobarbus. Agrippa later dedicated the Basilica Neptuni on the Campus Martius for the naval victory of Actium. By the first century BCE he had replaced Portunus as god of naval victories, and Sextus Pompeius called himself the son of Neptune. As Neptunus equestris he took over from Consus, an ancient god of stored grain, whose festival Consualia included horse races.</p>",
+  "depiction": "<p>Depictions of Neptune in Roman mosaics, especially in North Africa, followed Hellenistic conventions. Etruscan images of Nethuns are rare but important. The oldest may be a fourth-century BCE scarab from Vulci showing him kicking a rock to make a spring, and another artifact shows him causing a horse to spring from the earth with a blow of his trident.</p>",
+  "legacy": "<p>Servius connects him with the Irish god Nechtan, and Dumezil derived his name from the same root as the Indian Apam Napat, meaning descendant of the waters. Other proposed origins of the name include a root for moisture and the Etruscan town of Nepet. Neptune was considered a god of fertility, including human fertility, and sailors and port towns made many dedications to him across the empire.</p>"
+ },
+ "relations": [
+  ["Poseidon", "identified-with", "", "He is the counterpart of the Greek god Poseidon"],
+  ["Jupiter", "sibling", "Greek-inspired tradition", "he is a brother of Jupiter and Pluto"],
+  ["Pluto", "sibling", "Greek-inspired tradition", "he is a brother of Jupiter and Pluto"],
+  ["Salacia", "spouse", "", "Salacia is his wife"],
+  ["Venilia", "companion", "paredra", "Neptune's two paredrae (Salacia and Venilia)"],
+  ["Nethuns", "identified-with", "Etruscan", "The Etruscan name of Neptune is Nethuns"],
+  ["Messapus", "child", "in Faliscan tradition", "Messapus and Halesus (the eponymous hero of Falerii) were believed to be his sons"],
+  ["Halesus", "child", "in Faliscan tradition", "Messapus and Halesus (the eponymous hero of Falerii) were believed to be his sons"]
+ ],
+ "summary": "Neptune is the Roman god of fresh water and the sea, counterpart of Poseidon. He was probably a god of springs before the sea, honoured at the Neptunalia on 23 July, with a temple near the Circus Flaminius, a wife Salacia and a second paredra Venilia.",
+ "notes": ["The saved article names no parents for Neptune; Saturn and Ops appear on the Saturn and Juno pages.", "desc/neptune.txt matches the article on the festival date and the Greek identification; it says temples were made across the empire, which the article does not state, so that is left out.", "The article reads Salacia as both wife and paredra, and cites Servius (and Augustine) for different readings of Salacia and Venilia."]
+}

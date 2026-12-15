@@ -1,0 +1,66 @@
+{
+  "name": "Connla",
+  "tradition": "celtic",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "attested in a text dated to the 9th or 10th century CE",
+  "start": 900,
+  "end": null,
+  "circa": true,
+  "kids": false,
+  "kid": "Connla was a young warrior of Irish legend who did not know his father was Cú Chulainn.",
+  "info": "Connla, also Conlaoch, is a character of the Ulster Cycle of Irish mythology, the son of Cú Chulainn and the warrior woman Aífe, who is killed by his unrecognised father in the tale Aided Óenfhir Aífe.",
+  "facts": {
+    "domains": "warrior of the Ulster Cycle",
+    "symbols": "gold thumb-ring",
+    "parents": "Cú Chulainn and Aífe",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": ""
+  },
+  "t": [
+    "Connla is the son of Cú Chulainn and the Scottish warrior woman Aífe, raised alone by his mother in Scotland.",
+    "His story is told in Aided Óenfhir Aífe, a pre-tale to the Táin Bó Cúailnge.",
+    "It resembles tales of fathers and sons who fight unknowing in Greek epic, the Shahnameh and the Mahabharata."
+  ],
+  "dyk": "In the Old Irish tale Connla is bound by three geasa: he cannot turn back once he starts his journey, he must not refuse a challenge, and he must never tell anyone his name.",
+  "sections": {
+    "who": "<p>Connla, or Conlaoch, is a character in the Ulster Cycle of Irish mythology, the son of the Ulster champion Cú Chulainn and the Scottish warrior woman Aífe. He was raised alone by his mother in Scotland. He appears in the story Aided Óenfhir Aífe (\"The Tragic Death of Aífe's Only Son\"), a pre-tale to the great epic Táin Bó Cúailnge.</p>",
+    "family": "<p>Connla is the son of Cú Chulainn and Aífe Ardgeimm, who is identified in the text as the sister of Cú Chulainn's teacher Scáthach. On leaving to return to Ireland, Cú Chulainn gave Aífe a gold thumb-ring, telling her to send their son to Ireland when he was old enough to wear it.</p>",
+    "stories": "<p>Cú Chulainn imposes three geasa on the boy: he cannot turn back once he starts his journey, he must not refuse a challenge, and he must never tell anyone his name. Connla comes ashore at Tracht Eisi and practises his martial feats. The Ulaid see his skill, and Conchobar remarks that any land producing such boys must be home to warriors who would \"pound [the Ulaid] to dust\". Condere son of Echu is sent to ask his name and lineage, which Connla refuses to give. Conall Cernach then goes out to meet him, but Connla sends a sling shot into the air so powerfully that the sound knocks Conall off his feet, and disarms him.</p><p>Cú Chulainn then approaches Connla. His wife Emer warns him not to fight, because the boy is his own son, but he replies that heroic deeds \"are not performed with a woman's assistance\" and that for the sake of the Ulaid he would fight any intruder. Connla again refuses to give his name. They wrestle in the water, with Connla gaining the upper hand, until Cú Chulainn uses the gae bolga, a weapon Scáthach taught only to him, and Connla is fatally wounded. Cú Chulainn carries him to the shore and names him to the Ulaid as his son. Connla greets each of the heroes of the Ulaid in turn, bids his father farewell and dies. A marker is raised for his grave, \"and for three days not a calf of the cattle of the Ulaid was left alive after him\".</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>There are two versions of Aided Óenfhir Aífe: a late Old Irish text in the Yellow Book of Lecan, dated to the 9th or 10th century and the version told above, and a later version in TCD 1336 with legal commentary on accountability and compensation. The story also appears in the dinnsenchas of Lechtán Óenfhir Aífe, in Geoffrey Keating's History of Ireland and in an Early Modern Irish version, Oidheadh Chonlaoich. It shares features with the Greek story of Theseus, with the lost Greek epic Telegony, in which Telegonus kills his father Odysseus, with the tale of Rostam and Sohrab in the Shahnameh, and with that of Babhruvahana and Arjuna in the Mahabharata. W. B. Yeats retold the death in the poem \"Cuchulain's Fight with the Sea\" (1892), portraying Connla as the son of Emer and not Aífe.</p>"
+  },
+  "relations": [
+    [
+      "Cú Chulainn",
+      "parent",
+      "",
+      "the son of the Ulster champion Cú Chulainn and the Scottish warrior woman Aífe"
+    ],
+    [
+      "Aífe",
+      "parent",
+      "",
+      "the son of the Ulster champion Cú Chulainn and the Scottish warrior woman Aífe"
+    ],
+    [
+      "Conall Cernach",
+      "rival",
+      "in the tale",
+      "Conall Cernach goes out to meet Connla"
+    ],
+    [
+      "Emer",
+      "companion",
+      "Cú Chulainn's wife, who warns him; Yeats makes her his mother",
+      "Emer, his wife, warns him not to fight him because the boy is his own son"
+    ]
+  ],
+  "summary": "Connla is the son of Cú Chulainn and Aífe in the Ulster Cycle. Sent to Ireland by his mother, he is bound by three geasa and is killed in single combat by his father, who does not know him. The tale resembles father and son stories of Greek epic, the Shahnameh and the Mahabharata.",
+  "notes": [
+    "Emer is Cú Chulainn's wife, not Connla's kin; listed as companion with the Yeats variant in the version field. Kids false: the tale ends with a father killing his son. No desc file exists."
+  ]
+}

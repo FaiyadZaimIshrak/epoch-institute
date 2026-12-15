@@ -1,0 +1,79 @@
+{
+ "name": "Phemonoe",
+ "tradition": "greek",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Phemonoe was a priestess of Apollo at Delphi who was said to have invented the hexameter in poetry.",
+ "info": "Phemonoe was a Greek poet of the ante-Homeric period and, in tradition, the first priestess of Apollo at Delphi and the inventor of the hexameter.",
+ "facts": {
+  "domains": "poetry; oracular speech; the hexameter",
+  "symbols": "",
+  "parents": "Apollo, or Delphus and Castalia (versions)",
+  "consorts": "",
+  "children": "",
+  "centres": "Delphi; Delos (some writers)",
+  "equivalents": "the Cumaean Sibyl (Servius)"
+ },
+ "t": [
+  "Phemonoe was said to be the first priestess of Apollo at Delphi.",
+  "Tradition credited her with inventing the hexameter, though accounts differ.",
+  "Servius identifies her with the Cumaean Sibyl."
+ ],
+ "dyk": "Some studies attribute the inscription \"know thyself\" at the Temple of Apollo at Delphi to her.",
+ "sections": {
+  "who": "<p>Phemonoë, whose name means \"speaker of thoughts\" or \"she who turns the thoughts of the mind into voice\", was a Greek poet of the ante-Homeric period and the inventor of the hexameter, a poetic metre.</p>",
+  "family": "<p>Phemonoe was said to be the daughter of Apollo, his first priestess at Delphi, or of his possible son Delphus and Castalia, and the sister of Castalius.</p>",
+  "stories": "<p>In some studies the phrase \"know thyself\", inscribed at the entrance to the Temple of Apollo at Delphi, is attributed to her. Some writers place her at Delos instead of Delphi, and Servius identifies her with the Cumaean Sibyl.</p><p>The tradition that she invented the hexameter was not uniform. Pausanias calls her the first to use it, but elsewhere he quotes a hexameter distich ascribed to the Peleiades, who lived before her. Poems went under her name, like the old religious poems ascribed to Orpheus, Musaeus and other mythological bards. Melampus quotes from her in his book On Twitches, and Pliny quotes her on eagles and hawks, apparently from a book of augury.</p>",
+  "worship": "",
+  "depiction": "<p>An epigram of Antipater of Thessalonica alludes to a statue of Phemonoe, dressed in a pharos.</p>",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Apollo",
+   "parent",
+   "one version",
+   "Phemonoe was said to have been the daughter of Apollo, his first priestess at Delphi"
+  ],
+  [
+   "Delphus",
+   "parent",
+   "other version",
+   "or of his possible son Delphus and Castalia, and sister of Castalius"
+  ],
+  [
+   "Castalia",
+   "parent",
+   "other version",
+   "or of his possible son Delphus and Castalia, and sister of Castalius"
+  ],
+  [
+   "Castalius",
+   "sibling",
+   "other version",
+   "or of his possible son Delphus and Castalia, and sister of Castalius"
+  ],
+  [
+   "Apollo",
+   "servant-of",
+   "",
+   "Phemonoe was said to have been the daughter of Apollo, his first priestess at Delphi"
+  ],
+  [
+   "Cumaean Sibyl",
+   "identified-with",
+   "Servius",
+   "Servius identifies her with the Cumaean Sibyl"
+  ]
+ ],
+ "summary": "Phemonoe was a Greek poet of the ante-Homeric period, said to be the first priestess of Apollo at Delphi and the inventor of the hexameter. Her parentage is given as Apollo, or Delphus and Castalia, and Servius identifies her with the Cumaean Sibyl.",
+ "notes": [
+  "The article says Pausanias is \"quoted above\", but no such quotation is in the text given.",
+  "The article treats the hexameter tradition as not uniform; both Pausanias passages are reported."
+ ]
+}

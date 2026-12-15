@@ -21,7 +21,7 @@ const HAND = ['index', 'research', 'research-series', 'about', 'contributors', '
 const GENERATED = ['encyclopedia', 'state', 'today-in-history', 'countries', 'centuries', 'paths', 'speeches', 'years', 'people', 'essays', 'articles', 'teachers', 'societies', 'songs', 'credits', 'worlds'];
 // generated pages at the root (build-pages.ps1 writes them like the folders' pages; they link css/pages.css)
 const GENERATED_ROOT = ['new'];
-const PROFILES = ['empire', 'religion', 'language', 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle', 'fiction', 'myths'];
+const PROFILES = ['empire', 'religion', 'language', 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle', 'fiction', 'myths', 'mythology', 'god'];
 // every script counts, data files too: epoch-stats.js looks like data but draws the profiles' radar panel (its title,
 // tags and bars), whose rules a first cut without it left out. The data's words add a few rules (0.4 KB), never miss one.
 
@@ -99,6 +99,8 @@ const groups = [];
   for (const d of GENERATED.concat(PROFILES)) for (const f of pagesIn(path.join(R, d))) addPage(f, u, refs);
   for (const f of GENERATED_ROOT) if (fs.existsSync(path.join(R, f))) addPage(path.join(R, f), u, refs);
   const gen = fs.readFileSync(path.join(R, 'generator.html'), 'utf8'), gs = inline(gen); words(gs, u); scriptRefs(gs).forEach(r => refs.add(r));
+  // the Mythology section's trees are drawn by the generator through scripts/myth/pantheon-tree.js (Dec 2026)
+  for (const x of ['scripts/myth/pantheon-tree.js', 'pantheon.js']) { const p = path.join(R, x); if (fs.existsSync(p)) words(fs.readFileSync(p, 'utf8'), u); }
   const b = fs.readFileSync(path.join(R, 'scripts', 'build-pages.ps1'), 'utf8');
   for (const m of b.matchAll(/class=`?["']([^"'`]+)/g)) m[1].split(/\s+/).forEach(x => /^[\w-]+$/.test(x) && u.add(x));
   addScripts(refs, u); groups.push({ name: 'pages', who: 'the generated pages and the profiles', u });

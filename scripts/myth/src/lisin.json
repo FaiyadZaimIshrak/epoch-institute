@@ -1,0 +1,91 @@
+{
+  "name": "Lisin",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the Early Dynastic period",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Lisin was a Mesopotamian deity, first a goddess and later a god, who mourned a dead son.",
+  "info": "Lisin was a Mesopotamian deity first regarded as a goddess and addressed as \"mother\", later as a god associated with fire, whose name was also given to the star Antares.",
+  "facts": {
+    "domains": "tutelary deity of a city; mourning; fire (later)",
+    "symbols": "",
+    "parents": "Ninhursag; Šulpae",
+    "consorts": "Ninsikila",
+    "children": "eight children, including Irḫangul, Kituš-Keš, Lalanna and Urnunta-ea",
+    "centres": "ĜEŠ.GI (perhaps Abu Salabikh); Adab; Kesh; Umma; Lagash; Nippur; Meturan",
+    "equivalents": ""
+  },
+  "t": [
+    "Lisin was first a goddess addressed as \"mother\" and later came to be viewed as a god.",
+    "The only literary text focused on Lisin is a lament in which she mourns the death of a son and blames her mother Ninhursag.",
+    "Her name was also used for the star Antares."
+  ],
+  "dyk": "In first millennium BCE astronomy Lisin's name was given to the star now called Antares, and the compendium MUL.APIN says that praying to it could secure good luck if the whole household was woken to join.",
+  "sections": {
+    "who": "<p>Lisin was a Mesopotamian deity initially regarded as a goddess and addressed as ama, \"mother\", who later came to be regarded as a god and developed an association with fire. Her name was written dli9-si4 in cuneiform and its meaning is unknown, and her character remains poorly known. Some scholars call her a \"mother goddess\", but Manfred Krebernik and Jan Lisman say the epithet does not necessarily indicate maternal characteristics; Joan Goodnick Westenholz reads it as a title for protective goddesses of specific cities. In esoteric texts an association with fire and burning developed, supported by invented Akkadian etymologies of her name.</p>",
+    "family": "<p>Ninhursag was regarded as Lisin's mother and Šulpae as her father. Her brother was Ashgi. Her spouse was Ninsikila, and eight children are assigned to them in the god list An = Anum: KU-anna, KU-kita, KU-ta-abzu, KU-kita-abzu, Irḫangul, Kituš-Keš, Lalanna (or Lulalanna) and Urnunta-ea. In texts after the Old Babylonian period, and uncommonly before it, the genders of Lisin and Ninsikila were switched, so that in An = Anum Lisin is male and Ninsikila female. Laments and the incantation corpus Udug Hul continue to treat Lisin as female.</p>",
+    "stories": "<p>Only a single literary composition focused on Lisin is known, called Lisin A. It was most likely composed in the Old Babylonian period and was part of the curriculum of scribal schools. It is a lament in which Lisin mourns the death of her son and apparently blames her mother, Ninhursag; her cries are said to reach Adab. Lisin is also mentioned in a line of the lament Egime and Lulil, and a fragment of another lament has Ninhursag apparently mourning Lisin, presented there as a male deity and her son.</p>",
+    "worship": "<p>Lisin's position in the Mesopotamian pantheon was initially high, but references to worship after the third millennium BCE are uncommon. The Zame Hymns from Early Dynastic Abu Salabikh name her as tutelary goddess of ĜEŠ.GI, which Mark E. Cohen identified with Abu Salabikh. Adab and Kesh are assumed to be primary cult centres. In Umma the third month was named after her and a temple, Euršaba, was dedicated to her; in Lagash a month of the festival of Lisin is attested; she appears in offering lists and personal names from Nippur and in texts from Meturan. A diorite bowl was dedicated to Lisin and Ninsikila for the life of Rim-Sîn I of Larsa.</p>",
+    "depiction": "",
+    "legacy": "<p>In first millennium BCE astronomy her name designated the star known today as Antares, which was associated with Nabu. In ritual texts of the same period she appears in the household of Nanaya of Euršaba. The male form of Lisin could be compared to Ninurta, or treated as a member of his entourage or one of his deified weapons.</p>"
+  },
+  "relations": [
+    [
+      "Ninhursag",
+      "parent",
+      "",
+      "Ninhursag was regarded as Lisin's mother, and Šulpae as her father."
+    ],
+    [
+      "Šulpae",
+      "parent",
+      "",
+      "Ninhursag was regarded as Lisin's mother, and Šulpae as her father."
+    ],
+    [
+      "Ashgi",
+      "sibling",
+      "",
+      "Her brother was Ashgi."
+    ],
+    [
+      "Ninsikila",
+      "spouse",
+      "",
+      "Lisin's spouse was Ninsikila"
+    ],
+    [
+      "Irḫangul",
+      "child",
+      "An = Anum",
+      "eight children are assigned to them in the god list An = Anum"
+    ],
+    [
+      "Kituš-Keš",
+      "child",
+      "An = Anum",
+      "eight children are assigned to them in the god list An = Anum"
+    ],
+    [
+      "Lalanna",
+      "child",
+      "An = Anum",
+      "eight children are assigned to them in the god list An = Anum"
+    ],
+    [
+      "Urnunta-ea",
+      "child",
+      "An = Anum",
+      "eight children are assigned to them in the god list An = Anum"
+    ]
+  ],
+  "summary": "Lisin was a Mesopotamian deity first regarded as a goddess and later as a god, daughter of Ninhursag and husband or wife of Ninsikila. The only literary text about her is a lament for a dead son. In late periods her name was given to the star Antares.",
+  "notes": [
+    "The article's sources disagree about the gender in different periods and texts (female in laments and Udug Hul, male in An = Anum); the page keeps both. Rank given as god, as the later usage; the article says \"she\" throughout for the early form.",
+    "The relations to her four other children (KU-anna etc.) are left out because their readings are uncertain. Which city was her main cult centre is uncertain; the Abu Salabikh identification is not universally accepted. No desc file."
+  ]
+}

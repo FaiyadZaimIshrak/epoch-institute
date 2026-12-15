@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Endymion in Greek Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Endymion was a beautiful shepherd, hunter or king whom Selene, the Moon, loved, and who in the most common telling sleeps for ever, ageless, in a cave on…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Endymion in Greek Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Endymion was a beautiful shepherd, hunter or king whom Selene, the Moon, loved, and who in the most common telling sleeps for ever, ageless, in a cave on…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/endymion">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/endymion">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Endymion"}]},{"@type":"Article","headline":"Endymion","description":"Endymion was a beautiful shepherd, hunter or king whom Selene, the Moon, loved, and who in the most common telling sleeps for ever, ageless, in a cave on…","url":"https://the-epoch-institute.org/god/endymion","mainEntityOfPage":"https://the-epoch-institute.org/god/endymion","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Endymion","sameAs":["https://en.wikipedia.org/wiki/Endymion_(mythology)","https://www.wikidata.org/wiki/Q272047"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Endymion</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-E.png" alt="Endymion" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Hero · <a href="/mythology/greek-mythology">Greek mythology</a></p>
+        <h1 class="profile-detail-name">Endymion</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">eternal sleep; lover of the Moon</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Aethlius and Calyce (Bibliotheke); Zeus (some)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Consorts</span><span class="info-stat-val">Selene; Asterodia, Chromia or Hyperippe (Pausanias)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">Paeon; Epeius; Aetolus; Eurycyda; fifty daughters (by Selene)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Olympia in Elis; Mount Latmus in Caria</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Endymion was said to be a shepherd, hunter, king of Elis, or an astronomer.</li><li>Selene asked Zeus that he might never age, and he slept for ever in a cave on Mount Latmus.</li><li>The Eleans showed his tomb at Olympia, while the people of Heracleia honoured him on Latmus.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>The proverb &quot;to sleep the sleep of Endymion&quot; made scenes of Endymion and Selene a popular subject for sculpted sarcophagi in Late Antiquity.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>In Greek mythology Endymion was variously a handsome Aeolian shepherd, hunter or king who was said to rule and live at Olympia in Elis. He was also venerated and said to reside on Mount Latmus in Caria. Sources differ on who he was: some make him, or someone related to him, a prince of Elis, others a shepherd from Caria, and later writers an astronomer. Pliny the Elder names him as the first human to observe the movements of the Moon, which he says explains Endymion's infatuation with its goddess. The role of lover of Selene, the Moon goddess, belongs chiefly to the shepherd or astronomer.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>The Bibliotheke makes Endymion the son of Calyce and Aethlius, who led the Aeolians from Thessaly and founded Elis, though some say he was a son of Zeus. Pausanias calls Aethlius the son of Zeus and Protogeneia, the daughter of Deucalion. Conon names the father Aethnos, a variant of Aethlius, and the Recognitiones call Endymion the child of Zeus and Phoenissa.</p><p>Pausanias says that Endymion took a wife Asterodia, or others say Chromia or Hyperippe, but that all agree he fathered Paeon, Epeius, Aetolus and a daughter Eurycyda. Selene bore him fifty daughters in some tellings. The Bibliotheke names his son Aetolus, by a Naiad or by Iphianassa. He was also called the father of Phtheiros, eponym of a mountain in Caria.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 646 244" width="646" height="244" role="group" aria-label="Relations of Endymion"><path class="pt-w" d="M224 49V103H230"/><path class="pt-w" d="M224 49V141H230"/><path class="pt-w" d="M224 49V179H230"/><path class="pt-w" d="M224 49V217H230"/><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l" d="M168 103C199 103 199 49 230 49"/><path class="pt-l pt-alt" d="M168 163C199 163 199 49 230 49"/><path class="pt-l" d="M398 49C429 49 429 49 460 49"/><path class="pt-l" d="M398 49C429 49 429 87 460 87"/><path class="pt-l" d="M398 49C429 49 429 125 460 125"/><path class="pt-l" d="M398 49C429 49 429 163 460 163"/><path class="pt-l pt-alt" d="M398 49C429 49 429 201 460 201"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after Bibliotheke</text><a class="pt-p" href="/god/aethlius" data-id="aethlius"><title>Aethlius</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Aethlius</text></a><g class="pt-p pt-x" data-id="n:calyce"><title>Calyce</title><rect x="0" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="107">Calyce</text></g><text class="pt-v" x="0" y="143">after some say, in the Bibliotheke</text><a class="pt-p pt-dim" href="/god/zeus" data-id="zeus"><title>Zeus</title><rect x="0" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="167">Zeus</text></a><text class="pt-h" x="230" y="18">Endymion</text><a class="pt-p pt-me" href="/god/endymion" data-id="endymion"><title>Endymion</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Endymion</text></a><text class="pt-v" x="230" y="83">consorts</text><a class="pt-p pt-sp" href="/god/selene" data-id="selene"><title>Selene</title><rect x="230" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="107">Selene</text></a><g class="pt-p pt-x pt-sp" data-id="n:asterodia"><title>Asterodia</title><rect x="230" y="126" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="145">Asterodia</text></g><g class="pt-p pt-x pt-sp" data-id="chromia"><title>Chromia</title><rect x="230" y="164" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="183">Chromia</text></g><g class="pt-p pt-x pt-sp" data-id="n:hyperippe"><title>Hyperippe</title><rect x="230" y="202" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="221">Hyperippe</text></g><text class="pt-h" x="460" y="18">Children</text><g class="pt-p pt-x" data-id="paeon"><title>Paeon</title><rect x="460" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="53">Paeon</text></g><g class="pt-p pt-x" data-id="n:epeius"><title>Epeius</title><rect x="460" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="91">Epeius</text></g><a class="pt-p" href="/god/aetolus" data-id="aetolus"><title>Aetolus</title><rect x="460" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="129">Aetolus</text></a><g class="pt-p pt-x" data-id="eurycyda"><title>Eurycyda</title><rect x="460" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="167">Eurycyda</text></g><a class="pt-p pt-dim" href="/god/narcissus" data-id="narcissus"><title>Narcissus (mythology)</title><rect x="460" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="205">Narcissus (mythology)</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/hypnos">Hypnos<span>Companion of, after Licymnius of Chios</span></a></p></div><details class="pt-all"><summary>All 12 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> <a href="/god/aethlius">Aethlius</a> <span class="pt-all-v">after Bibliotheke</span><q>Calyce and Aethlius had a son Endymion</q></li><li><span class="pt-all-w">Parent</span> Calyce <span class="pt-all-v">after Bibliotheke</span><q>Calyce and Aethlius had a son Endymion</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/zeus">Zeus</a> <span class="pt-all-v">after some say, in the Bibliotheke</span><q>But some say that he was a son of Zeus.</q></li><li><span class="pt-all-w">Consort</span> <a href="/god/selene">Selene</a> <span class="pt-all-v">after Apollonius of Rhodes</span><q>Selene, the Titan goddess of the Moon, loved the mortal Endymion</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/hypnos">Hypnos</a> <span class="pt-all-v">after Licymnius of Chios</span><q>Hypnos, the god of sleep, loves Endymion</q></li><li><span class="pt-all-w">Child</span> Paeon <span class="pt-all-v">after Pausanias</span><q>Endymion begat Paeon, Epeius, Aetolus, and also a daughter Eurycyda</q></li><li><span class="pt-all-w">Child</span> Epeius <span class="pt-all-v">after Pausanias</span><q>Endymion begat Paeon, Epeius, Aetolus, and also a daughter Eurycyda</q></li><li><span class="pt-all-w">Child</span> <a href="/god/aetolus">Aetolus</a> <span class="pt-all-v">after Pausanias</span><q>Endymion begat Paeon, Epeius, Aetolus, and also a daughter Eurycyda</q></li><li><span class="pt-all-w">Child</span> Eurycyda <span class="pt-all-v">after Pausanias</span><q>Endymion begat Paeon, Epeius, Aetolus, and also a daughter Eurycyda</q></li><li><span class="pt-all-w">Consort</span> Asterodia <span class="pt-all-v">after Pausanias</span><q>Endymion took a wife Asterodia</q></li><li><span class="pt-all-w">Consort</span> Chromia <span class="pt-all-v">after Pausanias, some</span><q>others say she was Chromia, the daughter of Itonus</q></li><li><span class="pt-all-w">Consort</span> Hyperippe <span class="pt-all-v">after Pausanias, some</span><q>others again, Hyperippe, the daughter of Arcas</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>Apollonius of Rhodes tells how Selene, the Titan goddess of the Moon, loved the mortal Endymion. She asked Zeus to grant him eternal youth, or loved how he looked asleep in the cave on Mount Latmus and asked that he stay so. In some versions Zeus wished to punish Endymion for daring to show romantic interest in Hera. Zeus put him into an eternal sleep, and each night Selene visited him and bore him fifty daughters, whom Frazer and Rose equate with the fifty months of the Olympiad. In the Bibliotheke, Zeus allowed him to choose, and he chose to sleep for ever, deathless and ageless. A scholiast says that according to Hesiod, Zeus let him decide when he would die.</p><p>Licymnius of Chios told that Hypnos, the god of sleep, loved Endymion and lulled him to rest with his eyes open. Lucian records a girl named Myia, who rivalled Selene and talked to him as he slept; Selene turned her into a fly. In Pausanias, Endymion set his sons to race at Olympia for the throne; Epeius won, and the subjects were named Epeans. Paeon went into exile, and the region beyond the Axius was named Paeonia after him.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Endymion's tomb is claimed by two places. The Eleans showed a tomb at Olympia, while the people of Heracleia near Miletus said he retired to Mount Latmus, where there was a shrine of him. Pausanias also saw a statue of Endymion in the treasury of the Metapontines at Olympia.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The proverbial sleep of Endymion made scenes of him and Selene popular on sculpted sarcophagi in Late Antiquity, when existence after death was a heightened concern; the Louvre example from Saint-Médard-d'Eyrans is one. The myth was never easily transferred to chaste Artemis, but in the Renaissance the revived Diana had it attached to her. Henry Wadsworth Longfellow and John Keats, in his 1818 narrative poem Endymion, reworked it. Some have taken him as a personification of sleep or of the sunset.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Endymion is the beautiful shepherd, hunter or king of Elis whom the Moon goddess Selene loved. Zeus granted him an endless sleep, and the Eleans and the people of Heracleia each claimed his tomb. Ancient writers differ on his parents and his wife.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Greek mythology</p><p class="pt-more"><a href="/mythology/greek-mythology">Greek mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Endymion",slug="endymion",url="https://the-epoch-institute.org/god/endymion";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Endymion on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/endymion #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/endymion"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Endymion",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Endymion",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+{
+ "name": "Dagr",
+ "tradition": "norse",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Dagr is the Norse god of the day, who rides across the sky on the horse Skinfaxi.",
+ "info": "Dagr is the divine personification of the day in Norse mythology, a son of Dellingr, who rides the bright-maned horse Skinfaxi and is attested in the Poetic Edda and the Prose Edda.",
+ "facts": {
+  "domains": "the day; light",
+  "symbols": "the horse Skinfaxi; a chariot",
+  "parents": "Dellingr and Nótt (most Prose Edda manuscripts); Dellingr and Jörð (manuscript U)",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": "possibly the hero Svipdagr (a scholar's theory)"
+ },
+ "t": [
+  "Dagr is the personified day, son of the god Dellingr.",
+  "His horse Skinfaxi draws day to mankind, and its mane lights the sky and the Earth.",
+  "Manuscripts of the Prose Edda disagree on whether his mother is Nótt, the night, or Jörð, the Earth."
+ ],
+ "dyk": "Odin set Dagr and his mother Nótt in the sky with a chariot and a horse each, to ride around the Earth every 24 hours.",
+ "sections": {
+  "who": "<p>Dagr (Old Norse \"day\") is the divine personification of the day in Norse mythology. He appears in the Poetic Edda, compiled in the 13th century from earlier traditional sources, and in the Prose Edda, written in the 13th century by Snorri Sturluson. In both he is the son of the god Dellingr and is associated with the bright-maned horse Skinfaxi, who \"draw[s] day to mankind\". Elsewhere the word dagr is a common noun meaning \"day\".</p>",
+  "family": "<p>In Gylfaginning, chapter 10, the figure of High states that Dagr is the son of Dellingr of the Æsir and his wife Nótt (\"night\"), and describes him as \"as bright and beautiful as his father's people\". In Skáldskaparmál, chapter 24, he is stated to be a brother of Jörð. In Vafþrúðnismál, Delling is called the father of day, while night was born of Nörvi.</p><p>Haukur Thorgeirsson points out that the four manuscripts of Gylfaginning vary: in the oldest, U, Jǫrð is the wife of Dellingr and the mother of Dagr, while in R, W and T Nótt takes that role. He argues that the version in U came about accidentally when a scribe shortened a text like that in R, W and T.</p>",
+  "stories": "<p>In Vafþrúðnismál, stanzas 12 and 25, Odin (as \"Gagnráðr\") asks the jötunn Vafþrúðnir where the day comes from, and Vafþrúðnir names Dellingr as the father of day and the horse Skinfaxi as drawing day to mankind. In Sigrdrífumál, after the valkyrie Sigrdrífa is woken from her sleep curse by the hero Sigurd, her prayer refers to the \"sons of Dagr\" and the female relative of Nótt.</p><p>The poem Hrafnagaldr Óðins describes the appearance of Dagr, his horse adorned with precious jewels, and his chariot. According to Gylfaginning, Odin took Dagr and his mother Nótt, gave them each a chariot and a horse, Dagr receiving Skinfaxi, whose mane illuminates all the sky and the Earth, and placed them in the sky to ride around the Earth every 24 hours.</p>",
+  "worship": "",
+  "depiction": "<p>Dagr is shown in the sources with his horse Skinfaxi, whose mane gleams, and with a chariot.</p>",
+  "legacy": "<p>Otto Höfler theorised that Dagr may be related to, or the same figure as, the hero Svipdagr (\"the suddenly dawning day\"), attested in the poems known as Svipdagsmál, the Prologue to the Prose Edda, and as Swæfdæg in the mythical genealogies of the Anglian houses of Anglo-Saxon England. Höfler also proposed that Svipdagr may have been a \"Dagr of the Suebi\" and a fertility god, because of the names of his family members Sólbjartr and Gróa and his wooing of Menglöð, often identified with the goddess Freyja.</p>"
+ },
+ "relations": [
+  [
+   "Dellingr",
+   "parent",
+   "Poetic Edda and Prose Edda",
+   "Dagr is stated to be the son of the god Dellingr"
+  ],
+  [
+   "Nótt",
+   "parent",
+   "Prose Edda, manuscripts R, W and T",
+   "either Jörð or Nótt is the mother of Dagr and partner of Dellingr"
+  ],
+  [
+   "Jörð",
+   "parent",
+   "Prose Edda, manuscript U",
+   "the oldest manuscript, U, offers a version where Jǫrð is the wife of Dellingr and the mother of Dagr"
+  ],
+  [
+   "Jörð",
+   "sibling",
+   "Skáldskaparmál",
+   "where he is stated as a brother of Jörð"
+  ],
+  [
+   "Skinfaxi",
+   "companion",
+   "",
+   "associated with the bright-maned horse Skinfaxi"
+  ],
+  [
+   "Svipdagr",
+   "identified-with",
+   "Höfler's theory",
+   "Dagr may be related to (or may be the same figure as) the hero Svipdagr"
+  ]
+ ],
+ "summary": "Dagr is the personified day of Norse mythology, a son of Dellingr who rides the horse Skinfaxi across the sky. The Prose Edda manuscripts differ on whether his mother is Nótt or Jörð. Otto Höfler proposed a link with the hero Svipdagr.",
+ "notes": [
+  "Prose Edda manuscripts disagree on Dagr's mother (Nótt in R, W, T; Jörð in U); both are listed as versions.",
+  "The Gylfaginning says Dagr is the son of Dellingr and Nótt, while Skáldskaparmál calls him a brother of Jörð; the page gives both."
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "name": "Thalassa",
+ "tradition": "greek",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Thalassa was the Greek goddess who stood for the sea itself.",
+ "info": "Thalassa was the divine female personification of the sea in Greek mythology, mother in some sources of Aegaeon and of the Telchines, and a figure of Roman-era mosaics.",
+ "facts": {
+  "domains": "the sea",
+  "symbols": "seaweed; crab-claw horns; a ship's oar; a dolphin",
+  "parents": "Aether and Dies (Hyginus, as Mare)",
+  "consorts": "Pontus",
+  "children": "Aegaeon (Briareus); the Telchines; Halia",
+  "centres": "",
+  "equivalents": "Mare ; Tethys (Orphic Hymn)"
+ },
+ "t": [
+  "Thalassa is the divine personification of the sea, and her name may be of Pre-Greek origin.",
+  "Ion of Chios made her the mother of Aegaeon, one of the Hecatoncheires.",
+  "In Roman-era mosaics she was drawn as a woman half submerged in the sea, with crab-claw horns."
+ ],
+ "dyk": "In late mosaics Thalassa takes the crab-claw horns that had earlier belonged to Oceanus, and holds an oar and a dolphin.",
+ "sections": {
+  "who": "<p>In Greek mythology Thalassa (Greek for \"sea\") was the divine female personification of the sea. Her name may be of Pre-Greek origin and connected to the name of the Mesopotamian primordial sea goddess Tiamat. She appears in the genealogies of several writers, in fables by Babrius and Syntipas, and in a dialogue by Lucian.</p>",
+  "family": "<p>According to a scholion on Apollonius of Rhodes, Ion of Chios had Thalassa as the mother of Aegaeon, also called Briareus, one of the Hecatoncheires. Diodorus Siculus calls \"Thalatta\" the mother of the Telchines and the sea nymph Halia. In the Orphic Hymn to the Sea, Tethys, there equated with Thalassa, is the mother of Cypris (Aphrodite). Hyginus, in the preface to his Fabulae, calls Mare (Sea, another name for Thalassa) the daughter of Aether and Dies (Day), and so the sister of Terra (Earth) and Caelus (Sky). With her male counterpart Pontus she spawns the species of fish.</p>",
+  "stories": "<p>In two similar fables recorded by Babrius, a farmer who sees a shipwreck, and a survivor of one, reproach the sea as an enemy of mankind. Taking the form of a woman, she blames the winds for her turbulence: otherwise, \"I am gentler than that dry land of yours\". In a fable recorded only by Syntipas, the rivers complain that she turns their sweet water salty, and she replies that they should avoid contact with her. In the 2nd century CE, Lucian showed Thalassa in a comic dialogue with Xanthus, the god of the River Scamander, who had been scorched and asks her to soothe his wounds.</p>",
+  "worship": "",
+  "depiction": "<p>The sea-divinities Tethys and Oceanus were formerly shown in Roman-era mosaics, and at a later period the figure of Thalassa replaced them, especially in Western Asia. She was shown as a woman clothed in bands of seaweed and half submerged in the sea, with the crab-claw horns that were formerly an attribute of Oceanus now on her head. In one hand she holds a ship's oar and in the other a dolphin.</p>",
+  "legacy": "<p>In 2011 the artist Swoon made a site-specific installation depicting the goddess in the atrium of the New Orleans Museum of Art, erected again in the atrium of the Detroit Institute of Arts in autumn 2016.</p>"
+ },
+ "relations": [
+  [
+   "Aegaeon",
+   "child",
+   "Ion of Chios",
+   "Ion of Chios had Thalassa as the mother of Aegaeon"
+  ],
+  [
+   "Telchines",
+   "child",
+   "Diodorus Siculus",
+   "\"Thalatta\" is the mother of the Telchines and the sea-nymph Halia"
+  ],
+  [
+   "Halia",
+   "child",
+   "Diodorus Siculus",
+   "\"Thalatta\" is the mother of the Telchines and the sea-nymph Halia"
+  ],
+  [
+   "Aphrodite",
+   "child",
+   "Orphic Hymn to the Sea, as Tethys",
+   "Tethys, who is here equated with Thalassa, is called the mother of Cypris (Aphrodite)"
+  ],
+  [
+   "Tethys",
+   "identified-with",
+   "Orphic Hymn to the Sea",
+   "Tethys, who is here equated with Thalassa"
+  ],
+  [
+   "Aether",
+   "parent",
+   "Hyginus, as Mare",
+   "the daughter of Aether and Dies (Day)"
+  ],
+  [
+   "Dies",
+   "parent",
+   "Hyginus, as Mare",
+   "the daughter of Aether and Dies (Day)"
+  ],
+  [
+   "Terra",
+   "sibling",
+   "Hyginus, as Mare",
+   "the sister of Terra (Earth) and Caelus (Sky)"
+  ],
+  [
+   "Caelus",
+   "sibling",
+   "Hyginus, as Mare",
+   "the sister of Terra (Earth) and Caelus (Sky)"
+  ],
+  [
+   "Pontus",
+   "spouse",
+   "Hyginus, as Mare",
+   "With her male counterpart Pontus, she spawns the species of fish"
+  ],
+  [
+   "Mare",
+   "identified-with",
+   "Hyginus",
+   "Mare (Sea, another name for Thalassa)"
+  ]
+ ],
+ "summary": "Thalassa is the Greek personification of the sea, whose name may be linked to Tiamat. Ion of Chios makes her the mother of Aegaeon, and Hyginus, as Mare, makes her a child of Aether and Dies. In late mosaics she is a woman with crab-claw horns.",
+ "notes": [
+  "The article says the Orphic Hymn equates Tethys with Thalassa; Tethys elsewhere is a separate Titan, so the tie is kept as that hymn's identification only.",
+  "The Pontus tie is given as \"male counterpart\" in a sentence on Mare, so attributed to Hyginus."
+ ]
+}

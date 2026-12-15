@@ -1,0 +1,80 @@
+{
+ "name": "Gun",
+ "tradition": "chinese",
+ "rank": "hero",
+ "region": "Central & East Asia",
+ "span": "told of the reign of Emperor Yao, c. 2300-2200 BCE; sacrificed to under the Xia dynasty",
+ "start": -2300,
+ "end": -2200,
+ "circa": true,
+ "kids": false,
+ "kid": "Gun was a flood-fighter of ancient Chinese legend and the father of Yu the Great.",
+ "info": "Gun, Earl of Chong, is a ruler of Chinese legend appointed by Emperor Yao to control the Great Flood, whose dykes failed, and the father of Yu the Great, founder of the Xia dynasty.",
+ "facts": {
+  "domains": "flood control; dykes",
+  "symbols": "Xirang, the self-renewing soil",
+  "parents": "Zhuanxu (Sima Qian); Luómíng (Classic of Mountains and Seas)",
+  "consorts": "Nuzhi, of the Youshen clan",
+  "children": "Yu the Great (Wenming)",
+  "centres": "Feather Mountain",
+  "equivalents": "Taowu (Zhang Shoujie); one of the Four Criminals"
+ },
+ "t": [
+  "Emperor Yao appointed Gun to control the Great Flood, and he built dykes for nine years.",
+  "The dykes failed and Gun was executed or exiled, so he is counted one of the Four Criminals.",
+  "His son Yu the Great succeeded where he failed and founded the Xia dynasty."
+ ],
+ "dyk": "In the Classic of Mountains and Seas Gun stole Xirang, a self-renewing soil, from the gods to build his dykes, and the dykes rose with the water until they grew too high and collapsed.",
+ "sections": {
+  "who": "<p>Gun, Earl of Chong (崇伯鯀), was a ruler of the State of Chong during the Taotang clan and Youyu clan eras of the Three Sovereigns and Five Emperors period of traditional Chinese historiography. He is said to have been the father of Yu the Great, founder of the Xia dynasty. Emperor Yao appointed him to control the Great Flood on the advice of the Four Mountains. He used dykes, which collapsed and killed many people, leading to his execution or exile by Emperor Shun, depending on the account, and he is labelled one of the Four Criminals. His name Gǔn (鯀) literally means \"big fish\".</p>",
+  "family": "<p>The Bamboo Annals say he married Nuzhi of the Youshen clan and had a child, Wenming, later Yu the Great. According to Sima Qian, Gun's father was Zhuanxu, his grandfather Changyi and his great-grandfather the Yellow Emperor, Changyi and Gun being mere officials, not emperors. The Book of Han, quoting Lord Yu Imperial Lineage, calls him a five-generation descendant of Zhuanxu. The Classic of Mountains and Seas says he has family ties to Huandou, another of the Four Criminals, and that his personal name was Bai Ma (\"white horse\"), son of Luómíng, who was the son of the Yellow Emperor.</p>",
+  "stories": "<p>Around 2300-2200 BCE, in the reign of Emperor Yao, an apocalyptic flood struck. Yao complained that Gun tends to disobey orders, but the Four Mountains insisted, and Gun worked at controlling the flood for nine years, building walls three ren high. The Lüshi Chunqiu has him protest against Shun's appointment as Yao's heir and deliberately disobey Yao. A lost chapter of the Book of Gods and Strange Things calls him a hairy man of the east who understood the waters and the earth but acted for his own benefit.</p><p>After nine years he had made little progress. In the main account he was imprisoned for life at Feather Mountain (present-day Lianyungang, Jiangsu), which horrified Yu; Sima Qian says Emperor Shun later executed him, and K. C. Wu argues that no execution took place and the account is of exile. Wang Chong records that Gun's spirit became a yellow bear. In the Classic of Mountains and Seas he stole Xirang, the self-renewing soil, from the gods to build dykes that rose with the water; when they reached nine rèn they collapsed and killed many people, and Zhurong executed him. In the Han Feizi, Yao executed him for protesting against Shun's appointment on the ground of Shun's common birth; other sources say he leapt into an abyss and became an animal, the god of the abyss.</p>",
+  "worship": "<p>The Book of Rites records the Xia dynasty as giving jiao sacrifices to Gun as the one who received the Mandate of Heaven and passed it to Yu the Great.</p>",
+  "depiction": "",
+  "legacy": "<p>In the Book of Documents, Jizi places Gun's failure within the tradition of Wuxing, saying he threw the five elements into disorder. In the Chu Ci, Heavenly Questions and Li Sao portray him more sympathetically, pitying the hopeless task and noting that his body did not decay for three years after his death. Zhang Shoujie identifies him with Taowu, one of the Four Perils. The historicity of the Great Flood is disputed, with some linking it to the Jishi Gorge outburst flood of c. 1920 BCE, and Gun's own life is therefore also in question.</p>"
+ },
+ "relations": [
+  [
+   "Yu the Great",
+   "child",
+   "",
+   "He is said to have been the father of Yu the Great, the founder of the Xia dynasty."
+  ],
+  [
+   "Nuzhi",
+   "spouse",
+   "Bamboo Annals",
+   "He would marry a member of the Youshen clan (有莘氏), Nuzhi (女志)"
+  ],
+  [
+   "Zhuanxu",
+   "parent",
+   "Sima Qian",
+   "Gun's father was Zhuanxu"
+  ],
+  [
+   "Zhurong",
+   "rival",
+   "Classic of Mountains and Seas: Zhurong executed him",
+   "Gun was executed by Zhurong."
+  ],
+  [
+   "Emperor Shun",
+   "rival",
+   "execution or exile",
+   "leading to either his execution or exile by Emperor Shun"
+  ],
+  [
+   "Luómíng",
+   "parent",
+   "Classic of Mountains and Seas",
+   "who was the son of Luómíng (駱明), who in turn was the son of the Yellow Emperor"
+  ]
+ ],
+ "summary": "Gun, Earl of Chong, is a ruler of traditional Chinese history appointed by Emperor Yao to control the Great Flood. His dykes collapsed and he was executed or exiled, and ranked among the Four Criminals. His son Yu the Great founded the Xia dynasty, and accounts differ on how and why Gun died.",
+ "notes": [
+  "Article names Gun's father as Zhuanxu (Sima Qian) and, in the Classic of Mountains and Seas, as Luómíng, whose own name sits in the quote about his personal name Bai Ma; the version \"Luómíng\" parent relation is the second account. Quote for Luómíng says \"who was the son of Luómíng\": Bai Ma/Gun is the son of Luómíng; the article's sentence is awkward.",
+  "Article: Zhuanxu is Gun's father in Sima Qian, but Book of Han says five-generation descendant: contradiction between sources, both told.",
+  "Article gives c. 2300-2200 BCE for Yao and c. 1920 BCE and c. 3000 BCE for possible real floods; start/end are the first."
+ ]
+}

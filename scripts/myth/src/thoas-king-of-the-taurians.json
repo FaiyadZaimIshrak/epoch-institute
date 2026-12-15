@@ -1,0 +1,73 @@
+{
+  "name": "Thoas",
+  "tradition": "greek",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "attested in Euripides and Hyginus",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": false,
+  "kid": "Thoas was the king of the Taurians when Iphigenia served Artemis in his land.",
+  "info": "Thoas is the king of the Taurians in Crimea in Euripides' play Iphigenia among the Taurians, who is tricked by Iphigenia and Orestes as they escape. Hyginus identifies him with the Lemnian Thoas and gives him a death.",
+  "facts": {
+    "domains": "kingship of the Taurians",
+    "symbols": "",
+    "parents": "Borysthenes (according to Nicander)",
+    "consorts": "",
+    "children": "",
+    "centres": "the land of the Taurians, in Crimea",
+    "equivalents": ""
+  },
+  "t": [
+    "Thoas was king of the Taurians, a tribe in Crimea, when Iphigenia became a priestess of Artemis there.",
+    "In Euripides he is tricked into letting Orestes and Iphigenia escape, and Athena persuades him not to pursue them.",
+    "In Hyginus he is killed by Chryses."
+  ],
+  "dyk": "The poet Nicander said that Thoas was the son of Borysthenes, the god of the river now called the Dnieper.",
+  "sections": {
+    "who": "<p>In Greek mythology, Thoas (Ancient Greek Thoas, \"fleet\" or \"swift\") was a king of the Taurians, a barbaric tribe in Crimea. He was king when Agamemnon's daughter Iphigenia was taken to the land of the Taurians and became a priestess of Artemis there. He is a character in Euripides' play Iphigenia among the Taurians. He is sometimes identified with the Thoas who was the king of Lemnos, the son of Dionysus and Ariadne and the father of Hypsipyle.</p>",
+    "family": "<p>According to the grammarian Antoninus Liberalis, the poet Nicander of the 2nd century BCE said that Thoas was the son of Borysthenes, the god of a major river far to the north of Greece, now the Dnieper.</p>",
+    "stories": "<p>In Euripides' play, Iphigenia, rescued from her intended sacrifice at Aulis by Artemis, has been brought to the Taurians and their king Thoas, where she is forced to sacrifice any trespassing Greeks to Artemis. Her brother Orestes arrives but is captured and brought before her to be sacrificed. When the siblings discover each other's identity, Orestes wants to kill Thoas, but Iphigenia suggests that they trick him. She tells Thoas that Orestes, polluted by the sin of matricide, must be purified by being washed in the sea. Thoas believes her and allows her to take Orestes to the sea, where they make their escape. A messenger tells Thoas, who sends his men in pursuit, but Athena intervenes and convinces him to let them go.</p><p>Hyginus tells much the same story but identifies the Taurian king with the Lemnian Thoas, the father of Hypsipyle. In his ending, the king pursued Orestes and Iphigenia to the island home of Chryses, son of Agamemnon and his Trojan war-prize Chryseis. After Chryses discovered that he was the half brother of Orestes and Iphigenia, he killed Thoas.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Borysthenes",
+      "parent",
+      "Nicander",
+      "Thoas was the son of Borysthenes"
+    ],
+    [
+      "Thoas",
+      "identified-with",
+      "sometimes, not the Taurian king of Euripides; the Lemnian",
+      "He is sometimes identified with the Thoas who was the king of Lemnos"
+    ],
+    [
+      "Orestes",
+      "rival",
+      "Euripides",
+      "Orestes wants to kill Thoas"
+    ],
+    [
+      "Iphigenia",
+      "rival",
+      "Euripides",
+      "Iphigenia suggests that they trick him"
+    ],
+    [
+      "Chryses (not the priest of Apollo)",
+      "rival",
+      "Hyginus, not the priest of Apollo",
+      "he was the half brother of Orestes and Iphigenia, he killed Thoas"
+    ]
+  ],
+  "summary": "Thoas is the king of the Taurians in Crimea in Euripides' Iphigenia among the Taurians, where Iphigenia and Orestes trick him to escape. Hyginus identifies him with the Lemnian Thoas and has Chryses kill him.",
+  "notes": [
+    "The article says Thoas is sometimes identified with the Lemnian Thoas; the identified-with relation is marked as not the Taurian king in the version so the tree does not merge them, and the editor should confirm the drawing is right.",
+    "No desc file."
+  ]
+}

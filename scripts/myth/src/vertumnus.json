@@ -1,0 +1,48 @@
+{
+ "name": "Vertumnus",
+ "tradition": "roman",
+ "rank": "god",
+ "region": "Europe",
+ "span": "cult at Rome from about 300 BCE, with a statue restored in the early 4th century CE",
+ "start": -300,
+ "end": 300,
+ "circa": true,
+ "kids": true,
+ "kid": "Vertumnus was the Roman god of the seasons and gardens, who could change into any shape.",
+ "info": "Vertumnus is the Roman god of seasons, change, plant growth, gardens and fruit trees, able to change his form at will, and best known from Ovid's tale of his wooing of Pomona.",
+ "facts": {
+  "domains": "seasons; change; plant growth; gardens; fruit trees",
+  "symbols": "a statue decorated according to the changing seasons",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "the Aventine Hill; the Vicus Tuscus near the Forum Romanum",
+  "equivalents": "Voltumna (the Etruscan form of the name)"
+ },
+ "t": [
+  "Vertumnus was a Roman god of seasons, change and plant growth, as well as gardens and fruit trees.",
+  "In Ovid's Metamorphoses he disguises himself as an old woman to win Pomona.",
+  "His name most likely derives from the Etruscan Voltumna, and his festival, the Vertumnalia, was held on 13 August."
+ ],
+ "dyk": "Propertius has the statue of Vortumnus speak in the first person, as if to a passer-by.",
+ "sections": {
+  "who": "<p>Vertumnus (also Vortumnus or Vertimnus) is the god of seasons, change and plant growth, as well as gardens and fruit trees. He could change his form at will. His festival, the Vertumnalia, was held on 13 August.</p><p>Varro was convinced that Vortumnus was Etruscan and a major god. Propertius, the major literary source for the god, also asserts that he was Etruscan and came from Volsinii.</p>",
+  "family": "",
+  "stories": "<p>According to Ovid's Metamorphoses, Vertumnus tricked the nymph Pomona into talking to him by disguising himself as an old woman and gaining entry to her orchard. He then used a narrative warning of the dangers of rejecting a suitor, the embedded tale of Iphis and Anaxarete, to seduce her. The tale of Vertumnus and Pomona has been called \"the first exclusively Latin tale\".</p>",
+  "worship": "<p>The name Vortumnus most likely derives from Etruscan Voltumna, and its Latin form was probably influenced by the Latin verb vertere, \"to change\". Vertumnus's cult arrived in Rome around 300 BCE, and a temple to him was constructed on the Aventine Hill by 264 BCE, the date when Volsinii (Etruscan Velzna) fell to the Romans.</p><p>A statue of Vortumnus stood in a simple shrine at the Vicus Tuscus near the Forum Romanum and was decorated according to the changing seasons. It was bronze, made, according to Propertius, by Mamurius Veturius, and replaced an ancient maple statue supposed to have been brought to Rome in the time of Romulus. The base of the statue was discovered in 1549, perhaps still in situ, but has since been lost. An inscription commemorated a restoration of the statue under Diocletian and Maximian in the early 4th century CE.</p>",
+  "depiction": "<p>The statue of Vortumnus was decorated according to the changing seasons. Ovid recalls Vertumnus as the god \"whose name fits many forms\".</p>",
+  "legacy": "<p>The story of Vertumnus and Pomona appealed to European sculptors and painters of the 16th through the 18th centuries. It was also woven into hangings in a series on the theme Loves of the Gods, among them a mid-16th-century Brussels weaving in Lisbon, and François Boucher provided designs for a series that included Vertumnus and Pomona. Camille Claudel sculpted a version in marble in 1905, and Joseph Brodsky wrote a poem about Vertumnus.</p>"
+ },
+ "relations": [
+  [
+   "Pomona",
+   "companion",
+   "Ovid, Metamorphoses",
+   "he tricked Pomona into talking to him by disguising himself as an old woman and gaining entry to her orchard"
+  ]
+ ],
+ "summary": "Vertumnus is a Roman god of seasons, change, gardens and fruit trees, probably of Etruscan origin. His cult reached Rome around 300 BCE. Ovid tells how he won Pomona by disguising himself as an old woman.",
+ "notes": [
+  "desc/vertumnus.txt says the Etruscan Voltumna is \"chief god of the Etruscan league, whose sanctuary lay near Volsinii\"; the article only says the name most likely derives from Voltumna and that Varro thought the god a major Etruscan one. The facts line equivalents gives the article's version only. desc says the cult was brought to Rome after the capture of Volsinii in 264 BCE; the article says the cult arrived around 300 BCE and the temple was built by 264 BCE."
+ ]
+}

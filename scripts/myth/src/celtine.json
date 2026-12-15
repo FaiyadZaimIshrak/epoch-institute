@@ -1,0 +1,72 @@
+{
+ "tradition": "greek",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "name": "Celtine",
+ "rank": "hero",
+ "kids": false,
+ "kid": "Celtine was a Celtic princess who, in stories, had a son with Heracles.",
+ "info": "Celtine, also called Celto, is the princess at the centre of a Celtic ancestral myth recorded by Graeco-Roman authors, in which she bears Heracles a son from whom the Celts descend.",
+ "facts": {
+  "domains": "ancestry of the Celts",
+  "symbols": "",
+  "parents": "Bretannus (Bretanus)",
+  "consorts": "Heracles",
+  "children": "Celtus (Galates)",
+  "centres": "",
+  "equivalents": "Celto"
+ },
+ "t": [
+  "Celtine is the protagonist of a Celtic ancestral myth recorded by Graeco-Roman authors.",
+  "In the versions of Parthenius and the Etymologicum Magnum, her father is the king Bretannus.",
+  "Her son by Heracles was Celtus or Galates, ancestor of the Celts."
+ ],
+ "dyk": "In one version Celtine hid the cattle of Geryon and would return them only if Heracles lay with her.",
+ "sections": {
+  "who": "<p>The princess Celtine, or Celto, is the protagonist of a Celtic ancestral myth that was recorded by several Graeco-Roman authors. In it she bears a son to Heracles, and from him the Celts are descended.</p>",
+  "family": "<p>In the version of Diodorus of Sicily her father is an unnamed king of Celtice. Parthenius of Nicaea and the Etymologicum Magnum name him Bretannus or Bretanus. Her partner is Heracles, and their son is named Galates by Diodorus and Celtus by Parthenius and the Etymologicum Magnum.</p>",
+  "stories": "<p>Diodorus of Sicily connects the story to the foundation of Alesia. The king of Celtice had a daughter who was unusually tall and more beautiful than all other maidens, and who rejected every suitor as unworthy. Heracles, during his struggle against Geryon, visited Celtice and founded Alesia. The king's daughter was impressed by his physical excellence and had a son with him named Galates. When Galates reached adulthood he became king and a great warrior, and called his subjects Galatai, that is Gauls, after himself.</p><p>In Parthenius of Nicaea, Heracles was bringing the cattle of Geryon from Erytheia when he reached the court of the king Bretannus. Celtine fell in love with him, hid his cattle and refused to return them unless he lay with her. Heracles accepted, and from their union was born Celtus, from whom the Celts descended.</p><p>In the Etymologicum Magnum, Celto asked Heracles to lie with her, and he left her a bow, telling her that if a son were born he would become king if he could pull it. Their son was Celtus. Combining the three versions gives a common narrative in which the son pulls the bow of Heracles, becomes king, and the Celts descend from him.</p><p>Other accounts differ. Timagenes tells of Hercules fighting the tyrants Geryon and Tauriscus and freeing Gaul, and mating with a local high-born woman who bore numerous children. In Silius Italicus, Hercules lies with Pyrene, the daughter of king Bebruces, and she gives birth to a snake. Ashamed, she takes refuge in caves and is killed by wild animals, and Hercules weeps over her mutilated body.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>The legend is very similar to the genealogical myth of the Scythians: both have Heracles driving the cattle of Geryon, a local woman who takes something from him, and a son who founds a nation and becomes king by pulling his father's bow. The differences include the consort, a Snake-Legged Goddess among the Scythians and a beautiful princess among the Celts, and the number of sons, three among the Scythians and one among the Celts. The exact relationship between the two myths is unclear.</p><p>The snake born to Pyrene may recall a cycle of a founding, Hercules and a serpent, usually Echidna, in which Heracles defeats a wild snake creature born of a local woman.</p>"
+ },
+ "relations": [
+  [
+   "Bretannus",
+   "parent",
+   "Parthenius of Nicaea",
+   "reached the court of the king Bretannus, who had a daughter named Celtine"
+  ],
+  [
+   "Bretanus",
+   "parent",
+   "Etymologicum Magnum",
+   "The daughter of the king Bretanus, Celto, had fallen in love with Heracles"
+  ],
+  [
+   "Heracles",
+   "spouse",
+   "a single union",
+   "Celtine fell in love with Heracles and hid his cattle"
+  ],
+  [
+   "Celtus",
+   "child",
+   "Parthenius and the Etymologicum Magnum",
+   "from their union was born Celtus, from whom were descended the Celts."
+  ],
+  [
+   "Galates",
+   "child",
+   "Diodorus of Sicily",
+   "had a son with him named Galates"
+  ]
+ ],
+ "summary": "Celtine, or Celto, is a Celtic princess in an ancestral myth told by Diodorus, Parthenius and the Etymologicum Magnum. She bears Heracles a son, Galates or Celtus, from whom the Celts are descended.",
+ "notes": [
+  "No desc file. Diodorus does not name the king. Bretannus and Bretanus are the article's two spellings and are listed as separate relations; the editor may merge them. Celtine and Celto are names of one figure."
+ ]
+}

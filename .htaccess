@@ -40,7 +40,7 @@ AddType font/woff2 .woff2
   RewriteRule ^(about|research|research-series|profiles|community|contributors|dataset|explorer|today-in-history|encyclopedia|paths|connections|state)\.html$ /$1 [R=301,L]
   RewriteRule ^empire/([a-z0-9-]+)\.html$ /empire/$1 [R=301,L]
   RewriteRule ^epoch-institute-empire-dataset\.(csv|json)$ /epoch-institute-power-curves.$1 [R=301,L]
-  RewriteRule ^(encyclopedia|state|today-in-history|countries|centuries|paths|speeches|years|people|teachers|societies|songs|credits|worlds|empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths)$ /$1/ [R=301,L]
+  RewriteRule ^(encyclopedia|state|today-in-history|countries|centuries|paths|speeches|years|people|teachers|societies|songs|credits|worlds|empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|mythology|god)$ /$1/ [R=301,L]
   # /discord (the House on Discord, 12 Dec 2026, removed the same day at the owner's wish): the invite is on the home page
   RewriteRule ^discord$ / [R=301,L]
   # the subject hubs are /explore/<subject>; the folder itself has no page

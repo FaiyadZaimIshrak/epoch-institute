@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Áine in Celtic Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Áine is an Irish fairy goddess and patroness of love, desire and fertility, whose seat is at Cnoc Áine in County Limerick, where rites in her honour…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Áine in Celtic Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Áine is an Irish fairy goddess and patroness of love, desire and fertility, whose seat is at Cnoc Áine in County Limerick, where rites in her honour…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/aine">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/aine">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Áine"}]},{"@type":"Article","headline":"Áine","description":"Áine is an Irish fairy goddess and patroness of love, desire and fertility, whose seat is at Cnoc Áine in County Limerick, where rites in her honour…","url":"https://the-epoch-institute.org/god/aine","mainEntityOfPage":"https://the-epoch-institute.org/god/aine","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Áine","sameAs":["https://en.wikipedia.org/wiki/%C3%81ine","https://www.wikidata.org/wiki/Q249961"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Áine</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-A.png" alt="Áine" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Goddess · <a href="/mythology/celtic-mythology">Celtic mythology</a></p>
+        <h1 class="profile-detail-name">Áine</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">rites in her honour recorded as recently as 1879</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">love; desire; fertility; crops and animals</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">meadowsweet; midsummer fires; a golden comb</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Eogabal (and Cacht); or Manannán mac Lir in other versions</span></div>
+          <div class="info-stat"><span class="info-stat-label">Consorts</span><span class="info-stat-val">Manannán mac Lir (in other versions)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">Gearóid Iarla (Geraldine folklore)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Cnoc Áine near Lough Gur, County Limerick</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>She is a fairy goddess whose hill, Cnoc Áine, was the site of midsummer fire rites.</li><li>Medieval sagas claim her as an ancestress of the Uí Enna and Eóganachta.</li><li>Later folklore makes her Queen of the Fae of County Limerick.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>On Saint John's Eve men lit clíars, bunches of straw and hay tied on poles, on Cnoc Áine and ran with them through their fields and between cattle to bring luck.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Áine is an Irish fairy goddess and patroness of love, desire and fertility whose seat is at Cnoc Áine in east County Limerick, near Lough Gur. The hill was the site of rites in her honour, involving fire and the blessing of the land, recorded as recently as 1879. Associated with fertility and agriculture, she holds command over crops and animals. It is no longer possible to determine which Áine is associated with other sites such as Toberanna in County Tyrone or Dunany in County Louth. The name means "brightness, glow, joy, radiance", and she is sometimes mistakenly equated with Danu.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In the earliest known version of her myth, addressed to King Ciarmhaic, she is the daughter of Cacht and Eogabal. Elsewhere she is the daughter of Eogabal, and sister of Fer Fí, Aillen and Fininne. In other versions she is the wife or daughter of the sea god Manannán mac Lir. Grian is believed to be either her sister, another of her manifestations, or possibly Macha in disguise. In Geraldine folklore she is the mother of Gearóid Iarla, the third Earl of Desmond.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 646 380" width="646" height="380" role="group" aria-label="Relations of Áine"><path class="pt-w" d="M224 49V103H230"/><path class="pt-w" d="M224 49V141H230"/><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l pt-alt" d="M168 125C199 125 199 49 230 49"/><path class="pt-l pt-alt" d="M168 185C199 185 199 49 230 49"/><path class="pt-l" d="M398 49C429 49 429 49 460 49"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after Cath Maige Mucrama</text><g class="pt-p pt-x" data-id="n:eogabal"><title>Eogabal</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Eogabal</text></g><text class="pt-v" x="0" y="105">after earliest version, addressed to King Ciarmhaic</text><g class="pt-p pt-x pt-dim" data-id="n:cacht"><title>Cacht</title><rect x="0" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="129">Cacht</text></g><text class="pt-v" x="0" y="165">after other versions</text><a class="pt-p pt-dim" href="/god/manannan-mac-lir" data-id="manannan-mac-lir"><title>Manannán mac Lir</title><rect x="0" y="170" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="189">Manannán mac Lir</text></a><text class="pt-h" x="230" y="18">Áine</text><a class="pt-p pt-me" href="/god/aine" data-id="aine"><title>Áine</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Áine</text></a><text class="pt-v" x="230" y="83">consorts</text><a class="pt-p pt-sp" href="/god/manannan-mac-lir" data-id="manannan-mac-lir"><title>Manannán mac Lir</title><rect x="230" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="107">Manannán mac Lir</text></a><a class="pt-p pt-sp" href="/god/cairbre-lifechair" data-id="cairbre-lifechair"><title>Cairbre Lifechair</title><rect x="230" y="126" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="145">Cairbre Lifechair</text></a><text class="pt-v" x="230" y="181">siblings</text><g class="pt-p pt-x pt-sib" data-id="n:fer fi"><title>Fer Fí</title><rect x="230" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="205">Fer Fí</text></g><a class="pt-p pt-sib" href="/god/aillen" data-id="aillen"><title>Aillen</title><rect x="230" y="224" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="243">Aillen</text></a><g class="pt-p pt-x pt-sib" data-id="n:fininne"><title>Fininne</title><rect x="230" y="262" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="281">Fininne</text></g><g class="pt-p pt-x pt-sib" data-id="n:grian"><title>Grian</title><rect x="230" y="300" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="319">Grian</text></g><a class="pt-p pt-sib" href="/god/cailleach" data-id="cailleach"><title>Cailleach</title><rect x="230" y="338" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="357">Cailleach</text></a><text class="pt-h" x="460" y="18">Children</text><g class="pt-p pt-x" data-id="n:gearoid iarla"><title>Gearóid Iarla</title><rect x="460" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="53">Gearóid Iarla</text></g></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><details class="pt-all"><summary>All 9 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> Eogabal <span class="pt-all-v">after Cath Maige Mucrama</span><q>She is the daughter of Eogabal</q></li><li><span class="pt-all-w">Parent</span> Cacht <span class="pt-all-v">after earliest version, addressed to King Ciarmhaic</span><q>Áine is described as the daughter of Cacht and Eogabal.</q></li><li><span class="pt-all-w">Sibling</span> Fer Fí<q>the sister of Fer Fí, Aillen, and Fininne</q></li><li><span class="pt-all-w">Sibling</span> <a href="/god/aillen">Aillen</a><q>the sister of Fer Fí, Aillen, and Fininne</q></li><li><span class="pt-all-w">Sibling</span> Fininne<q>the sister of Fer Fí, Aillen, and Fininne</q></li><li><span class="pt-all-w">Consort</span> <a href="/god/manannan-mac-lir">Manannán mac Lir</a> <span class="pt-all-v">after other versions</span><q>Áine is the wife or daughter of the sea god Manannán mac Lir.</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/manannan-mac-lir">Manannán mac Lir</a> <span class="pt-all-v">after other versions</span><q>Áine is the wife or daughter of the sea god Manannán mac Lir.</q></li><li><span class="pt-all-w">Child</span> Gearóid Iarla <span class="pt-all-v">after Geraldine folklore, collected 1876</span><q>Áine was said to have been the mother Gearóid Iarla</q></li><li><span class="pt-all-w">Sibling</span> Grian <span class="pt-all-v">after believed to be sister, or a manifestation</span><q>believed to be either the sister of Áine, another of Áine's manifestations</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In the earliest version she uses magic to take Cnoc Áine and drives away five ancient tribes in a bloodless victory; unmarried, she bears a child who is the ancestor of the Uí Enna (later the Uí Ciarmhaic). The Eóganachta, the descendants of Ailill Aulom, also claim her as an ancestor. In the saga Cath Maige Mucrama, Ailill visits Cnoc Áine at Samhain, and Ferchess mortally wounds her father Eogabal while Ailill sexually assaults Áine; she retaliates by stripping the flesh from his ear, giving rise to his epithet Aulom, "bare eared". Other stories link her with Manannán: her brother Aillén was in love with Manannán's then wife, just as Manannán was in love with Áine, and the solution was that Manannán delivered his wife to Aillén so that he could be with Áine.</p><p>In a story collected around Knockainey in 1876 Gearóid Iarla's father gained power over her by seizing her cloak. In County Limerick folklore she emerges from a lake at midsummer to comb her golden hair; a young shepherd steals her comb and misfortune follows him. In The Legend of Seán Ó hAodh she asks a piper to play at a ball, and at dawn he finds he is at the bottom of Lough Gur, with a gold purse that never runs empty.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>The feast of Midsummer Night was held in Áine's honour. On Saint John's Eve men gathered on Cnoc Áine and lit clíars, bunches of straw and hay tied on poles, which were carried in procession to the hilltop; later the men ran with them through their fields and between cattle to bring good luck for the rest of the year. People in Limerick also brought their sick to the lakes on the sixth night of the full moon. The meadowsweet is said to be her plant.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>She is described as having long, flowing hair.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>"Aynia", reputedly the most powerful fairy in Ulster, may be a variant of Áine. Because of her midsummer rites it is possible that Áine and Grian share a dual-goddess seasonal function, as in the Gaelic myths of the Cailleach and Brigid, with Áine the light half of the year and Grian the dark half. James MacKillop suggested that the Geraldine narrative was derived from the earlier legend of Ailill Aulom. In County Limerick she is remembered in more recent times as Queen of the Fae.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Áine is the Irish fairy goddess of Cnoc Áine in County Limerick, patroness of love and fertility, honoured with midsummer fire rites recorded as late as 1879. Medieval sagas and later folklore tell several versions of her family and her stories.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Celtic mythology</p><p class="pt-more"><a href="/mythology/celtic-mythology">Celtic mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Áine",slug="aine",url="https://the-epoch-institute.org/god/aine";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Áine on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/aine #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/aine"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Áine",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Áine",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

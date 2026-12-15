@@ -1,0 +1,92 @@
+{
+  "name": "Idomeneus",
+  "tradition": "greek",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": false,
+  "kid": "Idomeneus was a king of Crete who led eighty ships to the Trojan War.",
+  "info": "Idomeneus is the Cretan king who led the Cretan armies to Troy in eighty black ships, one of Helen's suitors and a leading Greek commander in Homer's Iliad.",
+  "facts": {
+    "domains": "Cretan kingship; war",
+    "symbols": "",
+    "parents": "Deucalion and Cleopatra",
+    "consorts": "Meda",
+    "children": "Orsilochus; Cleisithyra; Iphiclus; Lycus",
+    "centres": "",
+    "equivalents": ""
+  },
+  "t": [
+    "In Homer's Iliad Idomeneus is among the first rank of the Greek generals and fights Hector briefly.",
+    "A later tradition preserved by Servius says he sacrificed his own son after a vow to Poseidon.",
+    "Mozart's opera Idomeneo of 1781 is based on the story of his return to Crete."
+  ],
+  "dyk": "Malalas, in his Chronography, describes Idomeneus as \"above average height, dark-skinned, good eyes, well set, strong, good nose, thick beard, good head, curly hair, a berserker when fighting\".",
+  "sections": {
+    "who": "<p>Idomeneus was a Cretan king and commander who led the Cretan armies to the Trojan War in eighty black ships. He was also one of the suitors of Helen and a comrade of the Telamonian Ajax. Meriones was his charioteer and brother-in-arms.</p><p>The chronicler Malalas describes his appearance in his Chronography as \"above average height, dark-skinned, good eyes, well set, strong, good nose, thick beard, good head, curly hair, a berserker when fighting\".</p>",
+    "family": "<p>Idomeneus was the son of Deucalion and Cleopatra and the grandson of King Minos of Crete and Queen Pasiphaë, thus tracing his line from the sun god Helios. He was the husband of Meda, by whom he became the father of Orsilochus, Cleisithyra, Iphiclus and Lycus.</p>",
+    "stories": "<p>In Homer's Iliad, Idomeneus is found among the first rank of the Greek generals, leading his troops and engaging the enemy head-on, and escaping serious injury. He was one of Agamemnon's trusted advisors and one of the primary defenders when most of the other Achaean heroes were injured. He even fought Hector briefly and repulsed his attack. Like most of the other leaders of the Greeks, he is alive and well as the story closes. He was one of the Achaeans to enter the Trojan Horse, and is said to have killed twenty men and at least three Amazon women, including Bremusa, at Troy.</p><p>A later tradition, preserved by Servius the Grammarian in a commentary on Virgil's Aeneid, tells that after the war his ship hit a terrible storm. He promised Poseidon that he would sacrifice the first living thing he saw on his return home if the god saved his ship and crew. The first living thing was his son, whom he sacrificed. The gods, angry at the killing, sent a plague to Crete, and the Cretans sent him into exile in Calabria (the ancient name of the Salento in Apulia), Italy, and then to Colophon in Asia Minor, where he died. According to Marcus Terrentius Varro, the gens Salentini descended from Idomeneus, who had sailed from Crete to Illyria and then, together with Illyrians and Locrians, to Salento.</p><p>In a tradition preserved by Apollodorus, Idomeneus was driven out of Crete by his foster son Leucus, who had seduced and then killed Idomeneus' wife Meda and usurped the throne. According to Porphyry, when Idomeneus returned from Troy he sacked Lyctus and other cities that Leucus had taken.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>The tale of his return was also treated by the French 17th century writer François Fénelon. Idomeneo, a 1781 opera seria by Mozart, is based on the story of Idomeneus's return to Crete. In that version Poseidon (Neptune in the opera) spares Idomeneo's son Idamante, on condition that Idomeneo give up his throne to the new generation.</p>"
+  },
+  "relations": [
+    [
+      "Deucalion",
+      "parent",
+      "",
+      "Idomeneus was the son of Deucalion and Cleopatra"
+    ],
+    [
+      "Cleopatra (not the queen of Egypt)",
+      "parent",
+      "not the queen of Egypt",
+      "Idomeneus was the son of Deucalion and Cleopatra"
+    ],
+    [
+      "Meda",
+      "spouse",
+      "",
+      "He was husband of Meda by whom she became the mother of Orsilochus, Cleisithyra, Iphiclus and Lycus."
+    ],
+    [
+      "Orsilochus",
+      "child",
+      "not the son of Alpheus",
+      "He was husband of Meda by whom she became the mother of Orsilochus, Cleisithyra, Iphiclus and Lycus."
+    ],
+    [
+      "Cleisithyra",
+      "child",
+      "",
+      "He was husband of Meda by whom she became the mother of Orsilochus, Cleisithyra, Iphiclus and Lycus."
+    ],
+    [
+      "Iphiclus",
+      "child",
+      "not the son of Phylacus",
+      "He was husband of Meda by whom she became the mother of Orsilochus, Cleisithyra, Iphiclus and Lycus."
+    ],
+    [
+      "Lycus",
+      "child",
+      "not the king of Thebes",
+      "He was husband of Meda by whom she became the mother of Orsilochus, Cleisithyra, Iphiclus and Lycus."
+    ],
+    [
+      "Meriones",
+      "companion",
+      "",
+      "Meriones was his charioteer and brother-in-arms."
+    ]
+  ],
+  "summary": "Idomeneus was a king of Crete who led its armies to Troy in eighty ships and fought among the leading Greeks in the Iliad. A later tradition tells that he sacrificed his own son after a vow to Poseidon. His return to Crete is the subject of Mozart's opera Idomeneo.",
+  "notes": [
+    "desc/idomeneus.txt calls him a grandson of Minos and ruler of Knossos; the text gives the grandson of Minos but does not name Knossos, so Knossos is left out.",
+    "desc/idomeneus.txt says the vow was to sacrifice the first living thing he met; the text gives the same, attributed to Servius. The two agree.",
+    "The text does not name the son sacrificed in the Servius tradition; the opera names Idamante. kids is false because the page tells the sacrifice of a son."
+  ]
+}

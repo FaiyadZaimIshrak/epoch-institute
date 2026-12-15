@@ -1,0 +1,57 @@
+{
+ "name": "Vulcan",
+ "tradition": "roman",
+ "rank": "god",
+ "region": "Europe",
+ "span": "oldest shrine traditionally dated to the 8th century BCE",
+ "start": -750,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Vulcan was the Roman god of fire and the forge, who made weapons and armour for the gods.",
+ "info": "Vulcan is the Roman god of fire, including volcanoes, and of metalworking and the forge, counterpart of the Greek Hephaestus, honoured at the Vulcanalia on 23 August to keep fires from the harvest.",
+ "facts": {
+  "domains": "fire and volcanoes; metalworking and the forge; protection against fire; cooks and bakers",
+  "symbols": "blacksmith's hammer; bonfires; red bull-calf and red boar",
+  "parents": "Jupiter and Juno (in the Greek myths)",
+  "consorts": "Maia; Venus",
+  "children": "Caeculus; Cacus; Servius Tullius; Erichthonius; Cecrops; Philammon; Cercyon",
+  "centres": "the Volcanal in the Roman Forum; temple on the Campus Martius; Ostia",
+  "equivalents": "Hephaestus (Greek); Sethlans (Etruscan)"
+ },
+ "t": [
+  "Vulcan belongs to the oldest stage of Roman religion, and his festival, the Vulcanalia on 23 August, asked him to turn aside the fires that threatened the harvest.",
+  "His oldest shrine in Rome, the Volcanal, lay at the foot of the Capitoline in the Forum, reputedly founded by King Titus Tatius.",
+  "Through his identification with Hephaestus he became the maker of arms and armour and of the thunderbolts of Jupiter."
+ ],
+ "dyk": "During the Vulcanalia, bonfires were lit in his honour and live fish or small animals were thrown into them as a sacrifice, to be consumed in place of humans.",
+ "sections": {
+  "who": "<p>Vulcan is the god of fire, including the fire of volcanoes and deserts, and of metalworking and the forge in ancient Roman religion and myth. He is often depicted with a blacksmith's hammer. His Greek counterpart is Hephaestus, and in Etruscan religion he is identified with Sethlans. The Romans connected his name with lightning and flame, and modern scholars have proposed links to the Cretan god Velchanos. He was concerned with fire's destructive side more than Hephaestus, and a major concern of his worshippers was to persuade him to avert harmful fires. He was also patron of trades related to ovens, such as cooks and bakers.</p>",
+  "family": "<p>In the Greek myths Vulcan was the son of Jupiter and Juno, and the husband of Maia and Aphrodite, that is Venus. In Latin legend he fathered figures of legend: Caeculus, the founder of Praeneste, Cacus, and the Roman king Servius Tullius. Caeculus's mother was impregnated by a spark that fell from the hearth. According to Hyginus's Fabulae the sons of Vulcan are Philammon, Cecrops, Erichthonius, Corynetes, Cercyon, Philottus and Spinther, and in his De astronomia a son named Olenus, father of the nymphs Helice and Aex. Some scholars think Vulcan may be the unknown god who made Fortuna Primigenia at Praeneste and Feronia at Anxur pregnant, which would make him the father of Jupiter.</p>",
+  "stories": "<p>In the Greek tale Vulcan was an ugly baby, and Juno rejected him. After he sided with his mother in an argument, Jupiter hurled him off Mount Olympus, and he landed in the volcano Etna, breaking a leg that never healed. The sea-nymph Thetis raised him in her underwater grotto, where he found a coal from a fisherman's fire, discovered how bellows make certain stones sweat iron, silver or gold, and learned to beat metal into shapes. He sent Juno a golden chair that trapped her, and Jupiter freed her only by promising him Venus as wife. He built a smithy under Mount Etna in Sicily, and when Venus was unfaithful, he beat the red-hot metal so hard that sparks and smoke rose from the mountain. He also made the thrones of the other gods on Olympus, and moulded Pandora from clay.</p>",
+  "worship": "<p>The Volcanal, his oldest shrine in Rome, stood at the foot of the Capitoline in the northwest corner of the Forum, with a perennial fire; tradition dated its founding to the 8th century BCE by Titus Tatius, and also credited Romulus with dedicating a bronze quadriga there. A temple on the Campus Martius existed by 214 BCE. Etruscan haruspices said a temple of Vulcan should lie outside the city, to keep his fire away. The Vulcanalia, on 23 August, came when summer heat put crops and granaries most at risk; people hung their clothes in the sun and began work by candlelight. A flamen Vulcanalis was in charge of his cult. After the Great Fire of Rome in 64 CE, Domitian built a new altar to Vulcan on the Quirinal Hill. At Ostia his priest, the pontifex Vulcani, was the highest official in the town.</p>",
+  "depiction": "<p>Vulcan is shown with a blacksmith's hammer. At the Vulcanalia people sacrificed to him fish and small animals, and after the fire of 64 CE a red bull-calf and a red boar were added to the sacrifices.</p>",
+  "legacy": "<p>Vulcan is patron god of the English steel city of Sheffield, where a statue stands on the Town Hall, and a statue of him in Birmingham, Alabama, is the largest cast iron statue in the world. In 2013 the name Vulcan was proposed in a popular vote for new moons of Pluto, but the International Astronomical Union chose other names. The M61A1 cannon of many Western aircraft takes his name.</p>"
+ },
+ "relations": [
+  ["Jupiter", "parent", "Greek myths", "He was the son of Jupiter and Juno, and the husband of Maia and Aphrodite (Venus)"],
+  ["Juno", "parent", "Greek myths", "He was the son of Jupiter and Juno, and the husband of Maia and Aphrodite (Venus)"],
+  ["Maia", "spouse", "", "He was the son of Jupiter and Juno, and the husband of Maia and Aphrodite (Venus)"],
+  ["Venus", "spouse", "", "He was the son of Jupiter and Juno, and the husband of Maia and Aphrodite (Venus)"],
+  ["Hephaestus", "identified-with", "", "His Greek counterpart is Hephaestus"],
+  ["Sethlans", "identified-with", "Etruscan", "In Etruscan religion, he is identified with Sethlans"],
+  ["Caeculus", "child", "Virgil", "According to Virgil, Vulcan was the father of Caeculus"],
+  ["Cacus", "child", "Latin legends", "he is the father of famous characters, such as the founder of Praeneste Caeculus, Cacus"],
+  ["Servius Tullius", "child", "Latin legends", "Volcanus, who himself was considered to be the father of Caeculus and Servius Tullius"],
+  ["Philammon", "child", "Hyginus, Fabulae", "the sons of Vulcan are Philammon, Cecrops, Erichthonius, Corynetes, Cercyon, Philottus, and Spinther"],
+  ["Cecrops", "child", "Hyginus, Fabulae", "the sons of Vulcan are Philammon, Cecrops, Erichthonius, Corynetes, Cercyon, Philottus, and Spinther"],
+  ["Erichthonius", "child", "Hyginus, Fabulae", "the sons of Vulcan are Philammon, Cecrops, Erichthonius, Corynetes, Cercyon, Philottus, and Spinther"],
+  ["Corynetes", "child", "Hyginus, Fabulae", "the sons of Vulcan are Philammon, Cecrops, Erichthonius, Corynetes, Cercyon, Philottus, and Spinther"],
+  ["Cercyon", "child", "Hyginus, Fabulae", "the sons of Vulcan are Philammon, Cecrops, Erichthonius, Corynetes, Cercyon, Philottus, and Spinther"],
+  ["Philottus", "child", "Hyginus, Fabulae", "the sons of Vulcan are Philammon, Cecrops, Erichthonius, Corynetes, Cercyon, Philottus, and Spinther"],
+  ["Spinther", "child", "Hyginus, Fabulae", "the sons of Vulcan are Philammon, Cecrops, Erichthonius, Corynetes, Cercyon, Philottus, and Spinther"],
+  ["Pandora", "created", "Greek myths", "Vulcan's contribution to the beautiful and foolish Pandora was to mould her from clay and to give her form"]
+ ],
+ "summary": "Vulcan is the Roman god of fire and the forge, whose oldest shrine, the Volcanal, lay in the Forum. The Vulcanalia on 23 August asked him to spare the harvest from fire, and through Hephaestus he became the smith of the gods and the husband of Venus.",
+ "notes": ["The article gives two ways to read Vulcan's Roman and Greek sides: a fire god of destruction and of the hearth in Latin legends (father of Caeculus, Cacus and Servius Tullius), and the lame smith son of Jupiter and Juno of the Greek myths. Both are kept apart.", "The article's Greek story gives Maia and Venus as wives; Maia is his ritual companion at the Kalendae of May (Cincius), with Maiestas in Piso's view."]
+}

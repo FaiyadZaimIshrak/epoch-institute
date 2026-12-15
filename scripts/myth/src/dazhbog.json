@@ -1,0 +1,67 @@
+{
+ "name": "Dazhbog",
+ "tradition": "slavic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "idol set up in Kiev in 980 by Vladimir the Great",
+ "start": 980,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Dazhbog was a Slavic god of the Sun, whose name means \"giving god\".",
+ "info": "Dazhbog was one of the major gods of Slavic mythology, most likely a solar deity and possibly a cultural hero, a son of Svarog whose name means \"giving god\".",
+ "facts": {
+  "domains": "the Sun; giving of wealth",
+  "symbols": "",
+  "parents": "Svarog",
+  "consorts": "",
+  "children": "the Rus, called his grandchildren in the Tale of Igor's Campaign",
+  "centres": "Kiev (idol of Vladimir the Great)",
+  "equivalents": "Khors (many mythologists); Helios (Primary Chronicle translation)"
+ },
+ "t": [
+  "Dazhbog is one of the few Slavic gods for which evidence of worship is found in all Slavic tribes.",
+  "His name means \"giving god\", a dispenser of wealth.",
+  "In the Hypatian Codex he is the Sun, the son of Svarog."
+ ],
+ "dyk": "In the Tale of Igor's Campaign the Rus and their princes are called \"Dazhbog's grandchildren\", which suggests he was seen as an ancestral deity.",
+ "sections": {
+  "who": "<p>Dazhbog, also written Dazhboh, Dažbog and Dabog, was one of the major gods of Slavic mythology, most likely a solar deity and possibly a cultural hero. He is one of several authentic Slavic gods mentioned by a number of medieval manuscripts, and one of the few for which evidence of worship can be found in all Slavic tribes. The Proto-Slavic name is composed of the imperative of the verb \"to give\" and the noun for \"god\", so Dazhbog would be the \"giving god\", a \"dispenser of wealth\". He is mentioned in the Primary Chronicle as one of seven gods whose statues Prince Vladimir the Great erected in front of his palace in Kiev in 980, and also in the Hypatian Codex and the Tale of Igor's Campaign.</p>",
+  "family": "<p>In the Hypatian Codex, a Slavic version of a Greek manuscript of Malalin from the 6th century, Svarog, called the equivalent of Hephaestus, is succeeded by his son, \"the Sun\", whom they called Dazhbog: \"Sun tsar, son of Svarog.\" The translator seems to have replaced the Greek gods Hephaestus and Helios with Slavic gods. Vyacheslav Ivanov and Vladimir Toporov reconstructed a genealogy in which Svarog had two sons, Dazhbog, the fire in the sky, and Svarozhits, the flame on earth in the forge. Henryk Łowmiański theorised that Svarozhits and Dazhbog were the same deity, and Franjo Ledić that Svarog and Dazhbog were the same god. Where the Sun is female in Baltic mythology and in much Slavic folklore, it remains questionable how Dazhbog fits as a male solar deity.</p>",
+  "stories": "<p>Many mythologists believe Dazhbog identical with another East Slavic deity with possible solar attributes, Khors. In the passage of the Primary Chronicle listing Vladimir's idols, the names Khors and Dazhbog are the only two not clearly separated by \"and\", which may indicate a compound deity, Khors Dazhbog. Boris Rybakov compared Khors and Dazhbog to Helios and Apollo, Khors representing the Sun itself and Dazhbog, as a god who gives, the life-giving power of the Sun. In Serbian folklore a lame \"wolf shepherd\" called Dabog rules over the underworld and is associated with precious metals, and Veselin Čajkanović concluded that this chthonic character fits the solar Dazhbog, since solar deities tend to have a benevolent daytime aspect and a malevolent night aspect.</p>",
+  "worship": "<p>Dazhbog was among the gods whose statues Prince Vladimir the Great erected on the hill outside his palace in Kiev in 980. In Serbian folk Christianity, Čajkanović held, many of his benevolent aspects passed to saints, in particular Saint Sava. A sculpture of the god was erected in Hola Prystan, Ukraine, early in 2001 and broken up some days later after objections by the church, and in 2016 Slavic pagans installed an idol in a revered place in Astrakhan, Russia.</p>",
+  "depiction": "",
+  "legacy": "<p>The Tale of Igor's Campaign calls the Rus and their princes \"Dazhbog's grandchildren\", which indicates that he was considered an ancestral deity, a common role of a culture hero.</p>"
+ },
+ "relations": [
+  [
+   "Svarog",
+   "parent",
+   "Hypatian Codex",
+   "Sun tsar, son of Svarog. That is Dazhbog."
+  ],
+  [
+   "Svarozhits",
+   "sibling",
+   "Ivanov and Toporov",
+   "had two sons; Dazhbog, who represented the fire in the sky"
+  ],
+  [
+   "Khors",
+   "identified-with",
+   "many mythologists",
+   "Many mythologists also believe Dazhbog to be identical with another East Slavic deity with possible solar attributes, Khors."
+  ],
+  [
+   "Helios",
+   "identified-with",
+   "the Slavic translation of Malalin",
+   "In the Greek text, the names of gods are Hephaestus and Helios."
+  ]
+ ],
+ "summary": "Dazhbog was a major Slavic god, most likely of the Sun, whose name means \"giving god\". The Hypatian Codex calls him the son of Svarog, and Vladimir the Great set up his statue in Kiev in 980. Many scholars identify him with Khors.",
+ "notes": [
+  "The Hypatian Codex passage translates Malalas, so \"Sun\" there renders Greek Helios and may not reflect Slavic belief; the article notes the Sun is female or neuter in Slavic languages.",
+  "The article says Svarozhits is a diminutive of Svarog, while the Svarog article says most scholars read the suffix as a patronymic."
+ ]
+}

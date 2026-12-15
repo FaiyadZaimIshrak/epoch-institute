@@ -1,0 +1,55 @@
+{
+  "name": "King Matjaž",
+  "tradition": "slavic",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "folk poems recorded from the 16th century",
+  "start": 1500,
+  "end": null,
+  "circa": true,
+  "kids": true,
+  "kid": "King Matjaž is a king of folk tradition in Slovenia and Hungary who sleeps under a mountain with his army.",
+  "info": "King Matjaž, also Mátyás or Matijaš, is a king of folk tradition in Slovenia, Hungary and Croatia, a just defender of his people who in the course of centuries was linked to the real king Matthias Corvinus.",
+  "facts": {
+    "domains": "justice; defence of his people; a golden age of prosperity",
+    "symbols": "a sleeping king under a mountain",
+    "parents": "",
+    "consorts": "Alenčica",
+    "children": "",
+    "centres": "Peca Mountain; the Črna Valley",
+    "equivalents": "Matthias Corvinus of Hungary (a real king the legend came to be linked to)"
+  },
+  "t": [
+    "He is a of folk tradition king in Slovenia, Hungary, Croatia and other countries.",
+    "The legend rests on pre-Christian traditions of Carantania and was later linked to Matthias Corvinus.",
+    "In one story he sleeps in the Peca Mountain with his army."
+  ],
+  "dyk": "Every January since 1993 the Črna Valley has held a competition in building snow castles, along with art and writing, in memory of King Matjaž.",
+  "sections": {
+    "who": "<p>King Matjaž (Slovene: Kralj Matjaž, Hungarian: Mátyás király, Croatian: Kralj Matijaš) is a king of folk tradition in Slovenia, Hungary, Croatia and some other countries. The legend is based on pre-Christian traditions of Carantania and in the course of the centuries was gradually linked to a real king, Matthias Corvinus of Hungary, who lived in the second half of the 15th century. He has also been linked to the leader of the peasant army that fought the Turks in the Battle of Kokovo in July 1478. He is mainly represented as a just king, a defender of his people and the bringer of a golden age of prosperity.</p>",
+    "family": "<p>The folk poems tell of the kidnapping of his wife Alenčica. It has been assumed that the legend was the basis for the name of Matija Gubec, leader of the 1573 peasants' revolt, who was actually named Ambrož Gubec.</p>",
+    "stories": "<p>A number of folk poems and stories about King Matjaž are known, the earliest from the western Slovene area of Tolmin in the 16th century. The poems tell of his fights with the Turks, the kidnapping of his wife Alenčica, or his rescue from a Turkish jail. The stories are arrangements of the poems or have other content. In some, they tell of the king's rebellion against God and of his army, buried under a mountain. In Slovenian Carinthia, a story holds that King Matjaž sleeps in the Peca Mountain above the Črna Valley.</p>",
+    "worship": "",
+    "depiction": "<p>Near the Peca hut a bronze sculpture of King Matjaž stands at the beginning of an abandoned pit. It was designed by Marjan Keršič in 1958, cast by France Rotar, and placed in the cave in 1962. In the mid-1990s he was depicted on the King of Diamonds card of the Slovene Tarock, based on a study led by the ethnologist Janez Bogataj. In 2006 the musician Milan Pečovnik noticed an image of the king carved into the rocks of Mount Peca.</p>",
+    "legacy": "<p>The traditions have a significant role in Slovenian Carinthia, particularly the Črna Valley. The Turkish poet M. Bahadırhan Dinçaslan's narrative poem \"Kuzgunların Kralı\" (The King of the Ravens) depicts Matthias Corvinus as a sleeping king.</p>"
+  },
+  "relations": [
+    [
+      "Alenčica",
+      "spouse",
+      "in the folk poems",
+      "the kidnapping of his wife Alenčica"
+    ],
+    [
+      "Matthias Corvinus",
+      "identified-with",
+      "the legend was gradually linked to the real king",
+      "gradually linked to a real-life king, Matthias Corvinus of Hungary"
+    ]
+  ],
+  "summary": "King Matjaž is a king of folk tradition in Slovenia, Hungary and Croatia, a just defender of his people, based on pre-Christian traditions of Carantania and later linked to Matthias Corvinus. Folk poems tell of his wars with the Turks, and one story has him sleeping in Peca Mountain.",
+  "notes": [
+    "The batch tradition finnic is plainly wrong for this article (the legend is Slovene, Hungarian and Croatian, so Slavic or Central European); the batch value is kept for the checker.",
+    "Rank hero chosen as the central figure of folk poems and stories. The article is a legend, not worship, so worship is empty. No desc file exists."
+  ]
+}

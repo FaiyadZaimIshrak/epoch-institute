@@ -1,0 +1,54 @@
+{
+  "name": "Yeruslan Lazarevich",
+  "tradition": "slavic",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "tales recorded in the 17th century",
+  "start": 1600,
+  "end": null,
+  "circa": true,
+  "kids": true,
+  "kid": "Yeruslan Lazarevich is a young Russian hero of a tale full of battles and adventures.",
+  "info": "Yeruslan Lazarevich is the Russian folk-literature hero of The Tale of Eruslane Lazarevic, which recounts the military and amorous adventures of a young and beautiful hero and appeared often in lubok prints.",
+  "facts": {
+    "domains": "heroism; adventure",
+    "symbols": "the horse Arash",
+    "parents": "Zalazar (father, in the Undolsky manuscript)",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": "Rustam (one theory)"
+  },
+  "t": [
+    "His tale spread widely among the people through lubok prints.",
+    "One theory holds that it adapts the exploits of Rostam of the Shahnameh.",
+    "His tale influenced some retellings of tales about Ilya of Murom."
+  ],
+  "dyk": "In the Undolsky manuscript Yeruslan's father is Zalazar and his horse Arash, close to Zal-Zar and Rahsh in the Shahnameh.",
+  "sections": {
+    "who": "<p>Yeruslan Lazarevich, also called Eruslan Lazarevich or, in the Tatar original, Uruslan, is the Russian folk-literature hero of The Tale of Eruslane Lazarevic. The tale recounts the many military and amorous adventures of a young and beautiful hero. Old Russian readers greatly enjoyed it, and through its varied content and frequent lubok prints it spread widely among the people.</p>",
+    "family": "<p>According to the Undolsky manuscript version, the father of Yeruslan is Zalazar.</p>",
+    "stories": "<p>The tale joins several adventures with little connection in the original versions: his meeting with a Russian hero Ivan, their fight, then their fraternisation and mutual help in Uruslan's search for Ivan's daughter, taken by Theodulus-zmeyya Kandauly Feodulovny; his meeting with beautiful princesses held by a giant keeper, Ivashko; and the battle with the sea king dragon who held Princess Anastasiya Vahramyeevna, followed by his marriage to the Princess of the Sunflower City. One theory (Vladimir Stasov, 1868) is that the legend adapts the exploits of Rostam of the Persian Shahnameh, possibly introduced by the Tatars: the combat of father and son, Rustem and Sohrab, and Rustem's campaign in Mazandaran to free the Persian king Kay Kaus.</p>",
+    "worship": "",
+    "depiction": "<p>He appears frequently in lubok illustrated prints.</p>",
+    "legacy": "<p>The tale is of interest for the history of tales about Ilya of Murom, on whose adventures it left traces, such as Ilya's meeting with Nightingale the Robber, his coming to Kiev and his relationship with Prince Vladimir. Alexander Afanasyev wrote an abridged version and read the enemy king as a storm deity. The tale type is SUS -650B* in the East Slavic Folktale Classification. It was published from the Undolsky manuscript, the Pogodinskaya archive and D. A. Rovinsky's popular prints.</p>"
+  },
+  "relations": [
+    [
+      "Zalazar",
+      "parent",
+      "Undolsky manuscript",
+      "The father of Yeruslan (according to the Undolsky manuscript version) is Zalazar"
+    ],
+    [
+      "Ivan",
+      "companion",
+      "a Russian hero he fights, then befriends",
+      "the meeting with a Russian hero Ivan, the fight with him, then their fraternisation and mutual assistance"
+    ]
+  ],
+  "summary": "Yeruslan Lazarevich is the hero of a Russian tale of military and amorous adventures, widely spread in lubok prints. One theory traces it to the Persian hero Rostam of the Shahnameh.",
+  "notes": [
+    "The article gives the Persian parallel as one theory; the identification relation reflects that. Article is a little garbled in places (Theodulus-zmeyya); names kept as printed."
+  ]
+}

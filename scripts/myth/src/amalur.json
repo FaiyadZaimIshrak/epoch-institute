@@ -1,0 +1,37 @@
+{
+ "name": "Amalur",
+ "tradition": "basque",
+ "rank": "goddess",
+ "region": "Europe",
+ "span": "",
+ "start": null, "end": null,
+ "circa": false,
+ "kids": true, "kid": "Amalur is Mother Earth in Basque mythology, who is the mother of the sun and the moon.",
+ "info": "Amalur, or Ama Lurra, meaning Mother Earth in Basque, is the primary deity of Basque mythology and the mother of the sun and the moon, home to living beings, creatures, divinities and souls.",
+ "facts": {
+  "domains": "the earth; life; treasures within the earth",
+  "symbols": "the stemless carline thistle",
+  "parents": "",
+  "consorts": "",
+  "children": "Ekhi (the sun); Ilazki or Ilargi (the moon)",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": ["Amalur means \"Mother Earth\" in Basque.", "She is the mother of Ekhi, the sun, and Ilazki, the moon.", "The centre of Amalur is said to hold many treasures that humans cannot find."],
+ "dyk": "The stemless carline thistle, which Amalur is said to have created, was believed to scare malicious spirits away when put on a door.",
+ "sections": {
+  "who": "<p>Amalur, or Ama Lurra (Basque for \"Mother Earth\"), is the mother of Ekhi, the sun, and Ilazki, the moon, in Basque mythology. She is the home not only of living beings but also of mythological creatures, divinities and souls. She sustains the life of plants and animals and holds amazing treasures in her bosom. She is the primary deity of the Basque mythos.</p>",
+  "family": "<p>Amalur is the mother of the sun, Ekhi, and the moon, Ilazki. She is also said to have created them, with the moon named Ilargi in that passage.</p>",
+  "stories": "<p>Amalur holds the life force that powers the world, and her power allows life to exist. She created other deities, among them Ekhi and Ilargi. According to the mythology, the centre of Amalur is wealthy with many treasures. They could be reached through various caves, but although humans look for them, they cannot find them.</p>",
+  "worship": "<p>Faith in her is described as very important among Basques and as predating the Indo-European migrations into Iberia.</p>",
+  "depiction": "",
+  "legacy": "<p>The 1968 Basque documentary Ama lur was a celebration of the Basque countryside.</p>"
+ },
+ "relations": [
+  ["Ekhi", "child", "", "is the mother of Ekhi, the sun, and Ilazki, the moon, in Basque mythology"],
+  ["Ilazki", "child", "", "is the mother of Ekhi, the sun, and Ilazki, the moon, in Basque mythology"],
+  ["Ilargi", "created", "the moon, named Ilargi here", "She created Ekhi, the sun, and Ilargi, the moon."]
+ ],
+ "summary": "Amalur, Basque for Mother Earth, is the primary deity of Basque mythology and the mother of the sun and the moon. She is the home of living beings, creatures, divinities and souls, and her centre holds treasures that humans cannot find.",
+ "notes": ["The article names the moon Ilazki in its opening and Ilargi in the body; both forms are kept. It calls the carline thistle a species of sunflower; the page does not repeat that. No desc file exists."]
+}

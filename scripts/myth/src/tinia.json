@@ -1,0 +1,80 @@
+{
+ "name": "Tinia",
+ "tradition": "etruscan",
+ "rank": "god",
+ "region": "Europe",
+ "span": "attested in inscriptions from c. 500 BCE",
+ "start": -500,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Tinia was the Etruscan king of the gods, who hurled thunderbolts from the sky.",
+ "info": "Tinia (also Tin, Tinh, Tins or Tina) was the sky god and the highest deity in Etruscan religion, equivalent to the Roman Jupiter and the Greek Zeus, who wielded thunderbolts and protected boundaries.",
+ "facts": {
+  "domains": "the sky; thunderbolts; protection of boundaries",
+  "symbols": "the thunderbolt (red or blood coloured); a beard or a youthful beardless face",
+  "parents": "",
+  "consorts": "Uni",
+  "children": "Hercle",
+  "centres": "",
+  "equivalents": "Jupiter; Zeus"
+ },
+ "t": [
+  "Tinia was the sky god and the highest deity in Etruscan religion, equivalent to Jupiter and Zeus.",
+  "He wielded three of the eleven sorts of thunderbolt, and his name guards boundary stones.",
+  "The Roman Varro says Veltha, not Tins, was the supreme deity."
+ ],
+ "dyk": "Etruscan thunderbolts were of eleven sorts, and Tinia wielded three of them.",
+ "sections": {
+  "who": "<p>Tinia (also Tin, Tinh, Tins or Tina) was the sky god and the highest deity in Etruscan religion, equivalent to the Roman Jupiter and the Greek Zeus. A primary source, the Roman Varro, states that Veltha, not Tins, was the supreme deity of the Etruscans. This has led some scholars to conclude that they were assimilated, but this is speculation. Like Selvans and possibly Laran, Tinia also protected boundaries: his name appears as the guarantor on three boundary stones with identical inscriptions found in Tunisia, placed there by Etruscan colonists.</p>",
+  "family": "<p>Tinia was the husband of Uni and the father of Hercle. A kylix painted by Oltos (c. 500 BCE) carries an inscription read as 'the sons of Tin', that is, the Dioscuri.</p>",
+  "stories": "<p>The Etruscans had a group of nine gods with the power of hurling thunderbolts, called the Novensiles by the Romans. Of thunderbolts there were eleven sorts, of which Tinia wielded three.</p>",
+  "worship": "<p>Some of Tinia's possible epithets are inscribed on the Piacenza Liver, a bronze model of a liver used for haruspicy, and have been transcribed as Tin Cilens, Tin Θuf and Tinś Θne. The Etruscan language is poorly understood and there is no scholarly consensus on their meaning. The bronze Chimera of Arezzo carries the inscription Tinscvil, 'a gift to Tins'.</p>",
+  "depiction": "<p>Tinia was sometimes shown with a beard and sometimes as youthful and beardless. His symbol is the thunderbolt, which could be red or blood coloured.</p>",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Uni",
+   "spouse",
+   "",
+   "Tinia was the husband of Uni"
+  ],
+  [
+   "Hercle",
+   "child",
+   "",
+   "the father of Hercle"
+  ],
+  [
+   "Dioscuri",
+   "child",
+   "inscription on a kylix painted by Oltos",
+   "This has given Venel Atelinas for the sons of Tin (ie: The Dioscuri)"
+  ],
+  [
+   "Jupiter",
+   "identified-with",
+   "",
+   "equivalent to the Roman Jupiter and the Greek Zeus"
+  ],
+  [
+   "Zeus",
+   "identified-with",
+   "",
+   "equivalent to the Roman Jupiter and the Greek Zeus"
+  ],
+  [
+   "Veltha",
+   "identified-with",
+   "some scholars; the article calls this speculation",
+   "This has led some scholars to conclude that they were assimilated"
+  ]
+ ],
+ "summary": "Tinia was the Etruscan sky god and highest deity, equal to Jupiter and Zeus, husband of Uni and father of Hercle. He wielded three of the eleven kinds of thunderbolt and guarded boundaries.",
+ "notes": [
+  "No desc file.",
+  "The article follows Varro in making Veltha, not Tins, the supreme deity; some scholars conclude they were assimilated, which the article calls speculation. Relation kept with that caution.",
+  "Both Hercle and the Dioscuri are given as his sons; the Dioscuri reading depends on the kylix inscription's translation."
+ ]
+}

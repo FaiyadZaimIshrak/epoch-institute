@@ -1,0 +1,73 @@
+{
+ "tradition": "greek",
+ "region": "Europe",
+ "span": "attested in Athens from at least 429 BCE",
+ "start": -429,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "name": "Adrasteia",
+ "rank": "goddess",
+ "kid": "Adrasteia was a nymph who helped to hide and feed the baby Zeus, and later a goddess of fate.",
+ "info": "Adrasteia was a Phrygian mountain goddess, later a Cretan nymph who nursed the infant Zeus, and by the fifth century BCE was identified with Nemesis, goddess of divine retribution.",
+ "facts": {
+  "domains": "inevitable fate; necessity; the inescapability of punishment",
+  "symbols": "a wondrous ball given to Zeus",
+  "parents": "Melisseus (Cretan tradition); Zeus (Euripidean Rhesus)",
+  "consorts": "",
+  "children": "",
+  "centres": "Cyzicus; Mount Ida in Phrygia; Athens; Kos",
+  "equivalents": "Nemesis; associated with Cybele and Artemis"
+ },
+ "t": [
+  "Adrasteia began as a Phrygian mountain goddess, probably linked with Cybele.",
+  "In Cretan tradition she nursed the infant Zeus.",
+  "By the fifth century BCE she was identified with Nemesis."
+ ],
+ "dyk": "Adrasteia gave the infant Zeus a wondrous toy ball, which Aphrodite later used to bribe her son Eros.",
+ "sections": {
+  "who": "<p>Adrasteia (Ἀδράστεια, \"Inescapable\") was originally a Phrygian mountain goddess, probably associated with Cybele. She was later a Cretan nymph, daughter of Melisseus, charged by Rhea with nurturing the infant Zeus in secret to protect him from his father Cronus. By at latest the fifth century BCE she was identified with Nemesis, the goddess of divine retribution. As a goddess she stood for \"inevitable fate\", pressing necessity and the inescapability of punishment.</p>",
+  "family": "<p>In the Cretan tradition Adrasteia is a daughter of Melisseus and sister of the nymph Ida. In the Euripidean Rhesus she is said to be the daughter of Zeus.</p>",
+  "stories": "<p>The Titaness Rhea gave her son, the infant Zeus, to the Curetes and to the nymphs Adrasteia and Ida, daughters of Melisseus, to nurse, and they fed Zeus on the milk of the goat Amalthea. Adrasteia gave Zeus a wondrous toy ball to play with, which Aphrodite later used to bribe her son Eros.</p>",
+  "worship": "<p>Adrasteia had a cult at Cyzicus, with a nearby temple, and on the Phrygian Mount Ida. She was the object of public worship in Athens from at least 429 BCE, and her name appears in the \"Accounts of the Treasurers of the Other Gods\" beside the Thracian goddess Bendis, which suggests that her cult at Athens was supported by public funds. She was worshipped with Nemesis at Kos. The geographer Pausanias reports seeing a statue of Adrasteia in a temple of Apollo, Artemis and Leto at Cirrha, near Delphi.</p>",
+  "depiction": "",
+  "legacy": "<p>Adrasteia was associated with Cybele, the mountain mother goddess of Anatolia, and with Artemis, whose Ephesian cult lay in the land of the Berecyntians where Aeschylus places Adrasteia. Antimachus of Colophon is the first to identify her explicitly with Nemesis, and in the fifth century BCE Adrasteia often became merely an epithet of Nemesis. She was also associated with Rhea, Ananke (Necessity) and the Egyptian mother goddess Isis. Ancient writers derived the name from the Phrygian king Adrastus, who was said to have built the first temple of Nemesis, or from a Greek verb meaning \"run away\", the goddess \"whom none can escape\".</p>"
+ },
+ "relations": [
+  [
+   "Melisseus",
+   "parent",
+   "Cretan tradition",
+   "daughter of Melisseus, who was charged by Rhea with nurturing the infant Zeus in secret"
+  ],
+  [
+   "Zeus",
+   "parent",
+   "Euripidean Rhesus",
+   "In the Euripidean Rhesus, Adrasteia is said to be the daughter of Zeus."
+  ],
+  [
+   "Ida",
+   "sibling",
+   "Cretan tradition",
+   "the nymphs Adrasteia and Ida, daughters of Melisseus"
+  ],
+  [
+   "Nemesis",
+   "identified-with",
+   "from the fifth century BCE",
+   "she became identified with Nemesis, the goddess of divine retribution"
+  ],
+  [
+   "Rhea",
+   "servant-of",
+   "Cretan tradition",
+   "charged by Rhea with nurturing the infant Zeus in secret"
+  ]
+ ],
+ "summary": "Adrasteia was a Phrygian mountain goddess, probably linked with Cybele, who became a Cretan nymph nursing the infant Zeus. By the fifth century BCE she was identified with Nemesis and had cults at Cyzicus, Athens and Kos.",
+ "notes": [
+  "Her parentage differs: daughter of Melisseus in the Cretan tradition, daughter of Zeus in the Euripidean Rhesus.",
+  "\"aspect-of Cybele\" is the article's \"probably associated with\", not a stated identity; remove from the tree if too strong."
+ ]
+}

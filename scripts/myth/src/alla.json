@@ -1,0 +1,54 @@
+{
+  "name": "Alla",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Alla was an underworld god of Mesopotamia who served the god Ningishzida.",
+  "info": "Alla, also Alla-gula, was a Mesopotamian underworld god, the attendant of Ningishzida and most likely a dying god like Dumuzi and Damu, known mainly from the Ur III and Old Babylonian periods.",
+  "facts": {
+    "domains": "the underworld; attendant of Ningishzida; a dying god",
+    "symbols": "a staff (argued)",
+    "parents": "",
+    "consorts": "",
+    "children": "",
+    "centres": "Esagi; Gišbanda; Ur",
+    "equivalents": "Dumuzi (one Old Babylonian text)"
+  },
+  "t": [
+    "Alla served as the sukkal of the god Ningishzida.",
+    "He appears among the dying gods in lamentations.",
+    "In late texts his name is used for the god whose blood makes mankind."
+  ],
+  "dyk": "In the Standard Babylonian Atrahasis, mankind is made from the blood of a god named Alla, who replaces the Wê of the Old Babylonian copies.",
+  "sections": {
+    "who": "<p>Alla or Alla-gula (\"Alla the great\") was a Mesopotamian god associated with the underworld. He functioned as the sukkal (attendant deity) of Ningishzida, and most likely was a dying god similar to Dumuzi and Damu, but his character is not well known otherwise. His name was written dAl-la, dAl-lá or logographically dNAGAR, and might be related to or a pun on the Sumerian word al, \"hoe\". The god list An = Anum gives him the epithet Lugal-sapar, \"lord of the net\".</p>",
+    "family": "<p>He belonged to the circle of deities connected with Ninazu and Ningishzida. Wilfred G. Lambert proposed in 1980 that the goddess Allatum was his Akkadian feminine counterpart, but Gernot Wilhelm held that her name is most likely a variant of Allani, the Hurrian goddess of the dead, and Tonia Sharlach rules out a connection.</p>",
+    "stories": "<p>Alla is well attested as one of the dying gods mentioned in lamentations, and on this basis it has been argued he was comparable to Dumuzi. According to Lambert, a single Old Babylonian text seemingly outright equates them.</p><p>In a bilingual myth, mankind is created from the blood of deities referred to with the logogram dNAGAR, read by some as Alla and by others as Lamga; Lambert finds the second reading implausible. Alla is also the name applied to the god in the Standard Babylonian version of Atrahasis, replacing Wê. Selena Wisnom suggests his name was understood as a pun on al, \"hoe\", referencing his role as a worker, and draws a parallel with Qingu of the Enūma Eliš. In late sources he is listed among the \"seven conquered Enlils\" alongside Mummu and Alalu, associated with Enmesharra.</p>",
+    "worship": "<p>Alla is attested chiefly in sources from the Ur III and Old Babylonian periods. The settlement Esagi, whose location is unknown, is named as his cult centre in texts about dying deities. He was worshiped in Gišbanda, the cult centre of Ningishzida, and a statue of him may have stood in that god's temple in Lagash. In Ur he appears in offering lists alongside Ninazu, Ningirida, Ningishzida, Azimua and Ninpumuna, and \"Alla-gula\" is well attested at Nippur in Ur III sources about queen Shulgi-simti.</p>",
+    "depiction": "<p>In art, Alla was depicted as a bald beardless man. Known representations do not wear the horned crown associated with divinity. Frans Wiggermann argues that he was also portrayed holding a staff, a badge of office of the sukkal.</p>",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Ningishzida",
+      "servant-of",
+      "",
+      "functioned as the sukkal (attendant deity) of Ningishzida"
+    ],
+    [
+      "Dumuzi",
+      "identified-with",
+      "one Old Babylonian text, per Lambert",
+      "a single Old Babylonian text seemingly outright equates them with each other"
+    ]
+  ],
+  "summary": "Alla was a Mesopotamian underworld god, the attendant of Ningishzida and a dying god in lamentations. Late texts name him as the god whose blood made mankind, and as one of the conquered Enlils.",
+  "notes": [
+    "Whether the dNAGAR of the creation myth is Alla or Lamga is disputed in the article. The identification with Dumuzi rests on one text."
+  ]
+}

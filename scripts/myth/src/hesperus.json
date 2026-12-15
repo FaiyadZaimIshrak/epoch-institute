@@ -1,0 +1,103 @@
+{
+ "tradition": "greek",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "name": "Hesperus",
+ "rank": "god",
+ "kids": true,
+ "kid": "Hesperus was the Greek name for the Evening Star, the planet Venus seen after sunset.",
+ "info": "In Greek mythology, Hesperus is the personification of the Evening Star, the planet Venus in the evening, a son of the dawn goddess Eos and half-brother of Phosphorus, the Morning Star.",
+ "facts": {
+  "domains": "the Evening Star (Venus in the evening)",
+  "symbols": "",
+  "parents": "Eos and Cephalus (one account); or Iapetus",
+  "consorts": "",
+  "children": "Ceyx; Daedalion; the Hesperides (in some sources)",
+  "centres": "Mount Oeta in Thessaly (Servius)",
+  "equivalents": "Vesper (Roman); Phosphorus or Eosphorus (the Morning Star); Lucifer"
+ },
+ "t": [
+  "Hesperus personified the evening star, the planet Venus seen in the evening.",
+  "He was a son of the dawn goddess Eos and half-brother of Phosphorus, the morning star.",
+  "His Roman equivalent was Vesper."
+ ],
+ "dyk": "Gottlob Frege used the evening star and the morning star to illustrate sense and reference, and later philosophers changed the example to \"Hesperus is Phosphorus\".",
+ "sections": {
+  "who": "<p>In Greek mythology, Hesperus (Greek for \"evening\") is the Evening Star, the planet Venus in the evening. He is a son of the dawn goddess Eos (Roman Aurora) and the half-brother of her other son, Phosphorus (also Eosphorus), the Morning Star. His Roman equivalent is Vesper, and the name is related to \"evening\", \"supper\" and \"evening star\".</p><p>Hesperus personifies the planet Venus in the evening. His name is sometimes conflated with that of his brother Eosphorus (\"bearer of dawn\") or Phosphorus (\"bearer of light\", often translated as \"Lucifer\" in Latin), since all are personifications of the same planet.</p>",
+  "family": "<p>By one account Hesperus's father was the mortal Cephalus, while Phosphorus's father was the star god Astraeus. Other sources state that Hesperus was the brother of Atlas, and thus the son of Iapetus. Eosphorus or Hesperus was said to be the father of Ceyx and Daedalion, and in some sources also of the Hesperides.</p>",
+  "stories": "<p>Maurus Servius Honoratus, in his commentaries on Virgil's Eclogues, mentions that Hesperus inhabited Mount Oeta in Thessaly and loved the young Hymenaeus there, who sang at the wedding of Dionysus and Ariadne. Servius makes no distinction between the Evening Star and the Morning Star, calling both Hesperus and the Lucifer of Ida.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>\"Heosphoros\" in the Greek Septuagint and \"Lucifer\" in Jerome's Latin Vulgate were used to translate the Hebrew \"Helel\" (Venus as the brilliant, bright or shining one), \"son of Shahar (Dawn)\" in the Hebrew version of Isaiah 14:12.</p><p>In the philosophy of language, \"Hesperus is Phosphorus\" is a much-discussed sentence about the semantics of proper names. Gottlob Frege used \"the evening star\" and \"the morning star\" to illustrate his distinction between sense and reference, and later philosophers changed the example to proper names. Saul Kripke used the sentence to argue that knowledge of something necessary, here the identity of Hesperus and Phosphorus, could be empirical rather than knowable a priori.</p>"
+ },
+ "relations": [
+  [
+   "Eos",
+   "parent",
+   "",
+   "A son of the dawn goddess Eos (Roman Aurora), he is the half-brother of her other son, Phosphorus"
+  ],
+  [
+   "Phosphorus",
+   "sibling",
+   "half-brother",
+   "A son of the dawn goddess Eos (Roman Aurora), he is the half-brother of her other son, Phosphorus"
+  ],
+  [
+   "Cephalus",
+   "parent",
+   "one account; the mortal",
+   "By one account, Hesperus' father was the mortal Cephalus"
+  ],
+  [
+   "Iapetus",
+   "parent",
+   "other sources",
+   "Other sources, however, state that Hesperus was the brother of Atlas, and thus the son of Iapetus"
+  ],
+  [
+   "Atlas",
+   "sibling",
+   "other sources",
+   "Other sources, however, state that Hesperus was the brother of Atlas, and thus the son of Iapetus"
+  ],
+  [
+   "Vesper",
+   "identified-with",
+   "Roman equivalent",
+   "Hesperus' Roman equivalent is Vesper"
+  ],
+  [
+   "Ceyx",
+   "child",
+   "as Eosphorus or Hesperus",
+   "Eosphorus/Hesperus was said to be the father of Ceyx and Daedalion"
+  ],
+  [
+   "Daedalion",
+   "child",
+   "as Eosphorus or Hesperus",
+   "Eosphorus/Hesperus was said to be the father of Ceyx and Daedalion"
+  ],
+  [
+   "Hesperides",
+   "child",
+   "in some sources",
+   "In some sources, he is also said to be the father of the Hesperides"
+  ],
+  [
+   "Hymenaeus",
+   "companion",
+   "Servius; beloved",
+   "Hesperus inhabited Mount Oeta in Thessaly and that there he had loved the young Hymenaeus"
+  ]
+ ],
+ "summary": "Hesperus is the Greek personification of the Evening Star, the planet Venus at dusk, a son of Eos and half-brother of the Morning Star Phosphorus. His Roman equivalent is Vesper, and his name gave a much-cited example in the philosophy of language.",
+ "notes": [
+  "The article gives his father as Cephalus in one account and his parentage as Iapetus (brother of Atlas) in other sources; kept apart.",
+  "The article says Servius treats Hesperus and the morning Lucifer as one."
+ ]
+}

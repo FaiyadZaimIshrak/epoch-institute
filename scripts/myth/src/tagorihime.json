@@ -1,0 +1,76 @@
+{
+  "name": "Tagorihime",
+  "tradition": "japanese",
+  "rank": "goddess",
+  "region": "Central & East Asia",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Tagorihime is a Japanese goddess of mist, one of three sisters worshipped on the island of Okinoshima.",
+  "info": "Tagorihime, also written Takiribime, is a Japanese goddess of the Munakata triad, born from the oath between Amaterasu and Susanoo and enshrined at Okitsu-miya on Okinoshima.",
+  "facts": {
+    "domains": "mist (as her name is understood); the island of Okinoshima",
+    "symbols": "",
+    "parents": "Susanoo (declared her father at the oath); Amaterasu bore her from Susanoo's sword",
+    "consorts": "Okuninushi (in the Kojiki's genealogy)",
+    "children": "Ajisukitakahikone; Shitateruhime",
+    "centres": "Okitsu-miya of Munakata Taisha on Okinoshima; Itsukushima Shrine",
+    "equivalents": "Okitsushimahime (Kojiki); Ichikishimahime (Nihon Shoki, third variant)"
+  },
+  "t": [
+    "Tagorihime is one of the three Munakata goddesses, born at the oath between Amaterasu and Susanoo.",
+    "The Kojiki and the Nihon Shoki disagree on the order of the sisters' birth and on which of the three shrines holds each.",
+    "At Munakata Taisha she is enshrined at Okitsu-miya on Okinoshima."
+  ],
+  "dyk": "Her name is read as meaning 'woman of the mist', and the Nihon Shoki's variants disagree on which of the three Munakata shrines is hers.",
+  "sections": {
+    "who": "<p>Tagorihime (also Takiribime, Takirihime or Tagirihime) is a goddess of Japanese mythology and one of the three Munakata goddesses. At Munakata Taisha she is worshipped as Tagorihime no Kami and enshrined at Okitsu-miya on Okinoshima. The Kojiki writes her name Takiribime no Mikoto and the Nihon Shoki writes it Tagorihime or Takirihime. Her name is explained as 'woman of the mist': the first element is a prefix, kiri is 'mist' and bime is 'princess'.</p>",
+    "family": "<p>She was born from the oath between the goddess Amaterasu and the god Susanoo. In the account given, Amaterasu took Susanoo's sword and bore the three Munakata goddesses, who were then declared Susanoo's children because they came from his object. The Kojiki's genealogy of the god Okuninushi records that she bore him two children, Ajisukitakahikone and Shitateruhime. The Kojiki gives her a second name, Okitsushimahime, meaning 'woman of the far island'; the Nihon Shoki's third variant instead gives that other name to Ichikishimahime.</p>",
+    "stories": "<p>The sources agree that the three goddesses are the deities the people of Munakata believe in. They differ on the order of birth and on the shrines. In the Kojiki she is born first, as Takiribime, and enshrined at Okitsu-miya. In the main text of the Nihon Shoki she is also born first, as Tagorihime, and enshrined at Okitsu-miya, as at present-day Munakata Taisha. In the Nihon Shoki's first variant she is born third and enshrined at Hetsu-miya. In the second she is born second and enshrined at Naka-tsu-miya. In the third, as Takirihime, she is born third and enshrined at Hetsu-miya.</p>",
+    "worship": "<p>Some shrines enshrine her alone and others as one of the three goddesses. They include Okitsu-miya of Munakata Taisha in Munakata, Fukuoka, and Itsukushima Shrine on Miyajima, Hiroshima. Others are Nikko Futarasan Shrine and Takinoo Shrine in Nikko, Tochigi; Chikatsu Shrine in Utsunomiya; and Izumo Taisha, Hinomisaki Shrine and Saihime-yama Shrine in Shimane. Munakata and Itsukushima shrines across the country enshrine her with her sisters, and Hachioji shrines enshrine her with the eight deities born from the oath.</p>",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Susanoo",
+      "parent",
+      "declared father",
+      "須佐之男命の物実から生まれたのでその子であると宣言された"
+    ],
+    [
+      "Amaterasu",
+      "parent",
+      "bore her from Susanoo's sword",
+      "天照大御神が須佐之男命の持つ剣を譲り受けて宗像三女神を生み"
+    ],
+    [
+      "Okuninushi",
+      "spouse",
+      "Kojiki",
+      "大国主神との間に阿遅鉏高日子根神（あぢすきたかひこね・味耜高彦根神）と下照比売（したてるひめ）を生んだ"
+    ],
+    [
+      "Ajisukitakahikone",
+      "child",
+      "Kojiki",
+      "阿遅鉏高日子根神（あぢすきたかひこね・味耜高彦根神）と下照比売（したてるひめ）を生んだ"
+    ],
+    [
+      "Shitateruhime",
+      "child",
+      "Kojiki",
+      "阿遅鉏高日子根神（あぢすきたかひこね・味耜高彦根神）と下照比売（したてるひめ）を生んだ"
+    ]
+  ],
+  "summary": "Tagorihime is a Japanese goddess, one of the three Munakata goddesses born from the oath between Amaterasu and Susanoo. Enshrined at Okitsu-miya on Okinoshima, she appears in the Kojiki and Nihon Shoki, which differ on her order of birth and her shrine.",
+  "notes": [
+    "Article is the Japanese Wikipedia; no desc file existed.",
+    "The article does not name the other two Munakata goddesses, so no sibling relations are drawn.",
+    "The article says both that Amaterasu bore the goddesses and that they were declared Susanoo's children; both parent relations are given, with versions.",
+    "The Kojiki gives Okitsushimahime as her other name, the Nihon Shoki's third variant as Ichikishimahime's other name; the first is in the text only.",
+    "Shrine list in the article has a duplicated line for Takinoo Shrine; shrine names are rendered, not quoted."
+  ]
+}

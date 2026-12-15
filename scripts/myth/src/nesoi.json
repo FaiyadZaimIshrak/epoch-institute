@@ -1,0 +1,53 @@
+{
+ "name": "Nesoi",
+ "tradition": "greek",
+ "rank": "spirit",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "The Nesoi were the spirits of the islands in Greek myth.",
+ "info": "The Nesoi are the personifications of islands in ancient Greek myth, said by Callimachus to have been made from the remains of the Ourea after Poseidon destroyed them.",
+ "facts": {
+  "domains": "islands",
+  "symbols": "",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "The Nesoi personify islands; the Greek word means \"islands\".",
+  "Callimachus says they arose from the remains of the Ourea."
+ ],
+ "dyk": "In Callimachus, Poseidon destroyed the Ourea with his trident in a rage, and the pieces he threw into the sea became the Nesoi.",
+ "sections": {
+  "who": "<p>The Nesoi (Greek Nesoi, \"islands\") were, in ancient Greek myth, the personifications of islands.</p>",
+  "family": "<p>According to Callimachus, the Ourea were destroyed by Poseidon and his trident during one of his rages. When he cast their remains into the sea, they became the Nesoi.</p>",
+  "stories": "",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Ourea",
+   "born-from",
+   "Callimachus",
+   "when he cast the remains of the Ourea into the sea, they became the Nesoi"
+  ],
+  [
+   "Poseidon",
+   "created-by",
+   "Callimachus",
+   "the Ourea were destroyed by Poseidon and his trident"
+  ]
+ ],
+ "summary": "The Nesoi are the personified islands of Greek myth. Callimachus says they came from the remains of the Ourea, which Poseidon destroyed with his trident and threw into the sea.",
+ "notes": [
+  "The article is very short; the Poseidon tie is drawn as created-by because his act turned the Ourea into the Nesoi."
+ ]
+}

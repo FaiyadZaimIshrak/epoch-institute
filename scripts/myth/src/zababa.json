@@ -1,0 +1,80 @@
+{
+  "name": "Zababa",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the Early Dynastic period to the end of the first millennium BCE",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Zababa was a Mesopotamian war god and the protector of the city of Kish, shown by an eagle.",
+  "info": "Zababa was a Mesopotamian war god and the tutelary deity of the city of Kish, regarded as a son of Enlil and later of Ashur in Assyria, with Bau as his wife.",
+  "facts": {
+    "domains": "war; the city of Kish",
+    "symbols": "the eagle; a staff topped with an eagle",
+    "parents": "Enlil; in Assyria under Sennacherib, Ashur",
+    "consorts": "Bau; possibly Inanna of Kish (disputed)",
+    "children": "",
+    "centres": "Kish; Babylon; Assur; Ur; Uruk",
+    "equivalents": "Ninurta (at times); Marduk of warfare"
+  },
+  "t": [
+    "Zababa was the tutelary god of Kish and a war god.",
+    "Bau came to be regarded as his wife in the Old Babylonian period.",
+    "No myths focused on him are known."
+  ],
+  "dyk": "A constellation named after Zababa was recognised in Mesopotamian astronomy, and its stars were named parts of his body, such as \"Eye of Zababa\" and \"Shin of Zababa\".",
+  "sections": {
+    "who": "<p>Zababa was a Mesopotamian god, the tutelary deity of the city of Kish and regarded as a god of war. His name has no plausible Sumerian or Semitic etymology, according to Gonzalo Rubio. His importance was often considered secondary to Ninurta and Nergal, but in texts from the reign of Hammurabi of Babylon he appears as the primary war god. He was called \"great hero\" (qarrādum rabium).</p>",
+    "family": "<p>Zababa was initially seen as a son of Enlil. In Assyria during the reign of Sennacherib he started to be viewed as a son of Ashur instead, according to an oracular inquiry made before a temple was built. The goddess Bau came to be viewed as his wife after her introduction to Kish in the Old Babylonian period, and from the Middle Babylonian period the pairing became common. Joan Goodnick Westenholz argues that earlier Inanna of Kish was regarded as his spouse, but Ryan D. Winters points out that no primary source calls them a couple. Papsukkal was regarded as his vizier. Two minor goddesses, Iqbi-damiq and Ḫussinni, were associated with his temple, and Frans Wiggermann suggests they might have been regarded as his children.</p>",
+    "stories": "<p>No myths focused on Zababa are known. He speaks in an UD.GAL.NUN composition about the building of Enlil's temple at Nippur, appears in legends about rulers of the Akkadian Empire (the king of Kish Ur-Zababa bore a name meaning \"man of Zababa\"), and is mentioned in Urash and Marduk and in Enmesharra's Defeat.</p>",
+    "worship": "<p>The oldest source naming him, an inscribed plaque of c. 2750-2600 BCE, ties him to Kish, where his temple was Edubba, with a cella called Emeteursag. The seventeenth of the Zame Hymns from Abu Salabikh and the thirty-fifth of the Temple Hymns are dedicated to him. In the Old Babylonian period Sumu-la-El and Hammurabi rebuilt his temple, and Warad-Sin built one for him in Ur. Sennacherib built one in Assur, and one of the gates of Babylon was named after him. Nebuchadnezzar II rebuilt the Edubba for Zababa and Bau, and in the Seleucid period his cult was transferred from Kish to Babylon.</p>",
+    "depiction": "<p>The eagle was his symbolic animal, and on kudurru boundary stones he was represented by a staff topped with an eagle.</p>",
+    "legacy": "<p>In Bronze Age Anatolia his name was used as a logogram for several war gods, among them Wurunkatte in Hittite contexts and Ḫešui in Hurrian. The Syncretic Hymn to Marduk calls Zababa \"Marduk of warfare\". The Elamite name Nabbazabba may derive from his.</p>"
+  },
+  "relations": [
+    [
+      "Enlil",
+      "parent",
+      "initially",
+      "Zababa could be regarded as a son of Enlil."
+    ],
+    [
+      "Ashur",
+      "parent",
+      "in Assyria under Sennacherib",
+      "Zababa started to be considered a son of Ashur instead."
+    ],
+    [
+      "Bau",
+      "spouse",
+      "from the Old Babylonian period",
+      "Bau, originally the wife of Ningirsu, could also be regarded as Zababa's wife."
+    ],
+    [
+      "Papsukkal",
+      "companion",
+      "vizier (An = Anum)",
+      "Papsukkal was regarded as Zababa's vizier"
+    ],
+    [
+      "Ninurta",
+      "identified-with",
+      "at times, as in the Epic of Anzû",
+      "Sometimes, as attested for example in the Epic of Anzû (tablet III, line 32), the two could be equated."
+    ],
+    [
+      "Marduk",
+      "aspect-of",
+      "Syncretic Hymn to Marduk",
+      "refers to Zababa as \"Marduk of warfare\""
+    ]
+  ],
+  "summary": "Zababa was a Mesopotamian war god and the tutelary deity of Kish. Regarded as a son of Enlil, later of Ashur in Assyria, he was paired with Bau and worshipped in Babylonia and Assyria through the first millennium BCE.",
+  "notes": [
+    "desc/zababa.txt gives his consort as Bau or, in later times, Inanna; the article says no primary source calls Inanna and Zababa a couple (Winters), so only Bau is printed as his wife.",
+    "desc says Ninurta identified him; the article says the two were only sometimes equated and treated apart on kudurru and in treaties.",
+    "The article says Kassite Zababa-shuma-iddin was the penultimate Kassite king."
+  ]
+}

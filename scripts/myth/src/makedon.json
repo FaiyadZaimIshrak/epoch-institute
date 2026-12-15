@@ -1,0 +1,105 @@
+{
+  "name": "Makedon",
+  "tradition": "greek",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Makedon was the hero who gave his name to Macedonia.",
+  "info": "Makedon, also Makednos or Macedon, was the eponymous ancestor of the Makedones in various ancient Greek narratives, a native or immigrant leader from Epirus given different parents in different sources.",
+  "facts": {
+    "domains": "eponymous ancestor of the Macedonians",
+    "symbols": "",
+    "parents": "Zeus and Thyia (Hesiod); Aeolus (Hellanicus); Osiris (Diodorus); Lycaon (Apollodorus)",
+    "consorts": "a local woman",
+    "children": "Pierus; Amathus",
+    "centres": "Macedonia; Pieria; Emathia",
+    "equivalents": ""
+  },
+  "t": [
+    "Makedon gave his name to Macedonia, according to various ancient narratives.",
+    "The Hesiodic Catalogue of Women makes him a son of Zeus and Thyia and brother of Magnes.",
+    "Other sources make him a son of Aeolus, Osiris or Lycaon."
+  ],
+  "dyk": "In Diodorus Siculus, Makedon and Anubis are the two sons of Osiris who accompany him on his campaign, wearing the skin of a wolf and a dog.",
+  "sections": {
+    "who": "<p>In Greek mythology, Makedon (also Makednos, or Macedon) was the eponymous ancestor of the Makedones according to various fragmentary ancient narratives. In most versions he is a native or immigrant leader from Epirus who gave his name to Macedonia, previously called Emathia according to Strabo, which according to Marsyas of Pella had until then been part of ancient Thrace. His name is related to the Greek makednós, 'tall, slim', and the tribal name is commonly explained as 'the tall ones' or 'highlanders'. Strabo calls him an old chieftain (archaios hegemon) and Pseudo-Scymnus an earth-born king.</p>",
+    "family": "<p>In the Hesiodic Catalogue of Women, quoted by Constantine Porphyrogenitus, Makedon is the son of Zeus and Thyia, daughter of Deucalion, and brother of Magnes; they lived around Pieria and Olympus. Marsyas of Pella confirms this and adds that Makedon married a local woman and had two sons, Pierus and Amathus, after whom Pieria and Amathia were named. Thyia was the sister of Hellen, so Makedon was Hellen's nephew. Hellanicus makes him a son of Aeolus; Eustathius names him as one of Aeolus' ten sons and so a son of Hellen. In Diodorus Siculus, drawing mainly on Hecataeus of Abdera, he is a son of Osiris, and brother of Anubis, left by Osiris as king of Macedonia. According to Apollodorus, Macednus is the tenth of the fifty sons of Lycaon, king of Arcadia, by the naiad Cyllene, by Nonacris, or by an unknown woman; in Aelian's story of Pindus and the Serpent he is son of Lycaon, king of Emathia. Eustathius also relates a version in which Aeacus is his father.</p><p>Stephanus lists further descendants: Atintan, Beres (father of Mieza, Beroea and Olganos), Europus by Oreithyia daughter of Cecrops, and Oropus, which may be a confusion; in the version of Lycaon, Pindus is his son.</p>",
+    "stories": "<p>In Diodorus Siculus' account of Osiris' campaign, Anubis wore a dog's skin and Makedon the fore-parts of a wolf, and for this reason these animals are held in honour among the Egyptians. Makedon has taken the place of the Egyptian wolf-god of Lycopolis, Wepwawet, and in later traditions he is mentioned as a son of the werewolf Lycaon.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>Modern scholars read the Hesiodic genealogy in different ways. Robert Fowler holds that it acknowledges the Macedonians' affinity to the Hellenes through descent from Deukalion while making the link oblique. Martin Litchfield West reads it as stating that the Macedonians are not Hellenic, though the Hellenes of Hellen are a Phthian tribe rather than the Greeks as a whole. Karren Stoppie holds that Hesiod did not count the Macedonians as Hellenes. Christiane Sourvinou-Inwood, N. G. L. Hammond and Johannes Engels argue that the poem presents them as Greek, more specifically Aeolian, since Magnes' Magnetes were an Aeolic tribe. Eugene N. Borza cautions against using mythical genealogies as conclusive evidence of ethnic identity.</p>"
+  },
+  "relations": [
+    [
+      "Zeus",
+      "parent",
+      "Hesiod's Catalogue of Women, Marsyas of Pella",
+      "Makedon, the son of Zeus and Thyia, daughter of Deucalion"
+    ],
+    [
+      "Thyia",
+      "parent",
+      "Hesiod's Catalogue of Women, Marsyas of Pella",
+      "Makedon, the son of Zeus and Thyia, daughter of Deucalion"
+    ],
+    [
+      "Magnes",
+      "sibling",
+      "Hesiodic Catalogue of Women",
+      "bore to thunder-loving Zeus, two sons, Magnes and Macedon, the horse lover"
+    ],
+    [
+      "Aeolus (not the god)",
+      "parent",
+      "Hellanicus; not the god of the winds",
+      "Makedon is son of Aeolus"
+    ],
+    [
+      "Osiris",
+      "parent",
+      "Diodorus Siculus",
+      "Osiris was accompanied on his campaign, as the Egyptian account goes, by his two sons Anubis and Macedon"
+    ],
+    [
+      "Anubis",
+      "sibling",
+      "Diodorus Siculus",
+      "by his two sons Anubis and Macedon"
+    ],
+    [
+      "Lycaon",
+      "parent",
+      "Apollodorus; Aelian",
+      "Macednus is the tenth of the fifty sons of the impious Lycaon king of Arcadia"
+    ],
+    [
+      "Pierus (not the father of Oeagrus)",
+      "child",
+      "Marsyas of Pella; not the father of Oeagrus",
+      "Makedon had two sons by a local woman: Pierus and Amathus"
+    ],
+    [
+      "Amathus",
+      "child",
+      "Marsyas of Pella",
+      "Makedon had two sons by a local woman: Pierus and Amathus"
+    ],
+    [
+      "Pindus",
+      "child",
+      "version of Lycaon, king of Emathia",
+      "Pindus is a son of Makedon, who gave his name to Pindus"
+    ]
+  ],
+  "summary": "Makedon was the eponymous ancestor of the Makedones, the leader who gave Macedonia its name. Sources make him a son of Zeus and Thyia, of Aeolus, of Osiris or of Lycaon, and modern scholars disagree on what the Hesiodic genealogy says of Macedonian identity.",
+  "notes": [
+    "No desc file. Eustathius is quoted as 'son of Aeacus' instead of Lycaon; given in the text without a relation row.",
+    "The article's text on Wepwawet says Makedon 'has taken the place of' the wolf-god; not drawn as identified-with.",
+    "The article gives Makedon different origins (Epirus, Thrace, Arcadia, Egypt); all given as versions.",
+    "The relation row for Lycaon carries a 'not the' tag by mistake: Lycaon here is the Arcadian king himself."
+  ]
+}

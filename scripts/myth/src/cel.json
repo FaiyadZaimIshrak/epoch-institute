@@ -1,0 +1,60 @@
+{
+  "name": "Cel",
+  "tradition": "etruscan",
+  "rank": "goddess",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Cel was the Etruscan goddess of the earth, much like the Greek Gaia.",
+  "info": "Cel was the Etruscan goddess of the earth, mother of the giant Celsclan, whose name probably gave the month Celi (September) its name and who stands beside the Greek Gaia and the Roman Terra.",
+  "facts": {
+    "domains": "the earth",
+    "symbols": "lower body formed of vegetation (possibly)",
+    "parents": "",
+    "consorts": "",
+    "children": "Celsclan",
+    "centres": "a sanctuary at Castiglione del Lago near Lake Trasimeno",
+    "equivalents": "Gaia (Greek); Terra (Roman)"
+  },
+  "t": [
+    "Cel was the Etruscan goddess of the earth.",
+    "The month Celi (September) of the Etruscan calendar is likely named for her.",
+    "She is placed in section 13 of the Liver of Piacenza."
+  ],
+  "dyk": "Five votive bronze statuettes dedicated to Cel Ati (\"Mother Cel\") were found in a sanctuary near Lake Trasimeno.",
+  "sections": {
+    "who": "<p>Cel was the Etruscan goddess of the earth. On the Etruscan calendar, the month of Celi (September) is likely named for her. Her Greek counterpart is Gaia and her Roman counterpart is Terra.</p>",
+    "family": "<p>In Etruscan mythology Cel was the mother of a giant, Celsclan, whose name means \"son of Cel\".</p>",
+    "stories": "<p>A bronze mirror from the 5th century BCE depicts a theomachy in which Celsclan is a giant attacked by Laran, the god of war.</p>",
+    "worship": "<p>In a sanctuary near Lake Trasimeno, at Castiglione del Lago, five votive bronze statuettes were found dedicated to Cel Ati (\"Mother Cel\"). The inscription on each reads mi celś atial celthi, \"I [belong to, have been given] to Cel the mother, here [in this sanctuary].\" Cel appears on the Liver of Piacenza, a bronze model of a liver marked for the Etruscan practice of haruspicy, in section (or house) 13.</p>",
+    "depiction": "<p>Another mirror depicts anguiped giants in the company of a goddess, possibly Cel, whose lower body is formed of vegetation.</p>",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Celsclan",
+      "child",
+      "",
+      "Cel was the mother of a giant Celsclan"
+    ],
+    [
+      "Gaia",
+      "identified-with",
+      "Greek",
+      "Her Greek counterpart is Gaia and her Roman counterpart is Terra."
+    ],
+    [
+      "Terra",
+      "identified-with",
+      "Roman",
+      "Her Greek counterpart is Gaia and her Roman counterpart is Terra."
+    ]
+  ],
+  "summary": "Cel was the Etruscan goddess of the earth, mother of the giant Celsclan. She was worshipped as Cel Ati, Mother Cel, at a sanctuary near Lake Trasimeno and appears on the Liver of Piacenza. Her counterparts are the Greek Gaia and the Roman Terra.",
+  "notes": [
+    "The article's name for the page is Cel (goddess); no dates beyond a 5th century BCE mirror, so span is left empty."
+  ]
+}

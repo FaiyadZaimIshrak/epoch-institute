@@ -1,0 +1,49 @@
+{
+  "name": "Camulus",
+  "tradition": "celtic",
+  "rank": "god",
+  "region": "Europe",
+  "span": "attested in Latin inscriptions of the 1st to 3rd centuries CE",
+  "start": 1,
+  "end": 300,
+  "circa": true,
+  "kids": true,
+  "kid": "Camulus was a god of the Gauls whom the Romans compared to their war god Mars.",
+  "info": "Camulus was a god of Gaulish and Brittonic religion, equated with Mars in Latin dedications of the 1st to 3rd centuries, and his cult was especially tied to the Remi of the Reims region.",
+  "facts": {
+    "domains": "war; protector of the Remi",
+    "symbols": "",
+    "parents": "",
+    "consorts": "",
+    "children": "",
+    "centres": "Reims (Durocortorum); Rindern",
+    "equivalents": "Mars (interpretatio romana)"
+  },
+  "t": [
+    "Camulus is known almost entirely from Latin votive inscriptions, mostly altars from northern Gaul and the German provinces.",
+    "Roman writers and dedicants equated him with Mars.",
+    "His name survives in Camulodunum, the pre-Roman name of Colchester, and has been linked to Camelot."
+  ],
+  "dyk": "The name Camulus was far more common as a personal name than as the name of a god, and the scholar Bernhard Maier doubts that it always named a widely worshipped deity.",
+  "sections": {
+    "who": "<p>Camulus or Camulos (Gaulish: Camulos) was a god of Gaulish and Brittonic religion, generally identified with the Roman god Mars through the interpretatio romana. He is known chiefly from Latin votive inscriptions of the 1st to 3rd centuries, found in northern Gaul and the German provinces and as far afield as Britain and Dacia, and his cult was particularly associated with the Remi of the Reims region. The same name is very widely attested as a personal name across the Celtic-speaking world, which has prompted debate over its meaning and over whether some attestations name the god or serve as a secular personal name.</p>",
+    "family": "",
+    "stories": "",
+    "worship": "<p>Camulus is known almost entirely from Latin votive inscriptions. Most are altars set up in northern Gaul and the German provinces, in the region between the Seine and the Rhine, and the cult centres on Reims (Durocortorum), the capital of the Remi. Bernhard Maier and Andreas Hofeneder count six dedications to Mars Camulus, while the fuller survey by Simon Corcoran, Benet Salway and Peter Salway lists about ten, from Rome and Sarmizegetusa in Dacia to the Antonine Wall in Britain. One dedication from Rome names Camulus on his own, in a list of gods. Several of the dedicants are citizens of the Remi, among them the builders of the temple at Rindern. His close association with the Remi points to the role of a tribal protector.</p>",
+    "depiction": "",
+    "legacy": "<p>The name Camulus underlies several ancient place-names. The best known is Camulodunum, 'the fort of Camulus', the pre-Roman name of the great oppidum at modern Colchester, the chief seat of the Trinovantes. A second Camulodunum lay in the territory of the Brigantes, where Ptolemy places it. Camulodunum was the chief mint of Cunobelinus, and the abbreviated place-name appears on his coinage. The name Camulodunum has been proposed as the ultimate source of Camelot, the seat of King Arthur in medieval romance. Some have also compared the name with the Old Irish cumall, 'champion', and tried to connect Camulus with Cumall, the father of the hero Finn, though Andreas Hofeneder rejects one such proposal.</p>"
+  },
+  "relations": [
+    [
+      "Mars",
+      "identified-with",
+      "interpretatio romana",
+      "Camulus or Camulos (Gaulish: Camulos) was a god of Gaulish and Brittonic religion, generally identified with the Roman god Mars through the interpretatio romana."
+    ]
+  ],
+  "summary": "Camulus was a Gaulish and Brittonic god known from Latin votive inscriptions of the 1st to 3rd centuries, regularly equated with Mars and tied to the Remi of Reims. His name appears in Camulodunum, now Colchester, and as a very common personal name.",
+  "notes": [
+    "No desc file. The batch tradition 'roman' is kept for the checker, but the article is plainly about a Gaulish and Brittonic (Celtic) god, so a tradition of 'celtic' would fit better.",
+    "The article says the etymology is disputed (Delamarre: 'champion' or 'servant'; Maier: obscure). Dates are read from the inscriptions' 1st to 3rd centuries."
+  ]
+}

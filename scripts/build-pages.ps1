@@ -366,12 +366,21 @@ $SECBIT = @{ foundation = 1; socioeconomy = 2; military = 4; governance = 8; imp
   origins = 1; beliefs = 2; structure = 2; texts = 4; literature = 4; spread = 8; speakers = 8; community = 16; change = 16; legacy = 32 }
 # a profile's address by its kind (shared-data.js PROFILE_KINDS paths): states and empires /empire/, religions
 # /religion/, languages /language/; read here because the entry pages link the profiles that mention them
-$KINDPATH = @{ religion = 'religion'; language = 'language'; culture = 'culture'; ideology = 'ideology'; work = 'work'; life = 'life'; city = 'city'; battle = 'battle'; fiction = 'fiction'; myth = 'myths'; movement = 'movement'; government = 'government' }
+$KINDPATH = @{ religion = 'religion'; language = 'language'; culture = 'culture'; ideology = 'ideology'; work = 'work'; life = 'life'; city = 'city'; battle = 'battle'; fiction = 'fiction'; myth = 'myths'; mythology = 'mythology'; deity = 'god'; movement = 'movement'; government = 'government' }
 $PROFURL = @{}
 foreach ($m in [regex]::Matches([IO.File]::ReadAllText("$Repo\shared-data.js", $U8), '\{"name": ("(?:[^"\\]|\\.)*"), "region": "[^"]*", "kind": "(\w+)"')) {
   $PROFURL[$JSS.Deserialize($m.Groups[1].Value, [string])] = '/' + $KINDPATH[$m.Groups[2].Value] + '/'
 }
-function ProfUrl([string]$name) { $(if ($PROFURL.ContainsKey($name)) { $PROFURL[$name] } else { '/empire/' }) + [EpochBuild.W]::ToSlug($name) }
+# the Mythology section's gods (scripts/myth/deities.js, read by generator.html and here only, not by the pages), with
+# their own slug where the name does not give it ("Danu (Hinduism)")
+$PROFSLUG = @{}
+if (Test-Path "$Repo\scripts\myth\deities.js") {
+  foreach ($m in [regex]::Matches([IO.File]::ReadAllText("$Repo\scripts\myth\deities.js", $U8), '\{"name":("(?:[^"\\]|\\.)*"),"region":"[^"]*","kind":"deity"[^}]*\}')) {
+    $dn = $JSS.Deserialize($m.Groups[1].Value, [string]); $PROFURL[$dn] = '/god/'
+    $ds = [regex]::Match($m.Value, '"slug":"([^"]+)"'); if ($ds.Success) { $PROFSLUG[$dn] = $ds.Groups[1].Value }
+  }
+}
+function ProfUrl([string]$name) { $(if ($PROFURL.ContainsKey($name)) { $PROFURL[$name] } else { '/empire/' }) + $(if ($PROFSLUG.ContainsKey($name)) { $PROFSLUG[$name] } else { [EpochBuild.W]::ToSlug($name) }) }
 $ABOUT = @{ person = 'Person'; place = 'Place'; event = 'Event'; conflict = 'Event'; polity = 'Country'; institution = 'Organization'; work = 'CreativeWork'; term = 'DefinedTerm'; idea = 'DefinedTerm'; factor = 'DefinedTerm'; group = 'Thing' }
 $REGION = [ordered]@{ 'british-isles' = 'British Isles'; 'france-low-countries' = 'France and the Low Countries'; 'iberia' = 'Iberia'; 'italy' = 'Italy'; 'hre-germany-central-europe' = 'Germany and Central Europe'
   'greece-aegean' = 'Greece and the Aegean'; 'balkans-hungary' = 'Balkans and Hungary'; 'scandinavia-baltic' = 'Scandinavia and the Baltic'; 'poland-lithuania-russia' = 'Poland, Lithuania and Russia'
@@ -1458,9 +1467,12 @@ foreach ($e in $ENT) {
   # a line at its foot; now a box under the title names it (the profile's emblem, or the state page)
   $ownSt = if ($ESP) { $ESP[$e.slug] } else { $null }; $mainBox = ''
   if ($ownSt -and $NODE.ContainsKey([string]$ownSt)) { $mainBox = '<a class="enc-main" href="' + (StateUrl $NODE[[string]$ownSt]) + '"><span class="enc-main-t"><b>State page</b><i>Its history, rulers, lineage and connections &rarr;</i></span></a>' }
-  elseif ($SELFP.ContainsKey($e.slug) -and $INVPROF.ContainsKey($SELFP[$e.slug])) {
-    $mbN = $SELFP[$e.slug]; $mbLogo = if ([IO.File]::Exists("$Repo\logos\thumbs\$mbN.png")) { '<img src="/logos/thumbs/' + [Uri]::EscapeDataString($mbN) + '.png" alt="" width="44" height="44">' } else { '' }
-    $mainBox = '<a class="enc-main" href="' + (ProfUrl $mbN) + '">' + $mbLogo + '<span class="enc-main-t"><b>' + (Hx $mbN) + ': the full profile</b><i>Its whole story, key events and timeline &rarr;</i></span></a>' }
+  elseif ($SELFP.ContainsKey($e.slug) -and ($INVPROF.ContainsKey($SELFP[$e.slug]) -or $PROFURL[$SELFP[$e.slug]] -eq '/god/')) {
+    $mbN = $SELFP[$e.slug]; $mbGod = $PROFURL[$mbN] -eq '/god/'
+    # a god's emblem is the letter monogram of its initial (generator.html mythLetter)
+    $mbFile = if ($mbGod) { $mbL = [regex]::Match($mbN.Normalize([Text.NormalizationForm]::FormD), '[A-Za-z]'); '_letter-' + $(if ($mbL.Success) { $mbL.Value.ToUpper() } else { 'A' }) } else { $mbN }
+    $mbLogo = if ([IO.File]::Exists("$Repo\logos\thumbs\$mbFile.png")) { '<img src="/logos/thumbs/' + [Uri]::EscapeDataString($mbFile) + '.png" alt="" width="44" height="44">' } else { '' }
+    $mainBox = '<a class="enc-main" href="' + (ProfUrl $mbN) + '">' + $mbLogo + '<span class="enc-main-t"><b>' + (Hx $mbN) + $(if ($mbGod) { ': the full page</b><i>Family, stories, worship and its relation tree &rarr;</i>' } else { ': the full profile</b><i>Its whole story, key events and timeline &rarr;</i>' }) + '</span></a>' }
   [void]$body.Append('<header><p class="enc-kicker">' + $kicker + '</p><h1 class="enc-title">' + (Hx $e.name) + '</h1>' + $(if ($meta.Count) { '<p class="enc-meta">' + ($meta -join ' · ') + '</p>' } else { '' }) + $mainBox + "</header>`n")
   [void]$body.Append('<div class="enc-body"><p class="enc-desc">' + $descHtml + '</p>' + $fig + "</div>`n")
   if ($EMORE.ContainsKey([string]$e.slug)) {   # the entry told in more detail (scripts/entry-more.json), gold-linked like the description
@@ -5247,7 +5259,7 @@ $wnNotes = @(); if (Test-Path "$PSScriptRoot\whats-new.tsv") { foreach ($l in [I
 # improved in what exists) or "fix" note is never shown on its own; each week with any gets one general line instead
 function WnWeek([string]$d) { $x = [datetime]::ParseExact($d, 'yyyy-MM-dd', $INV); $x.AddDays(-(([int]$x.DayOfWeek + 6) % 7)).ToString('yyyy-MM-dd') }
 $wnCut = ([datetime]::ParseExact($TODAY, 'yyyy-MM-dd', $INV)).AddDays(-30).ToString('yyyy-MM-dd')
-$WNSEC = [ordered]@{ '/encyclopedia/' = 'Encyclopedia entries'; '/songs/' = 'Songs'; '/empire/' = 'Profiles'; '/culture/' = 'Profiles'; '/religion/' = 'Profiles'; '/language/' = 'Profiles'; '/movement/' = 'Profiles'; '/government/' = 'Profiles'; '/ideology/' = 'Profiles'; '/work/' = 'Profiles'; '/life/' = 'Profiles'; '/city/' = 'Profiles'; '/battle/' = 'Profiles'; '/fiction/' = 'Profiles'; '/myths/' = 'Profiles'; '/state/' = 'States'; '/years/' = 'Years'; '/teachers/' = "Teachers' Corner"; '/essays/' = 'Essays'; '/paths/' = 'Reading paths'; '/speeches/' = 'Speeches'; '/societies/' = 'Social ladders' }
+$WNSEC = [ordered]@{ '/encyclopedia/' = 'Encyclopedia entries'; '/songs/' = 'Songs'; '/empire/' = 'Profiles'; '/culture/' = 'Profiles'; '/religion/' = 'Profiles'; '/language/' = 'Profiles'; '/movement/' = 'Profiles'; '/government/' = 'Profiles'; '/ideology/' = 'Profiles'; '/work/' = 'Profiles'; '/life/' = 'Profiles'; '/city/' = 'Profiles'; '/battle/' = 'Profiles'; '/fiction/' = 'Profiles'; '/myths/' = 'Profiles'; '/mythology/' = 'Profiles'; '/god/' = 'Profiles'; '/state/' = 'States'; '/years/' = 'Years'; '/teachers/' = "Teachers' Corner"; '/essays/' = 'Essays'; '/paths/' = 'Reading paths'; '/speeches/' = 'Speeches'; '/societies/' = 'Social ladders' }
 $wnGrp = [ordered]@{}
 foreach ($p in ($FSEEN.Keys | Where-Object { $FSEEN[$_] -and [string]::CompareOrdinal($FSEEN[$_], $wnCut) -ge 0 -and $_ -ne '/new' } | Sort-Object { $FSEEN[$_] } -Descending)) {
   $sec = 'Pages'; foreach ($k in $WNSEC.Keys) { if ($p.StartsWith($k) -and $p.Length -gt $k.Length) { $sec = $WNSEC[$k]; break } }
@@ -5340,6 +5352,9 @@ if ($LASTEXITCODE) { throw 'Today: scripts/tools/make-today.js failed (above)' }
 # and /research, so they run after both.
 foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-kind-indexes.js")) { Say $kiL }
 if ($LASTEXITCODE) { throw 'Kind index pages: scripts/tools/make-kind-indexes.js failed (above)' }
+# Mythology (Dec 2026): /mythology/ (the traditions by region) and /god/ (every god, A to Z, with rank buttons)
+foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-mythology-indexes.js")) { Say $kiL }
+if ($LASTEXITCODE) { throw 'Mythology index pages: scripts/tools/make-mythology-indexes.js failed (above)' }
 foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-explore.js")) { Say $kiL }
 if ($LASTEXITCODE) { throw 'Subject hub pages: scripts/tools/make-explore.js failed (above)' }
 # the picture credits (/credits/, 6 Dec 2026): no page credits its pictures under them; these pages list every one
@@ -5350,13 +5365,13 @@ foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-worlds.js")) { Say $kiL }
 if ($LASTEXITCODE) { throw 'Worlds of History: scripts/tools/make-worlds.js failed (above)' }
 
 # sitemaps: hand-written pages and profiles too (lastmod from their content)
-foreach ($p in @('/', '/discover', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/worlds/', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/', '/myths/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/encyclopedia/', '/state/', '/today-in-history/')) {
+foreach ($p in @('/', '/discover', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/worlds/', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/', '/myths/', '/mythology/', '/god/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/encyclopedia/', '/state/', '/today-in-history/')) {
   $file = if ($p -eq '/') { "$Repo\index" } elseif ($p.EndsWith('/')) { Join-Path $Repo ($p.Trim('/') + '\index') } else { Join-Path $Repo $p.TrimStart('/') }
   [void](Stamp $p ([IO.File]::ReadAllText($file, $U8)))
 }
 # the world pages (/worlds/<slug>, Dec 2026), written by make-worlds.js above
 foreach ($wf in (Get-ChildItem "$Repo\worlds" -File | Where-Object { $_.Name -ne 'index' -and $_.Name -ne '.htaccess' } | Sort-Object Name)) { [void](Stamp ('/worlds/' + $wf.Name) ([IO.File]::ReadAllText($wf.FullName, $U8))) }
-$PROF = @(); foreach ($dir in 'empire', 'religion', 'language', 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle', 'fiction', 'myths') { foreach ($f in Get-ChildItem "$Repo\$dir" -File -ErrorAction SilentlyContinue | Where-Object { -not $_.Extension -and $_.Name -ne 'index' }) { $p = "/$dir/" + $f.Name; [void](Stamp $p ([IO.File]::ReadAllText($f.FullName, $U8))); $PROF += $p } }
+$PROF = @(); foreach ($dir in 'empire', 'religion', 'language', 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle', 'fiction', 'myths', 'mythology', 'god') { foreach ($f in Get-ChildItem "$Repo\$dir" -File -ErrorAction SilentlyContinue | Where-Object { -not $_.Extension -and $_.Name -ne 'index' }) { $p = "/$dir/" + $f.Name; [void](Stamp $p ([IO.File]::ReadAllText($f.FullName, $U8))); $PROF += $p } }
 function UrlXml([string]$p, [string]$imgPath) {
   '<url><loc>' + (Hx ($SITE + $p)) + '</loc><lastmod>' + $SMNEW[$p][1] + '</lastmod>' + $(if ($imgPath) { '<image:image><image:loc>' + (Hx ($SITE + $imgPath)) + '</image:loc></image:image>' } else { '' }) + '</url>'
 }
@@ -5365,7 +5380,7 @@ function WriteSitemap([string]$name, $urls) {
   if ([EpochBuild.W]::WriteIfChanged("$Repo\sitemaps\$name", $x)) { $script:NWRITE++ }
 }
 function SitemapOf([string]$p) {
-  if ($p -like '/empire/*' -or $p -like '/religion/*' -or $p -like '/language/*' -or $p -like '/culture/*' -or $p -like '/government/*' -or $p -like '/movement/*' -or $p -like '/ideology/*' -or $p -like '/work/*' -or $p -like '/life/*' -or $p -like '/city/*' -or $p -like '/battle/*' -or $p -like '/fiction/*' -or $p -like '/myths/*') { return 'profiles' }
+  if ($p -like '/empire/*' -or $p -like '/religion/*' -or $p -like '/language/*' -or $p -like '/culture/*' -or $p -like '/government/*' -or $p -like '/movement/*' -or $p -like '/ideology/*' -or $p -like '/work/*' -or $p -like '/life/*' -or $p -like '/city/*' -or $p -like '/battle/*' -or $p -like '/fiction/*' -or $p -like '/myths/*' -or $p -like '/mythology/*' -or $p -like '/god/*') { return 'profiles' }
   if ($p -like '/encyclopedia/browse/*' -or $p -like '/encyclopedia/conflicts/*' -or $p -eq '/encyclopedia/' -or $p -eq '/encyclopedia/glossary' -or $p -eq '/encyclopedia/dynasties' -or $p -eq '/encyclopedia/wars') { return 'pages' }
   if ($p -like '/encyclopedia/*') { return 'encyclopedia' }
   if ($p -like '/state/browse/*' -or $p -eq '/state/') { return 'pages' }

@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Taíno and Caribbean Mythology: Gods, Stories and Sources</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The sacred stories of the Indigenous peoples of the Caribbean, above all the Taíno of the Greater Antilles, told in communal areítos and recorded in the…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Taíno and Caribbean Mythology: Gods, Stories and Sources">
+<meta property="og:description" content="The sacred stories of the Indigenous peoples of the Caribbean, above all the Taíno of the Greater Antilles, told in communal areítos and recorded in the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/mythology/taino-and-caribbean-mythology">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/mythology/taino-and-caribbean-mythology">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Mythology","item":"https://the-epoch-institute.org/profiles?kind=mythology"},{"@type":"ListItem","position":4,"name":"Taíno and Caribbean mythology"}]},{"@type":"Article","headline":"Taíno and Caribbean mythology","description":"The sacred stories of the Indigenous peoples of the Caribbean, above all the Taíno of the Greater Antilles, told in communal areítos and recorded in the…","url":"https://the-epoch-institute.org/mythology/taino-and-caribbean-mythology","mainEntityOfPage":"https://the-epoch-institute.org/mythology/taino-and-caribbean-mythology","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Taíno and Caribbean mythology"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=mythology">Mythology</a></li><li aria-current="page">Taíno and Caribbean mythology</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Ta%C3%ADno%20and%20Caribbean%20mythology.png" alt="Taíno and Caribbean mythology" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Mythology · Americas</p>
+        <h1 class="profile-detail-name">Taíno and Caribbean mythology</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">flourished for nearly 1,000 years before 1492</span></div>
+          <div class="info-stat"><span class="info-stat-label">People</span><span class="info-stat-val">The Indigenous peoples of the <a class="enc-link" href="/encyclopedia/caribbean">Caribbean</a>, above all the <a class="enc-link" href="/encyclopedia/taino">Taíno</a>, with the Macorix, Ciguayo and <a class="enc-link" href="/encyclopedia/kalinago">Kalinago</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Main texts</span><span class="info-stat-val">Friar Ramon Pane's Legends and Beliefs of the Indians of the Antilles; Bartolome de Las Casas's Historia de las <a class="enc-link" href="/encyclopedia/india">Indias</a>; areítos; petroglyphs and carved objects</span></div>
+          <div class="info-stat"><span class="info-stat-label">Chief gods</span><span class="info-stat-val">Yaya; Atabey; Yúcahu; Guabancex; Boinayel; Márohu</span></div>
+          <div class="info-stat"><span class="info-stat-label">The afterlife</span><span class="info-stat-val">The dead become hupia and live in a remote earthly paradise called Coaybay</span></div>
+        </div>
+        <p class="empire-meta">6 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The <a class="enc-link" href="/encyclopedia/taino">Taíno</a> kept their stories in areítos, communal sacred performances with dance, music and oratory, which are mostly lost.</li><li>Most of what is known comes from 16th century Spanish chroniclers, above all Friar Ramon Pane, whose original <a class="enc-link" href="/encyclopedia/manuscript">manuscript</a> is lost.</li><li>In the <a class="enc-link" href="/encyclopedia/taino">Taíno</a> stories, a broken gourd of fish bones poured out the ocean, and four brothers carried fire, <a class="enc-link" href="/encyclopedia/cassava">cassava</a> and the secrets of shamanism into the world.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In one <a class="enc-link" href="/encyclopedia/taino">Taíno</a> story the ocean began when four brothers dropped a gourd holding the bones of Yayael, which Yaya had turned into fish, and so much water came out that it covered the earth.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1492</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/christopher-columbus">Columbus</a> and his men meet the <a class="enc-link" href="/encyclopedia/taino">Taíno</a></span></li><li><span class="rf-year">1502</span><span class="rf-text">Bartolome de Las Casas comes to the island, later writing Historia de las <a class="enc-link" href="/encyclopedia/india">Indias</a></span></li><li><span class="rf-year">16th century</span><span class="rf-text">Spanish chroniclers record the creation myths of the Greater Antilles</span></li><li><span class="rf-year">16th century</span><span class="rf-text">Friar Ramon Pane writes the account of Indigenous Hispaniolan beliefs, whose original <a class="enc-link" href="/encyclopedia/manuscript">manuscript</a> is lost</span></li><li><span class="rf-year">16th century</span><span class="rf-text">Guanin, the prized alloy of gold, <a class="enc-link" href="/encyclopedia/silver">silver</a> and <a class="enc-link" href="/encyclopedia/copper">copper</a>, is described to <a class="enc-link" href="/encyclopedia/christopher-columbus">Columbus</a> and Pane</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="sources">
+        <h2 class="profile-section-title">Where the Stories Come From</h2>
+        <div class="profile-section-body"><p>The Arawakan-speaking peoples of the <a class="enc-link" href="/encyclopedia/caribbean">Caribbean</a> recorded their mythology in areítos, communal sacred performances that involved dance, music, oratory, fabric and trance. They were also held for harvest time and for the births, marriages and deaths of chiefs. Most areítos are lost. Modern knowledge of the Greater Antillean creation myths comes from 16th century Spanish chroniclers.</p><p><a class="enc-link" href="/encyclopedia/christopher-columbus">Columbus</a> told Queen Isabella that the Indigenous peoples had no religion, which was meant to persuade her that conversion would be easy. He nevertheless ordered the Hieronymite Friar Ramon Pane, who sailed with him on his second voyage, to study the religion of northern <a class="enc-link" href="/encyclopedia/hispaniola">Hispaniola</a>. Pane learned the Macorix language and wrote Legends and Beliefs of the Indians of the Antilles, also called <a class="enc-link" href="/encyclopedia/relacion-acerca-de-las-antiguedades-de-los-indios">Relación acerca de las antigüedades de los indios</a>. His original Spanish <a class="enc-link" href="/encyclopedia/manuscript">manuscript</a> is lost and only an Italian version survives, with many errors of transliteration. A kasike performed the material in ritual fashion for a translator who spoke Macorix, <a class="enc-link" href="/encyclopedia/taino">Taíno</a> and basic Spanish, and the translator, a Macorix speaker, could not grasp its subtleties, which caused more distortion. Father Bartolome de Las Casas, who came to the island in 1502, is a second source, in his unfinished Historia de las <a class="enc-link" href="/encyclopedia/india">Indias</a>.</p><p>Themes of the myths are also carried in sculptures, rattle gourds and petroglyphs, and José Juan Arrom and other scholars have used these, with the myths and vocabulary of present-day Arawakan groups, to interpret the main myths and divinities.</p></div>
+      </div>
+      <div class="profile-section-block" id="cosmos">
+        <h2 class="profile-section-title">Creation and the Cosmos</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/taino">Taíno</a> creation myths are symbolic narratives about the origins of life, the Earth and the universe, shaped by the nature of the tropical islands. They are set in a remote, primordial cosmos, and a common feature is that they express social laws, with characters who behave as an ordinary Taíno should not, or whose behaviour sets the rule to follow.</p><p>The birth of the ocean and its life is the first act of creation. Two closely related myths from <a class="enc-link" href="/encyclopedia/hispaniola">Hispaniola</a> tell it, and the same myths are encoded in a sequence of petroglyphs at the ceremonial centre of Caguana in <a class="enc-link" href="/encyclopedia/puerto-rico">Puerto Rico</a>. The Sun and Moon came out of a cave called Iguanaboina, the primordial den from which the Sun emerges to light the earth and to which it returns when the moon emerges. The Taíno also held that their own people came from a cave called Cacibajagua.</p><p>There was a realm of zemis, a realm of the living and a realm of the dead called Coaibai. This threefold division was reflected in trigonolite zemi amulets worn on the head, chest or bicep. Floods and civilising heroes belong, as elsewhere in the <a class="enc-link" href="/encyclopedia/americas">Americas</a>, to the mythical past.</p></div>
+      </div>
+      <div class="profile-section-block" id="pantheon">
+        <h2 class="profile-section-title">The Gods</h2>
+        <div class="profile-section-body"><p>Religion in the Greater Antilles centred on veneration of zemis, ancestors and mythic heroes, within a view that drew no line between natural and supernatural. Zemis generally held sway over particular natural domains, processes, rhythms and resources. Prominent deities include Atabey, Guabancex and Yúcahu.</p><p>Yaya is the powerful creator god and supreme being, who acts as supreme being, <a class="enc-link" href="/encyclopedia/cacique">cacique</a> and father. Yúcahu, son of the mother goddess Atabey, was the god of <a class="enc-link" href="/encyclopedia/cassava">cassava</a>, the main food of the Indigenous <a class="enc-link" href="/encyclopedia/caribbean">Caribbean</a> people. Opiyelguobiran, the soul dog, ferried dead souls between realms. Boinayel and Márohu were two small stone zemis in the cave of Iguanaboina, with their hands tied, that seemed to be sweating, and the people visited them when it did not rain, and it would rain at once. Religion was administered by priests, the behikes or bohikes, and chiefs, the kasikes (caciques), also played important roles. Chiefs such as <a class="enc-link" href="/encyclopedia/anacaona">Anacaona</a> were poets and musicians who contributed to the stock of areítos.</p><p>Greater Antillean religion was internally diverse. The so-called Classic <a class="enc-link" href="/encyclopedia/taino">Taíno</a> had beliefs distinct from, but overlapping with, those of the Igneri, and both lived beside non-Arawakan peoples such as the <a class="enc-link" href="/encyclopedia/kalinago">Kalinago</a>, the Macorix, the Siwayo or Ciguayo and the Guanahatabey.</p></div><div class="pt-box" data-pt="whole"><p class="pt-k">Family tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg pt-whole" viewBox="-8 0 416 76" width="416" height="76" role="group" aria-label="Family tree"><text class="pt-h" x="0" y="18">Eldest</text><text class="pt-h" x="230" y="18">Generation 2</text><path data-a="atabey" data-b="yucahu" class="pt-l" d="M168 49C199 49 199 49 230 49"/><a class="pt-p" href="/god/atabey" data-id="atabey"><title>Atabey</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Atabey</text></a><a class="pt-p" href="/god/yucahu" data-id="yucahu"><title>Yúcahu</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Yúcahu</text></a></svg></div><p class="pt-note">The best-connected figures, eldest at the left. A tie of a second account is dashed. Each god's page shows its own branch.</p></div><script src="/pantheon.js?v=1" defer></script><div class="pt-figs" id="figures"><p class="pt-k">All 4 figures with a page</p><h3 class="pt-figs-h">Gods <span>2</span></h3><p class="pt-figs-l"><a href="/god/baidrama">Baidrama</a><a href="/god/yucahu">Yúcahu</a></p><h3 class="pt-figs-h">Goddesses <span>2</span></h3><p class="pt-figs-l"><a href="/god/atabey">Atabey</a><a href="/god/guabancex">Guabancex</a></p></div>
+      </div>
+      <div class="profile-section-block" id="heroes">
+        <h2 class="profile-section-title">Demigods, Heroes and Other Beings</h2>
+        <div class="profile-section-body"><p>Itiba Cahubaba, the Great Bleeding Mother, died giving birth to four sons. The first, Deminan Caracaracol, led his unnamed brothers in the misadventures of creation. These tricksters are civilising heroes. Baymanaco, a wise old man, is the figure from whom they wrested the secrets of shamanism. Guahuyona is a hero who visited the mythic island of Guanin, and Loko is the first priest, from whom the behikes trace an unbroken line. <a class="enc-link" href="/encyclopedia/anacaona">Anacaona</a>, the kasike who rebelled against the Spaniards, is remembered in <a class="enc-link" href="/encyclopedia/haitian-vodou">Vodou</a>.</p><p>The hupia, also called opia, opi'a, op'a or operi'to, is the spirit of a person who has died. The goeiza is the spirit of the living, which has a definite form. A hupia takes many forms, sometimes faceless people or a lost loved one, and can be told by its lack of a navel. Hupias are linked with bats, hide by day and come out at night to eat guava fruit.</p></div>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">The Great Stories</h2>
+        <div class="profile-section-body"><p>In the myth of Yaya, his son Yayael was banished for wanting to kill his father. When Yayael returned, Yaya killed him and put his bones in a gourd hung from the roof. Later Yaya asked his wife to take the gourd down so he could see the bones, and many large and small fish poured out. They resolved to eat them.</p><p>In the second myth the four sons of Itiba Cahubaba, hungry, entered Yaya's house to steal food, lowered the gourd and ate the fish. When they heard Yaya return, they tried to hang it back in haste and dropped it. So much water came out that it covered the earth, and with it the fish: the origin of the ocean. For this the brothers were banished from Yaya's land. Unlike Yayael they never tried to return, and because they obeyed the banishment, culture became possible.</p><p>On their long journey the brothers learned fire for cooking and how to plant and harvest for casabe bread. They wrested from Baymanaco the rituals and secrets of shamanism, healing and magic, including the use of tobacco, digo and cohoba, so establishing casabe, fire and the knowledge of cohoba. The Sun and Moon myth is told by Friar Ramon Pane, who says the stone zemis Boinayel and Márohu stood in the cave of Iguanaboina, in the country of a <a class="enc-link" href="/encyclopedia/cacique">cacique</a> named Mautiatihuel.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Worship and Legacy</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/cohoba">Cohoba</a> was the centrepiece of the religious ceremony. Its seeds, crushed and mixed with an alkaline substance such as lime or ground burned shells, produce a powder that is sniffed to induce hallucinations, and the <a class="enc-link" href="/encyclopedia/taino">Taíno</a> regarded it as a sacred substance that let a person pass into the world of the supernatural. Behikes, kasikes and certain nobles insufflated it, after purification by fasting, river bathing and the use of sacred vomit sticks, and knowledge came from ancestors and zemis. This was the most important religious and political ritual. Caves were important ritual sites and the ball courts, bateyes, served ritual as well as sport.</p><p>Funerary rites follow the myth of Yaya: the Taíno burned the deceased and hung the skull and long bones in a gourd or woven basket from the roof of the house, since bones were the source of life itself, as Yayael's were. Guanin, an alloy that had to be imported because there was no smelting culture, was prized for its lustre and colour and laminated sacred stools, called duhos, and zemi images. The word duho comes from Warao duhu, 'sit, stool', which may point to contact with the Warao of the <a class="enc-link" href="/encyclopedia/orinoco">Orinoco</a> Delta.</p><p>The beliefs live on in new forms. <a class="enc-link" href="/encyclopedia/haitian-vodou">Haitian Vodou</a> and Dominican Vudú, the 21 Divisions, keep a place for zemis and mythic Indigenous heroes in the Indian nation or Indian division, among them <a class="enc-link" href="/encyclopedia/anacaona">Anacaona</a> and the first behike or houngan Loko. The hupia appears as a suspect in a novel, Jurassic Park by Michael Crichton.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Indigenous peoples of the <a class="enc-link" href="/encyclopedia/caribbean">Caribbean</a>, above all the <a class="enc-link" href="/encyclopedia/taino">Taíno</a>, held stories of a supreme god Yaya, four trickster brothers and the origin of the ocean, kept in areítos and recorded in the 16th century by Friar Ramon Pane. Their religion centred on zemis, ancestors and the cohoba ritual.</em></p>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other mythologys</p>
+      <div class="related-grid"><a class="related-card" href="/mythology/slavic-mythology"><img src="/logos/thumbs/Slavic%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Slavic mythology</span><span class="related-card-dates">c. 5th century CE to the 13th century, with folk survivals later</span></a><a class="related-card" href="/mythology/japanese-mythology"><img src="/logos/thumbs/Japanese%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Japanese mythology</span><span class="related-card-dates">first compiled from c. 620 CE; Shinto practice continues today</span></a><a class="related-card" href="/mythology/basque-mythology"><img src="/logos/thumbs/Basque%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Basque mythology</span><span class="related-card-dates">recorded from the 4th century CE; survives in legend and folklore</span></a><a class="related-card" href="/mythology/iberian-and-lusitanian-religion"><img src="/logos/thumbs/Iberian%20and%20Lusitanian%20religion.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Iberian and Lusitanian religion</span><span class="related-card-dates">pre-Roman and Roman period; undated in the source</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/mythology/slavic-mythology"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Slavic%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Slavic mythology</span><span class="related-card-dates">c. 5th century CE to the 13th century, with folk survivals later</span></a><a class="related-card" href="/mythology/japanese-mythology"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Japanese%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Japanese mythology</span><span class="related-card-dates">first compiled from c. 620 CE; Shinto practice continues today</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Taíno and Caribbean mythology",slug="taino-and-caribbean-mythology",url="https://the-epoch-institute.org/mythology/taino-and-caribbean-mythology";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Taíno and Caribbean mythology on The Epoch Institute — gods, stories and sources. https://the-epoch-institute.org/mythology/taino-and-caribbean-mythology #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/mythology/taino-and-caribbean-mythology"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Taíno and Caribbean mythology",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Taíno and Caribbean mythology",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

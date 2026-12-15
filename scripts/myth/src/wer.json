@@ -1,0 +1,55 @@
+{
+  "name": "Wer",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the time of the Akkadian Empire; cult declining in the second half of the second millennium BCE",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Wer was a weather god of ancient Mesopotamia and Syria whose symbol was a lance.",
+  "info": "Wer, also known as Mer, Ber and Iluwer, was a weather god worshiped in parts of Mesopotamia and ancient Syria, presumed to have been one of the main deities of the north before his cult declined.",
+  "facts": {
+    "domains": "weather",
+    "symbols": "lance",
+    "parents": "",
+    "consorts": "Wertum (Mertum)",
+    "children": "",
+    "centres": "middle Euphrates area; northern Babylonia; the Diyala area; Assyria; Terqa; Assur; Nineveh",
+    "equivalents": "Ishkur/Adad (in god lists)"
+  },
+  "t": [
+    "Wer was a weather god worshiped in parts of Mesopotamia and ancient Syria.",
+    "His symbol was a lance.",
+    "In an Old Babylonian version of the Epic of Gilgamesh he is the master of the monster Humbaba."
+  ],
+  "dyk": "A single Old Babylonian text attests that not only Wer himself but also a deification of his emblem, Šu-ku-ru-um (\"lance\"), could be an object of worship.",
+  "sections": {
+    "who": "<p>Wer (Wēr), also known as Mer, Ber and Iluwer, was a weather god worshiped in parts of Mesopotamia and ancient Syria. It is presumed that he was originally one of the main deities of the northern parts of these areas, but his cult declined in the second half of the second millennium BCE. The nature of the relation between him and Itūr-Mēr, the tutelary god of Mari, is disputed by researchers.</p><p>Two forms of the name, Wēr and Mēr, were originally in use. Mēr was consistently employed in texts from Mari and nearby areas, Wēr in southern Mesopotamia, and a third version, Bēr, predominates in Middle Assyrian and Neo-Assyrian texts. God lists also attest the form Iluwēr, \"the god Wēr\". None of the proposed Sumerian etymologies has been conclusively proven.</p>",
+    "family": "<p>The feminine form of the name, Wertum (or Mertum), likely designated the wife of Wer. She is attested in Assur in the Old Assyrian period, where one of the city gates was named after her, and in a theophoric name from Mari.</p>",
+    "stories": "<p>In a section of an Old Babylonian version of the Epic of Gilgamesh preserved on the so-called \"Yale tablet\", Enkidu mentions that the cedar mountain to which Gilgamesh wants to venture is under the control of the god Wer, described as \"mighty\" and \"never sleeping\", and as the one who appointed the monster Humbaba as its guardian. Adad is also associated with Wer in the same passage.</p><p>In other versions of the Epic of Gilgamesh, Humbaba's master is Enlil. Andrew R. George assumes that while the mountain belongs to Wer, and he appointed Humbaba as its guardian and his second in command, the decision still had to be approved by Enlil.</p>",
+    "worship": "<p>Worship of Wer is chiefly attested from the middle Euphrates area, northern Babylonia (only before the Middle Babylonian period), the Diyala area, and Assyria. Confirmed attestations go back to the time of the Akkadian Empire, but only from the Old Babylonian period onward is the god known from sources other than theophoric names. He appears in names from Old Babylonian Mari, Sippar, Assyria, the Diyala area, Puzrish-Dagan and Larsa. Later texts from the kingdom of Ḫana attest a house of worship dedicated to him (akīt dme-er) in Terqa, and he was apparently also worshiped in Nerebtum, Shaduppum and Kakkulatum.</p><p>A school text from Kanesh mentions him alongside Ashur. In the Neo-Assyrian period he was worshiped in Assur in the temple of Ištar-Aššurītu and in Nineveh in the temple of Ashur. He is mentioned on the Antakya stele of Adad-nirari III, and Iluwēr, most likely the same deity, was worshiped by Arameans in Tell Afis in Syria, as attested on the Stele of Zakkur.</p>",
+    "depiction": "<p>Wer's symbol was a lance.</p>",
+    "legacy": "<p>God lists, starting with An = Anum, could consider Wer analogous to Ishkur/Adad, but his own name was never represented by the logogram dIŠKUR, unlike those of other storm gods such as Hurrian Teshub, Hattian Taru, Hittite Tarḫunna or Luwian Tarḫunz.</p>"
+  },
+  "relations": [
+    [
+      "Wertum",
+      "spouse",
+      "",
+      "likely designated the wife of Wer"
+    ],
+    [
+      "Adad",
+      "companion",
+      "Old Babylonian Epic of Gilgamesh",
+      "Adad is also associated with Wer in the same passage."
+    ]
+  ],
+  "summary": "Wer was a weather god worshiped in Mesopotamia and ancient Syria, whose symbol was a lance. He was likely once a main god of the north, and in an Old Babylonian Gilgamesh he is the master of Humbaba.",
+  "notes": [
+    "Humbaba is Wer's appointee in the Yale tablet; no relation type fits, so it is told in the text only.",
+    "Some Assyriologists identify Wer with Itūr-Mēr; Schwemer and Nakata reject it as unsubstantiated, and the identified-with relation carries that dispute."
+  ]
+}

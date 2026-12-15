@@ -1,0 +1,44 @@
+{
+ "name": "Tishpak",
+ "tradition": "mesopotamian",
+ "rank": "god",
+ "region": "Ancient Near East",
+ "span": "attested from the Sargonic period, important through most of the Old Babylonian period",
+ "start": null, "end": null,
+ "circa": false,
+ "kids": true, "kid": "Tishpak was the warrior god of the city of Eshnunna, linked with snakes and a dragon called the mushussu.",
+ "info": "Tishpak was a Mesopotamian war god and the tutelary god of Eshnunna in the Diyala area, associated with snakes, the mushussu and kingship, who displaced the city's earlier god Ninazu.",
+ "facts": {
+   "domains": "war; snakes; kingship; the city of Eshnunna",
+   "symbols": "two maces; snakes and serpentine monsters; the mushussu; a bronze plough (in his temple)",
+   "parents": "",
+   "consorts": "Kulla",
+   "children": "Nanshak; Pappasanu; Me-SUḪUR",
+   "centres": "Eshnunna (Esikil); Shaduppum; Sippar",
+   "equivalents": "Marduk (Neo-Babylonian god list); Nabu; Milkunni (Ugaritic list); compared with Ninazu"
+ },
+ "t": ["Tishpak was a war god and the tutelary god of Eshnunna, called \"the warrior of the gods.\"", "He displaced the city's original god Ninazu, with whom he shared a similar iconography and character.", "In Eshnunna the king was his representative: the ruler was the ensi and Tishpak was the lugal."],
+ "dyk": "In the poorly preserved Labbu myth, Tishpak's divine weapon is a seal, and he is described as capable of causing storms.",
+ "sections": {
+  "who": "<p>Tishpak (Tišpak) was a Mesopotamian god associated with the ancient city of Eshnunna and its sphere of influence, in the Diyala area of Iraq. He was primarily a war deity, but was also associated with snakes, including the mythical mushussu and bashmu, and with kingship. He was of neither Sumerian nor Akkadian origin, and displaced Eshnunna's original tutelary god, Ninazu. An inscription of king Dadusha indicates he was one of the major gods of Eshnunna's sphere, named after Anu, Enlil, Sin and Shamash and before Adad. He was described as \"the warrior of the gods\" (ursag ili), \"lord of the troops\" in the series Šurpu, \"steward of the sea\" and \"fierce hero.\" Its origin is debated: Elam has been proposed, and Hommel suggested in 1904 a link with the Hurrian weather god Teshub.</p>",
+  "family": "<p>Tishpak's wife was the goddess Kulla, known as the \"Queen of Eshnunna.\" Their sons were Nanshak, Pappasanu and Me-SUḪUR. Marten Stol assumes that Inshushinak and Ishtaran were regarded as sons of Tishpak by the compiler of the god list An = Anum. His sukkal was the serpentine creature bashmu, though Bashmu may have been the name of an anthropomorphic minor god. A further courtier was Abu, also known as Ipahum, \"viper.\" On the seal of Shu-Iliya he appears alongside the goddesses Belet-Šuḫnir and Belet-Terraban.</p>",
+  "stories": "<p>A tablet from the library of Ashurbanipal narrates Tishpak's triumph over the monster Labbu, described as created by the sea but designed by Enlil, seemingly as a punishment similar to the flood in the Atrahasis myth. Frans Wiggermann argues that the narrative resembles the myths of Anzu and Enuma Elish, and proposes that it explained Tishpak's association with serpentine creatures and justified his installation as the god of Eshnunna. Wilfred G. Lambert regards these theories as speculation because the only source is so poorly preserved. A letter to king Zimri-Lim of Mari relays an oracle of Dagan in which Tishpak seems to represent Eshnunna, and the text recognizes him as a high ranking god but ultimately considers Dagan a higher authority.</p>",
+  "worship": "<p>Tishpak was chiefly worshiped as the tutelary god of Eshnunna (Tell Asmar), first appearing there in the Sargonic period, and his cult retained a degree of importance through most of the Old Babylonian period. His main temple was the Esikil, \"pure house,\" originally the temple of Ninazu. Only one reference to a festival is known. After Eshnunna gained independence after the fall of the Third Dynasty of Ur, a royal ideology developed in which the king was his representative: the ruler was an ensi and Tishpak its lugal. Bilalama and Dadusha most likely placed two statues of themselves in his temple. Marten Stol holds that he was generally not worshiped outside the kingdom of Eshnunna, though personal names invoking him are known from Shaduppum, Chogha Gavaneh and Sippar. In the prologue of the Laws of Hammurabi the king is addressed as \"the one who brightens Tishpak's face.\" In a ritual from the Utukku Lemnutu series he is one of the deities meant to protect a doorway, and two Neo-Assyrian ritual texts mention him.</p>",
+  "depiction": "<p>His attributes overlapped with those of Ninazu and included two maces and various snakes and serpentine monsters, especially the dragon mushussu. A year name from Eshnunna indicates a bronze plough was among the sacred objects held in his main temple. On cylinder seals he could be depicted riding on a mushussu, and texts refer to images of him \"treading on a dragon.\" He was on occasion described as green in colour, possibly indicating snake-like skin. His name was written with the sign MUŠ.</p>",
+  "legacy": "<p>A Neo-Babylonian god list identifies Tishpak with Marduk, as \"Marduk of the troops,\" and Frans Wiggermann argues that the mushussu came to be associated with Marduk after Hammurabi's conquest of Eshnunna through the image of Tishpak. Texts equating him with Nabu are also known. In an Ugaritic trilingual god list he is identified with Milkunni, a Hurro-Hittite god.</p>"
+ },
+ "relations": [
+  ["Kulla", "spouse", "", "Tishpak's wife was the goddess Kulla, known as the \"Queen of Eshnunna.\""],
+  ["Nanshak", "child", "", "Their sons were Nanshak, Pappasanu and Me-SUḪUR"],
+  ["Pappasanu", "child", "", "Their sons were Nanshak, Pappasanu and Me-SUḪUR"],
+  ["Inshushinak", "child", "Marten Stol's reading of An = Anum", "Marten Stol additionally assumes that Inshushinak and Ishtaran were regarded as sons of Tishpak by the compiler of the god list An = Anum."],
+  ["Ishtaran", "child", "Marten Stol's reading of An = Anum", "Marten Stol additionally assumes that Inshushinak and Ishtaran were regarded as sons of Tishpak by the compiler of the god list An = Anum."],
+  ["Bashmu", "servant-of", "a serpentine creature, possibly a minor god", "His sukkal was the serpentine creature bashmu."],
+  ["Abu", "servant-of", "also called Ipahum", "A further courtier of Tishpak was Abu, also known as Ipahum, \"viper.\""],
+  ["Ninazu", "rival", "displaced by Tishpak at Eshnunna", "From the Sargonic period onward, Tishpak competed with Ninazu in that location"],
+  ["Marduk", "identified-with", "a Neo-Babylonian god list", "A Neo-Babylonian god list identifies Tishpak with Marduk, referring to him as \"Marduk of the troops.\""],
+  ["Labbu", "rival", "Labbu myth", "One of the tablets from the library of Ashurbanipal narrates Tishpak's triumph over the monster Labbu"]
+ ],
+ "summary": "Tishpak was a Mesopotamian war god and the tutelary god of Eshnunna, associated with snakes, the mushussu and kingship. He displaced the city's earlier god Ninazu, and its kings ruled as his representatives. His best known myth is his triumph over the monster Labbu.",
+ "notes": ["desc/tishpak.txt says he replaced Ninazu in the later third millennium BCE and that rulers styled themselves his governors before claiming royal titles; the article gives the Sargonic period for his first appearance and says the ruler was ensi and Tishpak lugal, without the later claim of royal title. Neither version is printed.", "The article says Hommel (1904) suggested a Teshub link, which Jacobsen first supported then abandoned; Elam is also proposed; the article says the origin is not Sumerian or Akkadian.", "Abu might be 'Abu, also known as Ipahum'; the checker may flag it."]
+}

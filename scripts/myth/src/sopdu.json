@@ -1,0 +1,79 @@
+{
+ "name": "Sopdu",
+ "tradition": "egyptian",
+ "rank": "god",
+ "region": "Egypt & North Africa",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Sopdu was the Egyptian sky god of the eastern borders, who guarded the frontier outposts.",
+ "info": "Sopdu was an Egyptian god of the sky and of the eastern border regions, called Lord of the East, who protected frontier outposts and helped the pharaoh control foreign peoples there.",
+ "facts": {
+  "domains": "the sky; the eastern border regions",
+  "symbols": "falcon on a standard; two-feathered crown; flail; axe or spear",
+  "parents": "Osiris-Sah and Isis-Sopdet (as Horus-Sopdu)",
+  "consorts": "Khensit",
+  "children": "",
+  "centres": "Per-Sopdu; Serabit el-Khadim",
+  "equivalents": "Horus (as Horus-Sopdu)"
+ },
+ "t": [
+  "Sopdu was a sky god and Lord of the East.",
+  "He protected Egyptian outposts on the frontiers, including shrines in the Sinai.",
+  "He was linked with Sah (Orion) and Sopdet (Sirius)."
+ ],
+ "dyk": "His name means literally \"sharp ones\", and the Pyramid Texts say he protects the teeth of the deceased pharaoh.",
+ "sections": {
+  "who": "<p>Sopdu, also rendered Septu or Sopedu, was a god of the sky and of eastern border regions in the religion of ancient Egypt. As a sky god he was connected with Sah, the personification of the constellation Orion, and with the goddess Sopdet, representing the star Sirius. As a god of the east he was said to protect Egyptian outposts along the frontiers and to help the pharaoh control the foreign inhabitants of those regions. He was called Lord of the East. His name is composed of the hieroglyph for \"sharp\" and a plural suffix, so that literally it means \"sharp ones\".</p>",
+  "family": "<p>Sopdu was Khensit's husband. According to the Pyramid Texts, Horus-Sopdu, a combination of Sopdu and the greater sky god Horus, is the offspring of Osiris-Sah and Isis-Sopdet.</p>",
+  "stories": "<p>The Pyramid Texts say that Sopdu protects the teeth of the deceased pharaoh.</p>",
+  "worship": "<p>His greatest cult centre was in the easternmost nome of Lower Egypt, named Per-Sopdu, \"place of Sopdu\". He also had shrines at Egyptian settlements in the Sinai Peninsula, such as the turquoise mines at Serabit el-Khadim.</p>",
+  "depiction": "<p>Sopdu was depicted as a falcon sitting on a religious standard, often with a two-feathered crown on his head and a flail over his shoulder. In his border-guarding role he was shown as a Near Eastern warrior, with a shemset girdle and an axe or spear.</p>",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Khensit",
+   "spouse",
+   "",
+   "He was Khensit's husband."
+  ],
+  [
+   "Horus",
+   "identified-with",
+   "as Horus-Sopdu",
+   "Horus-Sopdu, a combination of Sopdu and the greater sky god Horus"
+  ],
+  [
+   "Osiris",
+   "parent",
+   "as Horus-Sopdu, Pyramid Texts",
+   "Horus-Sopdu, a combination of Sopdu and the greater sky god Horus, is the offspring of Osiris-Sah and Isis-Sopdet."
+  ],
+  [
+   "Isis",
+   "parent",
+   "as Horus-Sopdu, Pyramid Texts",
+   "Horus-Sopdu, a combination of Sopdu and the greater sky god Horus, is the offspring of Osiris-Sah and Isis-Sopdet."
+  ],
+  [
+   "Sopdet",
+   "companion",
+   "sky connection",
+   "As a sky god, Sopdu was connected with the god Sah, the personification of the constellation Orion, and the goddess Sopdet"
+  ],
+  [
+   "Sah",
+   "companion",
+   "sky connection",
+   "As a sky god, Sopdu was connected with the god Sah, the personification of the constellation Orion, and the goddess Sopdet"
+  ]
+ ],
+ "summary": "Sopdu was an Egyptian sky god and Lord of the East, guardian of the frontier outposts and the shrines in the Sinai. Husband of Khensit, he was linked with Orion and Sirius and shown as a falcon or as a warrior of the Near East.",
+ "notes": [
+  "No desc file for this figure.",
+  "The parents (Osiris-Sah and Isis-Sopdet) are given by the article for the combined form Horus-Sopdu, not Sopdu alone."
+ ]
+}

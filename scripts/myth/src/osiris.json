@@ -1,0 +1,56 @@
+{
+ "name": "Osiris",
+ "tradition": "egyptian",
+ "rank": "god",
+ "region": "Egypt & North Africa",
+ "span": "worshipped from at least the middle of the Fifth Dynasty (25th century BCE) until at least the 450s CE",
+ "start": -2450,
+ "end": 450,
+ "circa": true,
+ "kids": true,
+ "kid": "Osiris was the Egyptian god of the dead and of growing crops, who was brought back to life by his wife Isis.",
+ "info": "Osiris was the ancient Egyptian god of the afterlife, the dead, resurrection and vegetation, shown as a mummified king, and the husband of Isis and father of Horus.",
+ "facts": {
+  "domains": "the afterlife; the dead; resurrection; fertility and agriculture; vegetation",
+  "symbols": "atef crown; crook and flail; mummy wrappings; Osiris beds; djed pillar",
+  "parents": "Geb and Nut",
+  "consorts": "Isis",
+  "children": "Horus; Anubis (in Diodorus Siculus)",
+  "centres": "Abydos; Mendes; Philae; Denderah",
+  "equivalents": "Serapis (Greek period, combined with Greek gods); Ptah-Seker-Osiris"
+ },
+ "t": [
+  "Osiris was killed by his brother Set and restored by Isis, after which he ruled the Duat, the Egyptian underworld.",
+  "From the end of the Fifth Dynasty, kings were associated with Osiris in death, and the dead hoped to rise as he did.",
+  "His death and return were linked to the sprouting of grain, the flooding of the Nile and a yearly festival at Abydos."
+ ],
+ "dyk": "An almost pristine Osiris bed, a shape of Osiris filled with soil and sown with seed, was found in the tomb of Tutankhamun.",
+ "sections": {
+  "who": "<p>Osiris was the god of fertility, agriculture, the afterlife, the dead, resurrection, life and vegetation in ancient Egyptian religion. He was lord of the dead and of the Duat, the Egyptian underworld, called the Lord of Silence and Khenti-Amentiu, \"Foremost of the Westerners\". Because he rose from the dead, kings came to be associated with him in death and hoped to inherit eternal life. The first evidence of his worship is from the middle of the Fifth Dynasty, though he was probably worshipped much earlier. Most of what is known of his myth comes from the Pyramid Texts, the Shabaka Stone and later Greek authors such as Plutarch and Diodorus Siculus.</p>",
+  "family": "<p>Osiris was at times considered the eldest son of the earth god Geb and the sky goddess Nut, and the brother and husband of Isis. His brothers were Set and Horus the Elder, and his sister Nephthys. Horus the Younger was considered his posthumously begotten son. In the account of Diodorus Siculus, Osiris was accompanied on his travels by his sons Anubis and Makedon.</p>",
+  "stories": "<p>In the Osiris myth his brother Set, who wanted his throne, kills him. In Plutarch's version Set and Aso, the Queen of Aethiopia, conspire with 72 accomplices, trick Osiris into a box, seal it with lead and throw it into the Nile. Isis finds him in a tamarisk trunk at Byblos. In one version she revives him with a spell so that she can conceive Horus. Set dismembers the body, and Isis gathers the pieces. Thereafter Osiris lived on as god of the underworld. Diodorus Siculus tells instead of an ancient king who taught the Egyptians to give up cannibalism and then travelled the world teaching how to grow the vine, wheat and barley, before his brother Typhon, identified with Set, murdered him.</p>",
+  "worship": "<p>Annual ceremonies were held for Osiris across Egypt as fertility rites symbolising his resurrection. At Abydos a great mystery festival began on the day grain was planted. The Ikhernofret Stela, from the Twelfth Dynasty, records a five-day festival there, with a procession of Wepwawet, the carrying of Osiris to his tomb, a night vigil and his rebirth at dawn. At Mendes his ba was worshipped as the ram god Banebdjedet. The dead who lived by the rules of Maat were welcomed into his kingdom after judgement by forty-two judges. The cult of Isis and Osiris continued at Philae until at least the 450s CE.</p>",
+  "depiction": "<p>Osiris is shown as a pharaoh wearing the atef crown, a white crown with a curling ostrich feather at each side, and holding the crook and flail. His body is wrapped like a mummy from the chest down. His skin is green, the colour of rebirth, or black, for the fertility of the Nile floodplain. His soul was shown as a ram at Mendes, and the Bennu bird, perched on a willow tree, was linked to him.</p>",
+  "legacy": "<p>In the Hellenistic period the Ptolemaic kings promoted Serapis, a god who combined traits of Osiris with those of Greek gods and became the patron deity of Alexandria. Osiris was associated with the planet Venus through the Bennu bird. Scholars have suggested that Egyptian descriptions of punishment after death may have influenced medieval ideas of hell.</p>"
+ },
+ "relations": [
+  ["Isis", "spouse", "", "Osiris's sister-wife, Isis, with her sister Nephthys, searched Egypt to find each part of him."],
+  ["Isis", "sibling", "", "as well as brother and husband of Isis, and brother of Set, Nephthys, and Horus the Elder"],
+  ["Set", "sibling", "", "as well as brother and husband of Isis, and brother of Set, Nephthys, and Horus the Elder"],
+  ["Set", "rival", "killed by his brother", "The myth describes Osiris as having been killed by his brother Set, who wanted Osiris's throne."],
+  ["Nephthys", "sibling", "", "as well as brother and husband of Isis, and brother of Set, Nephthys, and Horus the Elder"],
+  ["Horus the Elder", "sibling", "", "as well as brother and husband of Isis, and brother of Set, Nephthys, and Horus the Elder"],
+  ["Horus", "child", "Horus the Younger, begotten after his death", "with Horus the Younger being considered his posthumously begotten son"],
+  ["Geb", "parent", "at times", "Osiris was at times considered the eldest son of the earth god Geb and the sky goddess Nut"],
+  ["Nut", "parent", "at times", "Osiris was at times considered the eldest son of the earth god Geb and the sky goddess Nut"],
+  ["Anubis", "child", "Diodorus Siculus", "On his trip, Osiris was accompanied by his sons Anubis and Makedon"],
+  ["Makedon", "child", "Diodorus Siculus", "On his trip, Osiris was accompanied by his sons Anubis and Makedon"],
+  ["Ptah-Seker", "identified-with", "Ptah-Seker-Osiris", "Ptah-Seker (who resulted from the identification of the creator god Ptah with Seker) thus gradually became identified with Osiris"],
+  ["Banebdjedet", "identified-with", "his ba, worshipped as a ram god", "Banebdjed was consequently said to be Horus's father, as Banebdjed was an aspect of Osiris."],
+  ["Iah", "identified-with", "syncretism, as a moon god", "Through syncretism with Iah, he was also a god of the Moon."],
+  ["Serapis", "identified-with", "Ptolemaic period, with Greek gods", "The early Ptolemaic kings promoted a new god, Serapis, who combined traits of Osiris with those of various Greek gods"],
+  ["Bennu", "companion", "", "Very early in Egyptian history, Osiris is closely associated with the Bennu bird"]
+ ],
+ "summary": "Osiris was the ancient Egyptian god of the dead, resurrection and growing crops, shown as a mummified king. In myth he was killed by his brother Set and revived by his wife Isis, and then ruled the underworld. His chief festival was held at Abydos.",
+ "notes": ["The desc says Abydos was his chief cult centre and mentions memorials along the processional way from the Middle Kingdom; the article names Abydos for the festival and the Ikhernofret Stela but not the memorials.", "The article gives two versions of the revival: Isis briefly revives him by magic to conceive Horus (and the Diodorus version has Isis and Hercules (Horus) avenging him), and does not agree on whether Horus is born before or after the dismemberment. The article's own lead says Osiris is killed by Set after cutting him to pieces; the Father of Horus section has Isis finding the body first and Set dismembering it later. Both are kept loosely in the text.", "Article lists the pieces as 14 and 26 in different versions; 14 and 26 are omitted from the text."]
+}

@@ -1,0 +1,73 @@
+{
+ "name": "Byzas",
+ "tradition": "greek",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "told of the 7th century BCE",
+ "start": -700,
+ "end": null,
+ "circa": true,
+ "kids": true,
+ "kid": "Byzas was the founder of the city of Byzantium, which later became Constantinople and Istanbul.",
+ "info": "Byzas was the traditional founder of Byzantium, the city later called New Rome and Constantinople, said to have led Megarian settlers there in the 7th century BCE after an oracle at Delphi.",
+ "facts": {
+  "domains": "the founding of Byzantium; colonisation",
+  "symbols": "",
+  "parents": "King Nisos of Megara; or Poseidon and Ceroessa; or a nymph Semystra (versions differ)",
+  "consorts": "Phidalea",
+  "children": "",
+  "centres": "Byzantium",
+  "equivalents": ""
+ },
+ "t": [
+  "Byzas was honoured as the founder of Byzantium, with a statue of himself and his wife.",
+  "The oracle of Delphi told him to settle opposite the \"city of the blind\", which he took to be Chalcedon.",
+  "The Patria of Constantinople records several founding stories, with Byzas as the son of Poseidon, of Nisos or of a nymph."
+ ],
+ "dyk": "Herodotus says the Persian general Megabazus called the people of Chalcedon blind, because they chose the worst of two sites.",
+ "sections": {
+  "who": "<p>Byzas was the traditional founder of Byzantium, the city later known as New Rome and Constantinople and today as Istanbul. Later Byzantine authors told of the foundation in several ways, most fully in the Patria of Constantinople by the 6th-century writer Hesychius of Miletus.</p>",
+  "family": "<p>The sources disagree about his birth. In the Megarian account he is the son of the Megarean king Nisos. Hesychius' preferred account makes him the son of Poseidon and Ceroessa, whose mother was Io, the daughter of the Argive king Inachus; another tradition makes him the son of a local nymph, Semystra. Byzas later married Phidalea, daughter of King Barbizos or Babisios of Thrace.</p>",
+  "stories": "<p>In the 7th century BCE the Dorian city of Megara, near Athens, sought sites for a new colony. After consulting the oracle of Delphi, King Nisos sent his son Byzas to find \"the land opposite the city of the blind\". At the point where the Sea of Marmara meets the Bosporus, on the border of Europe and Asia, Byzas saw the colony of Chalcedon already on the Asian shore and decided it was the city of the blind, since it had passed over the better European shore. He chose the European side at the southern end of the Bosporus and named the city Byzantion.</p><p>Strabo and Tacitus tell the story of the Pythian oracle; Herodotus has Megabazus call the people of Chalcedon blind. Another tradition holds that the Argives founded the city after an oracle at Delphi about the Golden Horn. In Hesychius' preferred account the city received its name from Io, whom Hera's gadfly drove to Thrace, where she gave birth to Ceroessa, for whom the Golden Horn was named Ceras.</p>",
+  "worship": "<p>The inhabitants of ancient Byzantion regarded Byzas as their founder (Oikistes) and, according to ancient sources, honoured him by raising a statue of Byzas and his wife Phidalea in a noticeable place in the city.</p>",
+  "depiction": "<p>The ancient sources describe a statue of Byzas and Phidalea set in a conspicuous place in Byzantion.</p>",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Nisos",
+   "parent",
+   "the Megarian account",
+   "the Megarean king Nisos sent his son Byzas"
+  ],
+  [
+   "Ceroessa",
+   "parent",
+   "Hesychius of Miletus",
+   "Ceroessa, the mother of Byzas by Poseidon"
+  ],
+  [
+   "Poseidon",
+   "parent",
+   "Hesychius of Miletus",
+   "Ceroessa, the mother of Byzas by Poseidon"
+  ],
+  [
+   "Semystra",
+   "parent",
+   "another tradition",
+   "Byzas is the son of a local nymph, Semystra"
+  ],
+  [
+   "Phidalea",
+   "spouse",
+   "",
+   "Byzas married Phidalea, the daughter of King Barbizos"
+  ]
+ ],
+ "summary": "Byzas was the founder of Byzantium, later Constantinople. In the Megarian account Delphi sent him to settle opposite the \"city of the blind\", and the city honoured him as its founder with a statue beside his wife Phidalea.",
+ "notes": [
+  "desc/byzas.txt agrees with the article that the colonists came from Megara in the 7th century BCE.",
+  "The article gives Byzas three parentages and two founding peoples (Argives, Megarians); all kept apart."
+ ]
+}

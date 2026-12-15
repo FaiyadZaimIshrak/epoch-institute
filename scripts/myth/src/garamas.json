@@ -1,0 +1,39 @@
+{
+ "name": "Garamas",
+ "tradition": "berber",
+ "rank": "hero",
+ "region": "Egypt & North Africa",
+ "span": "",
+ "start": null, "end": null,
+ "circa": false,
+ "kids": true, "kid": "Garamas was the ancestor of the Garamantes, a people of ancient Libya, and their city Garama was named after him.",
+ "info": "Garamas was the mythical ancestor of the Garamantes of Libya, a Berber faction, for whom the city of Garama is named, and was called the first man by some Libyans.",
+ "facts": {
+  "domains": "ancestor of the Garamantes; eponym of Garama; first man in a Libyan tradition",
+  "symbols": "",
+  "parents": "Acacallis (mother, one version)",
+  "consorts": "Tritonis",
+  "children": "Nasamon; Caphaurus (Cephalion)",
+  "centres": "Garama, Libya",
+  "equivalents": "Amphithemis (Apollonius of Rhodes)"
+ },
+ "t": ["Garamas is the mythical ancestor of the Garamantes, an ancient Berber people of Libya.", "In Apollonius of Rhodes he is another name for Amphithemis, who consorted with the lake nymph Tritonis.", "A Greek poetic fragment may call him the first man, born of the desert lands."],
+ "dyk": "A fragment preserved in the Refutation of All Heresies says the Libyans held that Garamas was the first-born, who arose from the desert lands, though some scholars read the name there as Tarbas or Iarbas.",
+ "sections": {
+  "who": "<p>In Greek mythology Garamas was the mythical ancestor of the Garamantes, an ancient Berber faction of Libya discussed by Herodotus and Pliny the Elder; the city of Garama in Libya was named after him. The name is Berber and serves as an eponym of the Garamantes and of their main city. As a personal name Garamas is attested in the Epistles of Augustine of Hippo in the 4th or 5th century CE.</p>",
+  "family": "<p>He was born in Libya, where Minos had banished his pregnant daughter Acacallis in retribution for her illicit relationship with the sun god. According to Apollonius of Rhodes, Garamas was another name for Amphithemis, who consorted with a Libyan lake nymph, Tritonis, and had two sons by her, Nasamon and Caphaurus. Caphaurus, also called Cephalion, was a shepherd who killed the Argonauts Eurybate, son of Teleon, and Canthus after they plundered his flocks.</p>",
+  "stories": "<p>A Greek poetic fragment preserved in the Refutation of All Heresies records several traditions that humankind sprang from the earth. In one the Libyans held that the first man born this way was called Tarbas. Some scholars, such as Friedrich Wilhelm Schneidewin, think this refers to Iarbas, but others, among them Theodor Bergk, Tadeusz Stefan Zieliński, Arthur Bernard Cook and Paul Wendland, think Garamas more likely. Schneidewin attributed the poem to Pindar, and Bergk identified it as his Hymn to Zeus Ammon. In the translation of Werner Foerster and R. McL. Wilson the Libyans say that Garamas was the first-born, who arose from the desert lands and began upon the sweet acorn of Zeus. M. David Litwa's translation of 2016 instead has him rise up from the parched fields to offer the first fruits of Jove's sweet acorn.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>By 500 CE the last of the Garamantes had died or abandoned Garama, as underground water supplies dried up through overexploitation.</p>"
+ },
+ "relations": [
+  ["Acacallis", "parent", "", "He was born in Libya, where Minos had banished his pregnant daughter, Acacallis"],
+  ["Tritonis", "spouse", "Apollonius of Rhodes", "he consorted with a Libyan lake nymph, Tritonis, who bore him two sons, Nasamon and Caphaurus"],
+  ["Nasamon", "child", "Apollonius of Rhodes", "who bore him two sons, Nasamon and Caphaurus"],
+  ["Caphaurus", "child", "Apollonius of Rhodes", "who bore him two sons, Nasamon and Caphaurus"],
+  ["Amphithemis", "identified-with", "Apollonius of Rhodes", "According to Apollonius of Rhodes, Garamas was another name for Amphithemis"]
+ ],
+ "summary": "Garamas was the mythical ancestor of the Garamantes of Libya and gave his name to their city Garama. Apollonius of Rhodes makes him another name for Amphithemis, father of Nasamon and Caphaurus, and a Greek fragment may call him the first man.",
+ "notes": ["The article calls him a figure of Greek mythology with a Berber name; tradition kept as given in the batch (berber).", "The article spells the Argonaut Eurybate; written as given there in relation only if needed (not used).", "Whether the fragment names Garamas or Tarbas is disputed by the scholars named; the text prints both readings.", "The father of Garamas is not stated; the article gives the sun god only as the lover of Acacallis."]
+}

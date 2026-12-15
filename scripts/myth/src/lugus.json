@@ -1,0 +1,61 @@
+{
+ "name": "Lugus",
+ "tradition": "celtic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "dedications from the 1st century BCE to the 3rd century CE",
+ "start": -100,
+ "end": 300,
+ "circa": true,
+ "kids": true,
+ "kid": "Lugus was a Celtic god known from inscriptions, perhaps linked with the Irish Lugh and the Welsh Lleu.",
+ "info": "Lugus is a Celtic god whose worship is attested in inscriptions, mostly in Iberia, and who may appear in Caesar's Gaulish Mercury and in the Irish Lugh and Welsh Lleu, a reconstruction that remains controversial.",
+ "facts": {
+  "domains": "perhaps arts and crafts; possibly a solar god (disputed)",
+  "symbols": "",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "Peñalba de Villastar; Lucus Augusti (Lugo); Lugdunum (Lyon) by name",
+  "equivalents": "Mercury (Caesar's Gaulish Mercury, disputed); Irish Lugh; Welsh Lleu"
+ },
+ "t": [
+  "Dedications to him or to the plural Lugoves run from the 1st century BCE to the 3rd century CE, mostly in Iberia.",
+  "The pan-Celtic god built from Caesar, Lugh and Lleu was proposed in the 19th century and is contested.",
+  "No depictions of him are known."
+ ],
+ "dyk": "Only one early inscription, from Peñalba de Villastar in Spain, is widely agreed to name Lugus in the singular.",
+ "sections": {
+  "who": "<p>Lugus (sometimes Lugos or Lug) is a Celtic god whose worship is attested in the epigraphic record. No depictions of the god are known. Dedications concentrated in Iberia, dated between the 1st century BCE and the 3rd century CE, attest his worship, but they mostly name the god in the plural, as the Lugoves. Only one early inscription, from Peñalba de Villastar in Spain, is widely agreed to name Lugus as a single god. The element \"Lug(u)-\" also appears in many Celtic personal and place-names, including Lugdunum (Lyon).</p><p>Julius Caesar's description of an important Gaulish god he equated with Mercury has been read as a reference to Lugus, and Lugus has been linked with Irish Lugh and Welsh Lleu Llaw Gyffes. This reconstruction of a pan-Celtic Lugus, first proposed in the 19th century by Henri d'Arbois de Jubainville, is controversial. Aspects of it, such as a pan-Celtic festival of Lugus on 1 August, have been abandoned after the criticism of Bernhard Maier, while others, among them Krista Ovist, Gaël Hily and Zeidler, defend it.</p>",
+  "family": "",
+  "stories": "<p>Caesar writes that the Gauls revere Mercury most, with many images of him, as inventor of all arts, guide on journeys and the most powerful helper in trading and getting money. The first Celtic god identified as this Gaulish Mercury was Teutates; Arbois de Jubainville proposed Lugus, comparing the Irish Lugh's epithet Samildánach, \"master of all arts\". Maier replies that \"inventor of all arts\" is a common literary topos in Roman descriptions of foreign religions.</p><p>Arbois de Jubainville noted that the annual council of the Gauls at Lugdunum, instituted in 12 BCE in honour of the emperor Augustus, fell on 1 August, the day of the Irish harvest festival Lughnasa, said to have been founded by Lugh in honour of his foster mother. Recent scholarship tends to see a coincidence: 1 August was the calends of the month named for Augustus and the anniversary of his victory over Antony and Cleopatra.</p>",
+  "worship": "<p>The Lugoves are invoked at Lucus Augusti (Lugo), by a group of shoemakers at Uxama Argaela, and in epithets such as Arquienob(o) (masculine) and Arousa(bo) (feminine). Their nature and relation to Lugus is much debated. A Gaulish Mercury peculiar to the region appears in epithets such as Mercur(io) Mocco (\"Mercury of the Swine\") at Langres. Place-names cited include Lugdunum, which Arbois de Jubainville analysed as \"the fortress of Lugus\", with as many as twenty-seven locations of that name; Maier argues not all need owe their name to the god.</p>",
+  "depiction": "<p>No images of Lugus are known, but figures proposed include a human counting money next to a raven on a silver cup from Lyon (Pierre Wuilleumier's Mercury/Lugus, Jean-Jacques Hatt's raven), a rat above Mercury on a Reims altar (Paula Powers Coe) and the Euffigneix boar-god statue (Gwenaël Le Duc).</p>",
+  "legacy": "<p>Irish Lugh Lamfhota (\"Long-armed Lugh\") is a leading member of the Tuatha Dé Danann and one of the three great heroes of the Irish tradition with Fionn mac Cumhaill and Cú Chulainn, who is his supernatural son. Welsh Lleu Llaw Gyffes is a protagonist of the Fourth Branch of the Mabinogi who becomes ruler of Gwynedd. John Rhys first related Lleu to Lugus in 1888, comparing the gold-ornamented shoes Lleu and Gwydion made with the shoemakers' inscription at Uxama Argaela. Joseph Loth thought the conclusion extravagant, while Jan de Vries agreed with Rhys. The stories of Lleu and Lugh show few similarities; Ronald Hutton notes that medieval Welsh and Irish literature borrowed superficially from each other, but that a linguistic link between Lugh and Lleu needs a common origin before the sound changes in the two languages. Jessica Hemming argues that, as Lugus is absent from the epigraphic record in Britain and Ireland, the etymology is questionable.</p>"
+ },
+ "relations": [
+  [
+   "Lugh",
+   "identified-with",
+   "Arbois de Jubainville's reconstruction; contested",
+   "Arbois de Jubainville made the connection between Lugh and Lugus."
+  ],
+  [
+   "Lleu Llaw Gyffes",
+   "identified-with",
+   "John Rhys, 1888; contested",
+   "John Rhys was the first to relate Lleu to Lugus, which he did in 1888."
+  ],
+  [
+   "Mercury",
+   "identified-with",
+   "Caesar's Gaulish Mercury, as a scholars' reading",
+   "(whom Caesar identified with the Roman god Mercury) has been interpreted as a reference to the god Lugus"
+  ]
+ ],
+ "summary": "Lugus is a Celtic god known from dedications, mostly in Iberia, many of them to the plural Lugoves. A pan-Celtic Lugus joining Caesar's Mercury, Irish Lugh and Welsh Lleu was proposed in the 19th century and remains debated.",
+ "notes": [
+  "desc/lugus.txt says \"many scholars think he was the Gaulish god whom Caesar identified with Mercury\" and calls Lugus \"widely linked\" with Lugh and Lleu; the article presents the whole reconstruction as controversial, so the page follows the article. desc also types Lugus as an idea.",
+  "The article's dates for dedications are 1st century BCE to 3rd century CE; start -100, end 300 are approximate."
+ ]
+}

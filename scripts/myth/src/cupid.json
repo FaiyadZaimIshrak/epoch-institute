@@ -1,0 +1,50 @@
+{
+ "name": "Cupid",
+ "tradition": "roman",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Cupid was the Roman god of love, a winged boy whose arrows made people fall in love.",
+ "info": "Cupid, also called Amor, is the Roman god of desire, erotic love, attraction and affection, usually the son of Venus and Mars, counterpart of the Greek Eros and hero of the tale of Cupid and Psyche.",
+ "facts": {
+  "domains": "desire; erotic love; attraction; affection",
+  "symbols": "bow and arrows (golden and lead); torch; wings; blindfold; dolphin",
+  "parents": "Venus and Mars (most often); Vulcan (Seneca); Mercury (Cicero's other Cupids)",
+  "consorts": "Psyche",
+  "children": "",
+  "centres": "cult statues beside Venus",
+  "equivalents": "Eros (Greek); Kamadeva (Hindu, with similar powers); Anteros (Cicero's third Cupid)"
+ },
+ "t": [
+  "Cupid is the winged god of desire whose golden arrow fills a person with uncontrollable desire and whose lead arrow fills them with aversion.",
+  "He had no temples of his own, but shared cult with Venus and appeared in household shrines and in a great deal of Roman art.",
+  "He is a main character only in the tale of Cupid and Psyche, told by Apuleius."
+ ],
+ "dyk": "Michelangelo carved a Sleeping Cupid in 1496, when he was twenty, and deliberately made it look antique, which brought him the reputation of his most notorious fake.",
+ "sections": {
+  "who": "<p>In classical mythology Cupid, meaning passionate desire, is the god of desire, erotic love, attraction and affection, also known as Amor. He is often portrayed as the son of the love goddess Venus and the war god Mars. His Greek counterpart is Eros, and from the Hellenistic period Eros was increasingly shown as a chubby boy with the bow and arrow that stand for his power. In myth Cupid is mostly a minor character who sets the plot in motion. His powers are similar, though not identical, to those of the Hindu god Kamadeva.</p>",
+  "family": "<p>In Latin literature Cupid is usually treated as the son of Venus without reference to a father. Seneca says that Vulcan, as husband of Venus, is the father. Cicero says there were three Cupids and three Venuses: the first the son of Mercury and Diana, the second of Mercury and the second Venus, and the third of Mars and the third Venus, who is the equivalent of Anteros, Counter-Love. In the later classical tradition Cupid is most often the son of Venus and Mars. The Greek Eros was a primordial god in Hesiod's Theogony, older than all but Chaos and Gaia, and the Eros pictured as a boy had a divine couple as parents whose identity varied by source.</p>",
+  "stories": "<p>In Ovid's Metamorphoses, Apollo taunts Cupid as the lesser archer, so Cupid shoots him with the golden arrow and strikes the nymph Daphne with the lead one; she becomes a laurel. In the tale of the honey thief, Cupid is stung by bees and runs to Venus, who points out that he too is small and yet delivers the sting of love. In the Aeneid, Cupid disguises himself as Iulus, the son of Aeneas, and so makes Queen Dido fall in love with the hero. In Apuleius's Golden Ass, Venus sends Cupid to punish Psyche for her beauty, but he falls in love with her, and visits her by night, forbidding her to look at him. When she lights a lamp, hot oil drips and wakes him; he leaves, and after Psyche passes the tasks set by Venus, Cupid revives her and grants her immortality, so the couple wed as equals.</p>",
+  "worship": "<p>The Roman Cupid had no temples or religious practices independent of other gods, and often stood beside Venus in cult statues. A Cupid might be one of the statuettes in a household shrine. Cicero mentions a statue of Cupid by Praxiteles that was consecrated at a sacrarium and received worship jointly with Hercules.</p>",
+  "depiction": "<p>Cupid is winged, said to be because lovers are flighty, and boyish because love is irrational. His symbols are the arrow and the torch, because love wounds and inflames the heart. He is sometimes shown blindfolded. He carries two kinds of arrow, one with a sharp golden point and one with a blunt tip of lead. In art he often rides a dolphin, and appears in multiples as the Amores, equivalent of the Greek Erotes. From the 15th century his image becomes hard to tell from the putto. Botticelli's Primavera shows him blindfolded above Venus, and Caravaggio painted him as the victorious Love Conquers All.</p>",
+  "legacy": "<p>In the Middle Ages Christian writers sometimes read Cupid as a demon of fornication, and sometimes as a double of heavenly and earthly love; Renaissance thinkers gave him complex allegories. The motto Omnia vincit Amor comes from Virgil. Today Cupid drawing his bow is an icon of Valentine's Day. The story of Cupid and Psyche is said to have inspired the tale that became Beauty and the Beast.</p>"
+ },
+ "relations": [
+  ["Venus", "parent", "", "He is often portrayed as the son of the love goddess Venus and the god of war Mars"],
+  ["Mars", "parent", "the later classical tradition", "He is often portrayed as the son of the love goddess Venus and the god of war Mars"],
+  ["Vulcan", "parent", "Seneca", "Seneca says that Vulcan, as the husband of Venus, is the father of Cupid"],
+  ["Mercury", "parent", "Cicero's second and first Cupids", "the first Cupid was the son of Mercury and Diana, the second of Mercury and the second Venus"],
+  ["Diana", "parent", "Cicero's first Cupid", "the first Cupid was the son of Mercury and Diana"],
+  ["Eros", "identified-with", "Greek", "His Greek counterpart is Eros"],
+  ["Amor", "identified-with", "", "He is also known as Amor"],
+  ["Anteros", "identified-with", "Cicero's third Cupid", "This last Cupid was the equivalent of Anteros"],
+  ["Psyche", "spouse", "Apuleius", "Cupid grants her immortality so the couple can be wed as equals"],
+  ["Apollo", "rival", "", "Cupid is also at odds with Apollo"]
+ ],
+ "summary": "Cupid, also called Amor, is the Roman god of desire and erotic love, the winged son of Venus, whose arrows make people fall in love. He is the counterpart of Eros and the lover of Psyche in Apuleius's tale, and a constant figure of Roman and later European art.",
+ "notes": ["Parents differ by source: Venus alone (usual in Latin literature), Venus and Mars, Vulcan (Seneca), Mercury and Diana or Venus (Cicero's different Cupids). The Greek Eros has a dual genealogy as a primordial god or the child of a divine couple.", "The Aeneid is quoted for Cupid as Iulus in the article; it is not a separate version of the parentage."]
+}

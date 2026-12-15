@@ -1,0 +1,53 @@
+{
+  "name": "Chernava",
+  "tradition": "slavic",
+  "rank": "spirit",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Chernava is a little mermaid in the tale of Sadko who turns into a river to carry him home.",
+  "info": "Chernava is a Russian folklore spirit and personification of the river of that name, a mermaid and the Sea Tsar's daughter (or, in some versions, niece), famed from the epic of Sadko.",
+  "facts": {
+    "domains": "the river Chernava",
+    "symbols": "a fish's tail",
+    "parents": "the Sea Tsar (father, or uncle in some versions)",
+    "consorts": "",
+    "children": "",
+    "centres": "",
+    "equivalents": ""
+  },
+  "t": [
+    "She is a mermaid with a fish's tail.",
+    "In Sadko she turns into a river and helps him reach the human world."
+  ],
+  "dyk": "Chernava Colles, hills on the planet Venus, are named after her.",
+  "sections": {
+    "who": "<p>In Russian folklore Chernava (diminutive Chernavushka) is the Sea Tsar's daughter or, according to some versions, his niece, a spirit and the personification of the river of the same name. She is a mermaid, with a human head and upper body and a fish's tail.</p>",
+    "family": "<p>She is the daughter of the Sea Tsar, or according to some versions his niece.</p>",
+    "stories": "<p>In the Sadko bylina she is one of the 900 mermaids offered to Sadko as a new bride, though to consummate the marriage would mean he could never go to the human world again. She is a small, scrawny, young girl who works as a servant in the palace. Sadko took Chernava and lay beside her but did not touch her on their wedding night. When he slept, she turned into a river and helped him reach the human world. Sadko woke on the shore of the river Chernava and rejoined his first wife.</p>",
+    "worship": "",
+    "depiction": "<p>Her head and upper body are human; the lower body is a fish's tail.</p>",
+    "legacy": "<p>Chernava Colles, hills on Venus, are named after her.</p>"
+  },
+  "relations": [
+    [
+      "Sea Tsar",
+      "parent",
+      "",
+      "is Sea Tsar's daughter (or, according to some versions, a niece)"
+    ],
+    [
+      "Sadko",
+      "companion",
+      "offered to him as a bride in the bylina",
+      "one of the 900 mermaids offered to Sadko as a new bride"
+    ]
+  ],
+  "summary": "Chernava is a mermaid of Russian folklore, the Sea Tsar's daughter and the spirit of a river. In the epic of Sadko she turns into a river to carry him back to the human world.",
+  "notes": [
+    "Article says \"Sea Tsar's daughter (or ... a niece)\"; the parent relation is kept as the article's main version."
+  ]
+}

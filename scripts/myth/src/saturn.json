@@ -1,0 +1,53 @@
+{
+ "name": "Saturn",
+ "tradition": "roman",
+ "rank": "god",
+ "region": "Europe",
+ "span": "temple consecrated 497 BCE; the African Saturn cult was popular until the 4th century CE",
+ "start": -497,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Saturn was the Roman god of farming and time, whose reign was a Golden Age, and whose winter festival was Saturnalia.",
+ "info": "Saturn is the Roman god of time, generation, abundance, wealth, agriculture and renewal, whose mythical reign was a Golden Age, kept each December at the Saturnalia, and whom the Romans identified with the Greek Cronus.",
+ "facts": {
+  "domains": "time; generation and dissolution; agriculture; abundance and wealth; periodic renewal and liberation",
+  "symbols": "sickle or scythe; a veil; wool bonds on his statue",
+  "parents": "",
+  "consorts": "Ops; Lua",
+  "children": "Jupiter; Neptune; Pluto; Juno; Ceres; Vesta; Picus",
+  "centres": "Temple of Saturn at the foot of the Capitoline Hill (the state treasury); the five Saturnian towns of Latium",
+  "equivalents": "Cronus (Greek); Satres (Etruscan, a similar name); Baal Hammon (Carthaginian)"
+ },
+ "t": [
+  "In Roman legend Saturn ruled Latium in a Golden Age of peace and abundance, after Janus gave him a share of the kingdom.",
+  "The Temple of Saturn in the Forum held the Roman state treasury, and his festival, the Saturnalia, relaxed social rules each December.",
+  "The planet Saturn and Saturday are named after him."
+ ],
+ "dyk": "The wooden statue of Saturn kept its feet bound in wool all year, and the wool was taken off only during the Saturnalia.",
+ "sections": {
+  "who": "<p>Saturn was a god in ancient Roman religion and a character in Roman mythology, described as a god of time, generation, dissolution, abundance, wealth, agriculture, periodic renewal and liberation. His mythological reign was depicted as a Golden Age of abundance and peace. After the Roman conquest of Greece he was conflated with the Greek Titan Cronus. The Temple of Saturn in the Roman Forum housed the state treasury and archives of the Roman Republic and the early Roman Empire. Varro derived his name from satus, sowing; another ancient view linked it with being sated with years.</p>",
+  "family": "<p>His consort was his sister Ops, with whom he fathered Jupiter, Neptune, Pluto, Juno, Ceres and Vesta. The association with Ops, the Roman equivalent of Rhea, is considered a later development, as she was originally paired with Consus. Earlier was Saturn's partner Lua, also called Lua Mater, a goddess who received the weapons of enemies destroyed in war. In Latin legend Saturn fathered Picus, the first king of Latium, who married Janus's daughter Canens and fathered Faunus. Latin writers from Andronicus on called Jupiter the son of Saturn.</p>",
+  "stories": "<p>Roman land remembered a time when Saturn and Janus reigned on the site of the city, and the Capitol was called Mons Saturnius. According to one tradition he was the original ruler of the Capitolium; according to another he arrived in Italy dethroned and fugitive, driven out by his son Jupiter, and was received by Janus. He brought agriculture and civilisation, and Janus gave him a share of the kingdom. Virgil says he gathered the unruly race of fauns and nymphs and gave them laws, and that under him came the golden ages. He was also said to have founded the five Saturnian towns of Latium: Aletrium, Anagnia, Arpinum, Atina and Ferentinum. Under his rule humans enjoyed the earth's spontaneous bounty without labour, in the Golden Age described by Hesiod and Ovid.</p>",
+  "worship": "<p>His temple at the foot of the Capitoline Hill was consecrated in 497 BCE, and its remains of columns still stand. It housed the state treasury throughout Roman history. The festival Saturnalia ran from 17 to 23 December, a time of feasting, role reversals, free speech, gift-giving and revelry that mirrored the lost Golden Age. Sacrifices were made by the Greek rite, with the head uncovered, unlike other Roman gods, since the god himself was shown veiled. In 3rd-century CE sources, Saturn received gladiatorial offerings during or near the Saturnalia, which Christian apologists criticised as human sacrifice. Equated with Baal Hammon, he became the African Saturn, a popular mystery cult of the 4th century and before.</p>",
+  "depiction": "<p>Saturn was shown veiled, as in a wall painting from Pompeii that shows him holding a sickle under a white veil. The cult statue was filled with oil, as Pliny notes, and its feet were bound with wool. The sickle or scythe of Father Time is a remnant of his farming tool, and his aged look stands for the old year giving way to the new. In late antiquity he was sometimes shown winged. A denarius of 104 BCE shows him driving a four-horse chariot.</p>",
+  "legacy": "<p>The Romans identified him with Cronus and gave Cronus's place in the genealogy of the gods to him. Dumezil's follower Dominique Briquel read him as a sovereign god of a vanished age before civilisation. Macrobius took the Saturnalia as a festival of light leading to the winter solstice. The planet Saturn and the day of the week Saturday are named after him, and the word Saturday arose from Tibullus's name for the Sabbath, Saturni dies.</p>"
+ },
+ "relations": [
+  ["Ops", "spouse", "", "Saturn's consort was his sister Ops"],
+  ["Ops", "sibling", "", "Saturn's consort was his sister Ops"],
+  ["Jupiter", "child", "", "with whom he fathered Jupiter, Neptune, Pluto, Juno, Ceres and Vesta"],
+  ["Neptune", "child", "", "with whom he fathered Jupiter, Neptune, Pluto, Juno, Ceres and Vesta"],
+  ["Pluto", "child", "", "with whom he fathered Jupiter, Neptune, Pluto, Juno, Ceres and Vesta"],
+  ["Juno", "child", "", "with whom he fathered Jupiter, Neptune, Pluto, Juno, Ceres and Vesta"],
+  ["Ceres", "child", "", "with whom he fathered Jupiter, Neptune, Pluto, Juno, Ceres and Vesta"],
+  ["Vesta", "child", "", "with whom he fathered Jupiter, Neptune, Pluto, Juno, Ceres and Vesta"],
+  ["Picus", "child", "Latin legend", "He was considered the ancestor of the Latin nation as he fathered Picus, the first king of Latium"],
+  ["Lua", "spouse", "archaic Roman tradition", "His consort in archaic Roman tradition was Lua"],
+  ["Cronus", "identified-with", "", "he was conflated with the Greek Titan Cronus"],
+  ["Baal Hammon", "identified-with", "Carthaginian", "he was equated with the Carthaginian god Baal Hammon"],
+  ["Janus", "companion", "", "Saturn and Janus reigned on the site of the city before its foundation"]
+ ],
+ "summary": "Saturn is the Roman god of time, agriculture and abundance, whose reign in Latium was remembered as a Golden Age. His temple in the Forum held the state treasury, and his festival, the Saturnalia, relaxed social rules every December.",
+ "notes": ["Two traditions on his arrival: autochthonous ruler of the Capitol, or an immigrant god expelled from Greece by Jupiter and received by Janus; the article presents both.", "The Lua story: Lua Mater (Mother Destruction, weapons burned) against Versnel's reading of Lua Saturni as loosening; both reported."]
+}

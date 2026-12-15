@@ -1,0 +1,72 @@
+{
+  "tradition": "norse",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "name": "Hadingus",
+  "rank": "hero",
+  "kids": false,
+  "kid": "Hadingus was an early Danish king of old stories who met Odin.",
+  "info": "Hadingus is one of the earliest Danish kings of tradition, told in Saxo Grammaticus' Gesta Danorum, whose story may have been partly modelled on the god Njörðr.",
+  "facts": {
+    "domains": "early Danish kingship; war",
+    "symbols": "",
+    "parents": "Gram of Denmark and Signe",
+    "consorts": "Regnilda",
+    "children": "Froþe (in the Codex Runicus)",
+    "centres": "",
+    "equivalents": "perhaps modelled on Njörðr (Dumézil)"
+  },
+  "t": [
+    "Hadingus has a detailed biography in Saxo Grammaticus' Gesta Danorum.",
+    "Odin becomes his patron and advises him.",
+    "Georges Dumézil and others argued that he was partly modelled on the god Njörðr."
+  ],
+  "dyk": "In the Codex Runicus a fragment names Hading as the father of King Froþe and credits him with winning a place called Dynuborg for tribute or tax.",
+  "sections": {
+    "who": "<p>Hadingus, or Hading, was one of the earliest Danish kings of tradition. He is mentioned in Saxo Grammaticus' Gesta Danorum, where he has a detailed biography, and briefly in the Codex Runicus. Georges Dumézil and others have argued that Hadingus was partially modelled on the god Njörðr.</p>",
+    "family": "<p>In the Gesta Danorum Hadingus is the son of Gram of Denmark and Signe, the daughter of the Finnish king Sumble. Gram steals Signe from her wedding, kills the husband, Henry, King of Saxony, and takes her to Denmark, where Hadingus is born. When Gram is killed by Swipdag, King of Norway, Hadingus is taken to Sweden and fostered by the giant Wagnofthus and his daughter Harthgrepa. He later takes the princess Regnilda as his wife. The Codex Runicus gives Hading as the father of King Froþe.</p>",
+    "stories": "<p>Harthgrepa tries to dissuade the young Hadingus from becoming a warrior in favour of a quasi-incestuous love affair with her. Hadingus accepts her embraces, and when he wants to travel back to Denmark she goes with him. After raising a man from the dead to obtain information, Harthgrepa is killed by supernatural beings. Hadingus then acquires a new patron, Odin, who predicts his future and gives him advice.</p><p>He wages wars in the Baltic and wins victory and renown. He returns to Scandinavia, defeats Suibdagerus, his father's slayer, and becomes king of Denmark. As king he wars with Norwegians and Swedes, offends a god by killing a divine animal and atones for it by a sacrifice to Freyr, rescues the princess Regnilda from giants and takes her as a wife, visits the underworld, and dies by hanging himself in front of his subjects.</p><p>The Codex Runicus is a fragment that begins partway through a line. If its opening refers to Hading, he won a place called Dynuborg for tribute or tax and accomplished a feat, cut off by the fragment, at the Hellespont.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>The story of Hadding is retold in fictionalized form by Poul Anderson in the novel War of the Gods.</p>"
+  },
+  "relations": [
+    [
+      "Gram of Denmark",
+      "parent",
+      "Gesta Danorum",
+      "Hadingus is the legendary son of Gram of Denmark and Signe"
+    ],
+    [
+      "Signe",
+      "parent",
+      "Gesta Danorum",
+      "Hadingus is the legendary son of Gram of Denmark and Signe"
+    ],
+    [
+      "Regnilda",
+      "spouse",
+      "Gesta Danorum",
+      "he rescues the princess Regnilda from giants and takes her as a wife"
+    ],
+    [
+      "Froþe",
+      "child",
+      "Codex Runicus",
+      "is given as the father of King Froþe"
+    ],
+    [
+      "Swipdag",
+      "rival",
+      "killer of his father Gram",
+      "Gram is killed by Swipdag, King of Norway"
+    ]
+  ],
+  "summary": "Hadingus is an early Danish king of tradition whose life is told at length in Saxo Grammaticus' Gesta Danorum. Fostered among giants, guided by Odin and later king of Denmark, he dies by hanging himself. Dumézil and others saw the god Njörðr behind him.",
+  "notes": [
+    "Article misspells \"mentioned in\" as \"mentioned is\"; ignored. Njörðr link is a scholars' argument and kept out of relations. No desc file."
+  ]
+}

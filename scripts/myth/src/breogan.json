@@ -1,0 +1,61 @@
+{
+  "name": "Breogán",
+  "tradition": "celtic",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Breogán was a leader of the Gaels in legend who built a great tower in Iberia, from which his son saw Ireland.",
+  "info": "Breogán is a character of the medieval Lebor Gabála Érenn, an ancestor of the Gaels who founds the city of Brigantia in Iberia and builds a great tower from which his son Íth glimpses Ireland.",
+  "facts": {
+    "domains": "ancestor of the Gaels; founder of Brigantia",
+    "symbols": "a great tower",
+    "parents": "Brath",
+    "consorts": "",
+    "children": "Bile, Íth (Íoth) and eight other sons",
+    "centres": "Brigantia (probably A Coruña, Galicia)",
+    "equivalents": ""
+  },
+  "t": [
+    "In the Lebor Gabála Érenn, Breogán founds a city called Brigantia in Iberia and builds a great tower.",
+    "His son Bile was the father of Milesius, said to be the ancestor of the Irish people.",
+    "Galicia is sometimes called the 'home' or 'nation' of Breogán, and its anthem says so."
+  ],
+  "dyk": "His tower at Brigantia is probably based on the Tower of Hercules at A Coruña or on the Tower of Babel, and a large statue of Breogán stands near the Tower of Hercules.",
+  "sections": {
+    "who": "<p>Breogán (also spelt Breoghan, Bregon or Breachdan) is a character in the Lebor Gabála Érenn, a medieval Christian history of Ireland and the Irish, or Gaels. He is described as an ancestor of the Gaels. In the Lebor Gabála, the Gaels descend from Adam through the sons of Noah and spend 440 years wandering the Earth before they sail to Iberia and conquer it. There, one of their leaders, Breogán, founds a city called Brigantia and builds a great tower.</p>",
+    "family": "<p>He is supposedly the son of Brath. His son Bile was in turn the father of Milesius (also called Míl Espáine, soldier of Hispania or Spain), said to be the ancestor of the Irish people. Breogán had nine other sons besides Bile. Of these, Íoth came to Ireland first and was murdered by the sons of Cermait, prompting his family to arrive for revenge. Íoth's son Lughaidh is commemorated in the placename Corca Luighe, and Íoth's brothers in other placenames: Breogha, Cuailgne, Muirtheimhne and Cualu in the territories of their descendant peoples, and Fuad, Bladh and Eibhle in mountains. Through Bile, Breogán is the 46th great-grandfather of Conn Cétchathach and thus the ancestor of the Connachta, if the legends are to be believed.</p>",
+    "stories": "<p>From the top of the tower, his son Íth glimpses Ireland. The Gaels, including some of Breogán's sons, sail to Ireland from Brigantia and agree to divide it between them and the Tuatha Dé Danann, the Irish pagan gods, who take the Otherworld. Brigantia probably refers to A Coruña in present-day Galicia, and Breogán's tower is probably based on the Tower of Hercules, built at A Coruña by the Romans, or on the Tower of Babel. A similar story about a monk who voyaged to a marvellous island he saw from the top of the tower of Brigantia was written in Galicia in the first years of the eleventh century, and is preserved in two 14th-century manuscripts as Trezenzonii de Solistitionis Insula Magna.</p>",
+    "worship": "",
+    "depiction": "",
+    "legacy": "<p>The idea that the Irish Gaels came from Hispania may be based on the similarity of the names Iberia and Hibernia and of Galicia and Gael. Medieval pseudo-historians made similar claims about other nations based on their names. The Lebor Gabála was a hugely popular and influential work. Galicia is sometimes described poetically as the 'home' or 'nation' of Breogán (in Galician, the fogar or nazón de Breogán), as in the anthem of Galicia, 'Os Pinos'. A large statue of Breogán stands near the Tower of Hercules in A Coruña, the basketball club of Lugo is called CB Breogán in his honour, and a park in Madrid, the Parque de Breogán, is named after him. Writers note that the conquering of Ireland from the Iberian peninsula in prehistoric times is generally regarded as myth, though a 2006 Oxford genetic study fits with it.</p>"
+  },
+  "relations": [
+    [
+      "Brath",
+      "parent",
+      "he is 'supposedly' the son of Brath",
+      "He is supposedly the son of Brath"
+    ],
+    [
+      "Bile",
+      "child",
+      "father of Milesius",
+      "His son was Bile, who was in turn the father of Milesius"
+    ],
+    [
+      "Íth",
+      "child",
+      "who glimpses Ireland from the tower",
+      "From the top of the tower, his son Íth glimpses Ireland."
+    ]
+  ],
+  "summary": "Breogán is a leader in the medieval Lebor Gabála Érenn, an ancestor of the Gaels who founds Brigantia in Iberia and builds a great tower. From it his son Íth sees Ireland, and Breogán's descendants sail there. Galicia honours him as the home of Breogán.",
+  "notes": [
+    "The article gives Breogán's son both as Íth (in the opening) and as Íoth (in the Sons section); one person is evidently meant.",
+    "The batch tradition is iberian, but the figure is of the Irish Lebor Gabála Érenn and set in Iberia; the batch value is kept for the checker."
+  ]
+}

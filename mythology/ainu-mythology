@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Ainu Mythology: Gods, Stories and Sources — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Ainu mythology is the set of sacred stories and beliefs of the Ainu people, in which everything in nature has a kamuy, a spirit or god, and humans and…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Ainu Mythology: Gods, Stories and Sources — The Epoch Institute">
+<meta property="og:description" content="Ainu mythology is the set of sacred stories and beliefs of the Ainu people, in which everything in nature has a kamuy, a spirit or god, and humans and…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/mythology/ainu-mythology">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/mythology/ainu-mythology">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Mythology","item":"https://the-epoch-institute.org/profiles?kind=mythology"},{"@type":"ListItem","position":4,"name":"Ainu mythology"}]},{"@type":"Article","headline":"Ainu mythology","description":"Ainu mythology is the set of sacred stories and beliefs of the Ainu people, in which everything in nature has a kamuy, a spirit or god, and humans and…","url":"https://the-epoch-institute.org/mythology/ainu-mythology","mainEntityOfPage":"https://the-epoch-institute.org/mythology/ainu-mythology","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Ainu mythology"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=mythology">Mythology</a></li><li aria-current="page">Ainu mythology</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Ainu%20mythology.png" alt="Ainu mythology" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Mythology · Central &amp; East Asia</p>
+        <h1 class="profile-detail-name">Ainu mythology</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">traditional Ainu religion; excavated settlements and burials from the 13th to 17th century; practised today by a minority of Ainu</span></div>
+          <div class="info-stat"><span class="info-stat-label">People</span><span class="info-stat-val">the <a class="enc-link" href="/encyclopedia/ainu">Ainu</a></span></div>
+          <div class="info-stat"><span class="info-stat-label">Main texts</span><span class="info-stat-val">the yukar, sung mythical sagas of kamuy and <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> heroes</span></div>
+          <div class="info-stat"><span class="info-stat-label">Chief gods</span><span class="info-stat-val">Kamuy-huci; Kotan-kar-kamuy; Kim-un-kamuy; Rep-un-kamuy; Ae-oyna-kamuy</span></div>
+          <div class="info-stat"><span class="info-stat-label">The afterlife</span><span class="info-stat-val">kamuy mosir, the Land of the Gods</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> believe that everything in nature has a kamuy, a spirit or god, on the inside, and that kamuy choose to visit the human world in temporary forms.</li><li>Kamuy-huci, kamuy of the hearth, is considered the <a class="enc-link" href="/encyclopedia/ainu">Ainu people</a>'s most important female deity, and the soul of the dead is thought to travel through her hearth to the afterlife.</li><li>The <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> hold that the bear is Kim-un Kamuy's chosen way of delivering the gift of the bear's hide and meat to humans, and the iyomante ritual sends the bear kamuy back to its god-world.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>John Batchelor reported that the <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> view the world as a spherical ocean on which many islands float, resting on the back of a large fish that causes earthquakes when it moves.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">13th to 17th century</span><span class="rf-text">Excavated <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> settlements show burials and house orientations aligned with spiritual beliefs</span></li><li><span class="rf-year">1930s</span><span class="rf-text">Uchimura Yushi records 110 cases of imu, a condition tied to <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> shamanistic practice, in his fieldwork</span></li><li><span class="rf-year">1955</span><span class="rf-text">The iyomante bear ritual is outlawed as animal cruelty</span></li><li><span class="rf-year">2007</span><span class="rf-text">The ritual becomes exempt because of its cultural significance to the <a class="enc-link" href="/encyclopedia/ainu">Ainu</a>, and is now an annual festival</span></li><li><span class="rf-year">2008</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/hokkaido">Hokkaido</a> <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> People's Lives Survey Report records 2.9 per cent of the Hokkaido Ainu reporting traditional Ainu beliefs as their religion</span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="sources">
+        <h2 class="profile-section-title">Where the Stories Come From</h2>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> have a variety of oral traditions that play a part in their religion. One is the yukar, mythical sagas that are performed and sung, telling of kamuy and Ainu heroes. <a class="enc-link" href="/encyclopedia/yukar">Yukar</a> were used and invoked in ceremonies to communicate with kamuy. Beyond oral tradition, knowledge of the religion comes from excavations of Ainu settlements from the 13th to 17th century, which show burials and house orientations aligned with spiritual beliefs, and from the reports of observers such as John Batchelor.</p></div>
+      </div>
+      <div class="profile-section-block" id="cosmos">
+        <h2 class="profile-section-title">Creation and the Cosmos</h2>
+        <div class="profile-section-body"><p>There is not a single <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> creation myth but various traditional accounts. These stories share characteristics with Japanese creation myths and with earth-diver creation stories found in <a class="enc-link" href="/encyclopedia/central-asia">Central Asia</a> and among Native American. The core of the accounts is that Kotan-kar-kamuy created the world, and then other kamuy created humans and gave them the necessities to live. Mosir-kara-kamuy is also named as the kamuy who created the earth.</p><p>John Batchelor reported that the Ainu view the world as a spherical ocean on which many islands float, a view based on the sun rising in the east and setting in the west, and that they believe the world rests on the back of a large fish which causes earthquakes when it moves. The Ainu believe their spirits are immortal and will be rewarded by ascending to kamuy mosir, the Land of the Gods.</p></div>
+      </div>
+      <div class="profile-section-block" id="pantheon">
+        <h2 class="profile-section-title">The Gods</h2>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> are traditionally animists, believing that everything in nature has a kamuy inside. The most important include Kamuy-huci, kamuy of the hearth, the Ainu people's most important female deity; Kim-un-kamuy, kamuy of bears and mountains; Rep-un-kamuy, kamuy of the sea, fishing and marine animals; Kotan-kar-kamuy, regarded as the creator of the world; and Ae-oyna-kamuy, a cultural hero and the kamuy who taught the Ainu weaving, carving, fishing, hunting, gathering, architecture, medicine and religious ritual.</p><p>Further kamuy include Cikap-kamuy of owls and land, <a class="enc-link" href="/encyclopedia/apasam-kamuy">Apasam Kamuy</a> of thresholds, Hasinaw-uk-kamuy of the hunt, Kanda-koro-kamuy of the sky, Kina-sut-kamuy of snakes, Kunnecup-kamuy of the moon, Tokapcup-kamuy of the sun, Wakka-us-kamuy of fresh water, Nusa-kor-kamuy of community and the deceased, <a class="enc-link" href="/encyclopedia/shiramba-kamuy">Shiramba Kamuy</a> of wood, grain and vegetation, and Shinda of fertility. Alongside helpful kamuy there are wen-kamuy, evil kamuy associated with disasters and misfortune. Ainu clans would establish agreements with local kamuy to allow the Ainu to use the land.</p></div><div class="pt-box" data-pt="whole"><p class="pt-k">Family tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg pt-whole" viewBox="-8 0 416 114" width="416" height="114" role="group" aria-label="Family tree"><text class="pt-h" x="0" y="18">Eldest</text><text class="pt-h" x="230" y="18">Generation 2</text><path data-a="kanda-koro-kamuy" data-b="kamuy-huci" class="pt-l" d="M168 87C199 87 199 68 230 68"/><a class="pt-p" href="/god/ae-oyna-kamuy" data-id="ae-oyna-kamuy"><title>Ae-oyna-kamuy</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Ae-oyna-kamuy</text></a><a class="pt-p" href="/god/kanda-koro-kamuy" data-id="kanda-koro-kamuy"><title>Kanda-koro-kamuy</title><rect x="0" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="91">Kanda-koro-kamuy</text></a><a class="pt-p" href="/god/kamuy-huci" data-id="kamuy-huci"><title>Kamuy-huci</title><rect x="230" y="53" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="72">Kamuy-huci</text></a></svg></div><p class="pt-note">The best-connected figures, eldest at the left. A tie of a second account is dashed. Each god's page shows its own branch.</p></div><script src="/pantheon.js?v=1" defer></script><div class="pt-figs" id="figures"><p class="pt-k">All 18 figures with a page</p><h3 class="pt-figs-h">Gods <span>10</span></h3><p class="pt-figs-l"><a href="/god/ae-oyna-kamuy">Ae-oyna-kamuy</a><a href="/god/apasam-kamuy">Apasam Kamuy</a><a href="/god/cikap-kamuy">Cikap-kamuy</a><a href="/god/kanda-koro-kamuy">Kanda-koro-kamuy</a><a href="/god/kina-sut-kamuy">Kina-sut-kamuy</a><a href="/god/kotan-kar-kamuy">Kotan-kar-kamuy</a><a href="/god/mosir-kara-kamuy">Mosir-kara-kamuy</a><a href="/god/nusa-kor-kamuy">Nusa-kor-kamuy</a><a href="/god/rep-un-kamuy">Rep-un-kamuy</a><a href="/god/shiramba-kamuy">Shiramba Kamuy</a></p><h3 class="pt-figs-h">Goddesses <span>5</span></h3><p class="pt-figs-l"><a href="/god/hasinaw-uk-kamuy">Hasinaw-uk-kamuy</a><a href="/god/kamuy-huci">Kamuy-huci</a><a href="/god/tokapcup-kamuy">Tokapcup-kamuy</a><a href="/god/wakka-us-kamuy">Wakka-us-kamuy</a><a href="/god/yushkep-kamuy">Yushkep Kamuy</a></p><h3 class="pt-figs-h">Spirits and nymphs <span>1</span></h3><p class="pt-figs-l"><a href="/god/kenas-unarpe">Kenas-unarpe</a></p><h3 class="pt-figs-h">Other divine beings <span>2</span></h3><p class="pt-figs-l"><a href="/god/akkorokamui">Akkorokamui</a><a href="/god/huri">Huri</a></p></div>
+      </div>
+      <div class="profile-section-block" id="heroes">
+        <h2 class="profile-section-title">Demigods, Heroes and Other Beings</h2>
+        <div class="profile-section-body"><p>Ae-oyna-kamuy is regarded as a cultural hero. The yukar tell of <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> heroes as well as kamuy. The huri is named as a legendary creature.</p></div>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">The Great Stories</h2>
+        <div class="profile-section-body"><p>The <a class="enc-link" href="/encyclopedia/ainu">Ainu</a> tell that kamuy are gods or spirits that choose to visit the human world in temporary physical forms. Within all living beings, natural forces and objects is a ramat, a sacred life force that is an extension of a greater kamuy. When the vessel dies or breaks, the ramat returns to the kamuy and leaves its physical form as a gift to humans; if humans treated the vessel and kamuy with respect and gratitude, the kamuy returns out of delight for the human world. The bear is held to be Kim-un Kamuy's chosen method of delivering the gift of its hide and meat. In the Ainu understanding, anything made with deep sincerity is imbued with spirit and itself becomes a kamuy.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Worship and Legacy</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/ainu">Ainu</a> religion has no priests by profession, but includes shamanistic practices, often overseen by the village chief, who performs the necessary ceremonies: libations of sake, prayers and offerings of willow sticks with wooden shavings, called inau. Offerings are made at sacred altars called nusa, and through a sacred window of the house, the chise. The Ainu give thanks to the gods before eating, and pray to Kamuy-huci in sickness.</p><p>The iyomante returns a kamuy to the spiritual realm through the ritual killing of an animal such as an owl, fox or bear. In the bear ritual a cub is raised in the village as a child and ritually killed when grown, guests from neighbouring villages are invited, and the bear kamuy is considered to have returned to kamuy mosir. The ritual was outlawed in 1955 as animal cruelty and became exempt in 2007; it is now an annual festival with a torch parade, a play, music and dancing.</p><p>When a person dies, the soul is thought to travel through the hearth of Kamuy-huci to the afterlife. The dead are dressed in ceremonial clothing and surrounded by treasured possessions, which are broken to release their spirits; graves are marked with carved poles called kuwa. Neglected spirits return to the living world and cause misfortune. Many Ainu religious practices were banned during the colonisation of <a class="enc-link" href="/encyclopedia/hokkaido">Hokkaido</a> as part of forced assimilation. Today only a small minority practise traditional Ainu religion; most follow <a class="enc-link" href="/encyclopedia/buddhism">Buddhism</a>, though reports indicate that many Ainu have kept their faith in their traditional deities.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em><a class="enc-link" href="/encyclopedia/ainu">Ainu</a> mythology is the sacred world of the Ainu people, in which everything in nature has a kamuy and humans meet kamuy through offerings, prayers and rituals such as the iyomante. It is carried in sung yukar, and traditional Ainu religion is practised today by a minority.</em></p>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other mythologys</p>
+      <div class="related-grid"><a class="related-card" href="/mythology/baltic-mythology"><img src="/logos/thumbs/Baltic%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Baltic mythology</span><span class="related-card-dates">first recorded from the 13th century; survived in folklore after Christianisation and is revived by modern movements</span></a><a class="related-card" href="/mythology/andamanese-religion"><img src="/logos/thumbs/Andamanese%20religion.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Andamanese religion</span><span class="related-card-dates">the beliefs of the peoples of the Andaman Islands, a living tradition</span></a><a class="related-card" href="/mythology/aztec-mythology"><img src="/logos/thumbs/Aztec%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Aztec mythology</span><span class="related-card-dates">the Mexica of central Mexico, to the Spanish conquest in 1521 and in later folk religion</span></a><a class="related-card" href="/mythology/nuristani-religion"><img src="/logos/thumbs/Nuristani%20religion.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Nuristani religion</span><span class="related-card-dates">the pre-Islamic religion of Kafiristan, ended by conversion in 1895 and 1896; practised today by the Kalash of Chitral</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/mythology/other-west-african-mythologies"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Other%20West%20African%20mythologies.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Other West African mythologies</span><span class="related-card-dates">origins undated; living traditions</span></a><a class="related-card" href="/mythology/baltic-mythology"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Baltic%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Baltic mythology</span><span class="related-card-dates">first recorded from the 13th century; survived in folklore after Christianisation and is revived by modern movements</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Ainu mythology",slug="ainu-mythology",url="https://the-epoch-institute.org/mythology/ainu-mythology";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Ainu mythology on The Epoch Institute — gods, stories and sources. https://the-epoch-institute.org/mythology/ainu-mythology #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/mythology/ainu-mythology"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Ainu mythology",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Ainu mythology",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

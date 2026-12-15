@@ -1,0 +1,92 @@
+{
+  "tradition": "mesopotamian",
+  "region": "Ancient Near East",
+  "circa": false,
+  "start": null,
+  "end": null,
+  "name": "Ishum",
+  "rank": "god",
+  "span": "attested from the Early Dynastic period into the Neo-Assyrian period",
+  "kids": true,
+  "kid": "Ishum was a Mesopotamian god who walked the streets at night to guard houses.",
+  "info": "Ishum was a Mesopotamian god of Akkadian origin, best attested as a divine night watchman protecting houses, associated with fire and with the underworld god Nergal, and a main character of the Epic of Erra.",
+  "facts": {
+    "domains": "the night watch; protection of houses; fire",
+    "symbols": "possibly torches",
+    "parents": "Shamash; Sudaĝ (or Sud/Ninlil)",
+    "consorts": "Ninmug",
+    "children": "none known (possibly Shubula)",
+    "centres": "Nippur; Tarbiṣu",
+    "equivalents": "Hendursaga (in bilingual texts); Engidudu"
+  },
+  "t": [
+    "Ishum was a divine night watchman, tasked with protecting houses at night, and also associated with fire and the underworld.",
+    "In the Epic of Erra he tries to stop his master Erra from waging war and finally brings the bloodshed to an end.",
+    "His worship is known from many names containing his own, from the Early Dynastic period onwards."
+  ],
+  "dyk": "In the Epic of Erra, Ishum appears to play the role of Erra's conscience throughout the story.",
+  "sections": {
+    "who": "<p>Ishum (Išum; possibly the masculine form of Akkadian išātum, \"fire\") was a Mesopotamian god of Akkadian origin. He is best attested as a divine night watchman, tasked with protecting houses at night, but was also associated with underworld deities, especially Nergal (or Erra) and Shubula. He was associated with fire, but not exclusively, unlike Gibil; he has been characterised as a \"benevolent fire-god\", and the Epic of Erra calls him a \"firebrand\" (diparu). Many epithets refer to his watch, among them \"Herald (nimgir) of the Street\", \"Headman of the Street\", \"Hero who Goes about at Night\" and \"Minister (sukkal) of the Night\". He could be worshipped as a protective god of the household, but, as Andrew R. George notes, he protected houses from without by patrolling the streets at night, not from within.</p>",
+    "family": "<p>According to Joan Goodnick Westenholz, Ishum's mother was Sudaĝ, one of the names of the wife of Shamash (Aya); because of an association between Sudaĝ and Sud (Ninlil), a myth lists Ninlil as his mother instead, which Manfred Krebernik regards as a confusion of names. His father was Shamash. His wife was Ninmug, a goddess of crafts and birth originally worshipped in Kisiga, first attested as his wife in the Old Babylonian period; no children of the couple are known. After the Old Babylonian period he came to be seen as the sukkal of Nergal, replacing Ugur, and Shubula often appears beside him, possibly as his son rather than Nergal's.</p>",
+    "stories": "<p>In the Epic of Erra, Ishum is introduced trying to stop his master Erra and his servants, the Sebitti, from waging war on the inhabitants of Babylonia. Erra dismisses him, saying it is necessary to regain respect in the eyes of humans, and embarks on a destructive campaign, described from Ishum's perspective. Ishum eventually brings the bloodshed to an end by waging war himself on the inhabitants of Mount Sharshar. Erra is content with the actions of his sukkal and instructs him to spread the tale of his rampage, but also to make it clear that only thanks to his calming presence was the world spared.</p><p>In a fragment of an Old Babylonian poem, Ishtar explains to Enlil the circumstances of his birth: he was abandoned on the street before she found him, which might be a mythical justification of his role as a watchman. In Underworld Vision of an Assyrian Prince, the figure Kummâ avoids being killed by Nergal only thanks to Ishum's intervention.</p>",
+    "worship": "<p>The oldest evidence for the worship of Ishum is theophoric names, attested already in the Early Dynastic period, common in the Ur III period and popular through later periods. He is also common in inscriptions on cylinder seals. His importance grew further in the Neo-Assyrian period, possibly because his character made him a suitable deity in times of political instability and war. A shrine of Ishum existed in Nippur according to a Middle Babylonian text, and he was worshipped in Tarbiṣu in Assyria, where he received offerings alongside Nergal and Laṣ.</p>",
+    "depiction": "<p>No pictorial representations of Ishum have been identified, and it is uncertain whether any specific symbol served as his attribute. Based on textual sources it is considered possible that he was associated with torches.</p>",
+    "legacy": "<p>In bilingual texts he came to be equated with the Sumerian Hendursaga from the Old Babylonian period, although the reason is unknown. Engidudu, divine guardian of the Tabira Gate in Assur, is used as an alternate name of Ishum in the Epic of Erra. His Amorite counterpart in a bilingual list is a deity whose name is not fully preserved.</p>"
+  },
+  "relations": [
+    [
+      "Shamash",
+      "parent",
+      "father",
+      "Ishum's father was Shamash."
+    ],
+    [
+      "Sudaĝ",
+      "parent",
+      "mother, according to Westenholz",
+      "According to Joan Goodnick Westenholz, Ishum's mother was Sudaĝ"
+    ],
+    [
+      "Ninlil",
+      "parent",
+      "mother, in one myth",
+      "Due to an association between Sudaĝ and Sud (Ninlil), a myth lists the latter as his mother instead."
+    ],
+    [
+      "Ninmug",
+      "spouse",
+      "",
+      "Ishum's wife was Ninmug, a goddess of crafts and birth originally worshiped in Kisiga."
+    ],
+    [
+      "Nergal",
+      "servant-of",
+      "sukkal after the Old Babylonian period",
+      "Ishum came to be seen as the sukkal (attendant deity) of Nergal, replacing Ugur."
+    ],
+    [
+      "Erra",
+      "servant-of",
+      "in the Epic of Erra",
+      "Ishum is introduced trying to stop his master Erra and his servants, the Sebitti, from waging war on the inhabitants of Babylonia."
+    ],
+    [
+      "Hendursaga",
+      "identified-with",
+      "bilingual texts from the Old Babylonian period",
+      "he came to be equated with Hendursaga in bilingual contexts"
+    ],
+    [
+      "Engidudu",
+      "identified-with",
+      "alternate name in the Epic of Erra",
+      "In the Epic of Erra, Engidudu is used as an alternate name of Ishum."
+    ]
+  ],
+  "summary": "Ishum was a Mesopotamian god of Akkadian origin, a divine night watchman guarding houses and a sukkal of Nergal. He is a main character of the Epic of Erra, in which he restrains his master and ends the slaughter. He was commonly worshipped and appears in many names.",
+  "notes": [
+    "The article gives Ishum's mother as Sudaĝ (Westenholz) or Sud/Ninlil (a myth), and his parents in the Old Babylonian poem as Shamash and Ninlil, noting this likely results from confusion between names for Aya and Ninlil.",
+    "Whether Shubula is the son of Nergal or of Ishum is uncertain; the article leaves it open, so no child relation is drawn.",
+    "The article states that Ishum should not be considered an exclusive fire god, while the lead calls him associated with fire."
+  ]
+}

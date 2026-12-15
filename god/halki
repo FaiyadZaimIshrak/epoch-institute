@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Ḫalki in Hittite and Hurrian Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Ḫalki was the Hittite deity of grain, usually taken as a goddess but also found in a male form, linked with the Mesopotamian Nisaba and the Hattian Kait…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Ḫalki in Hittite and Hurrian Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Ḫalki was the Hittite deity of grain, usually taken as a goddess but also found in a male form, linked with the Mesopotamian Nisaba and the Hattian Kait…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/halki">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/halki">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Ḫalki"}]},{"@type":"Article","headline":"Ḫalki","description":"Ḫalki was the Hittite deity of grain, usually taken as a goddess but also found in a male form, linked with the Mesopotamian Nisaba and the Hattian Kait…","url":"https://the-epoch-institute.org/god/halki","mainEntityOfPage":"https://the-epoch-institute.org/god/halki","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Ḫalki","sameAs":["https://en.wikipedia.org/wiki/%E1%B8%AAalki","https://www.wikidata.org/wiki/Q25378740"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Ḫalki</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-H.png" alt="Ḫalki" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Goddess · <a href="/mythology/hittite-and-hurrian-mythology">Hittite and Hurrian mythology</a></p>
+        <h1 class="profile-detail-name">Ḫalki</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">attested from the Old Assyrian period at Kanesh</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">grain; barley; young seeds</span></div>
+          <div class="info-stat"><span class="info-stat-label">Consorts</span><span class="info-stat-val">Ḫatepinu (male form)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">a daughter also named Ḫalki; possibly the weather god of Nerik (male form)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Hattusa; Nerik; Karaḫna; Ištanuwa</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Nisaba (Mesopotamian); Kait (Hattian)</span></div>
+        </div>
+        <p class="empire-meta">2 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Ḫalki was the deity of grain; her name is the Hittite word for grain, in some uses barley only.</li><li>Texts show a female Ḫalki worshiped in Hattusa and a male one in Nerik.</li><li>The Mesopotamian Nisaba and the Hattian Kait were associated with her.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In a festival at Hattusa, governors of the cities of the Hittite Empire presented grain offerings to the king in front of Ḫalki's temple.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Ḫalki was the Hittite deity of grain, and her name is the ordinary Hittite word for grain, in some contexts only barley (logographically ŠE). She is generally assumed to be a goddess at least through the Old Hittite period, supported by epithets meaning "young woman", though the word "deity" is sometimes used from caution. Explicit references to a male form have also been identified, and a text invoking two forms marks only one as female.</p><p>Ḫalki was associated with the grain deities Mesopotamian Nisaba and Hattian Kait. The Sumerogram dNISABA came to be used as a logographic writing of her name, possibly as early as the Old Hittite period, and Piotr Taracha thinks Nisaba might also have been introduced separately. The Hattic word kait also means "grain", and Taracha holds that both names referred to the same goddess; a bilingual Old Hittite text, KUB 28.75, confirms the equation. Taracha counts the pairing of Lelwani and Allatum with this one as the only examples of a Hittite deity linked with a foreign deity of a different gender.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>The text KBo 20.101 indicates that the female Ḫalki had a daughter also named Ḫalki, who seemingly represented young seeds; Volkert Haas speculatively compared the pair with Demeter and Kore. The male Ḫalki, known from KBo 52.20 + E 780, was apparently husband of Ḫatepinu, otherwise the wife of Telipinu, and of a goddess from Ḫarpiša, brother of the tutelary god of Zitḫara (Zitḫariya), and possibly father of the weather god of Nerik, presumably a local tradition compared to the references to Šulinkatte and the sun goddess of the Earth as his parents.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 228" width="416" height="228" role="group" aria-label="Relations of Ḫalki"><path class="pt-w" d="M-6 49V103H0"/><path class="pt-w" d="M-6 49V141H0"/><path class="pt-l" d="M168 49C199 49 199 49 230 49"/><path class="pt-l pt-alt" d="M168 49C199 49 199 87 230 87"/><text class="pt-h" x="0" y="18">Ḫalki</text><a class="pt-p pt-me" href="/god/halki" data-id="halki"><title>Ḫalki</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Ḫalki</text></a><text class="pt-v" x="0" y="83">consorts</text><g class="pt-p pt-x pt-sp" data-id="n:hatepinu"><title>Ḫatepinu</title><rect x="0" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="107">Ḫatepinu</text></g><a class="pt-p pt-sp" href="/god/hatepuna" data-id="hatepuna"><title>Ḫatepuna</title><rect x="0" y="126" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="145">Ḫatepuna</text></a><text class="pt-v" x="0" y="181">siblings</text><g class="pt-p pt-x pt-sib" data-id="n:zithariya"><title>Zitḫariya</title><rect x="0" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="205">Zitḫariya</text></g><text class="pt-h" x="230" y="18">Children</text><g class="pt-p pt-x" data-id="n:halki"><title>Ḫalki</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Ḫalki</text></g><a class="pt-p pt-dim" href="/god/weather-god-of-nerik" data-id="weather-god-of-nerik"><title>Weather god of Nerik</title><rect x="230" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="91">Weather god of Nerik</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><span class="pt-chip">Kait<span>Identified with, after Hattian</span></span><a href="/god/nisaba">Nisaba<span>Companion of, after Mesopotamian grain goddess</span></a><a href="/god/suwaliyat">Šuwaliyat<span>Companion of, after KI.LAM festival</span></a></p></div><details class="pt-all"><summary>All 6 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Child</span> Ḫalki <span class="pt-all-v">after a daughter of the same name, in KBo 20.101</span><q>believed to have a daughter also named Ḫalki</q></li><li><span class="pt-all-w">Consort</span> Ḫatepinu <span class="pt-all-v">after male form of Ḫalki</span><q>the husband of Ḫatepinu</q></li><li><span class="pt-all-w">Sibling</span> Zitḫariya <span class="pt-all-v">after male form of Ḫalki</span><q>the brother of tutelary god of Zitḫara (Zitḫariya)</q></li><li><span class="pt-all-w">Child</span> <a href="/god/weather-god-of-nerik">Weather god of Nerik</a> <span class="pt-all-v">after male form, a possible local tradition</span><q>possibly as the father of the weather god of Nerik</q></li><li><span class="pt-all-w">Identified with</span> Kait <span class="pt-all-v">after Hattian</span><q>The Hattian theonym corresponding to Ḫalki's name was Kait.</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/nisaba">Nisaba</a> <span class="pt-all-v">after Mesopotamian grain goddess</span><q>Ḫalki was associated with other grain deities, namely Mesopotamian Nisaba and Hattian Kait</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Ḫalki appears at Kanesh, in the Old Assyrian trading colony, mainly in theophoric names such as Ḫalkiaššu, an official under king Waršama. In later Hittite sources she is among the deities praised in the songs of the "singer of Kanesh" at festivals.</p><p>The female Ḫalki was worshiped in Hattusa, where a temple most likely stood by the Old Hittite period; according to instructions for a local "mayor" it was also a grain storehouse, near the "gate of the (water) drawing". She was also worshiped in the Great Temple built under Tudḫaliya IV, and was invoked in the KI.LAM festival, in which governors of the cities of the empire presented grain-based offerings to the king in front of her temple. A temple of Ḫalki stood in Nerik, and she was worshiped in the temple of the local weather god, most likely in the male form. She belonged to the local pantheons of Karaḫna and Ištanuwa, where in a festival she was paired with Maliya; in an early ritual for the prosperity of the royal family she is paired with Šuwaliyat. Her clergy included šiwanzanna priestesses, "mother of the deity", who managed her cult in Hattusa, and SANGA priestesses.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Ḫalki was the Hittite deity of grain, mostly a goddess but with a male form attested at Nerik. She was linked with Nisaba and Kait, had a temple that served as a grain storehouse in Hattusa, and received grain offerings at festivals.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Hittite and Hurrian mythology</p><p class="pt-more"><a href="/mythology/hittite-and-hurrian-mythology">Hittite and Hurrian mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Ḫalki",slug="halki",url="https://the-epoch-institute.org/god/halki";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Ḫalki on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/halki #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/halki"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Ḫalki",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Ḫalki",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

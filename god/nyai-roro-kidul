@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Nyai Roro Kidul in Mythologies of Southeast Asia</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Nyi Roro Kidul, or Nyai Rara Kidul, is the Queen of the Southern Sea in Sundanese and Javanese belief, a supernatural being honoured along the south…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Nyai Roro Kidul in Mythologies of Southeast Asia">
+<meta property="og:description" content="Nyi Roro Kidul, or Nyai Rara Kidul, is the Queen of the Southern Sea in Sundanese and Javanese belief, a supernatural being honoured along the south…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/nyai-roro-kidul">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/nyai-roro-kidul">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Nyai Roro Kidul"}]},{"@type":"Article","headline":"Nyai Roro Kidul","description":"Nyi Roro Kidul, or Nyai Rara Kidul, is the Queen of the Southern Sea in Sundanese and Javanese belief, a supernatural being honoured along the south…","url":"https://the-epoch-institute.org/god/nyai-roro-kidul","mainEntityOfPage":"https://the-epoch-institute.org/god/nyai-roro-kidul","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Nyai Roro Kidul","sameAs":["https://en.wikipedia.org/wiki/Nyai_Roro_Kidul","https://www.wikidata.org/wiki/Q1903189"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Nyai Roro Kidul</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-N.png" alt="Nyai Roro Kidul" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Goddess · <a href="/mythology/mythologies-of-southeast-asia">Mythologies of Southeast Asia</a></p>
+        <h1 class="profile-detail-name">Nyai Roro Kidul</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">legend traced to the 15th century CE, possibly older; living belief</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">the Southern Sea; the waves of the Indian Ocean; harvest and nature; the patronage of the bird's nest gatherers</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">the colour green (gadhung m'lathi); the mermaid or snake form; selendang sashes</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">the King of Sunda (in one telling); King Munding Wangi (in another)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Palabuhanratu; Parangkusumo; Parangtritis; Pangandaran; Karang Bolong</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Kanjeng Ratu Kidul; Ratu Laut Selatan</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Nyi Roro Kidul is the Queen of the Southern Sea in Sundanese and Javanese mythology, associated with the fierce waves of Java's south coast.</li><li>Along the south coast of Java wearing green is held to bring bad luck, since green is her favourite colour.</li><li>She is the patron goddess of the bird's nest gatherers of South Java, and Palabuhanratu holds a yearly holiday in her honour on 6 April.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Room 308 of the Samudra Beach Hotel in Palabuhanratu is kept furnished in green and reserved for Nyai Loro Kidul.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Nyi Roro Kidul (or Nyai Rara Kidul) is a supernatural being in Indonesian folklore and the Queen of the Southern Sea in Sundanese and Javanese mythology. She is commonly called Ratu Laut Selatan and Gusti Kanjeng Ratu Kidul, and Javanese honorifics such as Nyai, Kanjeng and Gusti are used for politeness. The Javanese roro or rara means "girl"; the form loro can mean "two", "pain" or "suffering", and a Dutch orthographer predicted the change from old Javanese Roro to new Javanese loro. Her role as the phantom queen of Java is a popular motif in folklore and is also associated with the beauty of Sundanese princesses.</p><p>Some equate Nyi Roro Kidul with Kanjeng Ratu Kidul, although in Kejawen belief she is a loyal subordinate of Kanjeng Ratu Kidul, and she is often equated with Kanjeng Ratu Kidul though they are different individuals.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In Javanese mythology, Kanjeng Ratu Kidul is a creation of Dewa Kaping Telu, who fills the realm of life as the goddess of harvest and nature. Nyi Roro Kidul was originally the only daughter of the King of Sunda, who was expelled by her father because of her stepmother. In a similar version she is Kadita, the only daughter of King Munding Wangi of Galuh Pakuan; the king married Dewi Mutiara, who had a son and wanted him to become king without obstacles.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 218" width="416" height="218" role="group" aria-label="Relations of Nyai Roro Kidul"><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l pt-alt" d="M168 125C199 125 199 49 230 49"/><path class="pt-l pt-alt pt-made" d="M168 185C199 185 199 49 230 49"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after one Sundanese telling</text><g class="pt-p pt-x" data-id="n:king of sunda"><title>King of Sunda</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">King of Sunda</text></g><text class="pt-v" x="0" y="105">after the version of Kadita</text><g class="pt-p pt-x pt-dim" data-id="n:munding wangi"><title>Munding Wangi</title><rect x="0" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="129">Munding Wangi</text></g><text class="pt-v" x="0" y="165">after Javanese; stated of Kanjeng Ratu Kidul</text><g class="pt-p pt-x pt-dim" data-id="n:dewa kaping telu"><title>Dewa Kaping Telu</title><rect x="0" y="170" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="189">Dewa Kaping Telu</text><text class="pt-d" x="160" y="189" text-anchor="end">made by</text></g><text class="pt-h" x="230" y="18">Nyai Roro Kidul</text><a class="pt-p pt-me" href="/god/nyai-roro-kidul" data-id="nyai-roro-kidul"><title>Nyai Roro Kidul</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Nyai Roro Kidul</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><span class="pt-chip">Kanjeng Ratu Kidul<span>Served, after Kejawen belief</span></span><span class="pt-chip">Dewi Kadita<span>Identified with, after Sundanese folktale</span></span><span class="pt-chip">Panembahan Senopati<span>Companion of, after Javanese court tradition</span></span><span class="pt-chip">Sunan Lawu<span>Companion of, after the prophecy of Kiai Iman Sampurno</span></span></p></div><details class="pt-all"><summary>All 8 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> King of Sunda <span class="pt-all-v">after one Sundanese telling</span><q>Nyi Roro Kidul was originally the only daughter of the King of Sunda</q></li><li><span class="pt-all-w">Parent</span> Munding Wangi <span class="pt-all-v">after the version of Kadita</span><q>Kadita, the only daughter of King Munding Wangi of Galuh Pakuan</q></li><li><span class="pt-all-w">Made by</span> Dewa Kaping Telu <span class="pt-all-v">after Javanese; stated of Kanjeng Ratu Kidul</span><q>Kanjeng Ratu Kidul is a creation of Dewa Kaping Telu</q></li><li><span class="pt-all-w">Served</span> Kanjeng Ratu Kidul <span class="pt-all-v">after Kejawen belief</span><q>in Kejawen belief, Nyi Roro Kidul is a loyal subordinate of Kanjeng Ratu Kidul</q></li><li><span class="pt-all-w">Identified with</span> Kanjeng Ratu Kidul <span class="pt-all-v">after some equate the two</span><q>Some equate Nyi Roro Kidul with Kanjeng Ratu Kidul</q></li><li><span class="pt-all-w">Identified with</span> Dewi Kadita <span class="pt-all-v">after Sundanese folktale</span><q>became a goddess called Nyi Roro Kidul, who lived forever</q></li><li><span class="pt-all-w">Companion</span> Panembahan Senopati <span class="pt-all-v">after Javanese court tradition</span><q>Legends recount her love for Senopati and Sultan Agung of Mataram</q></li><li><span class="pt-all-w">Companion</span> Sunan Lawu <span class="pt-all-v">after the prophecy of Kiai Iman Sampurno</span><q>Nyi Roro Kidul and Sunan Lawu would lead their respective armies</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In one Sundanese folktale, Dewi Kadita, a beautiful princess of the Sunda Kingdom, fled to the southern ocean after a shaman, at the behest of a rival in the palace, cursed her and disfigured her. She jumped into the ocean, attempting suicide, but was cured and restored to beauty. The phantoms then made her the Phantom Queen of the Southern Sea. In the fuller telling, Dewi Mutiara sent her servant to summon a shaman, and by nightfall Kadita's body was itchy with scabies and boils. Her father invited healers, realised the cause was a curse, and was forced by Dewi Mutiara to exile his daughter. Kadita did not hold a grudge against her stepmother. After almost seven days and seven nights she reached the Southern Sea, heard a supernatural voice telling her to jump in, and the waters removed her boils without leaving a mark. She had power over the Southern Sea and became a goddess called Nyi Roro Kidul, who lived forever. Palabuhanratu Bay is particularly associated with this legend.</p><p>Another Sundanese folktale tells of Banyoe Bening, queen of the Djojo Koelon Kingdom, who suffered from leprosy and travelled south, where a huge wave took her to disappear into the ocean.</p><p>Her place in the court is told at Parangkusumo, believed to be the site of the first spiritual encounter between the Queen and Panembahan Senopati. Legends recount her love for Senopati and Sultan Agung of Mataram, recounted in the ritualised Bedhaya dance by the royal line of Surakarta. When Sri Sultan Hamengkubuwono IX died on 3 October 1988, Tempo magazine reported her sighting by palace servants, who were sure she was paying a final tribute to the deceased king.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>She is believed to be the pati of Kanjeng Ratu Kidul, who leads the army of phantoms in the southern sea. Along the south coast of Java no one should wear sea green, gadhung m'lathi; people visiting the coast are warned that she may take wearers as soldiers or slaves. Palabuhanratu, a small fishing town in West Java, celebrates an annual holiday in her honour on 6 April. Local fishermen hold the sedekah laut ceremony, offering rice, vegetables, chickens, batik and cosmetics to be sent afloat and drawn into the sea to appease the queen, in return for plentiful catches, better weather and fewer storms.</p><p>She is the patron goddess of the bird's nest gatherers of South Java. The harvests take place in April, late August and December, with wayang and ritual dances accompanied by gamelan, performed in a cave at Karang Bolong. Afterwards offerings are made in a shed known as the "Ranjang Nyi Roro Kidul", hung with silk batik, with a mirror against green pillows. The susuhunans of Solo and the sultans of Yogyakarta honour her, and she is sometimes called one of the spiritual queens or wives of the Susuhunan of Solo and the Sultan of Yogyakarta.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>She is sometimes depicted as a mermaid with a lower body in the form of a snake or fish, and sometimes as a very beautiful woman. The depiction as a snake may stem from the legend of the Princess of Pajajaran who suffered from leprosy, probably thought the same as a snake shedding its skin. Sultan Hamengkubuwono IX described her changing shape and appearance, usually a beautiful young woman during a full moon and an old woman at other times. Serat Centhini mentions that she has a long green dodot cloth with a white centre, gold-toned. A painting of her by Basuki Abdullah hangs in room 308 of the Samudra Beach Hotel.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The legend of Nyi Rara Kidul originates from the Sunda Kingdom of Pajajaran of the 15th century and is older than that of the Islamic Mataram Kingdom of the 18th century. Research suggests it may come from a much older animistic belief in a pre-Hindu-Buddhist goddess of the southern ocean, evoked by the fierce Indian Ocean waves, storms and sometimes tsunamis of Java's south coast. Her story is retold in Sundanese Sandiwara and Javanese Kethoprak theatre, and is a main theme of Indonesian mystery, horror and epic films and sinetron series. She inspired the character Kadita in Mobile Legends: Bang Bang and the song "Queen of the South" by the Bandung band The Panturas.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Nyai Roro Kidul is the Queen of the Southern Sea in Sundanese and Javanese belief, a being linked to the south coast of Java, to the royal courts of Mataram's heirs and to the bird's nest gatherers. Tellings differ: a cursed princess who became a goddess, or a subordinate of Kanjeng Ratu Kidul.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Mythologies of Southeast Asia</p><p class="pt-more"><a href="/mythology/mythologies-of-southeast-asia">Mythologies of Southeast Asia: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Nyai Roro Kidul",slug="nyai-roro-kidul",url="https://the-epoch-institute.org/god/nyai-roro-kidul";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Nyai Roro Kidul on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/nyai-roro-kidul #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/nyai-roro-kidul"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Nyai Roro Kidul",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Nyai Roro Kidul",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

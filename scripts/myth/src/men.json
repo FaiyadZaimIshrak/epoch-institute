@@ -1,0 +1,56 @@
+{
+  "name": "Mēn",
+  "tradition": "hittite",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from about the 3rd century BCE to the Roman imperial period",
+  "start": -280,
+  "end": null,
+  "circa": true,
+  "kids": true,
+  "kid": "Mēn was a moon god of ancient Anatolia, shown with a crescent behind his shoulders.",
+  "info": "Mēn is a lunar god worshipped in the western interior of Anatolia, probably Phrygian in origin, shown with a crescent behind his shoulders and known from temple estates at Pisidian Antioch and in Pontus.",
+  "facts": {
+    "domains": "the moon; the months",
+    "symbols": "crescent horns behind the shoulders; Phrygian cap (in Roman art); bulls; lions",
+    "parents": "",
+    "consorts": "",
+    "children": "",
+    "centres": "Pisidian Antioch (Mēn Askaenos); Ameria near Cabira in Pontus (Mēn Pharnakou)",
+    "equivalents": "Arma (Hitto-Luwian moon god); Mah (Zoroastrian); Lunus (Roman, possibly); Attis and Sabazius (possibly)"
+  },
+  "t": [
+    "Mēn was a lunar god worshipped in the western interior of Anatolia, known in local forms such as Mēn Askaenos and Mēn Pharnakou.",
+    "He was probably a Phrygian god, descended from the Hitto-Luwian moon god Arma, and is shown with a crescent behind his shoulders.",
+    "At Pisidian Antioch his temple estate was a theocratic state ruled by a hereditary 'Priest of Priests'."
+  ],
+  "dyk": "The Roman Augustan History records the local opinion that anyone who believes the Moon deity to be feminine will always be subject to women.",
+  "sections": {
+    "who": "<p>Mēn (Greek: Μήν, 'month; Moon') was a lunar god worshipped in the western interior parts of Anatolia. He is attested in various localised forms, such as Mēn Askaenos in Antioch in Pisidia or Mēn Pharnakou at Ameria in Pontus. Mēn was probably a Phrygian deity, associated with the local descendant of the Hitto-Luwian moon god Arma, and is often found in association with Persianate elements, especially the goddess Anahita. Strabo describes Mēn as a local god of the Phrygians. He may also be influenced by the Zoroastrian lunar divinity Mah.</p>",
+    "family": "",
+    "stories": "",
+    "worship": "<p>In the Kingdom of Pontus there was a temple estate dedicated to Mēn Pharnakou and Selene at Ameria, near Cabira, probably established by Pharnakes I in the 2nd century BCE, apparently to counterbalance the influence of the Moon goddess Ma of Comana. The star and crescent motif on Pontic coins of the time has been traced to this cult. A similar temple estate dedicated to Mēn Askaenos existed in Pisidia, first centred around Anabura and then shifted to nearby Pisidian Antioch after its founding by the Seleucids around 280 BCE. It was a theocratic monarchy ruled by a hereditary 'Priest of Priests', and according to Strabo it persisted until the city was refounded by the Romans in 25 BCE as Colonia Caesarea Augusta. The people who settled on the acropolis carried the cult down to the plain as Patrios Theos, and traces of it, such as bucrania, remain on rock-cut walls where the Augusteum was built.</p>",
+    "depiction": "<p>The god is usually shown with the horns of a crescent emerging from behind his shoulders, and lunar symbolism dominates his iconography. In the Roman period he is shown with a Phrygian cap and a belted tunic, and may be accompanied by bulls and lions. This Roman iconography partly recalls that of Mithras.</p>",
+    "legacy": "<p>Mēn as attested in Anatolia is to be distinguished from his reception as a 'Phrygian god' in Rome during the imperial period. The Augustan History has the emperor Caracalla venerate Lunus at Carrhae, a masculine variant of Luna that has been taken as a Latin name for Mēn, though David Magie suggests that Caracalla had actually visited the temple of Sin, the Mesopotamian Moon god. In later times Mēn may also have been identified with Attis of Phrygia and Sabazius of Thrace.</p>"
+  },
+  "relations": [
+    [
+      "Anahita",
+      "companion",
+      "often found in association with",
+      "is often found in association with Persianate elements, especially with the goddess Anahita"
+    ],
+    [
+      "Lunus",
+      "identified-with",
+      "Roman, taken as a Latin name for Mēn",
+      "this, i.e. a masculine variant of Luna, \"Moon\", has been taken as a Latinized name for Mēn"
+    ]
+  ],
+  "summary": "Mēn was a lunar god of western interior Anatolia, probably Phrygian, shown with a crescent behind his shoulders. He had temple estates at Pisidian Antioch and in Pontus, and was received in Rome as a Phrygian god in a Phrygian cap.",
+  "notes": [
+    "No desc file. The article is about an Anatolian (Phrygian) god; the batch tradition 'thracian' and region 'Europe' are kept for the checker, but 'phrygian' and an Anatolian region would fit better.",
+    "The article describes the Pontic temple as established 'in the 2nd century BCE' and Pisidian Antioch as founded about 280 BCE by the Seleucids; the span's 3rd century BCE start follows the second. The batch range to 300 CE is a rounding of the imperial period.",
+    "Whether Lunus is Mēn is stated as a possibility only."
+  ]
+}

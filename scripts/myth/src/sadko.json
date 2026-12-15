@@ -1,0 +1,44 @@
+{
+ "name": "Sadko",
+ "tradition": "slavic",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Sadko is a musician and merchant of Novgorod in Russian epic songs who plays for the Sea Tsar.",
+ "info": "Sadko is a principal character of the Russian byliny, an adventurer, merchant and gusli musician from Novgorod, who plays for the Sea Tsar beneath the sea and returns home.",
+ "facts": {
+  "domains": "music; trade; the sea voyage",
+  "symbols": "the gusli",
+  "parents": "",
+  "consorts": "Chernava, the Sea Tsar's daughter (in some versions)",
+  "children": "",
+  "centres": "Novgorod",
+  "equivalents": ""
+ },
+ "t": [
+  "He is a merchant and gusli player from Novgorod who becomes rich through the Sea Tsar's help.",
+  "When he fails to pay the Sea Tsar his respects he is thrown overboard and plays for the Tsar beneath the sea.",
+  "He may be based on Sotko Sytinich, named in the Novgorod First Chronicle."
+ ],
+ "dyk": "Rimsky-Korsakov's 1898 opera Sadko brought the tale to audiences outside Russia, and a 1952 film of it was cut and dubbed into The Magic Voyage of Sinbad.",
+ "sections": {
+  "who": "<p>Sadko is a principal character in the byliny, the Russian oral epic poems. He is an adventurer, merchant and gusli musician from Novgorod. The story is best known outside Russia from the opera Sadko by Nikolai Rimsky-Korsakov. Versions were translated by Arthur Ransome in Old Peter's Russian Tales (1916), by Kate Blakey, and by James Bailey from a bylina collected by P. N. Rybnikov. The tale is classified as tale type ATU 677*, Below the Sea.</p>",
+  "family": "<p>In the sea world Sadko marries Chernava, chosen from the Sea Tsar's maidens, though he does not consummate the marriage. In Ransome's version the Sea Tsar's youngest daughter is named Volkhov, the river Sadko cherished. Chernava is explained as the nymph of the river Chernava. At home Sadko has a terrestrial wife who is not named.</p>",
+  "stories": "<p>Sadko plays the gusli on the shores of a lake and river, and the Sea Tsar, who enjoys the music, offers to help him. Sadko is told to bet the merchants of Novgorod that he can catch a gold-finned fish, which the Sea Tsar provides, and he wins and becomes a rich merchant. He trades on the seas but fails to pay the Tsar proper respects, and the Tsar stops his ships. Gold does not appease him, since a live soul is demanded; the shipmates draw lots and Sadko draws the unlucky one as if by fate or magic, and he sinks into the sea. In the sea world he plays for the Sea Tsar, whose dancing roughens the seas, so the sailors pray to Mikola Mozhaisky, who tells Sadko to stop playing and to break the strings if the Tsar will not let him stop. Mikola also tells him to choose the last of the maidens the Tsar offers, and not to embrace her. Sadko picks Chernava, they wed, and the next day Sadko wakes in his hometown, reunited with his terrestrial wife. The motif of drawing lots comes from the story of Jonah and appears in Child ballad 57, Brown Robyn's Confession.</p>",
+  "worship": "",
+  "depiction": "<p>He is shown as a gusli player. No pictures of him are named.</p>",
+  "legacy": "<p>Sadko may be based on Sotko Sytinich, named in the Novgorod First Chronicle as the patron of the Church of Boris and Gleb in the Novgorod Detinets, built in 1167 and not preserved. The tale drew 19th-century authors with the rise of the Slavophile movement, among them Alexei Tolstoy, whose poem Sadko was written in 1871 to 1872. Rimsky-Korsakov wrote an opera, Sadko (1898), with his own libretto. Aleksandr Ptushko directed a live action film in 1952, which was shortened and heavily changed and dubbed as The Magic Voyage of Sinbad in 1962, and an animated adaptation followed in 2018.</p>"
+ },
+ "relations": [
+  ["Chernava", "spouse", "in the byliny, the Sea Tsar's chosen maiden", "Sadko picked out Chernava (diminutive: Chernavushka) who appeared last"],
+  ["Sea Tsar", "rival", "he stopped Sadko's ships after Sadko failed to pay him respects", "The Tsar stopped Sadko's ships in the sea."],
+  ["Mikola Mozhaisky", "companion", "the saint who advised him beneath the sea", "the saint instructed Sadko to quit playing"],
+  ["Sotko Sytinich", "identified-with", "a possible historical original", "Sadko may be based on a certain Sotko Sytinich"]
+ ],
+ "summary": "Sadko is a principal character of the Russian byliny, a merchant and gusli player from Novgorod who wins a fortune with the Sea Tsar's help and plays for him under the sea. He may be based on a Novgorod patron named in a chronicle and is best known abroad from Rimsky-Korsakov's opera.",
+ "notes": ["No desc file. The article says Sadko may be based on Sotko Sytinich; the tale has several variants (Ransome's, Blakey's, Rybnikov's), differing on the Sea Tsar's daughters and the number of maidens (900 or 300). Sea Tsar's relation to Sadko is both helper and punisher; 'rival' used for the later stoppage. Mikola Mozhaisky is Saint Nicholas in variants. The article gives no dates for the bylina, so span is empty."]
+}

@@ -1,0 +1,172 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Folk and tribal religions of South Asia: Gods, Stories and Sources</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The nature-centred faiths of the indigenous communities of the Indian subcontinent, among them Sarna on the Chota Nagpur Plateau and Donyi-Polo in…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Folk and tribal religions of South Asia: Gods, Stories and Sources">
+<meta property="og:description" content="The nature-centred faiths of the indigenous communities of the Indian subcontinent, among them Sarna on the Chota Nagpur Plateau and Donyi-Polo in…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/mythology/folk-and-tribal-religions-of-south-asia">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/mythology/folk-and-tribal-religions-of-south-asia">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Mythology","item":"https://the-epoch-institute.org/profiles?kind=mythology"},{"@type":"ListItem","position":4,"name":"Folk and tribal religions of South Asia"}]},{"@type":"Article","headline":"Folk and tribal religions of South Asia","description":"The nature-centred faiths of the indigenous communities of the Indian subcontinent, among them Sarna on the Chota Nagpur Plateau and Donyi-Polo in…","url":"https://the-epoch-institute.org/mythology/folk-and-tribal-religions-of-south-asia","mainEntityOfPage":"https://the-epoch-institute.org/mythology/folk-and-tribal-religions-of-south-asia","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Folk and tribal religions of South Asia"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=mythology">Mythology</a></li><li aria-current="page">Folk and tribal religions of South Asia</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Folk%20and%20tribal%20religions%20of%20South%20Asia.png" alt="Folk and tribal religions of South Asia" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Mythology · South &amp; Southeast Asia</p>
+        <h1 class="profile-detail-name">Folk and tribal religions of South Asia</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">Sarna as a named faith from the 1930s; Donyi-Polo formalised from the late 1960s; both practised today</span></div>
+          <div class="info-stat"><span class="info-stat-label">People</span><span class="info-stat-val">Adivasi and other Scheduled Tribe communities of <a class="enc-link" href="/encyclopedia/india">India</a>, among them the Santal, <a class="enc-link" href="/encyclopedia/kurukh-people">Oraon</a>, Ho, Munda and the Tani peoples</span></div>
+          <div class="info-stat"><span class="info-stat-label">Main texts</span><span class="info-stat-val">oral traditions and myths; Donyi-Polo prayer books and hymn books; Lyambope</span></div>
+          <div class="info-stat"><span class="info-stat-label">Chief gods</span><span class="info-stat-val">Gaon Khunt; <a class="enc-link" href="/encyclopedia/marang-buru">Marang Buru</a>; Singbonga; Dharti ayo; Sedi; Donyi; Polo; Kine Nane</span></div>
+          <div class="info-stat"><span class="info-stat-label">The afterlife</span><span class="info-stat-val">ancestors are revered; the sources give no single account of the afterlife</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>These faiths centre on nature: forests, water, land, the Sun and the Moon, and the spirits of natural features, together with reverence for ancestors.</li><li><a class="enc-link" href="/encyclopedia/sarna-place">Sarna</a> takes its name from the sacred grove, where the village deity is held to live and where offerings are made twice a year.</li><li>Donyi-Polo, meaning Sun-Moon, was formalised among the Tani peoples from the late 1960s, and scholars debate how far its present form draws on older practice, <a class="enc-link" href="/encyclopedia/christianity">Christianity</a> and <a class="enc-link" href="/encyclopedia/hinduism">Hinduism</a>.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In the Sarhul festival of Sarnaism, the village priest brings three water pots to the sacred grove. If the water in them drops, the community believes the <a class="enc-link" href="/encyclopedia/monsoon">monsoon</a> will fail; if it stays the same, the monsoon will come as normal.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1872</span><span class="rf-text">The first <a class="enc-link" href="/encyclopedia/census">census</a> of <a class="enc-link" href="/encyclopedia/india">India</a> enumerates Adivasi communities under labels such as Animists and Tribal Religion</span></li><li><span class="rf-year">1930s</span><span class="rf-text">Sarnaism emerges as a religious identity in the <a class="enc-link" href="/encyclopedia/chota-nagpur-plateau">Chota Nagpur</a> region</span></li><li><span class="rf-year">March 1941</span><span class="rf-text">The All <a class="enc-link" href="/encyclopedia/india">India</a> Adivasi Conference petitions the Governor of <a class="enc-link" href="/encyclopedia/bihar">Bihar</a> to record Adivasis as Sarnapujaris</span></li><li><span class="rf-year">1953</span><span class="rf-text">Raghunath Murmu establishes the <a class="enc-link" href="/encyclopedia/sarna-place">Sarna</a> Dharam Semlet</span></li><li><span class="rf-year">August 1968</span><span class="rf-text">Adi intellectuals meet at Along to counter the erosion of indigenous identity, a step towards Donyi-Polo</span></li><li><span class="rf-year">1989</span><span class="rf-text">Talom Rukbo builds the first major Donyi-Polo temple at Pasighat</span></li><li><span class="rf-year">November 2000</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/jharkhand">Jharkhand</a> is formed as a separate state</span></li><li><span class="rf-year">2020</span><span class="rf-text">The <a class="enc-link" href="/encyclopedia/jharkhand">Jharkhand</a> government passes a resolution seeking a separate <a class="enc-link" href="/encyclopedia/sarna-place">Sarna</a> code in the <a class="enc-link" href="/encyclopedia/census">census</a></span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="sources">
+        <h2 class="profile-section-title">Where the Stories Come From</h2>
+        <div class="profile-section-body"><p>The religions of <a class="enc-link" href="/encyclopedia/india">India</a>'s tribal communities are known mainly through living practice and oral tradition. Those who are not Christians, Muslims, <a class="enc-link" href="/encyclopedia/jews">Jews</a> or <a class="enc-link" href="/encyclopedia/zoroastrianism">Zoroastrians</a> are generally identified in law as <a class="enc-link" href="/encyclopedia/hinduism">Hindus</a>, although many <a class="enc-link" href="/encyclopedia/scheduled-tribes">Scheduled Tribes</a> have modes of worship unlike those of mainstream Hinduism, often involving ancestor worship or the worship of the spirits of natural features. The 2011 <a class="enc-link" href="/encyclopedia/census">census</a> of India listed such faiths under the heading "Other Religions and Persuasions", where the most numerous groupings were <a class="enc-link" href="/encyclopedia/sarna-place">Sarna</a>, Gondi, Sari Dharam, Donyi-Polo, Sanamahi and Khasi.</p><p>Among the Tani peoples of <a class="enc-link" href="/encyclopedia/arunachal-pradesh">Arunachal Pradesh</a>, the older belief system was a diffuse and locally varied animism, passed on orally through shamans called nyibu or miri. It had no permanent temples, idols, scriptural canon or single name. From the late 1960s, Talom Rukbo and others prepared prayer books, refined the oral tradition and collected hymns, so that Donyi-Polo now has printed texts.</p></div>
+      </div>
+      <div class="profile-section-block" id="cosmos">
+        <h2 class="profile-section-title">Creation and the Cosmos</h2>
+        <div class="profile-section-body"><p>In the formalised Donyi-Polo belief system, the fountain god who begets the universe is called Sedi by the Minyong and Padam and Jimi by the Galo. All things are held to be parts of the body of Sedi: his hair became the plants of the earth, his tears the rain and waters, his bones the rocks and stones, and his two eyes Donyi, the Sun, and Polo, the Moon. After creation Sedi withdraws, but continues to watch the world through those eyes. In Galo belief, Jimi manifests as Melo, the Sky, and Sidi, the Earth, and from their interaction all things are born, Donyi and Polo included. Other myths give different accounts of the pair.</p><p>In the theology of Talom Rukbo, everything in existence, the Earth and all celestial bodies among it, comes from one source, Keyum, which means nothingness or the vacuum. Donyi-Polo is the polar force that generates all stars, and the visible Sun and Moon, Bomong and Boo, are its bodily manifestations.</p><p>In Sarnaism the sacred order is bound up with jal (water), jaṅgal (forest) and jamīn (land), and with the grove where the village deity lives.</p></div>
+      </div>
+      <div class="profile-section-block" id="pantheon">
+        <h2 class="profile-section-title">The Gods</h2>
+        <div class="profile-section-body"><p>Sarnaism holds that a village deity protects each village. It is called Gaon Khunt, Gram Deoti, <a class="enc-link" href="/encyclopedia/marang-buru">Marang Buru</a> or Singbonga, or by other names among different tribes. Adherents also revere Dharti ayo, also called Chalapachho Devi, the mother goddess identified with the earth or nature. The village deity is also called Gram Deota and is held to reside in the sacred grove.</p><p>Donyi-Polo worships Donyi, the Sun, and Polo, the Moon, who are female and male respectively and are addressed as Ane Donyi, "Mother Sun", and Abu Polo, "Father Moon". The pair are described as analogous to yin and yang, and as the way the divine principle shows itself in nature, in the alternation of light and darkness and of heat and cool. Other gods and goddesses of nature are held to be manifestations of Sedi and of Donyi-Polo, each with a particular role. The main deities of the institutionalised pantheon are Donyi and Polo, Kine Nane, Doying Bote, Pedong Nane and Guumin Soyin. Among the Tangsa, Rangfrah is a supreme spirit; the Miju and Digaro Mishmi know Amik Matai Ringya Jawmallu, and the Idu Mishmi Nani Intaya. Among the Hruso the equivalent is Nyezi-No.</p></div><div class="pt-figs" id="figures"><p class="pt-k">All 9 figures with a page</p><h3 class="pt-figs-h">Gods <span>3</span></h3><p class="pt-figs-l"><a href="/god/chumdeo">Chumdeo</a><a href="/god/paruhang-and-sumnima">Paruhang and Sumnima</a><a href="/god/tingkao-ragwang">Tingkao Ragwang</a></p><h3 class="pt-figs-h">Goddesses <span>4</span></h3><p class="pt-figs-l"><a href="/god/pendrani">Pendrani</a><a href="/god/sarna-burhi">Sarna Burhi</a><a href="/god/tagera-ningwaphumang">Tagera Ningwaphumang</a><a href="/god/yuma-sammang">Yuma Sammang</a></p><h3 class="pt-figs-h">Heroes <span>1</span></h3><p class="pt-figs-l"><a href="/god/raichhakule">Raichhakule</a></p><h3 class="pt-figs-h">Spirits and nymphs <span>1</span></h3><p class="pt-figs-l"><a href="/god/kande-yakka">Kande Yakka</a></p></div>
+      </div>
+      <div class="profile-section-block" id="heroes">
+        <h2 class="profile-section-title">Demigods, Heroes and Other Beings</h2>
+        <div class="profile-section-body"><p>The Tani-speaking peoples (the Lhoba, Tagin, Galo, Nyishi, Nah, Apatani, Mishing and Adi) share a myth of common descent from the progenitor Abotani. In the formalised theology, Abotani represents the evolution of the human being from the source, Donyi and Sedi, and the Divinity is held to have shown him the right path. Other Tibeto-Burman peoples of <a class="enc-link" href="/encyclopedia/arunachal-pradesh">Arunachal Pradesh</a> who take part in the Donyi-Polo movement do not claim descent from Abotani.</p></div>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">The Great Stories</h2>
+        <div class="profile-section-body"><p>The stories of these faiths are mostly told orally and vary from place to place. Among the Tani peoples, the account of Sedi's body becoming the world, and the Galo account of Jimi as Sky and Earth, explain where the Sun, Moon and living things came from. Believers call themselves Donyi O, Polo Ome, "children of the Sun and the Moon", and a man falsely accused of lying calls out Donyi-e!, "oh Sun!", for Donyi-Polo is held to uphold the world, rewarding the righteous and punishing wrongdoers. In sacral speech the name also means truth.</p><p>The <a class="enc-link" href="/encyclopedia/sarna-place">Sarna</a> tradition places its stories in the grove and the year: in the Sarhul festival the pahan reads the water pots for the coming <a class="enc-link" href="/encyclopedia/monsoon">monsoon</a>.</p><p>The movements of the late nineteenth century, among them the Birsa Munda movement, the Tana Bhagat movement and the Dupub movement, belong to the history of these faiths as well as to politics. They addressed the preservation of ancestral practices and resistance to outside religious influences.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Worship and Legacy</h2>
+        <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/sarna-place">Sarna</a> is a place of worship: a sacred grove in a village, called Jaher than or Jaher gar among the Santal, Jaherthan among the Santals and Bhumijs, Kurukh Kuti among the <a class="enc-link" href="/encyclopedia/kurukh-people">Oraons</a> and Desauli among the Hos. Sal, mahua, neem and banyan trees stand in it. The whole village community takes part in ceremonies, led by the village priest, known as pahan, with an assistant pujar; the Santal call the priest naike. The groves are strictly protected, and cutting trees, harming wildlife or taking resources from within the boundary is customarily forbidden. Offerings are made twice a year. The main festival is Sarhul, in which devotees worship their ancestors and men offer sakua flowers and leaves.</p><p>Donyi-Polo worship now takes place in prayer halls: the gangging among the Adi, the Gamgi among the Galo, the nyedar namlo among the Nyishi and the meder nello among the Apatani. Services are held on Sundays, with men seated on the left and women on the right. Scholars describe the first major temple, built at Pasighat in 1989, as part of a revival that took forms from <a class="enc-link" href="/encyclopedia/christianity">Christianity</a> and <a class="enc-link" href="/encyclopedia/hinduism">Hinduism</a>, and debate its relation to the older practice. The 2011 <a class="enc-link" href="/encyclopedia/census">census</a> of <a class="enc-link" href="/encyclopedia/india">India</a> counted 4,957,467 followers of Sarna and 363,853 of Donyi-Polo, though the latter figure is said to undercount followers, as the form does not list the faith separately. Sarna activists seek a separate religion code in the census, and in 2020 the <a class="enc-link" href="/encyclopedia/jharkhand">Jharkhand</a> government passed a resolution to that effect. Related faiths include Sanamahi, Heraka, Ka Niam Khasi, Sari Dharam and the faiths of the Andaman Islands.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The tribal religions of <a class="enc-link" href="/encyclopedia/india">India</a> are faiths of forests, hills, the Sun and Moon and the ancestors, held by Adivasi and other Scheduled Tribe communities. <a class="enc-link" href="/encyclopedia/sarna-place">Sarna</a> in the <a class="enc-link" href="/encyclopedia/chota-nagpur-plateau">Chota Nagpur</a> region and Donyi-Polo among the Tani peoples are the best documented, and both are living faiths that seek recognition in the <a class="enc-link" href="/encyclopedia/census">census</a>.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="folk-and-tribal-religions-of-south-asia"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The first census of India enumerates Adivasi communities under labels such as Animists and Tribal Religion","o":["1989","1872","1953","2020"],"a":1,"w":"1872: The first census of India enumerates Adivasi communities under labels such as Animists and Tribal Religion."},{"p":"Which came first?","q":"","o":["Talom Rukbo builds the first major Donyi-Polo temple at Pasighat","Raghunath Murmu establishes the Sarna Dharam Semlet"],"a":1,"w":"1989: Talom Rukbo builds the first major Donyi-Polo temple at Pasighat · 1953: Raghunath Murmu establishes the Sarna Dharam Semlet."},{"p":"In which year?","q":"The Jharkhand government passes a resolution seeking a separate Sarna code in the census","o":["1872","2020","1953","1989"],"a":1,"w":"2020: The Jharkhand government passes a resolution seeking a separate Sarna code in the census."},{"p":"Which came first?","q":"","o":["The first census of India enumerates Adivasi communities under labels such as Animists and Tribal Religion","The Jharkhand government passes a resolution seeking a separate Sarna code in the census"],"a":0,"w":"1872: The first census of India enumerates Adivasi communities under labels such as Animists and Tribal Religion · 2020: The Jharkhand government passes a resolution seeking a separate Sarna code in the census."},{"p":"In which year?","q":"Raghunath Murmu establishes the Sarna Dharam Semlet","o":["1989","1953","1872","2020"],"a":1,"w":"1953: Raghunath Murmu establishes the Sarna Dharam Semlet."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other mythologys</p>
+      <div class="related-grid"><a class="related-card" href="/mythology/melanesian-and-micronesian-mythology"><img src="/logos/thumbs/Melanesian%20and%20Micronesian%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Melanesian and Micronesian mythology</span><span class="related-card-dates">oral traditions of many peoples, undated; an early written account in 1916; cargo cults from the 20th century</span></a><a class="related-card" href="/mythology/other-african-mythologies"><img src="/logos/thumbs/Other%20African%20mythologies.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Other African mythologies</span><span class="related-card-dates">origins undated; living oral traditions</span></a><a class="related-card" href="/mythology/vietnamese-mythology"><img src="/logos/thumbs/Vietnamese%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Vietnamese mythology</span><span class="related-card-dates">from prehistory to the present; a living folk religion</span></a><a class="related-card" href="/mythology/yoruba-mythology"><img src="/logos/thumbs/Yoruba%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Yoruba mythology</span><span class="related-card-dates">origins undated; a living tradition of the Yoruba people</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/mythology/melanesian-and-micronesian-mythology"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Melanesian%20and%20Micronesian%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Melanesian and Micronesian mythology</span><span class="related-card-dates">oral traditions of many peoples, undated; an early written account in 1916; cargo cults from the 20th century</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Folk and tribal religions of South Asia",slug="folk-and-tribal-religions-of-south-asia",url="https://the-epoch-institute.org/mythology/folk-and-tribal-religions-of-south-asia";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Folk and tribal religions of South Asia on The Epoch Institute — gods, stories and sources. https://the-epoch-institute.org/mythology/folk-and-tribal-religions-of-south-asia #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/mythology/folk-and-tribal-religions-of-south-asia"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Folk and tribal religions of South Asia",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Folk and tribal religions of South Asia",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

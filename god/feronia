@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Feronia in Etruscan Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Feronia was a goddess of Etruscan and Sabine religion associated with wildlife, fertility, health and abundance, also venerated by the Faliscans and the…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Feronia in Etruscan Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Feronia was a goddess of Etruscan and Sabine religion associated with wildlife, fertility, health and abundance, also venerated by the Faliscans and the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/feronia">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/feronia">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Feronia"}]},{"@type":"Article","headline":"Feronia","description":"Feronia was a goddess of Etruscan and Sabine religion associated with wildlife, fertility, health and abundance, also venerated by the Faliscans and the…","url":"https://the-epoch-institute.org/god/feronia","mainEntityOfPage":"https://the-epoch-institute.org/god/feronia","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Feronia","sameAs":["https://en.wikipedia.org/wiki/Feronia_(mythology)","https://www.wikidata.org/wiki/Q1407528"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Feronia</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-F.png" alt="Feronia" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Goddess · <a href="/mythology/etruscan-mythology">Etruscan mythology</a></p>
+        <h1 class="profile-detail-name">Feronia</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">wildlife; fertility; health; abundance; freedmen; travellers; fire; waters</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">a grove; the pileus</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">Erulus</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Lucus Feroniae near Capena; Terracina (Anxur); the Campus Martius, Rome; Aquileia; Praeneste</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Libertas (Varro); Juno the Virgin (Servius)</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Feronia was a goddess of wilderness, fertility, health and abundance in Etruscan and Sabine religion, later adopted by Rome.</li><li>She was especially honoured by plebeians and freedmen as the goddess who granted freedom to slaves.</li><li>Her shrines stood in the wild, far from settlements.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>At her shrine at Terracina a stone was inscribed &quot;let deserving slaves sit down so that they may stand up free.&quot;</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>In Etruscan and Sabine religion, Feronia was a goddess associated with wildlife, fertility, health and abundance. She was also venerated by the Faliscans and later adopted into ancient Roman religion. As the goddess who granted freedom to slaves or civil rights to the most humble part of society, she was especially honoured among plebeians and freedmen. It is not clear whether she was only one goddess. Some Latins believed her a harvest goddess and honoured her with the harvest firstfruits to secure a good harvest the following year. Festus's entry on the picus Feronius shows that she had prophetic qualities among the Sabines, and she also served as a goddess of travellers, fire and waters.</p><p>Dumézil considers her a goddess of wilderness, of untamed nature and its vital forces, honoured because she offers the opportunity to put those forces to good use in acquiring nurture, health and fertility. He compares her to the Vedic god Rudra, though Feronia has only the positive function of putting the forces of wild nature at the service of the people.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In Vergil's Aeneid, Feronia has a son, Erulus, whom the Arcadian king Evander recalls killing in his youth. Vergil identifies Erulus as the king of Praeneste, but he is otherwise unknown in literature.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 76" width="416" height="76" role="group" aria-label="Relations of Feronia"><path class="pt-l" d="M168 49C199 49 199 49 230 49"/><text class="pt-h" x="0" y="18">Feronia</text><a class="pt-p pt-me" href="/god/feronia" data-id="feronia"><title>Feronia</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Feronia</text></a><text class="pt-h" x="230" y="18">Children</text><a class="pt-p" href="/god/erulus" data-id="erulus"><title>Erulus</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Erulus</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/libertas">Libertas<span>Identified with, after Varro</span></a><a href="/god/juno">Juno<span>Identified with, after Servius, as Juno the Virgin</span></a><span class="pt-chip">Fortuna Primigenia<span>Companion of, after festival held in conjunction; both goddesses of Praeneste</span></span><a href="/god/angerona">Angerona<span>Identified with, after sometimes</span></a><a href="/god/anxurus">Anxurus<span>Companion of, after worshipped together in a grove near Anxur</span></a><a href="/god/cupra">Cupra<span>Identified with, after later equation</span></a><a href="/god/suri">Śuri<span>Companion of, after celebrated alongside him; considered his sister-in-law</span></a></p></div><details class="pt-all"><summary>All 4 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Child</span> <a href="/god/erulus">Erulus</a> <span class="pt-all-v">after in the Aeneid</span><q>a son of Feronia, Erulus</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/libertas">Libertas</a> <span class="pt-all-v">after Varro</span><q>Varro identified Feronia with Libertas</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/juno">Juno</a> <span class="pt-all-v">after Servius, as Juno the Virgin</span><q>&quot;Juno the Virgin&quot; (Iuno virgo), whom he identifies as Feronia</q></li><li><span class="pt-all-w">Companion</span> Fortuna Primigenia <span class="pt-all-v">after festival held in conjunction; both goddesses of Praeneste</span><q>in conjunction with Fortuna Primigenia; both were goddesses of Praeneste</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>Two stories about her sanctuary at Terracina show her as goddess of the wilderness. Servius writes that when a fire destroyed her wood and the locals were about to move the statues to another place, the burnt wood suddenly turned green. Pliny states that all attempts at building towers in times of war between Terracina and the sanctuary were abandoned because all were destroyed by lightning. In the Aeneid, troops from Feronia's grove fight on the side of Turnus against Aeneas. Evander recalls that Erulus, like Geryon, had a triple body and a triple soul, so that he had to kill him three times.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Her festival, the Feroniae, was on 13 November, the ides of November, during the Ludi Plebeii, in conjunction with Fortuna Primigenia; both were goddesses of Praeneste. Varro identified Feronia with Libertas, and according to Servius she was a tutelary goddess of freedmen. Livy notes that in 217 BCE freed women collected money as a gift for her. According to one tradition, freed slaves went to the Terracina shrine and received on their shaved heads the pileus, a hat symbolising liberty.</p><p>Inscriptions to her are found mostly in central Italy. Her shrines were all located in the wild, far from human settlements, though Varro places her in his list of Sabine gods who had altars in Rome. Her grove at Capena, the Lucus Feroniae at the base of Mt. Soracte, was a place where everybody could come to worship and trade, Sabines, Latins, Etruscans and others, a neutral territory where peace must not be disturbed; the annual festival there was in the nature of a trade fair. Hannibal's retreating troops plundered its gold and silver in 211 BCE. At Terracina, near Anxur, in a wood three Roman miles from the town, Servius recorded a joint cult of "the boy Jupiter" under the name of Anxyrus and "Juno the Virgin", whom he identifies as Feronia. Her temple in the Campus Martius, now in the Largo di Torre Argentina, was probably also in a grove and was established before 217 BCE; it may have been dedicated by Curtius Dentatus after his victory over the Sabines.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>Charles Godfrey Leland reported surviving traditions of the "witch" Feronia in 19th-century Tuscany. The asteroid 72 Feronia is named for her.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Feronia was a goddess of wild nature, fertility and health in Etruscan and Sabine religion, adopted by Rome and honoured especially by freedmen and plebeians. Her shrines stood in groves and by springs, notably at Capena and Terracina.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Etruscan mythology</p><p class="pt-more"><a href="/mythology/etruscan-mythology">Etruscan mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Feronia",slug="feronia",url="https://the-epoch-institute.org/god/feronia";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Feronia on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/feronia #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/feronia"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Feronia",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Feronia",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

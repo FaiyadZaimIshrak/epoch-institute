@@ -1,0 +1,44 @@
+{
+ "name": "Xiangliu",
+ "tradition": "chinese",
+ "rank": "being",
+ "region": "Central & East Asia",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Xiangliu was a nine-headed snake of Chinese myth whose poisonous marshes spoiled the land.",
+ "info": "Xiangliu, called Xiangyao in the Classic of Mountains and Seas, is a venomous nine-headed snake monster in Chinese mythology, a minister of the water deity Gonggong who brings floods and destruction.",
+ "facts": {
+  "domains": "floods; destruction; poisonous marshes",
+  "symbols": "nine heads; coiled snake body",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Xiangliu is a venomous nine-headed snake that brings floods and destruction.",
+  "In the Classic of Mountains and Seas he is a minister of the water deity Gonggong.",
+  "He is killed in some tellings by Yu the Great and in others by Nüwa."
+ ],
+ "dyk": "Old woodcuts show the nine heads clustered on a single neck, while modern pictures resemble the hydra, with each head on its own neck.",
+ "sections": {
+  "who": "<p>Xiangliu, known in the Classic of Mountains and Seas as Xiangyao, is a venomous nine-headed snake monster that brings floods and destruction in Chinese mythology. According to the Classic of Mountains and Seas, he was a minister of the snake-like water deity Gonggong.</p>",
+  "family": "<p>Xiangliu is the minister of the water deity Gonggong.</p>",
+  "stories": "<p>In the Classic of Mountains and Seas, Xiangliu devastated the ecology everywhere he went. He was so gluttonous that all nine heads fed at the same meal. Everywhere he rested or breathed, or that his tongue touched, depending on the telling, became boggy with poisonously bitter water, devoid of human and animal life. When Gonggong received orders to punish people with floods, Xiangliu was proud to contribute to their troubles. Eventually he was killed, in some versions of the story by Yu the Great, whose other labours included ending the Great Flood of China, and in others by Nüwa after he was defeated by Zhurong. The Shanhaijing says his blood stank so badly that grain could not be grown in the land it soaked, and the area flooded and became uninhabitable. Yu then had to restrain the waters in a pond, over which the Sky Lords built their pavilions.</p><p>Sun Jiayi identified Xiangliu as an eel, noting that the eel is a most important animal in the flood tales of Formosan aborigines. An oral version of the myth, in which Xiangliu is a nine-headed serpent responsible for floods and other harm, was collected from Sichuan as late as 1983.</p>",
+  "worship": "",
+  "depiction": "<p>Xiangliu may be shown with his body coiled on itself. The nine heads are arranged differently in different representations. Modern depictions resemble the hydra, with each head on a separate neck. Older woodcuts show the heads clustered on a single neck, side by side or in a stack three high, facing three directions.</p>",
+  "legacy": ""
+ },
+ "relations": [
+  ["Gonggong", "servant-of", "Classic of Mountains and Seas", "Xiangliu (Xiangyao) was a minister of the snake-like water deity Gonggong."],
+  ["Yu the Great", "rival", "in some versions, his killer", "Eventually, Xiangliu was killed, in some versions of the story by Yu the Great"],
+  ["Nüwa", "rival", "in other versions, his killer", "in others by Nüwa after he was defeated by Zhurong"],
+  ["Zhurong", "rival", "defeated him before Nüwa killed him", "in others by Nüwa after he was defeated by Zhurong"]
+ ],
+ "summary": "Xiangliu, or Xiangyao, is a venomous nine-headed snake of Chinese myth and a minister of the water deity Gonggong. He poisons the land wherever he rests and is killed by Yu the Great in some versions and by Nüwa in others.",
+ "notes": ["No desc file. The article gives two tellings of Xiangliu's end (Yu the Great, or Nüwa after Zhurong's defeat of him) and two of what poisons the ground (where he rests or breathes, or where his tongue touched). Both are kept.", "kids is false: the page is mainly a story of devastation and killing."]
+}

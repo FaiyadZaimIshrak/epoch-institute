@@ -1,0 +1,155 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Titans in Greek Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The Titans were the generation of Greek gods who preceded the Olympians: the twelve children of Uranus and Gaia in Hesiod, overthrown by Zeus in the…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Titans in Greek Mythology: Family, Stories and Worship">
+<meta property="og:description" content="The Titans were the generation of Greek gods who preceded the Olympians: the twelve children of Uranus and Gaia in Hesiod, overthrown by Zeus in the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/titans">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/titans">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Titans"}]},{"@type":"Article","headline":"Titans","description":"The Titans were the generation of Greek gods who preceded the Olympians: the twelve children of Uranus and Gaia in Hesiod, overthrown by Zeus in the…","url":"https://the-epoch-institute.org/god/titans","mainEntityOfPage":"https://the-epoch-institute.org/god/titans","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Titans","sameAs":["https://en.wikipedia.org/wiki/Titans","https://www.wikidata.org/wiki/Q45713"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Titans</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-T.png" alt="Titans" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Titan · <a href="/mythology/greek-mythology">Greek mythology</a></p>
+        <h1 class="profile-detail-name">Titans</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">attested from Hesiod's Theogony, c. 700 BCE</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">the former gods; the pre-Olympian order of the cosmos</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Uranus and Gaia (Hesiod); Oceanus and Tethys (a tradition perhaps known to Homer)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Consorts</span><span class="info-stat-val">Oceanus and Tethys; Coeus and Phoebe; Hyperion and Theia; Cronus and Rhea</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">the Olympians; Helios, Selene and Eos; Leto; Atlas, Prometheus and others</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">none; as a group they have no part in Greek cult</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">the Hurro-Hittite former gods; the Anunnaki of Babylon</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>In Hesiod there were twelve Titans, six male and six female, children of Uranus and Gaia.</li><li>Cronus led them to power, and Zeus and the Olympians overthrew them in the ten-year Titanomachy and sent them to Tartarus.</li><li>The Greek succession story seems to be borrowed from Near Eastern myths, such as the Hurro-Hittite Song of Kumarbi.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>Saturn's largest moon is named Titan after the Titans generally, and its other moons are named for individual Titans such as Tethys, Phoebe, Rhea, Hyperion and Iapetus.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>In Greek mythology the Titans were the deities who preceded the Olympians. According to the Theogony of Hesiod, they were the twelve children of the primordial deities Uranus (Sky) and Gaia (Earth). The six male Titans were Oceanus, Coeus, Crius, Hyperion, Iapetus and Cronus, and the six female Titans, called Titanesses, were Theia, Rhea, Themis, Mnemosyne, Phoebe and Tethys. Certain other children of the Titans, including Prometheus, Atlas, Helios and Leto, are sometimes also called Titans.</p><p>Hesiod uses the expression "the former gods" (theoi proteroi) for them. They represent a pre-Olympian order, overthrown as part of the Greek succession myth and held in Tartarus, though some, such as Oceanus and Helios, were allowed to remain free. As individuals few of the Titans have any separate identity; some seem only to give parents to more important offspring, as Coeus and Phoebe do for Leto, and Hyperion and Theia for Helios, Selene and Eos.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In Hesiod there were four marriages between brothers and sisters: Oceanus and Tethys, Coeus and Phoebe, Hyperion and Theia, and Cronus and Rhea. Iapetus married his niece Clymene, a daughter of Oceanus and Tethys, and Crius married his half-sister Eurybia, a daughter of Gaia and Pontus. Themis and Mnemosyne married their nephew Zeus. From Cronus and Rhea came the Olympians Hestia, Demeter, Hera, Hades, Poseidon and Zeus; from Iapetus and Clymene came Atlas, Menoetius, Prometheus and Epimetheus; from Oceanus and Tethys the river gods and the Oceanids; and by Zeus, Themis bore the Horae and the Moirai and Mnemosyne bore the nine Muses.</p><p>Other versions differ. Passages of the Iliad suggest that Homer knew a tradition in which Oceanus and Tethys, rather than Uranus and Gaia, were the parents of the Titans, and Plato in the Timaeus gives a genealogy, probably Orphic, that combines the two. Apollodorus adds a thirteenth Titan, Dione, the mother of Aphrodite by Zeus. The Roman mythographer Hyginus gives a somewhat confused genealogy of his own.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 234" width="416" height="234" role="group" aria-label="Relations of Titans"><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l" d="M168 103C199 103 199 49 230 49"/><path class="pt-l pt-alt" d="M168 163C199 163 199 49 230 49"/><path class="pt-l pt-alt" d="M168 201C199 201 199 49 230 49"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after Hesiod</text><a class="pt-p" href="/god/uranus" data-id="uranus"><title>Uranus</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Uranus</text></a><a class="pt-p" href="/god/gaia" data-id="gaia"><title>Gaia</title><rect x="0" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="107">Gaia</text></a><text class="pt-v" x="0" y="143">after a tradition perhaps known to Homer</text><a class="pt-p pt-dim" href="/god/oceanus" data-id="oceanus"><title>Oceanus</title><rect x="0" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="167">Oceanus</text></a><a class="pt-p pt-dim" href="/god/tethys" data-id="tethys"><title>Tethys</title><rect x="0" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="205">Tethys</text></a><text class="pt-h" x="230" y="18">Titans</text><a class="pt-p pt-me" href="/god/titans" data-id="titans"><title>Titans</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Titans</text></a><text class="pt-v" x="230" y="89">siblings</text><a class="pt-p pt-sib" href="/god/cronus" data-id="cronus"><title>Cronus</title><rect x="230" y="94" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="113">Cronus</text></a><a class="pt-p pt-sib" href="/god/cyclopes" data-id="cyclopes"><title>Cyclopes</title><rect x="230" y="132" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="151">Cyclopes</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/zeus">Zeus<span>Rival of, after the Titanomachy</span></a><a href="/god/dionysus">Dionysus<span>Rival of, after Orphic first Dionysus, dismembered</span></a><a href="/god/hades">Hades<span>Rival of, after Titanomachy</span></a></p></div><details class="pt-all"><summary>All 5 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> <a href="/god/uranus">Uranus</a> <span class="pt-all-v">after Hesiod</span><q>they were the twelve children of the primordial deities Uranus (Sky) and Gaia (Earth)</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/gaia">Gaia</a> <span class="pt-all-v">after Hesiod</span><q>they were the twelve children of the primordial deities Uranus (Sky) and Gaia (Earth)</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/oceanus">Oceanus</a> <span class="pt-all-v">after a tradition perhaps known to Homer</span><q>Oceanus and Tethys (rather than Uranus and Gaia, as in Hesiod) were the parents of the Titans</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/tethys">Tethys</a> <span class="pt-all-v">after a tradition perhaps known to Homer</span><q>Oceanus and Tethys (rather than Uranus and Gaia, as in Hesiod) were the parents of the Titans</q></li><li><span class="pt-all-w">Rival</span> <a href="/god/zeus">Zeus</a> <span class="pt-all-v">after the Titanomachy</span><q>Zeus, by waging and winning a great ten-year war pitting the new gods against the old gods</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In the standard version, given in Hesiod's Theogony, Uranus hid his children, the twelve Titans, the three Cyclopes and the three Hundred-Handers, inside Gaia. Gaia made an adamantine sickle and only Cronus was willing to use it: he ambushed his father and castrated him, and took supreme command of the cosmos with the Titans as his subordinates. Warned that one of his children would overthrow him, Cronus swallowed the first five children Rhea bore him. Rhea bore Zeus on Crete and gave Cronus a stone wrapped in baby's clothes instead. Grown, Zeus forced Cronus to disgorge his siblings, and the Titanomachy began, the Titans fighting from Mount Othrys and the Olympians from Mount Olympus. In the tenth year Zeus released the Hundred-Handers, who helped him win, and the Titans were thrown into Tartarus with the Hundred-Handers as their guards.</p><p>Apollodorus tells it with differences: Oceanus alone did not attack Uranus, Metis gave Cronus an emetic, and the Cyclopes also gave Poseidon his trident and Hades his helmet. Homer has the Titans only briefly, residing in Tartarus. In Aeschylus' Prometheus Bound, Prometheus says he advised the Titans and, when they would not listen, joined Zeus. Hyginus makes the war a rising stirred up by Juno. Oceanus, Helios and the female Titans seem to have stayed free, and Pindar says that Zeus freed the Titans and has Cronus rule in the Isles of the Blessed. In Orphic literature the Titans, incited by Hera, dismembered the child Dionysus Zagreus, and in one account Zeus blasted them with his thunderbolt and from their remains came humankind, though how far an Orphic tradition held these elements is debated.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>As a group the Titans have no further role in conventional Greek myth after the Titanomachy, and no part in Greek cult. Hera in the Homeric Hymn to Apollo prays to the Titans "who dwell beneath the earth", as if they were chthonic spirits. Titanios was an ancient Titan associated with the region of Marathon in Attica and, according to Philochorus and Istros, the only one who did not take part in the war against the gods. Pausanias saw the image of a man in armour supposed to be the Titan Anytos.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>It is generally accepted that the Greek succession myth was imported from the Near East. The Hurro-Hittite Song of Kumarbi, written five hundred years before Hesiod, tells of a succession of kings in heaven, Anu, Kumarbi and the storm-god Teshub, in which Kumarbi, like Cronus, castrates the sky-god and swallows gods. Hittite texts speak of twelve "former gods" confined in the underworld, whom the Hittites identified with the Anunnaki defeated by Marduk in the Enûma Eliš.</p><p>The planet Saturn is named for the Roman equivalent of Cronus, its largest moon Titan after the Titans generally, and moons such as Tethys, Phoebe, Rhea, Hyperion and Iapetus for individual Titans. The asteroid 24 Themis and the asteroid 57 Mnemosyne are named for Titans, and a hypothesised proto-planet Theia is thought to have collided with the early Earth to form the Moon.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Titans were the Greek gods who preceded the Olympians. In Hesiod they are the twelve children of Uranus and Gaia, led by Cronus, and were overthrown by Zeus in the Titanomachy and held in Tartarus, though some stayed free.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Greek mythology</p><p class="pt-more"><a href="/mythology/greek-mythology">Greek mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Titans",slug="titans",url="https://the-epoch-institute.org/god/titans";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Titans on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/titans #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/titans"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Titans",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Titans",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

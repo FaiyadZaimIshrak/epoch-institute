@@ -1,0 +1,74 @@
+{
+  "name": "Iodame",
+  "tradition": "greek",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": false,
+  "kid": "Iodame was a priestess turned to stone when she saw the goddess Athena.",
+  "info": "Iodame was a Thessalian princess and priestess of Athena Itonia who, in one story, was turned to stone by the sight of Medusa's head and, in another, was killed by Athena.",
+  "facts": {
+    "domains": "",
+    "symbols": "",
+    "parents": "Itonus",
+    "consorts": "Zeus",
+    "children": "Thebe; Deucalion (some authors)",
+    "centres": "temple of Athena Itonia in Iton",
+    "equivalents": ""
+  },
+  "t": [
+    "Iodame was a priestess at the temple of Athena Itonia.",
+    "She was turned to stone by the sight of Medusa's head on Athena's garment.",
+    "A priestess lit the altar fire daily saying \"Iodame lives and demands fire\"."
+  ],
+  "dyk": "After her fate, a priestess lit the fire on the altar every day, repeating three times: \"Iodame lives and demands fire\".",
+  "sections": {
+    "who": "<p>Iodame, or Iodama (Ancient Greek Ἰοδάμη, \"heifer calf of Io\"), was a Thessalian princess, the daughter of King Itonus of Iton in Phthiotis and granddaughter of Amphictyon. She was a priestess at the temple of Athena Itonia, built by her father.</p>",
+    "family": "<p>Iodame was the mother of Thebe by Zeus, while some authors add a son, Deucalion.</p>",
+    "stories": "<p>When Iodame trespassed in the precinct one night, Athena appeared before her; at the sight of Medusa's head worked into the goddess's garment, Iodame turned into a block of stone. After this, a priestess lit the fire on the altar every day, repeating three times: \"Iodame lives and demands fire\".</p><p>An alternate story relates that Athena and Iodama were both daughters of Itonius. They became jealous of each other and began fighting, and Iodame was killed by Athena. The story is similar to that of Athena and Pallas, the daughter of Triton.</p>",
+    "worship": "<p>A priestess of the temple of Athena Itonia lit the fire on the altar every day with the words \"Iodame lives and demands fire\".</p>",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Itonus",
+      "parent",
+      "",
+      "the daughter of King Itonus of Iton in Phthiotis"
+    ],
+    [
+      "Zeus",
+      "spouse",
+      "",
+      "the mother of Thebe by Zeus"
+    ],
+    [
+      "Thebe",
+      "child",
+      "by Zeus",
+      "the mother of Thebe by Zeus"
+    ],
+    [
+      "Deucalion (not the flood hero)",
+      "child",
+      "some authors; not the flood hero",
+      "some authors, adds a son, Deucalion"
+    ],
+    [
+      "Athena",
+      "rival",
+      "alternate story",
+      "Iodame being killed by Athena"
+    ]
+  ],
+  "summary": "Iodame was a Thessalian princess and priestess of Athena Itonia, mother of Thebe by Zeus. In one story she was turned to stone by the sight of Medusa's head on Athena's garment; in another she and Athena fought and Athena killed her.",
+  "notes": [
+    "Article names the father as Itonus and in the alternate story as Itonius; both spellings kept.",
+    "Marked kids false because both stories end in her death.",
+    "No desc file exists."
+  ]
+}

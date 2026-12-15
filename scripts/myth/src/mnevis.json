@@ -1,0 +1,70 @@
+{
+ "name": "Mnevis",
+ "tradition": "egyptian",
+ "rank": "god",
+ "region": "Egypt & North Africa",
+ "span": "worshipped at Heliopolis, tolerated in the Amarna period",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Mnevis was a sacred black bull of Heliopolis, thought to be the living form of the sun god.",
+ "info": "Mnevis was the Hellenized name of an Egyptian bull god worshipped at Heliopolis, later seen as the physical manifestation of the god Atum-Ra and the ba of Ra, and second in importance only to the Apis bull.",
+ "facts": {
+  "domains": "the sun god's living form; oracles",
+  "symbols": "black bull; solar disk; uraeus",
+  "parents": "",
+  "consorts": "two cows representing Hathor and Iusaaset",
+  "children": "Apis (by the claim of his priesthood)",
+  "centres": "Heliopolis; Akhetaten",
+  "equivalents": ""
+ },
+ "t": [
+  "Mnevis was a black bull wearing a solar disk and uraeus.",
+  "There was only ever one Mnevis bull at a time, found by searching for a completely black bull after the last one died.",
+  "His cult was among the very few tolerated during the Amarna heresy of Akhenaten."
+ ],
+ "dyk": "The priesthood of Mnevis went as far as to claim that Mnevis was the father of the better-known Apis bull.",
+ "sections": {
+  "who": "<p>Mnevis (Ancient Greek Μνέυις, Coptic ⲉⲙⲛⲉⲩⲓ) is the Hellenized name of an ancient Egyptian bull god whose centre of worship was Heliopolis. The Egyptians knew him as Mer-wer or Nem-wer. Although initially a separate god, he was later assimilated to the syncretized god Atum-Ra as his physical manifestation, and was also considered the ba of Ra.</p><p>As reported by Plutarch, the Mnevis bull was second only to the Memphite Apis bull in importance. Like the Apis bull, his movements were thought to be driven by divine will, and he was used as an oracle.</p>",
+  "family": "<p>The Mnevis bull was entitled to two concubines, two cows representing Hathor and Iusaaset. The so-called Mothers of Mnevis were considered the embodiment of the cow-goddess Hesat. The priesthood of Mnevis claimed that Mnevis was none other than the father of the Apis bull.</p>",
+  "stories": "",
+  "worship": "<p>When a Mnevis bull died he was embalmed and buried with all honours in a dedicated necropolis not far from the temple at Heliopolis, and the Mothers of Mnevis had a burial ground of their own. After a death a replacement was sought, usually a completely black bull. There was only ever one Mnevis bull at a time.</p><p>The cult of Mnevis was among the very few tolerated during the \"Amarna heresy\" of King Akhenaten, probably because of its solar attributes. Akhenaten ordered the construction of a necropolis for Mnevis bulls in Akhetaten, although it has not yet been found.</p>",
+  "depiction": "<p>Mnevis is often depicted as a black bull wearing a solar disk and uraeus.</p>",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Atum-Ra",
+   "aspect-of",
+   "physical manifestation",
+   "it was later assimilated to the syncretized god Atum-Ra as his physical manifestation, and also considered as the ba of Ra"
+  ],
+  [
+   "Ra",
+   "aspect-of",
+   "as his ba",
+   "also considered as the ba of Ra"
+  ],
+  [
+   "Apis",
+   "child",
+   "claim of the priesthood of Mnevis",
+   "The priesthood of Mnevis also went as far as to claim that Mnevis was none other than the father of the more famous Apis."
+  ],
+  [
+   "Hathor",
+   "spouse",
+   "a cow representing her, as one of two concubines",
+   "two concubines, more precisely two cows representing Hathor and Iusaaset"
+  ],
+  [
+   "Iusaaset",
+   "spouse",
+   "a cow representing her, as one of two concubines",
+   "two concubines, more precisely two cows representing Hathor and Iusaaset"
+  ]
+ ],
+ "summary": "Mnevis was an Egyptian bull god of Heliopolis, seen as the living form of Atum-Ra and the ba of Ra. A single black bull was kept at a time, treated as an oracle, buried with honours and second only to Apis in importance.",
+ "notes": []
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Wade",
+  "tradition": "norse",
+  "rank": "hero",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Wade was a giant of Germanic and English tales who waded across the sea and had a magic boat.",
+  "info": "Wade is the English name of a Germanic mythological character, known in Norse as Vadi and in Middle High German as Wate, linked with the sea, fords, a boat called Guingelot and the smith Wayland.",
+  "facts": {
+    "domains": "the sea and water; fords and ferrying",
+    "symbols": "the boat Guingelot",
+    "parents": "King Vilkinus and the mermaid Wachilt (Thidrekssaga)",
+    "consorts": "Bell (English folklore)",
+    "children": "Wayland",
+    "centres": "",
+    "equivalents": "Vadi (Norse); Wate (Middle High German)"
+  },
+  "t": [
+    "Wade is a Germanic character known as Vadi in Norse and Wate in Middle High German.",
+    "In the Thidrekssaga he is the son of King Vilkinus and a mermaid, and father of Wayland.",
+    "In Yorkshire folklore he is a giant who built roads and castles with his wife Bell."
+  ],
+  "dyk": "Chaucer refers to the \"Tale of Wade\" and \"Wade's boat\", but the romance itself is lost.",
+  "sections": {
+    "who": "<p>Wade (Old English: Ƿada) is the English name for a common Germanic mythological character, who is also known as Vadi in Norse and Wate in Middle High German. The earliest mention occurs in the Old English poem Widsith. He has always had a strong association with the sea or water. To the Angles, Wade was the Keeper of the Ford, and acted as both ferryman and protector.</p>",
+    "family": "<p>According to the Thidrekssaga, Wade was born between King Wilkinus and a serpent-legged mermaid named Wachilt, a goddess of the sea who is sometimes called a \"sea witch\". His son is Wayland, and his grandson is Wudga. Egil and Slagfin may be his sons, though this is not stated explicitly, since they are Wayland's brothers in the Poetic Edda. In Yorkshire folklore his wife is Bell.</p>",
+    "stories": "<p>In the Vilkina saga, part of the Thidrekssaga, Wade apprenticed his son Wayland to Mimir from the age of nine to twelve, and later to two dwarves living in Mount Kallava. Going from his home in Sjoland (Zealand) to the sound of Grœnasund and finding no ship sailing out, he waded across the water, nine ells deep, carrying the young Wayland on his shoulder. When he came to fetch his son from the reluctant dwarves, he was killed in a landslide caused by an earthquake. Wayland then slew the dwarves.</p><p>A medieval English romance about Wade once existed. Chaucer alludes to the \"Tale of Wade\" in Troilus and Criseyde, where Pandarus tells it to Criseyde, and uses the phrase \"Wade's boat\" in the Merchant's Tale as a sexual euphemism. It is debated whether this single indirect reference shows that fertility belonged to his character. At the end of the 16th century the editor Thomas Speght remarked that Wade's boat bore the name Guingelot but passed over its exploits because the matter was long and fabulous. A manuscript of Bevis of Hampton from about 1330 may allude to an episode of the lost romance in naming Wade as an early example of a knight who slew a fire-breathing dragon.</p><p>Three lines of the lost Old English Tale of Wade were found in the 19th century, quoted in a Latin homily in a manuscript at Peterhouse, Cambridge. Their context has been variously conjectured. In 2025 James Wade and Seb Falk suggested that the passage had been misread and contains no elves or sea monsters.</p><p>In local folklore around Whitby, stones at Mulgrave were said to be the grave of the dead sea-giant, and were known as \"Waddes grave\". Wade and his wife Bell were said to throw a hammer to and fro over the hills during the building of Mulgrave Castle and Pickering Castle. A possible Roman road is called \"Wade's Causeway\" or \"Wade's Wife's Causey\". In one tale their son hurled a stone that struck Bell as she milked her cow at Swarthow on Egton Low Moor. The Hole of Horcum in North Yorkshire was said to have been formed where Wade scooped up earth to throw at his wife.</p>",
+    "worship": "",
+    "depiction": "<p>His boat is called Guingelot. Scholars compare the name with Gringolet, the name of Sir Gawaine's horse. Gollancz reconstructed it as a winged boat of Germanic origin, though this rests on a lot of assumptions.</p>",
+    "legacy": "<p>The Middle-earth character Eärendil sails the sky in a ship named Vingilot or Wingelot, which scholars note is close to the name of Wade's boat. In one of his linguistic writings, J. R. R. Tolkien explicitly noted \"Wade = Earendel\".</p>"
+  },
+  "relations": [
+    [
+      "Wilkinus",
+      "parent",
+      "Thidrekssaga; also called Vilkinus",
+      "he was born between king Wilkinus and a serpent-legged mermaid named Wachilt"
+    ],
+    [
+      "Wachilt",
+      "parent",
+      "Thidrekssaga; a mermaid, a goddess of the sea",
+      "he was born between king Wilkinus and a serpent-legged mermaid named Wachilt"
+    ],
+    [
+      "Wayland",
+      "child",
+      "Thidrekssaga",
+      "His famous son is Wayland, and his grandson Wudga."
+    ],
+    [
+      "Bell",
+      "spouse",
+      "Yorkshire folklore",
+      "Wade and his wife Bell would throw a hammer to and fro over the hills"
+    ],
+    [
+      "Vadi",
+      "identified-with",
+      "the Norse name",
+      "also known as Vadi (Norse) and Wate (Middle High German)"
+    ],
+    [
+      "Wate",
+      "identified-with",
+      "the Middle High German name",
+      "also known as Vadi (Norse) and Wate (Middle High German)"
+    ]
+  ],
+  "summary": "Wade is a Germanic character, Vadi in Norse and Wate in Middle High German, tied to the sea and fords. The Thidrekssaga makes him the son of King Vilkinus and a mermaid and the father of Wayland. Chaucer alludes to a lost tale of Wade and his boat Guingelot, and Yorkshire folklore makes him a giant.",
+  "notes": [
+    "Article spells the king Wilkinus and Vilkinus; Wade's wife Bell appears only in the folklore section. Egil and Slagfin are told in the text only (the article says they \"may be\" sons). Wayland and Wudga are named as son and grandson; no desc file.",
+    "The article says the earliest mention is in Widsith but gives no date, so span is empty."
+  ]
+}

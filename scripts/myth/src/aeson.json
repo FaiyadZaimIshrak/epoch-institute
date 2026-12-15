@@ -1,0 +1,98 @@
+{
+ "start": null,
+ "end": null,
+ "circa": false,
+ "span": "",
+ "kids": true,
+ "notes": [
+  "The article gives six alternative mothers of his children; only the first, Alcimede, is drawn as a relation.",
+  "The article says \"his wife killed herself\" and Pelias murdered the infant Promachus in the suicide version, while Medea restored him in the other; both kept.",
+  "No desc file for this figure."
+ ],
+ "name": "Aeson",
+ "tradition": "greek",
+ "rank": "mortal",
+ "region": "Europe",
+ "kid": "Aeson was a king of Iolcus and the father of the hero Jason.",
+ "info": "Aeson was a king of Iolcus in Thessaly and the father of the hero Jason, imprisoned by his half-brother Pelias.",
+ "facts": {
+  "domains": "king of Iolcus",
+  "symbols": "",
+  "parents": "Cretheus and Tyro",
+  "consorts": "Alcimede (daughter of Phylacus and Clymene); other sources name other wives",
+  "children": "Jason; Promachus",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "He was the father of the hero Jason.",
+  "Two stories tell of his end: suicide, or killing and rejuvenation by Medea."
+ ],
+ "dyk": "In one story Medea slit Aeson's throat and put his corpse in a pot, and he came to life as a young man.",
+ "sections": {
+  "who": "<p>In Greek mythology Aeson was a king of Iolcus in Thessaly and the father of the hero Jason. In one version he was imprisoned by his half-brother Pelias, and when Pelias meant to kill him he committed suicide. In another story he was killed by Jason's wife Medea, who then brought him back to life as a young man.</p>",
+  "family": "<p>Aeson was the son of Cretheus and Tyro, and had two brothers, Pheres and Amythaon. Through his mother, who consorted with the sea god Poseidon, he had two half-brothers, Neleus and Pelias. With Alcimede, daughter of Phylacus and Clymene, he was the father of Jason and Promachus. Other sources name the mother of his children as Polymede, Polymele or Polypheme, daughter of Autolycus, or as Amphinome, Theognete (daughter of Laodicus), Rhoeo, Arne or Scarphe.</p>",
+  "stories": "<p>Pelias was power-hungry and wished to gain dominion over all of Thessaly. He banished Neleus and Pheres and locked Aeson in the dungeons of Iolcus. Aeson sent Jason to Chiron to be educated, while Pelias, afraid of being overthrown, was warned by an oracle to beware of a man wearing one sandal.</p><p>Many years later, while Pelias was holding the Olympics in honour of Poseidon, Jason came rushing to Iolcus and lost one sandal in a river while helping Hera, in the form of an old woman, to cross. He was announced as a man wearing one sandal. Pelias asked what he would do if confronted with the man who would be his downfall, and Jason answered that he would send that man after the Golden Fleece. Pelias took that advice and sent Jason to retrieve it.</p><p>During Jason's absence Pelias intended to kill Aeson, but Aeson committed suicide by drinking a poison called bull's blood, believed to be an arsenic compound. His wife killed herself as well, and Pelias murdered their infant son Promachus.</p><p>Alternatively, Aeson survived until Jason and his new wife Medea came back to Iolcus. She slit his throat, put his corpse in a pot, and he came to life as a young man. She then told the daughters of Pelias she would do the same for their father if they killed him. They slit his throat, but Medea refused to raise him, so Pelias stayed dead.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Cretheus",
+   "parent",
+   "",
+   "Aeson was the son of Cretheus and Tyro"
+  ],
+  [
+   "Tyro",
+   "parent",
+   "",
+   "Aeson was the son of Cretheus and Tyro"
+  ],
+  [
+   "Pheres",
+   "sibling",
+   "",
+   "He had two brothers Pheres and Amythaon"
+  ],
+  [
+   "Amythaon",
+   "sibling",
+   "",
+   "He had two brothers Pheres and Amythaon"
+  ],
+  [
+   "Neleus",
+   "sibling",
+   "half-brother, through Tyro and Poseidon",
+   "he had two half-brothers, Neleus and Pelias"
+  ],
+  [
+   "Pelias",
+   "sibling",
+   "half-brother, through Tyro and Poseidon",
+   "he had two half-brothers, Neleus and Pelias"
+  ],
+  [
+   "Alcimede",
+   "spouse",
+   "daughter of Phylacus and Clymene",
+   "Aeson was the father of Jason and Promachus with Alcimede"
+  ],
+  [
+   "Jason",
+   "child",
+   "",
+   "Aeson was the father of Jason and Promachus with Alcimede"
+  ],
+  [
+   "Promachus",
+   "child",
+   "not the other Promachus",
+   "Aeson was the father of Jason and Promachus with Alcimede"
+  ]
+ ],
+ "summary": "Aeson was a king of Iolcus and father of Jason, held captive by his half-brother Pelias. Tradition gives him two ends: suicide by poison while Jason was away, or death at Medea's hands followed by rejuvenation.",
+ "was": "hero"
+}

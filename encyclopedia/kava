@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Kava — Encyclopedia — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Kava, Piper methysticum, is a plant of the Pacific Islands and also the psychoactive drink made from its root, a traditional ceremonial and recreational…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://the-epoch-institute.org/encyclopedia/kava">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kava — Encyclopedia — The Epoch Institute">
+<meta property="og:description" content="Kava, Piper methysticum, is a plant of the Pacific Islands and also the psychoactive drink made from its root, a traditional ceremonial and recreational…">
+<meta property="og:url" content="https://the-epoch-institute.org/encyclopedia/kava">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Encyclopedia","item":"https://the-epoch-institute.org/encyclopedia/"},{"@type":"ListItem","position":3,"name":"K","item":"https://the-epoch-institute.org/encyclopedia/browse/k-7"},{"@type":"ListItem","position":4,"name":"Kava"}]},{"@type":"Article","headline":"Kava","description":"Kava, Piper methysticum, is a plant of the Pacific Islands and also the psychoactive drink made from its root, a traditional ceremonial and recreational…","url":"https://the-epoch-institute.org/encyclopedia/kava","mainEntityOfPage":"https://the-epoch-institute.org/encyclopedia/kava","inLanguage":"en-GB","dateModified":"2026-12-15","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"CreativeWork","name":"Kava","alternateName":["kava kava","ʻawa","ʻava","yaqona","sakau"],"sameAs":["https://en.wikipedia.org/wiki/Kava","https://www.wikidata.org/wiki/Q161067"]}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body data-nav="encyclopedia">
+
+<main id="main" class="enc-page ref-page">
+<div class="enc-wrap">
+<nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/encyclopedia/">Encyclopedia</a></li><li><a href="/encyclopedia/browse/k-7">K</a></li><li aria-current="page">Kava</li></ol></nav>
+<article class="enc-article">
+<header><p class="enc-kicker">Work / monument · artifact</p><h1 class="enc-title">Kava</h1><p class="enc-meta">Also known as kava kava, ʻawa, ʻava, yaqona, sakau</p></header>
+<div class="enc-body"><p class="enc-desc">Kava, Piper methysticum, is a plant of the Pacific Islands and also the psychoactive drink made from its root, a traditional ceremonial and recreational drink of <a class="enc-link" href="/encyclopedia/polynesia">Polynesia</a>, <a class="enc-link" href="/encyclopedia/micronesia">Micronesia</a> and Melanesia. It was domesticated from Piper wichmanii in northern <a class="enc-link" href="/encyclopedia/vanuatu">Vanuatu</a> about 3,000 years ago and spread eastward with the Lapita culture. It is known as ʻawa in <a class="enc-link" href="/encyclopedia/hawaii">Hawaii</a>, ʻava in Samoa, yaqona in <a class="enc-link" href="/encyclopedia/fiji">Fiji</a> and sakau in <a class="enc-link" href="/encyclopedia/pohnpei">Pohnpei</a>. In Fiji a yaqona ceremony accompanies important social, political or religious functions, and in old Hawaii the sacramental ʻawa hiwa was drunk by the kumu hula and offered to hula deities for knowledge. Christian missionaries discouraged or banned its use.</p></div>
+<section><h2 class="enc-section-title">See also</h2><ul class="enc-seealso"><li><a href="/encyclopedia/hawaii"><img src="/images/encyclopedia/thumbs/hawaii.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Hawaii</span><span class="tp">Place</span></span></a></li><li><a href="/encyclopedia/polynesia"><img src="/images/encyclopedia/thumbs/polynesia.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Polynesia</span><span class="tp">Place</span></span></a></li><li><a href="/encyclopedia/fiji"><img src="/images/encyclopedia/thumbs/fiji.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Fiji</span><span class="tp">Place</span></span></a></li><li><a href="/encyclopedia/vanuatu"><img src="/images/encyclopedia/thumbs/vanuatu.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Vanuatu</span><span class="tp">Place</span></span></a></li><li><a href="/encyclopedia/micronesia"><img src="/images/encyclopedia/thumbs/micronesia.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Micronesia</span><span class="tp">Place</span></span></a></li><li><a href="/encyclopedia/pohnpei"><img src="/images/encyclopedia/thumbs/pohnpei.jpg" alt="" loading="lazy" width="44" height="44"><span><span class="nm">Pohnpei</span><span class="tp">Place</span></span></a></li></ul></section>
+<nav class="ref-prevnext" aria-label="Neighbouring entries"><a class="prev" rel="prev" href="/encyclopedia/kauthara"><span class="lbl">&larr; Previous entry</span><span class="nm">Kauthara</span></a><a class="next" rel="next" href="/encyclopedia/kavad-i"><span class="lbl">Next entry &rarr;</span><span class="nm">Kavad I</span></a></nav>
+<p class="enc-further"><span class="lbl">Read further</span> <a href="https://en.wikipedia.org/wiki/Kava" rel="noopener">Kava on Wikipedia</a> <a href="https://www.wikidata.org/wiki/Q161067" rel="noopener">Wikidata Q161067</a></p>
+<details class="ref-cite"><summary>Cite this entry</summary><dl><dt>APA</dt><dd><span>The Epoch Institute. (2026). Kava. In <i>The Epoch Institute Encyclopedia</i>. https://the-epoch-institute.org/encyclopedia/kava</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>MLA</dt><dd><span>&#8220;Kava.&#8221; <i>The Epoch Institute Encyclopedia</i>, The Epoch Institute, 2026, https://the-epoch-institute.org/encyclopedia/kava. Accessed <span data-today></span>.</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>Chicago</dt><dd><span>The Epoch Institute. &#8220;Kava.&#8221; <i>The Epoch Institute Encyclopedia</i>. 2026. https://the-epoch-institute.org/encyclopedia/kava.</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd><dt>Harvard</dt><dd><span>The Epoch Institute (2026) &#8216;Kava&#8217;, <i>The Epoch Institute Encyclopedia</i>. Available at: https://the-epoch-institute.org/encyclopedia/kava (Accessed: <span data-today></span>).</span> <button type="button" class="ref-copy" data-copy>Copy</button></dd></dl></details>
+<p class="ref-updated"><span>Last reviewed October 2026</span><a class="enc-random-link" href="/encyclopedia/" data-random="entry">Random entry &#8635;</a></p>
+</article>
+</div>
+</main>
+
+<script src="/shared-nav.js" defer></script>
+<script src="/enc-page.js" defer></script>
+</body>
+</html>

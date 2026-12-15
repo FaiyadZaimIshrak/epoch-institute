@@ -1,0 +1,73 @@
+{
+ "name": "Cassiphone",
+ "tradition": "greek",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "attested in Lycophron and John Tzetzes",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Cassiphone was the daughter of Odysseus and Circe in a late story about the family.",
+ "info": "Cassiphone is a minor figure in Greek mythology, the daughter of Circe and Odysseus, mentioned by Lycophron and John Tzetzes. She kills her half-brother Telemachus, in some versions her husband, to avenge her mother.",
+ "facts": {
+  "domains": "a figure of the Telegony tradition",
+  "symbols": "",
+  "parents": "Odysseus and Circe",
+  "consorts": "Telemachus (in some versions)",
+  "children": "",
+  "centres": "the Isles of the Blessed (in one scholion)",
+  "equivalents": "Kasiphone (variant)"
+ },
+ "t": [
+  "Cassiphone is the only daughter among the children attributed to Odysseus; her mother is Circe.",
+  "Her name means \"brother killer\", and she kills Telemachus.",
+  "She is known only from Lycophron and from Tzetzes' commentary."
+ ],
+ "dyk": "Stanford theorised that her name may be a later nickname for her deed, and that she was originally called something else, such as Anticlea.",
+ "sections": {
+  "who": "<p>Cassiphone (variant Kasiphone) is a minor figure in Greek mythology, the daughter of the sorceress-goddess Circe and the Trojan War hero Odysseus. She does not appear in the Odyssey but is mentioned in passing in the works of the Hellenistic poet Lycophron and the 12th-century Byzantine scholar John Tzetzes. She is notable for killing Telemachus, her paternal half-brother and husband in some versions. Her name is a compound meaning \"brother killer\", from kásis, \"brother\" or \"sister\", and phónos, \"murder, manslaughter\".</p>",
+  "family": "<p>Cassiphone is the daughter of Odysseus and the witch-goddess Circe, whom he met during his ten-year journey home after the fall of Troy. Many children are attributed to Odysseus and his liaisons, but Cassiphone is the only female one among them. Her full brother is Telegonus, and her paternal half-brother is Telemachus.</p>",
+  "stories": "<p>She is most likely a late classical or Hellenistic invention, whose purpose is to expand on the myth of Telegonus. In the Telegony, the lost sequel to the Odyssey, her full brother Telegonus goes in search of the father he never knew, arrives in Ithaca and accidentally kills Odysseus. Telegonus then marries Penelope, and Circe marries Telemachus.</p><p>Lycophron's Alexandra is vague, but its account seems to say that Telemachus killed his wife, who can only be Circe, for unclear reasons, and was then killed by his wife's daughter, his own sister, in revenge. Tzetzes writes more clearly in his commentary: after Odysseus' death Circe used her powers to bring him back to life, and he wed Cassiphone to Telemachus, her half-brother. After some time Telemachus killed Circe, here his mother-in-law, after a quarrel in which he was angered by her ordering him around, and Cassiphone killed Telemachus to avenge her slain mother. Odysseus then died again, of grief. A different scholion in Tzetzes says that Circe revived Odysseus with a potion and wed Telegonus to Penelope and Telemachus to Cassiphone in the Isles of the Blessed, presumably so that she might keep Odysseus to herself.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Odysseus",
+   "parent",
+   "",
+   "the daughter of the sorceress-goddess Circe and the Trojan War hero Odysseus"
+  ],
+  [
+   "Circe",
+   "parent",
+   "",
+   "the daughter of the sorceress-goddess Circe and the Trojan War hero Odysseus"
+  ],
+  [
+   "Telemachus",
+   "spouse",
+   "Tzetzes, in some versions",
+   "killing Telemachus, her paternal half-brother and husband in some versions"
+  ],
+  [
+   "Telemachus",
+   "sibling",
+   "half-brother",
+   "killing Telemachus, her paternal half-brother and husband in some versions"
+  ],
+  [
+   "Telegonus",
+   "sibling",
+   "full brother",
+   "her full-brother Telegonus"
+  ]
+ ],
+ "summary": "Cassiphone is the daughter of Odysseus and Circe, known from Lycophron and Tzetzes. In their accounts she kills her half-brother Telemachus to avenge her mother Circe. Her name means \"brother killer\".",
+ "notes": [
+  "The article gives two accounts of the killing of Circe and Telemachus (Lycophron: Telemachus kills his wife Circe; Tzetzes: Circe is his mother-in-law) and two of the marriages. Kept apart. Start year -300 is a rough guess for Lycophron's Hellenistic date: the article gives no date, so the editor may wish to set it to null.",
+  "No desc file."
+ ]
+}

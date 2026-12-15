@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Yama in Hindu Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Yama is the Hindu god of death and justice, the first mortal to die in the Vedas and later the judge of the dead, who sends souls to the forefathers, to…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Yama in Hindu Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Yama is the Hindu god of death and justice, the first mortal to die in the Vedas and later the judge of the dead, who sends souls to the forefathers, to…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/yama">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/yama">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Yama"}]},{"@type":"Article","headline":"Yama","description":"Yama is the Hindu god of death and justice, the first mortal to die in the Vedas and later the judge of the dead, who sends souls to the forefathers, to…","url":"https://the-epoch-institute.org/god/yama","mainEntityOfPage":"https://the-epoch-institute.org/god/yama","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Yama","sameAs":["https://en.wikipedia.org/wiki/Yama","https://www.wikidata.org/wiki/Q45097"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page" data-kids-work="0">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Yama</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-Y.png" alt="Yama" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/hindu-mythology">Hindu mythology</a></p>
+        <h1 class="profile-detail-name">Yama</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">from the Rigveda to the present</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">death; justice and punishment; dharma; the dead; the south</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">a noose (pāśa); a mace or sword; a danda (staff); a water-buffalo; two four-eyed dogs</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Surya and Sanjna (Saraṇyū); in earlier traditions Vivasvat; Surya and Rajni (Agni and Linga Puranas)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Consorts</span><span class="info-stat-val">Dhumorna (also called Urmila); Syamala (Garuda Purana); Hema-mala, Sushila and Vijaya (some texts)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">Sunita; Katila</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Yama Dharmaraja Temple at Thiruchitrambalam; Naraka as his abode</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Kala; Dharmaraja; Dharmadeva (generally held the same); Yima (Avestan, cognate); a king of hell in Buddhist, Chinese, Tibetan, Korean and Japanese mythology</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Yama is the Hindu god of death and justice, who judges the dead and sends them to the Pitris, to Naraka or to rebirth.</li><li>In the Vedas he is the first mortal who died and found the way to the celestial abodes, and so became ruler of the departed.</li><li>He teaches Nachiketa in the Katha Upanishad and tests his son Yudhishthira in the Mahabharata.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In the Rigveda Yama and his twin sister Yamī are the first two humans, and in a dialogue hymn Yama refuses her request to have a child with her.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Yama, whose name means "twin", is the Hindu god of death and justice, also known as Kāla and Dharmarāja. He is responsible for dispensing law and punishing sinners in his abode, Naraka. He is often identified with Dharmadeva, the personification of Dharma, though the two have different origins and myths. In the Vedic tradition Yama was the first mortal who died and found the way to the celestial abodes, and became ruler of the departed.</p><p>He judges the souls of the dead and, by their deeds, assigns them to the realm of the Pitris, to Naraka or to be reborn on earth. He is one of the Lokapalas, appointed protector of the south. His role and abode are expounded in the Upanishads, the Ramayana, the Mahabharata and the Puranas, and he was later adopted by Buddhist, Chinese, Tibetan, Korean and Japanese mythology as the king of hell.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>The Rigveda makes Yama the son of the solar deity Vivasvat and Saraṇyū, with a twin sister, Yamī. Later texts name his parents as Surya and Sanjna, and some Puranas, the Agni and Linga, name Rajni as his mother. The Avestan Yima, son of Vīvanhvant, is his cognate. He is the brother of Shraddhadeva Manu.</p><p>His consort is Dhumorna in the Mahābhārata, the Vishnu Purana and the Vishnudharmottara, and Syamala in the Garuda Purana; some texts give three consorts, Hema-mala, Sushila and Vijaya. The Brahma Purana gives him a daughter Sunita, the mother of King Vena. The Vishnu Purana records that Yama said he was subordinate to Vishnu.</p><p>When identified with Dharmadeva, who was born from Brahma's chest, he also married the ten or thirteen daughters of Daksha and fathered Yudhishthira. Vettam Mani, however, argues that Yama and Dharmadeva are two deities.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 646 380" width="646" height="380" role="group" aria-label="Relations of Yama"><path class="pt-w" d="M224 49V103H230"/><path class="pt-w" d="M224 49V141H230"/><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l pt-alt" d="M168 125C199 125 199 49 230 49"/><path class="pt-l pt-alt" d="M168 163C199 163 199 49 230 49"/><path class="pt-l pt-alt" d="M168 223C199 223 199 49 230 49"/><path class="pt-l pt-alt" d="M168 283C199 283 199 49 230 49"/><path class="pt-l" d="M398 49C429 49 429 49 460 49"/><path class="pt-l pt-alt" d="M398 49C429 49 429 87 460 87"/><path class="pt-l pt-alt" d="M398 49C429 49 429 125 460 125"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after later tradition; earlier Vivasvat</text><a class="pt-p" href="/god/surya" data-id="surya"><title>Surya</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Surya</text></a><text class="pt-v" x="0" y="105">after Rigveda</text><g class="pt-p pt-x pt-dim" data-id="n:vivasvat"><title>Vivasvat</title><rect x="0" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="129">Vivasvat</text></g><g class="pt-p pt-x pt-dim" data-id="n:saranyu"><title>Saranyu</title><rect x="0" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="167">Saranyu</text></g><text class="pt-v" x="0" y="203">after later tradition</text><a class="pt-p pt-dim" href="/god/sanjna" data-id="sanjna"><title>Sanjna</title><rect x="0" y="208" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="227">Sanjna</text></a><text class="pt-v" x="0" y="263">after Agni Purana and Linga Purana</text><g class="pt-p pt-x pt-dim" data-id="n:rajni"><title>Rajni</title><rect x="0" y="268" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="287">Rajni</text></g><text class="pt-h" x="230" y="18">Yama</text><a class="pt-p pt-me" href="/god/yama" data-id="yama"><title>Yama</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Yama</text></a><text class="pt-v" x="230" y="83">consorts</text><g class="pt-p pt-x pt-sp" data-id="n:dhumorna"><title>Dhumorna</title><rect x="230" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="107">Dhumorna</text></g><g class="pt-p pt-x pt-sp" data-id="n:syamala"><title>Syamala</title><rect x="230" y="126" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="145">Syamala</text></g><text class="pt-v" x="230" y="181">siblings</text><g class="pt-p pt-x pt-sib" data-id="n:yami"><title>Yami</title><rect x="230" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="205">Yami</text></g><g class="pt-p pt-x pt-sib" data-id="n:shraddhadeva manu"><title>Shraddhadeva Manu</title><rect x="230" y="224" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="243">Shraddhadeva Manu</text></g><a class="pt-p pt-sib" href="/god/shani" data-id="shani"><title>Shani</title><rect x="230" y="262" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="281">Shani</text></a><a class="pt-p pt-sib" href="/god/tapati" data-id="tapati"><title>Tapati</title><rect x="230" y="300" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="319">Tapati</text></a><a class="pt-p pt-sib" href="/god/yamuna-in-hinduism" data-id="yamuna-in-hinduism"><title>Yamuna in Hinduism</title><rect x="230" y="338" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="357">Yamuna in Hinduism</text></a><text class="pt-h" x="460" y="18">Children</text><g class="pt-p pt-x" data-id="n:sunita"><title>Sunita</title><rect x="460" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="53">Sunita</text></g><a class="pt-p pt-dim" href="/god/yudhishthira" data-id="yudhishthira"><title>Yudhishthira</title><rect x="460" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="91">Yudhishthira</text></a><a class="pt-p pt-dim" href="/god/nara-narayana" data-id="nara-narayana"><title>Nara-Narayana</title><rect x="460" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="129">Nara-Narayana</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><span class="pt-chip">Dharmadeva<span>Identified with, after generally held; Vettam Mani holds them separate</span></span><a href="/god/agni">Agni<span>Companion of, after Rigveda</span></a><a href="/god/chhaya">Chhaya<span>Rival of, after Harivamsa</span></a><a href="/god/chitragupta">Chitragupta<span>Served by, after Padma Purana</span></a><a href="/god/dharmathakur">Dharmathakur<span>Identified with, after linked by some</span></a><a href="/god/jamshid">Jamshid<span>Identified with, after Indo-Iranian counterpart</span></a><a href="/god/kala">Kala<span>Identified with, after epithet</span></a><a href="/god/kalantaka">Kalantaka<span>Rival of, after Yama is killed and later revived</span></a><a href="/god/markandeya">Markandeya<span>Rival of</span></a><a href="/god/mrtyu">Mrtyu<span>Identified with</span></a><a href="/god/nachiketa">Nachiketa<span>Companion of, after Katha Upanishad</span></a><a href="/god/palden-lhamo">Palden Lhamo<span>Served by, after appointed her guardian of the dharma</span></a><a href="/god/pat-ka-chiong">Pat Ka Chiong<span>Served by, after King of Hell</span></a><a href="/god/thongalen">Thongalen<span>Identified with, after after conversion to Hinduism</span></a><a href="/god/vidura">Vidura<span>Identified with, after born as Vidura through Mandavya's curse</span></a><a href="/god/yama-buddhism">Yama (Buddhism)<span>Identified with, after Hindu Vedas; Buddhist Yama has different myths</span></a><a href="/god/yamantaka">Yamāntaka<span>Rival of</span></a><a href="/god/yanluo-wang">Yanluo Wang<span>Identified with, after Sanskrit</span></a></p></div><details class="pt-all"><summary>All 13 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> <a href="/god/surya">Surya</a> <span class="pt-all-v">after later tradition; earlier Vivasvat</span><q>Yama is described as the twin of the goddess Yami, and the son of the god Surya (sun) (in earlier traditions Vivasvat) and Sanjna.</q></li><li><span class="pt-all-w">Parent</span> Vivasvat <span class="pt-all-v">after Rigveda</span><q>In the Rigveda, Yama is the son of a solar deity Vivasvat and Saraṇyū</q></li><li><span class="pt-all-w">Parent</span> <a href="/god/sanjna">Sanjna</a> <span class="pt-all-v">after later tradition</span><q>Yama is described as the twin of the goddess Yami, and the son of the god Surya (sun) (in earlier traditions Vivasvat) and Sanjna.</q></li><li><span class="pt-all-w">Parent</span> Saranyu <span class="pt-all-v">after Rigveda</span><q>In the Rigveda, Yama is the son of a solar deity Vivasvat and Saraṇyū</q></li><li><span class="pt-all-w">Parent</span> Rajni <span class="pt-all-v">after Agni Purana and Linga Purana</span><q>Some Puranas like Agni Purana and Linga Purana mention him as son of Rajni and Surya.</q></li><li><span class="pt-all-w">Sibling</span> Yami <span class="pt-all-v">after twin sister</span><q>Yama is described as the twin of the goddess Yami</q></li><li><span class="pt-all-w">Sibling</span> Shraddhadeva Manu<q>He is the twin brother of Yami, brother of Shraddhadeva Manu</q></li><li><span class="pt-all-w">Consort</span> Dhumorna <span class="pt-all-v">after Mahabharata, Vishnu Purana, Vishnudharmottara</span><q>The Mahābhārata, the Vishnu Purana and the Vishnudharmottara describe Dhumorna (also known as Urmila) as his consort.</q></li><li><span class="pt-all-w">Consort</span> Syamala <span class="pt-all-v">after Garuda Purana</span><q>In the Garuda Purana, Syamala is the name of Yama's wife.</q></li><li><span class="pt-all-w">Child</span> Sunita <span class="pt-all-v">after Brahma Purana</span><q>the name of Yama's eldest daughter is Sunita, who is the mother of the king Vena</q></li><li><span class="pt-all-w">Child</span> <a href="/god/yudhishthira">Yudhishthira</a> <span class="pt-all-v">after as Dharmadeva</span><q>Dharmadeva (who is identified with Yama) is the father of Yudhishthira</q></li><li><span class="pt-all-w">Identified with</span> Dharmadeva <span class="pt-all-v">after generally held; Vettam Mani holds them separate</span><q>Yama and Dharmadeva, the god personifying the concept of Dharma, are generally considered to be one and the same person.</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/agni">Agni</a> <span class="pt-all-v">after Rigveda</span><q>Agni is both Yama's friend and priest</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In the dialogue hymn of the Rigveda (10.10), Yamī, as one of the first two humans, argues that Yama should have a child with her, citing the continuation of the mortal line and the example of the gods; Yama refuses and says that Mitra-Varuna have spies everywhere. Vedic literature says he chose to die and then made a path to the other world where the ancestral fathers live. He has two dogs, Sharvara and Shyama, that track those about to die.</p><p>In the Katha Upanishad Yama is the teacher of the Brahmin boy Nachiketa, who is granted three boons and learns about the Atman and liberation. In the Mahabharata's Yaksha Prashna he appears as a yaksha in the form of a crane to question Yudhishthira. Pleased with his answers, he reveals himself as his father and brings the younger Pandava brothers back to life. In the Vana Parva he brings Satyavan back to life out of respect for the devotion of his wife Savitri.</p><p>The Bhagavata Purana says that Yama was cursed by the sage Māṇḍavya for punishing too harshly and was born as the śūdra Vidura. In its tenth canto Krishna and Balarama travel to his capital to bring back the dead son of their teacher Sandipani. The Brahma Purana tells that Shiva destroyed him when he came for Markandeya and the gods revived him, and that Karttikeya killed him in battle and Nandi revived him.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>The Yama Dharmaraja Temple at Thiruchitrambalam in the Thanjavur district of Tamil Nadu is dedicated to him. In the Vedic ritual Yama is offered soma and ghee and invoked to sit at the sacrifice, to lead the sacrificers to the abode of the gods and to give long life. Across India there are several temples to him.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>In the Puranas Yama has four arms, protruding fangs and the complexion of storm clouds, with a wrathful expression, surrounded by a garland of flames and dressed in red, yellow or blue. He holds a noose with which he seizes the lives of those about to die, and a mace or sword, and rides a water-buffalo; he is also shown with a danda. The Vishnudharmottara shows his wife Dhumorna sitting on his left haunch, the colour of a dark blue lotus.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>Yama entered Buddhist mythology from the Pāli Canon of Theravada Buddhism and is a Dharmapala in East Asia, Southeast Asia and Sri Lanka. He is also recognised in Sikhism. In India he has been shown in road safety campaigns, particularly warning against riding motorcycles without helmets, and Dharma Raja appears as a character in Roshani Chokshi's The Star-Touched Queen and A Crown of Wishes.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Yama is the Hindu god of death and justice, the first mortal to die in the Vedas and later the judge who assigns the dead to the forefathers, to Naraka or to rebirth. The son of Surya, he is a guardian of the south and became the king of hell in Buddhist, Chinese, Tibetan, Korean and Japanese mythology.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Hindu mythology</p><p class="pt-more"><a href="/mythology/hindu-mythology">Hindu mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Yama",slug="yama",url="https://the-epoch-institute.org/god/yama";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Yama on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/yama #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/yama"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Yama",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Yama",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

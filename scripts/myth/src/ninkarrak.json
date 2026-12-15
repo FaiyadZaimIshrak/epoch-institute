@@ -1,0 +1,73 @@
+{
+  "name": "Ninkarrak",
+  "tradition": "mesopotamian",
+  "rank": "goddess",
+  "region": "Ancient Near East",
+  "span": "attested from the Akkadian Empire to the Parthian period",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Ninkarrak was a Mesopotamian goddess of medicine whose symbol was the dog.",
+  "info": "Ninkarrak was a Mesopotamian goddess of medicine worshiped chiefly in northern Mesopotamia and Syria, a divine physician associated with dogs and also invoked in curses that sent disease.",
+  "facts": {
+    "domains": "medicine; healing; exorcism; curses of disease",
+    "symbols": "dogs",
+    "parents": "Anu; Urash",
+    "consorts": "",
+    "children": "Damu (in some texts)",
+    "centres": "Sippar; Terqa",
+    "equivalents": "Ninisina; Gula (partly)"
+  },
+  "t": [
+    "Ninkarrak was a goddess of medicine, a divine physician, worshiped chiefly in northern Mesopotamia and Syria.",
+    "Her dogs were regarded as fearsome, and she was also invoked in curses that inflicted disease.",
+    "Her best attested temples stood in Sippar and Terqa."
+  ],
+  "dyk": "A temple at Terqa identified as hers held 6637 beads and nine Egyptian-style scarabs, which helped date the deposit to about 1650 BCE or after.",
+  "sections": {
+    "who": "<p>Ninkarrak was a goddess of medicine worshiped chiefly in northern Mesopotamia and Syria. Like other healing goddesses she was described as a divine physician, and she shared this role with Gula, Ninisina, Nintinugga and Bau. Texts such as An = Anum treat her as the default Akkadian goddess of medicine, and Šurpu calls her the \"great doctoress\". Goddesses of medicine appear as surgeons in literary texts, cleaning wounds and applying bandages, and a healing incantation says \"May Ninkarrak bandage you with her gentle hands\". Her other area of expertise was exorcism: from the Old Assyrian period she could be invoked against the demon Lamashtu. She was not described as a divine midwife. Her name is not attested before the second millennium BCE, its origin is unknown, and it may be Akkadian or from an unidentified substrate language, not Sumerian.</p>",
+    "family": "<p>Anu was consistently regarded as Ninkarrak's father and her mother was Urash, which makes her parentage identical to that of Ninisina. Damu, the son of Ninisina, was sometimes said to be Ninkarrak's child instead. She was usually not paired with a male deity, though she sometimes appears with Pabilsag, and she was often linked with Išḫara. She was commonly associated with Gula and Ninisina, who were interchangeable with her to a degree; in a late hymn to Ninisina she appears as one of her names. Unlike Ninisina she was not typically described as motherly.</p>",
+    "stories": "<p>Ninkarrak was also invoked in curses, implored to inflict diseases on transgressors, so that Jan Assmann called her the \"goddess of maladies\". She already appears in a curse formula from the reign of Naram-Sin of Akkad. Hammurabi invoked her on one of his steles as the \"goddess who promotes my cause at the Ekur temple\" and implored her to punish anyone who damaged the monuments with diseases \"which a physician cannot diagnose\". Irene Sibbing-Plantholt suggests she was primarily a curse deity and acquired healing as an extension of that role.</p>",
+    "worship": "<p>The oldest certain attestation is the treaty between Naram-Sin of Akkad and an Elamite ruler. At Sippar she had a temple named Eulla, \"house of rejoicing\", and the Neo-Babylonian king Nebuchadnezzar II rebuilt it; he also built temples to her in Borsippa and Babylon, the latter named Ehursagsikilla. At Terqa an excavated temple has been identified as hers, with bronze figurines of dogs and a ceremonial axe and scimitar inscribed with her name. In the Old Assyrian period she is the only healing goddess attested. She had a small chapel in Nippur and is attested at Mari, Emar and Ugarit, where a medical formula against eye disease invokes her with Damu.</p>",
+    "depiction": "<p>Dogs are frequently associated with Ninkarrak and are interpreted as a symbol for her and for other divine physician goddesses. She can be identified on seals from Sippar by the presence of these animals, and a dog statuette was found in her temple at Terqa. Irene Sibbing-Plantholt notes it is uncertain whether the link with dogs reflects her healing role, or the liminal character of dogs in Mesopotamian belief.</p>",
+    "legacy": "<p>It is possible that the name Nikarawa in a hieroglyphic Luwian inscription from Carchemish, which asks the goddess' dogs to devour anyone who damages the monument, refers to her, and that \"Ninkar\" in texts from Ebla does too.</p>"
+  },
+  "relations": [
+    [
+      "Anu",
+      "parent",
+      "",
+      "Anu was consistently regarded as Ninkarrak's father while her mother was Urash"
+    ],
+    [
+      "Urash",
+      "parent",
+      "",
+      "Anu was consistently regarded as Ninkarrak's father while her mother was Urash"
+    ],
+    [
+      "Damu",
+      "child",
+      "some texts, which otherwise make him the son of Ninisina",
+      "Damu, was sometimes said to be Ninkarrak's child instead"
+    ],
+    [
+      "Išḫara",
+      "companion",
+      "",
+      "a connection between Ninkarrak and Išḫara"
+    ],
+    [
+      "Pabilsag",
+      "companion",
+      "",
+      "she appears in association with Pabilsag, who could also function as the husband of other medicine goddesses"
+    ]
+  ],
+  "summary": "Ninkarrak was a Mesopotamian goddess of medicine, a divine physician with dogs for her symbol, also invoked in curses that sent disease. Her best attested temples stood at Sippar and Terqa.",
+  "notes": [
+    "The article is long and debates the origin of her name; I gave it briefly. Scholars disagree whether she was first a healer or a curse deity.",
+    "Her link to Ninisina and Gula is \"interchangeable to a degree\", so identified-with is a loose fit."
+  ]
+}

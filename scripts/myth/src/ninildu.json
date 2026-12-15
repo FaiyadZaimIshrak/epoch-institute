@@ -1,0 +1,54 @@
+{
+  "name": "Ninildu",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the third millennium BCE to the first millennium BCE",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Ninildu was the Mesopotamian god of carpenters.",
+  "info": "Ninildu was a Mesopotamian god associated with carpentry, mainly worshiped in the city of Zabalam and its proximity, and named in texts such as the Epic of Erra.",
+  "facts": {
+    "domains": "carpentry",
+    "symbols": "hatchet (in the Epic of Erra)",
+    "parents": "",
+    "consorts": "",
+    "children": "",
+    "centres": "Zabalam; Dulum",
+    "equivalents": "Enki/Ea (in a secondary tradition)"
+  },
+  "t": [
+    "Ninildu was the god of the carpenters, \"the great carpenter of Anu\".",
+    "He was worshiped mainly at Zabalam, with sources from the third millennium BCE.",
+    "In the Epic of Erra he carries a \"glittering hatchet\"."
+  ],
+  "dyk": "An incantation says Ea created Ninildu from clay of the Apsu and tasked him with building temples alongside Ninsimug and Arazu.",
+  "sections": {
+    "who": "<p>Ninildu (Sumerian: dNin-IGI.NAĜAR.BU; also read Ninduluma) was a Mesopotamian god associated with carpentry. He was mainly worshiped in the city of Zabalam and in its proximity. He appears in a number of literary texts, such as the Epic of Erra. One source (tablet K 3248) directly calls him ilu ša nāgarri, \"the god of the carpenters\". He could be called the \"chief carpenter\" or the \"great carpenter of Anu\". It is agreed the deity was male.</p><p>The oldest writing of the name is dNin-NAĜAR.BU, attested in the god lists from Abu Salabikh and Fara and in the Zame Hymns from the Early Dynastic period. Jeremiah Peterson renders the name as Ninildum.</p>",
+    "family": "<p>An incantation states Ninildu was one of the deities created by Ea with clay from the Apsu, and that he was tasked with the construction of temples alongside Ninsimug and Arazu. Lexical lists also attest a tradition in which he was equated with Enki (Ea), though it is agreed that it represented a secondary development. A Mîs-pî ritual refers to him as \"Ea of the carpenters\".</p>",
+    "stories": "<p>Literary texts describing Ninildu's functions include the Curse of Agade and the Epic of Erra. In the former he is implored to hinder the growth of trees. According to the latter he was equipped with a \"glittering hatchet\". In a late composition known only from a copy found in Kuyunjik, Ninildu and Sirsir are responsible for constructing the boat of Enki.</p>",
+    "worship": "<p>The worship of Ninildu in Zabalam is well attested in sources from the third millennium BCE, such as administrative texts from Umma. He also had a cult center in the direct proximity of Umma, which Douglas Frayne states was named Dulum and which might correspond to modern (Tell) Salbuḫ. In the third millennium BCE he is also attested as a theophoric element in names of two individuals from Adab.</p><p>A text from the reign of the Middle Babylonian king Nabu-apla-iddina describing the preparation of a new statue of Shamash mentions Ninildu among the deities aiding Ea, alongside Kusigbanda, Ninkurra and Ninzadim. In a first millennium BCE bilingual incantation from Assur, he is invoked alongside Ninagal during the production of a new royal throne. A Neo-Assyrian inscription of Esarhaddon lists him among the deities connected to the rites of Ekazaginna, the temple of Ea in Babylon.</p>",
+    "depiction": "<p>In the Epic of Erra he is equipped with a \"glittering hatchet\".</p>",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Ea",
+      "created-by",
+      "incantation: created with clay from the Apsu",
+      "one of the deities created by Ea with clay from the Apsu"
+    ],
+    [
+      "Enki",
+      "identified-with",
+      "lexical lists, a secondary development",
+      "equated with Enki (Ea), though it is agreed that it represented a secondary development"
+    ]
+  ],
+  "summary": "Ninildu was the Mesopotamian god of carpenters, worshiped mainly at Zabalam from the third millennium BCE. An incantation makes him a creation of Ea, charged with building temples, and the Epic of Erra gives him a glittering hatchet.",
+  "notes": [
+    "The article's cult-centre sentence says \"the former of these two cities\" with only Umma named in the text before it; I took it as Umma."
+  ]
+}

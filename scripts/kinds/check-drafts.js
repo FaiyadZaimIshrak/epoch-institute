@@ -35,7 +35,7 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
   const art = (fs.existsSync(wpF) ? fold(fs.readFileSync(wpF, 'utf8')) : '') + (pkF && fs.existsSync(pkF) ? '\n' + fold(fs.readFileSync(pkF, 'utf8')) : '');
   if (PACK && !fs.existsSync(pkF)) out.push('no pack ' + pkF);
   if (!art) out.push('no article ' + wpF);
-  if (KEYS) { for (const k of KEYS) if (!(k in s)) out.push('missing key ' + k); const EXTRA = kind === 'fiction' ? ['span', 'form', 'setIn', 'kids'] : kind === 'myth' ? ['span', 'form', 'verdict', 'kids'] : ['span']; for (const k of Object.keys(s)) if (!KEYS.includes(k) && !EXTRA.includes(k)) out.push('unknown key ' + k);
+  if (KEYS) { for (const k of KEYS) if (!(k in s)) out.push('missing key ' + k); const EXTRA = kind === 'fiction' ? ['span', 'form', 'setIn', 'kids'] : kind === 'myth' ? ['span', 'form', 'verdict', 'kids'] : kind === 'mythology' ? ['span', 'kids'] : ['span']; for (const k of Object.keys(s)) if (!KEYS.includes(k) && !EXTRA.includes(k)) out.push('unknown key ' + k);
     if (kind === 'fiction') { for (const k of EXTRA) if (!(k in s)) out.push('missing key ' + k); if (!/^(novel|play|film|series|opera|musical|painting|comic|epic)$/.test(s.form)) out.push('form ' + s.form); if (!Array.isArray(s.setIn) || s.setIn.length !== 2 || !s.setIn.every(Number.isInteger) || s.setIn[0] > s.setIn[1]) out.push('setIn ' + JSON.stringify(s.setIn)); if (typeof s.kids !== 'boolean') out.push('kids ' + s.kids); } }
     if (kind === 'myth') { for (const k of ['span', 'form', 'verdict', 'kids']) if (!(k in s)) out.push('missing key ' + k);
       if (!/^(misconception|quotation|legend|hoax|forgery|conspiracy theory|pseudohistory)$/.test(s.form)) out.push('form ' + s.form);

@@ -1,0 +1,90 @@
+{
+ "name": "Delbáeth",
+ "tradition": "celtic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Delbáeth was a high king of Ireland in the old stories, though his name is shared by several figures.",
+ "info": "Delbáeth is one of several figures of Irish mythology often confused because the name repeats in the genealogies; he succeeded the Dagda as High King of Ireland and ruled the united Tuatha Dé Danann and Fomorians for ten years.",
+ "facts": {
+  "domains": "kingship; enchanted fire",
+  "symbols": "",
+  "parents": "Aengus or Ogma of the Tuatha Dé Danann, or Elatha of the Fomorians (father, in different versions); Ethniu of the Fomorians (mother)",
+  "consorts": "",
+  "children": "Fiacha; Eithne (in some traditions); Brian, Iuchar and Iucharba (in Lebor Gabála Érenn)",
+  "centres": "",
+  "equivalents": "Tuireann; Tuirill Biccreo"
+ },
+ "t": [
+  "Delbáeth is one of several figures of Irish mythology who are often confused because the name is repeated in the genealogies.",
+  "His father is variously given as Aengus, Ogma or Elatha, and his mother was Ethniu of the Fomorians.",
+  "He ruled the united Tuatha Dé Danann and Fomorians for ten years before dying at the hand of his son Fiacha."
+ ],
+ "dyk": "According to the Dindsenchas, the name Delbaeth comes from Dolb-Aed, meaning \"enchanted fire\" or \"fire shape(d)\".",
+ "sections": {
+  "who": "<p>Delbáeth or Delbáed (Modern Irish Dealbhaoth or Dealbhaodh) is one of several figures from Irish mythology who are often confused because the name repeats in the mythological genealogies. He succeeded his grandfather Eochaid Ollathair, the Dagda, as High King of Ireland. According to the Dindsenchas, his name derives from Dolb-Aed, meaning \"enchanted fire\" or \"fire shape(d)\".</p>",
+  "family": "<p>His father is variously listed as Aengus or Ogma of the Tuatha Dé Danann, or Elatha of the Fomorians, and his mother was Ethniu of the Fomorians. His grandfather was Eochaid Ollathair, the Dagda.</p><p>Portions of Lebor Gabála Érenn identify him as the father of Brian, Iuchar and Iucharba, and say he was also called Tuirill Biccreo. In some traditions the goddess Eithne is his daughter. The Delbhna, an ancient Irish tribe, claimed to be his descendants.</p>",
+  "stories": "<p>Delbáeth ruled the united Tuatha Dé Danann and Fomorians for ten years, before dying at the hand of his son Fiacha.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>Delbáeth seems to be the same character as the thunder god Tuireann, because he was identified as Tuirill Biccreo, the father of Brian, Iuchar and Iucharba. The name is also given to Lugaid mac Tail after Lugaid lights an enchanted fire from which five streams burst. A different Delbáeth, Delbáeth Mac Neit, is identified in the same section of Lebor Gabála Érenn as the great-grandfather of Tuirill Biccreo.</p>"
+ },
+ "relations": [
+  [
+   "Aengus",
+   "parent",
+   "one version of his father",
+   "His father is variously listed as Aengus or Ogma of the Tuatha Dé Danann or Elatha of the Fomorians"
+  ],
+  [
+   "Ogma",
+   "parent",
+   "one version of his father",
+   "His father is variously listed as Aengus or Ogma of the Tuatha Dé Danann or Elatha of the Fomorians"
+  ],
+  [
+   "Fiacha",
+   "child",
+   "his killer",
+   "before dying at the hand of his son, Fiacha"
+  ],
+  [
+   "Eithne",
+   "child",
+   "in some traditions; not the wife of Cian",
+   "In some traditions the goddess Eithne is mentioned as his daughter."
+  ],
+  [
+   "Brian",
+   "child",
+   "Lebor Gabála Érenn; not the Irish high king",
+   "Portions of Lebor Gabála Érenn identify Delbáeth as the father of Brian, Iuchar, and Iucharba"
+  ],
+  [
+   "Iuchar",
+   "child",
+   "Lebor Gabála Érenn",
+   "Portions of Lebor Gabála Érenn identify Delbáeth as the father of Brian, Iuchar, and Iucharba"
+  ],
+  [
+   "Iucharba",
+   "child",
+   "Lebor Gabála Érenn",
+   "Portions of Lebor Gabála Érenn identify Delbáeth as the father of Brian, Iuchar, and Iucharba"
+  ],
+  [
+   "Tuireann",
+   "identified-with",
+   "the thunder god, through the name Tuirill Biccreo",
+   "Delbáeth seems to be the same character as the thunder god Tuireann"
+  ]
+ ],
+ "summary": "Delbáeth is one of several Irish figures of that name. He succeeded the Dagda as High King, ruled the united Tuatha Dé Danann and Fomorians for ten years and was killed by his son Fiacha. The genealogies give different fathers, and he may be the thunder god Tuireann.",
+ "notes": [
+  "The article calls him one of several figures confused through the repetition of the name; rank god is the editor's reading of a High King of the Tuatha Dé Danann line. Father is given in three versions. The Elatha and Ethniu parent ties are not drawn: the existing Elatha page makes Delbaeth his father (and also his son) and the existing Ethniu page makes Delbáeth her father, so both tell it the other way round and the checker flags a loop. They remain in the text and facts."
+ ]
+}

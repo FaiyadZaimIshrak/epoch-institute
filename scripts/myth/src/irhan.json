@@ -1,0 +1,67 @@
+{
+  "name": "Irḫan",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the Early Dynastic period; worship largely ends after the Ur III period",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Irḫan was a Mesopotamian god of the western branch of the Euphrates, pictured as snake-like.",
+  "info": "Irḫan was a Mesopotamian god who personified the western branch of the Euphrates, perhaps snake-like for the river's meanders, sparsely attested and sometimes confused with the snake god Nirah.",
+  "facts": {
+    "domains": "the western branch of the Euphrates (the river itself)",
+    "symbols": "snake-like features (presumed)",
+    "parents": "Lisin (An = Anum)",
+    "consorts": "",
+    "children": "Nisaba (a prayer from Kalhu)",
+    "centres": "Ur; a shrine in the Ešarra complex at Assur",
+    "equivalents": "Ea (a prayer to Nisaba); sometimes confused with Nirah"
+  },
+  "t": [
+    "Irḫan was the deified western branch of the Euphrates; the name could also mean the river itself.",
+    "His worship is sparsely attested, mainly at Ur in the Early Dynastic and Ur III periods.",
+    "Scholars debate whether he was a cosmogonic deity and whether he was confused with the snake god Nirah."
+  ],
+  "dyk": "A medical incantation prescribes drawing a picture of Irḫan with flour in order to cure rheumatism.",
+  "sections": {
+    "who": "<p>Irḫan was a Mesopotamian god who personified the western branch of the Euphrates, which in the first millennium BCE became its main course. The name could also refer to the river itself. The worship of Irḫan is sparsely attested, and many aspects of his character as a deity are uncertain. Two topics which remain debated are his association or confusion with the snake god Nirah, and his proposed cosmogonic role.</p><p>Irḫan was the Sumerian name of the western branch; in Akkadian it was called Araḫtu. Both names were most likely derived from the Semitic root 'rḫ, \"to go on route\". Araḫtu grew in importance in the first millennium BCE because the eastern branch became difficult to navigate. When understood as a deity he was a deification of the river, and snake-like characteristics were most likely ascribed to him, presumably in reference to the many meanders of the river. He was usually male, though sporadic references attribute the name to a female figure.</p><p>The name could be written syllabically (ir-ḫa-an) or simply as the logogram dMUŠ, which could also designate Ištaran, his messenger Nirah, Ninazu, Inshushinak of Susa and Tishpak of Eshnunna.</p>",
+    "family": "<p>The god list An = Anum makes Irḫan a son of Lisin. A prayer to Nisaba known from Kalhu refers to him as the father of this goddess and of the \"gods of the universe\", and identifies him with Ea. According to Wilfred G. Lambert, this genealogy appears to reflect \"a desire not to have Anu as Nisaba's father\"; her parentage is not consistent in other sources.</p><p>Irḫan was at times confused with Nirah, the messenger of Ištaran. The early history of the two is not fully understood. It has been proposed that their names were cognate, though not all accept a shared origin. Lambert assumed they were fully interchangeable and related the snakes depicted on kudurru, typically identified as Nirah, to Irḫan as well. One of the Early Dynastic Zame Hymns compares the incantation goddess Ningirima to Irḫan, presumably based on their shared connection with snakes and water, though it has also been proposed that the mention indicates that Murum, her cult centre, lay on the waterway he corresponded to. In the zi-pad3 litanies he sometimes appears alongside Ninkasi, Ezina (or Ašnan) and Šakkan.</p>",
+    "stories": "<p>Only a single reference to Irḫan is known from the Old Babylonian literary corpus: a small fragment of a myth in which he apparently drinks beer during a divine banquet.</p><p>Whether he was a cosmogonic deity is unresolved. Frans Wiggermann argues the evidence does not support it, with a possible exception being the pairing of Irḫan with Dur, a deity analogous to the cosmogonic mound Duku, in an offering list from Ur, and points out that An = Anum makes him a son of Lisin, which would not suit a cosmogonic deity. Lambert argued that he was one, interpreting the Kassite period personal name MUŠ-šar-ilāni, \"MUŠ is the king of the gods\", as referring to Irḫan as a theogonic figure.</p>",
+    "worship": "<p>Irḫan is attested in theophoric names from Early Dynastic and Ur III period Ur. In the latter period he was worshiped in this city during an annual festival of sowing. A temple dedicated to him is not directly attested, but a reference to a priest calling himself \"the doorman of Irḫan\" suggests that one may have existed, and a gudu priest of Irḫan is also attested. There is no direct evidence that he was actively worshiped outside Ur, though he appears in a text from Nippur in an unclear context, and a cylinder of Gudea invokes \"pure Irḫan of the Abzu\".</p><p>His cult apparently largely disappeared after the Ur III period. According to Frans Wiggermann, a shrine dedicated to him also existed in the Ešarra temple complex in Assur.</p>",
+    "depiction": "<p>A medical incantation prescribes drawing a picture of Irḫan with flour in order to cure rheumatism.</p>",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Lisin",
+      "parent",
+      "An = Anum",
+      "the god list An = Anum makes Irḫan a son of Lisin"
+    ],
+    [
+      "Nisaba",
+      "child",
+      "a prayer to Nisaba known from Kalhu",
+      "refers to Irḫan (dMUŠ) as father of this goddess"
+    ],
+    [
+      "Ea",
+      "identified-with",
+      "the same prayer to Nisaba",
+      "It also identifies him with Ea."
+    ],
+    [
+      "Ningirima",
+      "companion",
+      "compared to him in an Early Dynastic Zame Hymn",
+      "compares the incantation goddess Ningirima to Irḫan"
+    ]
+  ],
+  "summary": "Irḫan was a Mesopotamian god who personified the western branch of the Euphrates. His worship is sparsely attested, chiefly at Ur in the Early Dynastic and Ur III periods. Scholars debate whether he was a cosmogonic deity and how far he was confused with the snake god Nirah.",
+  "notes": [
+    "The article says the quote \"a desire not to have Anu as Nisaba's father\" is Lambert's; I kept it as his.",
+    "The article says Lambert and Wiggermann disagree on whether Irḫan was cosmogonic; both views are given."
+  ]
+}

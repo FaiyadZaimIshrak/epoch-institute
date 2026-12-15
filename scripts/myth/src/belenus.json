@@ -1,0 +1,67 @@
+{
+ "tradition": "celtic",
+ "region": "Europe",
+ "name": "Belenus",
+ "rank": "god",
+ "span": "attested from the 1st century BCE to the 4th century CE",
+ "start": -100,
+ "end": 400,
+ "circa": true,
+ "kids": true,
+ "kid": "Belenus was a Celtic god of healing and springs, worshipped from northern Italy to Britain.",
+ "info": "Belenus was a Celtic healing god known from about fifty inscriptions, worshipped above all at Aquileia in Italy and in Noricum, whom Roman sources identified with Apollo and linked to springs and oracles.",
+ "facts": {
+  "domains": "healing; springs and medicinal waters; protection of cities; oracles",
+  "symbols": "",
+  "parents": "",
+  "consorts": "possibly Belisama (speculation)",
+  "children": "",
+  "centres": "Aquileia; Noricum; Iulium Carnicum (Zuglio); Celeia; Aquae Borvonis (Bourbon-Lancy); Sainte-Sabine",
+  "equivalents": "Apollo (interpretatio romana); Irish Bel (speculated)"
+ },
+ "t": [
+  "His name appears in about fifty inscriptions, most of them at Aquileia.",
+  "Roman sources identified him with Apollo, especially where healing springs were involved.",
+  "Herodian says he was invoked as the city's protector during the siege of Aquileia."
+ ],
+ "dyk": "During the siege of Aquileia in 238, soldiers claimed to have seen Belenus appear in the air and fight for the city.",
+ "sections": {
+  "who": "<p>Belenus (Gaulish Belenos or Belinos) is an ancient Celtic healing god whose cult is attested across much of the Celtic-speaking world. His name appears in about 51 inscriptions, mostly at Aquileia in north-eastern Italy, the main centre of his cult, but also in Noricum, Gaul, Aquitania and Britain, and possibly Ireland. Roman sources and inscriptions commonly identify him with Apollo, especially at healing springs.</p><p>The meaning of the name is unclear. It was traditionally read as \"bright one\", which encouraged a solar interpretation, but scholars now doubt this. Other proposals link it to the henbane plant, to a word for \"spring\", or to a stem meaning \"strong\" (\"Master of Power\"). The cult appears to be older than the Roman period and may have been common to the Celtic peoples.</p>",
+  "family": "<p>No parents or children are named. Images sometimes show him beside a female figure that some scholars speculate to be the Gaulish deity Belisama. In Noricum he may also have been linked with an otherwise unknown goddess named Belestis, perhaps a goddess of nature and fertility, with two shrines at Podljubelj.</p>",
+  "stories": "",
+  "worship": "<p>Tertullian, about 200 CE, calls him the national god of Noricum. Herodian, about 240 CE, says he was Aquileia's patron god, and during the siege of 238 by Maximinus Thrax he was invoked as the city's protector; soldiers claimed to have seen him fighting in the air, as Apollo was said to defend Delphi. Sanctuaries are attested at Iulium Carnicum from the second half of the 1st century BCE, and an altar was found at Celeia. In Gaul he was worshipped at the healing springs of Bourbon-Lancy by the Aedui and at Sainte-Sabine, where pilgrims left stone images of swaddled infants. Ausonius mentions sanctuaries in Aquitania and a priest named Phoebicius, though Bernhard Maier suggests the name may there be a learned way of saying Apollo. Dedications to a Fons Beleni (\"Fountain of Belenos\") show a link to medicinal springs.</p>",
+  "depiction": "<p>A gem from Nîmes dedicated to Belenus shows an elderly figure adorned with star-like symbols. Little else about his imagery is given.</p>",
+  "legacy": "<p>The Irish Bel has been speculated to be linked to him, and Beltaine (\"Bel's Fires\") on 1 May with it, though this is a scholars' suggestion. The Slovenian healer Belin, recorded in the 19th century, may reflect his survival in folk belief. The minor planet 11284 Belenus is named after him, and the Gauls of the Asterix comics swear by Belenos and Toutatis.</p>"
+ },
+ "relations": [
+  [
+   "Apollo",
+   "identified-with",
+   "interpretatio romana",
+   "Belenus was commonly identified with Apollo through interpretatio romana"
+  ],
+  [
+   "Belisama",
+   "spouse",
+   "speculated by some scholars",
+   "Images of Belenus sometimes depict him alongside a female figure, which some scholars speculate to be the Gaulish deity Belisama."
+  ],
+  [
+   "Belestis",
+   "companion",
+   "in Noricum, possibly",
+   "Belenus may also have been associated with an otherwise unknown female deity named Belestis"
+  ],
+  [
+   "Bel",
+   "identified-with",
+   "speculated by some scholars",
+   "The Irish Bel has been speculated by some scholars to be linked to the god Belenus."
+  ]
+ ],
+ "summary": "Belenus was a Celtic healing god, known from about fifty inscriptions and centred on Aquileia and Noricum. he was identified with Apollo, and his cult was tied to springs, oracles and the protection of cities.",
+ "notes": [
+  "The article says \"some 51 inscriptions\" in one place and 6 more votive inscriptions elsewhere; I used the first figure as \"about fifty\".",
+  "Dates are from the writers Tertullian, Herodian and Ausonius and an inscription of the 1st century BCE; the article gives no overall span."
+ ]
+}

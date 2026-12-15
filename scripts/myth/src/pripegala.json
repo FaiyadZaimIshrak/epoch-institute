@@ -1,0 +1,54 @@
+{
+ "name": "Pripegala",
+ "tradition": "slavic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "mentioned in a letter of 1108",
+ "start": 1108,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Pripegala was a god of the Polabian Slavs, known only from a bishop's letter of 1108.",
+ "info": "Pripegala is a god of the Polabian Slavs, mentioned in a 1108 letter by the Magdeburg Bishop Adelgot, who describes his worship with human sacrifice and compares him to Priapus.",
+ "facts": {
+  "domains": "unclear; sacrifice of heads",
+  "symbols": "",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "the temple of Svarozhits-Radogost in Rethra (if Svarozhits is meant)",
+  "equivalents": "Svarozhits (Michał Łuczyński); Triglav (Aleksander Brückner)"
+ },
+ "t": [
+  "He is known only from a letter of 1108 calling for a battle against the pagan Veleti.",
+  "The letter says his worshippers sacrificed heads and called him victorious over Christ.",
+  "Scholars agree the name is distorted and have proposed several readings, such as Pribyglav."
+ ],
+ "dyk": "One reading of the name, from the Proto-Slavic stem for \"to increase\" and the word for \"head\", would mean \"let there be more heads\".",
+ "sections": {
+  "who": "<p>Pripegala is a god of the Polabian Slavs, mentioned in a 1108 letter by the Magdeburg Bishop Adelgot, calling for a battle against the pagan Veleti. Among the images of Slavic crimes and atrocities contained in the document was a description of the worship of a god named Pripegala, juxtaposed with the Greek Priapus.</p><p>There is general agreement that the notation Pripegala is distorted, and many scholars have proposed their own reading.</p>",
+  "family": "",
+  "stories": "",
+  "worship": "<p>The letter says that the most fanatical of the Slavs, whenever they wished to divert themselves at feasts, shouted that their Pripegala wanted heads, so sacrifices must be performed. After slaughtering Christians before the altars of their idolatry, they filled basins with human blood and, howling, said: \"Christ has been vanquished, the victorious Pripegala has triumphed\".</p><p>According to Michał Łuczyński, Pribyglav was an epithet or synonym of Svarozhits. This is supported by the fact that in the temple of Svarozhits-Radogost in Rethra, the main sanctuary of the Veleti, sacrifices of human heads were accepted: in 1066 the bishop of Mecklenburg John was sacrificed to him in this way.</p>",
+  "depiction": "",
+  "legacy": "<p>The contemporary transcript is read as Pribyglav or Pribyglov, from the Proto-Slavic stem *priby- \"to increase, to arrive\" and *golva \"head\", literally \"let there be more heads\", \"gainer of heads\". Michał Łuczyński reconstructs the Proto-Slavic form as *Pribyglovъ.</p><p>Aleksander Brückner first read the name as Przybychwał, from chwała \"praise, glory\", but eventually decided that Pripegala was a corrupted notation of the theonym Triglav. This reading is called incorrect, as there is no evidence that the Slavic p is written with a t in German records. Other researchers read it as Przypiekało, Připekal and similar forms, \"scorching sun\". According to the Serbian philologist Aleksandar Loma, the only attestation of this theonym from outside the Polabian area would be the Serbian village of Privina Glava.</p>"
+ },
+ "relations": [
+  [
+   "Svarozhits",
+   "identified-with",
+   "Michał Łuczyński",
+   "Pribyglav was an epithet or synonym of Svarozhits."
+  ],
+  [
+   "Triglav",
+   "identified-with",
+   "Aleksander Brückner, later rejected in the article",
+   "decided that Pripegala was a corrupted notation of the theonym Triglav"
+  ]
+ ],
+ "summary": "Pripegala is a god of the Polabian Slavs known from Bishop Adelgot's letter of 1108, which describes sacrifices of heads in his name. His name is distorted, and scholars read it as Pribyglav and link him to Svarozhits.",
+ "notes": [
+  "Marked kids false: the letter describes human sacrifice. No desc file. The article calls Brückner's Triglav reading incorrect; both are recorded."
+ ]
+}

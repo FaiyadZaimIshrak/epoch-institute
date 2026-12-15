@@ -2,7 +2,7 @@
 # Runs generator.html's buildPage() in headless Edge (slices of 40 pages: one page for all crashes the renderer)
 # behind its own local server, and writes each page keeping the existing file's BOM and CRLF line endings, so an
 # unchanged profile produces a byte-identical file. Usage:  powershell -File scripts\regen-profiles.ps1
-param([int]$Port = 8766)
+param([int]$Port = 8766, [int]$From = 0, [int]$To = 100000)   # -From: start at that profile (0-based, generator order: the gods come last)
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path $PSScriptRoot
 $edge = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"
@@ -63,21 +63,10 @@ try {
   for ($i = 0; $i -lt 40 -and -not $up; $i++) { Start-Sleep -Milliseconds 250; try { [void](Invoke-WebRequest "http://localhost:$Port/generator.html" -UseBasicParsing -TimeoutSec 2); $up = $true } catch {} }
   if (-not $up) { throw "local server on :$Port did not start" }
 
-  # slices of 40 pages, each in a job with a time limit, so a crashed renderer is killed and reported, not waited on
-  $parts = New-Object Collections.Generic.List[string]
-  for ($s = 0; $s -lt 2000; $s += 40) {
-    $j = Start-Job { param($edge, $url) & $edge --headless=new --disable-gpu --no-first-run --disable-sync --user-data-dir="$env:TEMP\edgeregen" --virtual-time-budget=120000 --dump-dom $url 2>$null | Out-String } -ArgumentList $edge, "http://localhost:$Port/__genpages.html?a=$s&b=$($s + 40)"
-    if (-not (Wait-Job $j -Timeout 300)) { Stop-Job $j; Get-CimInstance Win32_Process -Filter "name='msedge.exe'" | Where-Object { $_.CommandLine -match 'edgeregen' -and $_.CommandLine -notmatch '--type=' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }; throw "generation slice $s hung" }
-    $dom = Receive-Job $j; Remove-Job $j
-    if ($dom -notmatch '<pre id="out">DONE') { throw ("generation slice $s failed: " + $dom.Substring(0, [Math]::Min(500, $dom.Length))) }
-    $part = [regex]::Match($dom, '(?s)<pre id="out">DONE\s*(.*?)</pre>').Groups[1].Value.Trim()
-    if (-not $part) { break }
-    $parts.Add($part); Write-Host "generated slice $s"
-  }
-
-  # write the pages, keeping each existing file's BOM and line endings
-  $body = $parts -join "`n"
-  $n = 0; $written = 0
+  # write a slice's pages, keeping each existing file's BOM and line endings (each slice as it comes: the Mythology
+  # section's 6,000 gods, Dec 2026, would make one string of every page hundreds of MB)
+  $script:n = 0; $script:written = 0
+  function Write-Slice([string]$body) {
   foreach ($line in ($body -split "`n")) {
     $line = $line.Trim(); if (-not $line) { continue }
     $slug, $b64 = $line -split "`t", 2
@@ -93,11 +82,23 @@ try {
     }
     $html = $html -replace "`r`n", "`n"; if ($crlf) { $html = $html -replace "`n", "`r`n" }
     $bytes = (New-Object Text.UTF8Encoding($bom)).GetPreamble() + [Text.Encoding]::UTF8.GetBytes($html)
-    if (-not (Test-Path $path) -or [Convert]::ToBase64String([IO.File]::ReadAllBytes($path)) -ne [Convert]::ToBase64String($bytes)) { [IO.File]::WriteAllBytes($path, $bytes); $written++ }
-    $n++
+    if (-not (Test-Path $path) -or [Convert]::ToBase64String([IO.File]::ReadAllBytes($path)) -ne [Convert]::ToBase64String($bytes)) { [IO.File]::WriteAllBytes($path, $bytes); $script:written++ }
+    $script:n++
   }
+  }
+  # slices of 40 pages, each in a job with a time limit, so a crashed renderer is killed and reported, not waited on
+  for ($s = $From; $s -lt $To; $s += 40) {
+    $j = Start-Job { param($edge, $url) & $edge --headless=new --disable-gpu --no-first-run --disable-sync --user-data-dir="$env:TEMP\edgeregen" --virtual-time-budget=120000 --dump-dom $url 2>$null | Out-String } -ArgumentList $edge, "http://localhost:$Port/__genpages.html?a=$s&b=$($s + 40)"
+    if (-not (Wait-Job $j -Timeout 300)) { Stop-Job $j; Get-CimInstance Win32_Process -Filter "name='msedge.exe'" | Where-Object { $_.CommandLine -match 'edgeregen' -and $_.CommandLine -notmatch '--type=' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }; throw "generation slice $s hung" }
+    $dom = Receive-Job $j; Remove-Job $j
+    if ($dom -notmatch '<pre id="out">DONE') { throw ("generation slice $s failed: " + $dom.Substring(0, [Math]::Min(500, $dom.Length))) }
+    $part = [regex]::Match($dom, '(?s)<pre id="out">DONE\s*(.*?)</pre>').Groups[1].Value.Trim()
+    if (-not $part) { break }
+    Write-Slice $part; Write-Host "generated slice $s"
+  }
+
   "pages generated: $n  written (changed): $written"
-  if ($n -lt 300) { throw "only $n pages came back: check generator.html" }
+  if ($From -eq 0 -and $n -lt 300) { throw "only $n pages came back: check generator.html" }
 } finally {
   Stop-Job $server -ErrorAction SilentlyContinue; Remove-Job $server -Force -ErrorAction SilentlyContinue
   Get-CimInstance Win32_Process -Filter "name='msedge.exe'" | Where-Object { $_.CommandLine -match 'edgeregen' -and $_.CommandLine -notmatch '--type=' } | ForEach-Object { try { Stop-Process -Id $_.ProcessId -Force -ErrorAction Stop } catch {} }

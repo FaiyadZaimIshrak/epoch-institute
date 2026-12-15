@@ -3,7 +3,7 @@
 // sign of the culture where one is well attested (a script's letter or character, the Đông Sơn drums' central star, a
 // dolmen) in #E8C97A, otherwise its initial in Crimson Pro bold. Drawn on a canvas in headless Edge (real script shaping
 // and the system's fonts for CJK, Hangul and Cyrillic); writes logos-src/<name>.png, then run scripts/resize-logos.ps1.
-//   node scripts/kinds/make-emblems.js [--sheet=file.png] [name …]   (no names: every row of EMBLEMS)
+//   node scripts/kinds/make-emblems.js [--sheet=file.png] [name …]   (no names: every row of EMBLEMS; name=glyph draws that glyph)
 const fs = require('fs'), path = require('path');
 const R = path.join(__dirname, '..', '..');
 const EMBLEMS = [
@@ -153,7 +153,7 @@ const argv = process.argv.slice(2), sheet = (argv.find(a => a.startsWith('--shee
 // --initial: a name not in EMBLEMS gets the monogram of its first distinctive word (the Kingdom of Kano: K), as the
 // state profiles without a flag or arms have had since Oct 2026
 const initial = argv.includes('--initial'), GEN = /^(kingdom|empire|of|the|sultanate|republic|duchy|county|principality|emirate|khanate|dynasty|state|city|confederation|federation|union|commonwealth|grand|holy|free|first|second|new|and|united|states|province|colony|protectorate|mandate|territory|north|south|east|west|upper|lower|great|ancient|old|later|early|northern|southern|eastern|western|el|la|de|al|colonial|mandatory|socialist|federal|oriental|islamic|hellenic)$/i;
-const only = argv.filter(a => !a.startsWith('--')), rows = only.length ? only.map(n => EMBLEMS.find(r => r[0] === n) || (initial ? [n, (n.split(/[\s(-]+/).find(w => w && !GEN.test(w)) || n)[0].toUpperCase()] : null)) : EMBLEMS;
+const only = argv.filter(a => !a.startsWith('--')), rows = only.length ? only.map(n => (/^[^=]+=[^=]+$/.test(n) ? n.split('=') : null) || EMBLEMS.find(r => r[0] === n) || (initial ? [n, (n.split(/[\s(-]+/).find(w => w && !GEN.test(w)) || n)[0].toUpperCase()] : null)) : EMBLEMS;
 if (rows.some(r => !r)) { console.error('unknown name among: ' + only.join(', ') + ' (pass --initial for a monogram)'); process.exit(1); }
 const font64 = f => fs.readFileSync(path.join(R, 'fonts', f)).toString('base64');
 const PAGE = `<!doctype html><meta charset="utf-8"><style>

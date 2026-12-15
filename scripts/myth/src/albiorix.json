@@ -1,0 +1,47 @@
+{
+ "name": "Albiorix",
+ "tradition": "celtic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Albiorix was a Gaulish god linked to the war god Mars, and a moon of Saturn is named after him.",
+ "info": "Albiorix was a Gaulish deity often associated with the god Mars, whose cult was known in Haute-Provence and in the Alps, and after whom a moon of Saturn is named.",
+ "facts": {
+  "domains": "",
+  "symbols": "",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "Haute-Provence; the Alps",
+  "equivalents": "Mars"
+ },
+ "t": [
+  "Albiorix is often associated with Mars.",
+  "Scholars disagree whether he was a deity of his own or Mars joined to a local name."
+ ],
+ "dyk": "One of the moons of Saturn is named after Albiorix.",
+ "sections": {
+  "who": "<p>Albiorix is a deity often associated with the god Mars. His cult was known in Haute-Provence and in the Alps. Scholars disagree whether he was an individual deity or one connected with Mars through syncretism and interpretatio.</p>",
+  "family": "",
+  "stories": "",
+  "worship": "<p>The cult of this deity was known in the Haute-Provence and in the Alps. The Corpus Inscriptionum Latinarum includes an inscription naming the deity as ALBIORICE. The name is also found joined to Mars on fragments of vases, where the words MARTI and ALBIORIGI appear.</p>",
+  "depiction": "",
+  "legacy": "<p>The name of one of the moons of Saturn was taken from this deity.</p>"
+ },
+ "relations": [
+  [
+   "Mars",
+   "identified-with",
+   "syncretism or interpretatio, disputed",
+   "Albiorix is a deity often associated with the god Mars."
+  ]
+ ],
+ "summary": "Albiorix was a Gaulish deity often associated with Mars, with a cult known in Haute-Provence and the Alps. Scholars disagree whether he was a god of his own or Mars under a local name. A moon of Saturn bears his name.",
+ "notes": [
+  "Very thin article. It says the name is \"based on connection with the deity Mars\", which sits oddly with the dispute it then reports; I printed only the dispute. No desc file."
+ ]
+}

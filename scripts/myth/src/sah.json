@@ -1,0 +1,54 @@
+{
+ "name": "Sah",
+ "tradition": "egyptian",
+ "rank": "god",
+ "region": "Egypt & North Africa",
+ "span": "attested in the Old Kingdom Pyramid Texts",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Sah was the Egyptian god of the stars of Orion, called the Father of Gods.",
+ "info": "Sah was an Egyptian god who stood for a constellation covering the stars of Orion and Lepus, called \"the Father of Gods\" in the Old Kingdom Pyramid Texts, with the star goddess Sopdet as consort.",
+ "facts": {
+  "symbols": "",
+  "parents": "",
+  "consorts": "Sopdet (Sothis)",
+  "children": "",
+  "centres": "",
+  "equivalents": "associated with Osiris",
+  "domains": "the constellation of Orion and Lepus"
+ },
+ "t": [
+  "Sah was the god of a constellation that included the stars of Orion and Lepus.",
+  "The Pyramid Texts often call him \"the Father of Gods\", and the pharaoh was thought to travel to Orion after death.",
+  "His consort was Sopdet, the goddess of the star Sirius."
+ ],
+ "dyk": "The pharaoh was thought to travel to Orion after his death.",
+ "sections": {
+  "who": "<p>Sah (sꜣḥ) was a god of ancient Egyptian religion who represented a constellation covering the stars of Orion and Lepus, as well as stars in some neighbouring modern constellations. He was frequently called \"the Father of Gods\" in the Old Kingdom Pyramid Texts.</p>",
+  "family": "<p>His consort was Sopdet, known by the Greek name Sothis, the goddess of the star Sirius.</p>",
+  "stories": "<p>The pharaoh was thought to travel to Orion after his death.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>Sah came to be associated with a more important deity, Osiris, and Sopdet with Osiris's consort Isis.</p>"
+ },
+ "relations": [
+  [
+   "Sopdet",
+   "spouse",
+   "",
+   "His consort was Sopdet known by the ancient Greek name as Sothis"
+  ],
+  [
+   "Osiris",
+   "identified-with",
+   "came to be associated with",
+   "Sah came to be associated with a more important deity, Osiris"
+  ]
+ ],
+ "summary": "Sah was an Egyptian god of the constellation containing the stars of Orion and Lepus, called \"the Father of Gods\" in the Pyramid Texts. His consort was Sopdet, the goddess of Sirius, and he later came to be associated with Osiris.",
+ "notes": [
+  "The article says \"associated with\" Osiris, drawn as identified-with with that version."
+ ]
+}

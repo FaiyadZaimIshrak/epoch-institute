@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Heimdall in Norse and Germanic Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Heimdall is a god of Norse mythology, the son of Odin and nine mothers, who keeps watch for invaders and the onset of Ragnarök from Himinbjörg, where the…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Heimdall in Norse and Germanic Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Heimdall is a god of Norse mythology, the son of Odin and nine mothers, who keeps watch for invaders and the onset of Ragnarök from Himinbjörg, where the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/heimdall">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/heimdall">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Heimdall"}]},{"@type":"Article","headline":"Heimdall","description":"Heimdall is a god of Norse mythology, the son of Odin and nine mothers, who keeps watch for invaders and the onset of Ragnarök from Himinbjörg, where the…","url":"https://the-epoch-institute.org/god/heimdall","mainEntityOfPage":"https://the-epoch-institute.org/god/heimdall","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Heimdall","sameAs":["https://en.wikipedia.org/wiki/Heimdall","https://www.wikidata.org/wiki/Q131196"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Heimdall</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-H.png" alt="Heimdall" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">God · <a href="/mythology/norse-and-germanic-mythology">Norse and Germanic mythology</a></p>
+        <h1 class="profile-detail-name">Heimdall</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">attested in verse and prose of the 10th to 13th centuries; a runic inscription of the 10th to 12th centuries</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">watching over the gods; foresight; keen sight and hearing; the origin of social classes; borders</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">the horn Gjallarhorn; the horse Gulltoppr; golden teeth; a sword called 'head'; the ram</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">Odin and the Nine Sisters (Nine Mothers)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Himinbjörg, near the bridge Bifröst</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Rígr; Hallinskiði; Gullintanni; Vindlér or Vindhlér</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Heimdall is the son of nine mothers and keeps watch from Himinbjörg, where the burning rainbow bridge Bifröst meets the sky.</li><li>He needs less sleep than a bird, sees at night as well as by day, and can hear grass grow and wool grow on sheep.</li><li>He and Loki are foretold to kill one another at Ragnarök, after Heimdall blows Gjallarhorn.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In the poem Rígsþula, Heimdall, calling himself Rígr, walks among couples, sleeps between them and so, from the births that follow, the different classes of humanity arise.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Heimdall (Old Norse Heimdallr) is a god in Norse mythology. He is the son of Odin and the Nine Sisters, and he keeps watch for invaders and the onset of Ragnarök from his dwelling Himinbjörg, where the burning rainbow bridge Bifröst meets the sky. He possesses foreknowledge and keen senses, particularly eyesight and hearing. In Gylfaginning he is called 'the white As', 'great and holy', and the watchman of the gods, who sits on the edge of heaven to guard Bifröst from the berg jötnar. He is golden-toothed, and in the sources 'the head is called his sword'. He is also known as Rig, Hallinskiði, Gullintanni and Vindlér or Vindhlér. He is attested in the Poetic Edda, the Prose Edda and Heimskringla, in skaldic poetry and likely on a runic spindle-whorl found in England; only two lines of the poem about him, Heimdalargaldr, survive.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>Heimdall is the son of Odin and the Nine Sisters, and several sources say he was born of nine mothers: in Gylfaginning nine maidens, all sisters, gave birth to him, and in Húsdrápa he is 'son of eight mothers plus one'. Various scholars have taken the nine mothers as the Nine Daughters of Ægir and Rán, personifications of waves, which would make Heimdall a deity born from the sea. Völuspá hin skamma, if it describes Heimdall, says he was born 'at the edge of the world' in 'days of yore'. In Völuspá humanity is called 'Heimdall's sons', which is otherwise unattested.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 158" width="416" height="158" role="group" aria-label="Relations of Heimdall"><path class="pt-l" d="M168 65C199 65 199 49 230 49"/><path class="pt-l" d="M168 125C199 125 199 49 230 49"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">other accounts</text><a class="pt-p" href="/god/odin" data-id="odin"><title>Odin</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Odin</text></a><text class="pt-v" x="0" y="105">after also called Nine Mothers; possibly the daughters of Ægir and Rán (scholarly view)</text><g class="pt-p pt-x" data-id="n:nine sisters"><title>Nine Sisters</title><rect x="0" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="129">Nine Sisters</text></g><text class="pt-h" x="230" y="18">Heimdall</text><a class="pt-p pt-me" href="/god/heimdall" data-id="heimdall"><title>Heimdall</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Heimdall</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/loki">Loki<span>Rival of, after foretold to kill one another at Ragnarök</span></a><a href="/god/rig">Ríg<span>Identified with, after the prose introduction to Rígsþula</span></a></p></div><details class="pt-all"><summary>All 3 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Parent</span> <a href="/god/odin">Odin</a><q>He is the son of Odin and the Nine Sisters</q></li><li><span class="pt-all-w">Parent</span> Nine Sisters <span class="pt-all-v">after also called Nine Mothers; possibly the daughters of Ægir and Rán (scholarly view)</span><q>He is the son of Odin and the Nine Sisters</q></li><li><span class="pt-all-w">Rival</span> <a href="/god/loki">Loki</a> <span class="pt-all-v">after foretold to kill one another at Ragnarök</span><q>they are foretold to kill one another during the events of Ragnarök</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In Þrymskviða Heimdall, 'the whitest of the gods' with foresight like the Vanir, advises the gods to dress Thor as a bride to win back his hammer from the jötnar. In Lokasenna he tells Loki that he is drunk and witless, and Loki answers that Heimdall must always have a muddy back as the gods' watchman. In Skáldskaparmál he and Loki, in the shape of seals, vie for the necklace Brísingamen at Singasteinn, and Heimdall recovers it for Freyja. In Rígsþula, in a prose introduction that says people tell it 'in the old stories', Heimdall, calling himself Rígr, goes along a seashore and visits couples, spending three nights between them, and from the wives come the classes of humanity; later he teaches a warrior's son runes and names him Rígr.</p><p>At Ragnarök, after the gods' enemies gather at Vígríðr, Heimdall will stand and blow Gjallarhorn, and the gods will assemble at the thing. At the end of the battle he will face Loki, and they will kill one another. In Völuspá a stanza that mentions Heimdall's 'hearing' or 'horn' (translations differ) in a well has been read as saying that Heimdall, like Odin, gave up a body part there, his ear.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>The Saltfleetby spindle-whorl, found in eastern England in 2010 and dated to the 10th to 12th centuries, bears a Younger Fuþark inscription that likely records a charm asking for help from Odin, Heimdallr and Þalfa. The religion of its writer is debated: invoking Germanic gods need not exclude Christianity, but the inscription may attest to Old Nordic religion continuing in some English communities after Christianity was established. In Ynglinga saga Heimdall is placed at Himinbjörg among the euhemerised gods whom Odin gave dwellings.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>A figure holding a large horn to his lips and clasping a sword at his hip appears on a stone cross from the Isle of Man, which some scholars theorise shows Heimdall with Gjallarhorn. The Gosforth Cross in Cumbria, of the 9th or 10th century, shows a figure holding a horn and a long object, spear or sword, standing before two open-mouthed beasts, often theorised as Heimdall with Gjallarhorn.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>Scholars find Heimdall's attestations enigmatic. He is associated with boundaries and liminal places: Gylfaginning has him guard the border of the gods' land, and Heimdall meets humankind at a coast. He is also associated with rams: his name appears twice as a word for 'ram' in Skáldskaparmál, and his sword is called 'head'. Georges Dumézil proposed that the ninth wave, the 'ram' of the eight 'ewes' before it, explains both his birth and the ram. Heimdall appears in Marvel's films, played by Idris Elba, and in the Age of Mythology and God of War Ragnarök games, and a crater on Callisto is named after him.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Heimdall is the watchman of the Norse gods, a son of Odin and nine mothers, who guards the rainbow bridge Bifröst, sees and hears extremely well, and will sound Gjallarhorn at Ragnarök. He is also told as the father of the classes of humanity, and as the foe of Loki.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Norse and Germanic mythology</p><p class="pt-more"><a href="/mythology/norse-and-germanic-mythology">Norse and Germanic mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Heimdall",slug="heimdall",url="https://the-epoch-institute.org/god/heimdall";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Heimdall on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/heimdall #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/heimdall"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Heimdall",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Heimdall",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

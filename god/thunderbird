@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Thunderbird in Native North American mythologies</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The thunderbird is a birdlike spirit of North American Indigenous peoples' history and culture, a supernatural being of power and strength, widely linked…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Thunderbird in Native North American mythologies">
+<meta property="og:description" content="The thunderbird is a birdlike spirit of North American Indigenous peoples' history and culture, a supernatural being of power and strength, widely linked…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/thunderbird">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/thunderbird">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Thunderbird"}]},{"@type":"Article","headline":"Thunderbird","description":"The thunderbird is a birdlike spirit of North American Indigenous peoples' history and culture, a supernatural being of power and strength, widely linked…","url":"https://the-epoch-institute.org/god/thunderbird","mainEntityOfPage":"https://the-epoch-institute.org/god/thunderbird","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Thunderbird","sameAs":["https://en.wikipedia.org/wiki/Thunderbird_(mythology)","https://www.wikidata.org/wiki/Q264471"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Thunderbird</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-T.png" alt="Thunderbird" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Divine being · <a href="/mythology/native-north-american-mythologies">Native North American mythologies</a></p>
+        <h1 class="profile-detail-name">Thunderbird</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">depictions found dating to the past 4,000 years</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">thunder; lightning; rain and hail; the upper world</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">bird of prey; spreadeagled or X-shaped bird; flapping wings; flashing eyes</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Twin Bluffs, Wisconsin (petroglyphs)</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The thunderbird is a birdlike spirit of Native North American traditions, a being of power and strength.</li><li>In Algonquian tellings it makes thunder with its wings and lightning with its eyes, and fights the underworld creatures.</li><li>Indigenous traditions hold that it is a spirit, not a physical animal.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In Ojibwe tellings the thunderbirds were created by Nanabozho to fight the underwater spirits, and they migrated south in the fall after the end of those spirits' most dangerous season.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>The thunderbird is a mythological birdlike spirit in North American Indigenous peoples' history and culture, considered a supernatural being of power and strength. It appears often in the art, songs and oral histories of many Pacific Northwest Coast cultures, and in various forms among some peoples of the American Southwest, the East Coast, the Great Lakes and the Great Plains. Thunderbirds are generally shown as birds of prey, or as hybrids of humans and birds, and are often viewed as protectors that sometimes intervene on people's behalf but expect veneration, prayers and gifts. Indigenous traditions hold that the Thunderbird is not a physical entity but a spirit.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In the Ojibwe version the thunderbirds were created by Nanabozho to fight the underwater spirits. Among the Menominee they are messengers of the Great Sun himself.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 416 98" width="416" height="98" role="group" aria-label="Relations of Thunderbird"><path class="pt-l pt-made" d="M168 65C199 65 199 49 230 49"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after Ojibwe</text><a class="pt-p" href="/god/nanabozho" data-id="nanabozho"><title>Nanabozho</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Nanabozho</text><text class="pt-d" x="160" y="69" text-anchor="end">made by</text></a><text class="pt-h" x="230" y="18">Thunderbird</text><a class="pt-p pt-me" href="/god/thunderbird" data-id="thunderbird"><title>Thunderbird</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Thunderbird</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/underwater-panther">Underwater panther<span>Rival of, after Algonquian</span></a><span class="pt-chip">Misikinubik<span>Rival of, after Menominee</span></span><span class="pt-chip">Whale<span>Rival of, after Pacific coast</span></span><span class="pt-chip">Great Sun<span>Served, after Menominee</span></span></p></div><details class="pt-all"><summary>All 5 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Made by</span> <a href="/god/nanabozho">Nanabozho</a> <span class="pt-all-v">after Ojibwe</span><q>the thunderbirds were created by Nanabozho to fight the underwater spirits</q></li><li><span class="pt-all-w">Rival</span> <a href="/god/underwater-panther">Underwater panther</a> <span class="pt-all-v">after Algonquian</span><q>the thunderbird controls the upper world while the underworld is governed by the underwater panther or Great Horned Serpent</q></li><li><span class="pt-all-w">Rival</span> Misikinubik <span class="pt-all-v">after Menominee</span><q>They continually fight the great horned snakes (the Misikinubik)</q></li><li><span class="pt-all-w">Rival</span> Whale <span class="pt-all-v">after Pacific coast</span><q>Stories about the struggle between the Thunderbird and Whale</q></li><li><span class="pt-all-w">Served</span> Great Sun <span class="pt-all-v">after Menominee</span><q>They are messengers of the Great Sun himself.</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In Algonquian tellings the thunderbird makes thunder by flapping its wings and lightning by flashing its eyes, and controls the upper world, while the underworld is governed by the underwater panther or Great Horned Serpent; it casts lightning bolts at the underworld creatures. The Iroquois also tell of lightning from its eyes.</p><p>In the Ojibwe version the thunderbirds also punished humans who broke moral rules, and lived in the four directions, arriving with the other birds in the spring. In Menominee folklore they live on a far-western mountain that floats, control the rain and hail, delight in fighting, and continually fight the great horned snakes, the Misikinubik, to keep them from overrunning the earth and devouring humankind. In the Ho-Chunk tradition a man who has a vision of a thunderbird during a solitary fast will become a war chief of the people. The Arikara tale The Boy Who Befriended the Thunderbirds, and the Serpent, transcribed by George Amos Dorsey, tells how a boy named Antelope-Carrier finds a nest of four young thunderbirds, and their mother tells him that a two-headed Serpent comes out of the lake to eat the young. Pacific coast peoples have traditionally told stories of the struggle between the Thunderbird and Whale, which studies have tried to link with the Cascadia earthquake of 1700.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Many circular features of the North American landscape are called thunderbird nests, a term that has passed from Indigenous languages into archaeological usage. One 80-year-old man of the Hole River Reserve told the archaeologist Patrick H. Carmichael that the Thunderbird built the nests, since no man has the power to lift those great stones. Some nests are doughnut-shaped stone rings; others are large pits, which the Pikangikum First Nation elders describe in Whitefeather Forest and say were harmed by clear-cutting.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>Thunderbirds are depicted as a spreadeagled bird with wings horizontal and head in profile, or, quite commonly, with the head facing forward so that the whole forms an X. A headless X-shaped thunderbird appears on an Ojibwe midewiwin disc dated to 1250 to 1400 CE. Sites with depictions have been found dating to the past 4,000 years; petroglyphs near Twin Bluffs, Wisconsin, are in a shelter probably used from about 250 BCE to 1500 CE.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The name has also been applied to alleged undiscovered animals reported over North America, a use the scientific community widely dismisses, while Indigenous traditions regard the Thunderbird as a spirit. Adrienne Mayor and Tom Holland have suggested a secular origin in unrecorded finds of pterosaur fossils, and Paulette Steeves suggests the oral tradition describes memories of the extinct bird of prey Teratornis. The thunderbird is the name and symbol of many things, among them the shoulder insignia of the 45th Infantry Division, the cap badge of the Canadian Forces Military Police and the US Air Force's air demonstration team.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The thunderbird is a birdlike spirit of many Native North American peoples, a being of power linked with thunder, lightning and storms. Traditions differ by nation: Algonquian peoples tell of its fights with underworld creatures, and Indigenous traditions hold it to be a spirit, not an animal.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Native North American mythologies</p><p class="pt-more"><a href="/mythology/native-north-american-mythologies">Native North American mythologies: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Thunderbird",slug="thunderbird",url="https://the-epoch-institute.org/god/thunderbird";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Thunderbird on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/thunderbird #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/thunderbird"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Thunderbird",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Thunderbird",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

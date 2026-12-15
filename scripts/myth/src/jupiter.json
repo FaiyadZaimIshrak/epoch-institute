@@ -1,0 +1,49 @@
+{
+ "name": "Jupiter",
+ "tradition": "roman",
+ "rank": "god",
+ "region": "Europe",
+ "span": "Capitoline temple inaugurated 509 BCE; chief god of Roman state religion until Christianity became dominant",
+ "start": -509,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Jupiter was the Roman king of the gods, who ruled the sky and threw thunderbolts.",
+ "info": "Jupiter, also called Jove, is the Roman god of the sky and thunder and king of the gods, chief deity of the Roman state religion and counterpart of the Greek Zeus.",
+ "facts": {
+  "domains": "sky; thunder and lightning; oaths and good faith; state authority; weather",
+  "symbols": "thunderbolt; eagle; oak; white ox",
+  "parents": "Saturn and Ops (in the Greek-influenced tradition); at Praeneste, Fortuna Primigenia",
+  "consorts": "Juno",
+  "children": "Fortuna Primigenia (in a Praeneste inscription)",
+  "centres": "Temple of Jupiter Optimus Maximus on the Capitoline Hill; Mons Albanus (Iuppiter Latiaris)",
+  "equivalents": "Zeus (Greek); Tinia (Etruscan); Diespiter (Italic)"
+ },
+ "t": [
+  "Jupiter was the chief god of the Roman state, and the consuls swore their oaths of office in his name.",
+  "With Juno and Minerva he formed the Capitoline Triad, worshipped in the great temple on the Capitoline Hill.",
+  "More fixed holidays of the Republican calendar were devoted to him than to any other god."
+ ],
+ "dyk": "Priests of Jupiter had strange rules: the Flamen Dialis could take off his clothes or his pointed hat only under a roof, so as not to be naked under the eyes of the sky.",
+ "sections": {
+  "who": "<p>In ancient Roman religion Jupiter, also known as Jove, is the god of the sky and thunder and king of the gods. His name comes from Proto-Italic words for day or sky and father, so it means sky father. He was the chief deity of the Roman state religion throughout the Republican and Imperial eras, until Christianity became dominant. His thunderbolt and his sacred animal, the eagle, were often combined on coins and in army standards, and his sacred tree was the oak. As the sky god he was a divine witness to oaths. The Romans regarded him as the equivalent of the Greek Zeus.</p>",
+  "family": "<p>In the Greek-influenced tradition Jupiter was the brother of Neptune and Pluto, and each presided over one realm: the sky, the waters and the underworld. At Praeneste a statue showed him as the twin of Juno, nursed by Fortuna Primigenia, though a second inscription calls Fortuna his first-born child. One scholar sees this contradiction as the trace of successive cultural phases. The Latins considered Saturn his predecessor, and Jupiter's replacement of Saturn was not seen as violent or hostile.</p>",
+  "stories": "<p>A leading line of scholarship holds that early Rome lacked a body of myths, or that it was hidden by Greek influence. Latin writers then told the myths of Zeus under the name Jupiter. In Ovid's story, King Numa captured Picus and Faunus by making them drunk and so called Jupiter down to the Aventine, where the god taught him how to avert lightning with an onion bulb, hairs and a fish, and then sent a shield, the ancile, from heaven. King Tullus Hostilius, who despised religion, tried a secret rite from Numa to summon Jupiter, performed it wrongly and was killed by a lightning bolt that burned down his house. An eagle that took the hat of Tarquin the Elder was read by his wife Tanaquil as a sign that he would be king. Jupiter also pursued the water goddess Juturna, and tore out the tongue of the nymph Larunda, who had warned her.</p>",
+  "worship": "<p>The Temple of Jupiter Optimus Maximus on the Capitoline Hill was begun, according to tradition, by Tarquinius Priscus, finished by the last king and inaugurated on 13 September 509 BCE. Consuls swore their oath of office in Jupiter's name and sacrificed a white ox with gilded horns. He was served by the Flamen Dialis, highest of the flamines, and his wife the Flaminica Dialis. Ides of each month were sacred to him, with a white lamb led to the Capitol. Augurs interpreted his will, and the fetials worked under Jupiter Lapis as divine defender of good faith. Wine festivals were his, including the Vinalia on 23 April and 19 August and the Meditrinalia on 11 October. The oldest known cult was that of Iuppiter Latiaris on the Mons Albanus.</p>",
+  "depiction": "<p>His image on the Capitol wore the regalia of Rome's old kings and the highest consular and Imperial honours, and stood in a temple topped by four horses drawing a quadriga with Jupiter as charioteer. On festival days its face was painted red. The thunderbolt and the eagle together stand for the god on Greek and Roman coins.</p>",
+  "legacy": "<p>The Romans identified him with Zeus, and Latin literature and art adapted the myths and images of Zeus under his name. Tinia is usually regarded as his Etruscan counterpart. The Capitoline Triad of Jupiter, Juno and Minerva was introduced to Rome by the Tarquins. When Hadrian built Aelia Capitolina on the site of Jerusalem, a temple to Jupiter Capitolinus replaced the destroyed Temple.</p>"
+ },
+ "relations": [
+  ["Neptune", "sibling", "Greek-influenced tradition", "Jupiter was the brother of Neptune and Pluto"],
+  ["Pluto", "sibling", "Greek-influenced tradition", "Jupiter was the brother of Neptune and Pluto"],
+  ["Juno", "sibling", "Praeneste statue", "Jupiter is depicted as the twin of Juno in a statue at Praeneste"],
+  ["Juno", "spouse", "", "the sovereign god and his paredra Juno"],
+  ["Fortuna Primigenia", "parent", "Praeneste", "the sovereign god and his paredra Juno have a mother who is the primordial goddess Fortuna Primigenia"],
+  ["Fortuna Primigenia", "child", "a Praeneste inscription", "Fortuna Primigenia was Jupiter's first-born child"],
+  ["Zeus", "identified-with", "", "The Romans regarded Jupiter as the equivalent of the Greek Zeus"],
+  ["Tinia", "identified-with", "Etruscan", "Tinia is usually regarded as his Etruscan counterpart"],
+  ["Diespiter", "identified-with", "Italic", "The Italic Diespiter was also a sky god who manifested himself in the daylight, usually identified with Jupiter"]
+ ],
+ "summary": "Jupiter is the Roman god of the sky and thunder and king of the gods, chief deity of the Roman state. His great temple stood on the Capitoline Hill, where he shared worship with Juno and Minerva, and oaths, treaties and many festivals were placed under his protection.",
+ "notes": ["The article gives two versions at Praeneste: Jupiter and Juno nursed by Fortuna Primigenia, and an inscription calling Fortuna Jupiter's first-born child. Both are listed.", "The article gives no parents for Jupiter in his own page (his father Saturn is told in the Saturn article and the Greek-influenced tradition), so no parent tie to Saturn is drawn here.", "The article's section on Regifugium and the major epithets is empty in the saved copy."]
+}

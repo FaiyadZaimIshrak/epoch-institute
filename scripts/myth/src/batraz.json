@@ -1,0 +1,79 @@
+{
+  "name": "Batraz",
+  "tradition": "armenian",
+  "rank": "hero",
+  "region": "Ancient Near East",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": false,
+  "kid": "Batraz is a fiery hero of the Ossetian Nart sagas, born from his father's back.",
+  "info": "Batraz is a central character in the North Caucasian myths known as the Nart sagas, the son of Khamis and a sea-nymph, born glowing hot and tempered in the sea, with a link to iron and thunderstorms.",
+  "facts": {
+    "domains": "iron; thunderstorms; lightning; vengeance",
+    "symbols": "a sword that creates lightning",
+    "parents": "Khamis and a sea-nymph (in Circassian versions the frog-like Lady Isp)",
+    "consorts": "",
+    "children": "",
+    "centres": "the sanctuaries Rekom, Tarandželoz and Mykalgabyrtæ (formed by God's tears at his death)",
+    "equivalents": "Prometheus; Artavazd; Amirani; compared with Indra"
+  },
+  "t": [
+    "He is born from a cyst on his father Khamis's back, glowing hot.",
+    "The smith-god Kurdalægon heated and quenched him to give him his powers.",
+    "His death moved God to weep three tears that formed three Ossetian sanctuaries."
+  ],
+  "dyk": "His story of being heated to white heat and plunged into the sea has been read as a reference to quenching steel.",
+  "sections": {
+    "who": "<p>Batraz, also Batradz, Batyradz or Pataraz, is a central character in the North Caucasian myths known as the Nart sagas, the folklore of the peoples of the North Caucasus. In the Ossetian sagas he lives in the sky, summons lightning bolts to aid the Narts and represents iron. Most of his stories were collected in Ossetia.</p>",
+    "family": "<p>Batraz is the son of Khamis, whose wife was a sea-nymph or water-sprite: in Ossetian variants a daughter of the sea-god Donbettyr, sometimes named Bisenon of the Bisenta clan, and in Circassian versions the frog-like Lady Isp. After the Nart Syrdon ridiculed her, she left, but breathed the embryo of her son upon her husband's back, making a cyst from which Batraz was later delivered.</p>",
+    "stories": "<p>Born from his father's back, still on fire, Batraz was thrown into the sea by Syrdon, and lived there as a child. He gained his powers by visiting the god-blacksmith Kurdalægon, who heated him to white heat and threw him into the sea with tongs. In one variant he demands charcoal from the Narts, is heated and leaps into the sea, then kills many Narts; in another he avenges his father by plunging through the floors of a tower into a cauldron set by Syrdon. He takes vengeance on a \"Crooked giant\" and on Sainag-Aldar, the killer of his father, and often wins the boasting games of the Narts. His father had a magic tooth that let him sleep with any woman of the Narts, and Khamis was killed in an ambush by Narts seeking revenge. Batraz then killed and persecuted other Narts cruelly and blamed the heavenly spirits for his father's death, until God intervened and put him to death. In one version he could die only when his sword was thrown into the Black Sea.</p>",
+    "worship": "<p>According to legend, the three main sanctuaries of Ossetia, Rekom, Tarandželoz and Mykalgabyrtæ, were formed by three tears wept by God at the death of Batraz. The Ossetians associated his name with thunderstorms in some local folklore; after the region became Christian, as a storm god he contends with the Christian figure of St. Wacilla.</p>",
+    "depiction": "<p>Batraz's own body is used as a weapon, as when he smashes through the walls of a fortress, and the tales in which his hot self is plunged into water have been taken as a reference to the quenching of steel. In other tales his sword creates lightning when swung to dispel evil spirits.</p>",
+    "legacy": "<p>As a figure who contends against the other gods, Batraz takes a role like the Armenian Artavazd, son of Artashes, and the Georgian Amirani, and has been identified with Prometheus. Dumézil sees parallels between his unusual birth and the Indian deity Indra. He is sometimes seen as a possible precursor to King Arthur. Nikolai Trubetzkoy proposed that the name entered Ossetic through Kabardian, reconstructing an Old Iranian *Pitari-za, \"given birth to by the father\".</p>"
+  },
+  "relations": [
+    [
+      "Khamis",
+      "parent",
+      "",
+      "Batraz in the Ossetian Nart sagas is son of Khami(t)s"
+    ],
+    [
+      "Lady Isp",
+      "parent",
+      "Circassian versions",
+      "in Circassian versions the frog-like Lady Isp"
+    ],
+    [
+      "Bisenon",
+      "parent",
+      "Ossetian variants, sometimes named",
+      "(named sometimes as Bisenon of the Bisenta clan)"
+    ],
+    [
+      "Syrdon",
+      "rival",
+      "",
+      "Syrdon throws Batraz into the sea"
+    ],
+    [
+      "Sainag-Aldar",
+      "rival",
+      "",
+      "upon Sainag-Aldar (\"the owner of the black mountain\""
+    ],
+    [
+      "Prometheus",
+      "identified-with",
+      "compared",
+      "He has also been identified as corresponding to Prometheus in Greek mythology."
+    ]
+  ],
+  "summary": "Batraz is the fiery hero of the Ossetian Nart sagas, born from a cyst on his father Khamis's back and tempered by the smith-god Kurdalægon. He fights Narts and giants to avenge his father and is finally put to death by God.",
+  "notes": [
+    "Tradition given as \"thracian\" by the batch file; Batraz belongs to the Nart sagas of the Caucasus.",
+    "Violent story; kids false."
+  ]
+}

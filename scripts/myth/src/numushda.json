@@ -1,0 +1,78 @@
+{
+  "name": "Numushda",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "attested from the Early Dynastic period to the Old Babylonian period, rarely afterwards",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Numushda was the city god of Kazallu, a fierce god linked with floods and wild animals.",
+  "info": "Numushda was a Mesopotamian god best known as the tutelary deity of Kazallu, regarded as violent and linked with nature, especially flooding, and called a son of Nanna and Ningal.",
+  "facts": {
+    "domains": "wild nature; flooding; warfare",
+    "symbols": "lions and the mušḫuššu in comparisons",
+    "parents": "Nanna and Ningal; or Enki",
+    "consorts": "Namrat",
+    "children": "Adgarkidu",
+    "centres": "Kazallu; Kiritab; Marad",
+    "equivalents": "Ishkur (late sources)"
+  },
+  "t": [
+    "Numushda was the tutelary god of Kazallu and was regarded as a violent deity linked with flooding.",
+    "He was often called the son of Nanna and Ningal; his wife was Namrat.",
+    "Evidence for his worship thins after the Old Babylonian period, as Kazallu declined."
+  ],
+  "dyk": "A star named after Numushda is attested; a late prayer says it \"makes the rain last long\".",
+  "sections": {
+    "who": "<p>Numushda was a Mesopotamian god best known as the tutelary deity of Kazallu. The origin of his name is unknown and might be neither Sumerian nor Akkadian; it was usually written dnu-muš-da. He was regarded as a violent deity and linked with nature, especially with flooding. The only known hymn dedicated to him and other literary texts describe him as a god of wild nature and compare him to real animals such as lions and to the mythical mušḫuššu. The List of Stars and Deities calls him the \"roaring god\", and he could also be associated with warfare. Mesopotamian astronomical texts mention a star named after him, presumed to be either Eta Centauri or Kappa Centauri.</p>",
+    "family": "<p>Numushda was often regarded as the son of the moon god Nanna (Suen) and his wife Ningal, though this tradition is absent from the earliest sources of the third millennium BCE, which might mean it developed later. A single source preserves a tradition in which he was a son of Enki instead; it describes how Enlil appointed him city god of Kazallu. His wife was the sparsely attested goddess Namrat. According to the myth The Marriage of Martu they had a daughter, Adgarkidu, who marries the god Martu after he takes part in a wrestling competition meant to entertain Numushda. Numushda first offers Martu gold and precious stones, and agrees to the marriage only because Martu provides a large number of bridal gifts, chiefly livestock. Late sources associate Numushda with the weather god Ishkur, and in the compendium MUL.APIN the star sharing his name is identified with that god.</p>",
+    "stories": "",
+    "worship": "<p>Numushda was the tutelary god of Kazallu, a city near Marad and Kish. His temple there was named kun4-sa-tu, \"stairway to the mountain\". The oldest evidence comes from the Early Dynastic period, in god lists from Fara and Abu Salabikh, an offering list and personal names. He was also associated with Kiritab and Inab and played an important role in Marad. In the Old Babylonian period, oaths in the kingdom centred on Marad were typically sworn by Numushda or by Marad's tutelary god Lugal-Marada. A hymn to him was composed in the reign of Sin-Iqisham of Larsa. He was worshiped at Mari, where an offering list of Zimri-Lim gives him two sheep. There is little evidence for his worship after the Old Babylonian period, possibly because of the decline of Kazallu, last attested in the reign of Hammurabi.</p>",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Nanna",
+      "parent",
+      "Nanna and Ningal, the usual tradition",
+      "He was regarded as a son of Nanna and Ningal, or alternatively of Enki."
+    ],
+    [
+      "Ningal",
+      "parent",
+      "Nanna and Ningal, the usual tradition",
+      "He was regarded as a son of Nanna and Ningal, or alternatively of Enki."
+    ],
+    [
+      "Enki",
+      "parent",
+      "a single literary text",
+      "He was regarded as a son of Nanna and Ningal, or alternatively of Enki."
+    ],
+    [
+      "Namrat",
+      "spouse",
+      "",
+      "His wife was the sparsely attested goddess Namrat."
+    ],
+    [
+      "Adgarkidu",
+      "child",
+      "The Marriage of Martu",
+      "they had a daughter, Adgarkidu, who married the eponymous deity"
+    ],
+    [
+      "Ishkur",
+      "identified-with",
+      "late sources",
+      "Late sources associate Numushda with the weather god Ishkur."
+    ]
+  ],
+  "summary": "Numushda was the violent tutelary god of Kazallu, linked with wild nature and flooding. Usually called a son of Nanna and Ningal, he was worshiped from the Early Dynastic period but little attested after the Old Babylonian period.",
+  "notes": [
+    "Whether Namrat is the same as the figure in the Nippur god list is disputed by scholars in the article; I left it out."
+  ]
+}

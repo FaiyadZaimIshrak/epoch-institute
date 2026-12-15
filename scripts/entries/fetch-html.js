@@ -3,12 +3,14 @@
 // limited so, and one article every 1.5 s is well inside what it allows. The text is made here from the article's HTML:
 // paragraphs, list items and headings ("== History ==", as the extracts write them); no tables, infoboxes, figures,
 // reference marks, reference lists, navigation boxes, hatnotes or maintenance notes.
-//   node scripts/entries/fetch-html.js <list.tsv> <out dir> [--gap=1500]
+//   node scripts/entries/fetch-html.js <list.tsv> <out dir> [--gap=1500] [--lang=es] [--min=200]
 // list lines: slug TAB Wikipedia title. Writes <out dir>/<slug>.txt: "Source: url", "Title: …", a blank line, the text.
 // Articles already saved are kept. A 429 or 5xx is waited out (Retry-After, else 30 s) and tried again, five times.
 const fs = require('fs'), path = require('path');
 const UA = { 'User-Agent': 'EpochInstitute/1.0 (the-epoch-institute.org)', 'Accept': 'text/html' }, sleep = ms => new Promise(r => setTimeout(r, ms));
 const args = process.argv.slice(2).filter(a => !a.startsWith('--')), GAP = +((process.argv.find(a => a.startsWith('--gap=')) || '').slice(6) || 1500);
+const LANG = ((process.argv.find(a => a.startsWith('--lang=')) || '').slice(7) || 'en'); // another edition: --lang=es
+const MIN = +((process.argv.find(a => a.startsWith('--min=')) || '').slice(6) || 200); // shortest text kept (--min=40 keeps one-sentence stubs)
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', hellip: '…', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', minus: '−', times: '×', deg: '°', thinsp: ' ', ensp: ' ', emsp: ' ', shy: '', zwj: '', zwnj: '' };
 const decode = s => s.replace(/&#x([0-9a-f]+);/gi, (m, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (m, d) => String.fromCodePoint(+d)).replace(/&([a-z]+);/gi, (m, n) => (n in ENT ? ENT[n] : m));
 const SKIPTAG = new Set(['table', 'style', 'script', 'figure', 'figcaption', 'math', 'audio', 'video', 'map', 'gallery']);
@@ -44,7 +46,7 @@ if (require.main === module) (async () => {
   for (const l of fs.readFileSync(list, 'utf8').split(/\r?\n/)) {
     if (!l.trim() || l.startsWith('#')) continue; const [slug, title] = l.split('\t'); if (!slug || !title) continue;
     const f = path.join(dir, slug + '.txt'); if (fs.existsSync(f)) { n++; continue; }
-    const u = 'https://en.wikipedia.org/api/rest_v1/page/html/' + encodeURIComponent(title.replace(/ /g, '_')) + '?redirect=true'; let html = null, final = title;
+    const u = 'https://' + LANG + '.wikipedia.org/api/rest_v1/page/html/' + encodeURIComponent(title.replace(/ /g, '_')) + '?redirect=true'; let html = null, final = title;
     for (let i = 0; i < 5 && html === null; i++) {
       try { const r = await fetch(u, { headers: UA, redirect: 'follow' });
         if (r.ok) { html = await r.text(); const t = (html.match(/<title>([^<]*)<\/title>/) || [])[1]; if (t) final = decode(t.replace(/<[^>]+>/g, '')); }
@@ -53,8 +55,8 @@ if (require.main === module) (async () => {
       } catch (e) { await sleep(10000); }
     }
     const text = html ? toText(html) : '';
-    if (!text || text.length < 200) { miss.push(slug + ' (' + title + ')'); await sleep(GAP); continue; }
-    fs.writeFileSync(f, 'Source: https://en.wikipedia.org/wiki/' + encodeURIComponent(final.replace(/ /g, '_')) + '\nTitle: ' + final + '\n\n' + text + '\n'); n++; got++;
+    if (!text || text.length < MIN) { miss.push(slug + ' (' + title + ')'); await sleep(GAP); continue; }
+    fs.writeFileSync(f, 'Source: https://' + LANG + '.wikipedia.org/wiki/' + encodeURIComponent(final.replace(/ /g, '_')) + '\nTitle: ' + final + '\n\n' + text + '\n'); n++; got++;
     if (got % 100 === 0) console.log(got + ' fetched, ' + n + ' in the folder');
     await sleep(GAP);
   }

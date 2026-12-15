@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Fomorians in Celtic Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The Fomorians are a supernatural race in Irish mythology, often portrayed as hostile and monstrous beings from under the sea or the earth, later as sea…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Fomorians in Celtic Mythology: Family, Stories and Worship">
+<meta property="og:description" content="The Fomorians are a supernatural race in Irish mythology, often portrayed as hostile and monstrous beings from under the sea or the earth, later as sea…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/fomorians">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/fomorians">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Fomorians"}]},{"@type":"Article","headline":"Fomorians","description":"The Fomorians are a supernatural race in Irish mythology, often portrayed as hostile and monstrous beings from under the sea or the earth, later as sea…","url":"https://the-epoch-institute.org/god/fomorians","mainEntityOfPage":"https://the-epoch-institute.org/god/fomorians","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Fomorians","sameAs":["https://en.wikipedia.org/wiki/Fomorians","https://www.wikidata.org/wiki/Q1160687"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Fomorians</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-F.png" alt="Fomorians" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Giant · <a href="/mythology/celtic-mythology">Celtic mythology</a></p>
+        <h1 class="profile-detail-name">Fomorians</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">attested from a probably 7th-century CE elegy; told in medieval Irish texts</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">chaos; darkness; death; blight; drought; the sea and the underworld</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">a goat's head on a man's body; one eye, one arm and one leg</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Tory Island, County Donegal; Conand's Tower</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">compared with the Titans of Greek mythology, the Asuras of Indian mythology and the Vanir of Norse mythology</span></div>
+        </div>
+        <p class="empire-meta">4 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>The Fomorians are enemies of Ireland's first settlers and opponents of the Tuatha Dé Danann, who defeat them in the Battle of Mag Tuired.</li><li>Early texts place them under the sea or the earth; later ones show sea raiders and giants.</li><li>Some Fomorians, such as Elatha and his son Bres, are portrayed as darkly beautiful.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In some sources there is an overlap between the Fomorians and the Tuath Dé: a figure called Tethra is named as presiding over both races.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#legacy">Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>The Fomorians or Fomori (Old Irish: Fomóire) are a supernatural race in Irish mythology, who are often portrayed as hostile and monstrous beings. Originally they were said to come from under the sea or the earth. Later, they were portrayed as sea raiders and giants. They are enemies of Ireland's first settlers and opponents of the Tuatha Dé Danann, the other supernatural race in Irish mythology, although some members of the two races have offspring. One theory is that the Fomorians were supernatural beings representing the wild or destructive powers of nature, personifications of chaos, darkness, death, blight and drought.</p><p>The etymology of the name is debated. The first part is generally agreed to be the Old Irish fo, meaning under or below. The second part may come from mur (sea), as some medieval Irish writers held; from mór (great), giving "the nether giants"; or, the suggestion with most support among scholars, from a hypothetical Old Irish term for a demon or phantom, found in the name of The Morrígan and cognate with the archaic English word "mare". Marie-Louise Sjoestedt interprets the name as "inferior" or "latent demons".</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>Some Fomorians have offspring with the Tuatha Dé Danann. Bres was the result of a union between Ériu of the Tuatha Dé Danann and the Fomorian prince Elatha, and Lug's mother was Balor's daughter Ethniu. A genealogy in Rawlinson B 502 traces the Fomorians back to the biblical Noah, and Geoffrey Keating reports a tradition that they were seafarers from the Middle East, descended from Ham, son of Noah.</p></div><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/tuatha-de-danann">Tuatha Dé Danann<span>Rival of</span></a><a href="/god/tethra">Tethra<span>Companion of, after named as presiding over both races</span></a><a href="/god/cichol-gricenchos">Cichol Gricenchos<span>Companion of, after their leader, in Keating's tradition</span></a><a href="/god/nemed">Nemed<span>Rival of</span></a></p></div><details class="pt-all"><summary>All 4 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Rival</span> <a href="/god/tuatha-de-danann">Tuatha Dé Danann</a><q>They are enemies of Ireland's first settlers and opponents of the Tuatha Dé Danann</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/tethra">Tethra</a> <span class="pt-all-v">after named as presiding over both races</span><q>A figure called Tethra is named as presiding over both races.</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/cichol-gricenchos">Cichol Gricenchos</a> <span class="pt-all-v">after their leader, in Keating's tradition</span><q>the Fomorians, led by Cichol Gricenchos, had arrived two hundred years earlier</q></li><li><span class="pt-all-w">Rival</span> <a href="/god/nemed">Nemed</a><q>Nemed defeated them in several battles, killing their kings Gann and Sengann</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>The medieval myth of Partholón says that his followers were the first to invade Ireland after the flood, but the Fomorians were already there: Geoffrey Keating reports a tradition that the Fomorians, led by Cichol Gricenchos, had arrived two hundred years earlier. Partholon defeated Cíocal in the Battle of Mag Itha, but all his people later died of plague. Then came Nemed, who defeated the Fomorians in several battles and killed their kings Gann and Sengann, but two new Fomorian leaders arose, Conand son of Faebar, who lived in Conand's Tower on Tory Island, and Morc son of Dela. After Nemed's death they enslaved his people and demanded a tribute of two thirds of their children, grain and cattle. Nemed's son Fergus Lethderg rose against them and destroyed the tower, but Morc attacked with a huge fleet, and the sea drowned most of the survivors.</p><p>The Tuatha Dé Danann defeated the Fir Bolg in the first Battle of Mag Tuired. Because their king Nuada Airgetlám had lost an arm, their first king in Ireland was the half-Fomorian Bres, son of Ériu and the Fomorian prince Elatha. Bres was a bad king who forced the Tuatha Dé to work as slaves and pay tribute to the Fomorians, and lost authority when he was satirised for neglecting hospitality. Elatha refused to help him regain the kingship, so Bres turned to Balor, a more warlike Fomorian chief living on Tory Island, and raised an army. The Tuatha Dé Danann prepared for war under another half-Fomorian leader, Lug, son of Cian of the Tuatha Dé and Balor's daughter Ethniu. In folklore Balor had been given a prophecy that he would be killed by his own grandson, and locked Ethniu in a glass tower.</p><p>In the second Battle of Mag Tuired Balor killed Nuada with his terrible, poisonous eye, but Lug shot a sling-stone that drove the eye out the back of Balor's head, wreaking havoc on the Fomorian army behind. After Balor's death the Fomorians were defeated and driven into the sea. In The Training of Cú Chulainn the Fomorians are still around, demanding a royal tribute every seventh year of the first-born of the king's children, and Cúchulainn kills the three sons of Alatrom, Dub, Mell and Dubros. In later times any settled pirates or seaborne raiders were labelled Fomorians and the original meaning of the word was forgotten.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>Originally the Fomorians seem to have been regarded as malevolent spirits dwelling underwater and in the nether regions of the earth. In one of the earliest references to them, a probably 7th-century elegy for Mess-Telmann, they are said to dwell "under the worlds of men". Later they were portrayed as sea raiders, influenced by the Viking raids on Ireland that were taking place around that time. They are often portrayed as monstrous: sometimes with the body of a man and the head of a goat, according to an 11th-century text in Lebor na hUidre, or with one eye, one arm and one leg. Those who have relationships with the Tuath Dé, such as Elatha and his son Bres, were portrayed as darkly beautiful.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Legacy</h2>
+        <div class="profile-section-body"><p>The conflict between the Tuath Dé and Fomorians has been likened to other Indo-European myths of a war between gods: the Æsir and Vanir in Norse mythology, the Olympians and Titans in Greek mythology, and the Devas and Asuras in Vedic mythology. Dáithí Ó hÓgáin writes that the Tuath Dé gaining agricultural knowledge from the Fomorians is similar to the Norse and Vedic versions, where the defeated races represent the fertility of the soil.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Fomorians are a hostile, often monstrous supernatural race of Irish mythology, first from under the sea and earth and later sea raiders and giants. They oppress the settlers of Ireland and the Tuatha Dé Danann until they are defeated at the second Battle of Mag Tuired, where Lug slays Balor.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Celtic mythology</p><p class="pt-more"><a href="/mythology/celtic-mythology">Celtic mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Fomorians",slug="fomorians",url="https://the-epoch-institute.org/god/fomorians";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Fomorians on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/fomorians #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/fomorians"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Fomorians",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Fomorians",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

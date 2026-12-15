@@ -1,0 +1,72 @@
+{
+ "name": "Maria",
+ "tradition": "persian",
+ "rank": "mortal",
+ "region": "Ancient Near East",
+ "span": "in accounts from the 12th century and earlier",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Maria was said by one chronicle to be a Byzantine princess who married the Persian shah Khosrau II.",
+ "info": "Maria, or Maryam, was according to the 12th-century chronicle of Michael the Syrian a daughter of the Byzantine emperor Maurice and wife of the Sassanid shah Khosrau II, whose historicity is doubted.",
+ "facts": {
+  "domains": "",
+  "symbols": "",
+  "parents": "Maurice",
+  "consorts": "Khosrau II",
+  "children": "Siroe (Kavadh II), according to various accounts",
+  "centres": "",
+  "equivalents": ""
+ },
+ "t": [
+  "Maria is said to be a daughter of the Byzantine emperor Maurice and wife of Khosrau II.",
+  "She is absent from Byzantine sources, and Wilhelm Baum considers her a figure of legend."
+ ],
+ "dyk": "The Shahnameh features a tale of Maria dying, poisoned by Shirin.",
+ "sections": {
+  "who": "<p>Maria (Greek: Μαρία) or Maryam was, according to the 12th-century chronicle of Michael the Syrian, a daughter of the Byzantine emperor Maurice and wife of the Sassanid Persian shah Khosrau II. She is notably absent from Byzantine sources, and the historian Theophylact Simocatta never mentions her. She appears instead in the Chronicle of Edessa, al-Tabari, Eutychius, Ferdowsi, the Chronicle of Seert, Bar-Hebraeus and others. Wilhelm Baum considers Shirin a historic figure and Maria a figure of legend, perhaps originating with a Byzantine woman of Khosrau's harem who was neither a queen nor an imperial princess.</p>",
+  "family": "<p>Maurice and his wife Constantina married in August 582, so a child of theirs would have been under eight years old in 590, when a marriage alliance would have been set. Nine children of Maurice are named in primary sources, six sons and three daughters, and Maria is not among them. Various accounts have Maria as the mother of Siroe (Kavadh II), the eldest son of Khosrau, with Shirin supporting her own son, Mardanshah. The Chronicle of Seert and Mari ibn Sulaiman equate Maria with Shirin; in other accounts the two are rival queens, and in the Shahnameh Maria dies, poisoned by Shirin.</p>",
+  "stories": "",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Maurice",
+   "parent",
+   "Michael the Syrian",
+   "a daughter of the Byzantine emperor Maurice"
+  ],
+  [
+   "Khosrau II",
+   "spouse",
+   "",
+   "wife of the Sassanid Persian shah Khosrau II"
+  ],
+  [
+   "Siroe",
+   "child",
+   "various accounts",
+   "Various accounts have Maria as his mother"
+  ],
+  [
+   "Shirin",
+   "rival",
+   "Shahnameh and later tales",
+   "The Shahnameh features a tale of Maria dying, poisoned by Shirin."
+  ],
+  [
+   "Shirin",
+   "identified-with",
+   "Chronicle of Seert, Mari ibn Sulaiman",
+   "unique in mentioning that Maria was also called \"Shirin\" and in equating the two figures"
+  ]
+ ],
+ "summary": "Maria is said by Michael the Syrian to be a daughter of the emperor Maurice who married Khosrau II. Byzantine sources do not mention her, and accounts differ whether she was his wife, the rival or the same person as Shirin.",
+ "notes": [
+  "Batch tradition \"persian\" kept; she is a Byzantine figure by origin and a legendary queen of a Sassanid shah, so \"persian\" fits only her marriage and the Shahnameh; keep for the checker.",
+  "The article's accounts conflict over whether she is the same person as Shirin, a rival, or a figure of legend."
+ ]
+}

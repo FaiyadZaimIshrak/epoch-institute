@@ -1,0 +1,61 @@
+{
+ "name": "Albina",
+ "tradition": "celtic",
+ "rank": "mortal",
+ "region": "Europe",
+ "span": "attested from the late 13th or early 14th century CE",
+ "start": 1300,
+ "end": null,
+ "circa": true,
+ "kids": false,
+ "kid": "Albina was a princess in a medieval tale who named the island Albion after herself.",
+ "info": "Albina is a princess of the Matter of Britain, said by medieval chroniclers to have named the island Albion after herself after she and her sisters were exiled for killing their husbands.",
+ "facts": {
+  "domains": "the naming of Albion",
+  "symbols": "",
+  "parents": "Diosclesian, King of Syria",
+  "consorts": "",
+  "children": "a race of giants (by demons, with her sisters)",
+  "centres": "Albion",
+  "equivalents": ""
+ },
+ "t": [
+  "Albina is a princess of the Matter of Britain.",
+  "In the Anglo-Norman poem Des Grantz Geanz she and 32 sisters murder their husbands and are exiled to an island she names Albion.",
+  "Modern philology derives the name Albion from the White Cliffs of Dover, from Latin albus, \"white\"."
+ ],
+ "dyk": "The first mention of Albina is in the Anglo-Norman poem Des Grantz Geanz (\"Of the Great Giants\"), dated to the late 13th or early 14th century.",
+ "sections": {
+  "who": "<p>Albina is a princess in the Matter of Britain. Medieval chroniclers claimed that she and her sisters were exiled to an uninhabited island after killing their spouses, who attempted to force them into obedience. She supposedly named this island Albion, later known as Great Britain, after herself.</p>",
+  "family": "<p>In the Anglo-Norman poem Des Grantz Geanz, Albina and her 32 sisters are the daughters of Diosclesian, King of Syria. On the island, demons from hell seduce the sisters, and they give birth to a race of giants.</p>",
+  "stories": "<p>The first mention of Albina is in the Anglo-Norman poem Des Grantz Geanz (\"Of the Great Giants\"), which dates to the late 13th or early 14th century and has been tentatively dated no later than 1333. An abridged form of the poem was appended as a prologue to the Brut Chronicle.</p><p>At a grand feast the sisters are wedded in arranged marriages to neighbouring kings. The women refuse to submit to their new husbands, believing themselves of nobler blood. At a second feast Diosclesian chastises them, but Albina still refuses to comply with her father's orders, and that night she and her sisters murder their respective spouses.</p><p>As punishment they are exiled to an uninhabited island, which Albina names Albion after herself. They survive by hunting and gathering, which the poem depicts as barbaric and a result of their fall from civilisation. The text identifies the giants born to them as those that Brutus of Troy later encounters and slays when he arrives in Albion in Geoffrey of Monmouth's Historia Regum Britanniae, paving the way for permanent human settlement and the creation of the Kingdom of Britain.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>According to modern philology, the name Albion was inspired by the White Cliffs of Dover, derived from the Latin albus, meaning \"white\" or \"bright\".</p>"
+ },
+ "relations": [
+  [
+   "Diosclesian",
+   "parent",
+   "in Des Grantz Geanz",
+   "the daughters of Diosclesian, King of Syria"
+  ],
+  [
+   "her 32 sisters",
+   "sibling",
+   "in Des Grantz Geanz",
+   "Albina and her 32 sisters"
+  ],
+  [
+   "the giants",
+   "child",
+   "in Des Grantz Geanz; fathered by demons",
+   "they give birth to a race of giants"
+  ]
+ ],
+ "summary": "Albina is a princess of the Matter of Britain. In the Anglo-Norman Des Grantz Geanz she and her sisters kill their husbands and are exiled to an island she names Albion, where they bear a race of giants.",
+ "notes": [
+  "The batch file gives tradition \"etruscan\", which looks wrong for a British legend (Matter of Britain); kept as given, the editor should check. Kids false: mass murder of husbands and demonic seduction."
+ ],
+ "was": "hero"
+}

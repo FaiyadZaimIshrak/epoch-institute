@@ -1,0 +1,62 @@
+{
+ "tradition": "celtic",
+ "region": "Europe",
+ "name": "Gwyddno Garanhir",
+ "rank": "hero",
+ "span": "a supposed ruler, possibly the late 6th-century Gwyddno ap Clydno",
+ "start": 501,
+ "end": 600,
+ "circa": true,
+ "kids": true,
+ "kid": "Gwyddno Garanhir was said to be the king of a Welsh land that the sea drowned.",
+ "info": "Gwyddno Garanhir is the supposed ruler of the sunken land of Cantre'r Gwaelod off the coast of Wales, owner of one of the Thirteen Treasures of the Island of Britain and father of Elffin, who was the foster-father of Taliesin.",
+ "facts": {
+  "domains": "the drowned land of Cantre'r Gwaelod",
+  "symbols": "a basket, one of the Thirteen Treasures of the Island of Britain; a crane (his name means \"Tall-Crane\")",
+  "parents": "",
+  "consorts": "",
+  "children": "Elffin ap Gwyddno",
+  "centres": "Caer Wyddno; Cantre'r Gwaelod (Cardigan Bay)",
+  "equivalents": "perhaps Gwyddno ap Clydno, King of Meirionydd"
+ },
+ "t": [
+  "Gwyddno Garanhir is the supposed lord of Cantre'r Gwaelod, a kingdom that the sea covered in Cardigan Bay.",
+  "His basket is one of the Thirteen Treasures of the Island of Britain.",
+  "He was the father of Elffin, who is the foster-father of the poet Taliesin in the Tale of Taliesin."
+ ],
+ "dyk": "In the tale, the drunk keeper of the floodgates, Seithenyn, failed to shut them before high tide and the sea covered the land.",
+ "sections": {
+  "who": "<p>Gwyddno Garanhir was the supposed ruler of a sunken land off the coast of Wales, known as Cantre'r Gwaelod. He was the father of Elffin ap Gwyddno, who is the foster-father of the Welsh poet Taliesin in the late medieval Chwedl Taliesin (Ystoria Taliesin or Hanes Taliesin, \"The Tale of Taliesin\"). His name is Welsh and means Gwyddno Long-Shanks, Crane-Legs, or literally Tall-Crane.</p><p>He is identified with various historical Gwyddnos in different sources. Sixteenth-century writers favoured Gwyddno ap Clydno, the late 6th-century King of Meirionydd, who is perhaps the most likely candidate. The 18th-century antiquarian Iolo Morganwg, known for literary forgeries, called him \"King of Ceredigion\", but he does not appear in the Old Welsh pedigrees for that kingdom.</p>",
+  "family": "<p>He was the father of Elffin ap Gwyddno, the foster-father of Taliesin in the Tale of Taliesin.</p>",
+  "stories": "<p>According to tradition, Gwyddno was lord of Cantre'r Gwaelod (The Lowland Hundred) in what is now Cardigan Bay. His chief fortress was said to be Caer Wyddno, the Fort of Gwyddno, somewhere to the north-west of modern Aberystwyth. Floodgates protected the whole kingdom from the sea and had to be shut before high tide. One day the keeper of the floodgates, Seithenyn, was drunk and failed to close them, and the sea rushed in and covered the land. Tradition also gives Gwyddno a landlocked portion of his kingdom to which he was able to flee.</p><p>The basket of Gwyddno Garanhir is one of the Thirteen Treasures of the Island of Britain.</p>",
+  "worship": "",
+  "depiction": "",
+  "legacy": "<p>Stories of Gwyddno's drowned lands appear to have arisen from the identification of natural underwater ridges as the remains of sea walls. In Susan Cooper's series The Dark Is Rising, Gwyddno is the king of the Lost Lands in Silver on the Tree.</p>"
+ },
+ "relations": [
+  [
+   "Elffin ap Gwyddno",
+   "child",
+   "",
+   "He was the father of Elffin ap Gwyddno"
+  ],
+  [
+   "Seithenyn",
+   "companion",
+   "keeper of his floodgates",
+   "the keeper of the floodgates, Seithenyn, was drunk and failed to close them"
+  ],
+  [
+   "Gwyddno ap Clydno",
+   "identified-with",
+   "favoured by 16th-century writers",
+   "16th century writers favoured Gwyddno ap Clydno, the late 6th century King of Meirionydd"
+  ]
+ ],
+ "summary": "Gwyddno Garanhir is the supposed lord of Cantre'r Gwaelod, the drowned land of Cardigan Bay, owner of a basket that is one of the Thirteen Treasures, and father of Elffin, who fostered Taliesin in the late medieval Tale of Taliesin.",
+ "notes": [
+  "The article says the identification with a historical Gwyddno varies by source; start/end 501-600 follows the 16th-century favoured candidate and is hedged.",
+  "Elffin, not Gwyddno, is Taliesin foster-father; Taliesin is not drawn as a relation.",
+  "Seithenyn is drawn as companion because servant-of would run the wrong way from this figure."
+ ]
+}

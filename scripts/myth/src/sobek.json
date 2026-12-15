@@ -1,0 +1,66 @@
+{
+ "name": "Sobek",
+ "tradition": "egyptian",
+ "rank": "god",
+ "region": "Egypt & North Africa",
+ "span": "attested from the Old Kingdom to the Roman period (c. 2686 BCE – c. 350 CE)",
+ "start": -2686,
+ "end": 350,
+ "circa": true,
+ "kids": true,
+ "kid": "Sobek was the crocodile god of ancient Egypt, who protected people from the dangers of the Nile.",
+ "info": "Sobek was an ancient Egyptian crocodile god, linked with pharaonic power, fertility and military prowess, and invoked as a protector against the dangers of the Nile.",
+ "facts": {
+  "domains": "the Nile crocodile; pharaonic power; fertility; military prowess; protection from the dangers of the Nile",
+  "symbols": "the crocodile; a crocodile-headed man",
+  "parents": "Neith (in the Pyramid Texts)",
+  "consorts": "",
+  "children": "",
+  "centres": "the Faiyum; Shedet (Crocodilopolis); Kom Ombo",
+  "equivalents": "Suchus (Greek); Sobek-Horus; Sobek-Ra"
+ },
+ "t": [
+  "Sobek was shown as a Nile crocodile or a crocodile-headed man, and his worship lasted from the Old Kingdom to the Roman period.",
+  "He was fierce, yet invoked as a protector, and crocodiles were kept as living images of him and mummified.",
+  "He took on solar roles by fusing with Horus and then with Ra, as Sobek-Horus and Sobek-Ra."
+ ],
+ "dyk": "Mummified crocodiles have been found with baby crocodiles in their mouths and on their backs, which probably stressed the protective and nurturing side of the fierce god.",
+ "sections": {
+  "who": "<p>Sobek, also known to the Greeks as Suchus, was an ancient Egyptian deity with a complex history and nature. He is associated with the Nile crocodile and is usually shown as a crocodile or a crocodile-headed man. He was linked with pharaonic power, fertility and military prowess, but also served as a protective god with apotropaic qualities, invoked especially to protect others from the dangers presented by the Nile.</p><p>He is first known from the Pyramid Texts of the Old Kingdom, particularly spell PT 317, and he was still honoured in the Roman period. His epithets include \"he who loves robbery\", \"he who eats while he also mates\" and \"pointed of teeth\".</p>",
+  "family": "<p>In the Pyramid Texts the king Unis is said to appear as Sobek, Neith's son, who came from the thigh and tail of the great goddess. In the Middle Kingdom Sobek was often fused with the falcon-headed god Horus, which brought him into the divine triad of Horus and his parents Osiris and Isis. Through Horus he gained a role as a solar god, and in the last dynasties of Egypt Sobek-Ra joined him with the sun god Ra.</p>",
+  "stories": "<p>After his association with Horus and his adoption into the Osirian triad, Sobek became associated with Isis as a healer of the dead Osiris, who had been murdered by Set. Scholars disagree about his name. Many derive it from a verb meaning \"to impregnate\"; others see a participle of a verb meaning \"to unite\", so that Sobek would be \"he who unites\" the dismembered limbs of Osiris.</p><p>In Ptolemaic and Roman Egypt a local text called the Book of the Faiyum centred on Sobek. A large part of it follows the journey made each day by Sobek-Ra with the sun, and it gives him a central role in creation as a manifestation of Ra: he is said to have risen from the primal waters of Lake Moeris, like the Ogdoad in the creation myth of Hermopolis. Many copies exist, and scholars think it was produced in large quantities as a \"best-seller\". A portion of it is copied in the Temple of Kom Ombo.</p>",
+  "worship": "<p>The whole Faiyum, the \"Land of the Lake\" around Lake Moeris, was a cult centre. Its towns had their own forms of the god, such as Soknebtunis at Tebtunis and Sokonnokonni at Bacchias, and at Karanis two forms, Pnepheros and Petsuchos, were worshipped, with mummified crocodiles as cult images of Petsuchos. Sobek Shedety, the patron of the capital Crocodilopolis (Shedet), was the most prominent form. The Twelfth Dynasty pharaoh Amenemhat III took a particular interest in the Faiyum and built there, and the expansion of the main temple is thought to have begun under Ptolemy II. Its priests held titles such as \"prophet of the crocodile-gods\".</p><p>Outside the Faiyum the largest centre was Kom Ombo in southern Egypt, built in the Greco-Roman period, where the temple was called Per-Sobek, \"house of Sobek\". Mummified crocodiles and mummified crocodile eggs were offered to him, and living crocodiles were raised as incarnations of the god and mummified when they died.</p>",
+  "depiction": "<p>Sobek is shown as a crocodile or as a man with a crocodile head. Mummified crocodiles carrying young ones in their mouths and on their backs probably emphasise the protective and nurturing aspects of the god, as the crocodile carries its offspring in this way. Mummified eggs stressed the cyclical nature of his solar attributes as Sobek-Ra.</p>",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Neith",
+   "parent",
+   "Pyramid Texts",
+   "Unis has appeared as Sobek, Neith's son."
+  ],
+  [
+   "Horus",
+   "identified-with",
+   "Sobek-Horus, from the Middle Kingdom",
+   "he was often fused with the falcon-headed god of divine kingship, Horus"
+  ],
+  [
+   "Ra",
+   "identified-with",
+   "Sobek-Ra, in the last dynasties",
+   "the emergence of Sobek-Ra, a fusion of Sobek and Egypt's primary sun god, Ra"
+  ],
+  [
+   "Isis",
+   "companion",
+   "as a healer of Osiris",
+   "Sobek became associated with Isis as a healer of the deceased Osiris"
+  ]
+ ],
+ "summary": "Sobek was the crocodile god of ancient Egypt, worshipped from the Old Kingdom to the Roman period, above all in the Faiyum and at Kom Ombo. He was feared for his ferocity and invoked as a protector, and he merged with Horus and Ra as a solar god.",
+ "notes": [
+  "desc/sobek.txt and the article agree. The description names the Twelfth and Thirteenth Dynasty kings Sobekneferu and the Sobekhoteps, who are not in the article, so they are left out here."
+ ]
+}

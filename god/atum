@@ -1,0 +1,155 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Atum in Egyptian Mythology: Family, Stories and Worship</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Atum was the primordial god of Egyptian mythology who created himself from the waters, fathered Shu and Tefnut, and was linked with the evening sun, with…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Atum in Egyptian Mythology: Family, Stories and Worship">
+<meta property="og:description" content="Atum was the primordial god of Egyptian mythology who created himself from the waters, fathered Shu and Tefnut, and was linked with the evening sun, with…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/god/atum">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/god/atum">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Gods and divine beings","item":"https://the-epoch-institute.org/profiles?kind=deity"},{"@type":"ListItem","position":4,"name":"Atum"}]},{"@type":"Article","headline":"Atum","description":"Atum was the primordial god of Egyptian mythology who created himself from the waters, fathered Shu and Tefnut, and was linked with the evening sun, with…","url":"https://the-epoch-institute.org/god/atum","mainEntityOfPage":"https://the-epoch-institute.org/god/atum","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Atum","sameAs":["https://en.wikipedia.org/wiki/Atum","https://www.wikidata.org/wiki/Q170569"]},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=deity">Gods and divine beings</a></li><li aria-current="page">Atum</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/_letter-A.png" alt="Atum" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Primordial being · <a href="/mythology/egyptian-mythology">Egyptian mythology</a></p>
+        <h1 class="profile-detail-name">Atum</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Attested</span><span class="info-stat-val">attested from predynastic times, and prominent from the Old Kingdom</span></div>
+          <div class="info-stat"><span class="info-stat-label">Domains</span><span class="info-stat-val">creation; pre-existence and post-existence; the evening sun; kingship</span></div>
+          <div class="info-stat"><span class="info-stat-label">Symbols</span><span class="info-stat-val">the double crown; a serpent; a scarab; a lizard; the primeval mound (benben); an old man leaning on a stick</span></div>
+          <div class="info-stat"><span class="info-stat-label">Parents</span><span class="info-stat-val">self-created (Heliopolis); created by Ptah (Memphis)</span></div>
+          <div class="info-stat"><span class="info-stat-label">Children</span><span class="info-stat-val">Shu; Tefnut</span></div>
+          <div class="info-stat"><span class="info-stat-label">Cult centres</span><span class="info-stat-val">Heliopolis</span></div>
+          <div class="info-stat"><span class="info-stat-label">Equivalents</span><span class="info-stat-val">Ra-Atum; Khepri-Atum</span></div>
+        </div>
+        <p class="empire-meta">3 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Atum was the self-created first god, who rose from the primordial waters (Nu) and sat on the primeval mound.</li><li>He fathered Shu and Tefnut, from whom came the other gods.</li><li>He was linked with the evening sun, while Khepri was the morning sun, and was at last overshadowed by Ra.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>In the Coffin Texts Atum tells Osiris that after millions of years he will undo creation and return it to the primeval waters, leaving only the two of them, as serpents.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#who">Who They Are</a></li><li><a href="#family">Family and Origins</a></li><li><a href="#stories">Stories</a></li><li><a href="#worship">Worship and Cult</a></li><li><a href="#depiction">Symbols and Depiction</a></li><li><a href="#summary">Summary</a></li></ul>
+    </nav>
+
+    
+
+
+    <div class="profile-section-block" id="who">
+        <h2 class="profile-section-title">Who They Are</h2>
+        <div class="profile-section-body"><p>Atum, also written Atem, Temu or Tem, is the primordial god of Egyptian mythology from whom all else arose. He created himself and is the father of Shu and Tefnut, the divine couple who are the ancestors of the other gods. He is closely associated with the evening sun, and as a primordial god and evening sun he has underworld connections. His name is thought to come from the verb tm, "to complete" or "to finish": he is the "complete one" and also the finisher of the world, which he returns to watery chaos at the end of the creative cycle. He appears throughout Egyptian history, from predynastic times, becoming more prominent in the Old Kingdom and continuing through the Middle and New Kingdoms, though Ra overshadowed him later.</p></div>
+      </div>
+      <div class="profile-section-block" id="family">
+        <h2 class="profile-section-title">Family and Origins</h2>
+        <div class="profile-section-body"><p>In the Heliopolis view Atum was the first god, who created himself, sitting on a mound (benben) or identified with it, and rose from the primordial waters (Nu); originally he existed in an egg within the primeval waters. The priests of Memphis held that Ptah created Atum more intellectually, by speech and thought, as told on the Shabaka Stone. Atum created Shu and Tefnut, in early myths by spitting them out; one text says through his lips, another by his hand, which is also the title of the god's wife, and other accounts speak of his sneeze or of a union with his shadow. The Eye of Ra, which Atum sent to find the two when they vanished into the darkness, brought them back; the tears of joy he shed were the first human beings.</p></div><div class="pt-box" data-pt="ego"><p class="pt-k">Relation tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg" viewBox="-8 0 646 228" width="646" height="228" role="group" aria-label="Relations of Atum"><path class="pt-w" d="M224 49V103H230"/><path class="pt-l pt-made" d="M168 65C199 65 199 49 230 49"/><path class="pt-l pt-alt pt-made" d="M168 125C199 125 199 49 230 49"/><path class="pt-l pt-alt" d="M398 49C429 49 429 49 460 49"/><path class="pt-l" d="M398 49C429 49 429 87 460 87"/><path class="pt-l pt-made" d="M398 49C429 49 429 125 460 125"/><path class="pt-l pt-made" d="M398 49C429 49 429 163 460 163"/><path class="pt-l pt-alt" d="M398 49C429 49 429 201 460 201"/><text class="pt-h" x="0" y="18">Parents</text><text class="pt-v" x="0" y="45">after Heliopolis cosmogony</text><g class="pt-p pt-x" data-id="n:nu"><title>Nu</title><rect x="0" y="50" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="69">Nu</text><text class="pt-d" x="160" y="69" text-anchor="end">born from</text></g><text class="pt-v" x="0" y="105">after Memphite view, Shabaka Stone</text><a class="pt-p pt-dim" href="/god/ptah" data-id="ptah"><title>Ptah</title><rect x="0" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="129">Ptah</text><text class="pt-d" x="160" y="129" text-anchor="end">made by</text></a><text class="pt-h" x="230" y="18">Atum</text><a class="pt-p pt-me" href="/god/atum" data-id="atum"><title>Atum</title><rect x="230" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="53">Atum</text></a><text class="pt-v" x="230" y="83">consorts</text><a class="pt-p pt-sp" href="/god/iusaaset" data-id="iusaaset"><title>Iusaaset</title><rect x="230" y="88" width="168" height="30" rx="6"/><text class="pt-n" x="240" y="107">Iusaaset</text></a><text class="pt-h" x="460" y="18">Children</text><a class="pt-p pt-dim" href="/god/shu" data-id="shu"><title>Shu</title><rect x="460" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="53">Shu</text></a><a class="pt-p" href="/god/tefnut" data-id="tefnut"><title>Tefnut</title><rect x="460" y="72" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="91">Tefnut</text></a><a class="pt-p" href="/god/heka" data-id="heka"><title>Heka</title><rect x="460" y="110" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="129">Heka</text></a><a class="pt-p" href="/god/hu" data-id="hu"><title>Hu</title><rect x="460" y="148" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="167">Hu</text></a><a class="pt-p pt-dim" href="/god/imset" data-id="imset"><title>Imset</title><rect x="460" y="186" width="168" height="30" rx="6"/><text class="pt-n" x="470" y="205">Imset</text></a></svg></div><p class="pt-note">As the sources tell it. A tie of a second account is dashed; each account is named. Figures without a page of their own are shown plain.</p></div><script src="/pantheon.js?v=1" defer></script><div class="profile-inv"><p class="profile-inv-k">Other ties</p><p class="profile-inv-l"><a href="/god/ra">Ra<span>Identified with, after Ra-Atum, in the Pyramid Texts</span></a><a href="/god/khepri">Khepri<span>Identified with, after Khepri-Atum, the whole solar cycle</span></a><a href="/god/osiris">Osiris<span>Companion of, after Coffin Texts, at the end of time</span></a><a href="/god/am-heh">Am-heh<span>Rival of, after only Atum could repel him</span></a><a href="/god/bennu">Bennu<span>Companion of, after enabled his creative acts</span></a><a href="/god/nebethetepet">Nebethetepet<span>Companion of, after female counterpart</span></a><a href="/god/nehebkau">Nehebkau<span>Companion of, after Atum calms his nature</span></a><a href="/god/nun">Nun<span>Companion of, after in the Ennead cosmogony</span></a></p></div><details class="pt-all"><summary>All 7 relations, with the words of the sources</summary><ul><li><span class="pt-all-w">Child</span> <a href="/god/shu">Shu</a> <span class="pt-all-v">after Heliopolis myth</span><q>He created himself and is the father of Shu and Tefnut, the divine couple</q></li><li><span class="pt-all-w">Child</span> <a href="/god/tefnut">Tefnut</a> <span class="pt-all-v">after Heliopolis myth</span><q>He created himself and is the father of Shu and Tefnut, the divine couple</q></li><li><span class="pt-all-w">Born from</span> Nu <span class="pt-all-v">after Heliopolis cosmogony</span><q>having created himself, sitting on a mound (benben) (or identified with the mound itself), and rose from the primordial waters (Nu)</q></li><li><span class="pt-all-w">Made by</span> <a href="/god/ptah">Ptah</a> <span class="pt-all-v">after Memphite view, Shabaka Stone</span><q>The Memphites (priests of Memphis), on the other hand, believed that Ptah created Atum in a more intellectual way, using his speech and thought</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/ra">Ra</a> <span class="pt-all-v">after Ra-Atum, in the Pyramid Texts</span><q>where he is sometimes syncretized with Ra to form Ra-Atum</q></li><li><span class="pt-all-w">Identified with</span> <a href="/god/khepri">Khepri</a> <span class="pt-all-v">after Khepri-Atum, the whole solar cycle</span><q>Khepri-Atum encompassed sunrise and sunset</q></li><li><span class="pt-all-w">Companion</span> <a href="/god/osiris">Osiris</a> <span class="pt-all-v">after Coffin Texts, at the end of time</span><q>he and Osiris would be the only ones to survive the end of time as serpents</q></li></ul></details>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">Stories</h2>
+        <div class="profile-section-body"><p>In the Pyramid Texts Atum is a creator and father to the king, sometimes joined with Ra as Ra-Atum, and in the Old Kingdom the Egyptians believed he lifted the dead king's soul from the pyramid to the starry heavens. Born out of loneliness, his children Shu and Tefnut were curious about the primeval waters and went to explore, vanishing in the dark. He lost them, sent the Eye of Ra to find them, and wept when they returned.</p><p>In the Coffin Texts Atum describes to Osiris the end of the universe, when everything will cease except the elements of the primordial waters. In the Book of the Dead he is said to have ascended from the chaos waters with the appearance of a snake, the animal that renews itself each morning. In the solar cycle the serpentine Atum is set against the scarab-headed Khepri, the young sun, whose name comes from the verb "to come into existence"; Khepri-Atum covered sunrise and sunset.</p></div>
+      </div>
+      <div class="profile-section-block" id="worship">
+        <h2 class="profile-section-title">Worship and Cult</h2>
+        <div class="profile-section-body"><p>Heliopolis (Annu or Iunu) was the centre of his worship. The only surviving remnant of the city is the obelisk of the Temple of Ra-Atum in Al-Masalla in Cairo, put up by Senusret I of the Twelfth Dynasty. In the Middle Kingdom Atum features in spells of the Book of the Dead that help the journey to the afterlife. In the New Kingdom the Divine Adoratrices of Amun, the Theban royal high priestesses, acted as the Hand of Atum in temple rituals. Atum continued to be worshipped through cult rituals that bound him to the king, and by the Late Period he appears as a lizard on small reliquaries and amulets.</p></div>
+      </div>
+      <div class="profile-section-block" id="depiction">
+        <h2 class="profile-section-title">Symbols and Depiction</h2>
+        <div class="profile-section-body"><p>Atum is usually shown as a man wearing the tripartite wig or the double crown of Upper and Lower Egypt, which stresses his link with kingship. In the Netherworld Books he is sometimes an old man leaning on a stick, the ageing evening sun. He is also shown as a serpent, the form he returns to at the end of the creative cycle, and occasionally as a mongoose, lion, bull, lizard or ape. As a solar god he can be a scarab, and as a primeval being the primeval mound. In the Greco-Roman period he was sometimes a standing ape holding a bow and arrow.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>Atum was the self-created primordial god of Heliopolis, who rose from the waters of Nu, fathered Shu and Tefnut, and was the evening sun. He was joined with Ra and Khepri, and the Coffin Texts say he will return creation to the waters at the end of time.</em></p>
+
+    <section class="related-empires"><p class="profile-references-title">More of Egyptian mythology</p><p class="pt-more"><a href="/mythology/egyptian-mythology">Egyptian mythology: the tradition, its family tree and every figure &rarr;</a> <a href="/god/">All gods and divine beings &rarr;</a></p></section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>
+(function(){
+  var name="Atum",slug="atum",url="https://the-epoch-institute.org/god/atum";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Atum on The Epoch Institute — family, stories and worship. https://the-epoch-institute.org/god/atum #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/god/atum"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Atum",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Atum",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>

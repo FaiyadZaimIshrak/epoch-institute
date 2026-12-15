@@ -1,0 +1,70 @@
+{
+ "name": "Syme",
+ "rank": "mortal",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Syme was a woman who gave her name to the island of Syme.",
+ "info": "Syme was the eponym of the island of Syme, daughter of Ialysos and Dotis in Athenaeus, and in Diodorus Siculus the mother of Chthonius by Poseidon.",
+ "facts": {
+  "domains": "",
+  "symbols": "",
+  "parents": "Ialysos and Dotis (Athenaeus)",
+  "consorts": "Glaucus (Athenaeus); Poseidon (Diodorus Siculus)",
+  "children": "Chthonius (Diodorus Siculus)",
+  "centres": "the island of Syme",
+  "equivalents": ""
+ },
+ "t": [
+  "Syme gave her name to the island of Syme."
+ ],
+ "dyk": "",
+ "sections": {
+  "who": "<p>Syme was the eponym of the island of Syme, a figure of Greek mythology told of by Athenaeus and by Diodorus Siculus.</p>",
+  "family": "<p>According to Athenaeus, Syme was the daughter of Ialysos and Dotis. She was carried off by the sea god Glaucus on his way back from Asia, and Glaucus named a deserted island he landed on after Syme. Diodorus Siculus, however, writes of Syme as the mother of Chthonius with Poseidon, and mentions that it was Chthonius who named the island after Syme.</p>",
+  "stories": "",
+  "worship": "",
+  "depiction": "",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Ialysos",
+   "parent",
+   "Athenaeus",
+   "Syme was the daughter of Ialysos and Dotis"
+  ],
+  [
+   "Dotis",
+   "parent",
+   "Athenaeus",
+   "Syme was the daughter of Ialysos and Dotis"
+  ],
+  [
+   "Glaucus",
+   "companion",
+   "Athenaeus; carried her off",
+   "She was carried off by the sea god Glaucus"
+  ],
+  [
+   "Poseidon",
+   "spouse",
+   "Diodorus Siculus",
+   "Syme as the mother of Chthonius with Poseidon"
+  ],
+  [
+   "Chthonius",
+   "child",
+   "Diodorus Siculus; not the son of Aegyptus",
+   "Syme as the mother of Chthonius with Poseidon"
+  ]
+ ],
+ "summary": "Syme is the eponym of the island of Syme. Athenaeus makes her the daughter of Ialysos and Dotis, carried off by Glaucus, while Diodorus Siculus makes her the mother of Chthonius by Poseidon.",
+ "notes": [
+  "The two sources disagree on who named the island: Glaucus (Athenaeus) or Chthonius (Diodorus Siculus). Both are kept."
+ ],
+ "tradition": "greek",
+ "region": "Europe"
+}

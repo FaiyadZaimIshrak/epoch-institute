@@ -1,0 +1,118 @@
+{
+ "name": "Amphiaraus",
+ "tradition": "greek",
+ "rank": "hero",
+ "region": "Europe",
+ "span": "hero cult at the Amphiareion of Oropos",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Amphiaraus was a seer who knew the war against Thebes would kill him, and the earth swallowed him alive.",
+ "info": "Amphiaraus was a seer of Greek mythology, one of the Seven against Thebes, swallowed by the earth at the battle and afterwards worshipped as a chthonic hero with a healing and dream oracle at Oropos.",
+ "facts": {
+  "domains": "seers and prophecy; healing; dream oracles",
+  "symbols": "",
+  "parents": "Oicles and Hypermnestra (Hyginus); Apollo (\"some authors\")",
+  "consorts": "Eriphyle",
+  "children": "Alcmaeon; Amphilochus; Eurydice; Demonissa; Alcmena; Alexida",
+  "centres": "the Amphiareion of Oropos",
+  "equivalents": ""
+ },
+ "t": [
+  "Amphiaraus was a seer and one of the leaders of the Seven against Thebes.",
+  "He joined the doomed expedition only because his wife Eriphyle, bribed with a necklace, compelled him.",
+  "The earth swallowed him and he was later worshipped at Oropos as a healing and oracular hero."
+ ],
+ "dyk": "At his sanctuary at Oropos, a petitioner made a sacrifice of a few coins or a ram, then slept inside and received a dream with the solution to the problem.",
+ "sections": {
+  "who": "<p>Amphiaraus, or Amphiaraos (\"very sacred\"), was in Greek mythology a seer, the son of Oicles, and one of the leaders of the Seven against Thebes. Zeus and Apollo favoured him, and Zeus gave him his oracular talent. He was present at the Calydonian boar hunt and counted as an Argonaut. After his death he became a chthonic hero, worshipped and consulted at his sanctuary.</p>",
+  "family": "<p>Amphiaraus was the son of Oicles, which made him a great-grandson of the seer Melampus. The mythographer Hyginus says his mother was Hypermnestra, daughter of Thestius and sister of Leda, and reports that \"some authors\" said he was the son of Apollo. He married Eriphyle, sister of his cousin Adrastus, and by her was the father of two sons, Alcmaeon and Amphilochus. Pausanias names three daughters, Eurydice, Demonissa and Alcmena, and Plutarch a daughter Alexida. The Clytidae, a clan of seers at Olympia, claimed descent from Clytius, a son of Alcmaeon. In Roman legend a son named Catillus founded the colony that became Tibur, now Tivoli.</p>",
+  "stories": "<p>Amphiaraus foresaw the death of everyone who joined Adrastus' expedition against Thebes and at first refused. His wife Eriphyle, who had been bribed by Polynices with the necklace of Harmonia, compelled him to go. Aware of her corruption, he asked his sons Alcmaeon and Amphilochus to avenge his death by killing her should he not return. On the way he repeatedly warned the others that the expedition would fail, and blamed Tydeus for starting it. At a feast, an eagle seized his spear and dropped it, and it was fixed in the soil and became a laurel tree.</p><p>In the battle, as he fled Periclymenus, son of Poseidon, Zeus threw his thunderbolt, and the earth opened and swallowed Amphiaraus, his charioteer Baton and his chariot, on the spot where the laurel had grown, before Periclymenus could stab him in the back. Alcmaeon then killed his mother, was pursued by the Erinyes, and was later killed by the sons of King Phegeus.</p>",
+  "worship": "<p>At the Amphiareion of Oropos, northwest of Attica, Amphiaraus was worshipped with a hero cult as a healing and fortune-telling god associated with Asclepius. After sacrificing a few coins, or sometimes a ram, a petitioner slept in the temple and received a dream detailing the solution. Games called the Amphiaria were held there in his honour.</p>",
+  "depiction": "<p>Pausanias reports a scene on the Chest of Kypselos at Olympia showing Amphiaraus' departure for the expedition against Thebes, with the infant Amphilochus, Eriphyle, her daughters Eurydice and Demonissa, and a naked Alcmaeon.</p>",
+  "legacy": "<p>In the Python, Timon of Phlius first meets Pyrrho on the grounds of the temple of Amphiaraus, perhaps because Pyrrho belonged to the Clytidae. Schubert set Theodor Körner's poem \"Amphiaraos\" as a lied, D 166. In Dante's Inferno, Amphiaraus is among the Sorcerers in Hell's Circle of Fraud, for foreseeing his death.</p>"
+ },
+ "relations": [
+  [
+   "Oicles",
+   "parent",
+   "",
+   "Amphiaraus was the son of Oicles."
+  ],
+  [
+   "Hypermnestra",
+   "parent",
+   "Hyginus",
+   "The mythographer Hyginus says that Amphiaraus's mother was Hypermnestra, the daughter of Thestius."
+  ],
+  [
+   "Apollo",
+   "parent",
+   "some authors, per Hyginus",
+   "Hyginus also reports that \"some authors\" said that Amphiaraus was the son of Apollo."
+  ],
+  [
+   "Eriphyle",
+   "spouse",
+   "",
+   "Amphiaraus married Eriphyle, the sister of his cousin Adrastus (the grandson of Melampus's brother Bias), and by her was the father of two sons, Alcmaeon and Amphilochus."
+  ],
+  [
+   "Alcmaeon",
+   "child",
+   "",
+   "Amphiaraus married Eriphyle, the sister of his cousin Adrastus (the grandson of Melampus's brother Bias), and by her was the father of two sons, Alcmaeon and Amphilochus."
+  ],
+  [
+   "Amphilochus",
+   "child",
+   "",
+   "Amphiaraus married Eriphyle, the sister of his cousin Adrastus (the grandson of Melampus's brother Bias), and by her was the father of two sons, Alcmaeon and Amphilochus."
+  ],
+  [
+   "Eurydice",
+   "child",
+   "Pausanias; not the wife of Orpheus",
+   "From the geographer Pausanias, we hear of three daughters, Eurydice, Demonissa and Alcmena."
+  ],
+  [
+   "Demonissa",
+   "child",
+   "Pausanias",
+   "From the geographer Pausanias, we hear of three daughters, Eurydice, Demonissa and Alcmena."
+  ],
+  [
+   "Alcmena",
+   "child",
+   "Pausanias; not the mother of Heracles",
+   "From the geographer Pausanias, we hear of three daughters, Eurydice, Demonissa and Alcmena."
+  ],
+  [
+   "Alexida",
+   "child",
+   "Plutarch",
+   "According to Plutarch, Alexida was a daughter of Amphiaraus."
+  ],
+  [
+   "Catillus",
+   "child",
+   "Roman and Etruscan legend",
+   "Etruscan tradition inherited by the Romans is doubtless the origin of a son of Amphiaraus named Catillus"
+  ],
+  [
+   "Periclymenus",
+   "rival",
+   "son of Poseidon, not the Argonaut",
+   "Amphiaraus sought to flee from Periclymenus"
+  ]
+ ],
+ "summary": "Amphiaraus was a seer and one of the Seven against Thebes, who went to a war he knew he would lose because his wife Eriphyle was bribed. The earth swallowed him, and he was afterwards worshipped at Oropos as a healing and oracular hero.",
+ "notes": [
+  "No desc file was supplied for this figure.",
+  "The article says Eriphyle is the sister of Adrastus, and that Amphiaraus' sons avenge him; the article's own spelling \"Amphiararaus\" (Pausanias paragraph) was ignored.",
+  "The article says both \"Etruscan tradition\" (Catillus) and \"Roman legends\" (founder of Tibur); the two founders (Catillus and Tiburtus) are told in the page.",
+  "Amphiaraus is also said to be the son of Apollo by \"some authors\" per Hyginus."
+ ],
+ "role": "seer"
+}

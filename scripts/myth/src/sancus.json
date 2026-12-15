@@ -1,0 +1,74 @@
+{
+  "name": "Sancus",
+  "tradition": "italic",
+  "rank": "god",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Sancus was a Roman god of trust and oaths, whose temple on the Quirinal Hill had no roof so oaths could be sworn under the sky.",
+  "info": "Sancus, also called Sangus or Semo Sancus, was a god of trust, honesty and oaths in ancient Roman religion, whose cult, one of the most ancient among the Romans, probably derived from Umbrian influences.",
+  "facts": {
+    "domains": "trust (fides); honesty; oaths; contracts; heavenly light",
+    "symbols": "the ossifrage (avis sanqualis); the club of Hercules; lightning bolts",
+    "parents": "Jupiter (according to Varro, from Aelius Stilo)",
+    "consorts": "",
+    "children": "Sabus",
+    "centres": "the Quirinal Hill, Rome; Velitrae; the Tiber Island",
+    "equivalents": "Hercules; Fisus Sansi (Umbrian); Indra (Woodard)"
+  },
+  "t": [
+    "Sancus guaranteed oaths: those sworn at the signing of a contract named him as guarantor and called on him to protect the honour of the signatories' pledges.",
+    "His temple on the Quirinal Hill had no roof, so that oaths could be taken under the sky, and his priests were called sacerdotes bidentales.",
+    "Justin Martyr's report of a statue to Simon Magus is thought to be a misreading of an inscription to Semo Sancus found on the Tiber Island in 1574."
+  ],
+  "dyk": "Justin Martyr wrote that Simon Magus was honoured with a statue on an island in the Tiber inscribed Simoni Deo Sancto, but in 1574 a statue of Semo Sancus was unearthed there, and most scholars think Justin confused the two.",
+  "sections": {
+    "who": "<p>In ancient Roman religion Sancus (also known as Sangus or Semo Sancus) was a god of trust (fides), honesty and oaths. His cult, one of the most ancient among the Romans, probably derived from Umbrian influences. Cato and Silius Italicus wrote that Sancus was a Sabine god and the father of the eponymous Sabine hero Sabus, and he is thus sometimes considered a founder deity. His oaths were said to protect marriage, hospitality, law, commerce and, in particular, formal contracts. The god was also called Dius Fidius.</p>",
+    "family": "<p>Varro, attributing the opinion to his teacher Aelius Stilo, recorded that Sancus was the son of Jupiter: Stilo explained the name Dius Fidius as Diovis Filius, \"son of Jove\", and compared it to the Greek Dioskouros applied to Castor. Cato and Silius Italicus wrote that he was the father of the Sabine hero Sabus. Sancus was identified with Hercules, who was likewise the guardian of the sanctity of oaths.</p>",
+    "stories": "<p>Scholars have read Sancus in several ways. Woodard interpreted him as the Roman equivalent of the Vedic god Indra, who relies on the help of the Maruts, which Woodard takes to correspond to the Semones of the carmen Arvale, in killing the dragon Vrtra and so freeing the waters and averting drought; in Roman myth Hercules would represent this figure in killing the monster Cacus. Wissowa proposed that Semo Sancus was the genius of Jupiter, which Fowler cautioned looks anachronistic. Mommsen, Fowler and Dumézil rejected the tradition of a Sabine origin and held that Sancus was shared by all ancient Italic peoples.</p>",
+    "worship": "<p>The temple of Sancus stood on the Quirinal Hill under the name Semo Sancus Dius Fidius. Dionysius of Halicarnassus writes that the Sabines who occupied the Quirinal imported the worship at a very early time, and tradition says that perhaps King Titus Tatius dedicated a small shrine. The building of the temple is generally ascribed to Lucius Tarquinius Superbus, though it was dedicated by Spurius Postumius on 5 June 466 BCE. His festival fell on the nonae of June, 5 June. Classical writers described the shrine as having no roof so that oaths could be taken under the sky. Dionysius records that the treaty between Rome and Gabii was kept in the temple, written on the skin of the ox sacrificed to the god.</p><p>The shrine had a chapel with relics of the regal period, among them a bronze statue of Tanaquil or Gaia Caecilia, whose belt held remedies that people came to collect. Semo Sancus also had a large sanctuary at Velitrae, now Velletri, and possibly a shrine or altar on the Tiber Island. His priests were called sacerdotes bidentales, organised as a decuria under a magister quinquennalis, and sacrificed lambs of two years old.</p>",
+    "depiction": "<p>A life-sized statue inscribed Semo Sancus Dius Fidus was found on the Tiber Island, of the archaic Apollo (kouros) type, though the face and body are realistic. Both hands are missing, so his attributes cannot be known. Visconti suggested the club of Hercules or the ossifrage, the augural bird proper to the god (avis sanqualis), and other scholars think he held lightning bolts in his left hand. The statue is now in the Galleria dei Candelabri of the Vatican Palace.</p>",
+    "legacy": "<p>Sancus is a god of the sphere of sovereignty, what Dumézil calls the first function, shared with Jupiter. The word Sancus derives from a Latin, Umbrian or Sabine source and is connected to Latin sancire (to hallow) and so to sanctus and the English saint, sacred and sanction. The Umbrian god Fisus Sansi of the Iguvine Tables corresponds to him. In Etruscan, N. Thomas De Grummond suggested Selvans Sanchuneta, and Tec Sans on bronze statues from near Cortona may be a form of the same name. Justin Martyr's report of a statue to Simon Magus is generally thought a confusion with his inscription.</p>"
+  },
+  "relations": [
+    [
+      "Jupiter",
+      "parent",
+      "Varro, from Aelius Stilo",
+      "Sancus was considered the son of Jupiter, an opinion recorded by Varro and attributed to his teacher Aelius Stilo."
+    ],
+    [
+      "Sabus",
+      "child",
+      "Cato and Silius Italicus",
+      "Sancus was a Sabine god and father of the eponymous Sabine hero Sabus"
+    ],
+    [
+      "Hercules",
+      "identified-with",
+      "Aelius Stilo, Varro, Macrobius and Woodard",
+      "Hence his identification with Hercules, who was likewise the guardian of the sanctity of oaths."
+    ],
+    [
+      "Enyalius",
+      "identified-with",
+      "one view; Enyalius as the son of Mars",
+      "Semo Sancus could be considered identical with the god Enyalius son of Mars"
+    ],
+    [
+      "Salus",
+      "companion",
+      "their shrines stood on neighbouring hilltops of the Quirinal",
+      "The two gods were related in several ways."
+    ]
+  ],
+  "summary": "Sancus was a Roman and Italic god of trust, honesty and oaths, worshipped at a roofless temple on the Quirinal Hill. Ancient and modern writers variously make him a son of Jupiter, a Sabine founder, a double of Hercules or a form of Dius Fidius.",
+  "notes": [
+    "The article is long and disputes the god's identity at length; the page keeps each view with its author. Fisus Sansi, Selvans Sanchuneta and Tec Sans are told in the text, not drawn as relations.",
+    "The article states both that Sancus was a Sabine god and that Mommsen, Fowler and Dumézil reject the Sabine origin; both are given.",
+    "The article says the worship was introduced by Sabines and the building ascribed to Tarquinius Superbus, dedicated in 466 BCE, so the cult's start is not dated in the metadata."
+  ]
+}

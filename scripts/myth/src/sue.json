@@ -1,0 +1,60 @@
+{
+  "name": "Sué",
+  "tradition": "inca",
+  "rank": "god",
+  "region": "Americas",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Sué was the Muisca god of the Sun, husband of the Moon goddess Chía.",
+  "info": "Sué is the god of the Sun in the religion of the Muisca of the Altiplano Cundiboyacense, husband of the Moon goddess Chía, worshipped above all in the Temple of the Sun at Sugamuxi.",
+  "facts": {
+    "domains": "the Sun; the harvests; the northern Muisca zaques",
+    "symbols": "",
+    "parents": "",
+    "consorts": "Chía",
+    "children": "",
+    "centres": "the Temple of the Sun in Sugamuxi (Sogamoso); Bacatá; Guatavita",
+    "equivalents": ""
+  },
+  "t": [
+    "Sué was the Muisca god of the Sun and the husband of the Moon goddess Chía.",
+    "He was created by Chiminigagua, together with Chía.",
+    "His main temple stood at Sugamuxi, now Sogamoso, the City of the Sun."
+  ],
+  "dyk": "On the date of the summer solstice the Muisca nobles went in procession to the temples, and the people adored their own shadows, believing Sué gave each of them a personal god that went with them all day.",
+  "sections": {
+    "who": "<p>Sué, also written Xué, Sua, Zuhe or Suhé (from the Chibcha for \"sun\"), was the god of the Sun in the religion of the Muisca. He was married to the Moon goddess Chía. The Muisca and their confederation were one of the four advanced civilisations of the Americas, and developed their own religion on the Altiplano Cundiboyacense in the Andes. Both the Sun and the rain, embodied by Chibchacum, were very important for their agriculture.</p>",
+    "family": "<p>After Chiminigagua created light and the world, he created Chía and Sué to represent the Moon and the Sun. The two were married. The conquistador Gonzalo Jiménez de Quesada wrote of the Muisca: \"they have the Sun and the Moon as breeders of all the things and believe they are together as husband and wife having created the councils\".</p>",
+    "stories": "",
+    "worship": "<p>Chía was related to the zipas of the southern Muisca Confederation, while Sué governed the zaques of the northern Muisca. The cacique of Ramiriquí was also related to Sué. He was worshipped in the Temple of the Sun in Sugamuxi, now called Sogamoso, the City of the Sun. Other temples attributed to him stood in Bacatá and Guatavita. The original Sun Temple in Sogamoso was destroyed by the torch fires of the Spanish conquerors.</p><p>At the summer solstice the Muisca nobles went in procession to the temples and made sacrifices to ask for blessings on the yearly harvests. The people marked the day with grand festivities, painted their bodies and drank chicha. They also adored their own shadows, believing that Sué gave each of them a personal god that they carried with them all day.</p>",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Chía",
+      "spouse",
+      "",
+      "He was married to Moon goddess Chía"
+    ],
+    [
+      "Chiminigagua",
+      "created-by",
+      "",
+      "he created Chía and Sué to represent the Moon and the Sun respectively"
+    ],
+    [
+      "Chibchacum",
+      "companion",
+      "god of the rain",
+      "Both the Sun and rain, impersonated by Chibchacum"
+    ]
+  ],
+  "summary": "Sué was the god of the Sun in Muisca religion, created by Chiminigagua and married to the Moon goddess Chía. He was worshipped at the Temple of the Sun in Sugamuxi, and at the summer solstice nobles processed to his temples to ask for good harvests.",
+  "notes": [
+    "The batch file gives the tradition as \"inca\" and the region as Americas; the article is about the Muisca religion (Chibcha), not the Inca. The tradition value was kept as given; the editor may change it to Muisca. The Spanish word \"the councils\" in Quesada's quote is as in the article."
+  ]
+}

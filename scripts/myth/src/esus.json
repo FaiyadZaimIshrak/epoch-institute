@@ -1,0 +1,48 @@
+{
+ "name": "Esus",
+ "tradition": "celtic",
+ "rank": "god",
+ "region": "Europe",
+ "span": "attested from the 1st century BCE; perhaps in Latin literature as late as the 5th century CE",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": false,
+ "kid": "Esus was a Gaulish god shown on Gallo-Roman monuments cutting down a tree.",
+ "info": "Esus was a Celtic god known from a Roman poem, a few inscriptions and two Gallo-Roman monuments that show him beside a tree, a bull and three cranes.",
+ "facts": {
+  "domains": "trees; sacrifice",
+  "symbols": "a billhook; a tree; a bull with three cranes",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "Gaul; Noricum; perhaps Roman North Africa",
+  "equivalents": "Mars; Mercury (in the Lucan scholia)"
+ },
+ "t": [
+  "Esus is named by the Roman poet Lucan, with Teutates and Taranis, as a god to whom the Gauls made human sacrifice.",
+  "The Pillar of the Boatmen in Paris and a monument from Trier show him with a tree, a bull and three cranes.",
+  "Only two inscriptions certainly name him, and scholars disagree about what the pictures and the sacrifice mean."
+ ],
+ "dyk": "The earliest certain mention of Esus is a votive base found in 1987 at Gurina, in Roman Noricum, dated to the end of the 1st century BCE.",
+ "sections": {
+  "who": "<p>Esus is a Celtic god known from iconographic, epigraphic and literary sources. The Roman poet Lucan, in the Pharsalia, names him with Teutates and Taranis as gods to whom the Gauls sacrificed humans. Rare among Greco-Roman texts, the passage gives Celtic gods under their native names. Scholars have proposed many etymologies for the name, and Wolfgang Meid has suggested it may be a euphemism, cover-name or epithet. Claude Sterckx has questioned whether Esus was the name of only one deity, though that is a minority view.</p>",
+  "family": "",
+  "stories": "<p>The scholia to Lucan, which are early medieval but rely on earlier sources, say that the victims of Esus were suspended from a tree and bloodily dismembered. The Latin is cramped and ambiguous, and scholars have read it in several ways: the victim tied to the tree and then dismembered, dismembered by means of branches, or injured and then hung by the armpits or limbs. The rite has been compared with Welsh and Germanic stories and with the violent end of the Lindow Man.</p><p>A pictorial story is known from stone. On the Pillar of the Boatmen, Esus is shown with a billhook, aiming at a tree. Beside him is Tarvos Trigaranus, the \"Bull with three cranes\", a bull with two birds on its back and one between its horns. A monument from Trier repeats the scene. Its nature is little understood, and it is not clear whether Esus is felling or pruning the tree. Jan de Vries suggested a sacred enthronement ritual.</p>",
+  "worship": "<p>Esus appears rarely in inscriptions, with only two certain attestations of his name. One is the legend on the Pillar of the Boatmen. The other is a votive offering to Esus, spelled Aeso, on a bronze statuette base found at Gurina in Roman Noricum, dated to the end of the 1st century BCE. A fragment of a stele from Caesarea in Mauretania may record a votive inscription from one Peregrinus, though Andreas Hofeneder withholds judgement. His name is commoner in personal names such as Esugenus and Esumagius, and some British names may point to his worship in Britain. Philippe Leveau and Bernard Remy have suggested that the few inscriptions may reflect a Roman suppression of the cult.</p>",
+  "depiction": "<p>On the Pillar of the Boatmen, erected at Lutetia in the time of Tiberius, Esus is a bearded man in a tunic with a billhook in his left hand, grasping a tree with his right. On the Trier monument, dedicated to Mercury by Indus of the Mediomatrici, a beardless man in a tunic strikes at a tree in which a bull's head and three birds can be seen. Jean-Jacques Hatt has identified eight other images as Esus, but Marcel Le Glay calls these identifications uncertain.</p>",
+  "legacy": "<p>The three commentaries on Lucan identify Esus with Mars, though the scholiast of the Commenta notes that other sources identify him with Mercury, as a god of merchants. Max Ihm regards the Mercury equation as unlikely because the Trier monument shows the two as separate gods. Lactantius, in the Divine Institutes, repeats Lucan on Esus, and Petronius may allude to him in the Satyricon.</p>"
+ },
+ "relations": [
+  ["Mars", "identified-with", "the three commentaries on Lucan", "which identifies Esus as Mars (Roman god of war)"],
+  ["Mercury", "identified-with", "another source noted by the scholiast of the Commenta", "other sources give an interpretatio of Esus as Mercury"],
+  ["Tarvos Trigaranus", "companion", "Pillar of the Boatmen", "him and an allied character, Tarvos Trigaranos, by name"]
+ ],
+ "summary": "Esus is a Celtic god named by Lucan, with Teutates and Taranis, as receiving human sacrifice. He is shown cutting a tree beside a bull and three cranes on monuments at Paris and Trier. Little else is certain of his cult.",
+ "notes": [
+  "The article gives Esus no parents, consorts or children, so family is empty.",
+  "The article does not give a year range for the cult; start and end are left null.",
+  "desc/esus.txt calls the Pillar a 1st-century monument and says the Trier relief shows him; the article dates the Pillar to the time of Tiberius and the Trier monument only to the early imperial period. No contradiction.",
+  "Kids set false because the page centres on human sacrifice."
+ ]
+}

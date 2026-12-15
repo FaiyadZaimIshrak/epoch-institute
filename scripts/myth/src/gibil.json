@@ -1,0 +1,122 @@
+{
+ "tradition": "mesopotamian",
+ "region": "Ancient Near East",
+ "name": "Gibil",
+ "rank": "god",
+ "span": "attested from the Early Dynastic period to the Seleucid period",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Gibil was the Mesopotamian god of fire, who could help smiths and purify things but also burn houses and fields.",
+ "info": "Gibil, also known by the Akkadian name Girra, was a Mesopotamian god of fire in both its positive and negative aspects, who also played a role in ritual purification and whose symbol was a torch.",
+ "facts": {
+  "domains": "fire; ritual purification; metallurgy; warding off malevolent magic",
+  "symbols": "a torch",
+  "parents": "the Abzu; Enlil; Anu; Shalash; Nuska (in different traditions)",
+  "consorts": "Ninirigal",
+  "children": "",
+  "centres": "perhaps Eridu; Nippur (as Girra in the temple of Nuska); Uruk",
+  "equivalents": "Girra (his Akkadian name); one of the names of Marduk"
+ },
+ "t": [
+  "Gibil was the god of fire, both useful in furnaces and kilns and destructive when lightning set a house on fire.",
+  "Multiple genealogies were assigned to him, and An = Anum names Ninirigal as his spouse.",
+  "He was closely associated with Shamash and Nuska, and in the Enūma Eliš he is one of the names of Marduk."
+ ],
+ "dyk": "In a Sumerian myth fragment the fire god Girra defeats Elamatum, \"the Elamite woman\", and her remains are turned into something visible in the sky.",
+ "sections": {
+  "who": "<p>Gibil (𒀭𒉈𒄀), also known under the Akkadian name Girra, was a Mesopotamian god associated with fire, both in its positive and negative aspects. He also played a role in ritual purification, and textual sources indicate that his symbol was a torch, though no representations of him have been identified in Mesopotamian art. He is first attested in Early Dynastic texts from Shuruppak, was a member of the pantheon of Eridu, and was worshiped in Nippur in the Kassite period, with later attestations from Assyria and Uruk. Most scholars treat Gibil and Girra as the same deity; Johanna Tudeau argues they were initially separate but fully merged by the Old Babylonian period or shortly after.</p>",
+  "family": "<p>Multiple genealogies could be assigned to Gibil. Piotr Michalowski argues that beliefs about his origin reflected his association with Eridu, as he could be considered \"the son of the Abzu\". According to another tradition his father was Enlil, as documented in an Old Babylonian Akkadian source; Maqlû calls him a \"scion\" of Anu and an offspring of Shalash, and references to Nuska as his father are known as well. The god list An = Anum indicates that the goddess Ninirigal could be considered his spouse, and that his divine attendant (sukkal) was Nablum, \"flame\".</p>",
+  "stories": "<p>An imgida text on a fragmentary tablet from Old Babylonian Nippur describes Gibil's birth in a place called AB-gal and his joining the moon god Nanna in the sky in the evening, apparently providing light during the night alongside him. A fragment of a myth of Girra and Elamatum describes Enlil proclaiming the destiny decreed for Girra after his defeat of Elamatum, \"the Elamite woman\", whose remains are apparently turned into an object visible in the sky. In the Lament for Sumer and Ur, Gibil is among the causes of destruction, apparently setting fire to reeds. In the Epic of Anzû, Girra is one of the three gods who refuse to fight the monster, the other two being Shara and Adad.</p>",
+  "worship": "<p>Gibil was relatively sparsely attested. In Early Dynastic Shuruppak he occurs in offering lists beside the major gods, and the forty-third Zame Hymn is dedicated to him. Only a single house of worship associated with him is known: as Girra he was worshiped in the Emelamḫuš, the temple of Nuska in Nippur, as attested in the Canonical Temple List of the Kassite period. He appears in Assyrian tākultu texts among the gods associated with Shamash, and in Seleucid texts from Uruk, where his introduction likely reflected his role in craftsmanship and his importance to the āšipu and kalû clergy.</p>",
+  "depiction": "<p>Textual sources indicate that Gibil's symbol was a torch, though no iconographic representations of him have been identified. In the Old Babylonian period his name was also used for a star, whose identification is uncertain.</p>",
+  "legacy": "<p>In the Enūma Eliš, Gibil is the forty sixth of the names bestowed upon Marduk after the defeat of Tiamat. The function attributed to Marduk under this name might be \"who makes weapons hard\", possibly a reference to the fire god's role in metallurgy, but the passage is unclear. A literary text on the campaign of Shalmaneser III in Urartu mentions Girra as one of the two gods who accompanied the king, the other being Nergal.</p>"
+ },
+ "relations": [
+  [
+   "Abzu",
+   "parent",
+   "Michalowski, reflecting an association with Eridu",
+   "he could be considered \"the son of the Abzu\""
+  ],
+  [
+   "Enlil",
+   "parent",
+   "an Old Babylonian Akkadian source",
+   "According to another tradition his father was Enlil"
+  ],
+  [
+   "Anu",
+   "parent",
+   "Maqlû",
+   "Maqlû instead calls him a \"scion\" of Anu"
+  ],
+  [
+   "Shalash",
+   "parent",
+   "Maqlû",
+   "The same series of incantations also refers to him as offspring of Shalash"
+  ],
+  [
+   "Nuska",
+   "parent",
+   "another tradition",
+   "References to Nuska as his father are known as well."
+  ],
+  [
+   "Ninirigal",
+   "spouse",
+   "god list An = Anum",
+   "indicates that the goddess Ninirigal could be considered the spouse of Gibil."
+  ],
+  [
+   "Nablum",
+   "companion",
+   "god list An = Anum",
+   "his divine attendant (sukkal) was Nablum (tablet II, line 342)"
+  ],
+  [
+   "Shamash",
+   "companion",
+   "from an Ur III text",
+   "Gibil was connected with the sun god Shamash (Utu)"
+  ],
+  [
+   "Nuska",
+   "companion",
+   "",
+   "Gibil was also closely associated with Nuska."
+  ],
+  [
+   "Kusu",
+   "companion",
+   "late commentaries",
+   "In late commentaries on religious texts, Gibil was often paired with Kusu"
+  ],
+  [
+   "Girra",
+   "identified-with",
+   "his Akkadian name",
+   "Jeremy Black and Anthony Green treat names Gibil and Girra as referring to the same deity."
+  ],
+  [
+   "Marduk",
+   "aspect-of",
+   "one of the fifty names in the Enūma Eliš",
+   "In the Enūma Eliš, Gibil is the forty sixth of the names bestowed upon Marduk"
+  ],
+  [
+   "Elamatum",
+   "rival",
+   "Myth of Girra and Elamatum",
+   "Enlil proclaiming the destiny decreed for Girra after his defeat of Elamatum"
+  ]
+ ],
+ "summary": "Gibil, or Girra, was the Mesopotamian god of fire, helpful to metalworkers and in purification, but also the cause of burned houses and fields. Several genealogies are given for him, and Ninirigal is named as his spouse. In the Enūma Eliš he is one of the names of Marduk.",
+ "notes": [
+  "The article says the reading Gibil is conventional and not securely supported by primary sources, in contrast with Girra; the page uses both.",
+  "The article gives five different fathers or parents for him across sources; all are given as versions.",
+  "The article says his cult centre in the Zame Hymn is Eridu (Michalowski, Krul) or an unknown city NE.GI (Krebernik and Lisman); the page names Eridu only as a possible association."
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "name": "Humban",
+ "tradition": "mesopotamian",
+ "rank": "god",
+ "region": "Ancient Near East",
+ "span": "attested from the Treaty of Naram-Sin of Akkad (reigned 2260-2223 BCE) to the Achaemenid period",
+ "start": -2260, "end": null,
+ "circa": true,
+ "kids": true, "kid": "Humban was a great god of ancient Elam who gave kings divine protection.",
+ "info": "Humban was an Elamite god connected with kitin, or divine protection, who grew in importance in the neo-Elamite period, when many kings bore names invoking him, and who was also worshiped by the earliest Achaemenid rulers.",
+ "facts": {
+   "domains": "kitin (divine protection); kingship",
+   "symbols": "",
+   "parents": "",
+   "consorts": "",
+   "children": "",
+   "centres": "Chogha Zanbil; Til Humba; Zila-Humban",
+   "equivalents": "Enlil (Neo-Assyrian commentaries); Ammankasibar (proposed)"
+ },
+ "t": ["Humban was an Elamite god connected with kitin, the divine protection he was believed to bestow upon rulers.", "His popularity seemingly increased in the neo-Elamite period, when at least thirteen kings or claimants bore names invoking him.", "In the Persepolis fortification archive he is mentioned more often than any other Elamite or Persian deity, including Ahura Mazda."],
+ "dyk": "In the Persepolis fortification archive Humban has twenty six mentions, while Auramazdā, the Old Persian form of Ahura Mazda, appears only ten times.",
+ "sections": {
+  "who": "<p>Humban (Elamite: Humban, also Huban) was an Elamite god, attested in the earliest sources on Elamite religion but seemingly growing in importance only in the neo-Elamite period, when many kings had theophoric names invoking him. He was connected with the concept of kitin, or divine protection. It is likely that while in the west of Elam Inshushinak was regarded as the head of the pantheon, further east the position of Humban was higher. He could be called rišar nappipir, \"greatest of the gods\" or \"great among the gods,\" though the epithet was also applied to Inshushinak. His supremacy could be acknowledged in temples not dedicated to him.</p>",
+  "family": "<p>Heidemarie Koch proposed, from the equation of Humban with Enlil and of Anu with Jabru in Mesopotamian sources, that Jabru was regarded as the father of Humban. However, Jabru is not attested in any Elamite sources, and sometimes was himself described as the Elamite counterpart of Enlil. No other kin are named.</p>",
+  "stories": "",
+  "worship": "<p>The oldest attestation is the Treaty of Naram-Sin of Akkad, whose signatories were the Akkadian ruler (reigned 2260-2223 BCE) and an unknown Elamite monarch. Humban occupies the second place among the divine witnesses, behind Pinikir. In the Middle Elamite period king Untash-Napirisha built a temple of Humban at Chogha Zanbil. Shilhak-Inshushinak I rebuilt a \"residence\" (murti) of Humban. At least thirteen Neo-Elamite kings or claimants, roughly half of the rulers of the period, bore names invoking him, such as Humban-haltash III and Tepti-Humban-Inshushinak. An inscription of Tepti-Humban-Inshushinak indicates a high priestess among his clergy. Topographical names such as Til Humba, \"hill of Humban,\" invoke him. In the Persepolis fortification archive he appears more commonly than any other Elamite or Persian deity, with twenty six mentions, and he received the most offerings of all deities attested in textual sources. Offerings to him are designated as bakadaušiyam, probably a public feast. Most of the nineteen priests of Humban known from Achaemenid documents bear linguistically Iranian names. In the Neo-Assyrian period he was regarded as an equivalent of Enlil.</p>",
+  "depiction": "",
+  "legacy": "<p>Mary Boyce suggested that the prominence of Humban in the Neo-Elamite period influenced the position of Ahura Mazda in later Persian religious traditions, but Wouter Henkelman considers this entirely speculative. It is plausible that the concept of kitin was later assigned to Ahura Mazda, as an inscription of Xerxes using the term indicates. Ahura Mazda's role as a divine kingmaker was also likely modeled on Humban's. Several proposals have been disproved: that he was the same god as Napirisha, that he was the model for Humbaba of the Epic of Gilgamesh, and Georg Hüsing's connection of him with the biblical Haman.</p>"
+ },
+ "relations": [
+  ["Jabru", "parent", "Heidemarie Koch's proposal, doubtful", "Heidemarie Koch proposed that Jabru was regarded as the father of Humban."],
+  ["Enlil", "identified-with", "Neo-Assyrian commentaries on Šurpu", "In the Neo-Assyrian period, Humban was regarded as an equivalent of Enlil"],
+  ["Ammankasibar", "identified-with", "proposed by some researchers", "has been identified with Humban by some researchers"],
+  ["Napirisha", "identified-with", "Walther Hinz's theory, no longer accepted", "Humban was the same god as Napirisha, with the latter being a \"taboo name\" of the former."]
+ ],
+ "summary": "Humban was an Elamite god connected with kitin, the divine protection of kings. Attested from the third millennium BCE, he grew in importance in the neo-Elamite period and is mentioned more often than Ahura Mazda in the Persepolis archive. He was equated with Enlil in the Neo-Assyrian period.",
+ "notes": ["desc/humban.txt calls him a lord of the sky worshipped from the 3rd millennium BCE and says some scholars identify him with Napirisha at Chogha Zanbil; he is attested from the Treaty of Naram-Sin and that the Napirisha identification is no longer supported. It does not call him a lord of the sky. Neither printed.", "The dates for Naram-Sin's reign (2260-2223 BCE) are printed as given; the identity of the Elamite signatory is uncertain."]
+}

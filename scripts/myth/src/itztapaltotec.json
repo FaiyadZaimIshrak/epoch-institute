@@ -1,0 +1,53 @@
+{
+ "name": "Itztapaltotec",
+ "tradition": "aztec",
+ "rank": "god",
+ "region": "Americas",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Itztapaltotec is an obscure Aztec figure, an aspect of the fertility god Xipe Totec.",
+ "info": "In Aztec religion, Itztapaltotec is an aspect of the fertility god Xipe Totec and a patron of a trecena of the calendar, known only from tonalamatl.",
+ "facts": {
+  "domains": "fertility (as an aspect of Xipe Totec); patron of a trecena",
+  "symbols": "a personified knife (probably)",
+  "parents": "",
+  "consorts": "",
+  "children": "",
+  "centres": "",
+  "equivalents": "Xipe Totec (aspect)"
+ },
+ "t": [
+  "Itztapaltotec is an aspect of the fertility god Xipe Totec.",
+  "He is known only from tonalamatl (calendars) and two related manuscripts."
+ ],
+ "dyk": "He is probably related to Itztli, another calendar figure also depicted as a personified knife.",
+ "sections": {
+  "who": "<p>In Aztec religion, Itztapaltotec, sometimes spelled Iztapaltotec, is an aspect of the fertility god Xipe Totec. He is an obscure figure, known only from tonalamatl (calendars). Brief, confusing information about him is given in two related manuscripts, the Codex Telleriano-Remensis and the Codex Ríos (or Codex Vaticanus A).</p>",
+  "family": "",
+  "stories": "<p>In the Aztec calendar, he is one of the patrons of the trecena beginning with the day One Rabbit (<i>ce tochtli</i> in Nahuatl), alongside Xiuhtecuhtli, the god of fire. Xipe Totec proper is the patron of the trecena beginning with the day One Dog (<i>ce itzcuintli</i>).</p>",
+  "worship": "",
+  "depiction": "<p>Itztapaltotec is probably related to Itztli, another figure of the Aztec calendar also depicted as a personified knife.</p>",
+  "legacy": ""
+ },
+ "relations": [
+  [
+   "Xipe Totec",
+   "aspect-of",
+   "",
+   "is an aspect of the fertility god Xipe Totec."
+  ],
+  [
+   "Xiuhtecuhtli",
+   "companion",
+   "co-patron of a trecena",
+   "alongside Xiuhtecuhtli, the god of fire"
+  ]
+ ],
+ "summary": "Itztapaltotec is an obscure Aztec figure, an aspect of Xipe Totec, known only from calendars and two manuscripts. He shares the patronage of a trecena with Xiuhtecuhtli.",
+ "notes": [
+  "Itztli relation is \"probably related\", not identity; marked identified-with only loosely, editor may drop. No desc file."
+ ]
+}

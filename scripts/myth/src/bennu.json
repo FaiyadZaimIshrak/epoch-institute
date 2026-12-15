@@ -1,0 +1,61 @@
+{
+ "name": "Bennu",
+ "tradition": "egyptian",
+ "rank": "god",
+ "region": "Egypt & North Africa",
+ "span": "",
+ "start": null,
+ "end": null,
+ "circa": false,
+ "kids": true,
+ "kid": "Bennu was a bird god of the sun and of being born again, who may have inspired the phoenix.",
+ "info": "Bennu was an ancient Egyptian deity linked with the sun, creation and rebirth, said to be the ba of Ra, and the possible original inspiration for the phoenix of Greek legend.",
+ "facts": {
+  "domains": "the sun; creation; rebirth",
+  "symbols": "heron; benben stone; willow tree; Atef crown",
+  "parents": "self-created",
+  "consorts": "",
+  "children": "",
+  "centres": "Heliopolis",
+  "equivalents": "the Greek phoenix (possibly derived from his name)"
+ },
+ "t": [
+  "Bennu was said to be the ba of the sun deity Ra.",
+  "He was shown as a heron, perched on the benben stone or in a willow tree.",
+  "The Greek phoenix may take its name from Bennu."
+ ],
+ "dyk": "The near-Earth asteroid 101955 Bennu, visited by the spacecraft OSIRIS-REx, is named after the Bennu bird.",
+ "sections": {
+  "who": "<p>Bennu is an ancient Egyptian deity linked with the sun, creation and rebirth. According to Egyptian mythology he was a self-created being who played a role in the creation of the world. He was said to be the ba of the sun deity Ra and to have enabled the creative actions of Atum. His titles included \"He Who Came Into Being by Himself\" and \"Lord of Jubilees\", the latter referring to the belief that Bennu periodically renewed himself as the sun was thought to do. His name is related to the Egyptian verb wbn, meaning \"to rise in brilliance\" or \"to shine\".</p>",
+  "family": "<p>Bennu was self-created. He is described as the ba, the personality component of the soul, of the sun deity Ra.</p>",
+  "stories": "<p>Bennu was said to have flown over the waters of Nun that existed before creation, landing on a rock and issuing a call that determined the nature of creation. He was also a symbol of rebirth and so was associated with Osiris. In funerary literature the deceased assumes the identities of both Osiris and the Bennu, as in Spell 17 of the Papyrus of Ani; in Spell 13 of the Book of the Dead the deceased proclaims their emergence as the Bennu bird.</p>",
+  "worship": "<p>Like Atum and Ra, Bennu was probably worshipped in the cult centre at Heliopolis. He also appears on funerary scarab amulets as a symbol of rebirth.</p>",
+  "depiction": "<p>New Kingdom artwork shows Bennu as a huge grey heron with a long beak and a two-feathered crest. He is sometimes shown perched on a benben stone, which represents Ra and the top stone of a pyramid, or in a willow tree, which represents Osiris. Because of the link with Osiris he sometimes wears the Atef crown instead of the solar disk. The Pyramid Texts of the Old Kingdom refer to the bnw as a symbol of Atum; the bird of the early hieroglyph is not a heron but, it is argued, perhaps a Mediterranean kingfisher.</p>",
+  "legacy": "<p>The Greek historian Herodotus, in the fifth century BCE, recorded that the people of Heliopolis described the phoenix to him, a bird that lived for 500 years. The name \"phoenix\" could be derived from \"Bennu\", though Egyptian sources do not mention a death of the deity. Bennu came to be associated with the planet Venus. Remains of a giant heron species, named Ardea bennuides, found in the United Arab Emirates in 1977, may have been the animal model for the deity. The asteroid 101955 Bennu and Bennu Vallis on Venus are named after him.</p>"
+ },
+ "relations": [
+  [
+   "Ra",
+   "aspect-of",
+   "ba of Ra",
+   "He was said to be the ba (personality component of the soul) of the sun deity Ra"
+  ],
+  [
+   "Osiris",
+   "companion",
+   "association",
+   "He was also a symbol of rebirth and, therefore, was associated with Osiris."
+  ],
+  [
+   "Atum",
+   "companion",
+   "enabled his creative acts",
+   "to have enabled the creative actions of Atum"
+  ]
+ ],
+ "summary": "Bennu was an ancient Egyptian deity of the sun, creation and rebirth, said to be the ba of Ra. Shown as a heron, he was linked with Osiris and Heliopolis, and may have inspired the Greek phoenix.",
+ "notes": [
+  "No desc file for this figure.",
+  "The article suggests the early hieroglyph may be a small singing bird or kingfisher, not a heron; the page says so briefly."
+ ]
+}

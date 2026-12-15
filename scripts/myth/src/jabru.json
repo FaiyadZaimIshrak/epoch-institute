@@ -1,0 +1,54 @@
+{
+  "name": "Jabru",
+  "tradition": "mesopotamian",
+  "rank": "god",
+  "region": "Ancient Near East",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "kids": true,
+  "kid": "Jabru was a god said to be worshipped in Elam, though only Mesopotamian texts mention him.",
+  "info": "Jabru was a god who, according to Mesopotamian god lists, was worshipped in Elam, though he is not attested in any Elamite sources; a commentary equates him with the sky god Anu.",
+  "facts": {
+    "domains": "sky (as the Elamite equivalent of Anu, according to a Šurpu commentary)",
+    "symbols": "",
+    "parents": "",
+    "consorts": "",
+    "children": "Humban (speculative, according to Heidemarie Koch)",
+    "centres": "",
+    "equivalents": "Anu (Šurpu commentary); Enlil (in at least one source); Yabnu, the \"Enlil of Elam\" in An = Anum"
+  },
+  "t": [
+    "He is known exclusively from Mesopotamian texts and is not attested in any Elamite sources.",
+    "A Šurpu commentary calls him the Elamite equivalent of the sky god Anu.",
+    "In the Underworld Vision of an Assyrian Prince he is one of three gods guarding a king's corpse."
+  ],
+  "dyk": "An Elamite town named Jabru did exist, but according to the Assyrian Tākultu text its tutelary deity was a goddess named Jabrītu, not the god Jabru.",
+  "sections": {
+    "who": "<p>Jabru was a god who, according to Mesopotamian god lists, was worshipped in Elam. However, he is not attested in any Elamite sources. He is known exclusively from Mesopotamian texts, and attestations are infrequent.</p>",
+    "family": "<p>According to a Šurpu commentary, Jabru was the Elamite equivalent of the Mesopotamian sky god Anu. The god list An = Anum instead has a god named Yabnu as the \"Enlil of Elam\", and Wilfred G. Lambert concludes that both names are variant spellings of the same name; in at least one source Jabru was equated with Enlil rather than Anu. Heidemarie Koch speculates that Jabru was the father of Humban, who was sometimes equated by Mesopotamians with Enlil, as Anu could be viewed as Enlil's father.</p>",
+    "stories": "<p>In an Assyrian text known as the Underworld Vision of an Assyrian Prince, Jabru is mentioned as one of the three gods guarding the corpse of a king, the other two being Humban and Napirisha. Alexandre Lokotionov notes that this sequence mirrors the reference to Jabru in Šurpu, and that its inclusion possibly indicates that to the Assyrians the underworld could have been a repository for the exotic and the unusual.</p>",
+    "worship": "<p>An Elamite town named Jabru did exist, but according to the Assyrian Tākultu text its tutelary deity was a goddess named Jabrītu. It was located close to the border of Elam and Babylonia, and appears in an inscription of Amar-Sin that mentions it was destroyed alongside Huhnur.</p>",
+    "depiction": "",
+    "legacy": "<p>Koch also proposed that the Elamite word tepti (\"lord\") might be a title or taboo name of Jabru used in personal names. The theory that some Elamite gods were merely taboo names for others is generally rejected in recent scholarship, and Wouter Henkelman calls Koch's assumption speculative.</p>"
+  },
+  "relations": [
+    [
+      "Anu",
+      "identified-with",
+      "a Šurpu commentary",
+      "Jabru was the Elamite equivalent of the Mesopotamian god representing the sky, Anu"
+    ],
+    [
+      "Enlil",
+      "identified-with",
+      "at least one source",
+      "in at least one source Jabru was equated with Enlil rather than Anu"
+    ]
+  ],
+  "summary": "Jabru was a god placed in Elam by Mesopotamian god lists, though no Elamite source mentions him. A Šurpu commentary equates him with Anu, and an Assyrian vision text names him a guardian of a king's corpse.",
+  "notes": [
+    "No desc file for this batch."
+  ]
+}

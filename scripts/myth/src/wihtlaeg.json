@@ -1,0 +1,70 @@
+{
+  "tradition": "norse",
+  "region": "Europe",
+  "span": "",
+  "start": null,
+  "end": null,
+  "circa": false,
+  "name": "Wihtlæg",
+  "rank": "mortal",
+  "kids": true,
+  "kid": "Wihtlæg was a king in old Germanic tales.",
+  "info": "Wihtlæg is a king of Denmark or Angeln in Germanic legends, a descendant of Woden in Anglo-Saxon royal genealogies and the Wiglek of Saxo's Gesta Danorum.",
+  "facts": {
+    "domains": "kingship",
+    "symbols": "",
+    "parents": "Weothulgeot or Weaga, or Woden",
+    "consorts": "",
+    "children": "Wermund",
+    "centres": "",
+    "equivalents": "Vigletus; Wiglek (Gesta Danorum)"
+  },
+  "t": [
+    "Anglo-Saxon genealogies make him a descendant of Woden and the father of Wermund."
+  ],
+  "dyk": "In Saxo's Gesta Danorum he defeats Amleth in battle, and Amleth's wife Hermutrude gives herself up as his spoil of war.",
+  "sections": {
+    "who": "<p>Wihtlæg (also Whitlæg, Wighlek, Wiglecus, Wiglek, Witlac or Viglek) is a king of either Denmark or Angeln in Germanic legends. He is known in Saxo's kings of Denmark as Vigletus. In the Old English poem Widsith Offa ruled over the continental Angles.</p>",
+    "family": "<p>In the Anglo-Saxon royal genealogies Whitlæg is a descendant of Woden. In the Anglian collection Woden's son Weothulgeot is ancestor to the royal house of Mercia and the father of Whitlæg; in the Historia Britonum Weothulgeot was father of Weaga, who was father of Whitlæg. The two Anglo-Saxon Chronicle versions leave out Weothulgeot and Weaga and make Whitlæg himself the son of Woden. In all versions he is the father of Wermund, father of Offa of Angel.</p><p>The 12th-century Gesta Danorum tells that when the Danish king Rorik Slyngebond died, Wiglek succeeded him. He took all the wealth from the mother of Amleth and complained of Amleth's actions as ruler of Jutland, and Amleth offered riches in reconciliation. Wiglek dealt with Fiallar, the ruler of Scania, then mustered the leidang of Zealand and Scania and challenged Amleth to war. Amleth fell in the battle and his wife Hermutrude gave herself up as Wiglek's spoil of war. Wiglek died of illness and was succeeded by his son Wermund, father of Uffo (Offa).</p><p>Kemp Malone suggested that Saxo's Wiglek \"probably represents a fusion of the Geatish Wiglaf and the Anglian Wihtlaeg.\"</p>",
+    "stories": "",
+    "worship": "",
+    "depiction": "",
+    "legacy": ""
+  },
+  "relations": [
+    [
+      "Weothulgeot",
+      "parent",
+      "Anglian collection",
+      "the father of Whitlæg"
+    ],
+    [
+      "Weaga",
+      "parent",
+      "Historia Britonum",
+      "Weothulgeot was father of Weaga who was father of Whitlæg"
+    ],
+    [
+      "Woden",
+      "parent",
+      "Anglo-Saxon Chronicle versions",
+      "make Whitlæg himself the son of Woden"
+    ],
+    [
+      "Wermund",
+      "child",
+      "",
+      "In all versions Whitlæg is father of Wermund"
+    ],
+    [
+      "Amleth",
+      "rival",
+      "Gesta Danorum",
+      "sent a message to Amleth challenging him to war"
+    ]
+  ],
+  "summary": "Wihtlæg is a king of Denmark or Angeln, placed in Anglo-Saxon genealogies as descendant of Woden and father of Wermund. Saxo tells of him as Wiglek, who defeats Amleth in battle.",
+  "notes": [
+    "The three genealogies disagree on his father (Weothulgeot, Weaga via Weothulgeot, or Woden directly); all are listed with their sources."
+  ]
+}

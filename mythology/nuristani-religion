@@ -1,0 +1,172 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var t=localStorage.getItem('epoch-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var s=localStorage.getItem('epoch-skin');if(!s){var d=new Date(),m=d.getUTCMonth(),lm=d.getMonth(),ld=d.getDate();if(m===11||(m===0&&d.getUTCDate()<7))s='winter';if((lm===11&&ld===31)||(lm===0&&ld<3))s='newyear'}if(s&&s!=='classic')document.documentElement.setAttribute('data-skin',s);if(localStorage.getItem('epoch-kids')==='1')document.documentElement.setAttribute('data-kids','1');if(document.documentElement.getAttribute('data-kids')==='1')['nunito-normal-latin','baloo-2-latin'].forEach(function(f){var l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/fonts/'+f+'.woff2';document.head.appendChild(l)});}catch(e){}})()</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="alternate" type="application/rss+xml" title="The Epoch Institute — Research Series" href="/feed.xml">
+<title>Nuristani religion: Gods, Stories and Sources — The Epoch Institute</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The religion of the Nuristanis of the Hindu Kush, once called Kafiristan, and of the Kalash of Chitral: a faith of many gods, ancestors and sacrifice…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Nuristani religion: Gods, Stories and Sources — The Epoch Institute">
+<meta property="og:description" content="The religion of the Nuristanis of the Hindu Kush, once called Kafiristan, and of the Kalash of Chitral: a faith of many gods, ancestors and sacrifice…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://the-epoch-institute.org/mythology/nuristani-religion">
+<meta property="og:site_name" content="The Epoch Institute">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Epoch_Institute">
+<meta name="twitter:image" content="https://the-epoch-institute.org/images/og/default.jpg">
+<link rel="canonical" href="https://the-epoch-institute.org/mythology/nuristani-religion">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.empire-page { padding-top: 80px; min-height: 100vh; }
+.info-share-row { display:flex; gap:10px; margin:20px 0 0; }
+.info-share-btn { display:flex; align-items:center; gap:6px; font-family:var(--font-ui); font-size:12px; letter-spacing: 0.06em; text-transform:uppercase; color:var(--muted); background:none; border:0.5px solid var(--border); padding:7px 14px; cursor:pointer; transition:border-color 0.2s,color 0.2s; border-radius:2px; font-weight: 600;}
+.info-share-btn:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-row { display:flex; justify-content:space-between; align-items:center; padding:0 40px 0; max-width:900px; margin:0 auto 24px; flex-wrap:wrap; gap:12px; }
+.empire-view-explorer { font-family:var(--font-ui); font-size:13.5px; color:var(--muted); text-decoration:none; border:1px solid var(--border); padding:7px 15px; border-radius:999px; transition:border-color 0.2s,color 0.2s; font-weight: 600;}
+.empire-view-explorer:hover { border-color:var(--gold); color:var(--gold); }
+.empire-nav-acts { display:flex; flex-wrap:wrap; gap:8px; }
+.empire-nav-row .ref-crumbs { margin:0; }
+@media (max-width:600px) { .empire-nav-row { padding:0 16px; } .profile-detail-inner { padding:20px 16px 0; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Profiles","item":"https://the-epoch-institute.org/profiles"},{"@type":"ListItem","position":3,"name":"Mythology","item":"https://the-epoch-institute.org/profiles?kind=mythology"},{"@type":"ListItem","position":4,"name":"Nuristani religion"}]},{"@type":"Article","headline":"Nuristani religion","description":"The religion of the Nuristanis of the Hindu Kush, once called Kafiristan, and of the Kalash of Chitral: a faith of many gods, ancestors and sacrifice…","url":"https://the-epoch-institute.org/mythology/nuristani-religion","mainEntityOfPage":"https://the-epoch-institute.org/mythology/nuristani-religion","inLanguage":"en-GB","dateModified":"2026-10-23","author":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"publisher":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/","logo":{"@type":"ImageObject","url":"https://the-epoch-institute.org/logo.png","width":512,"height":512}},"isPartOf":{"@type":"WebSite","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"},"about":{"@type":"Thing","name":"Nuristani religion"},"image":{"@type":"ImageObject","url":"https://the-epoch-institute.org/images/og/default.jpg","width":1200,"height":630}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
+</head>
+<body>
+
+<div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+<main id="main" class="empire-page">
+  <div class="empire-nav-row">
+    <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/profiles">Profiles</a></li><li><a href="/profiles?kind=mythology">Mythology</a></li><li aria-current="page">Nuristani religion</li></ol></nav>
+  </div>
+
+  <div class="profile-detail-inner">
+    <div class="profile-detail-header">
+      <img class="profile-detail-logo" id="detail-logo" src="/logos/Nuristani%20religion.png" alt="Nuristani religion" width="100" height="100" onerror="this.style.display='none'">
+      <div>
+        <p class="profile-detail-region">Mythology · Central &amp; East Asia</p>
+        <h1 class="profile-detail-name">Nuristani religion</h1>
+        <div class="info-stats" style="margin-top:10px;">
+          <div class="info-stat"><span class="info-stat-label">Period</span><span class="info-stat-val">the pre-Islamic religion of Kafiristan, ended by conversion in 1895 and 1896; practised today by the Kalash of Chitral</span></div>
+          <div class="info-stat"><span class="info-stat-label">People</span><span class="info-stat-val">the Nuristanis (formerly Kafirs, of Kafiristan) and the Kalash of Chitral</span></div>
+          <div class="info-stat"><span class="info-stat-label">Main texts</span><span class="info-stat-val">oral epics, hymns and songs; no written scriptures</span></div>
+          <div class="info-stat"><span class="info-stat-label">Chief gods</span><span class="info-stat-val">Imra; Gish; Mandi; Indr; Mahandeo; Balumain; Jestak</span></div>
+          <div class="info-stat"><span class="info-stat-label">The afterlife</span><span class="info-stat-val">the dead are honoured as ancestors, and crows stand for them among the Kalash</span></div>
+        </div>
+        <p class="empire-meta">5 min read</p>
+      </div>
+    </div>
+
+    <section class="empire-glance" id="at-a-glance" aria-labelledby="glance-title">
+      <div class="empire-glance-main"><h2 class="empire-glance-title" id="glance-title">At a glance</h2><ul><li>Before their conversion to <a class="enc-link" href="/encyclopedia/islam">Islam</a> in 1895 and 1896 the Nuristanis kept a religion of many gods, and the Kalash of Chitral still keep a closely similar one today.</li><li>Scholars compare it with Vedic and Indo-Iranian religion: Indr and Imra are set beside <a class="enc-link" href="/encyclopedia/indra">Indra</a> and Yama, and the rainbow is named after Indr.</li><li>Its worship centres on animal sacrifice, sacred fire, shrines with carved wooden figures, and festivals at the solstices and the harvest.</li></ul></div>
+      <aside class="empire-dyk"><p class="empire-dyk-title">Did you know?</p><p>At the Kalash winter festival Chaumos the god Balumain is believed to come from the mythical homeland Tsyam; when it thunders, the Kalash say that Indr is playing polo.</p></aside>
+    </section>
+
+    <nav class="empire-toc" aria-label="On this page">
+      <p class="empire-toc-title">On this page</p>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+    </nav>
+
+    <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
+      <h2 class="profile-section-title" id="timeline-title">Timeline</h2>
+      <ol class="rf-events"><li><span class="rf-year">1339</span><span class="rf-text">The Kafirs are recorded for the first time, during the invasions of <a class="enc-link" href="/encyclopedia/timur">Timur</a></span></li><li><span class="rf-year">1398</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/timur">Timur</a> attacks the Siyah-Posh of Kafiristan</span></li><li><span class="rf-year">1582</span><span class="rf-text">Muhammad Hakim leads a campaign against the Kafirs of Katwar</span></li><li><span class="rf-year">1895</span><span class="rf-text"><a class="enc-link" href="/encyclopedia/emir">Amir</a> <a class="enc-link" href="/encyclopedia/abdur-rahman-khan">Abdur Rahman Khan</a> conquers Kafiristan and its people are forced to convert; the land is renamed Nuristan</span></li><li><span class="rf-year">1929</span><span class="rf-text">Georg Morgenstierne sees Kalash priests still performing the old rites</span></li><li><span class="rf-year">1938</span><span class="rf-text">Chanlu, the last known unconverted Kafir in Chitral, converts to <a class="enc-link" href="/encyclopedia/islam">Islam</a></span></li></ol>
+    </section>
+
+
+    <div class="profile-section-block" id="sources">
+        <h2 class="profile-section-title">Where the Stories Come From</h2>
+        <div class="profile-section-body"><p>No scriptures of this religion are known. Its stories were carried by bards and storytellers in epic songs, genealogical recitations and hymns to the gods, passed on by communal performance. What is known of the Kafir faith before 1895 comes from outside observers, among them the British investigator George Scott Robertson, who studied the Kafirs for about two years from 1889 to 1891, and from the linguist Richard Strand, who spent three decades in the <a class="enc-link" href="/encyclopedia/hindu-kush">Hindu Kush</a>. The faith of the Kalash of Chitral, a living people who still practise it, is described by Georg Morgenstierne, who visited in 1929, and by the linguist Michael Witzel, who compares it with <a class="enc-link" href="/encyclopedia/vedic-religion">Vedic religion</a>.</p><p>Two things should be kept apart. The pre-Islamic religion of the Nuristanis, who were formerly called Kafirs, ended in the 1890s, although some of its customs and beliefs linger in folklore. The Kalash religion is a living faith. Authors describe both as a form of animism and ancestor worship with elements of Indo-Iranian religion, and the Kalash religion is said to have been very similar to the Nuristani one, differing in a few minor particulars. Scholars do not agree on how <a class="enc-link" href="/encyclopedia/hinduism">Hindu</a> the Nuristani gods were: Richard Strand called the faith a form of ancient Hinduism infused with local accretions, while Jakob Halfmann finds that most of the names of its gods are loanwords from Indo-Aryan.</p></div>
+      </div>
+      <div class="profile-section-block" id="cosmos">
+        <h2 class="profile-section-title">Creation and the Cosmos</h2>
+        <div class="profile-section-body"><p>The Nuristanis acknowledged a number of human-like deities who lived in an unseen Deity World, called Kâmviri d'e lu in the Kamviri language and compared with the <a class="enc-link" href="/encyclopedia/sanskrit">Sanskrit</a> deva loka. Among the Kalash the gods are called Devalog. Writers describe motifs shared with Indo-Iranian religion: divine twins, sacred fire and world mountains. Among the Kalash the high mountains are the purest places, and purity falls as one goes down the valley. Mountain fairies called Suchi and their violent male partners the Varoti live in the high mountains and come down to the meadows in late autumn, while the Jach are female spirits of the soil and of special places.</p><p>Witzel finds in Kalash myth the killing of a snake or of a demon with many heads, the killing of a god's father, and a central myth of releasing the Sun from an enclosure. He also sees echoes of the Puruṣa myth and the raising of Imra, the Kalash form of Yama Rajan, to sky god in a cycle. The Kalash divide the gods into two groups, and their intermarriage is still acted out in rituals and festivals, especially at Chaumos.</p></div>
+      </div>
+      <div class="profile-section-block" id="pantheon">
+        <h2 class="profile-section-title">The Gods</h2>
+        <div class="profile-section-body"><p>Among the Nuristanis one god was revered everywhere as the creator: Imra, also called Mara, whose name is said to correspond to the Indo-Aryan Yama Raja and who rules the nether world and the heavens. He is also named Dezau, a name derived from a root meaning 'to form'. Gish, also called Giwish, was a war god and culture hero, the most widely venerated god among the Bashgul Kafirs, with shrines in nearly every village. Mandi, or Moni, may have been a trickster or divine messenger. Other recorded gods are Indr, Arom, tutelary god of the Kam Kafirs, Satarám, linked with weather and rain, the goddess Dizane, linked with the wheat harvest and honoured at the Giché new year festival, Nirmali, goddess of childbirth, and Krumai, tied to the mountain <a class="enc-link" href="/encyclopedia/tirich-mir">Tirich Mir</a>. Each village and clan had its guardian deity.</p><p>The Kalash name Imra as the universal creator, with Dezau as the creator god. Indr, whose rainbow is named after him, appears under other forms, among them Sajigor, whose shrine is in Rumbur valley, and Warén, the most powerful and most dangerous god. Balumain is a culture hero who comes from outside on a horse and is connected with Tsyam, the mythical homeland. Mahandeo, from Mahadev, is god of crops and of war and a negotiator with the highest god; Munjem Malék is Lord of Middle Earth and killed his father, as <a class="enc-link" href="/encyclopedia/indra">Indra</a> did. Jestak is the goddess of domestic life, family and marriage, and her house is the women's house. Dezalik, sister of Dezau, is goddess of childbirth and the hearth, and Krumai, goddess of Tirich Mir, appears as a wild goat. Sorizan protects the herds in autumn and winter and Goshidai until the festival of Pul.</p></div><div class="pt-box" data-pt="whole"><p class="pt-k">Family tree</p><div class="pt-wrap" tabindex="0"><svg class="pt-svg pt-whole" viewBox="-8 0 186 76" width="186" height="76" role="group" aria-label="Family tree"><text class="pt-h" x="0" y="18">Eldest</text><a class="pt-p" href="/god/great-gish" data-id="great-gish"><title>Great Gish</title><rect x="0" y="34" width="168" height="30" rx="6"/><text class="pt-n" x="10" y="53">Great Gish</text></a></svg></div><p class="pt-note">The best-connected figures, eldest at the left. A tie of a second account is dashed. Each god's page shows its own branch.</p></div><script src="/pantheon.js?v=1" defer></script><div class="pt-figs" id="figures"><p class="pt-k">All 6 figures with a page</p><h3 class="pt-figs-h">Gods <span>5</span></h3><p class="pt-figs-l"><a href="/god/buga">Buga</a><a href="/god/dogan">Dogan</a><a href="/god/great-gish">Great Gish</a><a href="/god/imra">Imra</a><a href="/god/moni">Moni</a></p><h3 class="pt-figs-h">Goddesses <span>1</span></h3><p class="pt-figs-l"><a href="/god/disani">Disani</a></p></div>
+      </div>
+      <div class="profile-section-block" id="heroes">
+        <h2 class="profile-section-title">Demigods, Heroes and Other Beings</h2>
+        <div class="profile-section-body"><p>Among the Kalash Balumain is the typical culture hero, who taught the sacred fire made from junipers, the sowing ceremony for wheat that involves the blood of a small goat, and how to celebrate the winter festival. Jestan, a demon-like counterpart of Indr, appears on earth as a dog; the gods are his enemies and throw stones at him, the shooting stars. The Kalash also keep shamans, called dehar, and the Nuristanis had shamans who advised those seeking help.</p></div>
+      </div>
+      <div class="profile-section-block" id="stories">
+        <h2 class="profile-section-title">The Great Stories</h2>
+        <div class="profile-section-body"><p>In Kalash myth, as Witzel reads it, the god Mandi, from Mahan Deva, frees the Sun from an enclosure, and the god Indr kills his father and shoots at an eagle. The Kalash tell how Mahandeo cheated Balumain of his superiority when all the gods slept together in the Shawalo meadow; Balumain therefore went to Tsyam, to come back each year. Had this not happened, he would have taught people how to have sex as a sacred act; instead he taught only the fertility songs sung at Chaumos. He was at first shunned by some people, who were annihilated, but seven of the Devalog received him and seven pure boys were taken with him.</p></div>
+      </div>
+      <div class="profile-section-block" id="legacy">
+        <h2 class="profile-section-title">Worship and Legacy</h2>
+        <div class="profile-section-body"><p>Worship centred on the sacrifice of animals before sacred fires kept by priests called bagisht. Among the Kafirs shrines called astan held wooden effigies of gods and ancestors, horned masks and carved animals, often beside sacred trees or springs. A high priest, the utah, led worship, and shamans advised those seeking help. A ritual calendar of festivals marked the solstices, planting and harvest and the New Year, with sacrifice, feasting, dancing in masks, wine and the recitation of epic poetry. Clan founders and ancestors were honoured at their own shrines.</p><p>Among the Kalash today, goats and other animals are sacrificed at shrines and altars, and the horse is sacred. The shrine of Mahandeo is a wooden board with four carved horse heads, and the altars of Sajigor are of stone under old juniper, oak and cedar trees. The three main festivals are Chilam Joshi in the middle of May, Uchau in autumn and Chaumos at midwinter. Chaumos lasts two weeks around the <a class="enc-link" href="/encyclopedia/winter-solstice">winter solstice</a> and is the most important. Purity is stressed at altars, goat stables and festivals, while women during menstruation and childbirth, death and the outside world are impure and need cleansing ceremonies. The dead are buried above ground in carved wooden coffins, and crows, which stand for the ancestors, are fed with the left hand. Most Kalash became Muslim over the centuries, and the faith survives in the valleys of Bumburet, Rumbur and Birir.</p></div>
+      </div>
+
+    <p class="profile-summary" id="summary"><em>The Nuristanis of the <a class="enc-link" href="/encyclopedia/hindu-kush">Hindu Kush</a> kept a religion of many gods, ancestors and sacrifice, with Indo-Iranian features, until their conversion to <a class="enc-link" href="/encyclopedia/islam">Islam</a> in 1895 and 1896. The Kalash of Chitral in <a class="enc-link" href="/encyclopedia/pakistan">Pakistan</a> still practise a closely similar faith, with Imra as creator and festivals at the solstices.</em></p>
+
+    <section class="ty-sec" id="test-yourself" aria-labelledby="ty-title">
+      <h2 class="profile-section-title" id="ty-title">Test yourself</h2>
+      <p class="ty-lede">5 questions on this page, from its key events and facts.</p>
+      <div class="ty" data-ty="nuristani-religion"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
+      <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Chanlu, the last known unconverted Kafir in Chitral, converts to Islam","o":["1938","1929","1339","1398"],"a":0,"w":"1938: Chanlu, the last known unconverted Kafir in Chitral, converts to Islam."},{"p":"Which came first?","q":"","o":["Georg Morgenstierne sees Kalash priests still performing the old rites","Muhammad Hakim leads a campaign against the Kafirs of Katwar"],"a":1,"w":"1929: Georg Morgenstierne sees Kalash priests still performing the old rites · 1582: Muhammad Hakim leads a campaign against the Kafirs of Katwar."},{"p":"In which year?","q":"Muhammad Hakim leads a campaign against the Kafirs of Katwar","o":["1938","1929","1339","1582"],"a":3,"w":"1582: Muhammad Hakim leads a campaign against the Kafirs of Katwar."},{"p":"Which came first?","q":"","o":["Timur attacks the Siyah-Posh of Kafiristan","The Kafirs are recorded for the first time, during the invasions of Timur"],"a":1,"w":"1398: Timur attacks the Siyah-Posh of Kafiristan · 1339: The Kafirs are recorded for the first time, during the invasions of Timur."},{"p":"In which year?","q":"The Kafirs are recorded for the first time, during the invasions of Timur","o":["1398","1938","1339","1929"],"a":2,"w":"1339: The Kafirs are recorded for the first time, during the invasions of Timur."}]</script>
+    </section>
+
+    <section class="related-empires" aria-labelledby="related-title">
+      <p class="profile-references-title" id="related-title">Other mythologys</p>
+      <div class="related-grid"><a class="related-card" href="/mythology/aztec-mythology"><img src="/logos/thumbs/Aztec%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Aztec mythology</span><span class="related-card-dates">the Mexica of central Mexico, to the Spanish conquest in 1521 and in later folk religion</span></a><a class="related-card" href="/mythology/andamanese-religion"><img src="/logos/thumbs/Andamanese%20religion.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Andamanese religion</span><span class="related-card-dates">the beliefs of the peoples of the Andaman Islands, a living tradition</span></a><a class="related-card" href="/mythology/kongo-and-bantu-mythologies"><img src="/logos/thumbs/Kongo%20and%20Bantu%20mythologies.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kongo and Bantu mythologies</span><span class="related-card-dates">origins undated; living traditions</span></a><a class="related-card" href="/mythology/baltic-mythology"><img src="/logos/thumbs/Baltic%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Baltic mythology</span><span class="related-card-dates">first recorded from the 13th century; survived in folklore after Christianisation and is revived by modern movements</span></a></div>
+      <div class="related-prevnext"><a class="related-card" href="/mythology/aztec-mythology"><span class="related-card-label">← Earlier</span><img src="/logos/thumbs/Aztec%20mythology.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Aztec mythology</span><span class="related-card-dates">the Mexica of central Mexico, to the Spanish conquest in 1521 and in later folk religion</span></a><a class="related-card" href="/mythology/kongo-and-bantu-mythologies"><span class="related-card-label">Later →</span><img src="/logos/thumbs/Kongo%20and%20Bantu%20mythologies.png" alt="" loading="lazy" width="40" height="40" onerror="this.style.visibility='hidden'"><span class="related-card-name">Kongo and Bantu mythologies</span><span class="related-card-dates">origins undated; living traditions</span></a></div>
+    </section>
+
+    <div class="detail-cite-row" id="detail-cite-row">
+      <button class="detail-cite-btn" id="detail-cite-btn"><span class="detail-cite-icon">"</span>Cite this profile</button>
+      <div class="cite-dropdown" id="cite-dropdown"></div>
+    </div>
+
+    <div class="info-share-row" style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--border);">
+      <button class="info-share-btn" id="save-shelf" aria-pressed="false">☆ Save</button>
+      <button class="info-share-btn" id="share-x"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</button>
+      <button class="info-share-btn" id="share-li"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Share on LinkedIn</button>
+    </div>
+  </div>
+</main>
+
+<script src="/shared-data.js"></script>
+<script src="/shared-nav.js"></script>
+<script>(function(){var el=document.querySelector(".ty[data-ty]");if(!el)return;var go=function(){var s=document.createElement("script");s.src="/test-yourself.js";s.onload=function(){TestYourself.mount(el);};document.head.appendChild(s);};if(location.hash==="#test-yourself"||!("IntersectionObserver" in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:"600px"});io.observe(el);})();</script>
+<script>
+(function(){
+  var name="Nuristani religion",slug="nuristani-religion",url="https://the-epoch-institute.org/mythology/nuristani-religion";
+  var now=new Date(),months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var day=now.getDate(),month=months[now.getMonth()],year=now.getFullYear();
+  var cites=[
+    {label:"Harvard",text:"The Epoch Institute Research Team (2024). "+name+". The Epoch Institute. Retrieved "+day+" "+month+" "+year+", from "+url},
+    {label:"APA",text:"The Epoch Institute Research Team. (2024). "+name+" [Research profile]. The Epoch Institute. "+url},
+    {label:"Chicago",text:'The Epoch Institute Research Team. "'+name+'." The Epoch Institute, 2024. Accessed '+month+" "+day+", "+year+". "+url}
+  ];
+  var dropdown=document.getElementById("cite-dropdown");
+  dropdown.innerHTML=cites.map(function(c,i){return '<div class="cite-block"><div class="cite-block-header"><span class="cite-label">'+c.label+'</span><button class="cite-copy-btn" data-cite="'+i+'">Copy</button></div><p class="cite-text">'+escHtml(c.text)+'</p></div>';}).join("");
+  dropdown.dataset.cites=JSON.stringify(cites.map(function(c){return c.text;}));
+  document.getElementById("detail-cite-btn").addEventListener("click",function(){dropdown.classList.toggle("open");});
+  dropdown.addEventListener("click",function(e){var btn=e.target.closest(".cite-copy-btn");if(!btn)return;var texts=JSON.parse(dropdown.dataset.cites||"[]"),text=texts[+btn.dataset.cite];if(!text)return;navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent="Copied ✓";btn.style.color="var(--gold)";setTimeout(function(){btn.textContent=orig;btn.style.color="";},1800);});});
+})();
+document.getElementById("share-x").addEventListener("click",function(){window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent("Exploring Nuristani religion on The Epoch Institute — gods, stories and sources. https://the-epoch-institute.org/mythology/nuristani-religion #history #EpochInstitute"),"_blank");});
+document.getElementById("share-li").addEventListener("click",function(){window.open("https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent("https://the-epoch-institute.org/mythology/nuristani-religion"),"_blank");});
+(function(){var b=document.getElementById("save-shelf");if(!b)return;function get(){try{var v=JSON.parse(localStorage.getItem("epoch-shelf")||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function on(){return get().some(function(r){return r&&r.u===location.pathname})}
+function paint(){var s=on();b.textContent=s?"✓ Saved":"☆ Save";b.setAttribute("aria-pressed",String(s))}
+b.addEventListener("click",function(){try{var s=get().filter(function(r){return r&&r.u!==location.pathname});if(!on())s.unshift({u:location.pathname,n:"Nuristani religion",t:"profile"});localStorage.setItem("epoch-shelf",JSON.stringify(s.slice(0,100)))}catch(e){}paint()});paint();})();
+initNav("profiles");
+(function(){var bar=document.getElementById("read-progress"),art=document.querySelector(".profile-detail-inner"),saved=0;if(!bar||!art)return;function upd(){var r=art.getBoundingClientRect(),total=r.height-window.innerHeight,p=total>0?Math.min(1,Math.max(0,-r.top/total)):1;bar.style.transform="scaleX("+p.toFixed(3)+")";var pct=Math.round(p*100);if(pct>=5&&Math.abs(pct-saved)>=5){saved=pct;try{localStorage.setItem("epoch-last",JSON.stringify({name:"Nuristani religion",url:location.pathname,pct:pct,t:Date.now()}));}catch(e){}}}window.addEventListener("scroll",upd,{passive:true});upd();})();
+(function(){var links=document.querySelectorAll(".empire-toc a");if(!links.length||!("IntersectionObserver" in window))return;var map={};links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a;});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current");});var a=map[en.target.id];if(a)a.setAttribute("aria-current","true");}});},{rootMargin:"-20% 0px -70% 0px"});Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();
+</script>
+
+</body>
+</html>
