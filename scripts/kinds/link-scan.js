@@ -27,6 +27,12 @@ const sdT = rd('shared-data.js');
 const SD = new Function(sdT.replace(/^const /gm, 'var ') + ';return {EMPIRES, EMPIRE_INFO, PROFILE_KINDS, toSlug, profileKind}')();
 const ev = (f, v) => new Function(rd(f).replace(/^\s*const /m, 'var ').replace(/\nif \(typeof module[\s\S]*$/, '') + ';return ' + v)();
 const P = ev('empire-profiles.js', 'EMPIRE_PROFILES'), G = ev('empire-glance.js', 'GLANCE'), F = ev('empire-facts.js', 'EMPIRE_FACTS');
+// the Mythology section's gods (scripts/myth/deities.js, Dec 2026) join the profiles as generator.html adds them, so
+// --kind=deity scans their pages too
+if (fs.existsSync(path.join(R, 'scripts', 'myth', 'deities.js'))) {
+  const MD = new Function(rd('scripts/myth/deities.js') + ';return {DEITIES, DEITY_INFO, DEITY_PROFILES, DEITY_GLANCE, DEITY_FACTS}')();
+  for (const d of MD.DEITIES) { SD.EMPIRES.push(d); SD.EMPIRE_INFO[d.name] = MD.DEITY_INFO[d.name]; P[d.name] = MD.DEITY_PROFILES[d.name]; G[d.name] = MD.DEITY_GLANCE[d.name]; F[d.name] = MD.DEITY_FACTS[d.name]; }
+}
 const elT = rd('encyclopedia-links.js');
 const LK = new Function(elT + ';return {ENC_LINKS, ENC_FN}')(); const ENC_LINKS = LK.ENC_LINKS, ENC_FN = LK.ENC_FN;
 // exclusions recorded in link-exclusions.tsv (profile TAB slug TAB why) go into ENC_LINKS.ex before the scan
@@ -64,6 +70,26 @@ const S = { rows: {}, hits: [] }, L = env(ENC_LINKS, ENC_FN, SD.EMPIRES, S);
 let names = argv.filter(a => !a.startsWith('--'));
 if (opt('kind')) names = SD.EMPIRES.filter(e => SD.profileKind(e) === opt('kind')).slice(+(opt('from') || 0), +(opt('from') || 0) + (+(opt('count')) || 1e9)).map(e => e.name);   // --count=N: a slice
 const report = [['profile', 'section', 'entry', 'text', 'context'].join('\t')];
+// The guard (Dec 2026, the god pages): on a god's page a single name usually means a figure of the stories, so a link is
+// refused (and recorded in link-exclusions.tsv) when its text is the name of a mythological figure the entry is not ("the
+// goddess Mari" is not the city of Mari), or when it matched only as a plural that is another entry's name ("Argos" is not
+// the ship Argo: the builder has that rule, generator.html not yet).
+const GUARD = [], foldG = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/['’]s$/, '').replace(/\s*\([^)]*\)$/, '').trim();
+const ENAME = {}, ENAMES = new Set();
+for (const m of rd('encyclopedia-data.js').matchAll(/^  \{slug:"([^"]+)",name:("(?:[^"\\]|\\.)*")/gm)) { const nm = JSON.parse(m[2]); ENAME[m[1]] = nm; ENAMES.add(foldG(nm)); }
+const FIG = {};   // a figure's name -> the entries that are that figure
+const addFig = (nm, slug) => { const k = foldG(nm); (FIG[k] = FIG[k] || new Set()); if (slug) FIG[k].add(slug); };
+for (const e of SD.EMPIRES) if (e.kind === 'deity') addFig(e.name, ENC_LINKS.self[e.name]);
+{ const AE = JSON.parse(rd('scripts/added-entries.json')); for (const e of AE.entries) if (/^myth-/.test(e.kindEntry || '')) addFig(e.name, e.slug); }
+function guardBad(h) {
+  const t = foldG(h.txt), en = foldG(ENAME[h.slug] || ''), mine = FIG[t];
+  if (mine && !mine.has(h.slug) && t !== en) return 'the figure ' + h.txt;
+  // the same name as the entry: a figure only where a word before it says so ("the goddess Mari", "his son Paris"; never "king of Argos")
+  const pre = h.ctx.slice(0, Math.max(0, h.ctx.lastIndexOf(h.txt, 50)));
+  if (mine && !mine.has(h.slug) && t === en && /\b(god|goddess|deity|spirit|nymph|naiad|oceanid|demon|angel|jinn|hero|heroine|giant|titan|son|daughter|wife|husband|consort|mother|father|brother|sister|twin|lord|lady)\s*$/i.test(pre)) return 'the figure ' + h.txt + ', not the namesake';
+  if (t !== en && (t === en + 's' || t === en + 'es') && ENAMES.has(t)) return 'the plural ' + h.txt + ' is another entry';
+  return '';
+}
 const results = {};
 for (const n of names) {
   const e = SD.EMPIRES.find(x => x.name === n); if (!e) { console.error('no profile ' + n); process.exit(1); }
@@ -79,21 +105,30 @@ for (const n of names) {
   // nothing linked before moves (a profile scanned long ago keeps the links its page has)
   const old = ADD ? (saved || []).filter(i => i < fsRow) : [];
   ENC_LINKS.byEmpire[n] = own.concat(old, all.filter(i => !old.includes(i)));
-  const rows = {}, secs = {};
+  let rows = {}, secs = {}, quiet = false, seen = [];
   const run = (sec, html) => { if (!html) return; const hits = []; S.rows = rows; S.hits = hits; L.linkify(html, n);
-    for (const h of hits) { (secs[h.slug] = secs[h.slug] || new Set()).add(sec); report.push([n, sec, h.slug, h.txt, h.ctx.replace(/\s+/g, ' ')].join('\t')); } };
+    for (const h of hits) { if (quiet) { seen.push(h); continue; } (secs[h.slug] = secs[h.slug] || new Set()).add(sec); report.push([n, sec, h.slug, h.txt, h.ctx.replace(/\s+/g, ' ')].join('\t')); } };
   const E = L.esc;
-  for (const [k] of kind.sections) run(k, p[k]);
-  if (p.summary) run('summary', E(p.summary)); else run('summary', E(SD.EMPIRE_INFO[n]));
-  const facts = kind.facts ? kind.facts.map(r => r[0]) : ['capital', 'founder'];   // a polity's predecessor/successor go through linkStates
-  for (const k of facts) run('summary', E(f[k]));
-  if (g) { for (const t of g.t) run('summary', E(t)); run('summary', E(g.dyk)); for (const x of g.ev) run('summary', E(x[1])); }
+  const scanAll = () => {
+    for (const [k] of kind.sections) run(k, p[k]);
+    if (p.summary) run('summary', E(p.summary)); else run('summary', E(SD.EMPIRE_INFO[n]));
+    const facts = kind.facts ? kind.facts.map(r => r[0]) : ['capital', 'founder'];   // a polity's predecessor/successor go through linkStates
+    for (const k of facts) run('summary', E(f[k]));
+    if (g) { for (const t of g.t) run('summary', E(t)); run('summary', E(g.dyk)); for (const x of g.ev) run('summary', E(x[1])); }
+  };
+  if (e.kind === 'deity') {
+    quiet = true; scanAll(); quiet = false; rows = {};
+    const bad = {}; for (const h of seen) { const w = guardBad(h); if (w && !bad[h.slug]) bad[h.slug] = w; }
+    for (const [sl, w] of Object.entries(bad)) { const a = (ENC_LINKS.ex[n] = ENC_LINKS.ex[n] || []); if (!a.includes(sl)) { a.push(sl); GUARD.push([n, sl, 'guard: ' + w].join('\t')); } }
+  }
+  scanAll();
   ENC_LINKS.byEmpire[n] = saved;
   const found = Object.keys(rows).map(Number).filter(i => i < fsRow).sort((a, b) => a - b);
-  results[n] = { rows: ADD ? own.concat(old, found.filter(i => !old.includes(i) && ADD.has(i))) : own.concat(found), secs, slug: SD.toSlug(n) };
+  results[n] = { rows: ADD ? own.concat(old, found.filter(i => !old.includes(i) && ADD.has(i))) : own.concat(found), secs, slug: e.slug || SD.toSlug(n) };
   console.log(n.padEnd(34), Object.keys(secs).length, 'entries linked;', results[n].rows.length, 'rows');
 }
 if (opt('report')) fs.writeFileSync(opt('report'), report.join('\n') + '\n');
+if (opt('guard-report')) fs.writeFileSync(opt('guard-report'), GUARD.join('\n') + '\n');
 if (!WRITE) { if (nExAdd) console.log('(' + nExAdd + ' exclusions from link-exclusions.tsv not yet in encyclopedia-links.js: --write adds them)'); process.exit(0); }
 
 // encyclopedia-links.js: the JSON on line 5, written as PowerShell's EncJson writes it (JavaScriptStringEncode)
@@ -108,6 +143,7 @@ const i0 = elT.indexOf('var ENC_LINKS = ') + 16, i1 = elT.indexOf('};\n', i0);
 const orig = new Function(elT + ';return ENC_LINKS')();
 if (JSON.stringify(JSON.parse(enc(orig))) !== JSON.stringify(orig)) throw new Error('the JSON writer does not reproduce encyclopedia-links.js: stop');
 for (const [n, r] of Object.entries(results)) ENC_LINKS.byEmpire[n] = r.rows;
+if (GUARD.length) { const t = fs.readFileSync(exF, 'utf8'), nl = t.includes('\r\n') ? '\r\n' : '\n'; fs.writeFileSync(exF, t.replace(/\s*$/, '') + nl + GUARD.join(nl) + nl); console.log('guard: ' + GUARD.length + ' namesake links refused (link-exclusions.tsv)'); }
 fs.writeFileSync(path.join(R, 'encyclopedia-links.js'), elT.slice(0, i0) + enc(ENC_LINKS) + elT.slice(i1 + 1));
 // encyclopedia-data.js: one entry a line, "empires:[{name:…,slug:…,sections:[…]}]" at its end
 let ed = rd('encyclopedia-data.js'), nAdd = 0, nDrop = 0;

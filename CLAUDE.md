@@ -4797,15 +4797,33 @@ each text named; God, the prophets, saints and biblical episodes stay out).
   logoName), a tradition its initial; both kinds use default.jpg as their share poster for now. make-emblems.js takes
   name=glyph.
 - **Links:** the tradition pages are link-scanned like any profile (18 exclusions read from the scan: Ras Shamra, Santiago
-  Atitlán, the Caste War, Oxford University Press, Carl Sagan as Zagan, New Britain, Aisha Qandisha …). The god pages have
-  NO gold links in their text yet: link-scan.js reads only shared-data.js, and 6,186 pages through it would take most of
-  a day. Their trees and "Other ties" link the figures. A fast scan for the gods is the next round.
+  Atitlán, the Caste War, Oxford University Press, Carl Sagan as Zagan, New Britain, Aisha Qandisha …). The god pages
+  (15 Dec): link-scan.js now reads scripts/myth/deities.js too (--kind=deity --from=N --count=40: more than about 100 gods
+  in one run fills the heap; W/scan/gods.sh runs them all in about two hours) and on a god's page it runs a GUARD: a link
+  is refused, and recorded in link-exclusions.tsv ("guard: …"), when its text is the name of a mythological figure the
+  entry is not (the goddess Mari is not the city of Mari, Proserpina not Persephone, Tangaroa not the Samoan Tagaloa:
+  only where a word before it says so, "the goddess", "his son"; never "king of Argos"), or when it matched only as a
+  plural that is another entry's name ("Argos" is not the ship Argo: generator.html lacks the builder's plural rule).
+  723 refused.
+- **Other names (15 Dec; the owner: "isn't uranus ouranos? … do so for such instances"):** W/altnames.js reads the names
+  each god page gives in its opening ("sometimes written", "also spelled", "also known as", "X, or Y,", the romanisation
+  in its bracket) and refuses those that are another figure's, an entry's or a link row's name, phrases and plain English
+  words; W/apply-altnames.js writes 1,659 into the entries' aka (encyclopedia-data.js and, for the section's entries,
+  added-entries.json) and 1,480 as link names ("patterns" rows: two words or more, or one word of five letters or more
+  used at most three times in the encyclopedia; NOLINK for Shri, Hippo, Zephyr, Talon …). Uranus is "also known as
+  Ouranos". rebuild-entries.sh restores encyclopedia-data.js from git: run apply-altnames.js again after it.
+- **Pictures (15 Dec):** the 400 best-known gods' new entries (by Wikipedia editions): candidates through pictures.js,
+  W/pics1/shoot.js photographs the sheet with each file's name, 324 chosen by eye (ancient and traditional depictions
+  first, then paintings and prints before 1930; no modern statues or fantasy art, nothing explicit, no miniature that
+  could show Muhammad, no picture for Yahweh, the Burney relief or Moloch): img on the entry and a "pictures" row each
+  (an entry already applied takes its picture only from such a row). pictures.js apply re-serialises
+  added-entries.json: relay.js puts the layout back.
 - **Wiring:** Ideas menu "Mythology" (Movements moved to the footer's Ideas column, FOOT_MORE), .htaccess and both folders'
   .htaccess, deploy.sh PROFILES, $PROF and $FOLDERS, check-site, split-css, shared-nav (passport, Next to read, Listen,
   Kids note "hard parts" on pages not for children), the crawl tools, make-mythology-indexes.js (/mythology/ by region,
   /god/ A to Z with rank buttons). regen-profiles.ps1 now writes each slice as it comes and runs to the end of the list
   (it had stopped at 2,000 profiles and held every page in one string). scripts/tests/mythology.js.
-- Still to do: gold links on the god pages; pictures (the gods' entries have none); posters; the 12 open ledger rows.
+- Still to do: pictures for the other gods (only the 400 best known were looked at); posters; the 12 open ledger rows; a rescan of the god pages for the 1,480 new link names.
 
 ## Pages the Epoch Battles game waits for (wave eb1, 11 Dec 2026)
 The game in E:\epoch-battles links every item to a page of the site, and its tools/import-institute.mjs writes
