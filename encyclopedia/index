@@ -63,7 +63,7 @@
 <!-- build:enc-counts -->
 <script>var ENC_COUNTS = {total:44767,types:[["person","People","Person",13972],["conflict","Conflicts & Resolutions","Conflict / resolution",2543],["event","Events","Event",932],["place","Places","Place",9084],["polity","States & dynasties","State",587],["group","Peoples & groups","People / group",2381],["institution","Institutions & offices","Institution",1332],["term","Terms","Term",1128],["idea","Religions & ideas","Religion / idea",8902],["work","Works & monuments","Work / monument",3851],["factor","Factors","Historical factor",55]]};</script>
 <!-- /build:enc-counts -->
-<script>var ENC_INDEX_SRC = '/encyclopedia/index-data.js?v=ddf377e475';</script>
+<script>var ENC_INDEX_SRC = '/encyclopedia/index-data.js?v=b475a22ebe';</script>
 <script>
 initNav('encyclopedia');
 (function () {
