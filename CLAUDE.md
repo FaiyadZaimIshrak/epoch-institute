@@ -4824,7 +4824,10 @@ each text named; God, the prophets, saints and biblical episodes stay out).
   /god/ A to Z with rank buttons). regen-profiles.ps1 now writes each slice as it comes and runs to the end of the list
   (it had stopped at 2,000 profiles and held every page in one string). scripts/tests/mythology.js.
 - **15 Dec, third round:** the god pages rescanned for the new link names; posters for the 58 traditions (make-posters.js profiles: a tradition without a home picture shows its best-known god whose entry has one, MYTHPIC; generator.html names <slug>.jpg for a tradition, default.jpg for a god); 363 more pictures (W/pics2, the next 500 figures, mortals among them, by editions); the 12 open rows closed: six written or skipped by a writer (General Baokeng, Su Quanzhong and the Twelve Heavenly Generals written, the last from the English table and the Japanese article; Kuzenbo, Ysätters-Kajsa and Şüräle skipped as folk creatures no one worships), six skipped with the editor's reasons in the ledger. The ledger has no open row.
-- Still to do: pictures for the remaining figures (about 900 looked at of some 9,800 entries).
+- **Pictures, done (18 Dec 2026):** every figure with a confirmed article looked at, in batches by Wikipedia editions
+  (W/pics1-pics8, W/pics-png; picks.txt in each): 3,342 earlier and 1,594 in the last batch, 2,240 given a picture. Most of
+  the rest have no free picture, or only modern temple idols, symbols, maps, landscapes or AI portraits. A figure whose
+  article is confirmed later needs a batch of its own.
 
 ## Pages the Epoch Battles game waits for (wave eb1, 11 Dec 2026)
 The game in E:\epoch-battles links every item to a page of the site, and its tools/import-institute.mjs writes
