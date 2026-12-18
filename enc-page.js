@@ -3,9 +3,9 @@
 // shared-data.js and shared-nav.js. IDX_V is set by the builder: the version of /encyclopedia/index-data.js; MW_V and
 // MWJS_V likewise, of data/meanwhile.json and /meanwhile.js.
 (function () {
-  var IDX_V = '6951db3193';
+  var IDX_V = 'aace555ef9';
   var MW_V = '536595dc', MWJS_V = 'b31422fb';
-  var WT_V = '1547deed', WGLOBE_V = 'a9637d50b2';
+  var WT_V = 'ca4c5359', WGLOBE_V = 'a9637d50b2';
   if (typeof initNav === 'function') initNav(document.body.getAttribute('data-nav') || '');
   else (function again(n) {   // shared-nav.js did not arrive (the host drops a connection now and then): ask for it again, twice
     var s = document.createElement('script'); s.src = '/shared-nav.js?again=' + n;
@@ -122,7 +122,7 @@
     var a = ev.target.closest('[data-random]'); if (!a) return;
     ev.preventDefault();
     if (a.getAttribute('data-random') === 'state') {
-      fetch('/data/polities.json?v=11').then(function (r) { return r.json(); }).then(function (d) {
+      fetch('/data/polities.json?v=13').then(function (r) { return r.json(); }).then(function (d) {
         var pool = d.nodes.filter(function (n) { return !n.p; });
         location.href = '/state/' + pool[Math.floor(Math.random() * pool.length)].id;
       }).catch(function () { location.href = a.href; });
@@ -139,7 +139,7 @@
     sec.hidden = false;
     var io = new IntersectionObserver(function (es) {
       if (!es[0].isIntersecting) return; io.disconnect();
-      loadScript('/connections-map.js?v=15').then(function () { return ConnectionsMap.load(); }).then(function () {
+      loadScript('/connections-map.js?v=16').then(function () { return ConnectionsMap.load(); }).then(function () {
         var id = map.getAttribute('data-id');
         if (!ConnectionsMap.degree(id)) { sec.hidden = true; return; }
         ConnectionsMap.render(map, id, { compact: true, onSelect: function (o) { var n = ConnectionsMap.get(o); location.href = n && n.p ? n.p : '/state/' + o; } });

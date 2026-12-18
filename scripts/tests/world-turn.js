@@ -23,7 +23,7 @@ let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n
     for (const pg of ['/centuries/14th-century', '/years/1453', '/countries/', '/city/']) {
       await p.goto(base + pg, { waitUntil: 'domcontentloaded' }); await p.waitForSelector('.wt-go'); await p.waitForTimeout(600);
       const a = await snap(p), count = await p.evaluate(() => { const s = document.querySelector('svg.map-globes'); let n = s.querySelectorAll('circle[cx]').length; s.querySelectorAll('path[d]').forEach(e => { n += (e.getAttribute('d').match(/h0/g) || []).length; }); return n; });
-      ok(W + pg + ' the button lies inside the map, two hemispheres still', a.go && a.go.inside && !a.go.hidden && a.vb === '0 0 20400 10000' && a.images === 2 && !a.turning, a.go);
+      ok(W + pg + ' the button lies inside the map, two hemispheres still', a.go && a.go.inside && !a.go.hidden && a.vb === '0 0 20400 10000' && a.images === (pg.startsWith('/centuries/') ? 3 : 2) && !a.turning, a.go);
       await p.evaluate(() => document.querySelector('.wt-go').scrollIntoView({ block: 'center' })); await p.click('.wt-go'); await p.waitForSelector('svg.map-globes.is-turning', { timeout: 15000 }); await p.waitForTimeout(400);
       const t = await snap(p), v = await p.evaluate(() => null);
       ok(W + pg + ' one square globe with land, every dot on its face or behind it', t.turning && t.images === 0 && Math.abs(t.w - t.h) <= 1 && t.w <= 461 && t.land > 5000 && t.far === 0 && t.on > 0 && t.row === 3 && t.go.hidden && !t.wide && /one globe that turns/.test(t.label), [t.w, t.h, t.on, t.off, t.land, count]);
@@ -42,7 +42,7 @@ let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n
         ok(W + pg + ' the links are still there', !!href, href);
       }
       await p.click('.wt-row [data-wt="back"]'); await p.waitForTimeout(250); const z = await snap(p);
-      ok(W + pg + ' "Two hemispheres" puts the picture back as it was', !z.turning && z.vb === a.vb && z.images === 2 && z.html === a.html && z.label === a.label && z.row === 0 && !z.go.hidden && z.w === a.w && z.h === a.h, [z.html, a.html, z.w, a.w, z.h, a.h]);
+      ok(W + pg + ' "Two hemispheres" puts the picture back as it was', !z.turning && z.vb === a.vb && z.images === a.images && z.html === a.html && z.label === a.label && z.row === 0 && !z.go.hidden && z.w === a.w && z.h === a.h, [z.html, a.html, z.w, a.w, z.h, a.h]);
     }
     await ctx.close();
   }

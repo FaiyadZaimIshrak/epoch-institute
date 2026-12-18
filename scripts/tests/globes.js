@@ -14,7 +14,7 @@ for (const f of pages) {
   let t; try { t = read(f); } catch (e) { continue; }
   if (/\/maps\/world\.svg|viewBox="0 0 10000 4393"[^>]*role="(img|group)"/.test(t)) flat.push(f);
   for (const m of t.matchAll(/href="\/maps\/globes\/([a-z0-9]+)\.svg"/g)) { named.add(m[1]); if (!fs.existsSync(path.join(R, 'maps', 'globes', m[1] + '.svg'))) missing.add(m[1]); }
-  for (const m of t.matchAll(/<svg class="map map-world map-globes[^"]*" viewBox="0 0 20400 10000"[\s\S]*?<\/svg>/g)) {
+  for (const m of t.matchAll(/<svg class="map map-world map-globes[^"]*"[^>]*? viewBox="0 0 20400 10000"[\s\S]*?<\/svg>/g)) {
     worlds++;
     if (!/west\.svg" x="0"/.test(m[0]) || !/east\.svg" x="10400"/.test(m[0])) offDisc.push(f + ': hemispheres');
     for (const d of m[0].matchAll(/M(-?\d+) (-?\d+)h0/g)) { const x = +d[1], y = +d[2], r = Math.min(Math.hypot(x - 5000, y - 5000), Math.hypot(x - 15400, y - 5000)); if (r > 4905) { offDisc.push(f + ': ' + x + ',' + y); break; } }
@@ -46,7 +46,7 @@ for (const f of sample(ls('encyclopedia'), 1500)) {
 }
 ok('an entry\'s locator is a closer view and the whole globe, of one picture, the dot at the lens\'s middle', nears > 200 && !badNear.length, [nears, badNear.slice(0, 5)]);
 ok('a country\'s map is a globe turned to the country', ctys >= 180 && !badCty.length, [ctys, badCty.slice(0, 5)]);
-const globes = fs.readdirSync(path.join(R, 'maps', 'globes')).filter(f => f.endsWith('.svg'));
+const globes = fs.readdirSync(path.join(R, 'maps', 'globes')).filter(f => f.endsWith('.svg') && !/^b-?\d+\.svg$/.test(f));   // b<year>.svg: the century maps' borders (tests/century-borders.js)
 ok('the globe pictures: two hemispheres, the home page\'s and a grid of 48', globes.length === 51 && ['west.svg', 'east.svg', 'home.svg', 'g000n30.svg', 'g330s30.svg'].every(g => globes.includes(g)) && globes.every(g => { const s = read('maps/globes/' + g); return s.length > 3000 && s.includes('r="4900"'); }), globes.length);
 const home = read('index');
 ok('the home page\'s still picture is a globe', /<svg class="map map-globe map-world" viewBox="0 0 10000 10000"[^>]*><image href="\/maps\/globes\/home\.svg"/.test(home));

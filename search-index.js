@@ -44767,7 +44767,8 @@ var SEARCH_INDEX = [
 [0,"Zurvan","idea","",0],
 [0,"General Baokeng","idea","",0],
 [0,"Su Quanzhong","idea","",0],
-[0,"Twelve Heavenly Generals","idea","",0,1]
+[0,"Twelve Heavenly Generals","idea","",0,1],
+[0,"Free City of Danzig","polity","Freie Stadt Danzig|Wolne Miasto Gdańsk",1,1]
 ];
 (function () { for (var i = 0, r; i < SEARCH_INDEX.length; i++) { r = SEARCH_INDEX[i]; if (r[0] === 0) r[0] = r[1].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); } })();   // packed by scripts/build-pages.ps1: a slug written 0 is made from its name
 // states (register, /state/<id>): [id, name, type, aliases, 1 if it has a picture]. Generated from data/polities.json.
@@ -49891,5 +49892,7 @@ var SEARCH_STATES = [
 ["comoros","Comoros","republic","Union of the Comoros",1],
 ["mauritius","Mauritius","republic","Republic of Mauritius",1],
 ["seychelles","Seychelles","republic","Republic of Seychelles",1],
-["first-french-empire","First French Empire","empire","Napoleonic Empire|French Empire (1804–1815)",1]
+["first-french-empire","First French Empire","empire","Napoleonic Empire|French Empire (1804–1815)",1],
+["german-democratic-republic","German Democratic Republic","republic","East Germany|GDR|DDR",1],
+["free-city-of-danzig-1920-1939","Free City of Danzig (1920-1939)","city-state","Free City of Danzig|Freie Stadt Danzig|Wolne Miasto Gdańsk",1]
 ];

@@ -4576,8 +4576,8 @@ The atlas showed states only as dots at their seats ("Seats, not borders"). It n
   - 123 manual rows were read from the report. 10,335 of the 11,450 drawn rows are linked to a register state.
 - **seat-check.js:** 84% of seats lie inside their state's shape. The far misses are mostly register seats placed at a
   namesake town (geo.json source 3): Later Yan and Zhongshan at Zhongshan in Guangdong, Ganzhou Uyghur at Ganzhou in
-  Jiangxi, Cherkassk in Kazakhstan, Tumed's Guihua in Sichuan, Kaushambi near Delhi, Blagaj in Croatia. Not yet fixed
-  (scripts/geo-manual.tsv); the borders found them. geo-qids.tsv gives Bali-Nyonga (Cameroon) the Balinese item.
+  Jiangxi, Cherkassk in Kazakhstan, Tumed's Guihua in Sichuan, Kaushambi near Delhi, Blagaj in Croatia. Fixed on 18 Dec
+  2026 (Phase 3 below); the borders found them. geo-qids.tsv gives Bali-Nyonga (Cameroon) the Balinese item.
 - **Files** (make-borders.js, run by build-pages.ps1 when the source is present):
   - maps/borders/c<first year>.js (coarse rings, 0.12°) and c<first year>-f.js (fine, 0.025°, loaded at zoom 3 and up);
   - chunks of a century before 1500, 50 years to 1700, 25 years to 2000;
@@ -4609,9 +4609,62 @@ The atlas showed states only as dots at their seats ("Seats, not borders"). It n
   a 1-degree grid of the years each cell is covered, and each state's spells beside the register's years.
 - **Cost:** drawing borders adds about 40% to a frame while turning the globe (4x slowed CPU: 98 to 145 ms at 1900).
 - **Test:** scripts/tests/atlas-borders.js. Constantinople lies on the coarse coast's water side, so the test uses Ankara.
-- **Still to do (the plan's Phase 3):** the territory at its height on the profiles (data/borders-peak.json), borders
-  on the century pages' world maps and on world-turn.js, country histories; the register's missing states (the German
-  Democratic Republic, the Greek junta, the Free City of Danzig of 1920-1939, the Ukrainian People's Republic).
+- **Phase 3 (18 Dec 2026; the user: "go on", after the report that offered it first):**
+  - **Seats moved off namesake towns:** 23 register seats set from the Wikidata point of the capital's own article
+    (data/geo.json source 4, rows in scripts/geo-manual.tsv saying so): Macedon had sat near Izmir, the Toltecs' Tula in
+    Veracruz, Medang's Mataram on Lombok, the Ziyarids' Gorgan at Isfahan, Zheng's Xinzheng and Western Yan's Changzi
+    at Xi'an, the Don Cossacks in Kazakhstan, Panchala, the White Horde and Lunda on rough points. Seats inside their
+    shapes: 1,069 to 1,080 of 1,273. What seat-check.js still lists is genuine: Free France (London), the colonial
+    empires' capitals, French India, Oman, the Khoshut (Lhasa; Cliopatria draws Kokonor), the 16th and 23rd Egyptian
+    dynasties (the register's Thebes against Cliopatria's placing) and the small 206 BCE kingdoms (rough shapes).
+  - **Matches set right:** Cliopatria's "Hán" is Han Cheng's kingdom (韓, Q17030053), not Liu Bang's (漢) at Nanzheng:
+    now "-". "Ukrainian People's Republic" (its 1919 shape; Cliopatria's item is the Hetmanate's) goes to
+    ukrainian-peoples-republic. "Free City of Danzig" (1809-1939) to both Free Cities, each row by its years.
+  - **Wave ms3** (scripts/states/ms3: register.js, out/batch-1.json written by the editor from the saved articles,
+    picks.tsv the flags, entries.json): the German Democratic Republic (1949-1990, between Allied-occupied Germany and the
+    Federal Republic; its entry east-germany now names its state page) and the Free City of Danzig (1920-1939; the
+    register had only Napoleon's of 1807-1814), with an entry free-city-of-danzig (wave ms3, the flag, its article
+    confirmed by an "editor" row, sources read). polities.json?v=13 in connections-map.js and enc-page.js,
+    connections-map.js?v=16 on /connections, /state/, enc-page.js and generator.html: the profile pages still name v=15
+    until their next regeneration. The Greek junta's years are covered (the Kingdom of Greece to 1973, the Hellenic
+    Republic from 1974). Borders linked to a state: 10,441 of 11,553 rows.
+  - **Borders on the century maps:** scripts/tools/make-border-globes.js [--check] (run by the build after make-borders.js;
+    d3-geo in Node) draws the territories of each century's middle year as the two hemispheres of MapWorld, one picture
+    a century, maps/globes/b<year>.svg (2040 x 1000 units; 1-55 KB; the atlas's colours by state, fill .3, a thin gold
+    outline; Douglas-Peucker to about a pixel, specks dropped), and scripts/border-globes.tsv (middle year, the year
+    shown, shapes, the picture's hash, the atlas's border file of that year). The 21st century shows 2024, the last
+    year recorded. build-pages.ps1 lays the picture (image.map-bd, ?v= its hash) over the land and under the dots,
+    gives the svg data-bd="<border file>|<year>" and the key "Lands in 1350 CE, where their borders are recorded"
+    (.map-key .k-b). A build uses the pictures the previous run wrote: after the borders change, run make-borders.js and
+    make-border-globes.js before the build (as the century pages are written before them). Year pages keep their dots
+    only (a picture a year would be 1,000 files).
+  - **world-turn.js:** a map with data-bd loads that border file and draws the territories on the turning globe (g.map-bd
+    over the land, rings thinned to 0.3 degrees), redrawn with the land each frame. scripts/tests/century-borders.js;
+    world-turn.js's test now expects the third picture on century maps.
+  - **Not done:** borders on the country histories (a country's page spans every age, so no one year fits; its map links
+    the atlas, which has them).
+- **Finer borders, one line between two states (18 Dec 2026; the user: "in the atlas, make the borders finer and more
+  perfect"):** Cliopatria's shapes are coarse already (Hungary in 1500: 102 points) and neighbours share their points
+  exactly; the old files simplified each shape on its own (coarse 0.12°), so two neighbours drew two different wobbly
+  lines, the coasts were Cliopatria's (fills ran into the sea beside the land's own coast) and the grid's stair steps
+  showed. Now:
+  - make-borders.js cuts each chunk's distinct rings into arcs where neighbours meet (topology(): a point is a junction
+    where its neighbouring points differ between the rings that hold it, as TopoJSON does), smooths each arc once
+    (chaikin(), two passes; the ends stay) and simplifies it once (coarse 0.04°, fine 0.008°), so both neighbours draw the
+    same line. A file carries the arcs (a, in hundredths) and each ring as its signed arcs (q, ~i = arc i backwards); a
+    small decoder written into the file (DECODE) rebuilds the rings (g) before the page or tool gets them, so every
+    reader of d.g and d.r (seat-check, make-peaks, make-border-globes, world-turn) is unchanged. The fine file carries
+    only the fine arcs and q. Sizes: coarse up to 161 KB gzipped (1925; 262 before), fine up to 315 KB (526); 1500's coarse
+    layer has 51,700 points (29,200 before). --out=<dir> writes elsewhere (for trying settings).
+  - atlas.js?v=15: the land is made once as a Path2D in drawBase (filled there) and clips the borders; the fills carry no
+    outline; one line is stroked where an arc is held by two different states alive in the year (own[] by id or name),
+    each arc once, with the fine arcs from zoom 3. The coasts are the land's own. Seen and left: slivers of unclaimed land
+    between two shapes that the source does not join (Hungary and Croatia in 1500).
+  - world-turn.js and make-border-globes.js draw the same way (clipped to the land: a clipPath of the ground path on the
+    turning globe, of maps/globe-land.js in each picture, simplified to about a pixel; a picture is now 16-33 KB gzipped).
+  - scripts/tests/atlas-borders.js checks the 1500 file (rings rebuilt from arcs, over 500 arcs shared by two states).
+  - The profiles' "Its lands at its height" (make-peaks.js, scripts/borders-peak.js) were not redrawn: one shape each,
+    no shared line to mend. Running make-peaks.js now would smooth them, and then needs regen-profiles.ps1.
 
 ## Myths and Conspiracies (/myths/, 11-12 Dec 2026; wave myths1)
 The user asked for a check of "historical elements and facts that are loosely researched in sources throughout the

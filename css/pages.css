@@ -1654,6 +1654,7 @@ body.has-journey #site-footer { padding-bottom: 90px; }
 .map-key i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
 .map-key .k-p { background: var(--gold); }
 .map-key .k-s { background: var(--text); opacity: 0.55; width: 6px; height: 6px; }
+.map-key .k-b { width: 14px; height: 9px; border-radius: 2px; background: linear-gradient(90deg, rgba(91,141,239,.55) 0 33%, rgba(217,133,59,.55) 33% 66%, rgba(124,179,91,.55) 66%); box-shadow: inset 0 0 0 1px rgba(140,122,78,.8); }
 .cty-map, .cen-map, .cty-bubbles { margin: 0 0 8px; border: 0.5px solid var(--border); border-radius: 2px; padding: 10px; background: radial-gradient(ellipse at 50% 45%, rgba(var(--gold-rgb), 0.07), transparent 70%), var(--surface); }
 .cty-map figcaption, .cen-map figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-family: var(--font-ui); font-size: 13px; color: var(--muted); margin-top: 8px; }
 .cty-map figcaption a, .cen-map figcaption a { margin-left: auto; color: var(--gold); font-weight: 600; text-decoration: none; }

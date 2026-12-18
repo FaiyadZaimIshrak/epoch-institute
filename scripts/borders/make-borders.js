@@ -7,8 +7,13 @@
 // What is kept: POLITY rows only (a name in brackets is a composite that repeats its members' shapes; RELATION rows are
 // alliances); polities the editor marked "x" are left out. A row takes the candidate state alive in its own years (within
 // GAP years); a row of a polity the editor matched by hand takes its first state even when the years differ more.
-// Rings: the outer ring of each polygon (holes are left out: a hole is another state's land, drawn over it), simplified
-// by Douglas-Peucker in degrees (coarse 0.12, fine 0.025), in hundredths of a degree as maps/globe-land.js.
+// Rings: the outer ring of each polygon (holes are left out: a hole is another state's land, drawn over it), in hundredths
+// of a degree as maps/globe-land.js. Since 18 Dec 2026 (the user: "make the borders finer and more perfect") a chunk's
+// rings are cut where neighbours meet into shared stretches (arcs, as TopoJSON makes them: a point is a junction where its
+// neighbouring points differ between the rings that hold it), and each arc is smoothed once (Chaikin, two passes: the
+// source's stair steps are grid artefacts) and simplified once (Douglas-Peucker, coarse 0.04, fine 0.008 degrees), so two
+// neighbours always draw the same line. The rings are put back together from their arcs; each row also lists its arcs
+// (d.s), which the atlas strokes once each, so a shared border is one line, not two.
 // --check writes nothing and fails when a file would change. It stops on a file over BUDGET bytes gzipped.
 'use strict';
 const fs = require('fs'), path = require('path'), zlib = require('zlib'), crypto = require('crypto');
@@ -16,7 +21,7 @@ const R = path.join(__dirname, '..', '..');
 const WORK = path.join(process.env.LOCALAPPDATA || '', 'epoch-tools', 'cliopatria');
 const arg = (k, d) => { const a = process.argv.find(x => x.startsWith('--' + k + '=')); return a ? a.slice(k.length + 3) : d; };
 const SRC = arg('src', path.join(WORK, 'cliopatria.geojson')), CHECK = process.argv.includes('--check');
-const OUT = path.join(R, 'maps', 'borders'), GAP = 25, COARSE = +arg('coarse', 0.12), FINE = +arg('fine', 0.025), BUDGET = +arg('budget', 560) * 1024;
+const OUT = arg('out', path.join(R, 'maps', 'borders')), GAP = 25, COARSE = +arg('coarse', 0.04), FINE = +arg('fine', 0.008), SMOOTH = +arg('smooth', 2), BUDGET = +arg('budget', 560) * 1024;
 
 const REG = JSON.parse(fs.readFileSync(path.join(R, 'data/polities.json'), 'utf8')).nodes;
 const byId = {}; REG.forEach(n => { byId[n.id] = n; });
@@ -56,19 +61,95 @@ function simplify(pts, tol) {
   }
   return pts.filter((p, i) => keep[i]);
 }
-function rings(geom, tol) {
+// a polygon's outer rings, as they are, in hundredths (the closing point left off; consecutive repeats dropped)
+function rings(geom) {
   const polys = geom.type === 'Polygon' ? [geom.coordinates] : geom.coordinates, out = [];
   for (const poly of polys) {
     const ring = poly[0]; if (!ring || ring.length < 4) continue;
-    let minx = 1e9, maxx = -1e9, miny = 1e9, maxy = -1e9;
-    for (const p of ring) { if (p[0] < minx) minx = p[0]; if (p[0] > maxx) maxx = p[0]; if (p[1] < miny) miny = p[1]; if (p[1] > maxy) maxy = p[1]; }
-    if (maxx - minx < tol * 1.5 && maxy - miny < tol * 1.5) continue;   // an islet smaller than the tolerance
-    const s = simplify(ring, tol), flat = [];
-    let lx = null, ly = null;
-    for (const p of s) { const x = Math.round(p[0] * 100), y = Math.round(p[1] * 100); if (x === lx && y === ly) continue; flat.push(x, y); lx = x; ly = y; }
-    if (flat.length >= 8) out.push(flat);
+    const flat = []; let lx = null, ly = null;
+    for (const p of ring) { const x = Math.round(p[0] * 100), y = Math.round(p[1] * 100); if (x === lx && y === ly) continue; flat.push(x, y); lx = x; ly = y; }
+    if (flat.length >= 4 && flat[0] === flat[flat.length - 2] && flat[1] === flat[flat.length - 1]) flat.length -= 2;
+    if (flat.length >= 6) out.push(flat);
   }
   return out;
+}
+// Douglas-Peucker on an open line (both ends kept), points [x, y] in degrees
+function simplifyOpen(pts, tol) {
+  if (pts.length < 3) return pts;
+  const keep = new Uint8Array(pts.length); keep[0] = keep[pts.length - 1] = 1;
+  const stack = [[0, pts.length - 1]], t2 = tol * tol;
+  while (stack.length) {
+    const [a, b] = stack.pop(); if (b - a < 2) continue;
+    const ax = pts[a][0], ay = pts[a][1], dx = pts[b][0] - ax, dy = pts[b][1] - ay, L = dx * dx + dy * dy;
+    let md = -1, mi = -1;
+    for (let i = a + 1; i < b; i++) {
+      let px = pts[i][0] - ax, py = pts[i][1] - ay;
+      if (L) { const t = Math.max(0, Math.min(1, (px * dx + py * dy) / L)); px -= t * dx; py -= t * dy; }
+      const d = px * px + py * py; if (d > md) { md = d; mi = i; }
+    }
+    if (md > t2) { keep[mi] = 1; stack.push([a, mi], [mi, b]); }
+  }
+  return pts.filter((q, i) => keep[i]);
+}
+// Chaikin's corner cutting: an open line keeps its two ends (the junctions), a closed one goes all round
+function chaikin(pts, n, closed) {
+  for (let it = 0; it < n && pts.length > 2; it++) {
+    const q = [], m = pts.length; if (!closed) q.push(pts[0]);
+    for (let i = 0; i < (closed ? m : m - 1); i++) {
+      const a = pts[i], b = pts[(i + 1) % m];
+      q.push([0.75 * a[0] + 0.25 * b[0], 0.75 * a[1] + 0.25 * b[1]], [0.25 * a[0] + 0.75 * b[0], 0.25 * a[1] + 0.75 * b[1]]);
+    }
+    if (!closed) q.push(pts[m - 1]);
+    pts = q;
+  }
+  return pts;
+}
+const DECODE = '(function(d){var A=d.a;d.g=d.q.map(function(q){var f=[];q.forEach(function(r,j){var a=A[r<0?~r:r],n=a.length,i,x,y;for(i=j?2:0;i<n;i+=2){if(r<0){x=a[n-2-i];y=a[n-1-i];}else{x=a[i];y=a[i+1];}if(f.length&&f[f.length-2]===x&&f[f.length-1]===y)continue;f.push(x,y);}});if(f.length>=4&&f[0]===f[f.length-2]&&f[1]===f[f.length-1])f.length-=2;return f;});return d;})';
+const toInt = pts => { const f = []; let lx = null, ly = null; for (const p of pts) { const x = Math.round(p[0] * 100), y = Math.round(p[1] * 100); if (x === lx && y === ly) continue; f.push(x, y); lx = x; ly = y; } return f; };
+// a chunk's topology: its distinct rings cut into arcs where neighbours meet; each arc smoothed and simplified once
+function topology(rawRings) {
+  const K = (x, y) => x * 100000 + y, seen = new Map();
+  for (const r of rawRings) {
+    const n = r.length / 2;
+    for (let i = 0; i < n; i++) {
+      const k = K(r[2 * i], r[2 * i + 1]), j = (i + n - 1) % n, l = (i + 1) % n;
+      const a = K(r[2 * j], r[2 * j + 1]), b = K(r[2 * l], r[2 * l + 1]), pair = a < b ? a + ':' + b : b + ':' + a;
+      const was = seen.get(k); if (was === undefined) seen.set(k, pair); else if (was !== pair) seen.set(k, 'J');
+    }
+  }
+  const arcs = [], ai = new Map();   // arcs: [[x, y] ...] integers; ai: the arc's key -> index
+  const arcOf = pts => {   // the canonical arc of a run of points, with its direction
+    const f = pts.map(p => p[0] + ',' + p[1]).join(' '), rv = pts.slice().reverse(), b = rv.map(p => p[0] + ',' + p[1]).join(' ');
+    const fwd = f <= b, key = fwd ? f : b;
+    let i = ai.get(key); if (i === undefined) { i = arcs.push({ pts: fwd ? pts : rv, closed: false }) - 1; ai.set(key, i); }
+    return fwd ? i : ~i;
+  };
+  const ringArcs = rawRings.map(r => {
+    const n = r.length / 2, P = []; for (let i = 0; i < n; i++) P.push([r[2 * i], r[2 * i + 1]]);
+    const J = []; for (let i = 0; i < n; i++) if (seen.get(K(P[i][0], P[i][1])) === 'J') J.push(i);
+    if (!J.length) {   // a ring that shares no stretch with another: one closed arc, from its least point, wound one way
+      let m = 0; for (let i = 1; i < n; i++) if (P[i][0] < P[m][0] || (P[i][0] === P[m][0] && P[i][1] < P[m][1])) m = i;
+      const rot = P.slice(m).concat(P.slice(0, m)), back = [rot[0]].concat(rot.slice(1).reverse());
+      const f = rot.map(p => p[0] + ',' + p[1]).join(' '), b = back.map(p => p[0] + ',' + p[1]).join(' '), fwd = f <= b, key = 'c' + (fwd ? f : b);
+      let i = ai.get(key); if (i === undefined) { i = arcs.push({ pts: fwd ? rot : back, closed: true }) - 1; ai.set(key, i); }
+      return [fwd ? i : ~i];
+    }
+    const out = [];
+    for (let q = 0; q < J.length; q++) {
+      const a = J[q], b = J[(q + 1) % J.length], run = [];
+      for (let i = a; ; i = (i + 1) % n) { run.push(P[i]); if (i === b && run.length > 1) break; if (run.length > n + 1) break; }
+      out.push(arcOf(run));
+    }
+    return out;
+  });
+  // smooth and simplify each arc once, in degrees; then integers again
+  const coarse = [], fine = [];
+  for (const a of arcs) {
+    const d = a.pts.map(p => [p[0] / 100, p[1] / 100]), sm = chaikin(d, SMOOTH, a.closed);
+    if (a.closed) { fine.push(toInt(simplify(sm.concat([sm[0]]), FINE).slice(0, -1))); coarse.push(toInt(simplify(sm.concat([sm[0]]), COARSE).slice(0, -1))); }
+    else { fine.push(toInt(simplifyOpen(sm, FINE))); coarse.push(toInt(simplifyOpen(sm, COARSE))); }
+  }
+  return { arcsC: coarse, arcsF: fine, ringArcs };
 }
 
 const G = JSON.parse(fs.readFileSync(SRC, 'utf8')).features;
@@ -78,8 +159,8 @@ for (const f of G) {
   if (p.Type !== 'POLITY') { skipped.relation++; continue; }
   if (p.Name.startsWith('(')) { skipped.composite++; continue; }
   const m = match[p.Name]; if (m && m.ids[0] === 'x') { skipped.hidden++; continue; }
-  const c = rings(f.geometry, COARSE); if (!c.length) { skipped.empty++; continue; }
-  rows.push({ name: p.Name, id: stateFor(p.Name, p.FromYear, p.ToYear), from: p.FromYear, to: p.ToYear, c, f: rings(f.geometry, FINE) });
+  const c = rings(f.geometry); if (!c.length) { skipped.empty++; continue; }
+  rows.push({ name: p.Name, id: stateFor(p.Name, p.FromYear, p.ToYear), from: p.FromYear, to: p.ToYear, c });
 }
 // Years with no shape for a state the register has alive: Cliopatria leaves some states out for a few years (Mexico in
 // 1913-1919, Mongolia in 1920-1921) or starts or ends their record a year or more away from the register's dates (the
@@ -116,7 +197,7 @@ const FILL_IN = 50, FILL_EDGE = 25, filled = { inside: 0, edge: 0, years: 0 };
     const carry = (r, a, b, kind) => {
       if (b < a || a < s || b > e) return;
       if (held(pts(r), a, b, r) >= 0.5) return;
-      add.push({ name: r.name, id, from: a, to: b, c: r.c, f: r.f, k: kind === 'before' ? r.from : r.to });
+      add.push({ name: r.name, id, from: a, to: b, c: r.c, k: kind === 'before' ? r.from : r.to });
       filled[kind === 'inside' ? 'inside' : 'edge']++; filled.years += b - a + 1;
     };
     // inside: from the end of the shape reached so far to the next shape's start
@@ -146,11 +227,15 @@ for (let a = lo; a <= hi; a += step(a)) {
   const b = a + step(a) - 1, here = rows.filter(r => r.from <= b && r.to >= a);
   if (!here.length) continue;
   const names = [], ni = {}, nm = n => (n in ni) ? ni[n] : (ni[n] = names.push(n) - 1);
-  // every ring once a file: a row lists the rings it is made of (yearly rows of the same state repeat most of them)
-  const pack = key => { const tab = [], ti = {}; const refs = here.map(r => r[key].map(ring => { const k = ring.join(','); return (k in ti) ? ti[k] : (ti[k] = tab.push(ring) - 1); })); return { tab, refs }; };
-  const C = pack('c'), F = pack('f');
-  const coarse = 'EPOCH_BORDERS(' + a + ',' + JSON.stringify({ n: names, g: C.tab, r: here.map((r, i) => r.k == null ? [nm(r.name), r.id, r.from, r.to, C.refs[i]] : [nm(r.name), r.id, r.from, r.to, C.refs[i], r.k]) }) + ');\n';
-  const fine = 'EPOCH_BORDERS_FINE(' + a + ',' + JSON.stringify({ g: F.tab, r: F.refs }) + ');\n';
+  // every distinct raw ring of the chunk once (yearly rows of the same state repeat most of them), cut into shared arcs
+  const raw = [], ri = {}, rowRaw = here.map(r => r.c.map(ring => { const k = ring.join(','); return (k in ri) ? ri[k] : (ri[k] = raw.push(ring) - 1); }));
+  const T = topology(raw);
+  // each distinct ring as its signed arcs (~i: arc i backwards), once; a row lists its rings
+  const qtab = [], qi = {}, rowQ = rowRaw.map(list => list.map(i => { const k = T.ringArcs[i].join(','); return (k in qi) ? qi[k] : (qi[k] = qtab.push(T.ringArcs[i]) - 1); }));
+  // the files carry arcs (a) and rings as arcs (q); DECODE, written into each, puts the rings (g) back together before the
+  // page or tool receives them, so every reader of d.g and d.r is as before; d.a and d.q let the atlas stroke each arc once
+  const coarse = 'EPOCH_BORDERS(' + a + ',' + DECODE + '(' + JSON.stringify({ n: names, a: T.arcsC, q: qtab, r: here.map((r, i) => r.k == null ? [nm(r.name), r.id, r.from, r.to, rowQ[i]] : [nm(r.name), r.id, r.from, r.to, rowQ[i], r.k]) }) + '));\n';
+  const fine = 'EPOCH_BORDERS_FINE(' + a + ',' + DECODE + '(' + JSON.stringify({ a: T.arcsF, q: qtab, r: rowQ }) + '));\n';
   for (const [file, txt] of [['c' + a + '.js', coarse], ['c' + a + '-f.js', fine]]) {
     const gz = zlib.gzipSync(txt).length;
     if (gz > BUDGET) throw new Error(file + ' is ' + Math.round(gz / 1024) + ' KB gzipped: over the budget');
@@ -173,7 +258,7 @@ for (const [f, txt] of Object.entries(files)) {
 }
 for (const f of old) if (!files[f]) { changed++; if (!CHECK) fs.unlinkSync(path.join(OUT, f)); }
 // the atlas asks for the index by its hash (ATLAS_BORDERS_SRC in the page)
-{
+if (OUT === path.join(R, 'maps', 'borders')) {
   const ap = path.join(R, 'atlas'), a0 = fs.readFileSync(ap, 'utf8');
   const a1 = a0.replace(/\/maps\/borders\/index\.js\?v=[0-9a-z]*/, '/maps/borders/index.js?v=' + crypto.createHash('sha1').update(files['index.js']).digest('hex').slice(0, 10));
   if (a1 !== a0) { changed++; if (!CHECK) fs.writeFileSync(ap, a1); }

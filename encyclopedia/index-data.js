@@ -14374,6 +14374,7 @@ rows:[
 ["fredericton","Fredericton",3,"","",1,""],
 ["frederik-x","Frederik X",0,"b. 1968","",1,"Frederik X of Denmark"],
 ["free-aceh-movement","Free Aceh Movement",5,"1976–2005","",1,"Gerakan Aceh Merdeka"],
+["free-city-of-danzig","Free City of Danzig",4,"1920–1939","",1,"Freie Stadt Danzig | Wolne Miasto Gdańsk"],
 ["free-france","Free France",5,"1940–1944","",0,"France libre | Fighting France"],
 ["free-imperial-city","Free imperial city",6,"","",1,"free imperial cities | free cities"],
 ["free-national-movement","Free National Movement",5,"1971–","",0,""],

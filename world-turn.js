@@ -29,6 +29,39 @@
     }).filter(Boolean);
     return (land = { type: 'MultiPolygon', coordinates: polys });
   }
+  // the lands of states in the map's year (svg data-bd="<border file of maps/borders/>|<year>", century pages): the atlas's
+  // shapes, coloured as the atlas colours them (by the state), rings thinned as the land's; clipped to the land, with a line
+  // only where two states meet (each shared arc of the file once, as on the atlas)
+  var HUE = ['#5b8def', '#3fb6a8', '#7cb35b', '#c9a84c', '#d9853b', '#d0605e', '#c065b5', '#8a74d6'];
+  function hue(k) { var h = 0; for (var i = 0; i < k.length; i++) h = (h * 31 + k.charCodeAt(i)) | 0; return Math.abs(h) % HUE.length; }
+  function bdGeo(d, y) {
+    var d3 = root.d3, rings = d.g.map(function (fl) {
+      var ring = [], px = 1e9, py = 1e9;
+      for (var i = 0; i < fl.length; i += 2) {
+        var x = fl[i] / 100, yy = fl[i + 1] / 100;
+        if (Math.abs(x - px) + Math.abs(yy - py) >= 0.3 || i >= fl.length - 2) { ring.push([x, yy]); px = x; py = yy; }
+      }
+      if (ring.length < 4) return null;
+      ring.push(ring[0]);
+      if (d3.geoArea({ type: 'Polygon', coordinates: [ring] }) > 2 * Math.PI) ring.reverse();
+      return ring;
+    }), by = [];
+    d.r.forEach(function (x) {
+      if (!(x[2] <= y && x[3] >= y)) return;
+      var k = hue(x[1] || d.n[x[0]]); x[4].forEach(function (i) { if (rings[i]) (by[k] = by[k] || []).push([rings[i]]); });
+    });
+    var fills = by.map(function (c, k) { return c ? { col: HUE[k], geo: { type: 'MultiPolygon', coordinates: c } } : null; }).filter(Boolean), lines = [];
+    if (d.a && d.q) {
+      var own = [];
+      d.r.forEach(function (x) {
+        if (!(x[2] <= y && x[3] >= y)) return; var key = x[1] || d.n[x[0]];
+        x[4].forEach(function (q) { d.q[q].forEach(function (a) { var j = a < 0 ? ~a : a; if (own[j] === undefined) own[j] = key; else if (own[j] !== key) own[j] = true; }); });
+      });
+      for (var j = 0; j < own.length; j++) if (own[j] === true) { var fl = d.a[j], l = []; for (var i = 0; i < fl.length; i += 2) l.push([fl[i] / 100, fl[i + 1] / 100]); if (l.length > 1) lines.push(l); }
+    }
+    return { fills: fills, lines: lines.length ? { type: 'MultiLineString', coordinates: lines } : null };
+  }
+  var WTN = 0;
   function el(name, cls) { var e = document.createElementNS(NS, name); if (cls) e.setAttribute('class', cls); return e; }
 
   function mount(svg) {
@@ -54,6 +87,23 @@
     svg.setAttribute('viewBox', '-60 -60 10120 10120'); svg.classList.add('is-turning'); svg.setAttribute('tabindex', '0');
     if (before.label) svg.setAttribute('aria-label', before.label.replace(/^The world as two globes/, 'The world as one globe that turns (drag it, or use the arrow keys)'));
     var graticule = d3.geoGraticule().step([30, 30])(), geo = landGeo();
+    var bdSpec = svg.getAttribute('data-bd'), bds = [], bdG = null;
+    if (bdSpec) {
+      var bdP = bdSpec.split('|'), bdY = +bdP[1], prevB = root.EPOCH_BORDERS, sc = document.createElement('script');
+      root.EPOCH_BORDERS = function (start, d) {
+        root.EPOCH_BORDERS = prevB;
+        if (!alive) return;
+        var bg = bdGeo(d, bdY), uid = 'wt-land-' + (++WTN);
+        ground.setAttribute('id', uid + 'g');
+        var cp = el('clipPath'), use = el('use'); cp.setAttribute('id', uid); use.setAttribute('href', '#' + uid + 'g'); cp.appendChild(use);
+        bdG = el('g', 'map-bd'); bdG.setAttribute('clip-path', 'url(#' + uid + ')'); bdG.appendChild(cp);
+        bds = bg.fills.map(function (b) { var pe = el('path'); pe.setAttribute('fill', b.col); pe.setAttribute('fill-opacity', '.3'); bdG.appendChild(pe); return { el: pe, geo: b.geo }; });
+        if (bg.lines) { var pl = el('path'); pl.setAttribute('fill', 'none'); pl.setAttribute('stroke', '#8c7a4e'); pl.setAttribute('stroke-opacity', '.8'); pl.setAttribute('stroke-width', '11'); pl.setAttribute('stroke-linejoin', 'round'); bdG.appendChild(pl); bds.push({ el: pl, geo: bg.lines }); }
+        if (!bg.lines) { bdG.setAttribute('stroke', '#8c7a4e'); bdG.setAttribute('stroke-opacity', '.7'); bdG.setAttribute('stroke-width', '11'); }
+        ground.parentNode.insertBefore(bdG, ground.nextSibling); ask();
+      };
+      sc.src = bdP[0]; sc.async = true; document.head.appendChild(sc);
+    }
     // it opens on the middle of its dots, a little north of the equator at most
     var lng = 20, lat = 20, n = Math.sqrt(sx * sx + sy * sy + sz * sz);
     if (n > 1e-6 && Math.sqrt(sx * sx + sy * sy) / n > 0.05) { lng = Math.atan2(sy, sx) / D2R; lat = Math.max(-25, Math.min(40, Math.asin(sz / n) / D2R)); }
@@ -62,6 +112,7 @@
       queued = false; if (!alive) return;
       proj.rotate([-lng, -lat, 0]);
       grat.setAttribute('d', path(graticule) || ''); ground.setAttribute('d', path(geo) || '');
+      bds.forEach(function (b) { b.el.setAttribute('d', path(b.geo) || ''); });
       var cl = lng * D2R, cp = lat * D2R, ax = Math.cos(cp) * Math.cos(cl), ay = Math.cos(cp) * Math.sin(cl), az = Math.sin(cp);
       function front(ll) { var la = ll[1] * D2R, lo = ll[0] * D2R, c = Math.cos(la); return c * Math.cos(lo) * ax + c * Math.sin(lo) * ay + Math.sin(la) * az > 0.02; }
       dots.forEach(function (o) {
@@ -105,7 +156,7 @@
     return {
       turn: turn,
       by: function (dl) { turn(lng + dl, lat); },
-      view: function () { return { lng: lng, lat: lat, dots: dots.reduce(function (s, o) { return s + o.pts.length; }, 0) + circles.length }; },
+      view: function () { return { lng: lng, lat: lat, borders: bds.length, dots: dots.reduce(function (s, o) { return s + o.pts.length; }, 0) + circles.length }; },
       back: function () {
         alive = false;
         svg.removeEventListener('pointerdown', down); svg.removeEventListener('pointermove', move);

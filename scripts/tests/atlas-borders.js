@@ -6,6 +6,13 @@ let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n
 (async () => {
   const c = {}; vm.createContext(c); vm.runInContext(fs.readFileSync(path.join(R, 'maps/borders/index.js'), 'utf8') + ';this.I = BORDERS_INDEX', c);
   ok('every chunk the index names has its two files', c.I.length > 50 && c.I.every(e => fs.existsSync(path.join(R, 'maps/borders/c' + e[0] + '.js')) && fs.existsSync(path.join(R, 'maps/borders/c' + e[0] + '-f.js'))), c.I.length);
+  // the files carry shared arcs (18 Dec 2026): each ring is rebuilt from them, and neighbours share their border exactly
+  { const cx = {}; vm.createContext(cx); let D = null; cx.EPOCH_BORDERS = (st, d) => { D = d; }; vm.runInContext(fs.readFileSync(path.join(R, 'maps/borders/c1500.js'), 'utf8'), cx);
+    const own = []; let shared = 0, bad = 0;
+    D.r.forEach(x => { if (!(x[2] <= 1500 && x[3] >= 1500)) return; const k = x[1] || D.n[x[0]]; x[4].forEach(q => D.q[q].forEach(a => { const j = a < 0 ? ~a : a; if (own[j] === undefined) own[j] = k; else if (own[j] !== k) own[j] = true; })); });
+    own.forEach(o => { if (o === true) shared++; });
+    D.q.forEach((q, i) => { const g = D.g[i]; if (!g || g.length % 2) bad++; });
+    ok('the 1500 file: rings rebuilt from arcs, and borders shared between states', D.a.length > 1000 && D.q.length === D.g.length && !bad && shared > 500, { arcs: D.a.length, shared, bad }); }
   const page = fs.readFileSync(path.join(R, 'atlas'), 'utf8');
   ok('the page asks for the index by its hash and credits Cliopatria', /ATLAS_BORDERS_SRC = '\/maps\/borders\/index\.js\?v=[0-9a-f]{10}'/.test(page) && /href="\/credits\/#borders">Cliopatria/.test(page) && fs.readFileSync(path.join(R, 'credits/index'), 'utf8').includes('id="borders"'));
   const srv = await serve(8824), b = await edge(), errs = [], base = 'http://localhost:8824';

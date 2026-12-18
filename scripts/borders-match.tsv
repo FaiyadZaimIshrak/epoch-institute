@@ -159,7 +159,7 @@ Qi Kingdom	Q11180205	-208	925	3	-	-
 Western Chu	Q13414776	-208	-203	3	western-chu	name
 Xiongnu	Q188836	-208	153	23	xiongnu-empire|northern-xiongnu|southern-xiongnu	qid
 Changshan	Q11060334	-206	-204	1	kingdom-of-changshan	manual
-Hán	Q17030053	-206	-204	1	kingdom-of-han-206-bc	manual
+Hán	Q17030053	-206	-204	1	-	manual
 Han Dynasty	Q7209	-206	237	29	han-dynasty	qid
 Jiaodong Kingdom	Q17034723	-206	-204	1	kingdom-of-jiaodong	manual
 Jiujiang	Q10878917	-206	-204	1	kingdom-of-jiujiang	manual
@@ -1186,7 +1186,7 @@ Saxe-Altenburg	Q158151	1806	1870	11	duchy-of-saxe-altenburg	qid
 Republic of Haiti	Q97704156	1807	2024	10	republic-of-haiti	name
 Confederation of the Rhine	Q154741	1809	1814	2	confederation-of-the-rhine	qid
 Duchy of Warsaw	Q152115	1809	1813	3	duchy-of-warsaw	qid
-Free City of Danzig	Q901974	1809	1939	3	free-city-of-danzig-1807-1814	manual
+Free City of Danzig	Q901974	1809	1939	3	free-city-of-danzig-1807-1814|free-city-of-danzig-1920-1939	manual
 Kingdom of Westphalia	Q153943	1809	1813	2	kingdom-of-westphalia	qid
 (Netherlands)	Q55	1811	2024	44	kingdom-of-the-netherlands	name
 Mexicans	Q1209676	1811	1819	3	-	-
@@ -1366,7 +1366,7 @@ Kingdom of Yugoslavia	Q191077	1919	1945	4	kingdom-of-yugoslavia	qid
 Republic of Austria	Q518101	1919	1937	3	first-austrian-republic	qid
 Republic of Lithuania	Q8272919	1919	2024	7	republic-of-lithuania	name
 Second Polish Republic	Q207272	1919	1939	5	second-polish-republic	qid
-Ukrainian People's Republic	Q1508143	1919	1919	1	ukrainian-state	qid
+Ukrainian People's Republic	Q1508143	1919	1919	1	ukrainian-peoples-republic	manual
 French Mandate for Syria and Lebanon	Q139708	1920	1945	11	french-mandate-for-syria-and-the-lebanon	qid
 Republic of Latvia	Q211	1920	2024	4	republic-of-latvia	qid
 Republics of the Soviet Union	Q236036	1920	1921	1	-	-
@@ -1428,7 +1428,7 @@ Republic of Korea	Q884	1948	2024	2	south-korea	qid
 Socialist Republic of Romania	Q842794	1948	1989	1	socialist-republic-of-romania	qid
 Sri Lanka	Q854	1948	2024	1	sri-lanka	qid
 State of Israel	Q801	1948	2024	14	israel	entry
-German Democratic Republic	Q16957	1949	1990	4	-	-
+German Democratic Republic	Q16957	1949	1990	4	german-democratic-republic	qid
 Federal Republic of Germany	Q713750	1950	1990	3	federal-republic-of-germany	name
 Hungarian People's Republic	Q16410	1950	1989	3	hungarian-peoples-republic	qid
 People's Republic of China	Q148	1950	2024	7	peoples-republic-of-china	qid

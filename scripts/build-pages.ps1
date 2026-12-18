@@ -831,8 +831,8 @@ function LocPair($g, $pxy, [string]$inner, [string]$label, [string]$near) {
   $nx = [long][Math]::Round([double]$pxy[0] * 10) - 1667; $ny = [long][Math]::Round([double]$pxy[1] * 10) - 1667
   return '<span class="loc-pair"><svg class="map map-globe map-near" viewBox="' + $nx + ' ' + $ny + ' 3334 3334" role="img" aria-label="' + (Hx $near) + '"><image href="/maps/globes/' + $g[0] + '.svg" x="0" y="0" width="10000" height="10000"/>' + $inner + '</svg>' + (MapGlobe $g $inner $label 'map-loc') + '</span>'
 }
-function MapWorld([string]$inner, [string]$label, [string]$cls) {   # the world as two hemispheres
-  return '<svg class="map map-world map-globes' + $(if ($cls) { ' ' + $cls } else { '' }) + '" viewBox="0 0 20400 10000" role="' + (SvgRole $inner) + '" aria-label="' + (Hx $label) + '"><image href="/maps/globes/west.svg" x="0" y="0" width="10000" height="10000"/><image href="/maps/globes/east.svg" x="10400" y="0" width="10000" height="10000"/>' + $inner + '</svg>'
+function MapWorld([string]$inner, [string]$label, [string]$cls, [string]$attr) {   # the world as two hemispheres ($attr: more attributes, with a leading space)
+  return '<svg class="map map-world map-globes' + $(if ($cls) { ' ' + $cls } else { '' }) + '"' + $attr + ' viewBox="0 0 20400 10000" role="' + (SvgRole $inner) + '" aria-label="' + (Hx $label) + '"><image href="/maps/globes/west.svg" x="0" y="0" width="10000" height="10000"/><image href="/maps/globes/east.svg" x="10400" y="0" width="10000" height="10000"/>' + $inner + '</svg>'
 }
 function Fx([double]$v) { [string][long][Math]::Round($v * 10) }   # maps are written in tenths of a plane unit
 function Fd([double]$v) { $v.ToString('0.##', [Globalization.CultureInfo]::InvariantCulture) }   # degrees, 2 dp
@@ -2429,6 +2429,10 @@ function TySection($qs, [string]$on) {   # the section with its questions inline
 # Centuries: /centuries/<slug>, /centuries/
 # ════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
 Say 'century pages'
+# the lands of states in each century's middle year (Dec 2026): one shared picture a century over the land, under the dots,
+# written by scripts/tools/make-border-globes.js (run after make-borders.js, so a build uses the previous run's pictures)
+$BGLOBE = @{}
+if (Test-Path "$PSScriptRoot\border-globes.tsv") { foreach ($l in [IO.File]::ReadAllLines("$PSScriptRoot\border-globes.tsv", $U8)) { if ($l.StartsWith('#')) { continue }; $bgp = $l -split "`t"; if ($bgp.Count -ge 5) { $BGLOBE[[int]$bgp[0]] = $bgp } } }
 $TIHC = @{}   # century -> Today in History events [day key, event]
 foreach ($k in $DAYS) { foreach ($ev in $HIST[$k]) { $c = CentOf $ev['year']; if (-not $c) { continue }; if (-not $TIHC.ContainsKey($c)) { $TIHC[$c] = New-Object System.Collections.Generic.List[object] }; $TIHC[$c].Add(@($k, $ev)) } }
 function WorldDots([double]$y) {   # the states alive in year y: small dots, profiles in gold
@@ -2453,8 +2457,14 @@ for ($ci = 0; $ci -lt $CENTPAGES.Count; $ci++) {
   [void]$sb.Append('<header class="ref-head cen-head"><p class="cty-kicker">History by century · ' + (Hx ($dec.Substring(0, 1).ToUpperInvariant() + $dec.Substring(1))) + '</p><h1 class="research-title">The ' + (Hx $ct) + '</h1><p class="ref-lede">' + $lede + "</p></header>`n")
   $bar = '<nav class="ref-letters ref-centuries" aria-label="Centuries">' + (($CENTPAGES | ForEach-Object { '<a href="/centuries/' + (CenturySlug $_) + '"' + $(if ($_ -eq $c) { ' aria-current="page"' } else { '' }) + '>' + (Hx ($_ -replace ' century', ' c.')) + '</a>' }) -join '') + '</nav>'
   [void]$sb.Append($bar + "`n")
-  [void]$sb.Append('<figure class="cen-map">' + (MapWorld $wd[0] "The world as two globes: states that existed in $midLbl" '') +
-    '<figcaption><span class="map-key"><i class="k-p"></i>Profile</span><span class="map-key"><i class="k-s"></i>State</span><span>' + $wd[1] + ' states with a known seat in ' + (Hx $midLbl) + '</span><a href="/atlas?year=' + $mid + '">See ' + (Hx $midLbl) + ' in the atlas &rarr;</a></figcaption></figure>' + "`n")
+  $bgl = $BGLOBE[[int]$mid]; $bgImg = ''; $bgAttr = ''; $bgKey = ''
+  if ($bgl) {
+    $bgImg = '<image class="map-bd" href="/maps/globes/b' + $mid + '.svg?v=' + $bgl[3] + '" x="0" y="0" width="20400" height="10000"/>'
+    $bgAttr = ' data-bd="' + (Hx ($bgl[4] + '|' + $bgl[1])) + '"'
+    $bgKey = '<span class="map-key"><i class="k-b"></i>Lands in ' + (Hx (Yr ([int]$bgl[1]))) + ', where their borders are recorded</span>'
+  }
+  [void]$sb.Append('<figure class="cen-map">' + (MapWorld ($bgImg + $wd[0]) "The world as two globes: states that existed in $midLbl" '' $bgAttr) +
+    '<figcaption><span class="map-key"><i class="k-p"></i>Profile</span><span class="map-key"><i class="k-s"></i>State</span>' + $bgKey + '<span>' + $wd[1] + ' states with a known seat in ' + (Hx $midLbl) + '</span><a href="/atlas?year=' + $mid + '">See ' + (Hx $midLbl) + ' in the atlas &rarr;</a></figcaption></figure>' + "`n")
   if ($pw.Count) {
     [void]$sb.Append('<section><h2 class="ref-sec-title">Great powers</h2><p class="cty-note">Profiles of the ' + (Hx $c) + ', ranked by their military, territorial, economic and historical weight in the Institute&#8217;s analysis and by how strong they were in these hundred years.</p><ul class="pcards">')
     foreach ($em in $pw) {
@@ -5333,6 +5343,9 @@ if (Test-Path "$env:LOCALAPPDATA\epoch-tools\cliopatria\cliopatria.geojson") {
   foreach ($bdL in (& $songExe --max-old-space-size=6144 "$PSScriptRoot\borders\make-borders.js")) { Say $bdL }
   if ($LASTEXITCODE) { throw 'Borders: scripts/borders/make-borders.js failed (above)' }
 } else { Say 'Borders: no Cliopatria source here; maps/borders/ kept as committed' }
+# the century maps' border pictures (maps/globes/b<year>.svg) and scripts/border-globes.tsv, from maps/borders/
+foreach ($bgL in (& $songExe "$PSScriptRoot\tools\make-border-globes.js")) { Say $bgL }
+if ($LASTEXITCODE) { throw 'Border globes: scripts/tools/make-border-globes.js failed (above)' }
 # Born Where? (a mode of Globe Hunt): born-data.js from people-data.js and scripts/entry-places.tsv
 foreach ($bwL in (& $songExe "$PSScriptRoot\tools\make-born-game.js")) { Say $bwL }
 if ($LASTEXITCODE) { throw 'Born Where?: scripts/tools/make-born-game.js failed (above)' }

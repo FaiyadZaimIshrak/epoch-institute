@@ -228,7 +228,7 @@
     var proj = null, path = null, geo = null, grat = null, ctx = null;
     var ringsLL = [], ringBB = [], ctyArr = [], hi = null;   // hi: the arrival highlight {geo, t0, steady}
     var G = { k: 1, rot: [-10, -15] };   // rotate([-lng, -lat]) of the facing point; k: zoom 1..12
-    var R = 100, dpr = 1, base = null, baseCtx = null, baseDirty = true, drawRaf = null;
+    var R = 100, dpr = 1, base = null, baseCtx = null, baseDirty = true, drawRaf = null, landP = null;
     function kFor(spanDeg) { return Math.max(1, Math.min(12, 1.8 / (spanDeg * D2R))); }
     function rect() { return canvas.getBoundingClientRect(); }
     function colours() {
@@ -236,7 +236,7 @@
       var g = (cs.getPropertyValue('--gold-rgb') || '201,168,76').trim();
       return { g: g, gold: (cs.getPropertyValue('--gold') || '#c9a84c').trim(), goldL: (cs.getPropertyValue('--gold-light') || '#e8c97a').trim(),
         text: (cs.getPropertyValue('--text') || '#e8e0d0').trim(), bg: (cs.getPropertyValue('--bg') || '#0b0c10').trim(),
-        bdFill: document.documentElement.getAttribute('data-theme') === 'light' ? 0.30 : 0.24, bdLine: document.documentElement.getAttribute('data-theme') === 'light' ? 0.45 : 0.32 };
+        bdFill: document.documentElement.getAttribute('data-theme') === 'light' ? 0.30 : 0.24, bdLine: document.documentElement.getAttribute('data-theme') === 'light' ? 0.55 : 0.42 };
     }
     function load(cb) {
       if (ready) return cb(true);
@@ -301,15 +301,19 @@
       baseCtx.beginPath(); p2({ type: 'Sphere' }); baseCtx.fillStyle = 'rgba(' + c.g + ',0.04)'; baseCtx.fill();
       baseCtx.restore();
       baseCtx.beginPath(); p2(grat); baseCtx.strokeStyle = 'rgba(' + c.g + ',0.14)'; baseCtx.lineWidth = 0.6 * dpr; baseCtx.stroke();
-      baseCtx.beginPath(); p2(geo); baseCtx.fillStyle = 'rgba(' + c.g + ',0.13)'; baseCtx.fill();
-      baseCtx.strokeStyle = 'rgba(' + c.g + ',0.45)'; baseCtx.lineWidth = 0.7 * dpr; baseCtx.lineJoin = 'round'; baseCtx.stroke();
+      // the land once, as a Path2D: filled here, and the clip of the borders (drawn over it each frame)
+      landP = typeof Path2D === 'function' ? new Path2D() : null;
+      if (landP) d3.geoPath(proj, landP)(geo); else { baseCtx.beginPath(); p2(geo); }
+      baseCtx.fillStyle = 'rgba(' + c.g + ',0.13)'; if (landP) baseCtx.fill(landP); else baseCtx.fill();
+      baseCtx.strokeStyle = 'rgba(' + c.g + ',0.45)'; baseCtx.lineWidth = 0.7 * dpr; baseCtx.lineJoin = 'round'; if (landP) baseCtx.stroke(landP); else baseCtx.stroke();
       baseCtx.beginPath(); p2({ type: 'Sphere' }); baseCtx.strokeStyle = 'rgba(' + c.g + ',0.4)'; baseCtx.lineWidth = 1 * dpr; baseCtx.stroke();
       baseDirty = false;
     }
     // ── borders: the shapes of states in the year (Cliopatria, the Seshat Global History Databank, CC BY 4.0; simplified
     // and matched to the register by scripts/borders/make-borders.js). A file a chunk of time, coarse rings first and the
-    // fine ones once the globe is zoomed in. Drawn under the dots, a fill and a hairline, coloured by the state. ──
-    var BD = { on: true, idx: null, chunks: {}, asked: {}, fine: {}, askedF: {}, cols: null };
+    // fine ones once the globe is zoomed in. Drawn under the dots, coloured by the state and clipped to the land (so the
+    // coasts are the land's own); a line only where two states meet, each shared border once (the files' arcs, d.a). ──
+    var BD = { on: true, idx: null, chunks: {}, asked: {}, fine: {}, askedF: {}, cols: null, arcs: {}, arcsF: {} };
     var BDHUE = ['#5b8def', '#3fb6a8', '#7cb35b', '#c9a84c', '#d9853b', '#d0605e', '#c065b5', '#8a74d6'];
     function bdHue(k) { var h = 0; for (var i = 0; i < k.length; i++) h = (h * 31 + k.charCodeAt(i)) | 0; return Math.abs(h) % BDHUE.length; }
     function bdEntry(y) { var I = BD.idx; if (!I) return null; for (var i = 0; i < I.length; i++) if (y >= I[i][0] && y <= I[i][1]) return I[i]; return null; }
@@ -322,17 +326,21 @@
         return r;
       });
     }
+    function bdLines(a) { return a.map(function (fl) { var l = []; for (var i = 0; i < fl.length; i += 2) l.push([fl[i] / 100, fl[i + 1] / 100]); return l; }); }
+    function bdArcs(d, refs) { var set = {}, out = []; refs.forEach(function (q) { (d.q ? d.q[q] : []).forEach(function (a) { var j = a < 0 ? ~a : a; if (!set[j]) { set[j] = 1; out.push(j); } }); }); return out; }
     function bdBox(rings) { var b = [180, 90, -180, -90]; rings.forEach(function (r) { r.forEach(function (p) { if (p[0] < b[0]) b[0] = p[0]; if (p[1] < b[1]) b[1] = p[1]; if (p[0] > b[2]) b[2] = p[0]; if (p[1] > b[3]) b[3] = p[1]; }); }); return b; }
     window.EPOCH_BORDERS = function (start, d) {
       var g = bdRings(d.g);
+      BD.arcs[start] = d.a ? bdLines(d.a) : [];
       BD.chunks[start] = d.r.map(function (x) {
         var rings = x[4].map(function (i) { return g[i]; });
-        return { n: d.n[x[0]], id: x[1] || '', s: x[2], e: x[3], geo: { type: 'MultiPolygon', coordinates: rings.map(function (r) { return [r]; }) }, bb: bdBox(rings), col: bdHue(x[1] || d.n[x[0]]), k: x[5] == null ? null : x[5] };
+        return { ch: start, arcs: bdArcs(d, x[4]), n: d.n[x[0]], id: x[1] || '', s: x[2], e: x[3], geo: { type: 'MultiPolygon', coordinates: rings.map(function (r) { return [r]; }) }, bb: bdBox(rings), col: bdHue(x[1] || d.n[x[0]]), k: x[5] == null ? null : x[5] };
       });
       if (window.epochAtlasRender) window.epochAtlasRender(); else draw();
     };
     window.EPOCH_BORDERS_FINE = function (start, d) {
       var g = bdRings(d.g), rs = BD.chunks[start]; if (!rs) return;
+      if (d.a) BD.arcsF[start] = bdLines(d.a);
       d.r.forEach(function (refs, i) { if (rs[i]) rs[i].geoF = { type: 'MultiPolygon', coordinates: refs.map(function (j) { return [g[j]]; }) }; });
       BD.fine[start] = 1; draw();
     };
@@ -360,13 +368,24 @@
       var face = [-G.rot[0], -G.rot[1]], reach = G.k <= 1.2 ? Math.PI / 2 : Math.min(Math.PI / 2, Math.asin(Math.min(1, Math.hypot(canvas.width, canvas.height) / 2 / (R * G.k * dpr))) + 0.05);
       var fine = G.k >= 3, byCol = [], i, r, cc;
       for (i = 0; i < alive.length; i++) { r = alive[i]; cc = bdCirc(r); if (d3.geoDistance(cc[0], face) - cc[1] > reach) continue; (byCol[r.col] = byCol[r.col] || []).push(r); }
-      ctx.lineWidth = 0.6 * dpr; ctx.lineJoin = 'round'; ctx.strokeStyle = c.text;
-      for (var k = 0; k < byCol.length; k++) {   // one path a colour: filled, then outlined
+      ctx.save();
+      if (landP) ctx.clip(landP);   // on the land only: the coasts are the land's own
+      for (var k = 0; k < byCol.length; k++) {   // one path a colour, filled
         if (!byCol[k]) continue;
         ctx.beginPath(); for (i = 0; i < byCol[k].length; i++) { r = byCol[k][i]; path(fine && r.geoF ? r.geoF : r.geo); }
         ctx.globalAlpha = c.bdFill; ctx.fillStyle = BDHUE[k]; ctx.fill();
-        ctx.globalAlpha = c.bdLine; ctx.stroke();
       }
+      // the borders between two states, each once: an arc held by two different states alive this year
+      var ch = alive[0].ch, A = fine && BD.arcsF[ch] ? BD.arcsF[ch] : BD.arcs[ch], own = [], lines = [], j, kk, key;
+      if (A && A.length) {
+        for (i = 0; i < alive.length; i++) { r = alive[i]; key = r.id || r.n; for (kk = 0; kk < r.arcs.length; kk++) { j = r.arcs[kk]; if (own[j] === undefined) own[j] = key; else if (own[j] !== key) own[j] = true; } }
+        for (j = 0; j < own.length; j++) if (own[j] === true && A[j]) lines.push(A[j]);
+        if (lines.length) {
+          ctx.beginPath(); path({ type: 'MultiLineString', coordinates: lines });
+          ctx.globalAlpha = c.bdLine; ctx.lineWidth = 0.8 * dpr; ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.strokeStyle = c.text; ctx.stroke();
+        }
+      }
+      ctx.restore();
       ctx.globalAlpha = 1;
       if (focused) {   // the state in focus: its border in gold
         ctx.beginPath(); var any = false;
