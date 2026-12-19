@@ -707,8 +707,12 @@ Ruling houses and "On the map" (8 Nov 2026; dynasties were the largest group of 
 - `data/geo.json` — {state id: [lat, lng, source]} for all 5,468 states: scripts/fetch-geo.ps1 (Wikidata SPARQL, CC0;
   ids in scripts/geo-qids.tsv). Sources: 0 the register's capital (P36 with that name), 1 the state's own P625,
   2 another capital, 3 a place with the capital's name inside the present-day country (a capital met before, else
-  the place with most sitelinks), 4 set by hand (scripts/geo-manual.tsv), 9 approximate: the country's centre
-  (931 states; drawn as rings on the atlas, left out of static maps). A point outside the state's present-day
+  the place with most sitelinks), 4 set by hand (scripts/geo-manual.tsv), 5 approximate: within the state's recorded
+  borders (scripts/geo-borders.tsv, 19 Dec 2026: the point deepest inside its Cliopatria shape nearest the middle of its
+  years, kept only inside one of its present-day countries; scripts/borders/seats-from-shapes.js [--write] [--show]: 63
+  states), 9 approximate: the country's centre (866 states). 5 and 9 are both drawn as rings on the atlas and left out
+  of static maps: every tool that tests for 9 tests for 5 too (the build's $ap, completeness, make-worlds, namesake-check,
+  modern-states, make-peaks, seat-check). A point outside the state's present-day
   countries and their dependencies is rejected and listed in scripts/geo-rejected.tsv (mostly wrong Wikidata ids).
 - Geometry in scripts/lib/geo.cs (Add-Type): projection, Douglas-Peucker, rectangle clipping, compact path data.
   Maps are written in tenths of a unit (10000 wide, 4393 high: the plane is cut at 58° S).
@@ -4937,6 +4941,29 @@ work's year from the entry's dates; firstYear reads the first number, a century 
   profile calling Makonnen Menelik's nephew, from Wikipedia's Harar article; his own article gives the genealogy (first
   cousin): corrected, and a FACT line in profile-changes.md. Shimr ibn Dhi al-Jawshan's article never came through the
   throttle: still to write.
+
+## Fix and fill gaps (site check of 19 Dec 2026; plan file as for Mythology)
+The owner asked for a check of the whole site and chose "Fix and fill gaps" (ranking, new content and earning left for
+later). Work folder %LOCALAPPDATA%\epoch-tools\fix1.
+- **Deploys:** the browser tests left deploy.yml for tests.yml (see "Deployment").
+- **Browser checks of the newest pages:** lib.js KINDS has /mythology/ (index, Greek, Yoruba), /god/ (index, Zeus, Ganesha,
+  Rearea), a myth, /journeys, /religions and /credits/ (index, a). Fixed: links of the tree and lists (.pt-figs-l, .gd-list,
+  .pt-more, .pt-all) were the browser's blue; #jr-play's text failed contrast; the journey buttons' names.
+- **/community had lost its newsletter band** with the Discord band on 12 Dec (be93ec45ec), and its script stopped at the
+  missing form (crawl-browser: "Cannot read properties of null"). Put back as it was. The Discord band stays out.
+- **16 gods were filed under the wrong tradition** (ledger-add.tsv rows overriding the writers'): Ajaka is Yoruba, Simon
+  Magus Gnostic, Milarepa Buddhist, Befana Roman, Daikokuten Japanese … set from each page's own source; merge-deities.js.
+- **Pictures:** home pictures for 44 traditions (the best-known figure whose entry picture is an ancient or traditional
+  depiction) and 4 myths ("-" for the rest; never a picture for a hateful forgery); 339 section pictures on 154 traditions,
+  myths and fiction works (fix1/propose.js: the first pictured entry a section links, refused by eye as before; pick.txt
+  block "Traditions, myths and fiction"). 17 namesake links seen on the sheets excluded, and "Raphael" a profile-only form
+  of the archangel on Angels and Demons.
+- **References for 144 profiles** (traditions, myths, fiction): refs-from-wikitext.js with --second=fix1/second.tsv (each
+  profile's own article: the tradition's, the myth's, the film's or book's), only works about the subject or its history,
+  read by eye (fix1/refpicks.tsv); slips of names and publishers mended (fix1/tidy-refs.js). Still without: 6 traditions,
+  10 myths and 39 fiction works whose articles name no such book.
+- **Approximate seats from border shapes:** geo.json source 5 (see "Atlas and maps").
+- Left: 13 traditions without a home picture (only symbols, maps or modern art), the thin myths' short sections.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
