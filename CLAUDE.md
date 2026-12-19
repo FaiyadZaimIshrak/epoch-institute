@@ -433,6 +433,12 @@ Before anything is sent (since 7 Nov 2026) the workflow's `check` job runs on a 
 Windows PowerShell 5.1: System.Web's JSON parser, backslash paths; autocrlf off so css/ compares byte for byte):
 scripts/check-site.ps1 and scripts/tools/crawl-static.js --strict (every rule but stray spacing fails it); the deploy job
 needs it, so a broken build never goes live.
+**Actions minutes (19 Dec 2026):** from 16 to 19 Dec every workflow was refused (a job with no runner and no steps: the
+account's Actions minutes were used up; the owner then took GitHub Pro, 3,000 minutes a month). The Windows jobs cost
+double, so the browser tests left deploy.yml for .github/workflows/tests.yml: weekly (Monday 06:30 UTC), Run workflow,
+and a push that changes one of its listed feature scripts (not shared-nav.js, enc-page.js, passport.js or faith-map.js,
+which the build stamps on almost every push: run the tests locally before a release that changes them). A Deploy
+started by hand is a DRY RUN unless "Dry run" is unticked: green, and nothing sent.
 After deploying, run scripts/ping-indexnow.ps1: it submits the pages the last build changed
 (scripts/changed-urls.txt, written by build-pages.ps1; gitignored) to IndexNow. The key file
 7887eeb120e9bc53cc20304b26431942.txt at the root proves ownership — keep it deployed.
@@ -4098,9 +4104,9 @@ Earth inverse in enc-page.js. Not maps of the world, and unchanged: the connecti
   ‹ › buttons turn it; dots behind the globe are hidden (a link's whole <a>); a drag that ends on a link opens
   nothing; "Two hemispheres" puts the markup back byte for byte. scripts/tests/world-turn.js.
 - **Reliability (28 Nov 2026):** enc-page.js asks for shared-nav.js again (twice, "?again=N") when initNav is missing, so a
-  generated page draws its menu without a reload (tests/pages-recover.js). The deploy workflow has a `tests` job
-  (windows-latest, playwright-core 1.65.0 into scripts/, the runner's Edge, scripts/tests/run.js without mail): it only
-  reports, the deploy neither waits for it nor stops on it. Read its log when it is red.
+  generated page draws its menu without a reload (tests/pages-recover.js). The browser tests run on GitHub too
+  (windows-latest, playwright-core 1.65.0 into scripts/, the runner's Edge, scripts/tests/run.js without mail): they only
+  report. Since 19 Dec 2026 in their own workflow, tests.yml (see "Deployment"). Read its log when it is red.
 - **The three globe pages have no flat view:** atlas.js and journeys.js lost the flat map's code and SVG on 28 Nov (atlas.js
   60 to 48 KB, atlas.js?v=12; EE stays for window.epochAtlas) and maps/basemap.js is no longer written or deployed;
   faith-map.js keeps its flat code unreached (view always 'globe': its areas and marks are built once for both

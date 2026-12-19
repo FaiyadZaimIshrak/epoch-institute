@@ -1,0 +1,71 @@
+# The features' own browser tests (scripts/tests/run.js, headless Edge through playwright-core). They REPORT only:
+# the deploy does not wait for them and a failed test stops nothing (a browser test can fail for reasons of the runner).
+# Read the job's log when it is red. The mail test is skipped here (no PHP).
+#
+# Until 19 Dec 2026 this job ran inside deploy.yml on every push. On a Windows runner (billed at twice the minutes) it
+# used up the account's Actions minutes, and from 16 to 19 Dec every workflow was refused. It now runs once a week, by
+# hand (Run workflow), and on a push that changes one of the feature scripts below. shared-nav.js, enc-page.js,
+# passport.js and faith-map.js are left out of the list on purpose: the build stamps version numbers into them, so they
+# change with almost every push. Run the tests locally before a release that changes them (node scripts/tests/run.js).
+
+name: Tests
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - games.js
+      - atlas.js
+      - journeys.js
+      - battle-map.js
+      - world-turn.js
+      - pantheon.js
+      - quiz.js
+      - today.js
+      - now.js
+      - songs.js
+      - societies.js
+      - inventions.js
+      - timeline.js
+      - home-globe.js
+      - discover.js
+      - compare.js
+      - race.js
+      - share-card.js
+      - test-yourself.js
+      - sw.js
+      - send.php
+      - scripts/tests/**
+  schedule:
+    - cron: '30 6 * * 1'
+  workflow_dispatch:
+
+concurrency:
+  group: tests
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    continue-on-error: true
+    steps:
+      - name: Keep line endings as committed
+        run: git config --global core.autocrlf false
+
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Playwright library (the runner's own Edge is used)
+        run: npm install --prefix scripts --no-save --no-audit --no-fund playwright-core@1.65.0
+
+      - name: Browser tests
+        run: node scripts/tests/run.js
