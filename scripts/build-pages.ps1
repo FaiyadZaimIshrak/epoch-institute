@@ -781,7 +781,7 @@ $MAPH = [EpochGeo.G]::P(0, -58)[1]   # maps run from the Arctic to 58 degrees so
 # present-day country) are spread on a small spiral so they do not sit on one another
 $STATEXY = @{}; $apN = @{}
 foreach ($id in @($GEOD.Keys | Sort-Object)) {
-  $g = $GEOD[$id]; $pxy = [EpochGeo.G]::P([double]$g[1], [double]$g[0]); $ap = ([int]$g[2] -eq 9)
+  $g = $GEOD[$id]; $pxy = [EpochGeo.G]::P([double]$g[1], [double]$g[0]); $ap = ([int]$g[2] -eq 9 -or [int]$g[2] -eq 5)
   if ($ap) { $k0 = [string][Math]::Round($pxy[0]) + ',' + [Math]::Round($pxy[1]); $kk = [int]$apN[$k0]; $apN[$k0] = $kk + 1; if ($kk) { $rr = 0.55 * [Math]::Sqrt($kk); $an = $kk * 2.39996; $pxy = @(($pxy[0] + $rr * [Math]::Cos($an)), ($pxy[1] + $rr * [Math]::Sin($an))) } }
   $STATEXY[$id] = @([double]$pxy[0], [double]$pxy[1], $ap, [int]$g[2])   # x, y, approximate, source (scripts/fetch-geo.ps1)
 }
@@ -4956,7 +4956,7 @@ SetBlockIf "$Repo\index" 'home-countries' ('<ul class="cty-chips">' + ((@($CINFO
 # ════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
 function Csv($v) { $s = [string]$v; if ($s -match '[",\r\n]') { return '"' + $s.Replace('"', '""') + '"' }; return $s }
 function IntOrBlank($v) { if ($null -eq $v) { '' } else { [string][int][Math]::Round([double]$v) } }
-$LOCSRC = @{ 0 = 'capital'; 1 = 'recorded location'; 2 = 'capital'; 3 = 'capital (matched by name)'; 4 = 'set by hand'; 9 = 'approximate (centre of the present-day country)' }
+$LOCSRC = @{ 0 = 'capital'; 1 = 'recorded location'; 2 = 'capital'; 3 = 'capital (matched by name)'; 4 = 'set by hand'; 5 = 'approximate (within its recorded borders)'; 9 = 'approximate (centre of the present-day country)' }
 $odNodes = @($POL['nodes'] | Sort-Object @{ e = { if ($null -eq $_['s']) { 1e9 } else { [double]$_['s'] } } }, @{ e = { [string]$_['id'] } })
 # the 94 empires carry no capital in the register: take it from their key facts (empire-facts.js)
 $FACTCAP = @{}; foreach ($m in [regex]::Matches([IO.File]::ReadAllText("$Repo\empire-facts.js", $U8), '(?m)^  "([^"]+)": \{capital:"((?:[^"\\]|\\.)*)"')) { $FACTCAP[$m.Groups[1].Value] = $m.Groups[2].Value }
@@ -4965,7 +4965,7 @@ $csvS = New-Object Text.StringBuilder(1500000); $jsS = New-Object Text.StringBui
 $nPlaced = 0
 foreach ($n in $odNodes) {
   $id = [string]$n['id']; $g = $GEOD[$id]; $lat = ''; $lng = ''; $ls = ''
-  if ($g) { $lat = ([double]$g[0]).ToString('0.###', $INV); $lng = ([double]$g[1]).ToString('0.###', $INV); $ls = $LOCSRC[[int]$g[2]]; if ([int]$g[2] -ne 9) { $nPlaced++ } }
+  if ($g) { $lat = ([double]$g[0]).ToString('0.###', $INV); $lng = ([double]$g[1]).ToString('0.###', $INV); $ls = $LOCSRC[[int]$g[2]]; if ([int]$g[2] -ne 9 -and [int]$g[2] -ne 5) { $nPlaced++ } }
   $mo = (@($n['mo']) | Where-Object { $_ } | ForEach-Object { [string]$_ }) -join '; '
   $rgl = if ($n['rg']) { RegionLabel ([string]$n['rg']) } else { '' }
   $prof = if ($n['p']) { $SITE + [string]$n['p'] } else { '' }
