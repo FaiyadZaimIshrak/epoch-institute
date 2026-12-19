@@ -72,7 +72,7 @@ for (const e of c.E) {
   let side = Math.max(x1 - x0, y1 - y0) * 1.35; side = Math.min(10000, Math.max(2600, side));
   let vx = (x0 + x1) / 2 - side / 2, vy = (y0 + y1) / 2 - side / 2;
   vx = Math.max(0, Math.min(10000 - side, vx)); vy = Math.max(0, Math.min(10000 - side, vy));
-  const seat = geo[id] && geo[id][2] !== 9 ? (() => { const q = ortho(geo[id][1], geo[id][0], g[1], g[2]); return q[2] > 0 ? [Math.round(OX + RAD * q[0]), Math.round(OY - RAD * q[1])] : null; })() : null;
+  const seat = geo[id] && geo[id][2] !== 9 && geo[id][2] !== 5 ? (() => { const q = ortho(geo[id][1], geo[id][0], g[1], g[2]); return q[2] > 0 ? [Math.round(OX + RAD * q[0]), Math.round(OY - RAD * q[1])] : null; })() : null;
   out[e.name] = { y, id, g: g[0], vb: [vx, vy, side, side].map(Math.round).join(' '), d, s: seat };
 }
 const js = '// borders-peak.js: "Territory at its height" for the state and empire profiles, written by scripts/borders/make-peaks.js\n' +

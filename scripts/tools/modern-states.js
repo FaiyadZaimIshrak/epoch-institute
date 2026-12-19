@@ -89,7 +89,7 @@ async function wikidata() {
     const n = NODE[reg], g = GEO[reg], t = TXT[reg], e = BY[ent];
     const miss = [];
     if (!n) miss.push('register'); else if (n.e != null) miss.push('register (ended ' + n.e + ')');
-    if (n && !g) miss.push('point'); else if (g && g[2] === 9) miss.push('point (approximate)');
+    if (n && !g) miss.push('point'); else if (g && (g[2] === 9 || g[2] === 5)) miss.push('point (approximate)');
     if (n && !t && !(n.p)) miss.push('text');
     if (n && !n.p && t && !t.img) miss.push('picture');
     // a state with a full profile has its page there (a profile's subject is not an entry too)

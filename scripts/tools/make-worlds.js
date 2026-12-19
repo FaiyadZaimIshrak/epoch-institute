@@ -132,8 +132,8 @@ const EE = (lng, lat) => { const D = Math.PI / 180, east = Math.cos((lng - 65) *
   return [Math.round((east ? 15400 : 5000) + 4900 * Math.cos(p) * Math.sin(l)), Math.round(5000 - 4900 * Math.sin(p))]; };
 function globe(w, regs, profs) {
   const pts = []; const add = (lat, lng, href, name) => { const q = EE(lng, lat); pts.push([q, href, name]); };
-  for (const n of regs) { const g = GEO[n.id]; if (g && g[2] !== 9) add(g[0], g[1], n.p || '/state/' + n.id, n.n); }
-  for (const e of profs) { if ((e.kind || 'polity') !== 'polity') continue; const n = POL.nodes.find(x => x.p === SD.profileUrl(e)); const g = n && GEO[n.id]; if (g && g[2] !== 9) add(g[0], g[1], SD.profileUrl(e), e.name); }
+  for (const n of regs) { const g = GEO[n.id]; if (g && g[2] !== 9 && g[2] !== 5) add(g[0], g[1], n.p || '/state/' + n.id, n.n); }
+  for (const e of profs) { if ((e.kind || 'polity') !== 'polity') continue; const n = POL.nodes.find(x => x.p === SD.profileUrl(e)); const g = n && GEO[n.id]; if (g && g[2] !== 9 && g[2] !== 5) add(g[0], g[1], SD.profileUrl(e), e.name); }
   if (pts.length < 3) return '';
   const mid = Math.round((w.span[0] + Math.min(w.span[1], 2025)) / 2);
   return '<figure class="cen-map kx-map wd-map"><svg class="map map-world map-globes" viewBox="0 0 20400 10000" role="group" aria-label="The world as two globes: the seats of the states of ' + esc(w.title) + '"><image href="/maps/globes/west.svg" x="0" y="0" width="10000" height="10000"/><image href="/maps/globes/east.svg" x="10400" y="0" width="10000" height="10000"/>' +

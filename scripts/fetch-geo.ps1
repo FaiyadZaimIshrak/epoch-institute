@@ -4,7 +4,8 @@
 #   0  the capital (P36) whose name is the first capital in the register   1  the state's own coordinates (P625)
 #   2  another capital (P36)   3  a place named like the register's capital, inside the present-day country: a capital
 #      found above for another state, else the best-known such place (most Wikipedia language editions)
-#   4  set by hand (scripts/geo-manual.tsv)   9  approximate: the centre of the first present-day country (data/land.json)
+#   4  set by hand (scripts/geo-manual.tsv)   5  approximate: a point within the state's recorded borders (scripts/geo-borders.tsv,
+#      written by scripts/borders/seats-from-shapes.js, Dec 2026)   9  approximate: the centre of the first present-day country (data/land.json)
 # A point more than 5 degrees outside all of a state's present-day countries is not used.
 param([string]$Repo = (Split-Path $PSScriptRoot), [int]$Batch = 150)
 $ErrorActionPreference = 'Stop'
@@ -114,6 +115,8 @@ Write-Host "by capital name: $n3"
 
 # 3. set by hand
 foreach ($l in [IO.File]::ReadAllLines("$PSScriptRoot\geo-manual.tsv", $U8)) { if ($l.StartsWith('#')) { continue }; $p = $l -split "`t"; if ($p.Count -ge 3) { $GEO[$p[0]] = @([double]$p[1], [double]$p[2]); $SRC[$p[0]] = 4 } }
+# 3b. approximate, within the recorded borders (no seat is known; the point deepest inside the state's shape)
+if (Test-Path "$PSScriptRoot\geo-borders.tsv") { foreach ($l in [IO.File]::ReadAllLines("$PSScriptRoot\geo-borders.tsv", $U8)) { if ($l.StartsWith('#')) { continue }; $p = $l -split "`t"; if ($p.Count -ge 3 -and -not $GEO.ContainsKey($p[0])) { $GEO[$p[0]] = @([double]$p[1], [double]$p[2]); $SRC[$p[0]] = 5 } } }
 # 4. approximate: the centre of the first present-day country
 $n9 = 0; $none = New-Object System.Collections.Generic.List[string]
 foreach ($n in $NODES) {

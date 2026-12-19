@@ -40,7 +40,7 @@ function country() {
 function seats() {
   const M = JSON.parse(rd('data/enc-states.json')).m, GEO = JSON.parse(rd('data/geo.json')), out = [];
   for (const [slug, la, lo] of tsv('scripts/entry-coords.tsv')) {
-    const m = M[slug]; if (!m) continue; const pts = m[1].map(s => GEO[s[0]]).filter(g => g && g[2] !== 9); if (!pts.length) continue;
+    const m = M[slug]; if (!m) continue; const pts = m[1].map(s => GEO[s[0]]).filter(g => g && g[2] !== 9 && g[2] !== 5); if (!pts.length) continue;
     const d = Math.min(...pts.map(g => hav([+la, +lo], [g[0], g[1]])));
     if (d > 1200) out.push([Math.round(d), slug, la + ',' + lo, m[1].slice(0, 3).map(s => s[1]).join('; '), String(by[slug] ? by[slug].desc : '').slice(0, 110)].join('\t'));
   }

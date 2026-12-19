@@ -109,8 +109,8 @@
 </main>
 
 <script src="/shared-nav.js"></script>
-<script src="/maps/atlas-data.js?v=79084e4fd4"></script>
-<script>var ATLAS_GLOBE_SRC = '/maps/globe-land.js?v=a9637d50b2', ATLAS_YEARS_SRC = '/data/years.json?v=7173f3abf1', ATLAS_BORN_SRC = '/data/born-near.json?v=40bf592563', ATLAS_SONGS_SRC = '/data/songs-by-country.json?v=903d9adb51', ATLAS_BORDERS_SRC = '/maps/borders/index.js?v=3ebbc7c777';</script>
+<script src="/maps/atlas-data.js?v=8329d05e5b"></script>
+<script>var ATLAS_GLOBE_SRC = '/maps/globe-land.js?v=a9637d50b2', ATLAS_YEARS_SRC = '/data/years.json?v=7173f3abf1', ATLAS_BORN_SRC = '/data/born-near.json?v=40bf592563', ATLAS_SONGS_SRC = '/data/songs-by-country.json?v=903d9adb51', ATLAS_BORDERS_SRC = '/maps/borders/index.js?v=10e9f0a3f2';</script>
 <script src="/atlas.js?v=15"></script>
 <script>initNav('atlas');</script>
 </body>

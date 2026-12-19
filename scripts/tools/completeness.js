@@ -44,7 +44,7 @@ const POLS = JSON.parse(rd('data/polities.json')), ST = {}; for (const f of fs.r
 let GEO = {}; try { GEO = JSON.parse(rd('data/geo.json')); } catch (e) {}
 for (const n of POLS.nodes) { if (n.p) continue; const s = ST[n.id], k = 'state';
   if (!s || !s.t) gap(k, 'no text', n.id, n.n); else { for (const key of ['o', 'r', 'e']) if (!s[key]) gap(k, 'a field of the history missing', n.id, key); if (!s.img) gap(k, 'no picture', n.id); }
-  if (!GEO[n.id]) gap(k, 'no place on the atlas', n.id); else if (GEO[n.id][2] === 9) gap(k, 'only an approximate place', n.id);
+  if (!GEO[n.id]) gap(k, 'no place on the atlas', n.id); else if ((GEO[n.id][2] === 9 || GEO[n.id][2] === 5)) gap(k, 'only an approximate place', n.id);
 }
 // songs and speeches
 try { const SG = JSON.parse(rd('scripts/songs/songs.json')); for (const s of SG) { if (!s.video) gap('song', 'no performance', s.slug); if (s.pd && !s.text && !s.withheld) gap('song', 'public-domain words not printed', s.slug, s.gap ? String(s.gap).slice(0, 80) : ''); } } catch (e) {}

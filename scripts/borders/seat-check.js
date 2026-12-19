@@ -23,7 +23,7 @@ function inside(lng, lat, fl) {
 const km = (a, b, c2, d) => { const r = Math.PI / 180, x = Math.sin((d - b) * r / 2) ** 2 + Math.cos(b * r) * Math.cos(d * r) * Math.sin((c2 - a) * r / 2) ** 2; return 12742 * Math.asin(Math.min(1, Math.sqrt(x))); };
 let n = 0, ok = 0; const far = [];
 for (const [id, list] of Object.entries(shapes)) {
-  const g = geo[id]; if (!g || g[2] === 9) continue;
+  const g = geo[id]; if (!g || g[2] === 9 || g[2] === 5) continue;
   const lat = g[0], lng = g[1]; n++;
   // seen once in any of its shapes counts (the seat may have moved; the register gives one)
   if (list.some(s => s.rings.some(fl => inside(lng, lat, fl)))) { ok++; continue; }
