@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,14 @@
       <div class="ty" data-ty="the-third-of-may-1808"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting","o":["1814","1808","1867","1807"],"a":2,"w":"1867: Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting."},{"p":"Which came first?","q":"","o":["Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting","Both May paintings are restored for an exhibition marking the bicentennial of the uprising"],"a":0,"w":"1867: Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting · 2008: Both May paintings are restored for an exhibition marking the bicentennial of the uprising."},{"p":"In which year?","q":"The painting is listed in the Prado's published catalogue","o":["1872","1808","1937","1807"],"a":0,"w":"1872: The painting is listed in the Prado's published catalogue."},{"p":"Which came first?","q":"","o":["French troops enter Spain and set out for Lisbon on 19 November","Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting"],"a":0,"w":"1807: French troops enter Spain and set out for Lisbon on 19 November · 1867: Édouard Manet begins his Execution of Emperor Maximilian, the first paraphrase of the painting."},{"p":"In which year?","q":"Pablo Picasso's Guernica is cited as an heir to the painting","o":["1872","1937","2008","1814"],"a":1,"w":"1937: Pablo Picasso's Guernica is cited as an heir to the painting."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Hugh Thomas, Goya: The Third of May 1808 (The Penguin Press, 1972)</li>
+        <li>Janis A. Tomlinson, Goya in the Twilight of Enlightenment (Yale University Press, 1992)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

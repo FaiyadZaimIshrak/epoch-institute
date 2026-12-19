@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,13 @@
       <div class="ty" data-ty="the-three-musketeers"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Dumas's novel is serialised in Le Siècle from March to July","o":["1622","1628","1627","1844"],"a":3,"w":"1844: Dumas's novel is serialised in Le Siècle from March to July."},{"p":"Which came first?","q":"","o":["Three English translations of the novel have appeared","La Rochelle surrenders unconditionally on 28 October after a siege of about fourteen months"],"a":1,"w":"1846: Three English translations of the novel have appeared · 1628: La Rochelle surrenders unconditionally on 28 October after a siege of about fourteen months."},{"p":"In which year?","q":"The real d'Artagnan is killed at the siege of Maastricht","o":["1622","1700","2018","1673"],"a":3,"w":"1673: The real d'Artagnan is killed at the siege of Maastricht."},{"p":"Which came first?","q":"","o":["The real d'Artagnan is killed at the siege of Maastricht","Dumas's novel is serialised in Le Siècle from March to July"],"a":0,"w":"1673: The real d'Artagnan is killed at the siege of Maastricht · 1844: Dumas's novel is serialised in Le Siècle from March to July."},{"p":"In which year?","q":"Courtilz de Sandras's Mémoires de M. d'Artagnan is printed, Dumas's main source","o":["1844","1627","1700","1628"],"a":2,"w":"1700: Courtilz de Sandras's Mémoires de M. d'Artagnan is printed, Dumas's main source."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Claude Schopp, Alexandre Dumas, Genius of Life (Franklin Watts, 1988)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

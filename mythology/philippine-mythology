@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -99,6 +99,7 @@
       </div>
       <div class="profile-section-block" id="heroes">
         <h2 class="profile-section-title">Demigods, Heroes and Other Beings</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/ramayana"><img src="/images/encyclopedia/ramayana.jpg" alt="Ramayana" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/ramayana">Ramayana</a></figcaption></figure>
         <div class="profile-section-body"><p>Each group has stories of heroes, notably in epics. For the native people many of these heroes are understood to be actual humans who lived centuries ago, analogous to Christian and Muslim beliefs that their prophets and saints were people from the past. Among them are Sondayo of the Subanen, who owns a flying scarf called a monsala; Tud Bulul of the Tboli, who speaks with the Moon and the wind; Agyu of the Talaandig and Manobo, who sails the sky in the ship Sarimbar; Bantugen of the Maranao; the brothers Indarapata and Solayman; Tuwaang of the Manobo; the demigod brothers Labaw Dangon, Humadapnon and Dumalapdap in the <a class="enc-link" href="/encyclopedia/hinilawod">Hinilawod</a>; and Banna of the <a class="enc-link" href="/encyclopedia/kalinga">Kalinga</a>. The Maharadia Lawana epic is described by scholars as a localised version of the Indian epic <a class="enc-link" href="/encyclopedia/ramayana">Ramayana</a>.</p><p>Beings of the stories include the manananggal, the tikbalang, the kapre, the santelmo fireballs, the sirena, and the nuno sa punso, dwarves living in termite mounds who inflict sickness on people who damage their home. Mythical objects include the head-cloth Birang of King Laon and the magical mutya jewels that are said to drop from banana trees.</p></div>
       </div>
       <div class="profile-section-block" id="stories">
@@ -111,6 +112,16 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>Philippine mythology is the many separate traditions of the ethnic groups of the <a class="enc-link" href="/encyclopedia/philippines">Philippines</a>, carried in oral epics and told by shamans and elders. Each group has its own deities, called diwata or anito, its own creation story and its own heroes, and the traditions have absorbed <a class="enc-link" href="/encyclopedia/hinduism">Hindu</a>, Muslim, Buddhist and Christian influences.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Francisco R. Demetrio (ed.), Encyclopedia of Philippine Folk Beliefs and Customs (Xavier University Press, 1991)</li>
+        <li>Maximo D. Ramos, Creatures of Philippine Lower Mythology (Phoenix Publishing, 1990)</li>
+        <li>Damiana L. Eugenio, Philippine Folk Literature: An Anthology (University of the Philippines Press, 2007)</li>
+        <li>Mabel Cook Cole, Philippine Folk Tales (A. C. McClurg &amp; Co., 1916)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

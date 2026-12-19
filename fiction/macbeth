@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,16 @@
       <div class="ty" data-ty="macbeth"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Macbeth, mormaer of Moray, kills King Duncan I in battle near Elgin and becomes king","o":["1957","1040","1623","1587"],"a":1,"w":"1040: Macbeth, mormaer of Moray, kills King Duncan I in battle near Elgin and becomes king."},{"p":"Which came first?","q":"","o":["Akira Kurosawa's Throne of Blood sets the story in feudal Japan","Holinshed's Chronicles, Shakespeare's source, is published"],"a":1,"w":"1957: Akira Kurosawa's Throne of Blood sets the story in feudal Japan · 1587: Holinshed's Chronicles, Shakespeare's source, is published."},{"p":"In which year?","q":"Hector Boece's history first mentions Banquo, the Weird Sisters and Lady Macbeth","o":["1527","1847","1040","1623"],"a":0,"w":"1527: Hector Boece's history first mentions Banquo, the Weird Sisters and Lady Macbeth."},{"p":"Which came first?","q":"","o":["Akira Kurosawa's Throne of Blood sets the story in feudal Japan","Hector Boece's history first mentions Banquo, the Weird Sisters and Lady Macbeth"],"a":1,"w":"1957: Akira Kurosawa's Throne of Blood sets the story in feudal Japan · 1527: Hector Boece's history first mentions Banquo, the Weird Sisters and Lady Macbeth."},{"p":"In which year?","q":"Macbeth is defeated and killed by Malcolm, Duncan's son, at Lumphanan","o":["1623","1847","1957","1057"],"a":3,"w":"1057: Macbeth is defeated and killed by Malcolm, Duncan's son, at Lumphanan."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Henry Neill Paul, The Royal Play of Macbeth: When, Why, and How It Was Written by Shakespeare (Macmillan, 1950)</li>
+        <li>Garry Wills, Witches and Jesuits: Shakespeare's Macbeth (Oxford University Press, 1996)</li>
+        <li>Janet Adelman, Macbeth (Bloomsbury Academic, 1992)</li>
+        <li>Herbert R. Coursen, Macbeth: A Guide to the Play (Greenwood Press, 1997)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -90,6 +90,7 @@
 
     <div class="profile-section-block" id="claim">
         <h2 class="profile-section-title">The Claim</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/spanish-flu"><img src="/images/encyclopedia/spanish-flu.jpg" alt="Spanish flu" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/spanish-flu">Spanish flu</a></figcaption></figure>
         <div class="profile-section-body"><p>The influenza pandemic of 1918–1920 is called the <a class="enc-link" href="/encyclopedia/spanish-flu">Spanish flu</a>, and the name leads many people to conclude that the disease began in <a class="enc-link" href="/encyclopedia/spain">Spain</a> or spread from there. It is heard in school lessons, in popular accounts of the <a class="enc-link" href="/encyclopedia/first-world-war">First World War</a> and in everyday talk about pandemics, where the name is taken as a statement of origin. A related form is "the Spanish lady", a common name in <a class="enc-link" href="/encyclopedia/russia">Russia</a>, where the <a class="enc-link" href="/encyclopedia/moscow">Moscow</a> newspaper Pravda announced that the Spanish lady was in town. The claim, in short, is that the country in the name was the first home of the virus, and that the disease then travelled outwards from it to the rest of <a class="enc-link" href="/encyclopedia/europe">Europe</a> and the world during the final year of the First World War.</p></div>
       </div>
       <div class="profile-section-block" id="verdict">
@@ -121,6 +122,13 @@
       <div class="ty" data-ty="the-spanish-flu-began-in-spain"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"World Health Organization best practices list \"Spanish flu\" among names to be avoided","o":["1918","2015","1889","2018"],"a":1,"w":"2015: World Health Organization best practices list \"Spanish flu\" among names to be avoided."},{"p":"Which came first?","q":"","o":["On 2 June The Times of London prints a dispatch from Madrid titled \"The Spanish Epidemic\"","A study led by Michael Worobey finds evidence against a Kansas origin and suggests, without proof, a North American one"],"a":0,"w":"1918: On 2 June The Times of London prints a dispatch from Madrid titled \"The Spanish Epidemic\" · 2018: A study led by Michael Worobey finds evidence against a Kansas origin and suggests, without proof, a North American one."},{"p":"In which year?","q":"A pandemic of 1889–1890, the \"Russian flu\", already shows the habit of naming an epidemic after a foreign country","o":["2015","2018","1889","1918"],"a":2,"w":"1889: A pandemic of 1889–1890, the \"Russian flu\", already shows the habit of naming an epidemic after a foreign country."},{"p":"Which came first?","q":"","o":["A study led by Michael Worobey finds evidence against a Kansas origin and suggests, without proof, a North American one","Cases are recorded in Haskell County, Kansas, in the early months, and an army cook at Camp Funston falls ill on 4 March"],"a":1,"w":"2018: A study led by Michael Worobey finds evidence against a Kansas origin and suggests, without proof, a North American one · 1918: Cases are recorded in Haskell County, Kansas, in the early months, and an army cook at Camp Funston falls ill on 4 March."},{"p":"In which year?","q":"Early reports from Spain begin to appear on 21 May","o":["1889","1916","2015","1918"],"a":3,"w":"1918: Early reports from Spain begin to appear on 21 May."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Great Britain Ministry of Health, Report on the Pandemic of Influenza, 1918–19 (H.M. Stationery Office, 1920)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

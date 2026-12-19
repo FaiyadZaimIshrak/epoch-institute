@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -90,6 +90,7 @@
 
     <div class="profile-section-block" id="claim">
         <h2 class="profile-section-title">The Claim</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/william-tell"><img src="/images/encyclopedia/william-tell.jpg" alt="William Tell" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/william-tell">William Tell</a></figcaption></figure>
         <div class="profile-section-body"><p>The legend says that <a class="enc-link" href="/encyclopedia/william-tell">William Tell</a>, a mountain marksman from Uri in central <a class="enc-link" href="/encyclopedia/switzerland">Switzerland</a>, refused to bow to a hat that the <a class="enc-link" href="/encyclopedia/habsburg-dynasty">Habsburg</a> reeve Gessler had hung on a pole in the square of Altdorf. As punishment Gessler ordered him to shoot an apple from the head of his young son, Walter, with a single bolt from his <a class="enc-link" href="/encyclopedia/crossbow">crossbow</a>. Tell split the apple. Gessler noticed a second bolt in his quiver, and Tell said it had been meant for Gessler if his son had died. Tell was bound, escaped from a boat on <a class="enc-link" href="/encyclopedia/lake-lucerne">Lake Lucerne</a> during a storm and later killed Gessler. The tale is traditionally dated to 1307 and is told as the spark of the rebellion that founded the Swiss Confederacy. It is heard in Swiss history lessons, in tourist trails around Altdorf and Bürglen, in Schiller's play and Rossini's opera, and in the image of an apple pierced by an arrow.</p></div>
       </div>
       <div class="profile-section-block" id="verdict">
@@ -102,6 +103,7 @@
       </div>
       <div class="profile-section-block" id="evidence">
         <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/saxo-grammaticus"><img src="/images/encyclopedia/saxo-grammaticus.jpg" alt="Saxo Grammaticus" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/saxo-grammaticus">Saxo Grammaticus</a></figcaption></figure>
         <div class="profile-section-body"><p>No document of the 14th century names Tell, Gessler or the apple shot. The earliest accounts are from the 1470s, well over a century after the traditional date of 1307. Doubt was voiced early: in 1607 François Guillimann, a statesman of Fribourg and later historian and adviser to Rudolf II, wrote that when he examined the details closely the whole story seemed to him pure fable. In 1760 Simeon Uriel Freudenberger published a tract arguing that the legend probably rested on the Danish saga of Palnatoke; its French translation by Gottlieb Emanuel von Haller was burnt at Altdorf. In the 1840s Joseph Eutych Kopp's sceptical reviews of the foundational legends caused polemical debates, and de Capitani cites them as the turning point after which doubts could no longer be ignored.</p><p>The parallel is close. In the Danish legend, first attested in the twelfth-century Gesta Danorum of <a class="enc-link" href="/encyclopedia/saxo-grammaticus">Saxo Grammaticus</a>, King <a class="enc-link" href="/encyclopedia/harald-bluetooth">Harald Bluetooth</a> forces Palnatoke to shoot an apple from his son's head. Both heroes take more than one arrow from the quiver, and both explain that the next would have been for the ruler. Similar stories are told of Egil in the Thidreks saga, of Adam Bell in <a class="enc-link" href="/encyclopedia/england">England</a> and in a tale from Holstein. Later attempts to identify a real Tell, such as a 1986 derivation of his name from the place Tellikon, lie outside the historiographical mainstream.</p></div>
       </div>
       <div class="profile-section-block" id="inference">
@@ -121,6 +123,13 @@
       <div class="ty" data-ty="william-tell-shot-the-apple-from-his-sons-head"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Petermann Etterlin's chronicle prints the Tell story for the first time","o":["1891","1507","1760","1307"],"a":1,"w":"1507: Petermann Etterlin's chronicle prints the Tell story for the first time."},{"p":"Which came first?","q":"","o":["Schiller's play William Tell is first performed at Weimar","A tract compares Tell to the Danish Palnatoke and is burnt at Altdorf"],"a":1,"w":"1804: Schiller's play William Tell is first performed at Weimar · 1760: A tract compares Tell to the Danish Palnatoke and is burnt at Altdorf."},{"p":"In which year?","q":"Altdorf unveils Richard Kissling's monument to Tell, with 1307 on its base","o":["1760","1307","1804","1895"],"a":3,"w":"1895: Altdorf unveils Richard Kissling's monument to Tell, with 1307 on its base."},{"p":"Which came first?","q":"","o":["Altdorf unveils Richard Kissling's monument to Tell, with 1307 on its base","Traditional date of Tell's defiance of Gessler at Altdorf"],"a":1,"w":"1895: Altdorf unveils Richard Kissling's monument to Tell, with 1307 on its base · 1307: Traditional date of Tell's defiance of Gessler at Altdorf."},{"p":"In which year?","q":"Traditional date of Tell's defiance of Gessler at Altdorf","o":["1804","1760","1307","1507"],"a":2,"w":"1307: Traditional date of Tell's defiance of Gessler at Altdorf."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Jean-François Bergier, Wilhelm Tell: Realität und Mythos (Paul List Verlag, 1990)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

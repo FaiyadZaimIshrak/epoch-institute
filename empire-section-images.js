@@ -9005,7 +9005,8 @@ var SECTION_IMAGES = {
     facts:{slug:"ulysses-s-grant",name:"Ulysses S. Grant",img:"/images/encyclopedia/ulysses-s-grant.jpg",artist:"Brady-Handy Photograph Collection, Library of Congress",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_1870-1880_(cropped).jpg"}
   },
   "Guernica": {
-    facts:{slug:"pablo-picasso",name:"Pablo Picasso",img:"/images/encyclopedia/pablo-picasso.jpg",artist:"Argentina. Revista Vea y Lea",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg"}
+    facts:{slug:"pablo-picasso",name:"Pablo Picasso",img:"/images/encyclopedia/pablo-picasso.jpg",artist:"Argentina. Revista Vea y Lea",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg"},
+    history:{slug:"francisco-franco",name:"Francisco Franco",img:"/images/encyclopedia/francisco-franco.jpg",artist:"Unknown author",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Francisco_Franco_posed_portrait_photograph.jpg"}
   },
   "Half of a Yellow Sun": {
     story:{slug:"igbo-ukwu",name:"Igbo-Ukwu",img:"/images/encyclopedia/igbo-ukwu.jpg",artist:"Ochiwar",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Bronze_ornamental_staff_head,_9th_century,_Igbo-Ukwu.JPG"},
@@ -9066,7 +9067,8 @@ var SECTION_IMAGES = {
   },
   "Lawrence of Arabia (film)": {
     story:{slug:"t-e-lawrence",name:"T. E. Lawrence",img:"/images/encyclopedia/t-e-lawrence.jpg",artist:"Harris & Ewing",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Te_lawrence.jpg"},
-    history:{slug:"arab-revolt",name:"Arab Revolt",img:"/images/encyclopedia/arab-revolt.jpg",artist:"Maurice Bauche (1878–1956)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:030Arab.jpg"}
+    history:{slug:"arab-revolt",name:"Arab Revolt",img:"/images/encyclopedia/arab-revolt.jpg",artist:"Maurice Bauche (1878–1956)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:030Arab.jpg"},
+    facts:{slug:"auda-abu-tayi",name:"Auda Abu Tayi",img:"/images/encyclopedia/auda-abu-tayi.jpg",artist:"Matson Collection",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sir_Herbert_Samuel's_second_visit_to_Transjordan,_etc._Oudi_Abou_Tai,_the_famous_Bedouin_sheikh._LOC_matpc.02315.jpg"}
   },
   "Les Misérables": {
     history:{slug:"napoleon",name:"Napoleon",img:"/images/encyclopedia/napoleon.jpg",artist:"Jacques-Louis David",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"},
@@ -9118,7 +9120,8 @@ var SECTION_IMAGES = {
   },
   "Reply of the Zaporozhian Cossacks": {
     story:{slug:"mehmed-iv",name:"Mehmed IV",img:"/images/encyclopedia/mehmed-iv.jpg",artist:"Koppmayer, Jacob (1640-1701)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Mahomet_IV._sonst_Achmet_genannt_T%C3%BCrckischer_Ka%C3%BFser.jpg"},
-    history:{slug:"bohdan-khmelnytsky",name:"Bohdan Khmelnytsky",img:"/images/encyclopedia/bohdan-khmelnytsky.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Bohdan_Khmelnytsky.jpg"}
+    history:{slug:"bohdan-khmelnytsky",name:"Bohdan Khmelnytsky",img:"/images/encyclopedia/bohdan-khmelnytsky.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Bohdan_Khmelnytsky.jpg"},
+    making:{slug:"ivan-the-terrible-and-his-son-ivan",name:"Ivan the Terrible and His Son Ivan",img:"/images/encyclopedia/ivan-the-terrible-and-his-son-ivan.jpg",artist:"Ilya Repin",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Iván_el_Terrible_y_su_hijo,_por_Iliá_Repin.jpg"}
   },
   "Richard III (play)": {
     history:{slug:"henry-vii-of-england",name:"Henry VII of England",img:"/images/encyclopedia/henry-vii-of-england.jpg",artist:"anonymous",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Enrique_VII_de_Inglaterra,_por_un_artista_an%C3%B3nimo.jpg"},
@@ -9130,7 +9133,8 @@ var SECTION_IMAGES = {
     facts:{slug:"normandy-landings",name:"Normandy landings",img:"/images/encyclopedia/normandy-landings.jpg",artist:"Chief Photographer's Mate (CPHoM) Robert F. Sargent",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"}
   },
   "Schindler's List": {
-    story:{slug:"auschwitz-concentration-camp",name:"Auschwitz concentration camp",img:"/images/encyclopedia/auschwitz-concentration-camp.jpg",artist:"xiquinhosilva; derivative work by Georgfotoart",licence:"CC BY 2.0",source:"https://commons.wikimedia.org/wiki/File:Auschwitz_I_(22_May_2010)_b.jpg"}
+    story:{slug:"auschwitz-concentration-camp",name:"Auschwitz concentration camp",img:"/images/encyclopedia/auschwitz-concentration-camp.jpg",artist:"xiquinhosilva; derivative work by Georgfotoart",licence:"CC BY 2.0",source:"https://commons.wikimedia.org/wiki/File:Auschwitz_I_(22_May_2010)_b.jpg"},
+    history:{slug:"oskar-schindler",name:"Oskar Schindler",img:"/images/encyclopedia/oskar-schindler.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Schindler,_Oskar_(3x4_cropped).jpg"}
   },
   "Shōgun (novel)": {
     story:{slug:"battle-of-sekigahara",name:"Battle of Sekigahara",img:"/images/encyclopedia/battle-of-sekigahara.jpg",artist:"User LordAmeth on en.wikipediaCollection of The Town of Sekigahara Archive of History and Cultural Anthropology",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sekigaharascreen.jpg"},
@@ -9144,7 +9148,8 @@ var SECTION_IMAGES = {
   },
   "The Admiral (Roaring Currents)": {
     story:{slug:"todo-takatora",name:"Tōdō Takatora",img:"/images/encyclopedia/todo-takatora.jpg",artist:"Edo period artist, unknown copyist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Todo_Takatora_(Kanshoin_Tsu)_(replica).jpg"},
-    history:{slug:"toyotomi-hideyoshi",name:"Toyotomi Hideyoshi",img:"/images/encyclopedia/toyotomi-hideyoshi.jpg",artist:"Kanō Mitsunobu (狩野 光信, 1565–1608)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Toyotomi_Hideyoshi_c1598_Kodai-ji_Temple.png"}
+    history:{slug:"toyotomi-hideyoshi",name:"Toyotomi Hideyoshi",img:"/images/encyclopedia/toyotomi-hideyoshi.jpg",artist:"Kanō Mitsunobu (狩野 光信, 1565–1608)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Toyotomi_Hideyoshi_c1598_Kodai-ji_Temple.png"},
+    legacy:{slug:"battle-of-noryang",name:"Battle of Noryang",img:"/images/encyclopedia/battle-of-noryang.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:%E3%80%8E%E5%BE%81%E5%80%AD%E7%B4%80%E5%8A%9F%E5%9B%B3%E5%B7%BB%E3%80%8F%E3%81%AB%E6%8F%8F%E3%81%8B%E3%82%8C%E3%81%9F%E9%9C%B2%E6%A2%81%E6%B5%B7%E6%88%A6.jpg"}
   },
   "The Battle of Algiers": {
     history:{slug:"jacques-massu",name:"Jacques Massu",img:"/images/encyclopedia/jacques-massu.jpg",artist:"Anefo",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Parachutistengeneraal_Massu,_Bestanddeelnr_909-5642.jpg"}
@@ -9153,10 +9158,13 @@ var SECTION_IMAGES = {
     history:{slug:"william-phips",name:"William Phips",img:"/images/encyclopedia/william-phips.jpg",artist:"Gertrude Stein",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_William_Phipps,_ca._1691.jpg"}
   },
   "The Death of Marat": {
-    making:{slug:"louis-xvi",name:"Louis XVI",img:"/images/encyclopedia/louis-xvi.jpg",artist:"Antoine-François Callet",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg"}
+    making:{slug:"louis-xvi",name:"Louis XVI",img:"/images/encyclopedia/louis-xvi.jpg",artist:"Antoine-François Callet",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg"},
+    story:{slug:"jean-paul-marat",name:"Jean-Paul Marat",img:"/images/encyclopedia/jean-paul-marat.jpg",artist:"Joseph Boze",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jean-Paul_Marat_portre.jpg"},
+    history:{slug:"charlotte-corday",name:"Charlotte Corday",img:"/images/encyclopedia/charlotte-corday.jpg",artist:"Jean-Jacques Hauer",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Charlotte_Corday.PNG"}
   },
   "The Killing Fields (film)": {
-    history:{slug:"lon-nol",name:"Lon Nol",img:"/images/encyclopedia/lon-nol.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:LonNol.jpg"}
+    history:{slug:"lon-nol",name:"Lon Nol",img:"/images/encyclopedia/lon-nol.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:LonNol.jpg"},
+    story:{slug:"dith-pran",name:"Dith Pran",img:"/images/encyclopedia/dith-pran.jpg",artist:"Robert Stewart from Athens, OH, USA",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Dith_Pran.jpg"}
   },
   "The King and I": {
     story:{slug:"chulalongkorn",name:"Chulalongkorn",img:"/images/encyclopedia/chulalongkorn.jpg",artist:"Bain News Service, publisher.",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Chulalongkorn_LoC.jpg"},
@@ -9198,7 +9206,8 @@ var SECTION_IMAGES = {
   },
   "War and Peace": {
     story:{slug:"napoleon",name:"Napoleon",img:"/images/encyclopedia/napoleon.jpg",artist:"Jacques-Louis David",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"},
-    facts:{slug:"leo-tolstoy",name:"Leo Tolstoy",img:"/images/encyclopedia/leo-tolstoy.jpg",artist:"Sergei Prokudin-Gorskii",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg"}
+    facts:{slug:"leo-tolstoy",name:"Leo Tolstoy",img:"/images/encyclopedia/leo-tolstoy.jpg",artist:"Sergei Prokudin-Gorskii",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg"},
+    history:{slug:"pyotr-bagration",name:"Pyotr Bagration",img:"/images/encyclopedia/pyotr-bagration.jpg",artist:"George Dawe",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:George_Dawe_-_Portrait_of_General_Pyotr_Bagration_(1765-1812)_-_Google_Art_Project.jpg"}
   },
   "Water Margin": {
     story:{slug:"emperor-huizong",name:"Emperor Huizong",img:"/images/encyclopedia/emperor-huizong.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:HuizongHui.jpg"},
@@ -9206,7 +9215,8 @@ var SECTION_IMAGES = {
   },
   "Wolf Hall": {
     story:{slug:"thomas-cromwell",name:"Thomas Cromwell",img:"/images/encyclopedia/thomas-cromwell.jpg",artist:"Hans Holbein the Younger",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cromwell,Thomas(1EEssex)01.jpg"},
-    history:{slug:"henry-viii-of-england",name:"Henry VIII of England",img:"/images/encyclopedia/henry-viii-of-england.jpg",artist:"Workshop of Hans Holbein the Younger",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg"}
+    history:{slug:"henry-viii-of-england",name:"Henry VIII of England",img:"/images/encyclopedia/henry-viii-of-england.jpg",artist:"Workshop of Hans Holbein the Younger",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg"},
+    facts:{slug:"anne-boleyn",name:"Anne Boleyn",img:"/images/encyclopedia/anne-boleyn.jpg",artist:"Unknown, English",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Anne_boleyn.jpg"}
   },
   "Zulu (1964 film)": {
     story:{slug:"cetshwayo",name:"Cetshwayo",img:"/images/encyclopedia/cetshwayo.jpg",artist:"Alexander Bassano",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cetshwayo_ka_Mpande,_cropped.jpg"},
@@ -9219,11 +9229,13 @@ var SECTION_IMAGES = {
   },
   "Alexander Nevsky (film)": {
     history:{slug:"birger-jarl",name:"Birger Jarl",img:"/images/encyclopedia/birger-jarl.jpg",artist:"Axel Forssén (1888-1961)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Birger_jarl_(Forss%C3%A9n).jpg"},
-    making:{slug:"alexander-nevsky",name:"Alexander Nevsky",img:"/images/encyclopedia/alexander-nevsky.jpg",artist:"Collective of Kremlin Armory artists",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:AlexanderNevskyTitul.jpg"}
+    making:{slug:"alexander-nevsky",name:"Alexander Nevsky",img:"/images/encyclopedia/alexander-nevsky.jpg",artist:"Collective of Kremlin Armory artists",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:AlexanderNevskyTitul.jpg"},
+    reception:{slug:"molotov-ribbentrop-pact",name:"Molotov–Ribbentrop Pact",img:"/images/encyclopedia/molotov-ribbentrop-pact.jpg",artist:"Template:Helmut Laux",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg"}
   },
   "All Quiet on the Western Front": {
     history:{slug:"archduke-franz-ferdinand-of-austria",name:"Archduke Franz Ferdinand of Austria",img:"/images/encyclopedia/archduke-franz-ferdinand-of-austria.jpg",artist:"Ferdinand Schmutzer",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ferdinand_Schmutzer_-_Franz_Ferdinand_von_%C3%96sterreich-Este,_um_1914_(cropped).jpg"},
-    making:{slug:"erich-maria-remarque",name:"Erich Maria Remarque",img:"/images/encyclopedia/erich-maria-remarque.jpg",artist:"Unknown author",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R04034,_Erich_Maria_Remarque_(cropped).jpg"}
+    making:{slug:"erich-maria-remarque",name:"Erich Maria Remarque",img:"/images/encyclopedia/erich-maria-remarque.jpg",artist:"Unknown author",licence:"CC BY-SA 3.0 de",source:"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R04034,_Erich_Maria_Remarque_(cropped).jpg"},
+    legacy:{slug:"treaty-of-versailles",name:"Treaty of Versailles",img:"/images/encyclopedia/treaty-of-versailles.jpg",artist:"David Lloyd George, Woodrow Wilson and Georges Clemenceau",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Treaty_of_Versailles,_English_version.jpg"}
   },
   "Amadeus (play)": {
     story:{slug:"antonio-salieri",name:"Antonio Salieri",img:"/images/encyclopedia/antonio-salieri.jpg",artist:"Joseph Willibrord Mähler",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Antonio_Salieri_painted_by_Joseph_Willibrord_Mähler.jpg"},
@@ -9233,7 +9245,8 @@ var SECTION_IMAGES = {
   },
   "Amistad (film)": {
     story:{slug:"isabella-ii-of-spain",name:"Isabella II of Spain",img:"/images/encyclopedia/isabella-ii-of-spain.jpg",artist:"Jean Laurent",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Isabel_de_Borb%C3%B3n_y_Borb%C3%B3n-Dos_Sicilias.jpg"},
-    history:{slug:"joseph-cinque",name:"Joseph Cinqué",img:"/images/encyclopedia/joseph-cinque.jpg",artist:"Nathaniel Jocelyn",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sengbe_Pieh.jpg"}
+    history:{slug:"joseph-cinque",name:"Joseph Cinqué",img:"/images/encyclopedia/joseph-cinque.jpg",artist:"Nathaniel Jocelyn",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sengbe_Pieh.jpg"},
+    reception:{slug:"frederick-douglass",name:"Frederick Douglass",img:"/images/encyclopedia/frederick-douglass.jpg",artist:"George Kendall Warren",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg"}
   },
   "Antony and Cleopatra": {
     story:{slug:"mark-antony",name:"Mark Antony",img:"/images/encyclopedia/mark-antony.jpg",artist:"Byzantium565",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Octavian_and_Antony_denarius_(obverse).jpg"},
@@ -9247,7 +9260,8 @@ var SECTION_IMAGES = {
     facts:{slug:"normandy-landings",name:"Normandy landings",img:"/images/encyclopedia/normandy-landings.jpg",artist:"Chief Photographer's Mate (CPHoM) Robert F. Sargent",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"}
   },
   "Barefoot Gen": {
-    facts:{slug:"hirohito",name:"Hirohito",img:"/images/encyclopedia/hirohito.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform_(cropped).jpg"}
+    facts:{slug:"hirohito",name:"Hirohito",img:"/images/encyclopedia/hirohito.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform_(cropped).jpg"},
+    history:{slug:"mori-terumoto",name:"Mōri Terumoto",img:"/images/encyclopedia/mori-terumoto.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Mori_Terumoto.jpg"}
   },
   "Battle of Grunwald (painting)": {
     story:{slug:"vytautas-the-great",name:"Vytautas the Great",img:"/images/encyclopedia/vytautas-the-great.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Seal_of_Vytautas_the_Great.jpg"},
@@ -9273,7 +9287,8 @@ var SECTION_IMAGES = {
   },
   "Chūshingura": {
     story:{slug:"ashikaga-takauji",name:"Ashikaga Takauji",img:"/images/encyclopedia/ashikaga-takauji.jpg",artist:"Unknown artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ashikaga_Takauji_J%C5%8Ddo-ji.jpg"},
-    history:{slug:"edo-castle",name:"Edo Castle",img:"/images/encyclopedia/edo-castle.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Edo_P_detail.jpg"}
+    history:{slug:"edo-castle",name:"Edo Castle",img:"/images/encyclopedia/edo-castle.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Edo_P_detail.jpg"},
+    reception:{slug:"yamamoto-tsunetomo",name:"Yamamoto Tsunetomo",img:"/images/encyclopedia/yamamoto-tsunetomo.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Yamamoto_Tsunetomo.jpg"}
   },
   "Declaration of Independence (painting)": {
     story:{slug:"john-adams",name:"John Adams",img:"/images/encyclopedia/john-adams.jpg",artist:"Gilbert Stuart",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Gilbert_Stuart,_John_Adams,_c._1800-1815,_NGA_42933.jpg"},
@@ -9416,5 +9431,605 @@ var SECTION_IMAGES = {
     story:{slug:"palazzo-farnese",name:"Palazzo Farnese",img:"/images/encyclopedia/palazzo-farnese.jpg",artist:"Myrabella",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Palais_Farnese.jpg"},
     history:{slug:"castel-santangelo",name:"Castel Sant'Angelo",img:"/images/encyclopedia/castel-santangelo.jpg",artist:"Livioandronico2013",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_Night.jpg"},
     facts:{slug:"napoleon",name:"Napoleon",img:"/images/encyclopedia/napoleon.jpg",artist:"Jacques-Louis David",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"}
+  },
+  "12 Years a Slave (2013 film)": {
+    story:{slug:"solomon-northup",name:"Solomon Northup",img:"/images/encyclopedia/solomon-northup.jpg",artist:"Frederick M. Coffin (engraved by Nathaniel Orr)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Solomon_Northup_001_(cropped).jpg"}
+  },
+  "Rabbit-Proof Fence": {
+    story:{slug:"moore-river-native-settlement",name:"Moore River Native Settlement",img:"/images/encyclopedia/moore-river-native-settlement.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Moore_River_Settlement_Hospital.jpg"}
+  },
+  "Anastasia survived the murder of the Romanovs": {
+    claim:{slug:"nicholas-ii",name:"Nicholas II",img:"/images/encyclopedia/nicholas-ii.jpg",artist:"Unknown author (originally uploaded to Wikimedia Commons on 22 August 2012 by Peruanec)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Mikola_II_(cropped)-2.jpg"}
+  },
+  "Ancient astronauts built the monuments of the past": {
+    claim:{slug:"moai",name:"Moai",img:"/images/encyclopedia/moai.jpg",artist:"Rivi",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Ahu_Tongariki.jpg"},
+    verdict:{slug:"nazca-lines",name:"Nazca Lines",img:"/images/encyclopedia/nazca-lines.jpg",artist:"Diego Delso",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_49.JPG"},
+    evidence:{slug:"saqqara",name:"Saqqara",img:"/images/encyclopedia/saqqara.jpg",artist:"Charles J. Sharp",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Saqqara_pyramid_ver_2.jpg"}
+  },
+  "Arabic numerals were invented by the Arabs": {
+    evidence:{slug:"ashoka",name:"Ashoka",img:"/images/encyclopedia/ashoka.jpg",artist:"Photo Dharma from Sadao, Thailand",licence:"CC BY 2.0",source:"https://commons.wikimedia.org/wiki/File:Ashoka%27s_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg"}
+  },
+  "Knights in armour had to be winched onto their horses": {
+    verdict:{slug:"plate-armour",name:"Plate armour",img:"/images/encyclopedia/plate-armour.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Lossy-page1-2122px-Hästrustning_-_Livrustkammaren_-_72697_aaa.jpg"},
+    origins:{slug:"mark-twain",name:"Mark Twain",img:"/images/encyclopedia/mark-twain.jpg",artist:"A.F. Bradley, New York",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg"},
+    culture:{slug:"king-arthur",name:"King Arthur",img:"/images/encyclopedia/king-arthur.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Arth_tapestry2.jpg"}
+  },
+  "The Assassins were named after hashish": {
+    verdict:{slug:"marco-polo",name:"Marco Polo",img:"/images/encyclopedia/marco-polo.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png"}
+  },
+  "Atlantis was a real lost civilisation": {
+    verdict:{slug:"plato",name:"Plato",img:"/images/encyclopedia/plato.jpg",artist:"Marie-Lan Nguyen",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png"},
+    origins:{slug:"solon",name:"Solon",img:"/images/encyclopedia/solon.jpg",artist:"Sailko",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Ignoto,_c.d._solone,_replica_del_90_dc_ca_da_orig._greco_del_110_ac._ca,_6143.JPG"}
+  },
+  "Backhouse's diary of the Boxer Rising was genuine": {
+    claim:{slug:"empress-dowager-cixi",name:"Empress Dowager Cixi",img:"/images/encyclopedia/empress-dowager-cixi.jpg",artist:"John Yu Shuinling",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:The_Ci-Xi_Imperial_Dowager_Empress_(9.2).PNG"},
+    origins:{slug:"boxer-rebellion",name:"Boxer Rebellion",img:"/images/encyclopedia/boxer-rebellion.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Taku_Forts_Landing.JPG"}
+  },
+  "Betsy Ross made the first American flag": {
+    claim:{slug:"george-washington",name:"George Washington",img:"/images/encyclopedia/george-washington.jpg",artist:"Gilbert Stuart",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"},
+    origins:{slug:"benjamin-franklin",name:"Benjamin Franklin",img:"/images/encyclopedia/benjamin-franklin.jpg",artist:"Joseph-Siffred Duplessis",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg"},
+    evidence:{slug:"continental-congress",name:"Continental Congress",img:"/images/encyclopedia/continental-congress.jpg",artist:"Charles Édouard Armand-Dumaresq",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Signing_of_Declaration_of_Independence_by_Armand-Dumaresq,_c1873_-_restored.jpg"}
+  },
+  "146 prisoners died in the Black Hole of Calcutta": {
+    verdict:{slug:"siraj-ud-daulah",name:"Siraj ud-Daulah",img:"/images/encyclopedia/siraj-ud-daulah.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Siraj_ud-Daulah.jpg"},
+    origins:{slug:"robert-clive",name:"Robert Clive",img:"/images/encyclopedia/robert-clive.jpg",artist:"Nathaniel Dance, (later Sir Nathaniel Dance-Holland, Bt) (died 1811)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Robert_Clive,_1st_Baron_Clive_by_Nathaniel_Dance,_(later_Sir_Nathaniel_Dance-Holland,_Bt).jpg"}
+  },
+  "The blood libel": {
+    verdict:{slug:"frederick-ii-holy-roman-emperor",name:"Frederick II, Holy Roman Emperor",img:"/images/encyclopedia/frederick-ii-holy-roman-emperor.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Frederick_II_and_eagle.jpg"},
+    evidence:{slug:"suleiman-the-magnificent",name:"Suleiman the Magnificent",img:"/images/encyclopedia/suleiman-the-magnificent.jpg",artist:"Circle of Titian",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg"}
+  },
+  "King Canute thought he could command the tide": {
+    claim:{slug:"cnut-the-great",name:"Cnut the Great",img:"/images/encyclopedia/cnut-the-great.jpg",artist:"See Description (unknown)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Canute_and_%C3%86lfgifu_cropped_(Canute).jpg"}
+  },
+  "George Washington could not tell a lie about the cherry tree": {
+    claim:{slug:"george-washington",name:"George Washington",img:"/images/encyclopedia/george-washington.jpg",artist:"Gilbert Stuart",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"}
+  },
+  "Constantine made Christianity the state religion": {
+    claim:{slug:"constantine-i",name:"Constantine I",img:"/images/encyclopedia/constantine-i.jpg",artist:"Merulana",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Statua_di_Costantino_ai_musei_capitolini.jpg"},
+    evidence:{slug:"sol-invictus",name:"Sol Invictus",img:"/images/encyclopedia/sol-invictus.jpg",artist:"Unknown artist Unknown artist",licence:"CC BY 2.5",source:"https://commons.wikimedia.org/wiki/File:Disc_Sol_BM_GR1899.12-1.2.jpg"}
+  },
+  "The Aztecs took Cortés for the god Quetzalcoatl": {
+    claim:{slug:"quetzalcoatl",name:"Quetzalcoatl",img:"/images/encyclopedia/quetzalcoatl.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Quetzalc%C3%B3atl_como_la_serpiente_emplumada_y_el_dios_del_viento_Eh%C3%A9catl,_en_el_folio_19.jpg"},
+    origins:{slug:"moctezuma-ii",name:"Moctezuma II",img:"/images/encyclopedia/moctezuma-ii.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Moctezuma_Mendoza.jpg"},
+    evidence:{slug:"bernardino-de-sahagun",name:"Bernardino de Sahagún",img:"/images/encyclopedia/bernardino-de-sahagun.jpg",artist:"Unknown author",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Bernardino_de_Sahag%C3%BAn_(2).jpg"},
+    inference:{slug:"florentine-codex",name:"Florentine Codex",img:"/images/encyclopedia/florentine-codex.jpg",artist:"Bernardino de Sahagún",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Codex_florentino_51_9.jpg"}
+  },
+  "The Cottingley Fairies were photographed": {
+    claim:{slug:"arthur-conan-doyle",name:"Arthur Conan Doyle",img:"/images/encyclopedia/arthur-conan-doyle.jpg",artist:"Walter Benington",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png"}
+  },
+  "The Chinese word for crisis means danger and opportunity": {
+    claim:{slug:"john-f-kennedy",name:"John F. Kennedy",img:"/images/encyclopedia/john-f-kennedy.jpg",artist:"Cecil W. Stoughton",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg"}
+  },
+  "The curse of the pharaohs": {
+    claim:{slug:"tutankhamun",name:"Tutankhamun",img:"/images/encyclopedia/tutankhamun.jpg",artist:"MykReeve",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Tutanchamun_Maske.jpg"},
+    origins:{slug:"arthur-conan-doyle",name:"Arthur Conan Doyle",img:"/images/encyclopedia/arthur-conan-doyle.jpg",artist:"Walter Benington",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png"}
+  },
+  "The Middle Ages were the Dark Ages": {
+    origins:{slug:"petrarch",name:"Petrarch",img:"/images/encyclopedia/petrarch.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Petrarca_(called_Petrarch)_-_French_school,_17th_century.jpg"}
+  },
+  "Constantine gave the West to the pope": {
+    claim:{slug:"constantine-i",name:"Constantine I",img:"/images/encyclopedia/constantine-i.jpg",artist:"Merulana",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Statua_di_Costantino_ai_musei_capitolini.jpg"},
+    verdict:{slug:"pepin-the-short",name:"Pepin the Short",img:"/images/encyclopedia/pepin-the-short.jpg",artist:"from the Middle Ages, unknown",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:PippinImperialChronicleCorpusChristiCollegeMS373Fol14.jpg"},
+    origins:{slug:"pope-stephen-ii",name:"Pope Stephen II",img:"/images/encyclopedia/pope-stephen-ii.jpg",artist:"Bibliothèque Sainte-Geneviève, Paris",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Pape_Etienne_II_(cropped).jpg"},
+    evidence:{slug:"nicholas-of-cusa",name:"Nicholas of Cusa",img:"/images/encyclopedia/nicholas-of-cusa.jpg",artist:"Master of the Life of the Virgin",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nicholas_of_Cusa.jpg"},
+    culture:{slug:"pope-leo-ix",name:"Pope Leo IX",img:"/images/encyclopedia/pope-leo-ix.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Leon_IX.jpg"}
+  },
+  "The Emancipation Proclamation freed all the slaves": {
+    claim:{slug:"abraham-lincoln",name:"Abraham Lincoln",img:"/images/encyclopedia/abraham-lincoln.jpg",artist:"Alexander Gardner",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"},
+    verdict:{slug:"thirteenth-amendment",name:"Thirteenth Amendment to the United States Constitution",img:"/images/encyclopedia/thirteenth-amendment.jpg",artist:"National Archives of the United States",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:13th_Amendment_Pg1of1_AC.jpg"},
+    evidence:{slug:"emancipation-proclamation",name:"Emancipation Proclamation",img:"/images/encyclopedia/emancipation-proclamation.jpg",artist:"W. Roberts",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Emancipation_Proclamation.jpg"},
+    culture:{slug:"frederick-douglass",name:"Frederick Douglass",img:"/images/encyclopedia/frederick-douglass.jpg",artist:"George Kendall Warren",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg"}
+  },
+  "Galileo said And yet it moves": {
+    claim:{slug:"galileo-galilei",name:"Galileo Galilei",img:"/images/encyclopedia/galileo-galilei.jpg",artist:"Justus Sustermans",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff"}
+  },
+  "Caesar's last words were Et tu, Brute": {
+    claim:{slug:"julius-caesar",name:"Julius Caesar",img:"/images/encyclopedia/julius-caesar.jpg",artist:"Ángel M. Felicísimo from Mérida, España",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg"},
+    evidence:{slug:"plutarch",name:"Plutarch",img:"/images/encyclopedia/plutarch.jpg",artist:"Zde",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_a_philosopher,_maybe_Plutarch,_2nd_century_BC,_AM_Delphi,_0135.jpg"}
+  },
+  "Medieval people believed the Earth was flat": {
+    claim:{slug:"christopher-columbus",name:"Christopher Columbus",img:"/images/encyclopedia/christopher-columbus.jpg",artist:"Sebastiano del Piombo",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg"},
+    evidence:{slug:"eratosthenes",name:"Eratosthenes",img:"/images/encyclopedia/eratosthenes.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Eratosthenes.png"}
+  },
+  "One in two hundred men descends from Genghis Khan": {
+    claim:{slug:"genghis-khan",name:"Genghis Khan",img:"/images/encyclopedia/genghis-khan.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg"},
+    evidence:{slug:"dayan-khan",name:"Dayan Khan",img:"/images/encyclopedia/dayan-khan.jpg",artist:"Avishay",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:BATMUNKH_DAYAN_KHAN.jpg"}
+  },
+  "Lincoln wrote the Gettysburg Address on an envelope": {
+    claim:{slug:"abraham-lincoln",name:"Abraham Lincoln",img:"/images/encyclopedia/abraham-lincoln.jpg",artist:"Alexander Gardner",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"}
+  },
+  "Life was discovered on the Moon in 1835": {
+    culture:{slug:"edgar-allan-poe",name:"Edgar Allan Poe",img:"/images/encyclopedia/edgar-allan-poe.jpg",artist:"Unknown author; Restored by Yann Forget and Adam Cuerden",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg"}
+  },
+  "The Great Wall of China is visible from space": {
+    claim:{slug:"great-wall-of-china",name:"Great Wall of China",img:"/images/encyclopedia/great-wall-of-china.jpg",artist:"Severin.stalder",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"}
+  },
+  "Foreigners built Great Zimbabwe": {
+    claim:{slug:"great-zimbabwe",name:"Great Zimbabwe",img:"/images/encyclopedia/great-zimbabwe.jpg",artist:"Andrew Moore from Johannesburg, South Africa",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg"}
+  },
+  "African civilisations were founded by Hamites": {
+    evidence:{slug:"harry-johnston",name:"Harry Johnston",img:"/images/encyclopedia/harry-johnston.jpg",artist:"Elliott & Fry",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Harry_Johnston.jpg"}
+  },
+  "The Hanging Gardens of Babylon existed": {
+    verdict:{slug:"nebuchadnezzar-ii",name:"Nebuchadnezzar II",img:"/images/encyclopedia/nebuchadnezzar-ii.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nebuchadnezzar_II_crop.png"}
+  },
+  "Holocaust denial": {
+    evidence:{slug:"dwight-d-eisenhower",name:"Dwight D. Eisenhower",img:"/images/encyclopedia/dwight-d-eisenhower.jpg",artist:"White House",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959_(cropped)(3).jpg"}
+  },
+  "Vikings wore horned helmets": {
+    origins:{slug:"richard-wagner",name:"Richard Wagner",img:"/images/encyclopedia/richard-wagner.jpg",artist:"Franz Hanfstaengl",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:RichardWagner.jpg"},
+    culture:{slug:"victory-stele-of-naram-sin",name:"Victory Stele of Naram-Sin",img:"/images/encyclopedia/victory-stele-of-naram-sin.jpg",artist:"Shonagon",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:St%C3%A8le_de_Naram-Sin_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_SB_4_;_AS_6065.jpg"}
+  },
+  "The iron maiden was a medieval torture device": {
+    inference:{slug:"nabis",name:"Nabis",img:"/images/encyclopedia/nabis.jpg",artist:"British Museum",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Nabis,_tetradrachm,_206-197_BC,_HGC-609.png"}
+  },
+  "Kennedy was killed by a conspiracy": {
+    claim:{slug:"john-f-kennedy",name:"John F. Kennedy",img:"/images/encyclopedia/john-f-kennedy.jpg",artist:"Cecil W. Stoughton",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg"},
+    origins:{slug:"lyndon-b-johnson",name:"Lyndon B. Johnson",img:"/images/encyclopedia/lyndon-b-johnson.jpg",artist:"Arnold Newman",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(2).jpg"}
+  },
+  "Kangaroo means I don't know": {
+    origins:{slug:"james-cook",name:"James Cook",img:"/images/encyclopedia/james-cook.jpg",artist:"Nathaniel Dance-Holland",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Captainjamescookportrait.jpg"}
+  },
+  "The Kensington Runestone was carved by Norse explorers": {
+    verdict:{slug:"lanse-aux-meadows",name:"L'Anse aux Meadows",img:"/images/encyclopedia/lanse-aux-meadows.jpg",artist:"Dylan Kereluk from White Rock, Canada",licence:"CC BY 2.0",source:"https://commons.wikimedia.org/wiki/File:Authentic_Viking_recreation.jpg"},
+    origins:{slug:"gokstad-ship",name:"Gokstad ship",img:"/images/encyclopedia/gokstad-ship.jpg",artist:"Karamell",licence:"CC BY-SA 2.5",source:"https://commons.wikimedia.org/wiki/File:Gokstadskipet1.jpg"}
+  },
+  "King Arthur was a real king": {
+    claim:{slug:"tintagel",name:"Tintagel",img:"/images/encyclopedia/tintagel.jpg",artist:"Stuart Logan",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Tintagel_Castle_-_geograph.org.uk_-_2417082.jpg"},
+    origins:{slug:"uther-pendragon",name:"Uther Pendragon",img:"/images/encyclopedia/uther-pendragon.jpg",artist:"Howard Pyle",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Uther-Pendragon.JPG"},
+    inference:{slug:"bede",name:"Bede",img:"/images/encyclopedia/bede.jpg",artist:"e-codices.unifr.ch",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:E-codices_bke-0047_001v_medium_(cropped).jpg"},
+    culture:{slug:"chretien-de-troyes",name:"Chrétien de Troyes",img:"/images/encyclopedia/chretien-de-troyes.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Chr%C3%A9tien_de_Troyes.jpg"}
+  },
+  "Lady Godiva rode naked through Coventry": {
+    verdict:{slug:"domesday-book",name:"Domesday Book",img:"/images/encyclopedia/domesday-book.jpg",artist:"Andrews, William",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg"}
+  },
+  "Lemuria and Mu were lost continents": {
+    verdict:{slug:"moai",name:"Moai",img:"/images/encyclopedia/moai.jpg",artist:"Rivi",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Ahu_Tongariki.jpg"}
+  },
+  "Marie Antoinette said Let them eat cake": {
+    claim:{slug:"marie-antoinette",name:"Marie Antoinette",img:"/images/encyclopedia/marie-antoinette.jpg",artist:"Élisabeth Louise Vigée Le Brun",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg"},
+    verdict:{slug:"jean-jacques-rousseau",name:"Jean-Jacques Rousseau",img:"/images/encyclopedia/jean-jacques-rousseau.jpg",artist:"Maurice Quentin de La Tour (Life time: 1788)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg"}
+  },
+  "Louis XIV said I am the state": {
+    claim:{slug:"louis-xiv",name:"Louis XIV",img:"/images/encyclopedia/louis-xiv.jpg",artist:"Hyacinthe Rigaud",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg"},
+    verdict:{slug:"parlement-of-paris",name:"Parlement of Paris",img:"/images/encyclopedia/parlement-of-paris.jpg",artist:"Pierre Louis Dumesnil",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Lit_de_justice_tenu_par_Louis_XV.jpg"}
+  },
+  "The Library of Alexandria burned in a single fire": {
+    claim:{slug:"julius-caesar",name:"Julius Caesar",img:"/images/encyclopedia/julius-caesar.jpg",artist:"Ángel M. Felicísimo from Mérida, España",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg"},
+    origins:{slug:"seneca-the-younger",name:"Seneca the Younger",img:"/images/encyclopedia/seneca-the-younger.jpg",artist:"Calidius",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg"},
+    evidence:{slug:"cassius-dio",name:"Cassius Dio",img:"/images/encyclopedia/cassius-dio.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Dio_Cassius.jpg"}
+  },
+  "Hiram Bingham discovered Machu Picchu": {
+    claim:{slug:"machu-picchu",name:"Machu Picchu",img:"/images/encyclopedia/machu-picchu.jpg",artist:"Draceane",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"},
+    evidence:{slug:"vitcos",name:"Vitcos",img:"/images/encyclopedia/vitcos.jpg",artist:"Malmestar8",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Vitcos_-_Rosaspata_(parcial).jpg"}
+  },
+  "The Man in the Iron Mask was the king's brother": {
+    claim:{slug:"louis-xiv",name:"Louis XIV",img:"/images/encyclopedia/louis-xiv.jpg",artist:"Hyacinthe Rigaud",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg"},
+    origins:{slug:"voltaire",name:"Voltaire",img:"/images/encyclopedia/voltaire.jpg",artist:"Nicolas de Largillière",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_mus%C3%A9e_Carnavalet_-_5_(cropped).jpg"},
+    evidence:{slug:"francois-michel-le-tellier-marquis-de-louvois",name:"François-Michel le Tellier, Marquis de Louvois",img:"/images/encyclopedia/francois-michel-le-tellier-marquis-de-louvois.jpg",artist:"After Pierre Mignard I",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Louvois1.jpg"}
+  },
+  "Mansa Musa was the richest person who ever lived": {
+    claim:{slug:"mansa-musa",name:"Mansa Musa",img:"/images/encyclopedia/mansa-musa.jpg",artist:"attributed to Abraham Cresques",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg"},
+    culture:{slug:"catalan-atlas",name:"Catalan Atlas",img:"/images/encyclopedia/catalan-atlas.jpg",artist:"Cresques Abraham",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Compass_rose_from_Catalan_Atlas_(1375).jpg"}
+  },
+  "Marco Polo brought pasta from China": {
+    claim:{slug:"marco-polo",name:"Marco Polo",img:"/images/encyclopedia/marco-polo.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png"},
+    culture:{slug:"giovanni-boccaccio",name:"Giovanni Boccaccio",img:"/images/encyclopedia/giovanni-boccaccio.jpg",artist:"Andrea del Castagno",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Andrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg"}
+  },
+  "Mary Magdalene was a prostitute": {
+    claim:{slug:"mary-magdalene",name:"Mary Magdalene",img:"/images/encyclopedia/mary-magdalene.jpg",artist:"Sibeaster",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Noli_me_tangere_(Monreale).jpg"},
+    evidence:{slug:"gospels",name:"Gospels",img:"/images/encyclopedia/gospels.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:P46.jpg"}
+  },
+  "The Maya predicted the end of the world in 2012": {
+    evidence:{slug:"palenque",name:"Palenque",img:"/images/encyclopedia/palenque.jpg",artist:"Ljuba brank at Slovenian Wikipedia",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:055_Palenque_Pakal_Maji_(29).JPG"}
+  },
+  "The Mechanical Turk was a chess-playing machine": {
+    origins:{slug:"maria-theresa",name:"Maria Theresa",img:"/images/encyclopedia/maria-theresa.jpg",artist:"Martin van Meytens",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Kaiserin_Maria_Theresia_(HRR).jpg"},
+    evidence:{slug:"edgar-allan-poe",name:"Edgar Allan Poe",img:"/images/encyclopedia/edgar-allan-poe.jpg",artist:"Unknown author; Restored by Yann Forget and Adam Cuerden",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg"}
+  },
+  "A lost race built the mounds of North America": {
+    verdict:{slug:"watson-brake",name:"Watson Brake",img:"/images/encyclopedia/watson-brake.jpg",artist:"Herb Roe",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Watson_Brake_Aerial_Illustration_HRoe_2014.jpg"},
+    evidence:{slug:"monks-mound",name:"Monks Mound",img:"/images/encyclopedia/monks-mound.jpg",artist:"Skubasteve834",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Monks_Mound_in_July.JPG"}
+  },
+  "Salieri poisoned Mozart": {
+    claim:{slug:"antonio-salieri",name:"Antonio Salieri",img:"/images/encyclopedia/antonio-salieri.jpg",artist:"Joseph Willibrord Mähler",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Antonio_Salieri_painted_by_Joseph_Willibrord_Mähler.jpg"},
+    origins:{slug:"alexander-pushkin",name:"Alexander Pushkin",img:"/images/encyclopedia/alexander-pushkin.jpg",artist:"Orest Kiprensky",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg"},
+    evidence:{slug:"leopold-ii-holy-roman-emperor",name:"Leopold II, Holy Roman Emperor",img:"/images/encyclopedia/leopold-ii-holy-roman-emperor.jpg",artist:"Anton Hickel",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Anton_Hickel_-_Portrait_of_Emperor_Leopold_II,_formerly_identified_as_Joseph_II.jpg"},
+    culture:{slug:"nikolai-rimsky-korsakov",name:"Nikolai Rimsky-Korsakov",img:"/images/encyclopedia/nikolai-rimsky-korsakov.jpg",artist:"Valentin Serov",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Rimsky-Korsakov_Serow_crop.png"}
+  },
+  "Napoleon was unusually short": {
+    claim:{slug:"napoleon",name:"Napoleon",img:"/images/encyclopedia/napoleon.jpg",artist:"Jacques-Louis David",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"}
+  },
+  "Nero fiddled while Rome burned": {
+    claim:{slug:"circus-maximus",name:"Circus Maximus",img:"/images/encyclopedia/circus-maximus.jpg",artist:"Rabax63",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:CircusMaximusSO.jpg"},
+    origins:{slug:"domus-aurea",name:"Domus Aurea",img:"/images/encyclopedia/domus-aurea.jpg",artist:"Rabax63",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:EingangDomusAurea.jpg"},
+    evidence:{slug:"nero",name:"Nero",img:"/images/encyclopedia/nero.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nero_Glyptothek_Munich_321.jpg"}
+  },
+  "Nero did not die and would return": {
+    claim:{slug:"nero",name:"Nero",img:"/images/encyclopedia/nero.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nero_Glyptothek_Munich_321.jpg"},
+    evidence:{slug:"titus",name:"Titus",img:"/images/encyclopedia/titus.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Titus_Ny_Carlsberg_Glyptotek_IN3159.jpg"}
+  },
+  "Recorded history is a thousand years too long": {
+    evidence:{slug:"almagest",name:"Almagest",img:"/images/encyclopedia/almagest.jpg",artist:"Ptolemy",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Claudius_Ptolemaeus,_Almagestum,_1515.djvu"}
+  },
+  "An apple fell on Newton's head": {
+    claim:{slug:"isaac-newton",name:"Isaac Newton",img:"/images/encyclopedia/isaac-newton.jpg",artist:"Godfrey Kneller",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg"},
+    verdict:{slug:"principia-mathematica-newton",name:"Philosophiæ Naturalis Principia Mathematica",img:"/images/encyclopedia/principia-mathematica-newton.jpg",artist:"The original uploader was Zhaladshar at English Wikisource.",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Newton%27s_Principia_title_page.png"},
+    origins:{slug:"voltaire",name:"Voltaire",img:"/images/encyclopedia/voltaire.jpg",artist:"Nicolas de Largillière",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_mus%C3%A9e_Carnavalet_-_5_(cropped).jpg"}
+  },
+  "The Council of Nicaea chose the books of the Bible": {
+    claim:{slug:"constantine-i",name:"Constantine I",img:"/images/encyclopedia/constantine-i.jpg",artist:"Merulana",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Statua_di_Costantino_ai_musei_capitolini.jpg"},
+    evidence:{slug:"rufinus-of-aquileia",name:"Rufinus of Aquileia",img:"/images/encyclopedia/rufinus-of-aquileia.jpg",artist:"Bloemaert, Frederick (Bloemaert, Frederick) From: 1614— To: 1669",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Rufinus_Aquileiensis.jpg"},
+    inference:{slug:"jerome",name:"Jerome",img:"/images/encyclopedia/jerome.jpg",artist:"Matthias Stom",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:MatthiasStom-SaintJerome-Nantes.jpg"},
+    culture:{slug:"nicene-creed",name:"Nicene Creed",img:"/images/encyclopedia/nicene-creed.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nicaea_icon.jpg"}
+  },
+  "Ninjas were assassins dressed in black": {
+    origins:{slug:"samurai",name:"Samurai",img:"/images/encyclopedia/samurai.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Samurai_on_horseback0.jpg"},
+    evidence:{slug:"sawayama-castle",name:"Sawayama Castle",img:"/images/encyclopedia/sawayama-castle.jpg",artist:"投稿者がファイル作成",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sawayama-jyo01.jpg"}
+  },
+  "Ancient Greek and Roman statues were white": {
+    evidence:{slug:"parthenon",name:"Parthenon",img:"/images/encyclopedia/parthenon.jpg",artist:"Steve Swayne",licence:"CC BY 2.0",source:"https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"},
+    culture:{slug:"pompeii",name:"Pompeii",img:"/images/encyclopedia/pompeii.jpg",artist:"Carsten Steger",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Aerial_image_of_Pompeii_and_Mount_Vesuvius_(view_from_the_southeast).jpg"}
+  },
+  "Three centuries of the Middle Ages never happened": {
+    claim:{slug:"charlemagne",name:"Charlemagne",img:"/images/encyclopedia/charlemagne.jpg",artist:"Charlemagne. Autorité émettrice de monnaie indéterminé. Atelier monétaire. Émetteur",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg"},
+    verdict:{slug:"pope-gregory-xiii",name:"Pope Gregory XIII",img:"/images/encyclopedia/pope-gregory-xiii.jpg",artist:"Attributed to Bartolomeo Passarotti",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ritratto_di_Gregorio_XIII_-_Passarotti.jpg"},
+    origins:{slug:"pope-sylvester-ii",name:"Pope Sylvester II",img:"/images/encyclopedia/pope-sylvester-ii.jpg",artist:"Meister der Reichenauer Schule",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Meister_der_Reichenauer_Schule_002_(cropped).jpg"}
+  },
+  "Pocahontas saved John Smith for love": {
+    claim:{slug:"john-smith-explorer",name:"John Smith (explorer)",img:"/images/encyclopedia/john-smith-explorer.jpg",artist:"Book by Capt. John Smith, engraver uncertain",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Houghton_STC_22790_-_Generall_Historie_of_Virginia,_New_England,_and_the_Summer_Isles,_John_Smith.jpg"},
+    verdict:{slug:"pocahontas",name:"Pocahontas",img:"/images/encyclopedia/pocahontas.jpg",artist:"Simon van de Passe",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Pocahontas_by_Simon_van_de_Passe_(1616).png"},
+    evidence:{slug:"werowocomoco",name:"Werowocomoco",img:"/images/encyclopedia/werowocomoco.jpg",artist:"engraved by William Hole",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Powhatan_john_smith_map.jpg"}
+  },
+  "A woman once reigned as pope": {
+    origins:{slug:"pope-john-xii",name:"Pope John XII",img:"/images/encyclopedia/pope-john-xii.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Otto_I_begegnet_Papst_Johannes_XII_(cropped).jpg"}
+  },
+  "Others settled New Zealand before the Māori": {
+    verdict:{slug:"james-cook",name:"James Cook",img:"/images/encyclopedia/james-cook.jpg",artist:"Nathaniel Dance-Holland",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Captainjamescookportrait.jpg"},
+    culture:{slug:"treaty-of-waitangi",name:"Treaty of Waitangi",img:"/images/encyclopedia/treaty-of-waitangi.jpg",artist:"William Hobson, James Freeman, and James Busby (English version); Henry Williams and Edward Williams (Māori translation)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Treatyofwaitangi.jpg"}
+  },
+  "Prester John ruled a Christian kingdom in the East": {
+    verdict:{slug:"ong-khan",name:"Ong Khan",img:"/images/encyclopedia/ong-khan.jpg",artist:"Maître d'Egerton",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:WangKhan.JPG"},
+    origins:{slug:"manuel-i-komnenos",name:"Manuel I Komnenos",img:"/images/encyclopedia/manuel-i-komnenos.jpg",artist:"Uploader: Tokle",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Manuel_I_Comnenus.jpg"},
+    evidence:{slug:"pope-alexander-iii",name:"Pope Alexander III",img:"/images/encyclopedia/pope-alexander-iii.jpg",artist:"Possibly Matthew Paris",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Becket_bids_farewell_to_the_Pope_-_Becket_Leaves_(c.1220-1240),_f._1v_-_BL_Loan_MS_88_(cropped).jpg"}
+  },
+  "Richard III murdered the princes in the Tower": {
+    claim:{slug:"richard-iii-of-england",name:"Richard III of England",img:"/images/encyclopedia/richard-iii-of-england.jpg",artist:"Barthel ii",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Richard_III_portrait.jpg"},
+    origins:{slug:"thomas-more",name:"Thomas More",img:"/images/encyclopedia/thomas-more.jpg",artist:"Hans Holbein the Younger",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg"},
+    evidence:{slug:"henry-vii-of-england",name:"Henry VII of England",img:"/images/encyclopedia/henry-vii-of-england.jpg",artist:"anonymous",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Enrique_VII_de_Inglaterra,_por_un_artista_an%C3%B3nimo.jpg"},
+    culture:{slug:"richard-iii-play",name:"Richard III (play)",img:"/images/encyclopedia/richard-iii-play.jpg",artist:"William Hogarth",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:William_Hogarth_-_David_Garrick_as_Richard_III_-_Google_Art_Project.jpg"}
+  },
+  "Princip was eating a sandwich when he shot Franz Ferdinand": {
+    claim:{slug:"gavrilo-princip",name:"Gavrilo Princip",img:"/images/encyclopedia/gavrilo-princip.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Gavrilo_Princip,_cell,_headshot,_bw_(cropped).jpg"}
+  },
+  "The Priory of Sion guarded a secret bloodline": {
+    claim:{slug:"godfrey-of-bouillon",name:"Godfrey of Bouillon",img:"/images/encyclopedia/godfrey-of-bouillon.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Godfrey_of_Bouillon_(cropped).jpg"}
+  },
+  "The Protocols of the Elders of Zion": {
+    evidence:{slug:"niccolo-machiavelli",name:"Niccolò Machiavelli",img:"/images/encyclopedia/niccolo-machiavelli.jpg",artist:"Santi di Tito",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg"},
+    culture:{slug:"henry-ford",name:"Henry Ford",img:"/images/encyclopedia/henry-ford.jpg",artist:"Fred Hartsook",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Henry_ford_1919.jpg"}
+  },
+  "The pyramids were built by slaves": {
+    origins:{slug:"herodotus",name:"Herodotus",img:"/images/encyclopedia/herodotus.jpg",artist:"",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg"},
+    evidence:{slug:"sneferu",name:"Sneferu",img:"/images/encyclopedia/sneferu.jpg",artist:"Richard Mortel",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Sneferu_portrait,_Cairo_Museum.jpg"}
+  },
+  "The Queen of Sheba was a historical queen": {
+    claim:{slug:"great-zimbabwe",name:"Great Zimbabwe",img:"/images/encyclopedia/great-zimbabwe.jpg",artist:"Andrew Moore from Johannesburg, South Africa",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg"},
+    origins:{slug:"josephus",name:"Josephus",img:"/images/encyclopedia/josephus.jpg",artist:"Scan by NYPL",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Joseph,_son_of_Gorian,_called_Flavius_Josephus_(cropped).jpg"},
+    evidence:{slug:"awwam-temple",name:"Awwam Temple",img:"/images/encyclopedia/awwam-temple.jpg",artist:"Marib Governorate",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Awwam_Temple.jpg"}
+  },
+  "Rani Padmini was a historical queen": {
+    claim:{slug:"padmini",name:"Padmini",img:"/images/encyclopedia/padmini.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:22Princess_Padmavati_ca._1765_Biblioth%C3%A8que_nationale_de_France,_Paris.jpg"},
+    verdict:{slug:"alauddin-khalji",name:"Alauddin Khalji",img:"/images/encyclopedia/alauddin-khalji.jpg",artist:"14th century author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:The_Execution_of_Jalal-al-Din_Firuzshah_II_(r1290-96),_Jami_al-Tawarikh_(Alauddin_Khalji_detail).jpg"},
+    origins:{slug:"malik-muhammad-jayasi",name:"Malik Muhammad Jayasi",img:"/images/encyclopedia/malik-muhammad-jayasi.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Queen_Nagamati_talks_to_her_parrot,_Padmavat,_c1750.jpg"},
+    evidence:{slug:"amir-khusrau",name:"Amir Khusrau",img:"/images/encyclopedia/amir-khusrau.jpg",artist:"Anonymous artist from Bokhara",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Amir_Khusro.jpg"},
+    culture:{slug:"chittor-fort",name:"Chittor Fort",img:"/images/encyclopedia/chittor-fort.jpg",artist:"Ssjoshi111",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Chittorgarh_fort.JPG"}
+  },
+  "Robin Hood was a real outlaw": {
+    claim:{slug:"robin-hood",name:"Robin Hood",img:"/images/encyclopedia/robin-hood.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Robin_Hood_on_a_Horse.jpg"},
+    origins:{slug:"richard-i-of-england",name:"Richard I of England",img:"/images/encyclopedia/richard-i-of-england.jpg",artist:"Adam Bishop",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Church_of_Fontevraud_Abbey_Richard_I_effigy.jpg"},
+    culture:{slug:"walter-scott",name:"Walter Scott",img:"/images/encyclopedia/walter-scott.jpg",artist:"Henry Raeburn",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sir_Henry_Raeburn_-_Portrait_of_Sir_Walter_Scott.jpg"}
+  },
+  "The Romans saluted with an outstretched arm": {
+    origins:{slug:"jacques-louis-david",name:"Jacques-Louis David",img:"/images/encyclopedia/jacques-louis-david.jpg",artist:"Jacques-Louis David",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:David_Self_Portrait.jpg"},
+    evidence:{slug:"arch-of-titus",name:"Arch of Titus",img:"/images/encyclopedia/arch-of-titus.jpg",artist:"Jebulon",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Arch_Titus,_Forum_Romanum,_Rome,_Italy.jpg"}
+  },
+  "Rosa Parks sat in the white section of the bus": {
+    claim:{slug:"rosa-parks",name:"Rosa Parks",img:"/images/encyclopedia/rosa-parks.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Rosa_Parks,_November_1956_(cropped).jpg"},
+    evidence:{slug:"naacp",name:"National Association for the Advancement of Colored People",img:"/images/encyclopedia/naacp.jpg",artist:"New York World-Telegram and the Sun staff photographer: Al Ravenna",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:NAACP_leaders_with_poster_NYWTS.jpg"}
+  },
+  "The Salem witches were burned at the stake": {
+    evidence:{slug:"william-phips",name:"William Phips",img:"/images/encyclopedia/william-phips.jpg",artist:"Gertrude Stein",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_William_Phipps,_ca._1691.jpg"}
+  },
+  "The Romans sowed salt over Carthage": {
+    claim:{slug:"scipio-aemilianus",name:"Scipio Aemilianus",img:"/images/encyclopedia/scipio-aemilianus.jpg",artist:"Carole Raddato from FRANKFURT, Germany",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Bronze_statue_of_a_Hellenistic_prince,_1st_half_of_2nd_century_BC,_found_on_the_Quirinal_in_Rome,_Palazzo_Massimo_alle_Terme,_Rome_(31479801364).jpg"},
+    origins:{slug:"pope-boniface-viii",name:"Pope Boniface VIII",img:"/images/encyclopedia/pope-boniface-viii.jpg",artist:"Giotto",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Giotto_-_Bonifatius_VIII_(cropped).jpg"}
+  },
+  "Someone else wrote Shakespeare's plays": {
+    claim:{slug:"william-shakespeare",name:"William Shakespeare",img:"/images/encyclopedia/william-shakespeare.jpg",artist:"Attributed to John Taylor",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg"},
+    evidence:{slug:"ben-jonson",name:"Ben Jonson",img:"/images/encyclopedia/ben-jonson.jpg",artist:"George Vertue / After Gerard van Honthorst",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ben_Jonson_by_George_Vertue_1730.jpg"},
+    culture:{slug:"francis-bacon",name:"Francis Bacon",img:"/images/encyclopedia/francis-bacon.jpg",artist:"Paul van Somer I / Formerly attributed to Frans Pourbus the Younger",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Somer_Francis_Bacon.jpg"}
+  },
+  "The Spanish flu began in Spain": {
+    claim:{slug:"spanish-flu",name:"Spanish flu",img:"/images/encyclopedia/spanish-flu.jpg",artist:"Otis Historical Archives, National Museum of Health and Medicine",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Emergency_hospital_during_Influenza_epidemic,_Camp_Funston,_Kansas_-_NCP_1603.jpg"}
+  },
+  "Napoleon's soldiers shot off the Sphinx's nose": {
+    claim:{slug:"great-sphinx-of-giza",name:"Great Sphinx of Giza",img:"/images/encyclopedia/great-sphinx-of-giza.jpg",artist:"Hesham Ebaid",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg"},
+    verdict:{slug:"napoleon",name:"Napoleon",img:"/images/encyclopedia/napoleon.jpg",artist:"Jacques-Louis David",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"},
+    origins:{slug:"mamluk",name:"Mamluk",img:"/images/encyclopedia/mamluk.jpg",artist:"Daniel Hopfer",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Three_Mamelukes_with_lances_on_horseback.jpg"}
+  },
+  "The Sphinx is thousands of years older than Egypt": {
+    claim:{slug:"great-sphinx-of-giza",name:"Great Sphinx of Giza",img:"/images/encyclopedia/great-sphinx-of-giza.jpg",artist:"Hesham Ebaid",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg"},
+    verdict:{slug:"khafre",name:"Khafre",img:"/images/encyclopedia/khafre.jpg",artist:"José-Manuel Benito",licence:"CC BY-SA 2.5",source:"https://commons.wikimedia.org/wiki/File:Khafra_-_Quefr%C3%A9n.jpg"}
+  },
+  "Shah Jahan cut off the hands of the Taj Mahal's builders": {
+    claim:{slug:"taj-mahal",name:"Taj Mahal",img:"/images/encyclopedia/taj-mahal.jpg",artist:"Yann; edited by Jim Carter",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"},
+    verdict:{slug:"shah-jahan",name:"Shah Jahan",img:"/images/encyclopedia/shah-jahan.jpg",artist:"Bichitr",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:%27Jujhar_Singh_Bundela_Kneels_in_Submission_to_Shah_Jahan%27,_painted_by_Bichitr,_c._1630,_Chester_Beatty_Library_(cropped2).jpg"},
+    origins:{slug:"lord-william-bentinck",name:"Lord William Bentinck",img:"/images/encyclopedia/lord-william-bentinck.jpg",artist:"Based on painting by Sir T. Lawrence (1769 – 1s830)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Bentinck_william.png"}
+  },
+  "Only three hundred Spartans fought at Thermopylae": {
+    claim:{slug:"xerxes-i",name:"Xerxes I",img:"/images/encyclopedia/xerxes-i.jpg",artist:"Darafsh",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:National_Museum_of_Iran_Darafsh_(785).JPG"},
+    verdict:{slug:"herodotus",name:"Herodotus",img:"/images/encyclopedia/herodotus.jpg",artist:"",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg"},
+    origins:{slug:"simonides-of-ceos",name:"Simonides of Ceos",img:"/images/encyclopedia/simonides-of-ceos.jpg",artist:"Michel Wolgemut, Wilhelm Pleydenwurff; Text: Hartmann Schedel",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_f_60r_3.png"},
+    evidence:{slug:"serpent-column",name:"Serpent Column",img:"/images/encyclopedia/serpent-column.jpg",artist:"Apaleutos25",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:The_Serpent_Column.jpg"},
+    culture:{slug:"battle-of-thermopylae",name:"Battle of Thermopylae",img:"/images/encyclopedia/battle-of-thermopylae.jpg",artist:"Jacques-Louis David",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:L%C3%A9onidas_aux_Thermopyles_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3690_;_L_3711.jpg"}
+  },
+  "Three kings visited the infant Jesus": {
+    verdict:{slug:"gospel-of-luke",name:"Gospel of Luke",img:"/images/encyclopedia/gospel-of-luke.jpg",artist:"Unknown artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Luke_13.29-35_and_14.10_(CBL_BP_I,_f.15r).jpg"},
+    origins:{slug:"didyma",name:"Didyma",img:"/images/encyclopedia/didyma.jpg",artist:"AlexanderVanLoon",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Didymaion_front_AvL.JPG"},
+    evidence:{slug:"tiridates-i-of-armenia",name:"Tiridates I of Armenia",img:"/images/encyclopedia/tiridates-i-of-armenia.jpg",artist:"Panos Terlemezyan",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:%D5%8F%D6%80%D5%A4%D5%A1%D5%BF_%D4%B1_%D5%A9%D5%A1%D5%A3%D5%A1%D5%BE%D5%B8%D6%80._%D5%A8%D5%B6%D5%A4%D6%85%D6%80%D5%AB%D5%B6%D5%A1%D5%AF%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6_%D6%84%D5%A1%D5%B6%D5%A4%D5%A1%D5%AF%D5%AB%D6%81.jpg"},
+    culture:{slug:"scrovegni-chapel",name:"Scrovegni Chapel",img:"/images/encyclopedia/scrovegni-chapel.jpg",artist:"Zairon",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Padova_Cappella_degli_Scrovegni_Innen_Langhaus_West_5.jpg"}
+  },
+  "The Thugs were a cult of ritual stranglers": {
+    origins:{slug:"aurangzeb",name:"Aurangzeb",img:"/images/encyclopedia/aurangzeb.jpg",artist:"Cordanrad; derivative work by Rani nurmai",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Aurangzeb-portrait.jpg"}
+  },
+  "The Tigris ran black with the ink of Baghdad's books": {
+    claim:{slug:"house-of-wisdom",name:"House of Wisdom",img:"/images/encyclopedia/house-of-wisdom.jpg",artist:"Zereshk",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Maqamat_hariri.jpg"},
+    verdict:{slug:"al-mustasim",name:"al-Musta'sim",img:"/images/encyclopedia/al-mustasim.jpg",artist:"DrFO.Jr.Tn",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Dinar_Abbasside_-_al-Musta%27sim_bi-llah_-_641_AH_(cropped).jpg"},
+    evidence:{slug:"timur",name:"Timur",img:"/images/encyclopedia/timur.jpg",artist:"shakko",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Timur_reconstruction03.jpg"}
+  },
+  "The Trojan War really happened": {
+    claim:{slug:"troy",name:"Troy",img:"/images/encyclopedia/troy.jpg",artist:"CherryX",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Walls_of_Troy_(2).jpg"},
+    evidence:{slug:"knossos",name:"Knossos",img:"/images/encyclopedia/knossos.jpg",artist:"Bernard Gagnon",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Knossos_-_North_Portico_02.jpg"},
+    inference:{slug:"homer",name:"Homer",img:"/images/encyclopedia/homer.jpg",artist:"Photograph by Mike Peel (www.mikepeel.net).",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Homer_At_the_British_Museum_2024_(3x4_cropped).jpg"}
+  },
+  "Columbus was the first European in the Americas": {
+    claim:{slug:"christopher-columbus",name:"Christopher Columbus",img:"/images/encyclopedia/christopher-columbus.jpg",artist:"Sebastiano del Piombo",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg"},
+    verdict:{slug:"lanse-aux-meadows",name:"L'Anse aux Meadows",img:"/images/encyclopedia/lanse-aux-meadows.jpg",artist:"Dylan Kereluk from White Rock, Canada",licence:"CC BY 2.0",source:"https://commons.wikimedia.org/wiki/File:Authentic_Viking_recreation.jpg"},
+    origins:{slug:"adam-of-bremen",name:"Adam of Bremen",img:"/images/encyclopedia/adam-of-bremen.jpg",artist:"Adam of Bremen († 1081/1085)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Utdrag_ur_Gesta_Hammaburgensis_ecclesiae_pontificum.jpg"},
+    culture:{slug:"leif-erikson",name:"Leif Erikson",img:"/images/encyclopedia/leif-erikson.jpg",artist:"Sculptor Daniels, John K. 1875-1978 Photo: Sharon Mollerus",licence:"CC BY 2.0",source:"https://commons.wikimedia.org/wiki/File:Leif_Erikson_Statue,_Duluth_(15290644106).jpg"}
+  },
+  "Romans vomited in a vomitorium to keep feasting": {
+    evidence:{slug:"colosseum",name:"Colosseum",img:"/images/encyclopedia/colosseum.jpg",artist:"FeaturedPics",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"}
+  },
+  "The War of the Worlds broadcast caused a mass panic": {
+    claim:{slug:"h-g-wells",name:"H. G. Wells",img:"/images/encyclopedia/h-g-wells.jpg",artist:"George Charles Beresford",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:H.G._Wells_by_Beresford.jpg"}
+  },
+  "George Washington had wooden teeth": {
+    claim:{slug:"george-washington",name:"George Washington",img:"/images/encyclopedia/george-washington.jpg",artist:"Gilbert Stuart",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"}
+  },
+  "William Tell shot the apple from his son's head": {
+    claim:{slug:"william-tell",name:"William Tell",img:"/images/encyclopedia/william-tell.jpg",artist:"Hans Sandreuter; photograph: Roland zh",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Landesmuseum_Z%C3%BCrich_2010-09-20_14-38-14_ShiftN.jpg"},
+    evidence:{slug:"saxo-grammaticus",name:"Saxo Grammaticus",img:"/images/encyclopedia/saxo-grammaticus.jpg",artist:"Louis Moe",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Saxo_Grammaticus.jpg"}
+  },
+  "The Chinese reached America in 1421": {
+    claim:{slug:"zheng-he",name:"Zheng He",img:"/images/encyclopedia/zheng-he.jpg",artist:"Marcin Konsek",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:2016_Malakka,_Stadhuys_(09).jpg"},
+    verdict:{slug:"prince-henry-the-navigator",name:"Prince Henry the Navigator",img:"/images/encyclopedia/prince-henry-the-navigator.jpg",artist:"Nuno Gonçalves",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Henry_the_Navigator1.jpg"}
+  },
+  "Angels and Demons": {
+    sources:{slug:"thomas-aquinas",name:"Thomas Aquinas",img:"/images/encyclopedia/thomas-aquinas.jpg",artist:"Carlo Crivelli",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg"},
+    heroes:{slug:"harut-and-marut",name:"Harut and Marut",img:"/images/encyclopedia/harut-and-marut.jpg",artist:"Zakariya al-Qazwini",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Muhammad_ibn_Muhammad_Shakir_Ruzmah-'i_Nathani_-_The_Angels_Harut_and_Marut_Hanging_as_a_Punishment_for_Being_Critical_of_Adam?s_Fall_-_Walters_W65952B_-_Cropped.jpg"}
+  },
+  "Armenian and Georgian mythology": {
+    sources:{slug:"mithra",name:"Mithra",img:"/images/encyclopedia/mithra.jpg",artist:"Philippe Chavin",licence:"CC BY 2.5",source:"https://commons.wikimedia.org/wiki/File:Taq-e_Bostan_-_High-relief_of_Ardeshir_II_investiture.jpg"},
+    pantheon:{slug:"ahura-mazda",name:"Ahura Mazda",img:"/images/encyclopedia/ahura-mazda.jpg",artist:"Derfash Kaviani (درفش کاویانی)",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:Naqshe_Rostam_Darafsh_Ordibehesht_93_(35).JPG"},
+    heroes:{slug:"ara-the-handsome",name:"Ara the Handsome",img:"/images/encyclopedia/ara-the-handsome.jpg",artist:"Zabelle C. Boyajian",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Ara_and_Semiramis_Boyajian.jpg"}
+  },
+  "Aztec mythology": {
+    sources:{slug:"bernardino-de-sahagun",name:"Bernardino de Sahagún",img:"/images/encyclopedia/bernardino-de-sahagun.jpg",artist:"Unknown author",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Bernardino_de_Sahag%C3%BAn_(2).jpg"},
+    cosmos:{slug:"quetzalcoatl",name:"Quetzalcoatl",img:"/images/encyclopedia/quetzalcoatl.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Quetzalc%C3%B3atl_como_la_serpiente_emplumada_y_el_dios_del_viento_Eh%C3%A9catl,_en_el_folio_19.jpg"},
+    pantheon:{slug:"xipe-totec",name:"Xipe Totec",img:"/images/encyclopedia/xipe-totec.jpg",artist:"Katepanomegas",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:Xipe-totec.svg"},
+    heroes:{slug:"huitzilopochtli",name:"Huitzilopochtli",img:"/images/encyclopedia/huitzilopochtli.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Huitzilopochtli_telleriano.jpg"},
+    stories:{slug:"tecciztecatl",name:"Tēcciztēcatl",img:"/images/encyclopedia/tecciztecatl.jpg",artist:"Unknown author Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Tecciztecatl.jpg"},
+    legacy:{slug:"tlaloc",name:"Tlaloc",img:"/images/encyclopedia/tlaloc.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Tlaloc_glyph.svg"}
+  },
+  "Baltic mythology": {
+    heroes:{slug:"gediminas",name:"Gediminas",img:"/images/encyclopedia/gediminas.jpg",artist:"Alessandro Guagnini",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Giedzimin._%D0%93%D0%B5%D0%B4%D0%B7%D1%96%D0%BC%D1%96%D0%BD_(A._Guagnini,_1578).jpg"}
+  },
+  "Basque mythology": {
+    sources:{slug:"strabo",name:"Strabo",img:"/images/encyclopedia/strabo.jpg",artist:"André Thévet",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Strabo.jpg"}
+  },
+  "Berber and North African mythology": {
+    sources:{slug:"herodotus",name:"Herodotus",img:"/images/encyclopedia/herodotus.jpg",artist:"",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg"},
+    pantheon:{slug:"baal-hammon",name:"Baal Hammon",img:"/images/encyclopedia/baal-hammon.jpg",artist:"",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Terracotta_statue_of_Baal-Hammon_on_a_throne_AvL.JPG"},
+    stories:{slug:"athena",name:"Athena",img:"/images/encyclopedia/athena.jpg",artist:"Jastrow",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Mattei_Athena_Louvre_Ma530_n2.jpg"},
+    legacy:{slug:"medracen",name:"Medracen",img:"/images/encyclopedia/medracen.jpg",artist:"Credits to Zakaria Mimouni / Wikimedia Commons Algerian Wikimedians User Group",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-1.JPG"}
+  },
+  "Buddhist mythology": {
+    sources:{slug:"ashoka",name:"Ashoka",img:"/images/encyclopedia/ashoka.jpg",artist:"Photo Dharma from Sadao, Thailand",licence:"CC BY 2.0",source:"https://commons.wikimedia.org/wiki/File:Ashoka%27s_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg"},
+    pantheon:{slug:"indra",name:"Indra",img:"/images/encyclopedia/indra.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Indra,_Chief_of_the_Gods_LACMA_M.69.13.4_(1_of_5).jpg"},
+    heroes:{slug:"yasodhara",name:"Yaśodharā",img:"/images/encyclopedia/yasodhara.jpg",artist:"Photo Dharma from Sadao, Thailand",licence:"CC BY 2.0",source:"https://commons.wikimedia.org/wiki/File:Yasodhara.jpg"},
+    stories:{slug:"maitreya",name:"Maitreya",img:"/images/encyclopedia/maitreya.jpg",artist:"Metropolitan Museum of Art, New York (Public Domain)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Standing_Bodhisattva_Maitreya_(Buddha_of_the_Future).jpg"},
+    legacy:{slug:"borobudur",name:"Borobudur",img:"/images/encyclopedia/borobudur.jpg",artist:"Heri nugroho",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Pradaksina.jpg"}
+  },
+  "Canaanite and Ugaritic mythology": {
+    sources:{slug:"baal",name:"Baal",img:"/images/encyclopedia/baal.jpg",artist:"Jastrow",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Baal_thunderbolt_Louvre_AO15775.jpg"},
+    cosmos:{slug:"melqart",name:"Melqart",img:"/images/encyclopedia/melqart.jpg",artist:"Sailko",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:Testa_di_herakles-melqart,_500-480_ac_ca,_da_cipro.jpg"},
+    pantheon:{slug:"asherah",name:"Asherah",img:"/images/encyclopedia/asherah.jpg",artist:"Hanay",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Hecht_Museum,_Israel_%E2%80%93_figurines_010.JPG"},
+    stories:{slug:"athtar",name:"Athtar",img:"/images/encyclopedia/athtar.jpg",artist:"Anonymous (South Arabia)Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:South_Arabian_-_Fragment_of_a_Frieze_with_an_Ibex_and_Oryxes_-_Walters_2138.jpg"},
+    legacy:{slug:"teshub",name:"Teshub",img:"/images/encyclopedia/teshub.jpg",artist:"Bernard Gagnon",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Chamber_A,_Yazilikaya_06.jpg"}
+  },
+  "Celtic mythology": {
+    sources:{slug:"julius-caesar",name:"Julius Caesar",img:"/images/encyclopedia/julius-caesar.jpg",artist:"Ángel M. Felicísimo from Mérida, España",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg"},
+    heroes:{slug:"fionn-mac-cumhaill",name:"Fionn mac Cumhaill",img:"/images/encyclopedia/fionn-mac-cumhaill.jpg",artist:"Stephen Reid",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Finn_Mccool_Comes_to_Aid_the_Fianna.png"},
+    stories:{slug:"tuatha-de-danann",name:"Tuatha Dé Danann",img:"/images/encyclopedia/tuatha-de-danann.jpg",artist:"John Duncan",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Riders_of_th_Sidhe_(big).jpg"}
+  },
+  "Chinese mythology": {
+    sources:{slug:"chu-ci",name:"Chu Ci",img:"/images/encyclopedia/chu-ci.jpg",artist:"Chen Hongshou",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Qu_Yuan_Sang_while_Walking.jpg"},
+    pantheon:{slug:"jade-emperor",name:"Jade Emperor",img:"/images/encyclopedia/jade-emperor.jpg",artist:"Unknow (Ming Dynasty)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:玉皇大帝畫像.jpg"},
+    stories:{slug:"wu-gang",name:"Wu Gang",img:"/images/encyclopedia/wu-gang.jpg",artist:"Yoshitoshi",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Yoshitoshi_-_100_Aspects_of_the_Moon_-_26.jpg"}
+  },
+  "Egyptian mythology": {
+    heroes:{slug:"imhotep",name:"Imhotep",img:"/images/encyclopedia/imhotep.jpg",artist:"",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Imhotep,_donated_by_Padisu_MET_DP164134.jpg"}
+  },
+  "Etruscan mythology": {
+    sources:{slug:"pyrgi",name:"Pyrgi",img:"/images/encyclopedia/pyrgi.jpg",artist:"Rjdeadly",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Pyrgi_sanctuary.png"},
+    cosmos:{slug:"hades",name:"Hades",img:"/images/encyclopedia/hades.jpg",artist:"Template:Peintre Codrus",licence:"CC BY 2.5",source:"https://commons.wikimedia.org/wiki/File:Persephone_Hades_BM_Vase_E82_(cropped).jpg"},
+    stories:{slug:"dionysus",name:"Dionysus",img:"/images/encyclopedia/dionysus.jpg",artist:"Marie-Lan Nguyen",licence:"CC BY 2.5",source:"https://commons.wikimedia.org/wiki/File:Dionysos_Louvre_Ma87_n2.jpg"}
+  },
+  "Finnish and Finnic mythology": {
+    sources:{slug:"elias-lonnrot",name:"Elias Lönnrot",img:"/images/encyclopedia/elias-lonnrot.jpg",artist:"unknwon; derivative work by Bff",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Elias_L%C3%B6nnrot_portrait-2.jpg"},
+    cosmos:{slug:"kalevala",name:"Kalevala",img:"/images/encyclopedia/kalevala.jpg",artist:"Elias Lönnrot",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Kalevala1.jpg"}
+  },
+  "Gnostic mythology": {
+    sources:{slug:"nag-hammadi-library",name:"Nag Hammadi library",img:"/images/encyclopedia/nag-hammadi-library.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:El_Evangelio_de_Tomás-Gospel_of_Thomas-_Codex_II_Manuscritos_de_Nag_Hammadi-The_Nag_Hammadi_manuscripts.png"}
+  },
+  "Greek mythology": {
+    sources:{slug:"heracles",name:"Heracles",img:"/images/encyclopedia/heracles.jpg",artist:"Glycon of Athens (copy), Lysippos (original type)",licence:"CC BY 2.5",source:"https://commons.wikimedia.org/wiki/File:Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg"},
+    cosmos:{slug:"eros",name:"Eros",img:"/images/encyclopedia/eros.jpg",artist:"Miguel Hermoso Cuesta",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Eros_Farnese_N%C3%A1poles_05.jpg"},
+    pantheon:{slug:"zeus",name:"Zeus",img:"/images/encyclopedia/zeus.jpg",artist:"Unknown artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Zeus_Otricoli_Pio-Clementino_Inv257.jpg"},
+    heroes:{slug:"argo",name:"Argo",img:"/images/encyclopedia/argo.jpg",artist:"Konstantinos Volanakis",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Constantine_Volanakis_Argo.jpg"},
+    stories:{slug:"aphrodite",name:"Aphrodite",img:"/images/encyclopedia/aphrodite.jpg",artist:"Copy of Praxiteles; restorer: Ippolito Buzzi (Italian, 1562–1634)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Cnidus_Aphrodite_Altemps_Inv8619.jpg"},
+    legacy:{slug:"apollo",name:"Apollo",img:"/images/encyclopedia/apollo.jpg",artist:"Dennis G. Jarvis",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Italy-3104_-_Apollo_(5378415112).jpg"}
+  },
+  "Hindu mythology": {
+    sources:{slug:"vedas",name:"Vedas",img:"/images/encyclopedia/vedas.jpg",artist:"Ms Sarah Welch",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:1500-1200_BCE_Rigveda,_manuscript_page_sample_i,_Mandala_1,_Hymn_1_(Sukta_1),_Adhyaya_1,_lines_1.1.1_to_1.1.9,_Sanskrit,_Devanagari.jpg"},
+    cosmos:{slug:"vishnu",name:"Vishnu",img:"/images/encyclopedia/vishnu.jpg",artist:"Manaku of Guler",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Vishnu_from_Gita_Govinda.jpg"},
+    pantheon:{slug:"indra",name:"Indra",img:"/images/encyclopedia/indra.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Indra,_Chief_of_the_Gods_LACMA_M.69.13.4_(1_of_5).jpg"},
+    heroes:{slug:"rama",name:"Rama",img:"/images/encyclopedia/rama.jpg",artist:"Gita Press Gorakhpur",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Rama_in_Adhyatma_Ramayana.jpg"},
+    stories:{slug:"sita",name:"Sita",img:"/images/encyclopedia/sita.jpg",artist:"Ravi Varma Press",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Sita_in_exile.jpg"},
+    legacy:{slug:"krishna",name:"Krishna",img:"/images/encyclopedia/krishna.jpg",artist:"Miskin",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Krishna_Holds_Up_Mount_Govardhan_(MET_70694)_cropped.png"}
+  },
+  "Hittite and Hurrian mythology": {
+    cosmos:{slug:"catalhoyuk",name:"Çatalhöyük",img:"/images/encyclopedia/catalhoyuk.jpg",artist:"Murat Özsoy 1958",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Çatalhöyük,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg"},
+    pantheon:{slug:"tarhunt",name:"Tarhunt",img:"/images/encyclopedia/tarhunt.jpg",artist:"Verity Cridland",licence:"CC BY 2.0",source:"https://commons.wikimedia.org/wiki/File:Hetite_God_in_Aleppo.jpg"},
+    heroes:{slug:"indra",name:"Indra",img:"/images/encyclopedia/indra.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Indra,_Chief_of_the_Gods_LACMA_M.69.13.4_(1_of_5).jpg"}
+  },
+  "Iberian and Lusitanian religion": {
+    legacy:{slug:"bandua",name:"Bandua",img:"/images/encyclopedia/bandua.jpg",artist:"Lanobriga",licence:"CC BY-SA 2.5 es",source:"https://commons.wikimedia.org/wiki/File:Ara_de_Eiras.JPG"}
+  },
+  "Inca and Andean mythology": {
+    sources:{slug:"francisco-pizarro",name:"Francisco Pizarro",img:"/images/encyclopedia/francisco-pizarro.jpg",artist:"Amable-Paul Coutan",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_Francisco_Pizarro.jpg"},
+    cosmos:{slug:"viracocha",name:"Viracocha",img:"/images/encyclopedia/viracocha.jpg",artist:"Charles Wiener",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:2Wiener-Tintin-Dieu_Soleil.jpg"},
+    pantheon:{slug:"inti",name:"Inti",img:"/images/encyclopedia/inti.jpg",artist:"Felipe Guaman Poma de Ayala",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:C%C3%A1pac_Inti_Raimi.jpg"},
+    heroes:{slug:"mama-ocllo",name:"Mama Ocllo",img:"/images/encyclopedia/mama-ocllo.jpg",artist:"anonymous",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Mama_Ocllo,_Peru,_circa_1840,_San_Antonio_Museum_of_Art.jpg"},
+    legacy:{slug:"coricancha",name:"Coricancha",img:"/images/encyclopedia/coricancha.jpg",artist:"Diego Delso",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Coricancha,_Cusco,_Per%C3%BA,_2015-07-31,_DD_68.JPG"}
+  },
+  "Italic religion": {
+    sources:{slug:"iguvine-tablets",name:"Iguvine Tablets",img:"/images/encyclopedia/iguvine-tablets.jpg",artist:"Sailko",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:Tavole_iguvine,_in_lingua_umbra_III-I_secolo_ac._ca.,_00.JPG"},
+    stories:{slug:"minerva",name:"Minerva",img:"/images/encyclopedia/minerva.jpg",artist:"AlMare",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Herculaneum_Collegio_degli_Augustali_Ercole_sull%27Olimpo_(cropped).jpg"}
+  },
+  "Jain mythology": {
+    pantheon:{slug:"jinasena",name:"Jinasena",img:"/images/encyclopedia/jinasena.jpg",artist:"जैन",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Digambar.jpg"}
+  },
+  "Japanese mythology": {
+    sources:{slug:"kojiki",name:"Kojiki",img:"/images/encyclopedia/kojiki.jpg",artist:"Ken'yu (賢瑜), Koten Hozonkai (古典保存会)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Shinpukuji-bon_Kojiki_(%E7%9C%9F%E7%A6%8F%E5%AF%BA%E6%9C%AC%E5%8F%A4%E4%BA%8B%E8%A8%98).png"},
+    cosmos:{slug:"nihon-shoki",name:"Nihon Shoki",img:"/images/encyclopedia/nihon-shoki.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nihonshoki_tanaka_version.jpg"},
+    pantheon:{slug:"amaterasu",name:"Amaterasu",img:"/images/encyclopedia/amaterasu.jpg",artist:"Utagawa Kunisada (歌川国貞; b. 1786, d. 1865)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Amaterasu_cave_crop.jpg"},
+    heroes:{slug:"yamato-takeru",name:"Yamato Takeru",img:"/images/encyclopedia/yamato-takeru.jpg",artist:"Takahashi Yuichi",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Yamato_Takeru_by_Takahashi_Yuichi_(Geidai_Museum).jpg"},
+    stories:{slug:"yamata-no-orochi",name:"Yamata no Orochi",img:"/images/encyclopedia/yamata-no-orochi.jpg",artist:"Torii Kiyomasu II",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Susano-o_no_Mikoto_Killing_the_Eight-headed_Dragon.jpg"},
+    legacy:{slug:"urashima-taro",name:"Urashima Tarō",img:"/images/encyclopedia/urashima-taro.jpg",artist:"Matsuki Heikichi, aka Matsuki Tōkō ( 松木東江 1836 - 1 Jul 1891",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Matsuki_Heikichi(1899)-Urashima-p04.jpg"}
+  },
+  "Korean mythology": {
+    sources:{slug:"gwanggaeto-stele",name:"Gwanggaeto Stele",img:"/images/encyclopedia/gwanggaeto-stele.jpg",artist:"Yumeto",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:20230605_Stela_for_Gwanggaeto.jpg"},
+    cosmos:{slug:"maitreya",name:"Maitreya",img:"/images/encyclopedia/maitreya.jpg",artist:"Metropolitan Museum of Art, New York (Public Domain)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Standing_Bodhisattva_Maitreya_(Buddha_of_the_Future).jpg"},
+    pantheon:{slug:"princess-bari",name:"Princess Bari",img:"/images/encyclopedia/princess-bari.jpg",artist:"Unknown, either a Korean shaman or a painter requisitioned by a shaman. Probably eighteenth century according to museum exhibit.",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Princess_Bari_holding_the_flower_of_resurrection.jpg"}
+  },
+  "Maya mythology": {
+    sources:{slug:"diego-de-landa",name:"Diego de Landa",img:"/images/encyclopedia/diego-de-landa.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Diego_de_Landa.jpg"},
+    cosmos:{slug:"chaac",name:"Chaac",img:"/images/encyclopedia/chaac.jpg",artist:"Cultura Maya",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Chac_c%C3%B3dice_maya.jpg"},
+    pantheon:{slug:"itzamna",name:"Itzamna",img:"/images/encyclopedia/itzamna.jpg",artist:"unknown Maya artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:God_D_Itzamna.jpg"},
+    heroes:{slug:"vucub-caquix",name:"Vucub Caquix",img:"/images/encyclopedia/vucub-caquix.jpg",artist:"Siyajkak",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Izapa_stela25.JPG"},
+    stories:{slug:"popol-vuh",name:"Popol Vuh",img:"/images/encyclopedia/popol-vuh.jpg",artist:"Francisco Ximénez",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Popol_vuh.jpg"}
+  },
+  "Melanesian and Micronesian mythology": {
+    pantheon:{slug:"tagaloa",name:"Tagaloa",img:"/images/encyclopedia/tagaloa.jpg",artist:"Stuartyeates",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Paula_Schaafhausen.JPG"}
+  },
+  "Mesopotamian mythology": {
+    sources:{slug:"ningirsu",name:"Ningirsu",img:"/images/encyclopedia/ningirsu.jpg",artist:"Unknown artist",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Stele_of_Vultures_detail_01_reverse.jpg"},
+    cosmos:{slug:"marduk",name:"Marduk",img:"/images/encyclopedia/marduk.jpg",artist:"Franz Heinrich Weißbach",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Marduk_and_pet.svg"},
+    pantheon:{slug:"enlil",name:"Enlil",img:"/images/encyclopedia/enlil.jpg",artist:"Osama Shukir Muhammed Amin FRCP(Glasg)",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:God_Enlil,_seated,_from_Nippur,_Iraq._1800-1600_BCE._Iraq_Museum.jpg"},
+    heroes:{slug:"enki",name:"Enki",img:"/images/encyclopedia/enki.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Enki(Ea).jpg"},
+    stories:{slug:"gilgamesh",name:"Gilgamesh",img:"/images/encyclopedia/gilgamesh.jpg",artist:"Unknown artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Hero_lion_Dur-Sharrukin_Louvre_AO19862.jpg"}
+  },
+  "Mythologies of Southeast Asia": {
+    legacy:{slug:"mindon-min",name:"Mindon Min",img:"/images/encyclopedia/mindon-min.jpg",artist:"Ekyaw",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:-Mindon_Min-2.JPG"}
+  },
+  "Native North American mythologies": {
+    heroes:{slug:"glooscap",name:"Glooscap",img:"/images/encyclopedia/glooscap.jpg",artist:"Tomah Joseph",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Glooscap_turning_a_man_into_a_cedar_tree.jpg"}
+  },
+  "Norse and Germanic mythology": {
+    sources:{slug:"snorri-sturluson",name:"Snorri Sturluson",img:"/images/encyclopedia/snorri-sturluson.jpg",artist:"Christian Krohg",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Snorre_Sturluson-Christian_Krohg.jpg"},
+    cosmos:{slug:"freyja",name:"Freyja",img:"/images/encyclopedia/freyja.jpg",artist:"James Doyle Penrose (1862-1932)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Freyja_and_the_Necklace_by_James_Doyle_Penrose,_1890.jpg"},
+    heroes:{slug:"helgi-hundingsbane",name:"Helgi Hundingsbane",img:"/images/encyclopedia/helgi-hundingsbane.jpg",artist:"Ernest Wallcousins",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Hundingsbane.jpg"},
+    legacy:{slug:"adam-of-bremen",name:"Adam of Bremen",img:"/images/encyclopedia/adam-of-bremen.jpg",artist:"Adam of Bremen († 1081/1085)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Utdrag_ur_Gesta_Hammaburgensis_ecclesiae_pontificum.jpg"}
+  },
+  "Other Mesoamerican mythologies": {
+    pantheon:{slug:"chaac",name:"Chaac",img:"/images/encyclopedia/chaac.jpg",artist:"Cultura Maya",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Chac_c%C3%B3dice_maya.jpg"},
+    heroes:{slug:"quetzalcoatl",name:"Quetzalcoatl",img:"/images/encyclopedia/quetzalcoatl.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Quetzalc%C3%B3atl_como_la_serpiente_emplumada_y_el_dios_del_viento_Eh%C3%A9catl,_en_el_folio_19.jpg"}
+  },
+  "Other West African mythologies": {
+    stories:{slug:"ekpe",name:"Ekpe",img:"/images/encyclopedia/ekpe.jpg",artist:"Bohr 12:27, 13 August 2006 (UTC)",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Nsibidi.png"}
+  },
+  "Persian and Zoroastrian mythology": {
+    sources:{slug:"ferdowsi",name:"Ferdowsi",img:"/images/encyclopedia/ferdowsi.jpg",artist:"ca. 1476–86 artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Imaginary_depiction_of_the_poet_Firdausi._Folio_from_a_Khavarannama_(The_Book_of_the_East)_of_ibn_Husam_al-Din,_1476-1486_(cropped).jpg"},
+    cosmos:{slug:"ahura-mazda",name:"Ahura Mazda",img:"/images/encyclopedia/ahura-mazda.jpg",artist:"Derfash Kaviani (درفش کاویانی)",licence:"CC BY 3.0",source:"https://commons.wikimedia.org/wiki/File:Naqshe_Rostam_Darafsh_Ordibehesht_93_(35).JPG"},
+    pantheon:{slug:"mithra",name:"Mithra",img:"/images/encyclopedia/mithra.jpg",artist:"Philippe Chavin",licence:"CC BY 2.5",source:"https://commons.wikimedia.org/wiki/File:Taq-e_Bostan_-_High-relief_of_Ardeshir_II_investiture.jpg"},
+    heroes:{slug:"rostam",name:"Rostam",img:"/images/encyclopedia/rostam.jpg",artist:"Artists of the court of Bāysunghur in Herat.",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Rostam_and_the_White_Div_from_Baysanghar_Shahnameh.jpg"},
+    stories:{slug:"vohu-manah",name:"Vohu Manah",img:"/images/encyclopedia/vohu-manah.jpg",artist:"CNG Coins",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Kanishka_I_with_Manaobago.jpg"}
+  },
+  "Philippine mythology": {
+    heroes:{slug:"ramayana",name:"Ramayana",img:"/images/encyclopedia/ramayana.jpg",artist:"Scribes and painters employed by the Kingdom of Mewar.",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:R%C4%81ma_slays_R%C4%81va%E1%B9%87a.png"}
+  },
+  "Polynesian mythology": {
+    sources:{slug:"george-grey",name:"George Grey",img:"/images/encyclopedia/george-grey.jpg",artist:"Alais, William Wolfe :Sir George Grey [engraving from a photograph, ca 1861].",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:GeorgeEdwardGrey01.jpg"},
+    cosmos:{slug:"rangi-and-papa",name:"Rangi and Papa",img:"/images/encyclopedia/rangi-and-papa.jpg",artist:"Kahuroa",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:WahineTane.jpg"},
+    legacy:{slug:"ka-ahumanu",name:"Kaʻahumanu",img:"/images/encyclopedia/ka-ahumanu.jpg",artist:"Louis Choris / Jean-Pierre Norblin de La Gourdaine",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Kaahumanu_with_servant.jpg"}
+  },
+  "Proto-Indo-European mythology": {
+    sources:{slug:"james-frazer",name:"James Frazer",img:"/images/encyclopedia/james-frazer.jpg",artist:"Contemporary photograph",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:JamesGeorgeFrazer.jpg"},
+    pantheon:{slug:"zeus",name:"Zeus",img:"/images/encyclopedia/zeus.jpg",artist:"Unknown artist",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Zeus_Otricoli_Pio-Clementino_Inv257.jpg"},
+    heroes:{slug:"prometheus",name:"Prometheus",img:"/images/encyclopedia/prometheus.jpg",artist:"Daderot",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Prometheus_and_Atlas,_Laconian_black-figure_kylix,_by_the_Arkesilas_Painter,_560-550_BC,_inv._16592_-_Museo_Gregoriano_Etrusco_-_Vatican_Museums_-_DSC01069.jpg"},
+    stories:{slug:"indra",name:"Indra",img:"/images/encyclopedia/indra.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Indra,_Chief_of_the_Gods_LACMA_M.69.13.4_(1_of_5).jpg"}
+  },
+  "Roman mythology": {
+    sources:{slug:"virgil",name:"Virgil",img:"/images/encyclopedia/virgil.jpg",artist:"Boyd Dwyer",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Virgil_mosaic_in_the_Bardo_National_Museum_(Tunis)_(12241228546).jpg"},
+    cosmos:{slug:"romulus",name:"Romulus",img:"/images/encyclopedia/romulus.jpg",artist:"Carlo Brogi",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Brogi,_Carlo_(1850-1925)_-_n._8226_-_Certosa_di_Pavia_-_Medaglione_sullo_zoccolo_della_facciata.jpg"},
+    pantheon:{slug:"minerva",name:"Minerva",img:"/images/encyclopedia/minerva.jpg",artist:"AlMare",licence:"CC BY-SA 3.0",source:"https://commons.wikimedia.org/wiki/File:Herculaneum_Collegio_degli_Augustali_Ercole_sull%27Olimpo_(cropped).jpg"},
+    heroes:{slug:"aeneas",name:"Aeneas",img:"/images/encyclopedia/aeneas.jpg",artist:"Unknown author.",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Iapyx_removing_arrowhead_from_Aeneas.jpg"},
+    stories:{slug:"romulus-and-remus",name:"Romulus and Remus",img:"/images/encyclopedia/romulus-and-remus.jpg",artist:"Unknown author",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Lupa_Capitolina,_Rome.jpg"},
+    legacy:{slug:"cybele",name:"Cybele",img:"/images/encyclopedia/cybele.jpg",artist:"Marshall Astor",licence:"CC BY-SA 2.0",source:"https://commons.wikimedia.org/wiki/File:Cybele_Getty_Villa_57.AA.19.jpg"}
+  },
+  "Slavic mythology": {
+    sources:{slug:"saxo-grammaticus",name:"Saxo Grammaticus",img:"/images/encyclopedia/saxo-grammaticus.jpg",artist:"Louis Moe",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Saxo_Grammaticus.jpg"},
+    stories:{slug:"primary-chronicle",name:"Primary Chronicle",img:"/images/encyclopedia/primary-chronicle.jpg",artist:"from the Middle Ages, unknown",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:14_2_List_of_Radzivill_Chron.jpg"},
+    legacy:{slug:"svantevit",name:"Svantevit",img:"/images/encyclopedia/svantevit.jpg",artist:"Original: W. Dollese; derivative work by Sławobóg",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Svetovit.png"}
+  },
+  "Taíno and Caribbean mythology": {
+    sources:{slug:"christopher-columbus",name:"Christopher Columbus",img:"/images/encyclopedia/christopher-columbus.jpg",artist:"Sebastiano del Piombo",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg"},
+    pantheon:{slug:"anacaona",name:"Anacaona",img:"/images/encyclopedia/anacaona.jpg",artist:"Vida y viajes de Cristóbal Colón / por Washington Irving. Madrid: Impr. de Gaspar y Roig, 1852",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Vida_y_viajes_de_Crist%C3%B3bal_Col%C3%B3n-1852-Honores_Tributados_%C3%A0_la_Reina_Anacaona_(cropped).png"}
+  },
+  "Thracian and Dacian religion": {
+    sources:{slug:"herodotus",name:"Herodotus",img:"/images/encyclopedia/herodotus.jpg",artist:"",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg"},
+    pantheon:{slug:"artemis",name:"Artemis",img:"/images/encyclopedia/artemis.jpg",artist:"Shonagon",licence:"CC0",source:"https://commons.wikimedia.org/wiki/File:Diane_de_Versailles_-_Mus%C3%A9e_du_Louvre_AGER_Ma_589.jpg"},
+    legacy:{slug:"hermes",name:"Hermes",img:"/images/encyclopedia/hermes.jpg",artist:"",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Hermes_Ingenui_Pio-Clementino_Inv544.jpg"}
+  },
+  "Tibetan and Bon mythology": {
+    pantheon:{slug:"confucius",name:"Confucius",img:"/images/encyclopedia/confucius.jpg",artist:"Anonymous Chinese painter of the Western Han period",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China_(cropped).jpg"},
+    stories:{slug:"trisong-detsen",name:"Trisong Detsen",img:"/images/encyclopedia/trisong-detsen.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Emperor_Trisong_Detsen.jpg"},
+    legacy:{slug:"5th-dalai-lama",name:"5th Dalai Lama",img:"/images/encyclopedia/5th-dalai-lama.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Thangka_of_the_5th_Dalai_Lama.jpg"}
+  },
+  "Turkic and Mongol mythology": {
+    sources:{slug:"orkhon-inscriptions",name:"Orkhon inscriptions",img:"/images/encyclopedia/orkhon-inscriptions.jpg",artist:"Vezirtonyukuk",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Kultigin_Monument_of_Orkhon_Inscriptions.jpeg"},
+    stories:{slug:"secret-history-of-the-mongols",name:"Secret History of the Mongols",img:"/images/encyclopedia/secret-history-of-the-mongols.jpg",artist:"Цэндийн Дамдинсүрэн",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:SecretHistoryMongols1947.jpg"}
+  },
+  "Vietnamese mythology": {
+    pantheon:{slug:"lac-long-quan",name:"Lạc Long Quân",img:"/images/encyclopedia/lac-long-quan.jpg",artist:"Unknown author",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Phù_điêu_Quốc_tổ_Lạc_Long_Quân_tại_Đền_Nội_Bình_Đà.jpg"}
+  },
+  "Vodou and Afro-Caribbean religions": {
+    stories:{slug:"jean-jacques-dessalines",name:"Jean-Jacques Dessalines",img:"/images/encyclopedia/jean-jacques-dessalines.jpg",artist:"Louis Rigaud",licence:"Public domain",source:"https://commons.wikimedia.org/wiki/File:Jean_Jacques_Dessalines.jpg"}
+  },
+  "Yoruba mythology": {
+    pantheon:{slug:"yemoja",name:"Yemọja",img:"/images/encyclopedia/yemoja.jpg",artist:"Manu Herbstein",licence:"CC BY-SA 4.0",source:"https://commons.wikimedia.org/wiki/File:Abeokuta_procession.jpg"}
   }
 };

@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,14 @@
       <div class="ty" data-ty="the-last-of-the-mohicans"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Michael Mann directs a new film with Daniel Day-Lewis","o":["1992","1920","1754","1757"],"a":0,"w":"1992: Michael Mann directs a new film with Daniel Day-Lewis."},{"p":"Which came first?","q":"","o":["Michael Mann directs a new film with Daniel Day-Lewis","Montcalm besieges and takes Fort William Henry, and the departing British column is attacked"],"a":1,"w":"1992: Michael Mann directs a new film with Daniel Day-Lewis · 1757: Montcalm besieges and takes Fort William Henry, and the departing British column is attacked."},{"p":"In which year?","q":"Carey & Lea of Philadelphia publish The Last of the Mohicans","o":["1778","1826","1757","1920"],"a":1,"w":"1826: Carey & Lea of Philadelphia publish The Last of the Mohicans."},{"p":"Which came first?","q":"","o":["Jonathan Carver's book gives the figure of 1,500 killed or taken at the fort","The French and Indian War begins in a dispute over the Ohio country"],"a":1,"w":"1778: Jonathan Carver's book gives the figure of 1,500 killed or taken at the fort · 1754: The French and Indian War begins in a dispute over the Ohio country."},{"p":"In which year?","q":"Montcalm besieges and takes Fort William Henry, and the departing British column is attacked","o":["1920","1895","1992","1757"],"a":3,"w":"1757: Montcalm besieges and takes Fort William Henry, and the departing British column is attacked."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>George Dekker and John P McWilliams, Fenimore Cooper – the critical reception (Routledge, 1973)</li>
+        <li>Melissa McFarland Pennell, Masterpieces of American Romantic Literature (Greenwood, 2006)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

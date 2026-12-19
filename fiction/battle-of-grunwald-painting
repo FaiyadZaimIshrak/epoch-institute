@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,13 @@
       <div class="ty" data-ty="battle-of-grunwald-painting"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Jogaila of Lithuania agrees in the Union of Kreva to marry Queen Jadwiga of Poland and becomes King Władysław II Jagiełło, joining the two realms in a personal union","o":["1902","1410","1385","1872"],"a":2,"w":"1385: Jogaila of Lithuania agrees in the Union of Kreva to marry Queen Jadwiga of Poland and becomes King Władysław II Jagiełło, joining the two realms in a personal union."},{"p":"Which came first?","q":"","o":["Matejko finishes the painting and receives a ceremonial scepter from the council of Kraków","Restoration of the painting is finished and it returns to display in the National Museum in Warsaw"],"a":0,"w":"1878: Matejko finishes the painting and receives a ceremonial scepter from the council of Kraków · 2012: Restoration of the painting is finished and it returns to display in the National Museum in Warsaw."},{"p":"In which year?","q":"The Peace of Thorn returns Dobrin Land to Poland and the Order resigns its claims to Samogitia for the lifetimes of Jagiełło and Vytautas","o":["2012","1411","1410","1872"],"a":1,"w":"1411: The Peace of Thorn returns Dobrin Land to Poland and the Order resigns its claims to Samogitia for the lifetimes of Jagiełło and Vytautas."},{"p":"Which came first?","q":"","o":["Matejko begins painting the canvas, having collected materials since 1871","Restoration of the painting is finished and it returns to display in the National Museum in Warsaw"],"a":0,"w":"1872: Matejko begins painting the canvas, having collected materials since 1871 · 2012: Restoration of the painting is finished and it returns to display in the National Museum in Warsaw."},{"p":"In which year?","q":"Matejko finishes the painting and receives a ceremonial scepter from the council of Kraków","o":["1385","1872","1878","2012"],"a":2,"w":"1878: Matejko finishes the painting and receives a ceremonial scepter from the council of Kraków."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Janusz Wałek, A history of Poland in painting (Interpress, 1988)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

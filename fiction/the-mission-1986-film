@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,13 @@
       <div class="ty" data-ty="the-mission-1986-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The film premieres at Cannes and wins the Palme d'Or","o":["1641","1609","1986","1756"],"a":2,"w":"1986: The film premieres at Cannes and wins the Palme d'Or."},{"p":"Which came first?","q":"","o":["Armed Guaraní defeat a force of 1,500 or more Bandeirante slavers and Tupi auxiliaries at Mbororé","Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay"],"a":0,"w":"1641: Armed Guaraní defeat a force of 1,500 or more Bandeirante slavers and Tupi auxiliaries at Mbororé · 1985: Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay."},{"p":"In which year?","q":"Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay","o":["1641","1985","1986","1609"],"a":1,"w":"1985: Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay."},{"p":"Which came first?","q":"","o":["The Treaty of Madrid gives the seven missions east of the Uruguay River to Portugal","Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay"],"a":0,"w":"1750: The Treaty of Madrid gives the seven missions east of the Uruguay River to Portugal · 1985: Filming begins in April, mostly in Colombia, Argentina, Brazil and Paraguay."},{"p":"In which year?","q":"Armed Guaraní defeat a force of 1,500 or more Bandeirante slavers and Tupi auxiliaries at Mbororé","o":["1641","1976","1985","1750"],"a":0,"w":"1641: Armed Guaraní defeat a force of 1,500 or more Bandeirante slavers and Tupi auxiliaries at Mbororé."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>John Hemming, Red Gold: The conquest of the Brazilian Indians, 1500-1760 (Harvard University Press, 1978)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

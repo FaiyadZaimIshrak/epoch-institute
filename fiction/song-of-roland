@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,14 @@
       <div class="ty" data-ty="song-of-roland"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Ludovico Ariosto publishes Orlando Furioso, which deals largely with characters first described in the Song of Roland","o":["778","800","1516","1837"],"a":2,"w":"1516: Ludovico Ariosto publishes Orlando Furioso, which deals largely with characters first described in the Song of Roland."},{"p":"Which came first?","q":"","o":["Two manuscripts found in 1832 and 1835 are published, and the poem comes to be recognised as France's national epic","Basques ambush and destroy Charlemagne's rear guard, with Roland in it, at Roncevaux Pass during the withdrawal from Spain"],"a":1,"w":"1837: Two manuscripts found in 1832 and 1835 are published, and the poem comes to be recognised as France's national epic · 778: Basques ambush and destroy Charlemagne's rear guard, with Roland in it, at Roncevaux Pass during the withdrawal from Spain."},{"p":"In which year?","q":"Basques ambush and destroy Charlemagne's rear guard, with Roland in it, at Roncevaux Pass during the withdrawal from Spain","o":["800","1837","1516","778"],"a":3,"w":"778: Basques ambush and destroy Charlemagne's rear guard, with Roland in it, at Roncevaux Pass during the withdrawal from Spain."},{"p":"Which came first?","q":"","o":["Two manuscripts found in 1832 and 1835 are published, and the poem comes to be recognised as France's national epic","Ludovico Ariosto publishes Orlando Furioso, which deals largely with characters first described in the Song of Roland"],"a":1,"w":"1837: Two manuscripts found in 1832 and 1835 are published, and the poem comes to be recognised as France's national epic · 1516: Ludovico Ariosto publishes Orlando Furioso, which deals largely with characters first described in the Song of Roland."},{"p":"In which year?","q":"Two manuscripts found in 1832 and 1835 are published, and the poem comes to be recognised as France's national epic","o":["800","1837","778","1516"],"a":1,"w":"1837: Two manuscripts found in 1832 and 1835 are published, and the poem comes to be recognised as France's national epic."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Ian Short, La Chanson de Roland (Le Livre de Poche, 1990)</li>
+        <li>Simon Gaunt, The Song of Roland, and Other Poems of Charlemagne (Oxford University Press, 2016)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

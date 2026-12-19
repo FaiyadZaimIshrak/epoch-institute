@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,13 @@
       <div class="ty" data-ty="selma-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"President Johnson signs the Voting Rights Act on 6 August","o":["1964","2008","2015","1965"],"a":3,"w":"1965: President Johnson signs the Voting Rights Act on 6 August."},{"p":"Which came first?","q":"","o":["Filming begins around Atlanta, Selma and Montgomery; the film premieres at AFI Fest on 11 November","President Johnson signs the Voting Rights Act on 6 August"],"a":1,"w":"2014: Filming begins around Atlanta, Selma and Montgomery; the film premieres at AFI Fest on 11 November · 1965: President Johnson signs the Voting Rights Act on 6 August."},{"p":"In which year?","q":"The film opens widely in the United States on 9 January and is re-released on 20 March for the anniversary of the march","o":["2013","1964","1965","2015"],"a":3,"w":"2015: The film opens widely in the United States on 9 January and is re-released on 20 March for the anniversary of the march."},{"p":"Which came first?","q":"","o":["On 7 March, Bloody Sunday, state troopers and a county posse attack marchers at the Edmund Pettus Bridge in Selma","Ava DuVernay signs on to direct and revises the script with Webb"],"a":0,"w":"1965: On 7 March, Bloody Sunday, state troopers and a county posse attack marchers at the Edmund Pettus Bridge in Selma · 2013: Ava DuVernay signs on to direct and revises the script with Webb."},{"p":"In which year?","q":"Ava DuVernay signs on to direct and revises the script with Webb","o":["2014","2015","2013","1964"],"a":2,"w":"2013: Ava DuVernay signs on to direct and revises the script with Webb."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>David Garrow (ed.), We Shall Overcome: The Civil Rights Movement in the United States in the 1950s and 1960s (Carlson Publishing Inc, 1989)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

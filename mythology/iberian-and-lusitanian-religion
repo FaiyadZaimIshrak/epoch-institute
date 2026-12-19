@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -95,10 +95,20 @@
       </div>
       <div class="profile-section-block" id="legacy">
         <h2 class="profile-section-title">Worship and Legacy</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/bandua"><img src="/images/encyclopedia/bandua.jpg" alt="Bandua" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/bandua">Bandua</a></figcaption></figure>
         <div class="profile-section-body"><p>Lusitanian deities strongly influenced religious practice across western <a class="enc-link" href="/encyclopedia/iberia">Iberia</a>, including Gallaecia, and their beliefs mingled with those of the Roman gods in the spread of Roman rule over the peninsula. Many local gods were matched with Roman ones, Reve with Jupiter, Ataegina with <a class="enc-link" href="/encyclopedia/persephone">Proserpina</a> and <a class="enc-link" href="/encyclopedia/bandua">Bandua</a> with Mars. <a class="enc-link" href="/encyclopedia/epona">Epona</a>'s worship, unusual for a Celtic deity because it was not tied to one locality, spread across the <a class="enc-link" href="/encyclopedia/roman-empire">Roman Empire</a> between the 1st and 3rd centuries CE, and she may have led souls in an after-life ride, as Rhiannon does in the <a class="enc-link" href="/encyclopedia/mabinogion">Mabinogion</a>. The sun goddess Kontebria was apparently assimilated into the figure of Nossa Senhora de Antime, so that a trace of her worship passed into the cult of the <a class="enc-link" href="/encyclopedia/mary-mother-of-jesus">Virgin Mary</a>.</p></div>
       </div>
 
     <p class="profile-summary" id="summary"><em>The Lusitanians and their neighbours in western <a class="enc-link" href="/encyclopedia/iberia">Iberia</a> honoured sky, water, healing and war gods whom Roman period inscriptions record, above all Reve, Endovellico, Ataegina and Nabia. Their cults blended with Roman ones and left names in rivers and places.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Juan Carlos Olivares Pedreño, Los Dioses de la Hispania Céltica (Royal Academy of History, 2002)</li>
+        <li>Stephen McKenna, Paganism and Pagan Survivals in Spain up to the Fall of the Visigothic Kingdom (CUA Press, 1938)</li>
+        <li>José Cardim Ribeiro (ed.), Religiões da Lusitânia: Loquuntur Saxa (National Archaeology Museum, 2002)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

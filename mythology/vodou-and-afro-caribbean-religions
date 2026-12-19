@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -103,6 +103,7 @@
       </div>
       <div class="profile-section-block" id="stories">
         <h2 class="profile-section-title">The Great Stories</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/jean-jacques-dessalines"><img src="/images/encyclopedia/jean-jacques-dessalines.jpg" alt="Jean-Jacques Dessalines" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/jean-jacques-dessalines">Jean-Jacques Dessalines</a></figcaption></figure>
         <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/haitian-vodou">Vodou</a> rests more on ritual than on narrative. Haitian folklore, though historians debate it, tells that the <a class="enc-link" href="/encyclopedia/haitian-revolution">Haitian Revolution</a> was sparked by a Vodou ritual at Bois-Caïman in 1791 and that the early revolutionaries <a class="enc-link" href="/encyclopedia/dutty-boukman">Boukman</a> and Francois <a class="enc-link" href="/encyclopedia/francois-mackandal">Mackandal</a> were oungans. The Revolution of 1791 to 1801 overthrew the French colonial government, abolished <a class="enc-link" href="/encyclopedia/slavery">slavery</a> and ended in the republic of <a class="enc-link" href="/encyclopedia/haiti">Haiti</a>, which <a class="enc-link" href="/encyclopedia/jean-jacques-dessalines">Jean-Jacques Dessalines</a> proclaimed, and many Vodouists took part. It is a central memory, and each July pilgrims go to Plaine du Nord near Bwa Caiman. The <a class="enc-link" href="/encyclopedia/mary-mother-of-jesus">Virgin Mary</a> is said to have appeared at Saut d'Eau, outside the village of Ville-Bonheur, in the 1840s; Vodouists equate her with Èzili.</p><p>Vodouists also reinterpret biblical stories and consider the nature of <a class="enc-link" href="/encyclopedia/jesus">Jesus of Nazareth</a>. The figure of the zonbi is among the most sensationalised parts of Haitian religion. It is often taken to be the gwo bonnanj of the recently dead, captured and made to work, and it has been read as a metaphor for the enslavement at the centre of Haitian history. Haitians generally do not fear zonbis, but fear becoming one.</p></div>
       </div>
       <div class="profile-section-block" id="legacy">
@@ -118,6 +119,17 @@
       <div class="ty" data-ty="vodou-and-afro-caribbean-religions"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Fon word Vôdoun, meaning a spirit or deity in Dahomey, is first recorded, in the Doctrina Christiana","o":["1658","1685","2003","1791"],"a":0,"w":"1658: The Fon word Vôdoun, meaning a spirit or deity in Dahomey, is first recorded, in the Doctrina Christiana."},{"p":"Which came first?","q":"","o":["According to legend a Vodou ritual at Bois-Caïman sparks the Haitian Revolution","President Jean-Bertrand Aristide grants Vodou official recognition"],"a":0,"w":"1791: According to legend a Vodou ritual at Bois-Caïman sparks the Haitian Revolution · 2003: President Jean-Bertrand Aristide grants Vodou official recognition."},{"p":"In which year?","q":"The Roman Catholic Church cuts ties with Haiti, returning only in 1860, and Vodou comes to predominate","o":["1658","1805","1987","1685"],"a":1,"w":"1805: The Roman Catholic Church cuts ties with Haiti, returning only in 1860, and Vodou comes to predominate."},{"p":"Which came first?","q":"","o":["The Roman Catholic Church cuts ties with Haiti, returning only in 1860, and Vodou comes to predominate","Operation Nettoyage, a Church-backed campaign, destroys many ounfòs"],"a":0,"w":"1805: The Roman Catholic Church cuts ties with Haiti, returning only in 1860, and Vodou comes to predominate · 1941: Operation Nettoyage, a Church-backed campaign, destroys many ounfòs."},{"p":"In which year?","q":"President Jean-Bertrand Aristide grants Vodou official recognition","o":["1987","1658","2003","1941"],"a":2,"w":"2003: President Jean-Bertrand Aristide grants Vodou official recognition."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Maya Deren, Divine Horsemen: The Living Gods of Haiti (Thames and Hudson, 1953)</li>
+        <li>Leslie Desmangles, The Faces of the Gods: Vodou and Roman Catholicism in Haiti (University of North Carolina Press, 1992)</li>
+        <li>Alfred Métraux, Voodoo in Haiti (Schocken Books, 1972)</li>
+        <li>Karen McCarthy Brown, Mama Lola: A Vodou Priestess in Brooklyn (University of California Press, 1991)</li>
+        <li>Margarite Fernández Olmos, Creole Religions of the Caribbean: An Introduction from Vodou and Santería to Obeah and Espiritismo (New York University Press, 2011)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

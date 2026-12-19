@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -111,6 +111,15 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>Bantu traditions are oral and share a belief in a supreme god, spirits and ancestors, with the <a class="enc-link" href="/encyclopedia/kingdom-of-kongo">Kongo</a> telling of a void filled by the fire Kalûnga and of life's four moments of the sun. Death, the underground world of the dead and talking animals are recurring subjects of their stories.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Alice Werner, Myths and Legends of the Bantu (Frank Cass &amp; Co. Ltd, 1968)</li>
+        <li>Harold Scheub, A Dictionary of African Mythology: The Mythmaker as Storyteller (Oxford University Press, 2000)</li>
+        <li>Robert Farris Thompson, Flash of the Spirit: African and Afro-American Art and Philosophy (Vintage Books, 1983)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

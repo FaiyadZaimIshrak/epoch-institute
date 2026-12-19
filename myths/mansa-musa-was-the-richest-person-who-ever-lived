@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -90,6 +90,7 @@
 
     <div class="profile-section-block" id="claim">
         <h2 class="profile-section-title">The Claim</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/mansa-musa"><img src="/images/encyclopedia/mansa-musa.jpg" alt="Mansa Musa" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/mansa-musa">Mansa Musa</a></figcaption></figure>
         <div class="profile-section-body"><p>The claim is that <a class="enc-link" href="/encyclopedia/mansa-musa">Mansa Musa</a>, the ruler of the <a class="enc-link" href="/encyclopedia/mali-empire">Mali Empire</a> in the early fourteenth century, was the richest person who ever lived. It is heard in the form of lists of the wealthiest people in history, where he is often placed first, and in statements that his fortune was worth many billions of modern dollars. Several online articles of the twenty-first century have made the claim, and Encyclopedia Britannica states that he is "widely considered to be the wealthiest person in history". It is also told as a story about a king whose gold was so plentiful that he upset the economy of <a class="enc-link" href="/encyclopedia/egypt">Egypt</a>. The claim is usually stated as a plain fact, without the hedges that the medieval reports and modern historians attach to it.</p></div>
       </div>
       <div class="profile-section-block" id="verdict">
@@ -110,6 +111,7 @@
       </div>
       <div class="profile-section-block" id="culture">
         <h2 class="profile-section-title">In Culture</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/catalan-atlas"><img src="/images/encyclopedia/catalan-atlas.jpg" alt="Catalan Atlas" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/catalan-atlas">Catalan Atlas</a></figcaption></figure>
         <div class="profile-section-body"><p>Musa has become, in the phrase used of him, "a symbol of fabulous wealth". Medieval European maps made the image of a gold-holding African king familiar. The <a class="enc-link" href="/encyclopedia/catalan-atlas">Catalan Atlas</a> shows him holding a gold nugget, and the Sicilian mapmaker Jacopo Russo drew a <a class="enc-link" href="/encyclopedia/mansa-musa">Mansa Musa</a> Map in 1525 in his honour.</p><p>In <a class="enc-link" href="/encyclopedia/mali">Mali</a> itself his memory is different. He is less renowned in Mandé oral tradition as performed by the jeliw, who criticise him for being unfaithful to tradition, and some regard him as having wasted Mali's wealth. His reign is regarded as Mali's golden age, but this may result from its being the best recorded by Arabic sources rather than from him being the wealthiest and most powerful <a class="enc-link" href="/encyclopedia/mansa">mansa</a>. In the twenty-first century the claim spread through online articles and lists, in which the vague reports of the medieval sources were turned into precise-looking sums in modern money.</p></div>
       </div>
 
@@ -121,6 +123,16 @@
       <div class="ty" data-ty="mansa-musa-was-the-richest-person-who-ever-lived"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Catalan Atlas shows Mansa Musa holding a gold nugget","o":["951","1339","1312","1375"],"a":3,"w":"1375: The Catalan Atlas shows Mansa Musa holding a gold nugget."},{"p":"Which came first?","q":"","o":["Musa has probably died by this year, according to Nehemia Levtzion","Mansa Musa begins his reign"],"a":1,"w":"1337: Musa has probably died by this year, according to Nehemia Levtzion · 1312: Mansa Musa begins his reign."},{"p":"In which year?","q":"Musa has probably died by this year, according to Nehemia Levtzion","o":["951","1339","1312","1337"],"a":3,"w":"1337: Musa has probably died by this year, according to Nehemia Levtzion."},{"p":"Which came first?","q":"","o":["Ibn Hawqal calls the king of Ghana the wealthiest king on earth","Mansa Musa begins his reign"],"a":0,"w":"951: Ibn Hawqal calls the king of Ghana the wealthiest king on earth · 1312: Mansa Musa begins his reign."},{"p":"In which year?","q":"Ibn Hawqal calls the king of Ghana the wealthiest king on earth","o":["1375","1337","1324","951"],"a":3,"w":"951: Ibn Hawqal calls the king of Ghana the wealthiest king on earth."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Michael A. Gomez, African Dominion: A New History of Empire in Early and Medieval West Africa (Princeton University Press, 2018)</li>
+        <li>Nehemia Levtzion, Ancient Ghana and Mali (Methuen, 1973)</li>
+        <li>François-Xavier Fauvelle, The Golden Rhinoceros: Histories of the African Middle Ages (Princeton University Press, 2018)</li>
+        <li>Hadrien Collet, Le sultanat du Mali. Histoire régressive d'un empire médiéval (XXIe–XIVe siècle) (CNRS Éditions, 2022)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

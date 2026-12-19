@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,15 @@
       <div class="ty" data-ty="gladiator-2000-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Principal photography takes place between January and May in England, Morocco, Malta and Italy","o":["1999","2024","1872","192"],"a":0,"w":"1999: Principal photography takes place between January and May in England, Morocco, Malta and Italy."},{"p":"Which came first?","q":"","o":["Jean-Léon Gérôme paints Pollice Verso, the image that persuades Ridley Scott to direct","A sequel, Gladiator II, is released in November"],"a":0,"w":"1872: Jean-Léon Gérôme paints Pollice Verso, the image that persuades Ridley Scott to direct · 2024: A sequel, Gladiator II, is released in November."},{"p":"In which year?","q":"Marcus Aurelius dies on 17 March and Commodus becomes sole emperor, soon making peace with the Danubian tribes","o":["1999","180","192","1872"],"a":1,"w":"180: Marcus Aurelius dies on 17 March and Commodus becomes sole emperor, soon making peace with the Danubian tribes."},{"p":"Which came first?","q":"","o":["Principal photography takes place between January and May in England, Morocco, Malta and Italy","Marcus Aurelius dies on 17 March and Commodus becomes sole emperor, soon making peace with the Danubian tribes"],"a":1,"w":"1999: Principal photography takes place between January and May in England, Morocco, Malta and Italy · 180: Marcus Aurelius dies on 17 March and Commodus becomes sole emperor, soon making peace with the Danubian tribes."},{"p":"In which year?","q":"Commodus is strangled in his bath by the wrestler Narcissus on 31 December","o":["182","2000","192","1999"],"a":2,"w":"192: Commodus is strangled in his bath by the wrestler Narcissus on 31 December."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Martin M. Winkler (ed.), Gladiator: Film and History (Blackwell Publishing, 2004)</li>
+        <li>Diana Landau (ed.), Gladiator: The Making of the Ridley Scott Epic (Newmarket Press, 2000)</li>
+        <li>Marcus Junkelmann, Hollywoods Traum von Rom (Philipp von Zabern, 2004)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

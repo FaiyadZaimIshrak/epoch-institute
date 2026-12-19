@@ -20789,7 +20789,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The novel has been adapted for film, television, radio and the stage. Silent films appeared in 1911, 1917 and 1922, followed by The Only Way in 1927. The 1935 film starring Ronald Colman, Elizabeth Allan, Reginald Owen and Basil Rathbone was nominated for the Academy Award for Best Picture, and further film versions followed in 1958 and 1980. Henry Irving's Lyceum company staged The Only Way in 1899, with John Martin-Harvey as Sidney Carton, and Arthur Benjamin's opera of the novel premiered in 1953.</p><p>Radio versions include the Mercury Theatre on the Air production starring Orson Welles in 1938 and BBC Radio 4 adaptations in 1989 and in a five-part version that won a 2012 Bronze Sony Radio Academy Award. Television adaptations include BBC serials in 1957, 1965 and 1980 and an ITV Granada series in 1989. Musicals include Jill Santoriello's, which opened on Broadway in 2008, and Howard Goodall's Two Cities (2006), which moves the story to the Russian Revolution, with London and St Petersburg as the two cities. A Tale of Two Cities: Aleppo and London, broadcast on BBC Radio 4 in 2018, sets the story in present-day London and war-torn Syria. Retellings from Carton's point of view include Susanne Alleyn's A Far Better Rest (2000) and H. G. Parry's A Far Better Thing (2025). It also served as an inspiration to Christopher Nolan's 2012 film The Dark Knight Rises.</p>",
     summary: "A Tale of Two Cities is Charles Dickens's 1859 historical novel of the Manette and Darnay families, set in London and Paris from the 1770s to the Reign of Terror. It took its setting from Carlyle's history of the Revolution and has been adapted many times.",
     references: [
-
+    "Susanne Alleyn, The Annotated A Tale of Two Cities (Albany, 2014)"
     ]
   },
   "Apocalypto": {
@@ -20813,7 +20813,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The success of the albums led to films, both animated and live action, including Asterix and Obelix vs. Caesar of 1999, Asterix and Obelix: Mission Cleopatra of 2002 and Asterix and Obelix: The Middle Kingdom of 2023, as well as television series, board games, video games and the theme park Parc Astérix, which opened in 1989 about 35 kilometres north of Paris. The first French satellite, launched in 1965, was named Astérix-1, and two asteroids are named after Asterix and Obelix.</p><p>Most volumes have been translated into Latin and Ancient Greek, with teachers' guides, as a way of teaching those languages. Translations have also been made into regional languages such as Breton, Corsican, Scots and Welsh, and some add local jokes: in the Italian version the legionaries speak in a Roman dialect. In 2015, after the murders of seven cartoonists at the weekly Charlie Hebdo, Uderzo came out of retirement to draw two Asterix pictures honouring the victims. France issued a commemorative two-euro coin for the series' 60th anniversary in 2019.</p>",
     summary: "Asterix is a French comic series by René Goscinny and Albert Uderzo, begun in 1959, about a Gaulish village that holds out against Julius Caesar's Rome in 50 BCE thanks to a magic potion. The village is invented; the Roman conquest of Gaul is real. The albums have sold 393 million copies.",
     references: [
-
+    "Peter Kessler, The Complete Guide to Asterix (The Adventures of Asterix and Obelix) (Distribooks Inc, 1997)",
+    "Daniel Stein (ed.), Transnational Perspectives on Graphic Narratives: Comics at the Crossroads (A&C Black, 2013)"
     ]
   },
   "Bajirao Mastani": {
@@ -20849,7 +20850,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film drew visitors to Scotland. A 1997 survey found that 55 per cent of visitors to the Stirling area had seen it, and 19 per cent of those who had said it was one of the main reasons for their visit. A tourism report put the 'Braveheart effect' at £7 million to £15 million in tourist revenue for Scotland. Lin Anderson, author of Braveheart: From Hollywood To Holyrood, credits the film with a significant part in shaping the Scottish political landscape in the mid to late 1990s, and Ian Burrell of The Independent wrote that a Hollywood-inspired rise in Scottish nationalism had been linked to anti-English prejudice. Peter Jackson cited it as an influence on his Lord of the Rings films.</p><p>In 1997 a sandstone statue of Mel Gibson as Wallace, 3.7 metres tall, was set up in the car park of the Wallace Monument near Stirling. It was vandalised in 1998 and kept in a cage at night, and it was described as among the most loathed pieces of public art in Scotland. In 2008 it went back to its sculptor, Tom Church, to make room for a visitor centre. A sequel, Robert the Bruce, was released in 2019, with Angus Macfadyen again as Robert the Bruce.</p>",
     summary: "Braveheart is Mel Gibson's 1995 film of William Wallace's rising against Edward I, drawn from Blind Harry's poem. It won five Academy Awards, drew visitors to Scotland, and is also known for its many departures from the historical record.",
     references: [
-
+    "Colin McArthur, Brigadoon, Braveheart and the Scots: Distortions of Scotland in Hollywood Cinema (I. B. Tauris, 2003)",
+    "Lin Anderson, Braveheart: From Hollywood to Holyrood (Luath Press Ltd., 2005)",
+    "Michael Penman, Robert the Bruce: King of the Scots (Yale University Press, 2014)",
+    "Robert Bartlett, The Middle Ages and the Movies (Reaktion Books Ltd, 2022)"
     ]
   },
   "Chernobyl (2019 miniseries)": {
@@ -20909,7 +20913,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film is regularly placed on lists of notable films: in 2021 Empire ranked it 39th on its list of the 100 best movies of all time, and the American Film Institute ranked Maximus 50th among screen heroes. The Writers Guild members voted its screenplay 47th in a 2021 list of the best screenplays of the 21st century.</p><p>Its music was issued in several editions, with follow-up albums in 2001, 2005 and 2020. The film was re-released in 2020 in Australia and the Netherlands for its twentieth anniversary, and again in the United Kingdom in 2021 and 2024.</p><p>A sequel, Gladiator II, directed by Ridley Scott, was released in November 2024. Its story centres on Lucilla's son Lucius, now a grown man, who is revealed to be the son of Maximus. Connie Nielsen and Derek Jacobi returned from the first film, as did the costume designer Janty Yates and the production designer Arthur Max. A third film is also reported to be in the works.</p>",
     summary: "Gladiator is Ridley Scott's 2000 film of a fictional Roman general who becomes a gladiator and takes revenge on the emperor Commodus. It changes the deaths of Marcus Aurelius and Commodus, won five Academy Awards including Best Picture, and was followed by a sequel in 2024.",
     references: [
-
+    "Martin M. Winkler (ed.), Gladiator: Film and History (Blackwell Publishing, 2004)",
+    "Diana Landau (ed.), Gladiator: The Making of the Ridley Scott Epic (Newmarket Press, 2000)",
+    "Marcus Junkelmann, Hollywoods Traum von Rom (Philipp von Zabern, 2004)"
     ]
   },
   "Gone with the Wind (novel)": {
@@ -20921,7 +20927,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Gone with the Wind became a reference point for later writers of the South, both Black and white, and scholars at American universities study it. The 1939 film, with Clark Gable, Vivien Leigh and Olivia de Havilland, won the Academy Award for Best Picture. The novel was also adapted as musicals in Tokyo, London, Paris and elsewhere, a ballet by the Hungarian National Ballet, a stage play, a comic by Pierre Alary and a BBC Radio 4 dramatisation. Fans who call themselves the Windies meet in Atlanta in costume, and the novel has been parodied in many places.</p><p>Historians have discussed its hold on the public picture of the Old South. Joel Williamson wrote that the film adaptation amplified the effect. Helen Taylor wrote that the book has almost certainly done its ideological work, sealing in popular imaginations a nostalgia for the glamorous plantation house and a hierarchical society in which slaves are family. David W. Blight wrote that Mitchell infused the Lost Cause message, that even when Americans lose they win, into Scarlett O'Hara. The Encyclopaedia Britannica notes that how readers judge Mitchell herself depends on how far they think the novel accurately recorded this period. The novel has also influenced how the world has viewed the city of Atlanta.</p>",
     summary: "Gone with the Wind is Margaret Mitchell's 1936 novel of Scarlett O'Hara, a Georgia planter's daughter who survives the Civil War and Reconstruction. A bestseller and Pulitzer winner, it has been criticised by scholars for its picture of slavery and the Ku Klux Klan.",
     references: [
-
+    "Anne Edwards, Road to Tara: The Life of Margaret Mitchell (Ticknor & Fields, 1983)",
+    "Darden Asbury Pyron (ed.), Recasting: gone with the wind in American culture (Univ. Presses of Florida, 1984)",
+    "Jennifer W. Dickey, A Tough Little Patch of History: Gone with the Wind and the Politics of Memory (University of Arkansas Press, 2014)",
+    "Molly Haskell, Frankly My Dear: Gone with the Wind Revisited (Yale University Press, 2010)",
+    "Darden Asbury Pyron, Southern Daughter: The Life of Margaret Mitchell and the Making of Gone with the Wind (Hill Street Press, 1991)"
     ]
   },
   "Guernica": {
@@ -20957,7 +20967,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The musical became a teaching tool. Teachers used its Cabinet rap battles to engage students, and producers pledged subsidised tickets for 20,000 New York public high school students, with the Rockefeller Foundation providing 1.5 million dollars; nearly 20,000 Chicago students saw it in 2017. In 2018 fifteen historians of early America published Historians on Hamilton, on how the musical engages with and sometimes misinterprets the past.</p><p>It produced a book, Hamilton: The Revolution (2016), a PBS documentary, Hamilton's America (2016), and a travelling museum, Hamilton: The Exhibition (2019), whose main historical consultant was Freeman. A filmed version reached Disney+ in 2020 and cinemas in 2025. In 2015 the Treasury announced that a woman would replace Hamilton on the 10 dollar bill; possibly because of his surging popularity, Treasury Secretary Jack Lew reversed the plan for that note. The first non-English production opened in Hamburg in October 2022.</p>",
     summary: "Hamilton is Lin-Manuel Miranda's musical on Alexander Hamilton, from the American Revolution to his death in a duel with Aaron Burr in 1804. First staged in 2015, it won eleven Tony Awards and a Pulitzer Prize, and historians have both used it in teaching and questioned its history.",
     references: [
-
+    "Lin-Manuel Miranda, Hamilton: The Revolution (Grand Central Publishing, 2016)",
+    "Renee C. Romano (ed.), Historians on Hamilton: How a Blockbuster Musical Is Restaging America's Past (Rutgers University Press, 2018)",
+    "Mary Jo Lodge (ed.), Dueling Grounds: Revolution and Revelation in the Musical Hamilton (Oxford University Press, 2021)"
     ]
   },
   "Heneral Luna": {
@@ -20981,7 +20993,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The play has been staged in many forms, from Charles Kean's production of 1859 to the Royal National Theatre's of 2003, which showed Henry as a modern war general and mocked the invasion of Iraq. Laurence Olivier's film of 1944, made in the Second World War, was intended as a patriotic rallying cry at the time of the invasion of Normandy and stressed the patriotic side. Kenneth Branagh's film of 1989 attempted a more realistic evocation of the period and put more weight on the horrors of war. The BBC televised the play in 2012 as part of The Hollow Crown, and the film The King (2019) drew on it with the two parts of Henry IV.</p><p>The play is one of the earliest written sources for the leek as a national symbol of Wales. William Walton's score for Olivier's film was arranged as a suite in 1963. Shakespeare's version has shaped the popular image of Henry, and of Agincourt, remembered through the St Crispin's Day speech and its band of brothers. In March 2010 a mock trial in Washington, with Justices Samuel Alito and Ruth Bader Ginsburg as judges, tried Henry on his justification for war and the killing of prisoners, drawing on the historical record and the play.</p>",
     summary: "Henry V is Shakespeare's history play of about 1599 on the English king's invasion of France, his victory at Agincourt in 1415 and the Treaty of Troyes. It does not stage the battle, and its views of war have been read as both patriotic and critical.",
     references: [
-
+    "Andrew Gurr, King Henry V (Cambridge University Press, 2005)",
+    "Gary Taylor, Three Studies in the Text of Henry V (The Clarendon Press, 1979)",
+    "James Shapiro, 1599, a year in the life of William Shakespeare (Faber, 2005)"
     ]
   },
   "Hero (2002 film)": {
@@ -20993,7 +21007,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Hero was the first Chinese-language film to top the American box office, where it stayed in first place for two consecutive weeks, and it earned $177 million worldwide. In 2014 Time Out polled critics, directors, actors and stunt actors for its list of top action films and placed Hero 77th.</p><p>Its way of telling history has been discussed since. Because the film shows an emperor who moves from tyrant to a figure of compassion, and a hero who gives up his vengeance for unification, it has been read both as a defence of strong rule and as a commentary on China's place in the world and on the erasure of languages and cultures under globalisation. Jing Ke's attempt on the king, which the film draws on, has also been retold in other films, such as The Emperor and the Assassin of 1999, and in Mo Yan's play Our Jing Ke.</p>",
     summary: "Hero is Zhang Yimou's 2002 film in which a Qin prefect tells the king of Qin how he killed three assassins, in versions that contradict one another. It draws on the attempts on the life of the future First Emperor and divided critics over its portrait of the king.",
     references: [
-
+    "Wendy Larson, Zhang Yimou: Globalization and the Subject of Culture (Cambria Press, 2017)"
     ]
   },
   "Hotel Rwanda": {
@@ -21005,7 +21019,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film made Rusesabagina internationally known. After its release he became a public speaker, and he received the Presidential Medal of Freedom from George W. Bush on 9 November 2005 for 'remarkable courage and compassion in the face of genocidal terror'. The film shaped the public image of the genocide for many viewers outside Rwanda, and its portrayal of the UN's inaction and its fictional Colonel Oliver set the terms of a dispute with Roméo Dallaire, who gave his own account in his book Shake Hands with the Devil, later adapted for film.</p><p>The film also became tied to the later life of the man it portrays. Rusesabagina became a prominent critic of Paul Kagame and the Rwandan government, and was arrested in Kigali on 31 August 2020 and convicted of terrorism-related charges in 2021. The UN Working Group on Arbitrary Detention found in 2022 that he had been illegally kidnapped, tortured and sentenced after an unfair trial. His sentence was commuted in March 2023. Don Cheadle and other cast members have called for his release.</p>",
     summary: "Hotel Rwanda is Terry George's 2004 film about Paul Rusesabagina, who sheltered refugees at a Kigali hotel during the 1994 genocide. Its account of the hotel and of the UN's role has been disputed by survivors and by Roméo Dallaire.",
     references: [
-
+    "Edouard Kayihura, Inside the Hotel Rwanda: The Surprising True Story... and Why It Matters Today (BenBella Books, Inc., 2014)",
+    "Philip Gourevitch, We Wish to Inform You That Tomorrow We Will be Killed With Our Families: Stories from Rwanda (Picador, 1999)",
+    "Linda Melvern, Conspiracy to Murder: The Rwandan Genocide (Verso, 2006)"
     ]
   },
   "Ivanhoe": {
@@ -21017,7 +21033,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Thomas Carlyle and John Ruskin were among those who credited the novel with inspiring interest in chivalric romance and medievalism, and John Henry Newman wrote that Scott had first turned men's minds towards the Middle Ages. It was also credited with influencing popular perceptions of Richard the Lionheart, Prince John and Robin Hood. The modern picture of Robin Hood as a cheerful, patriotic rebel owes much to it, and Locksley has been used as his title ever since. Later versions retain Scott's emphasis on the Norman and Saxon conflict, and both Ivanhoe and Robin are commonly shown as returning crusaders who quarrel with their fathers. The 1938 film The Adventures of Robin Hood, which the reviewer Frank Nugent linked with Ivanhoe, shows Robin leading oppressed Saxons against Norman lords.</p><p>The Eglinton Tournament of 1839 was modelled on the novel. The book generated the name Cedric, probably an alteration of the Saxon Cerdic, and popularised the name Rowena. Arthur Sullivan and Julian Sturgis made it a grand opera in 1891, and films and television series followed, among them Richard Thorpe's 1952 film and a 1997 BBC and A&E miniseries. Conisbrough, the model for Coningsburgh, names streets, schools and public buildings after the book, and the railway through Ashby-de-la-Zouch was called the Ivanhoe line between 1993 and 2005. On 5 November 2019 BBC Arts included it on its list of the 100 most influential novels.</p>",
     summary: "Ivanhoe is Walter Scott's novel of 1819, set in 1194 when Richard the Lionheart returns to England from captivity. It follows the disinherited Saxon knight Wilfred of Ivanhoe, and it shaped later pictures of Richard, Prince John, Robin Hood and the Saxons and Normans.",
     references: [
-
+    "Walter Scott, Ivanhoe (Edinburgh University Press, 1998)",
+    "Georg Lukacs, The Historical Novel (Penguin Books, 1969)",
+    "Michael Alexander, Medievalism: The Middle Ages in Modern England (Yale University Press, 2017)"
     ]
   },
   "Jodhaa Akbar": {
@@ -21041,7 +21059,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The play was among the first performed at the Globe Theatre and has remained one of Shakespeare's most frequently staged works. Shakespeare himself referred to it in Hamlet, where Polonius says he once played Julius Caesar and was killed in the Capitol. Its lines have passed into other works: the title of Dear Brutus by J. M. Barrie, The Fault in Our Stars by John Green and Agatha Christie's Taken at the Flood all come from it, and Edward R. Murrow quoted the line about the fault in ourselves in his 1954 programme on Senator Joseph McCarthy.</p><p>Robert Schumann wrote a concert overture Julius Caesar in 1851. There have been films from 1908 to the Marlon Brando and James Mason version of 1953 and the BBC Television Shakespeare of 1978. The Italian film Caesar Must Die of 2012 follows prison inmates rehearsing it. Modern stagings often make Caesar resemble a political leader of the day, and that A. J. Hartley calls this a common trope of Julius Caesar performances.</p>",
     summary: "Shakespeare's Julius Caesar, believed written and first staged in 1599, dramatises the murder of Caesar in 44 BCE and the defeat of Brutus and Cassius at Philippi, mainly from North's Plutarch. It compresses months into a day and has remained among his most staged plays.",
     references: [
-
+    "Marvin Spevack, Julius Caesar (Cambridge University Press, 2004)",
+    "Maria Wyke, Julius Caesar in western culture (Blackwell, 2006)"
     ]
   },
   "Kagemusha": {
@@ -21053,7 +21072,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Kagemusha is the Japanese term for a political decoy, literally a shadow warrior, and the film is titled with it. The film marked the beginning of Kurosawa's most successful decade in international awards, the 1980s.</p><p>The film exists in more than one cut. The scene in which the servant Shimura plays accompanies a Catholic missionary and doctor to a meeting with Shingen was cut from the foreign release. The Criterion Collection DVD release restored this scene and about eighteen more minutes, and the United States home video release of 2005 ran 180 minutes against 162 for the theatrical version there. Many special effects and scenes that filled holes in the story remained on the cutting-room floor.</p>",
     summary: "Kagemusha is Akira Kurosawa's 1980 film about a thief made to play the dying warlord Takeda Shingen so that his clan's rivals will not attack. It ends at the Battle of Nagashino in 1575 and shared the Palme d'Or at Cannes.",
     references: [
-
+    "Donald Ritchie, The Films of Akira Kurosawa (University of California Press, 1998)",
+    "David A. Conrad, Akira Kurosawa and Modern Japan (McFarland & Co., 2022)",
+    "Peter Wild, Akira Kurosawa (Reaktion Books, 2014)"
     ]
   },
   "Killers of the Flower Moon (2023 film)": {
@@ -21089,7 +21110,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film became a regular subject of discussion about how the Crusades are shown on screen. Scholars have read it within the context of post-9/11 politics, neocolonialism and Orientalism, and have debated its presentation of a peaceful relationship between Christians and Muslims in Jerusalem. Academic criticism has also focused on the film's handling of differences between Christianity and Islam.</p><p>Dawn Marie Hayes reported that many students found it enjoyable as cinema but were cautioned against being misled by its historical claims.</p><p>The film also set a pattern for director's cuts. One reviewer suggested its extended version was the most substantial director's cut of all time. A four disc box set followed, with a documentary, The Path to Redemption, and a featurette on historical accuracy, \"Creative Accuracy: The Scholars Speak\"; the roadshow elements were restored for the 2014 Ultimate Edition, and a remastered version was released on Ultra HD Blu-ray in 2025.</p>",
     summary: "Kingdom of Heaven is Ridley Scott's 2005 film of the years before Saladin took Jerusalem in 1187, seen through Balian of Ibelin, whom it makes a French blacksmith. Historians criticised its changes to the record, and Scott's longer director's cut was received far more warmly than the theatrical version.",
     references: [
-
+    "J. Lewis Smith, Kingdom of Heaven: The Ridley Scott Film and the History Behind the Story (Newmarket Press, 2005)",
+    "Ridley Scott, Kingdom of Heaven: The Making of the Ridley Scott Epic (Newmarket Press, 2005)",
+    "Bernard Hamilton, The Leper King and his Heirs: Baldwin IV and the Crusader Kingdom of Jerusalem (Cambridge University Press, 2005)"
     ]
   },
   "Lawrence of Arabia (film)": {
@@ -21101,7 +21124,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>A restored director's cut of 216 minutes, made by Robert A. Harris and Jim Painten under Lean's supervision, was released in 1989, and in 1991 the United States Library of Congress selected the film for preservation in the National Film Registry. A digital restoration was made for the film's fiftieth anniversary in 2012. Its visual style has influenced directors including George Lucas, Stanley Kubrick, Martin Scorsese, Ridley Scott and Steven Spielberg, who called it a \"miracle\" and said it inspired him to become a filmmaker. Kathryn Bigelow said it led her to film The Hurt Locker in Jordan, and it is cited as an influence on later adventure and science fiction works such as Frank Herbert's Dune and Star Wars.</p><p>The film also shaped the way the Arab Revolt is pictured. The biographer Jeremy Wilson noted that it has \"undoubtedly influenced the perceptions of some subsequent biographers\", for instance in treating Ali as a real person rather than a composite and in highlighting the Deraa incident. Auda Abu Tayi is presented by some people, on the account of the film, as a sly and greedy figure, a view the historian Graham Dawson traces to the American writer Lowell Thomas, and historians have criticised these accounts as misrepresenting him. Ajay Gehlawat of Sonoma State University has described its portrayal of Lawrence as a cinematic white saviour. In 1990 the television film A Dangerous Man: Lawrence After Arabia followed Lawrence and Faisal after the war.</p>",
     summary: "Lawrence of Arabia is David Lean's 1962 film of T. E. Lawrence in the Arab Revolt, from the march on Aqaba to the fall of Damascus. It won seven Academy Awards, and its composite characters and compressed events have been argued over by Lawrence's family, biographers and historians.",
     references: [
-
+    "Steven Charles Caton, Lawrence of Arabia: a film's anthropology (University of California Press, 1999)",
+    "Kevin Jackson, Lawrence of Arabia (BFI Film Classics) (British Film Institute, 2007)",
+    "Adrian Turner, The Making of David Lean's Lawrence of Arabia (Dragon's World Ltd, 1994)",
+    "Kevin Brownlow, David Lean: A Biography (St. Martin's Press, 1996)"
     ]
   },
   "Les Misérables": {
@@ -21113,7 +21139,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The novel gave the relatively little-known 1832 rebellion widespread renown, and it is one of the few works of literature that discuss it. It has been adapted for film, television, radio and the stage. The 1935 film directed by Richard Boleslawski, with Fredric March and Charles Laughton, was nominated for Best Picture at the 8th Academy Awards. The 1958 film by Jean-Paul Le Chanois, called the most memorable film version, was overtly political. Alain Boublil and Claude-Michel Schönberg's musical dates from 1980, and further versions include a 2012 film of the musical and a 2018 British television series by Andrew Davies.</p><p>Later writers continued the story. Laura Kalpakian's Cosette of 1995 is more a sequel to the musical than to the novel, and François Cérésa published two French sequels in 2001, the subject of an unsuccessful lawsuit brought by Hugo's great-great-grandson. The book's English translations include Wilbour's of 1862, Isabel Florence Hapgood's of 1887 and Julie Rose's of 2007. A Richmond, Virginia, edition of 1863 left out a few sentences reflecting on slavery because, its editor wrote, the absence of a few antislavery paragraphs would hardly be complained of by Southern readers.</p>",
     summary: "Les Misérables is Victor Hugo's 1862 novel of the ex-convict Jean Valjean, set between Waterloo in 1815 and the Paris June Rebellion of 1832. It mixes a long plot with essays on history and society, and it brought lasting fame to a rising few had heard of.",
     references: [
-
+    "Edward Behr, The Complete Book of Les Misérables (Arcade, 1993)",
+    "Graham Robb, Victor Hugo: A Biography (W. W. Norton, 1997)",
+    "Harold Bloom (ed.), Modern Critical Views: Victor Hugo (Chelsea House, 1988)"
     ]
   },
   "Liberty Leading the People": {
@@ -21125,7 +21153,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Delacroix was not the first artist to depict Liberty in a Phrygian cap, but his painting may be the best-known early version of the figure called Marianne, a symbol of the French Republic and of France. It may have influenced Victor Hugo's novel Les Misérables of 1862, in which the character of Gavroche is widely believed to have been inspired by the boy with the pistols; the novel describes the June Rebellion of 1832, the one that led to the painting's removal from view. The painting also inspired Frédéric Auguste Bartholdi's Liberty Enlightening the World, the Statue of Liberty given to the United States by the French.</p><p>An engraved version of part of the painting appeared on the 100 franc note from 1978 to 1995. George Antheil's Symphony No. 6 is titled After Delacroix, Robert Ballagh adapted the image for an Irish stamp of 1979, Coldplay used it for the cover of the 2008 album Viva la Vida or Death and All His Friends, and the artist Zeki Faik İzler acknowledged it as an inspiration for his 1933 work for the tenth year of the Republic of Turkey. Actors recreated the painting at the opening ceremony of the 2024 Olympics at the Conciergerie.</p>",
     summary: "Liberty Leading the People is Delacroix's painting of the July Revolution of 1830, showing an allegorical Liberty leading fighters of several classes over a Paris barricade. Bought by the state in 1831, it was soon removed from view as too political and reached the Louvre in 1874.",
     references: [
-
+    "Hélene Toussaint, La Liberté guidant le peuple de Delacroix (Editions de la Réunion des Musées Nationaux, 1982)",
+    "Gilles Néret, Eugène Delacroix, 1798–1863: The Prince of Romanticism (Taschen, 2000)",
+    "Marina Warner, Monuments & Maidens: The Allegory of the Female Form (University of California Press, 2000)"
     ]
   },
   "Lincoln (2012 film)": {
@@ -21137,7 +21167,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Lincoln was taken up for teaching. After Spielberg received letters from educators who wished to use the film in their classes, Disney Educational Productions and Participant donated DVDs and a teaching guide, Stand Tall: Live Like Lincoln, to more than 37,100 secondary schools in the United States. Disney Publishing Worldwide also issued companion books, among them Lincoln: A Cinematic and Historical Companion.</p><p>For the international release, 20th Century Fox added a minute-long introduction with photographs to give historical context to audiences unfamiliar with the American Civil War, and the release in Japan opened with a preamble by Spielberg. The film also set off a public debate among historians about how far a Hollywood film may compress and invent events. David Woodard of Concordia University said at a Minnesota panel that most viewers who were not history buffs would now want to read something about Lincoln. Wai Chee Dimock and Mary Niall Mitchell have written scholarly articles on it, and in 2025 it was among the films voted for in lists of the best films of the twenty-first century by readers of The New York Times and by Rolling Stone.</p>",
     summary: "Lincoln is Steven Spielberg's 2012 film, with a screenplay by Tony Kushner, on President Abraham Lincoln's effort in January 1865 to pass the Thirteenth Amendment in the House. Historians have praised its detail and questioned how it shows the road to abolition.",
     references: [
-
+    "Doris Kearns Goodwin, Team of Rivals (Simon & Schuster, 2006)"
     ]
   },
   "Lion of the Desert": {
@@ -21161,7 +21191,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Macbeth has been adapted to film, television, opera, novels, comics and other media. Giuseppe Verdi's Italian opera Macbeth, with a libretto by Francesco Maria Piave, dates from 1847 and was revised in French in 1865; Ernest Bloch's opera premiered in Paris in 1910. Akira Kurosawa's Throne of Blood of 1957 moves the story from medieval Scotland to feudal Japan, with elements drawn from Noh drama. Orson Welles directed a Macbeth in 1936 for the Negro Theatre Unit of the Federal Theatre Project in Harlem, set in Haiti, and filmed the play in 1948.</p><p>The play has been staged in many languages and traditions: Yukio Ninagawa's 1980 production set it in the 16th-century Japanese Civil War, Huang Zuolin's Kunju Macbeth was performed in 1986, B. V. Karanth adapted it to the Yakshagana tradition in 1979, and in 1977 Pavel Kohout made a 75-minute version for five actors to be carried in a suitcase to people's homes in Soviet-controlled Prague.</p>",
     summary: "Macbeth is Shakespeare's tragedy of a Scottish general who murders King Duncan and takes the throne, first performed around 1606. It draws on the eleventh-century king Macbeth through Holinshed's Chronicles, but its events differ extensively from the history of the real Macbeth.",
     references: [
-
+    "Henry Neill Paul, The Royal Play of Macbeth: When, Why, and How It Was Written by Shakespeare (Macmillan, 1950)",
+    "Garry Wills, Witches and Jesuits: Shakespeare's Macbeth (Oxford University Press, 1996)",
+    "Janet Adelman, Macbeth (Bloomsbury Academic, 1992)",
+    "Herbert R. Coursen, Macbeth: A Guide to the Play (Greenwood Press, 1997)"
     ]
   },
   "Nabucco": {
@@ -21173,7 +21206,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Nabucco is performed frequently around the world and has been on the Metropolitan Opera's roster since the 1960/61 season. It is regularly given at the Arena di Verona, and many performances have been preserved on DVD. The Chorus of the Hebrew Slaves is the best-known number and is regularly encored in many opera houses today. When the Metropolitan Opera opened its season in September 2001, eleven days after the destruction of the World Trade Center, the chorus began by singing Va, pensiero in honour of the victims.</p><p>At Verdi's funeral procession, when his body was moved to the crypt of the Casa di Riposo, Arturo Toscanini conducted Va, pensiero with a chorus of 820 singers before a crowd estimated at 300,000. The Israeli Opera celebrated its 25th anniversary in 2010 with Nabucco at Masada, and in June 2019 performed it again in the Sultan's Pool, just outside the wall of the Old City of Jerusalem.</p>",
     summary: "Nabucco is Verdi's four-act Italian opera of 1841–1842 on the fall of Jerusalem to Nebuchadnezzar II and the exile of the Jews, set within a plot of rivalry and a king's madness. Its chorus Va, pensiero is its best-known number, and its Nabucco merges Nebuchadnezzar, Nabonidus and Cyrus.",
     references: [
-
+    "Julian Budden, The Operas of Verdi (Cassell, 1973)",
+    "Mary Jane Phillips-Matz, Verdi: A Biography (Oxford University Press, 1993)"
     ]
   },
   "Napoleon Crossing the Alps": {
@@ -21197,7 +21231,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Marie Ostby argues that Satrapi's work marks a watershed in the global history of the graphic novel, shown by the later use of the form as a cross-cultural representation of the twenty-first-century Middle East. The series is widely taught: scholars including Lisa Botshon and Melinda Plastas assert that it gives students a platform to question Western stereotypes and fear surrounding the Middle East, and it is read in middle schools and high schools for visual literacy and for discussion of cultural difference.</p><p>It was adapted as an animated film co-directed by Satrapi and Vincent Paronnaud, released by Sony Pictures Classics. It premiered at the Cannes Film Festival in 2007, won the Jury Prize, drew complaints from the Iranian government before its screening, and was nominated for an Academy Award for best animated feature. In 2009 two Iranian-born artists living in Shanghai, who give their names only as Payman and Sina, made Persepolis 2.0, a ten-page online version with Satrapi's permission that reused her drawings with new text about the re-election of President Mahmoud Ahmadinejad on 12 June 2009.</p>",
     summary: "Persepolis is Marjane Satrapi's autobiographical series of graphic novels, drawn in black and white, about growing up in Tehran during the Iranian Revolution and the war with Iraq, her years in Vienna and her return. Published in French from 2000 to 2003, it was filmed in 2007 and challenged in United States schools.",
     references: [
-
+    "Marjane Satrapi, Persepolis: The Story of a Childhood (Pantheon Books, 2003)",
+    "Manijeh Mannani (ed.), Familiar and Foreign: Identity in Iranian Film and Literature (AU Press, 2015)"
     ]
   },
   "Pocahontas (1995 film)": {
@@ -21209,7 +21244,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>A live musical show, The Spirit of Pocahontas, played at Disneyland during the film's release, a video game appeared in 1996, and the sequel Pocahontas II: Journey to a New World followed in 1998. Critics have traced the film's influence on later films: Sophie Gilbert of The Atlantic argued that its heroine influenced the portrayal of Disney's later heroines, Mulan, Rapunzel, Merida and Elsa, and Tasha Robinson of The Verge wrote that Moana draws on it. Avatar (2009) has been compared to it; its producer Jon Landau said Avatar is akin to Pocahontas with the Na'vi in the place of Native Americans, and James Cameron said he had conceived Avatar long before the film.</p><p>The New York Times reported in 2023 that Disney appeared to downplay the film and was not interested in remaking it, as it had done with other animated films, because of its subject matter and associated historical controversy. In 2025 the same newspaper reported the lasting popularity of Colors of the Wind.</p>",
     summary: "Disney's 1995 animated musical tells of Pocahontas and John Smith at Jamestown in 1607 as a love story ending in peace. Historians point out that she was around 10 or 11 and that no romance is recorded. It won two Academy Awards and divided critics over its history.",
     references: [
-
+    "Stephen Robello, The Art of Pocahontas (Hyperion, 1995)"
     ]
   },
   "Ponniyin Selvan": {
@@ -21221,7 +21256,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Many attempts were made to put the novel on screen. In 1958 M. G. Ramachandran bought the rights for 10,000 rupees and announced that he would produce, direct and star in a film, but an accident kept him from it. In the late 1980s Kamal Haasan, who had bought the rights from Ramachandran, and Mani Ratnam worked on a first draft but shelved it as it did not make financial sense then. Haasan later tried a forty-part television series, and a further attempt of the 2010s with the writer Jeyamohan was shelved over costs and the refusal of temple officials to allow filming. Mani Ratnam restarted the project in 2019 and filmed it in two parts, the first covering the first two volumes and the second volumes three to five. They were released on 30 September 2022 and 28 April 2023 in five Indian languages, with Vikram, Aishwarya Rai Bachchan, Jayam Ravi, Karthi and Trisha in the cast.</p><p>The novel was also adapted for the stage in 1999 by E. Kumaravel, in a performance of four hours and 20 minutes with 72 actors, and again in 2014. Comic books from Nila comics adapt it two chapters at a time, in Tamil and English, and Preetha Rajah Kannan's The Tiger Throne retells it in one English novel.</p>",
     summary: "Ponniyin Selvan is Kalki Krishnamurthy's Tamil novel of plots around the Chola throne, centred on the prince Arunmozhivarman, the later Rajaraja I, and the murder of his brother Karikalan. Serialised from 1950 to 1954, it was filmed by Mani Ratnam in 2022 and 2023.",
     references: [
-
+    "Mini Krishnan (ed.), Kalki R. Krishnamurthy's Ponniyin Selvan (Macmillan India, 1999)"
     ]
   },
   "Rabbit-Proof Fence": {
@@ -21233,7 +21268,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>In 2005 the British Film Institute included the film in its list of 50 films one should see by the age of 14. The debate it set off in Australia, between the filmmakers, a government minister, commentators and historians, was itself part of the wider argument over how the removals should be described.</p><p>The film is one of a number of Australian works on the Stolen Generations. The documentary Lousy Little Sixpence (1983) was the first film to deal with the subject. Later works include Jane Harrison's play Stolen (1998), the film The Sapphires (2012) and Archie Roach's song \"Took the Children Away\" (1990). Jack Davis's play Kullark, in which an Aboriginal man is forcibly moved to the settlement and tries repeatedly to escape, and Anna Haebich's book Broken Circles are among the works that tell of life at Moore River. The book and the film both tell the story of the three girls who ran away from the settlement in 1931.</p>",
     summary: "Rabbit-Proof Fence is Phillip Noyce's 2002 film of three Aboriginal girls taken to the Moore River Native Settlement in 1931 and their walk home along the rabbit-proof fence. It is based on Doris Pilkington Garimara's book about her mother, and it drew a public dispute in Australia over its accuracy.",
     references: [
-
+    "Doris (Nugi Garimara) Pilkington, Follow the Rabbit-Proof Fence (University of Queensland Press, 1996)"
     ]
   },
   "Red Cliff (2008 film)": {
@@ -21257,7 +21292,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The image became a well-known reference in Russian culture and has been parodied or emulated in political cartoons, among them Members of Duma drafting a reply to Stolypin and Soviet leaders writing a letter of defiance to George Curzon. Beyond Russia it is frequently used as a symbol or metonymy for the Cossacks in general. The Cossacks expansion to the video game Europa Universalis IV adapted the text of the reply for its trailer and used artwork based on the painting, the game Cossacks: European Wars has the central detail of the picture in its logo, and Cossacks 3 uses it as the background of its main menu. The 2009 Russian film Taras Bulba depicts the scene itself, and the American film of the same name includes the painting in its opening credits.</p><p>The reply's text inspired adaptations. The best known is probably Guillaume Apollinaire's French versification, Réponse des Cosaques Zaporogues au Sultan de Constantinople, part of La Chanson du mal-aimé in Alcools of 1913. Dmitri Shostakovich set it in his Symphony No. 14, and Léo Ferré set it in a full oratorio in 1953. The painter Vassily Nesterenko made a version in 2017 with modern Russian soldiers in Syria, and the French photographer Émeric Lhuisset made a photographic version in 2023 with modern Ukrainian soldiers; he donated a print to the Kherson Regional Art Museum, which Russian troops had looted in 2022.</p>",
     summary: "Reply of the Zaporozhian Cossacks is Ilya Repin's painting of Cossacks laughing as they write an insulting answer to the Ottoman sultan Mehmed IV in 1676. It rests on a legend with no reliable evidence, and it has become a symbol of the Cossacks, claimed by both Russia and Ukraine.",
     references: [
-
+    "Daniel. C. Waugh, The Great Turkes Defiance: On the History of the Apocryphal Correspondence of Ottoman Sultan in its Muscovite and Russian Variants (1978)"
     ]
   },
   "Richard III (play)": {
@@ -21269,7 +21304,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Colley Cibber's adaptation, staged at Drury Lane from 1700, was the most successful of the Restoration adaptations, and Cibber played the role until 1739. His version stayed on the stage for the next century and a half, until Shakespeare's text returned at Sadler's Wells in 1845. The phrases \"Now is the winter of our discontent\" and \"A horse, a horse, my kingdom for a horse\" passed into common speech; John Steinbeck took the first for the title of a novel, and the British press later popularised \"Winter of Discontent\" for the strikes of 1978–79.</p><p>Films include Laurence Olivier's of 1955, Richard Loncraine's of 1995 with Ian McKellen, set in a fictional fascist England of the 1930s, and Al Pacino's Looking for Richard of 1996. A film of 1912 with Frederick Warde is considered the earliest surviving American feature film. Television versions include the BBC Television Shakespeare of 1983 and the Hollow Crown of 2016 with Benedict Cumberbatch. Confederate propaganda in Virginia compared Abraham Lincoln to Richard, and that John Wilkes Booth, who assassinated Lincoln, was an actor known for playing both Richard and Richmond.</p>",
     summary: "Richard III is Shakespeare's play of the rise and fall of the last Yorkist king, probably written c. 1592–1594. It follows the Tudor chroniclers in making Richard a murderer, and departs from the record in many details, from Queen Margaret's presence at court to the death at Bosworth.",
     references: [
-
+    "Annaliese Connolly, Richard III: A Critical Reader (A&C Black, 2013)",
+    "Michael A. Hicks, Richard III as Duke of Gloucester: a study in character (University of York, 1986)",
+    "Paul Murray Kendall, Richard the Third (W. W. Norton, 1956)"
     ]
   },
   "Saving Private Ryan": {
@@ -21293,7 +21330,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>After the film, Spielberg founded the Survivors of the Shoah Visual History Foundation to film the testimony of as many survivors of the Holocaust as possible, and he used proceeds from the film to finance related documentaries. The film is credited with increasing Holocaust remembrance and awareness as the remaining survivors die, in the words of the professor Alan Mintz.</p><p>The film increased interest in Kraków. In 2007 the city bought Schindler's enamel factory and made it a permanent exhibition about the German occupation from 1939 to 1945; the museum opened in June 2010. In May 2025, eighty years after the war, part of the Brünnlitz factory opened as the Museum of Survivors, supported by funds from the regional government and the European Union. The American Film Institute ranked Fiennes's Göth 15th in its list of film villains. In May 2026 Pope Leo XIV invoked the film in his encyclical Magnifica Humanitas as a call not to consign the past to oblivion.</p>",
     summary: "Schindler's List is Steven Spielberg's 1993 black-and-white film of how Oskar Schindler used his factories to save more than a thousand Jews from the Holocaust. It follows Thomas Keneally's novel, changes some figures of the record, and has been praised and criticised.",
     references: [
-
+    "Yosefa Loshitzky (ed.), Spielberg's Holocaust: Critical Perspectives on Schindler's List (Indiana University Press, 1997)",
+    "David M. Crowe, Oskar Schindler: The Untold Account of His Life, Wartime Activities, and the True Story Behind the List (Westview Press, 2004)",
+    "Franciszek Palowski, The Making of Schindler's List: Behind the Scenes of an Epic Film (Carol Publishing Group, 1998)"
     ]
   },
   "Shōgun (novel)": {
@@ -21305,7 +21344,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The novel has been adapted into two television series, a stage musical, a board game and three video games. For the first, NBC's nine-hour miniseries of 1980 with Richard Chamberlain, Toshiro Mifune, Yoko Shimada and John Rhys-Davies, Clavell and the writer Eric Bercovici left out the struggle between Toranaga and the other warlords and kept Blackthorne's adventures and his romance with Mariko. Most of the Japanese dialogue was neither subtitled nor dubbed, to keep to Blackthorne's point of view. It won the Primetime Emmy for Outstanding Limited Series in 1981.</p><p>The 2024 FX series, with Hiroyuki Sanada, who was also co-producer, premiered on 27 February 2024. In contrast to the 1980 miniseries it follows both plotlines of the novel and translates the dialogue between Japanese characters, though it changes some names, Yabu becoming Yabushige, and some deaths: Nagakado and Hiromatsu die, while their counterparts in the book survive. It won the Emmy for Outstanding Drama Series, making Shōgun the first work adapted into two television series to win Emmys for both.</p><p>Shōgun: The Musical was produced in 1990, and the tabletop publisher FASA issued James Clavell's Shogun in 1983. A developer of the role-playing game Wizardry has said that its most powerful weapon, the Muramasa Blade, was spelled Murasama after the sword in the novel. Clavell's novel is one of numerous works of fiction and non-fiction based on Adams's life.</p>",
     summary: "Shōgun is James Clavell's 1975 novel of an English pilot stranded in Japan in 1600 and the rivalry between the lord Toranaga and his enemies. Its characters are renamed historical figures, chiefly William Adams and Tokugawa Ieyasu, and it was adapted for television in 1980 and 2024.",
     references: [
-
+    "Henry D. II Smith (ed.), Learning from Shōgun: Japanese History and Western Fantasy (University of California, Santa Barbara / The Japan Society, 1980)",
+    "Gina Macdonald, James Clavell: A Critical Companion (Greenwood Publishing Group, 1996)"
     ]
   },
   "Song of Roland": {
@@ -21317,7 +21357,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The poem produced many versions. A Latin prose Historia Caroli Magni, often known as the Pseudo-Turpin, is earlier, and a Latin poem, Carmen de Prodicione Guenonis, was composed around 1120. Around 1170 Konrad der Pfaffe translated it into Middle High German as the Rolandslied, replacing French topics with generically Christian ones, and it was rendered into Middle Dutch in the 13th century, into Occitan as Ronsasvals, and into Old Norse as the Karlamagnús saga. Faroese and Norwegian ballads draw on it. In 1516 Ludovico Ariosto published Orlando Furioso, which deals largely with characters first described in the poem.</p><p>It belongs to the Matter of France, and the Song of Roland and other works of that cycle made Charlemagne a leader of Christian knights against Muslims. Roland became a figure of Italian verse romance and of German cities: the statue before Bremen City Hall dates from 1404, and the English expression to give a Roland for an Oliver recalls the poem. In modern times it was retold for children by James Baldwin and by Henrietta Elizabeth Marshall in 1907, and it has an important place in the background of Graham Greene's The Confidential Agent of 1939. A replica of Roland's sword Durandal is embedded in the cliff at Rocamadour, after a 12th-century legend of the town.</p>",
     summary: "The Song of Roland is an Old French epic of about 4,000 lines, composed in the 11th century, that retells the destruction of Charlemagne's rear guard at Roncevaux Pass in 778 with Saracens as the attackers and Ganelon as the traitor. The record names Basques, and the poem became France's national epic.",
     references: [
-
+    "Ian Short, La Chanson de Roland (Le Livre de Poche, 1990)",
+    "Simon Gaunt, The Song of Roland, and Other Poems of Charlemagne (Oxford University Press, 2016)"
     ]
   },
   "The Admiral (Roaring Currents)": {
@@ -21353,7 +21394,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The play has been adapted many times. A Franco-East German film of 1957, directed by Raymond Rouleau, had a screenplay by Jean-Paul Sartre. Miller wrote the screenplay of the 1996 film, with Paul Scofield, Daniel Day-Lewis and Winona Ryder, which earned him his only Academy Award nomination. Robert Ward's opera of 1961 received the 1962 Pulitzer Prize for Music. Ballets were staged by William Tuckett for The Royal Ballet in 2000 and by Helen Pickett for the Scottish Ballet in 2019, and television productions include one of 1968 with George C. Scott and one by the Royal Shakespeare Company in 2006.</p><p>Lion Feuchtwanger had anticipated Miller's theme: his play Wahn oder der Teufel in Boston, written in 1947, premiered in Germany in 1949 and was performed in Los Angeles in 1953 as The Devil in Boston.</p>",
     summary: "The Crucible is Arthur Miller's 1953 play about the Salem witch trials of 1692 to 1693, written as an allegory for McCarthyism. It keeps many real names but changes ages, merges judges and invents motives, and became a central work of American drama.",
     references: [
-
+    "Harold Bloom, Arthur Miller's The Crucible (Chelsea House, 2008)",
+    "Paul S. Boyer, Salem Possessed: The Social Origins of Witchcraft (Harvard University Press, 1974)",
+    "Susan C. W. Abbotson, Critical companion to Arthur Miller: a literary reference to his life and work (Infobase, 2007)"
     ]
   },
   "The Death of Marat": {
@@ -21365,7 +21408,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The painting became one of the most famous images of the French Revolution. Nineteenth-century works inspired by it include Paul Jacques Aimé Baudry's Charlotte Corday, and in the twentieth century it inspired artists such as Pablo Picasso and Edvard Munch, and writers such as Peter Weiss, whose play Marat/Sade takes its subject from Marat's assassination. Herman Braun-Vega has appropriated it, at times as a vehicle for political commentary.</p><p>Georges Hatot made a short silent film, La Mort de Marat, for the Lumière Company in 1897. The composition influenced a scene in Stanley Kubrick's Barry Lyndon of 1975, and Andrzej Wajda's film Danton of 1983 includes scenes in David's studio showing the portrait of Marat being painted. Derek Jarman's Caravaggio of 1986, The Red Violin of 1998 and About Schmidt of 2002 each recreate the pose in a bath. Vik Muniz recreated it from waste in the documentary Waste Land of 2010, and the picture or recreations of it have served as album covers, among them Cold Chisel's East of 1980 and Andrew Bird's My Finest Work Yet of 2019.</p>",
     summary: "The Death of Marat is Jacques-Louis David's painting of his friend Jean-Paul Marat dead in his bath after Charlotte Corday stabbed him on 13 July 1793. Made in the months after the killing, it shows the revolutionary as a martyr and remains one of the best-known images of the French Revolution.",
     references: [
-
+    "J. Guilhaumou, La mort de Marat (Complexe, 1989)",
+    "Jorg Traeger, Der Tod des Marat: Revolution des menschenbildes (Prestel, 1986)",
+    "T. Crow, Emulation. Making artists for Revolutionary France (Yale University Press, 1995)"
     ]
   },
   "The Killing Fields (film)": {
@@ -21389,7 +21434,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Brynner's shaven head, arms on hips and fierce expression became his trademark, and he came to dominate the musical, touring in the role for years. The 1956 film, with Brynner and Deborah Kerr, won five Academy Awards, including Best Actor for Brynner. A CBS television comedy of 1972 starring Brynner was cancelled after 13 episodes, and Margaret Landon sued its makers unsuccessfully over their \"inaccurate and mutilated portrayals\". An animated film appeared in 1999.</p><p>The musical's picture of Mongkut as a dancing despot is condemned in Thailand as disrespectful, and the 1999 film Anna and the King, with Jodie Foster and Chow Yun-fat, was also banned there. A Thai critic complained that it made Mongkut appear like a cowboy. The musical has been revived often, among them Renshaw's production, which won the Tony Award for Best Revival in 1996, and Sher's in 2015, which won another. Community theatres, schools and universities still stage it regularly.</p>",
     summary: "The King and I is Rodgers and Hammerstein's 1951 musical about Anna Leonowens, a British teacher at the court of King Mongkut of Siam in the 1860s. It ran for 1,246 performances on Broadway and was banned in Thailand, whose officials and kings have disputed its picture of Mongkut.",
     references: [
-
+    "Susan Morgan, Bombay Anna: The Real Story and Remarkable Adventures of the King and I Governess (University of California Press, 2008)",
+    "Thomas S. Hischak, The Rodgers and Hammerstein Encyclopedia (Greenwood Publishing Group, 2007)",
+    "Frederick Nolan, The Sound of Their Music: The Story of Rodgers and Hammerstein (Applause Theatre and Cinema Books, 2002)"
     ]
   },
   "The Last Emperor": {
@@ -21401,7 +21448,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film made the Forbidden City a setting that had not appeared in a Western feature film before; it was the first feature authorised by the People's Republic to be shot there. The theatrical release ran 163 minutes. An extended version of 218 minutes was made as a television miniseries, and Vittorio Storaro and Bertolucci have both said that it is not a true director's cut. The Criterion Collection issued a four-disc edition in 2008 with both versions and commentary by Ian Buruma, and a Blu-ray followed in January 2009. A 4K restoration in the original 2.35:1 ratio was released on Blu-ray and UHD in 2023, after a period in which the original ratio was hard to find on disc.</p><p>Tunzelmann argued that the film is more widely known than the biographies of Puyi, and that it therefore shapes what most people believe about him. The 2013 3D conversion shown at Cannes Classics kept the film before new audiences, and the comedy Big Shot's Funeral has a plot that involves a fictional remake of it.</p>",
     summary: "The Last Emperor is Bernardo Bertolucci's 1987 film on the life of Puyi, the last Qing emperor, from his enthronement in 1908 to his death in 1967. Filmed in the Forbidden City, it won nine Academy Awards. Historians have noted that it downplays Puyi's cruelty and departs from the record in several details.",
     references: [
-
+    "Edward Behr, The Last Emperor (Futura, 1987)"
     ]
   },
   "The Mission (1986 film)": {
@@ -21413,7 +21460,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film has been placed on several lists. It appears in the Religion section of the Vatican film list of 1995 and was number one on the Church Times's list of the Top 50 Religious Films in 2007. Morricone's score ranked number 23 in the American Film Institute's 100 Years of Film Scores in 2005 and number one in ABC's Classic 100 Music in the Movies in 2013.</p><p>The missions had been praised as idyllic communities by Montesquieu in 1748 and even by Rousseau, and the story of the reductions has continued to be romanticised, this film among the tellings that do so. They have been described both as a 'socialist utopia' and as places of 'rigid, severe and meticulous regimentation'. The film's story relates to the events of the 1750s on a miniature scale. The Guaraní War also appears in earlier works named in the history, Voltaire's Candide of 1759 and Basílio da Gama's poem O Uraguai of 1769.</p>",
     summary: "The Mission is a 1986 film by Roland Joffé, from a script by Robert Bolt, in which a Jesuit priest and a former slave trader face the handing of Guaraní missions to Portugal after the Treaty of Madrid. It won the Palme d'Or and an Academy Award for cinematography.",
     references: [
-
+    "John Hemming, Red Gold: The conquest of the Brazilian Indians, 1500-1760 (Harvard University Press, 1978)"
     ]
   },
   "The Raft of the Medusa": {
@@ -21425,7 +21472,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The painting is described as a landmark in the emerging Romantic movement in French painting, which \"laid the foundations of an aesthetic revolution\" against the prevailing Neoclassical style. Delacroix said that seeing it unfinished in Géricault's studio left so tremendous an impression that he ran back to his room; its influence is seen in his The Barque of Dante of 1822, and Hubert Wellington wrote that Delacroix's Liberty Leading the People springs from it. Writers also trace its influence in the work of J. M. W. Turner, Gustave Courbet and Édouard Manet, and the art historian Albert Elsen saw it as an encouragement to Auguste Rodin's The Gates of Hell.</p><p>Its image has been reused many times. The American artist George Cooke made a smaller copy between 1826 and 1830 that was shown in Boston, Philadelphia, New York and Washington, D.C., and London saw two theatrical entertainments built on the raft story. Later works on the Méduse include Friedrich von Flotow's opera Le naufrage de la Méduse (1839), Georg Kaiser's play Das Floß der Medusa, Hans Werner Henze's oratorio of 1968, and Julian Barnes's chapter on the painting in A History of the World in 10½ Chapters. The scene is also parodied in the comic Astérix Légionnaire (1967), and the Pogues put it on the cover of their album Rum Sodomy & the Lash (1985). It hangs in the Louvre.</p>",
     summary: "The Raft of the Medusa is Géricault's huge oil painting of 1818–1819, showing the survivors of the raft of the wrecked French frigate Méduse as they first sight a rescue ship in July 1816. It divided critics at the 1819 Salon and is now in the Louvre.",
     references: [
-
+    "Jonathan Miles, The Wreck of the Medusa: The Most Famous Sea Disaster of the Nineteenth Century (Atlantic Monthly Press, 2007)",
+    "Alexander McKee, Wreck of the Medusa: Mutiny, Murder, and Survival on the High Seas (Skyhorse Publishing, 2007)",
+    "Albert Boime, Art in an Age of Counterrevolution 1815–1848 (University of Chicago Press, 2004)"
     ]
   },
   "The Third of May 1808": {
@@ -21437,7 +21486,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The first paraphrase of the painting was Édouard Manet's Execution of Emperor Maximilian, painted in several versions between 1867 and 1869. Manet may have seen the work at the Prado in 1865, and his paintings were too sensitive to be exhibited in France in his lifetime. The painting is cited as an influence on Pablo Picasso's Guernica of 1937, and Picasso's Massacre in Korea of 1951 refers to its composition even more directly. In 2006 the Prado and the Reina Sofía showed The Third of May, Guernica and Manet's Execution in one room. Norman Rockwell's Murder in Mississippi of 1965 echoes its composition and lighting, and the painting is also said to have inspired Gerald Holtom's peace sign.</p><p>The painting has been called one of the first paintings of the modern era. Fred Licht reads in it a shift from the nobility of individual martyrdom to the futility of mass murder and anonymity. Both May paintings were damaged in a road accident while being taken to Valencia for safety during the Spanish Civil War, and were restored in 2008. In 2009 the Prado chose the painting as one of its fourteen most important works to be shown in Google Earth.</p>",
     summary: "The Third of May 1808 is Francisco Goya's painting of French soldiers shooting Spanish captives in Madrid on the morning after the Dos de Mayo uprising. Goya proposed it in 1814 and completed it that year. It is now in the Prado and was a model for Manet and Picasso.",
     references: [
-
+    "Hugh Thomas, Goya: The Third of May 1808 (The Penguin Press, 1972)",
+    "Janis A. Tomlinson, Goya in the Twilight of Enlightenment (Yale University Press, 1992)"
     ]
   },
   "The Three Musketeers": {
@@ -21449,7 +21499,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The novel has been adapted many times. Films include the silent version of 1921 with Douglas Fairbanks, Richard Lester's two-part The Three Musketeers (1973) and The Four Musketeers (1974), the Soviet musical D'Artagnan and Three Musketeers (1978), and the French two-part The Three Musketeers: D'Artagnan and The Three Musketeers: Milady (2023). The BBC adapted it for television in 1954, 1966 and, as The Musketeers, in 2014. Dogtanian and the Three Muskehounds (1981) is a Spanish-Japanese anime in which the characters are dogs. There have been an opera in Dumas's lifetime, with music by Albert Visetti, a Broadway musical in 1928 with music by Rudolf Friml that ran for 318 performances, plays, radio dramas and board and video games.</p><p>The film The Man in the Iron Mask (1998) shows the older musketeers in a plot with King Louis XIV, though it strays from the novel. The Smiths' song \"You've Got Everything Now\" borrows a line from Dumas's description of Athos. In Slumdog Millionaire the final question asks the name of the third musketeer, Aramis. The Israeli spy Eli Cohen used a book cypher based on a French copy of the novel for his messages to Israel, and a copy at Mossad headquarters was used to decode them.</p>",
     summary: "The Three Musketeers is Alexandre Dumas's 1844 novel of the young d'Artagnan and the musketeers Athos, Porthos and Aramis in the France of Louis XIII, Richelieu and the Siege of La Rochelle. Dumas drew on a fictionalised memoir of the real d'Artagnan, who in fact joined the Musketeers only in the 1630s.",
     references: [
-
+    "Claude Schopp, Alexandre Dumas, Genius of Life (Franklin Watts, 1988)"
     ]
   },
   "The Woman King": {
@@ -21473,7 +21523,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>While not the first major African novelist, Achebe self-consciously defined the political role of African writers and established a model for the continent's postcolonial literature. Chimamanda Ngozi Adichie, in a CNN interview, observed that the novel influenced later African authors' style, language and themes, and Binyavanga Wainaina, Helon Habila, Uzodinma Iweala and Okey Ndibe have cited Achebe as an influence. The novel was followed by No Longer at Ease and Arrow of God, which together form the \"African trilogy\".</p><p>It has been adapted several times. The Nigerian Broadcasting Corporation broadcast the radio drama Okonkwo in April 1961, with Wole Soyinka in a supporting role. A film of the same name, also called Bullfrog in the Sun, was directed by Hansjürgen Pohland and starred Princess Elizabeth of Toro, Johnny Sekka and Orlando Martins. In 1987 David Orere directed a television miniseries for the Nigerian Television Authority. In 1999 the band The Roots released an album of the same name, and Biyi Bandele's stage adaptation was performed at the Kennedy Center. Roger Craig Vogel composed a song cycle, Things Fall Apart, in 2011. The novel was read aloud at the South Bank Centre in London on 15 April 2018, its 60th anniversary.</p>",
     summary: "Things Fall Apart is Chinua Achebe's 1958 novel of Okonkwo, a warrior of the fictional Igbo clan of Umuofia, whose world is upended by missionaries and a colonial government. Rejected by several publishers, it became one of the most translated works of literature.",
     references: [
-
+    "Ezenwa-Ohaeto, Chinua Achebe: A Biography (Indiana University Press, 1997)"
     ]
   },
   "Vinland Saga": {
@@ -21497,7 +21547,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The novel has been adapted many times. The first Russian film, by Vladimir Gardin, appeared in 1915, and King Vidor directed an American version in 1956 with Audrey Hepburn, Henry Fonda and Mel Ferrer. Sergei Bondarchuk's Soviet film of 1966 and 1967, 431 minutes in four parts, won the Oscar for Best Foreign Language Film; its Borodino sequence used 12,000 Soviet troops. The BBC made a serial in 1972 and 1973 with Anthony Hopkins as Pierre, and another in 2016 scripted by Andrew Davies. Sergei Prokofiev composed an opera on it in the 1940s, which premiered in Leningrad in 1955, and Dave Malloy's electropop opera Natasha, Pierre and The Great Comet of 1812, based on Natasha's affair with Anatole, reached Broadway in 2016.</p><p>The book also shaped how Russians remember the war. The invasion of 1812 remains present in Russian culture through War and Peace and Tchaikovsky's 1812 Overture. Tolstoy wrote of Borodino that the French army was still able to crawl to Moscow but was doomed to perish there, \"bleeding to death from the mortal wound received at Borodino\". Public readings of the whole novel have been staged: Russian state television broadcast one in December 2015 with 1,300 readers in over 30 cities.</p>",
     summary: "War and Peace is Leo Tolstoy's novel of five Russian families during the Napoleonic Wars, published in full in 1869. It follows them from Austerlitz in 1805 through Borodino, the burning of Moscow and the French retreat of 1812, and breaks off for essays on how history works.",
     references: [
-
+    "Kathryn B. Feuer, Tolstoy and the Genesis of War and Peace (Cornell University Press, 2008)",
+    "Edward Baker Greenwood, Tolstoy: The Comprehensive Vision (Taylor & Francis, 1980)"
     ]
   },
   "Water Margin": {
@@ -21509,7 +21560,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Rebels repeatedly took the novel as a model. Many late Ming rebel leaders took the names or nicknames of its heroes, and Frederic Wakeman wrote that the fraternal hierarchy of Taiping leaders was partly modelled on the Liangshan brotherhood. Elizabeth Perry traced the Nian Rebellion's slogan banner to it, and the Baguadao sect used a banner inscription at the Eight Trigrams uprising of 1813 that refers to it. The Green Gang and the Blue Shirts Society drew on its martial fraternity. The phrase bi shang Liangshan, 'being forced to climb the Liang mountains', became an expression for being driven to rebel.</p><p>It also shaped fiction and art. Sixteen sequels were published from the Ming dynasty to the Republican period, among them Yu Wanchun's Dangkou Zhi, which Yu wrote to portray the outlaws as mass murderers and which the Taiping ordered burned. In Japan, Kyokutei Bakin's translation of 1805, illustrated by Hokusai, started a craze for Suikoden, followed by Kuniyoshi's prints and Kenzo Kitakata's Suikoden, which has sold more than 11.6 million copies. The Peking opera stage has over seventy plays based on it, Konami's Suikoden games and Koei's Bandit Kings of Ancient China draw on it, and Money-suited playing cards, thought to be the ancestor of modern playing cards and mahjong tiles, are also called Water Margin cards.</p>",
     summary: "Water Margin is a Chinese vernacular novel of the Ming dynasty about 108 outlaws at Liangshan Marsh who accept an amnesty from Emperor Huizong. It grew from the real rebel Song Jiang's story, the folk tales and plays that followed it, and several editions, and it has been banned, praised and fought over for centuries.",
     references: [
-
+    "Scott W. Gregory, Bandits in Print: \"The Water Margin\" and the Transformations of the Chinese Novel (Cornell University Press, 2023)",
+    "Andrew H. Plaks, The Four Masterworks of the Ming Novel: Ssu ta ch'i-shu (Princeton University Press, 1987)",
+    "C. T. Hsia, The Classic Chinese Novel: A Critical Introduction (Chinese University of Hong Kong, 2016)",
+    "Ellen Widmer, The Margins of Utopia: Shui-hu hou-chuan and The Literature of Ming Loyalism (Harvard University Press, 1987)"
     ]
   },
   "Wolf Hall": {
@@ -21533,7 +21587,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film made the defence of Rorke's Drift widely known, and it stayed in cinemas for twelve years before its first television showing, after which it became a television perennial in Britain. Michael Caine's career followed from it. Endfield later wrote the prequel Zulu Dawn (1979), on the Battle of Isandlwana, the aftermath of which opens the first film. The Battle of Helm's Deep in Peter Jackson's The Lord of the Rings: The Two Towers was filmed in a manner deliberately reminiscent of it.</p><p>The film also left objects behind: Stanley Baker bought John Chard's Victoria Cross in 1972, believing it a replica, and after his death it was sold to a collector at a low price before being found to be genuine. A soundtrack album by John Barry, a dance called the \"Zulu Stamp\", a Dell comic book and Conte toy soldiers accompanied its release.</p>",
     summary: "Zulu is Cy Endfield's 1964 film of the defence of Rorke's Drift on 22 and 23 January 1879, when about 150 British soldiers held off a Zulu force of thousands. It follows the battle's course but invents characters and scenes, and it was banned for black audiences in South Africa.",
     references: [
-
+    "Sheldon Hall, Zulu: With Some Guts Behind It: The Making of the Epic Movie (Tomahawk, 2005)",
+    "Donald R. Morris, The Washing of the Spears: The Rise and Fall of the Zulu Nation (Da Capo Press, 1998)"
     ]
   },
   "Aguirre, the Wrath of God": {
@@ -21545,7 +21600,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Francis Ford Coppola said Aguirre was a strong influence on Apocalypse Now (1979), which contains what appear to be deliberate visual quotations from it. Martin Rubin has also named Terrence Malick's The New World (2005) among films strongly influenced by it, and Channel 4 listed The Mission, Predator and The Blair Witch Project.</p><p>The film shaped how many viewers picture the Amazon expeditions of the 16th century. Critics have read it as a comment on imperialism in general: film journalists describe its departures from the record as creative decisions that reflect imperialist and fascist movements both before and after the conquest of South America, and Aguirre's closing speech has been compared to Hitler by one writer. Aguirre has since been portrayed on screen by Omero Antonutti in El Dorado (1988) and by Édgar Ramírez in Jungle Cruise (2021). Herzog and Kinski made five films together; Aguirre was the first.</p>",
     summary: "Werner Herzog's 1972 film follows the conquistador Lope de Aguirre, played by Klaus Kinski, as he seizes a Spanish expedition down the Amazon in search of El Dorado. Its plot is largely invented and merges two expeditions; the real Aguirre's rebellion of 1561 ended in Venezuela.",
     references: [
-
+    "Werner Herzog, Herzog on Herzog (Faber & Faber, 2003)"
     ]
   },
   "Alexander Nevsky (film)": {
@@ -21557,7 +21612,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The half-hour Battle of the Ice has served as a model for epic movie battles ever since, among them Henry V, Spartacus and The Empire Strikes Back. Scenes from the film were incorporated into the American propaganda film The Battle of Russia in 1943. Woody Allen's Love and Death (1975) used the score, Wizards (1977) used stock footage in its battle sequences, and scenes in Conan the Barbarian (1982) were influenced by it. Tom Clancy's novel Red Storm Rising (1986) has two American intelligence officers watch the film on the eve of a world war, and a graphic novel adaptation, Nevsky: Hero of the People, appeared in 2012.</p><p>During the Second World War Nevsky became a national Soviet Russian symbol of the struggle against German occupation, and the Order of Alexander Nevsky was established as a military award in 1942. The film's popular image of the battle is often mistaken for the real events, including knights drowning as the ice breaks. Prokofiev reworked the score into a concert cantata, and in 1986 and 1995 new editions of the film appeared with the music re-recorded, the second under Yuri Temirkanov with the St. Petersburg Philharmonic.</p>",
     summary: "Alexander Nevsky is Sergei Eisenstein's 1938 film of the defeat of a German crusading army on Lake Peipus in 1242, set to music by Prokofiev. Made in the shadow of the Soviet Union's quarrel with Nazi Germany, it gave the battle the picture of knights falling through breaking ice that history does not record.",
     references: [
-
+    "James Goodwin, Eisenstein, Cinema, and History (University of Illinois Press, 1993)",
+    "Ronald Bergan, Eisenstein: a life in conflict (Overlook Press, 1999)"
     ]
   },
   "All Quiet on the Western Front": {
@@ -21569,7 +21625,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The book has been billed by some as 'the greatest war novel of all time'. It is credited with creating a new genre of veterans writing about conflict and with inspiring a wide range of war memoirs and dramatic representations of the war in theatre and cinema, in Germany and in the United Kingdom and the United States. The phrase 'all quiet on the Western Front' became a colloquial expression meaning stagnation or lack of visible change in any context.</p><p>Remarque followed it in 1931 with The Road Back, about the surviving characters after the Treaty of Versailles, and the two are considered part of a trilogy with Three Comrades of 1936. The novel was filmed three times: by Lewis Milestone in 1930, in a television film by Delbert Mann in 1979 and by Edward Berger in 2022. The 1930 film won two Academy Awards, including Best Picture, and the 2022 film four. Other adaptations include a Classics Illustrated comic of 1952, a song by Elton John and Bernie Taupin on the album Jump Up! of 1982, several audiobooks and a BBC Radio 3 adaptation of 2008.</p>",
     summary: "All Quiet on the Western Front is Erich Maria Remarque's novel of a young German soldier, Paul Bäumer, who volunteers with his class and is killed in October 1918. Drawn from Remarque's own war, it was a bestseller in 1929, was banned and burnt in Nazi Germany and has been filmed three times.",
     references: [
-
+    "Harold Bloom, Erich Maria Remarque's All Quiet on the Western Front (Infobase, 2009)",
+    "Hans Wagner, Understanding Erich Maria Remarque (University of South Carolina Press, 1991)"
     ]
   },
   "Amadeus (play)": {
@@ -21605,7 +21662,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The play was answered and reworked soon after it was written. John Fletcher and Philip Massinger's The False One, of about 1620, was influenced by it and acts as a prequel, and John Dryden's All for Love of 1677 was deeply influenced by Shakespeare's treatment. In 1813 John Philip Kemble merged Antony and Cleopatra and All for Love into one play under the name of the former. Ethel Smyth's overture to the play was first performed at the Crystal Palace in London on 18 October 1890, Samuel Barber's operatic version was first performed in 1966 and John Adams's in 2022.</p><p>On the stage it has drawn a long line of pairings, among them John Gielgud and Ralph Richardson at the Old Vic in 1931, Laurence Olivier and Vivien Leigh in 1951 in repertory with Shaw's Caesar and Cleopatra, and Alan Howard and Glenda Jackson in Peter Brook's production for the Royal Shakespeare Company in 1978. In 1999 Shakespeare's Globe staged it with an all-male cast, Mark Rylance playing Cleopatra. The contrast the play draws between a pragmatic, austere Rome and a sensual, imaginative Alexandria has been central to its criticism, though critics since the later 20th century have challenged the reading of Rome as a male world and Egypt as a female one.</p>",
     summary: "Antony and Cleopatra is Shakespeare's tragedy of the Roman triumvir Mark Antony and the queen of Egypt, from the Sicilian revolt to their deaths after Actium. Based on North's Plutarch and first printed in 1623, it keeps the broad course of events while shifting between Rome and Alexandria in forty scenes.",
     references: [
-
+    "J. Leeds Barroll, The Chronology of Shakespeare's Jacobean Plays and the Dating of Antony and Cleopatra (Penn State University Press, 1965)",
+    "Sara Deats, Shakespeare Criticism: Antony and Cleopatra: New Critical Essays (Routledge, 2004)",
+    "Susan Walker (ed.), Cleopatra of Egypt: from History to Myth (Princeton University Press (British Museum Press), 2001)"
     ]
   },
   "Band of Brothers (miniseries)": {
@@ -21617,7 +21676,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Retrospective reviews have placed the series among the greatest television shows, and it is widely seen as a pioneering entry in what is called Peak TV, in large part because of its production values. It has become a benchmark for Second World War series: critics characterised the German series Generation War as \"Band of Brüder\". Its success led to two companion miniseries with the involvement of Spielberg and Hanks about other branches of the services, The Pacific in 2010 and Masters of the Air in 2024.</p><p>It has spawned commemorations and further films. In 2011 HBO aired the documentary He Has Seen War on the postwar lives of Easy Company members and of men of the 1st Marine Division, the subject of The Pacific. In 2012 the Richard D. Winters Leadership Monument, honouring American junior officers who led the way on D-Day, was unveiled near Sainte-Marie-du-Mont in Normandy, with the documentary Dick Winters: Hang Tough, narrated by Damian Lewis, who played Winters. HBO produced an official podcast in 2021 for the 20th anniversary, and announced the documentary Band of Brothers: Legacy for the 25th.</p>",
     summary: "Band of Brothers is a 2001 HBO miniseries, from Stephen E. Ambrose's book, that follows Easy Company of the 101st Airborne Division from training to the end of the Second World War. Made with the veterans' help, it condensed people and events, and which unit first reached the Kehlsteinhaus remains disputed.",
     references: [
-
+    "Stephen E. Ambrose, Band of Brothers (Touchstone (Simon & Schuster), 1992)",
+    "Richard D. Winters, Beyond Band of Brothers: The War Memoirs of Major Dick Winters (Berkley Caliber, 2005)",
+    "David Kenyon Webster, Parachute Infantry (Louisiana State University Press, 1994)"
     ]
   },
   "Barefoot Gen": {
@@ -21629,7 +21690,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Barefoot Gen helped to establish what is called A-bomb manga. Earlier works such as Brother Pikadon (1951) and Looking at the Stars (1957) existed, but Nakazawa's work marked a decisive change in tone and cultural impact and presented manga as a medium for serious historical and political reflection. In Japan it entered school libraries and was embraced as a national manga. Later artists such as Fumiyo Kōno, with Town of Evening Calm, Country of Cherry Blossoms (2003), returned to Hiroshima from the viewpoint of those born after the war.</p><p>It was among the first manga translated into English, in the early 1980s, and was published in Esperanto, German, Norwegian, Swedish, Finnish, Polish and Arabic. The Swedish edition of 1985 was possibly the earliest manga published in that language, and the Finnish edition of 1985 was the first Japanese comic published in Finland. It was adapted into three live-action films by Tengo Yamada (1976, 1977, 1980), two animated films directed by Mori Masaki (1983, 1986), a two-episode drama on Fuji Television in 2007 and several stage versions, including one in English at the Crucible Theatre in Sheffield in 1996. Interest in it revived in 2023 after the release of the film Oppenheimer.</p>",
     summary: "Barefoot Gen is Keiji Nakazawa's manga of the Hiroshima bombing and the years after it, told through the boy Gen Nakaoka, a stand-in for the author. Serialised from 1973 to 1987, it follows his own experience closely in its opening but invents much that follows.",
     references: [
-
+    "Keiji Nakazawa, Barefoot Gen Vol. 1: A Cartoon Story of Hiroshima (Last Gasp, 2004)"
     ]
   },
   "Battle of Grunwald (painting)": {
@@ -21641,7 +21702,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The painting is one of Matejko's most recognisable works and one of the best known in Poland. It has likely contributed to the popular image of the battle and to its enduring fame in Polish and Lithuanian consciousness. The battle is regarded as one of the most important in the history of both nations, and in Lithuania it is synonymous with the Grand Duchy's peak. The poet and dramatist Stanisław Wyspiański mentioned the painting in several of his works.</p><p>It has also helped fix a picture of the Grand Master. Following Długosz, later generations have called Ulrich von Jungingen hot-blooded and arrogant, and Matejko's painting and Henryk Sienkiewicz's novel The Knights of the Cross of 1900 present him so, while nineteenth-century German historiography portrayed him as a man of chivalric virtues who fell to his enemies' cunning.</p><p>The Nazi authorities treated the work as an offence against the German view of history, and Nazi Germany portrayed its Lebensraum policies as a continuation of the Order's mission. In Polish and Lithuanian memory the battle inspired resistance to Germanisation and Russification in the age of Romantic nationalism, and a monument by Antoni Wiwulski was unveiled in Kraków in 1910 before some 150,000 people.</p>",
     summary: "Jan Matejko's Battle of Grunwald, finished in 1878, shows the 1410 victory of Poland and Lithuania over the Teutonic Order, with Vytautas at the centre and the Grand Master's death as its focal scene. Painted under partition, it joined several episodes into one crowded tableau and shaped the popular image of the battle.",
     references: [
-
+    "Janusz Wałek, A history of Poland in painting (Interpress, 1988)"
     ]
   },
   "Battleship Potemkin": {
@@ -21653,7 +21714,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Odessa Steps sequence became one of the most recreated scenes in cinema. Films that pay homage to it include Brian De Palma's The Untouchables of 1987 and Steven Spielberg's Raiders of the Lost Ark of 1981, and others, such as Woody Allen's Bananas, spoof it. The painter Francis Bacon was profoundly influenced by the shot of the nurse's broken glasses and open-mouthed scream, and the artist Alexey Titarenko paid tribute to the sequence in his series City of Shadows. Aleksandr Rodchenko's posters for the film of 1925 became prominent examples of Soviet constructivist art.</p><p>The film also shaped how the mutiny is pictured. Its steps are today known as the Potemkin Steps, and Odessa's own history now records the 1905 uprising as commemorated in Eisenstein's film. Soviet critics such as Adrian Piotrovsky praised its portrayal of the mass in place of an individual hero. Eisenstein hoped the score would be rewritten every twenty years, and the film has since been set to new music by Nikolai Kryukov, by Shostakovich's symphonies, by the Pet Shop Boys in 2004 and by Michael Nyman in 2011.</p>",
     summary: "Battleship Potemkin is Sergei Eisenstein's 1925 silent film of the mutiny on a Russian battleship in 1905 and the unrest in Odessa. Its Odessa Steps massacre is built from separate clashes in the city, and the film became a model of Soviet montage editing despite bans in several countries.",
     references: [
-
+    "Marie Seton, Sergei M. Eisenstein: a biography (Grove Press, 1960)",
+    "Neal Bascomb, Red Mutiny (Houghton Mifflin, 2008)",
+    "Richard Taylor, Ian Christie (ed.), The Film Factory: Russian and Soviet Cinema in Documents (Routledge, 1994)"
     ]
   },
   "Beloved (novel)": {
@@ -21665,7 +21728,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>On accepting the Melcher Book Award on 12 October 1988, Morrison said there was no suitable memorial or plaque or wreath or wall or park or skyscraper lobby honouring the people forced into slavery and brought to the United States, and no small bench by the road. Because such a place did not exist, she said, the book had to. Inspired by her remarks, the Toni Morrison Society began to install benches at significant sites in the history of slavery. The first bench by the road was dedicated on 26 July 2008 on Sullivan's Island, South Carolina, where some 40 per cent of the enslaved Africans brought to the United States entered. In 2017 the twenty-first bench was placed at the Library of Congress.</p><p>The novel was made into a film in 1998, directed by Jonathan Demme and produced by and starring Oprah Winfrey, and was broadcast in ten episodes by BBC Radio 4 in January 2016 as a 15 Minute Drama. Commentators describe it as an exploration of family, trauma, the repression of memory and the restoration of the historical record, and as an attempt to give voice to the collective memory of African Americans. Garner's story had earlier inspired Frances Harper's 1859 poem Slave Mother and Thomas Satterwhite Noble's 1867 painting The Modern Medea, and Morrison later wrote the libretto for the opera Margaret Garner, composed by Richard Danielpour in 2005.</p>",
     summary: "Beloved is Toni Morrison's 1987 novel of Sethe, a formerly enslaved mother in 1873 Ohio haunted by the daughter she killed. Loosely based on Margaret Garner, who fled Kentucky in 1856, it won the Pulitzer Prize and has often been challenged in schools.",
     references: [
-
+    "Denise Heinze, The dilemma of \"double-consciousness\": Toni Morrison's novels (University of Georgia Press, 1993)",
+    "Jill Matus, Toni Morrison (Manchester University Press, 1998)"
     ]
   },
   "Breaker Morant (film)": {
@@ -21677,7 +21741,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film is credited with having \"hoisted the images of the accused officers to the level of Australian icons and martyrs\". Morant and Handcock have become folk heroes in Australia, and some people there regard them as scapegoats or victims of judicial murder; they have continued, with some public support, to seek a posthumous pardon or a new trial.</p><p>Witton's memoir Scapegoats of the Empire of 1907 painted the perpetrators as victims. The historian Craig Wilcox called it \"a half-truth\" and \"a rotten prop for a bogus legend\", while some South Africans, as Leach records, feel that justice was only partly achieved, and that Captain Taylor was never dealt with. The film made Morant's story known to a worldwide audience, and it is noted for exploring the Nuremberg Defence and the human cost of total war.</p>",
     summary: "Breaker Morant is Bruce Beresford's 1980 film of the court martial of three Australian officers tried in 1902 for killing Boer prisoners and a German missionary. It won ten Australian Film Institute Awards and made the men icons to many Australians, though its director said it never pretended they were innocent.",
     references: [
-
+    "Charles Leach, The Legend of Breaker Morant Is Dead and Buried: A South African Version of the Bushveldt Carbineers in the Zoutpansberg, May 1901 – April 1902 (Leach Printers & Signs, 2012)"
     ]
   },
   "Camp de Thiaroye": {
@@ -21689,7 +21753,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film is regarded by scholars as an important historical documentation of the Thiaroye massacre, and it played a part in bringing the event back into public memory. Its release was followed by a contest over the record: the army's version of 1944 was restated in 1989 by the army's inspectorate and by de Benoist, with the death toll of 35, in answer to the film.</p><p>It was released in France in 1998 in a limited number of art-house cinemas and as a five-DVD box set by the Médiathèque des Trois Mondes and the Centre National de la Cinématographie in 2005. A restored version was shown at the MAMI Mumbai Film Festival in 2024 and presented at the 2024 Cannes Film Festival by The Film Foundation's World Cinema Project and the Cineteca di Bologna at the L'Immagine Ritrovata laboratory, with the support of the Hobson/Lucas Family Foundation and in association with the Tunisian and Senegalese ministries of culture.</p><p>The massacre itself has since been acknowledged by French presidents: François Hollande called it a bloody repression in 2014, and Emmanuel Macron called it a massacre in 2024. The film's portrayal of the soldiers' speech, in français tirailleur, remains a subject of analysis by scholars of language and colonial history.</p>",
     summary: "Camp de Thiaroye is Ousmane Sembène and Thierno Faty Sow's 1988 film about the Thiaroye massacre of 1 December 1944, when French forces fired on West African tirailleurs protesting over pay. It won the Special Jury Prize at Venice and was kept out of French cinemas for a decade.",
     references: [
-
+    "Martin Mourre, Thiaroye 1944: histoire et mémoire d'un massacre colonial (Presses universitaires de Rennes, 2017)"
     ]
   },
   "Chūshingura": {
@@ -21725,7 +21789,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Downfall is known beyond cinemas for internet parody videos. They keep the original German audio and add new subtitles, so that Hitler and his officers seem to react to some setback in present-day politics, sport or everyday life. The scenes most used include Hitler's rage on hearing that Steiner's attack never happened, his reaction to Göring's telegram and his discovery of Himmler's surrender offer. In a 2010 interview Hirschbiegel said that many of the parodies were funny and a fitting extension of the film's purpose, but Constantin Film asked video sites to remove them, and the producers began a removal of videos from YouTube in 2010, which prompted more parodies about the takedown.</p><p>One parody was the subject of BP Refinery v Tracey in Australia, where an employee dismissed over a video satirising company negotiations won reinstatement and A$200,000 in compensation on appeal to the Full Federal Court. The films Iron Sky (2012) and Look Who's Back (2015) both parody the scene in which Hitler finds out that Steiner's attack did not take place. A television extended version, 25 minutes longer, was first shown by Das Erste on 19 October 2005.</p>",
     summary: "Downfall is a 2004 film by Oliver Hirschbiegel and Bernd Eichinger on Hitler's last days in the Führerbunker, seen largely through his secretary Traudl Junge. It follows the record on the main events and was debated in Germany for showing Hitler as a human being.",
     references: [
-
+    "Joachim Fest, Inside Hitler's Bunker: The Last Days of the Third Reich (Farrar, Straus, and Giroux, 2004)",
+    "Traudl Junge, Until the Final Hour: Hitler's Last Secretary (Arcade Publishing, 2004)",
+    "Willi Bischof (ed.), Filmri:ss. Studien über den Film Der Untergang (Unrast Verlag, 2005)"
     ]
   },
   "Dunkirk (2017 film)": {
@@ -21737,7 +21803,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film joins earlier screen treatments of the evacuation, among them Mrs. Miniver of 1942, two films called Dunkirk in 1958 and a television drama of 2004, and Darkest Hour, released in the same year. The history of the evacuation records a long dispute over how it should be pictured. In Britain, left-wing and liberal accounts at the time, such as those by J. B. Priestley and Hilda Marchant, presented Dunkirk as the beginning of a \"people's war\" in which ordinary people rallied to save the army, while Conservative accounts treated it as one part of a wider \"battle of the ports\" that included Boulogne and Calais. The triumph of the people's war reading in popular memory was, in that account, largely due to cinema, since filmmakers chose to focus on the evacuation at Dunkirk and ignored the other battles along the French coast.</p><p>Attention was drawn to honour Commander Clouston after the film appeared without a depiction of him. The film is ranked among the best British films and the best films of the 2010s in lists by Time Out, Rolling Stone, Total Film and others, and Joshua Levine, its historical consultant, wrote a book to accompany it, Dunkirk: The History Behind the Major Motion Picture.</p>",
     summary: "Dunkirk is Christopher Nolan's 2017 film of the evacuation of 338,226 Allied soldiers from the French coast in 1940. Told through invented characters in a week, a day and an hour, it keeps close to the record in many details, changes others, and won three Academy Awards.",
     references: [
-
+    "Joshua Levine, Dunkirk: The History Behind the Major Motion Picture (HarperCollins, 2017)",
+    "Walter Lord, The Miracle of Dunkirk (Penguin Books, 1984)",
+    "James Mottram, The Making of Dunkirk (Insight Editions, 2017)"
     ]
   },
   "Farewell My Concubine (film)": {
@@ -21749,7 +21817,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film is regarded as a landmark of the Fifth Generation of Chinese film-makers, who brought Chinese directors to worldwide attention, and Time magazine selected it in 2005 as one of the 100 best films in global history. The scholar Xudong Zhang groups it with The Blue Kite and To Live as films that retell modern Chinese history through personal and family trauma, often banned or heavily cut in China but praised by critics in the West. Pauline Chen has read the film's Cultural Revolution as a mirror of the abuse of the two actors' childhood, with the same groupthink and submission to authority.</p><p>As one of the few mainstream Chinese productions with a queer protagonist, it has become part of the queer canon in Chinese cinema, though critics have argued that its treatment of homosexuality is limited by the changes from the novel. Scholars have also treated Peking opera in the film as a symbol that made Chinese culture legible to international viewers, while its portrayal of the art has been criticised as one-dimensional. For the 30th anniversary Film Movement released an uncut 4K restoration in 2023, and the Criterion Collection issued it on disc in 2024.</p>",
     summary: "Farewell My Concubine is Chen Kaige's 1993 film, from Lilian Lee's novel, about two Peking opera actors and a wife whose lives run from 1924 to 1977 through war, revolution and the Cultural Revolution. It shared the Palme d'Or, was cut and banned in China, and changed the novel's ending.",
     references: [
-
+    "Lilian Lee, Farewell To My Concubine (William Morrow and Company, 1992)",
+    "Helen Hok-Sze Leung, Farewell My Concubine: A Queer Film Classic (Read How You Want, Arsenal Pulp Press, 2010)"
     ]
   },
   "Glory (1989 film)": {
@@ -21761,7 +21830,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film re-established the now-popular image of the combat role African Americans played in the Civil War. The 54th Massachusetts, often represented in historical reenactments, now has the nickname the \"Glory\" regiment, and a reenactment group in Hyde Park, Massachusetts, where the original regiment was formed, keeps its memory with the Massachusetts National Guard unit reactivated in 2008. The film ends over Saint-Gaudens's Shaw Memorial on Boston Common, which had stood there since 1897.</p><p>The film re-entered cinemas in more than 600 theatres in the United States for its 30th anniversary in 2019, and one writer noted that it has become part of the common curriculum in American history classes. In 2025 the Library of Congress selected it for preservation in the National Film Registry as \"culturally, historically or aesthetically significant\". The regiment's story had been told before in art, poetry and song, from Saint-Gaudens's monument to Charles Ives's \"Col. Shaw and his Colored Regiment\" and Robert Lowell's poem \"For the Union Dead\".</p>",
     summary: "Glory (1989), directed by Edward Zwick, follows the 54th Massachusetts Infantry and Colonel Robert Gould Shaw from the regiment's raising to the assault on Fort Wagner in 1863. Its soldiers are fictional and several incidents differ from the record. It won three Academy Awards.",
     references: [
-
+    "Peter Burchard, One Gallant Rush: Robert Gould Shaw and His Brave Black Regiment (St. Martin's Press, 1990)"
     ]
   },
   "Grave of the Fireflies": {
@@ -21773,7 +21842,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Some critics in the West saw the film as an anti-war work because of its depiction of war's effects on a society and its individuals. Takahata repeatedly denied this, saying it contained no such message. He feared that a politician could just as easily claim that fighting is needed to avoid such tragedies, and he said the film could not stop war. He wanted viewers to recognise Seita's attempt to withdraw from society and family, and he said that anyone could become like the aunt. Since the 2000s some have read Seita's death as deserved through his own responsibility. Seiji Kanō wrote that Takahata considered both that reading and a sympathetic one possible.</p><p>The film has been retold. NTV broadcast a live-action drama on 1 November 2005, told from the point of view of the aunt's daughter, and a second live-action film was released on 5 July 2008. Takahata planned a follow-up, Border 1939, set at the start of the Pacific War, which was cancelled before production. The film began streaming on Netflix in over 190 countries, excluding Japan, on 16 September 2024.</p>",
     summary: "Grave of the Fireflies is Isao Takahata's 1988 Studio Ghibli film, adapted from Akiyuki Nosaka's semi-autobiographical story of two orphaned siblings in Kobe during the last months of the Pacific War. It draws on Nosaka's loss of his sister Keiko and the 1945 firebombing of Kobe.",
     references: [
-
+    "Alex Dudok de Wit, Grave of the Fireflies (BFI, 2021)"
     ]
   },
   "I, Claudius": {
@@ -21797,7 +21866,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The French critic Alain Besançon reads the scene as a central scene of a Russian myth that Repin was the first to represent: that the history of Russia would be built on the sacrifice of sons killed by their fathers. Pierre Gonneau takes a converging position and links the scene to the symbolic roots of the monarchy, since the sacrificed tsarevich comes to embody the forces opposing the authority of the tsar. Gonneau also links it to the trial of Tsarevich Alexis, son of Peter the Great, the subject of Nikolai Ge's painting of 1871. Repin and Russian art critics did not take up the political point at the time.</p><p>Some Russian nationalists continue to protest against the exhibition of the painting, because they believe it was painted as part of a foreign smear campaign and that the scene is inaccurate. The painting is normally on display in the Tretyakov Gallery and appears briefly in the third episode of the 2019 HBO miniseries Chernobyl.</p>",
     summary: "Ilya Repin painted Ivan the Terrible and His Son Ivan between 1883 and 1885, showing the tsar holding his dying son after the blow of November 1581. Its viewings were briefly banned in 1885, and the canvas was attacked in 1913 and 2018. How the tsarevich died is disputed.",
     references: [
-
+    "Olga Lyaskovskaya, Илья Ефимович Репин (1953)",
+    "Maureen Perrie, Ivan the Terrible (Taylor and Francis, 2014)"
     ]
   },
   "Manikarnika (2019 film)": {
@@ -21833,7 +21903,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The novel has been called a watershed in the post-independence development of the Indian English novel, and the decade after 1981 has been called \"post-Rushdie\": many novels inspired by it were written by established and young Indian writers. Its method of magical realism let Rushdie use the nation-as-family allegory while confounding it with telepathy among children of many languages, cultures, regions and religions.</p><p>The book has been adapted several times. The Royal Shakespeare Company staged it in 2003, and BBC Radio 4 broadcast a dramatic adaptation in 2017 at the 70th anniversary of Indian independence, repeated in five parts in 2021. Deepa Mehta directed a film with Rushdie, with Satya Bhabha as Saleem Sinai, which premiered in September 2012 at the Toronto International Film Festival and the Vancouver International Film Festival. In 2018 Netflix announced a series, but the project had been abandoned by the end of 2019.</p>",
     summary: "Midnight's Children is Salman Rushdie's 1981 novel of Saleem Sinai, born at the moment of Indian independence in 1947, whose life follows partition, the wars of the subcontinent and the Emergency. It won the Booker Prize and later the Booker of Bookers.",
     references: [
-
+    "Robert Eaglestone, Salman Rushdie (Bloomsbury Publishing, 2013)"
     ]
   },
   "Mughal-e-Azam": {
@@ -21845,7 +21915,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>For many viewers the film is the form in which the story of Salim and Anarkali is known. Its ending, in which Akbar lets Anarkali escape, differs from the older tales of her being entombed alive, and it is this version that later screen retellings answer. The film was one of several screen versions of the legend, among them the Indian Anarkali of 1953 and the Pakistani Anarkali of 1958.</p><p>The title has entered Hindi film speech to describe a project that is taking too long to finish, and Mughal-e-Azam is used as a model for the perfect love story, in which lovers overcome obstacles. Art directors such as Omung Kumar look to it as a source of inspiration. Madhubala's performance has since been studied in the volume Close-Up: Great Cinematic Performances, where Corey K. Creekmur wrote that it is vital to the film's standing as an emotional touchstone of popular Indian cinema.</p><p>The film appears in lists such as the British Film Institute's poll of Top 10 Indian Films of 2002. In 2008 Maan Gaye Mughal-e-Azam took the title as a tribute, and a stage musical based on it was premiered in Mumbai in October 2016. Shah Rukh Khan's company produced a documentary tribute with paintings by M. F. Husain. Its presentation of Akbar's court has also fed the popular picture of a tolerant Mughal court with a Hindu empress.</p>",
     summary: "Mughal-e-Azam is K. Asif's 1960 Hindi epic of Prince Salim, Anarkali and Emperor Akbar. It rests on a legend, and takes liberties with the rebellion of the real Salim, the name of Akbar's wife and the fate of Anarkali. It was the highest-grossing Indian film for 15 years.",
     references: [
-
+    "Rajkumar Keswani, Dastan-e-Mughal-e-Azam (Manjul Publishing House, 2020)",
+    "Shakil Warsi, Mughal-E-Azam (Rupa & Company, 2009)"
     ]
   },
   "Musashi (novel)": {
@@ -21857,7 +21928,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Sasaki Kojirō plays a central role in Yoshikawa's novel, where his life is described in a parallel storyline. He is one of several samurai of his era depicted in later works, and he appears in many of them beside Musashi or in place of him.</p><p>He is a character in film adaptations of his story or Musashi's, among them Zoku Miyamoto Musashi: Ichijōji no kettō (Samurai 2: Duel at Ichijoji Temple, 1955), directed by Hiroshi Inagaki, and in the manga Vagabond, where he plays a central role alongside Musashi and is shown as deaf. The video game Brave Fencer Musashi names the protagonist's archrival after him, and the character Tachibana Ukyo in Samurai Shodown is modelled on him, as the character Haōmaru is on Musashi. These works are listed as depictions of Kojirō in popular culture; they are not all adaptations of the novel.</p>",
     summary: "Musashi is Eiji Yoshikawa's epic novel of the swordsman Miyamoto Musashi, serialised in the Asahi Shimbun from 1935 to 1939. It follows the aimless Shinmen Takezō, remade by the monk Takuan, from just after Sekigahara to his duel with Sasaki Kojirō, and has an estimated 120 million copies sold.",
     references: [
-
+    "Eiji Yoshikawa, Musashi (Asahi Shimbun, 1935)"
     ]
   },
   "Ned Kelly (2003 film)": {
@@ -21881,7 +21952,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Critical opinion has shifted since 1987. Writing of the Metropolitan Opera production of 2011, Mark Swed recalled that major New York critics had belittled the work in 1987, and said that it was now hailed as a classic. Recent critical opinion has tended to see it as a significant and lasting contribution to American opera. It has been staged in many ways: a Canadian Opera Company production of 2011 kept televisions onstage to show scenes from the actual visit, and Adams conducted a 2017 Los Angeles staging with Super 8 home movies of the trip, shot by H. R. Haldeman, Dwight Chapin and others, projected behind the cast.</p><p>The opera belongs to a longer line of works about the visit, which Nixon himself described as the week that changed the world, and the visit gave politics the adage \"Only Nixon could go to China\". Adams's aim was to show how a myth can be found in recent history, and the opera presents Nixon, Mao, Zhou and their wives as people with inner lives rather than as the stereotypes of the Cold War.</p>",
     summary: "Nixon in China is John Adams's first opera, with a libretto by Alice Goodman, telling of Richard Nixon's February 1972 visit to Mao's China. Premiered at Houston in 1987 to mixed reviews, it keeps the meeting with Mao, the banquet and the ballet, and imagines the leaders' private thoughts.",
     references: [
-
+    "Timothy A. Johnson, John Adams's Nixon in China: Musical Analysis, Historical and Political Perspectives (Ashgate Publishing Limited, 2011)"
     ]
   },
   "Os Lusíadas": {
@@ -21905,7 +21976,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The picture belongs to a body of work that returned to the retreat from Kabul. The German novelist and poet Theodor Fontane wrote the ballad Das Trauerspiel von Afghanistan in 1858, and George MacDonald Fraser describes the episode in Flashman, the first book of his Flashman Papers. It was the background to the 1973 Australian play Kabul, and the 2017 episode \"A Soldier's Daughter\" of the series Victoria dramatises Brydon's survival.</p><p>Brydon's name has stayed linked with the idea that he alone survived the army, although the record shows that others lived, among them Lady Sale, who was held hostage and later released. Lady Butler's own later paintings included Rescue of Wounded, Afghanistan, of 1905, now at the Staff College, Camberley.</p>",
     summary: "Remnants of an Army is Lady Butler's 1879 painting of William Brydon reaching Jalalabad in January 1842 after the retreat from Kabul. It shows one rider on a dying horse, though other survivors and many captives lived, and it hangs at Tate Britain.",
     references: [
-
+    "William Dalrymple, Return of a King: The Battle for Afghanistan (Bloomsbury, 2012)"
     ]
   },
   "Sarraounia (film)": {
@@ -21917,7 +21988,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Voulet–Chanoine Mission was revived in memory by Abdoulaye Mamani's novel Sarraounia of 1980 and by Med Hondo's film of 1986. Sarraounia Mangou, who resisted the French at Lougou in 1899, is the subject of the film, which is based on the novel Sarraounia, le drame de la reine magicienne.</p><p> Its prize at FESPACO and the verdicts of Ukadike, Fujiwara and Time Out placed it among the notable films of African cinema, and its seven-year path to production, financed by Burkinabé backers and Hondo's own company, is part of how it is remembered.</p><p>The film was also the first acting job of Aï Keïta, who has since performed in films including Les Etrangers and SIDA dans la Cité, and in sitcoms.</p>",
     summary: "Sarraounia is Med Hondo's 1986 film, from Abdoulaye Mamani's novel, about the Azna queen Sarraounia and her resistance at Lougou in 1899 to the French Voulet–Chanoine Mission. It won first prize at FESPACO in 1987 and was critically well received.",
     references: [
-
+    "Françoise Pfaff (ed.), Focus on African films (Indiana University Press, 2004)"
     ]
   },
   "Selma (film)": {
@@ -21929,7 +22000,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Glory, written for the film, became a protest anthem and refers to the 2014 Ferguson protests. The film was released two months before the 50th anniversary of the march and re-released in the United States on 20 March 2015 to honour that anniversary, and again in January 2021 for Black History Month.</p><p>The film also set off a public debate about how much artistic licence historical fiction may take. Califano asked whether writer and director felt free to fill the screen with falsehoods because they thought it made a better story, while DuVernay and Lewis replied that it is a work of art about the people of Selma, not a documentary. Kaiser argued that the film's version of Johnson advances a false narrative about white Americans and about whom black Americans could depend on, a charge that DuVernay and Lewis rejected by calling the film a work of art.</p>",
     summary: "Selma is Ava DuVernay's 2014 film of the 1965 voting rights marches from Selma to Montgomery, led by Martin Luther King Jr. Its portrayal of President Johnson and its omission of some figures were widely disputed, while its own speeches replaced King's, whose words were licensed elsewhere.",
     references: [
-
+    "David Garrow (ed.), We Shall Overcome: The Civil Rights Movement in the United States in the 1950s and 1960s (Carlson Publishing Inc, 1989)"
     ]
   },
   "Spartacus (1960 film)": {
@@ -21941,7 +22012,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Douglas's decision to give Trumbo screen credit is held to have helped to break the blacklist, and the film's success is also credited with contributing to the collapse of the blacklist. Fast's book had also been blacklisted.</p><p>Its best-known scene, in which the recaptured slaves each declare \"I'm Spartacus!\" to protect their leader, has been referenced and parodied in many later films, television programmes and advertisements, among them Kubrick's own Lolita, Monty Python's Life of Brian and the Starz series Spartacus: War of the Damned. The 2007 documentary Trumbo suggested that the scene was meant to dramatise the solidarity of people accused of being communist sympathisers in the McCarthy era who refused to implicate others. Howard Fast had written the novel while in prison for refusing to name names to the House Un-American Activities Committee.</p><p>The film was restored in 1991 with cut battle scenes and a removed scene between Crassus and Antoninus, with Anthony Hopkins voicing Crassus. In 2017 the Library of Congress selected it for the National Film Registry as culturally, historically or aesthetically significant. The 1962 Italian film Il Figlio di Spartacus is an unofficial sequel.</p>",
     summary: "Spartacus is Stanley Kubrick's 1960 film of the Third Servile War, with Kirk Douglas as the gladiator who leads a slave revolt against Rome. Written by the blacklisted Dalton Trumbo, it keeps the revolt's outline but has Spartacus survive the last battle, and its credit for Trumbo helped to end the blacklist.",
     references: [
-
+    "Martin M. Winkler, Spartacus: Film and History (Wiley-Blackwell, 2007)",
+    "Kirk Douglas, I Am Spartacus! Making a Film, Breaking the Blacklist (Open Road Media, 2012)",
+    "Maria Wyke, Projecting the past: ancient Rome, cinema, and history (Routledge, 1997)"
     ]
   },
   "The Chess Players (film)": {
@@ -21953,7 +22026,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The film puts the last Nawab of Awadh and the annexation of his kingdom on screen in Hindi, with a cast that joins stars of Bombay cinema to British actors. It is usually described by its parallel structure: the historical drama of Awadh and its Nawab, told beside the humorous personal tale of two noblemen absorbed in chess while their kingdom is taken.</p><p>Martin Scorsese's remark, that watching it again he realised this is what it must really feel like to live through a moment of historic change, records one later viewer's reading of the film's tone. Ray returned to Premchand with the short Hindi film Sadgati, made for television, and the film's preservation by the Academy Film Archive in 2010 kept it available to later audiences.</p>",
     summary: "The Chess Players is Satyajit Ray's 1977 Hindi film in which two Lucknow noblemen play chess while the East India Company annexes Awadh in 1856 and deposes its poet-king Wajid Ali Shah. It sets a comic tale from Premchand against a historical drama of the kingdom's end.",
     references: [
-
+    "Satyajit Ray, The Chess Players and Other Screenplays (Faber and Faber, 1989)"
     ]
   },
   "The Coronation of Napoleon": {
@@ -21965,7 +22038,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The painting is on display at the Louvre Museum in Paris, almost 10 metres wide and a little over 6 metres tall. A full-size replica, begun in 1808 and finished in 1822, was returned to France in 1947 and placed in the original's former place in the Palace of Versailles.</p><p>The work became a subject for other artists within a few years of its showing: Louis-Léopold Boilly's painting of 1810, The Public Viewing David's 'Coronation' at the Louvre, took it as its subject and is in the collection of the Metropolitan Museum of Art in New York. In popular culture, Ridley Scott's film Napoleon of 2023 recreated the painting in its scene of the coronation of Napoleon, with a shot of Jacques-Louis David drawing a sketch of the coronation for the painting.</p>",
     summary: "The Coronation of Napoleon is Jacques-Louis David's vast painting of the ceremony at Notre-Dame de Paris on 2 December 1804, begun in 1805 and finished in 1807. It shows Napoleon crowning Joséphine, and places his absent mother in the stands.",
     references: [
-
+    "Philippe Bordes, Jacques-Louis David: Empire to Exile (Yale University Press, 2007)"
     ]
   },
   "The Death of General Wolfe": {
@@ -21989,7 +22062,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Socrates was a popular subject in the 1780s as an example of Enlightenment values: a man who held to the truth with admirable rationality and self-control. David's painting fixed that picture in one image, the philosopher who uses his own death as a last lesson and faces it without fear. It was part of the Neoclassical style then in favour, which took its subjects from the classical age, and it was one of several versions of the scene: Giambettino Cignaroli had shown Socrates already dead in the first half of the 18th century, and Jacques-Philippe-Joseph de Saint-Quentin had painted the subject around 1762.</p><p>Plato's account of the trial and death had long inspired writers, artists and philosophers, and some read the execution as showing the defects of popular rule while others took it as a defence of the restored democracy. David's version belongs to that tradition. Its own history was bound up with the Revolution: after Trudaine and his brother were executed in 1794 during the Reign of Terror, it passed to his brother's wife, Louise Micault de Courbeton, and then through inheritances and sales, including to Olivier de Saint-Georges de Vérac and his wife from 1809 to 1870. In 1931 it was sold to the Metropolitan Museum of Art in New York, where it has stayed.</p>",
     summary: "The Death of Socrates is Jacques-Louis David's painting of the Athenian philosopher reaching for the hemlock cup while he goes on teaching his friends. Commissioned privately in 1786 and shown at the Salon of 1787, it follows Plato's Phaedo but simplifies the scene and idealises its figures.",
     references: [
-
+    "Dorothy Johnson, Jacques-Louis David: Art in Metamorphosis (Princeton University Press, 1993)",
+    "Warren Roberts, Jacques-Louis David: Revolutionary Artist (The University of North Carolina Press, 1989)"
     ]
   },
   "The Feast of the Goat": {
@@ -22001,7 +22075,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The novel has been read as an attempt to ensure that a new generation remembers the dictatorship's atrocities and the dangers of absolute power. Its structure frames the past through Urania, who studies the Trujillo regime as an academic interest, and the novel opens and closes with her story. Julia Alvarez wrote that such events can \"only finally be understood by fiction\", and Richard Patterson argued that Vargas Llosa to a large degree demythologises Trujillo and his reign through the way the narrative is built.</p><p>It has been adapted for the screen and the stage. Luis Llosa, the author's cousin, directed an English-language film in 2005, filmed in the Dominican Republic and Spain, with Isabella Rossellini as Urania, Paul Freeman as Agustín and Tomas Milian as Trujillo. Reviewing it for Variety, Jonathan Holland called it \"less a feast than a somewhat rushed, but thoroughly enjoyable, three-course meal\" and named the loss of psychological nuance as the main difference from the novel.</p><p>Jorge Alí Triana and his daughter Veronica Triana wrote a stage version, performed in Spanish with simultaneous translation into English at Repertorio Español in New York in 2003 and in Lima in 2007. In it the same actor plays both Agustín Cabral and Trujillo. For the reviewer Bruce Weber this makes the point that Trujillo's control of the nation depended on gutless collaborators.</p>",
     summary: "The Feast of the Goat is Mario Vargas Llosa's 2000 novel of the assassination of Rafael Trujillo in 1961, told through the dictator, his killers and an invented woman who returns to the Dominican Republic in 1996. Its assassins and Trujillo are historical figures, its Cabral family is not.",
     references: [
-
+    "Ignacio López-Calvo, \"God and Trujillo\": Literary and Cultural Representations of the Dominican Dictator (University Press of Florida, 2005)",
+    "Eric Roorda, The Dictator Next Door: The Good Neighbor Policy and the Trujillo Regime in the Dominican Republic, 1930-1945 (Duke University Press, 1998)"
     ]
   },
   "The Last of the Mohicans": {
@@ -22013,7 +22088,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Last of the Mohicans is the most popular of Cooper's works and has influenced popular opinion about American Indians and the frontier period of eastern American history. The image of the strong, fearless frontiersman, Natty Bumppo, and of the stoic, wise and noble red man, Chingachgook, derived more from Cooper's characterisations than from anywhere else. The phrase the last of the Mohicans has come to mean the sole survivor of a noble race or type, and the popularity of the book helped spread the confusion between the Mohican and Mohegan peoples. In the M*A*S*H franchise the surgeon Hawkeye Pierce is named by his father after Hawk-eye.</p><p>Its account of the siege has itself shaped memory of the event. Cooper's description, with the lurid accounts of early historians such as Benson Lossing and Francis Parkman, led to the belief that many more people died than actually had, and his book and the earlier histories of Carver and Timothy Dwight tended to fault Montcalm.</p><p>The novel has been adapted many times for the stage, film, television, radio, opera and comics. A 1909 film by D. W. Griffith began the line of films, and the 1920 film directed by Maurice Tourneur was deemed culturally significant by the Library of Congress and chosen for the National Film Registry. The BBC's eight-part serial of 1971 is thought by some critics the most faithful adaptation, and Michael Mann's 1992 film, with Daniel Day-Lewis, drew more on the 1936 film than on the book. The reconstructed Fort William Henry, built in the 1950s on the site, is now a tourist attraction in the village of Lake George.</p>",
     summary: "The Last of the Mohicans is James Fenimore Cooper's 1826 romance of a frontier journey, a captivity and a pursuit around the siege of Fort William Henry in 1757. Its account of the attack on the British column and its picture of the Mohicans shaped popular memory of the French and Indian War.",
     references: [
-
+    "George Dekker and John P McWilliams, Fenimore Cooper – the critical reception (Routledge, 1973)",
+    "Melissa McFarland Pennell, Masterpieces of American Romantic Literature (Greenwood, 2006)"
     ]
   },
   "The Legend of Suriyothai": {
@@ -22037,7 +22113,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Luchino Visconti directed a film of the novel in 1963, starring Burt Lancaster, Claudia Cardinale and Alain Delon, which won the Palme d'Or at the Cannes Film Festival. The film was cut dramatically by 20th Century Fox for its original release; in 1983 Visconti's version was released again with English subtitles and the ballroom scene restored to its full 45 minutes.</p><p>Michael Hastings adapted the novel for BBC Radio 3 in 2008, with Tom Hiddleston as Tancredi, Hayley Atwell as Angelica and Stanley Townsend as Don Fabrizio. An opera by the composer Michael Dellaira and the librettist J. D. McClatchy premiered in March 2022 at the South Miami-Dade Cultural Arts Center, and in March 2025 Netflix released a miniseries directed by Tom Shankland, with Kim Rossi Stuart as Don Fabrizio Corbera. The novel is regarded as one of the most important novels in modern Italian literature.</p>",
     summary: "The Leopard is Giuseppe Tomasi di Lampedusa's novel of a Sicilian prince and his family during Garibaldi's conquest of Sicily in 1860 and the unification of Italy. Published after the author's death in 1958, it won the Strega Prize and became the basis of Visconti's 1963 film.",
     references: [
-
+    "David Gilmour, The Last Leopard: A life of Giuseppe Tomasi di Lampedusa (Pantheon, 1988)",
+    "Alberto Anile, Operazione Gattopardo ([Feltrinelli], 2013)"
     ]
   },
   "The Revenant (2015 film)": {
@@ -22085,7 +22162,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Tosca was given in Buenos Aires in June 1900, in London in July and at the Metropolitan Opera on 4 February 1901, and by the outbreak of war in 1914 it had been performed in more than 50 cities worldwide. Its roles became associated with famous singers, among them Emmy Destinn, Maria Jeritza and Maria Callas, whose 1964 production at Covent Garden by Franco Zeffirelli remained in use for more than 40 years, and Luciano Pavarotti, who sang Cavaradossi from the late 1970s.</p><p>Directors have moved its story to other tyrannies. In 1986 Jonathan Miller set it in Nazi-occupied Rome in 1944, with Scarpia as head of the fascist police, and a production at the Bregenz Festival in 2007 updated it to a modern Mafia scenario under a huge \"Big Brother\" eye. In 1992 a television version was filmed at the Roman locations Puccini prescribed, at the times of day at which each act takes place, and broadcast live throughout Europe.</p>",
     summary: "Tosca is Puccini's three-act opera of 1900, set in Rome in June 1800, in which a singer, a painter and a police chief are caught up in the news of Napoleon's battle at Marengo. It was adapted from Victorien Sardou's play and shows a papal police rule at a time when Rome had no pope.",
     references: [
-
+    "Susan Vandiver Nicassio, Tosca's Rome: The Play and the Opera in Historical Context (University of Chicago Press, 2002)",
+    "Deborah Burton (ed.), Tosca's Prism: Three Moments of Western Cultural History (Northeastern University Press, 2004)",
+    "Julian Budden, Puccini: His Life and Works (Oxford University Press, 2002)"
     ]
   },
   "Anastasia survived the murder of the Romanovs": {
@@ -22133,7 +22212,7 @@ const EMPIRE_PROFILES = {
     culture: "<p>The belief about heavy and clumsy armour entered popular culture through fiction. The source on plate armour names Mark Twain's A Connecticut Yankee in King Arthur's Court as the book that notably popularised the misconceptions about the heaviness or clumsiness of \"medieval armour\". The sources give no film, television or game that shows a knight being lifted by a crane, and none is claimed here.</p><p>The belief lasts partly because the heaviest armour is the most striking armour to see. Jousting armour was a showpiece, and parade armour was highly decorated for royalty and the very wealthy. Such suits are often kept and shown, while the ordinary suits of the field were mixtures of pieces and replacement parts that were worn out and not kept in the same way. The Emperor Maximilian I, whose nickname was \"The Last Knight\", has helped to join the knight, the joust and the late suit of plate in the popular mind.</p>",
     summary: "The claim that armoured knights had to be hoisted onto their horses by cranes is mostly false. A full suit of plate armour weighed about 15–25 kg and allowed its wearer to run and jump. Only jousting armour, up to about 50 kg, was heavy enough to restrict movement.",
     references: [
-
+    "Linda Clark (ed.), The Fifteenth Century XXI: Warfare, Bodies and Souls (Boydell & Brewer Ltd, 2026)"
     ]
   },
   "The Assassins were named after hashish": {
@@ -22190,7 +22269,7 @@ const EMPIRE_PROFILES = {
     culture: "<p>The diary and the book built on it fixed an image of the late Qing court in Western writing. Backhouse's works, including Annals and Memoirs of the Court of Peking, published in 1914 with Bland, established his reputation as an oriental scholar, and an extract appeared in The Atlantic in 1913 under the title \"Secret Annals of the Manchu Court\". For some decades his books exerted a powerful influence on the Western view of the last decades of the Qing dynasty.</p><p>The correction travelled more slowly than the claim. Clubb noted in 1977 that the conclusion of the 1930s studies was not yet widespread because their publications were \"esoteric\". Trevor-Roper's biography Hermit of Peking, published in 1976, brought Backhouse's frauds to a wide readership, and the memoirs Décadence Mandchoue were not published until 2011 by Earnshaw Books, while The Dead Past, on his early life in Europe, appeared in 2017. Accounts of Cixi now note that Backhouse forged much of his source material, and her record remains disputed: some historians argue she was made a scapegoat for problems of the whole system.</p>",
     summary: "The Diary of His Excellency Ching Shan, a source for the 1910 history China Under the Empress Dowager, was said to have been found in a dead official's house after 1900. Scholars from the 1930s onward judged it a forgery, most likely by Edmund Backhouse himself.",
     references: [
-
+    "Hugh Trevor-Roper, Hermit of Peking: The Hidden Life of Sir Edmund Backhouse (Eland Books, 1976)"
     ]
   },
   "Betsy Ross made the first American flag": {
@@ -22270,7 +22349,9 @@ const EMPIRE_PROFILES = {
     culture: "<p>The giant became a tourist attraction at once. Visitors saw it free on the first day, and from the second Newell charged 50 cents for a 15-minute viewing; crowds of about three to five hundred a day filled the town's hotels and restaurants. Some theologians and preachers defended its authenticity. Hull sold his part-interest for $23,000 to a syndicate headed by David Hannum, which took the giant to Syracuse. When the syndicate refused P. T. Barnum's offer of $50,000, Barnum had the shape covertly modelled and a plaster copy made, and displayed it in New York as the real giant. Reporting Barnum's version, newspapers quoted Hannum as saying \"There's a sucker born every minute\" of the people paying to see it; the quotation has often been wrongly credited to Barnum. Hannum sued Barnum, and the judge ruled that Barnum could not be sued for calling a fake giant a fake. The giant was shown at the 1901 Pan-American Exposition without much notice, later served as a coffee table for the Iowa publisher Gardner Cowles, Jr., and has been at Cooperstown since 1947. Copies are displayed at Farmington Hills, Michigan, and Fort Dodge, Iowa. Imitators followed: the Solid Muldoon of 1876, also by Hull, a fake petrified man at Taughannock Falls in 1879, and a petrified man of 1897 in Montana promoted as General Thomas Francis Meagher. Mark Twain's 1869 story \"The Legend of the Capitoline Venus\" was inspired by the giant, and it appears in songs, comics, television and a fictional computer in Halt and Catch Fire.</p>",
     summary: "The Cardiff Giant, dug up in New York in 1869 and shown as a petrified man, was a gypsum figure carved in Chicago for George Hull, who wanted to mock credulous believers in biblical giants. Experts doubted it at once, and Hull confessed in December 1869.",
     references: [
-
+    "Scott Tribble, A Colossal Hoax: The Giant From Cardiff that Fooled America (Rowman & Littlefield, 2009)",
+    "Kenneth L. Feder, Frauds, Myths, and Mysteries: Science and Pseudoscience in Archaeology (Mayfield, 1995)",
+    "Magnus Magnusson, Fakers, Forgers & Phoneys (Mainstream Publishing, 2006)"
     ]
   },
   "Medieval crusaders locked their wives in chastity belts": {
@@ -22306,7 +22387,8 @@ const EMPIRE_PROFILES = {
     culture: "<p>The legend travelled by way of popular literature. It was included in Leon Uris's best-selling novel Exodus, which brought it to a wide readership, and the king became the hero of a number of myths about his defence of the Danish Jews. Other stories of the occupation were told about him: the king riding each day through Copenhagen unaccompanied, and a boy who tells a German soldier that all Denmark is the king's bodyguard, recounted in Nathaniel Benchley's Bright Candles and in Lois Lowry's Number the Stars.</p><p>The king's rides were also the subject of the song \"Der rider en Konge\" (\"There Rides a King\"), whose narrator says that hearts guard the king of Denmark. Danes also wore the Kongemærket, a small square button with the Danish flag and the king's crowned insignia, as a silent sign of patriotism and resistance. The legend lasted because it fitted these genuine signs of the king's popularity as a symbol of resistance, and because it gave a simple image to a rescue in which the Danish resistance and ordinary Danes took part.</p>",
     summary: "A legend holds that Christian X of Denmark wore a yellow star in the German occupation to shield Danish Jews. Jews in Denmark were never forced to wear it, so the story is false, though the king's diary records his intention to wear it if the order came.",
     references: [
-
+    "Mette Bastholm Jensen (ed.), Denmark and the Holocaust (Institute for International Studies (Diis), Department for Holocaust and Genocide Studies, 2003)",
+    "Knud J.V. Jespersen, Rytterkongen. Et portræt af Christian 10. (Gyldendal, 2007)"
     ]
   },
   "Constantine made Christianity the state religion": {
@@ -22469,7 +22551,8 @@ const EMPIRE_PROFILES = {
     culture: "<p>Descent from Genghis Khan was a matter of law and politics long before genetics. The Chinggisid principle, or golden lineage, was that only male-line descendants of Genghis Khan and his chief wife Börte could be legitimate rulers of the Mongol or post-Mongol world. It lasted for centuries, until the fall of the Kazakh Khanate in 1847, and it shaped rule in the Yuan dynasty, the Ilkhanate, the Golden Horde and other successor states. A ruler without the descent had to govern through others: Mamai could not take the title of khan because he lacked Chinggisid lineage, and ruled through a series of puppet khans. Babur and Humayun, founders of the Mughal Empire in India, asserted their authority as Chinggisids through their maternal line. These long-held claims of descent, together with the genetic finding, help explain why the figure of one in two hundred is easily repeated and why it often appears as a fact about a single man's family.</p>",
     summary: "The idea that one man in two hundred descends from Genghis Khan comes from a 2003 finding of a shared Y-chromosome lineage in almost 8% of men within the former Mongolian Empire. Later studies name two different candidate lineages, so the link to Genghis Khan himself is not settled.",
     references: [
-
+    "Timothy May, The Altan Urugh and the Chinggisid Principle (ABC-CLIO, 2017)",
+    "Michal Biran (ed.), The Cambridge History of the Mongol Empire (Cambridge University Press, 2023)"
     ]
   },
   "Lincoln wrote the Gettysburg Address on an envelope": {
@@ -22562,7 +22645,8 @@ const EMPIRE_PROFILES = {
     culture: "<p>The phrase has outlived its supposed source. It is used to indicate dangerous or unexplored territory, in imitation of a medieval practice of putting dragons, sea monsters and other mythological creatures on uncharted areas, and it has passed into general speech as a warning and as a legal disclaimer. Writers on map myths, among them Michael Livingston, have placed it beside other popular beliefs about medieval maps, such as the flat world.</p><p>The creatures themselves had a life in art. A 19th-century Japanese map, the Jishin-no-ben, in the shape of an ouroboros, shows a dragon associated with causing earthquakes. The monsters of Olaus Magnus and the dragons of other mapmakers remain among the best-known features of old maps, which helps the phrase persist: it fits what people expect an old map to look like, and the pictures are real even though the standard wording is not.</p>",
     summary: "The saying that medieval mapmakers wrote 'Here be dragons' over unexplored lands is mostly false. Its only known historical use is on the Hunt-Lenox Globe of 1508. Old maps did carry dragons and other creatures, but usually as decoration or symbols, and lions were the classical marker.",
     references: [
-
+    "Chet Van Duzer, Sea Monsters on Medieval and Renaissance Maps (British Library Publishing, 2013)",
+    "Piero Falchetta, Fra Mauro's World Map (Brepols, 2006)"
     ]
   },
   "The Hitler Diaries": {
@@ -22601,7 +22685,9 @@ const EMPIRE_PROFILES = {
     culture: "<p>The image took hold through performance and illustration. Wagner's operas put horns and wings on stage helmets, and the picture of the horned Viking spread from there into general use. It persists widely in popular culture because of its strong visual symbolism: a horned helmet reads at once as warlike and northern.</p><p>The belief has also been tied to ideas about the Vikings themselves. Nineteenth-century Romantics and nationalists made the Vikings heroic ancestors, and the horned helmets of popular imagination come from that age. The claim has been debunked repeatedly by historians and archaeologists, yet it remains a common picture in films, costumes and school illustrations.</p><p>Elsewhere, horned helmets carry other meanings. In Mesopotamia horned hats signified deities and also kings, as on the Victory Stele of Naram-Sin, and in pre-Meiji Japan some samurai armour had horned helmets that identified commanders on the battlefield. These are different traditions from the one invented for the Vikings.</p>",
     summary: "Vikings are usually pictured in horned helmets, but no such helmet survives from the Viking Age and no text of the time mentions one. The image dates from the 1800s and was spread by Wagner's operas. Horned helmets are real, but belong to other periods.",
     references: [
-
+    "Roberta Frank, International Scandinavian and Medieval Studies in Memory of Gerd Wolfgang Weber (2000)",
+    "H.R. Ellis Davidson, Pagan Scandinavia (1967)",
+    "Michael Speidel, Ancient Germanic Warriors: Warrior styles from Trajan's column to Icelandic sagas (Routledge, 2004)"
     ]
   },
   "The Illuminati rule the world in secret": {
@@ -22625,7 +22711,7 @@ const EMPIRE_PROFILES = {
     culture: "<p>The saying has become one of the most familiar \"Chinese\" proverbs in English, although it is not Chinese. It is used to comment on times of upheaval, and its irony depends on the reader accepting that it is an ancient curse from another culture. Its use as a title shows how widely it is known. The 2019 edition of the Venice Biennale exhibition took it as its title, and a Terry Pratchett novel is called Interesting Times. The reason it lasts is probably the pull of its form, an ironic blessing that is really a curse, together with the habit of attributing wise and ironic sayings to an ancient and distant China. The Chinese saying that does exist, about the dog in tranquil times, is little known beside it.</p>",
     summary: "\"May you live in interesting times\" is often called an ancient Chinese curse, but no Chinese source has been found. The phrase is recorded as a \"Chinese curse\" from 1936, and it probably stems from a speech by Joseph Chamberlain in 1898, passed on through his son Austen.",
     references: [
-
+    "Fred Richard Shapiro (ed.), The Yale Book of Quotations (Yale University Press, 2006)"
     ]
   },
   "The iron maiden was a medieval torture device": {
@@ -22637,7 +22723,8 @@ const EMPIRE_PROFILES = {
     culture: "<p>The iron maiden has become a popular image in media involving the Middle Ages and torture chambers. Its reputation as a medieval instrument of torture was spread by public exhibition: the Nuremberg example was shown to visitors, and a copy was displayed in Chicago in 1893 and toured the United States. Torture museums in Europe and elsewhere still show iron maidens, and a chain of medieval torture museums operates in several American cities.</p><p>The device has also been copied in later times. Uday Hussein built a similar device during the 1990s, and in April 2014 Congolese soldiers confiscated a purported iron maiden at an Allied Democratic Forces camp in Madina. A related supposed device, the pear of anguish, likewise has little actual evidence of use. The sources give no reasons for the claim's lasting hold beyond the effect of exhibition and its place in popular images of the Middle Ages.</p>",
     summary: "The iron maiden, a spiked iron cabinet, is often said to have been a medieval torture device, but no known mention of it exists before the 19th century. Examples on show were pieced together from museum artifacts for exhibition, and the Nuremberg iron maiden popularised the design.",
     references: [
-
+    "Wolfgang Schild, Die eiserne Jungfrau. Dichtung und Wahrheit (Schriftenreihe des Mittelalterlichen Kriminalmuseums Rothenburg o. d. Tauber Nr. 3) (Mittelalterl. Kriminalmuseum, 2000)",
+    "Klaus Graf, Mordgeschichten und Hexenerinnerungen – das boshafte Gedächtnis auf dem Dorf (2001)"
     ]
   },
   "Kennedy was killed by a conspiracy": {
@@ -22678,7 +22765,7 @@ const EMPIRE_PROFILES = {
     culture: "<p>The kangaroo is a symbol of Australia, with the koala. It appears on the Australian coat of arms and on some of the country's currency, and it serves as a logo for well-known organisations such as Qantas and as the roundel of the Royal Australian Air Force. The animal is important to Australian culture and to the national image, and the sources note numerous references to it in popular culture.</p><p>The animal was a curiosity from the first. The first kangaroo exhibited in the Western world was one shot by John Gore, an officer on the Endeavour, in 1770; its skin and skull were taken to England, stuffed by taxidermists who had never seen the animal, and shown to the public. For many eighteenth-century Britons the first glimpse of a kangaroo was a painting by George Stubbs.</p><p>The sources do not explain why the story of the answer \"I don't know\" has lasted. It is told as a tale of a misunderstanding, and it is still listed among common misconceptions about language.</p>",
     summary: "Kangaroo is said to be a Guugu Yimithirr phrase meaning \"I don't know\", mistaken by Cook for a name. The word is in fact gangurru, a name for a kangaroo, first recorded by Banks in 1770 and confirmed by Haviland's fieldwork in 1972.",
     references: [
-
+    "Phillip Parker King, Narrative of a Survey of the Intertropical and Western Coasts of Australia Vol. 1 (John Murray, 1827)"
     ]
   },
   "The Kensington Runestone was carved by Norse explorers": {
@@ -22770,7 +22857,7 @@ const EMPIRE_PROFILES = {
     culture: "<p>The phrase symbolises absolute monarchy and absolutism, and it is repeated for that reason. Its four words make a compact image of a ruler for whom the state and his person were one. Lémontey's own comparison, calling it \"the Koran of France\", shows the use he intended: a single sentence in which the whole system of government could be read.</p><p>Chaline and Dziembowski note that the invention remains in use even though its author is forgotten. The entry on absolute monarchy says that in France the king concentrated legislative, executive and judicial powers in himself, and that Louis XIV is said to have proclaimed the phrase, while the entry on the king calls the saying apocryphal. The same entry mentions that he patronised Molière, Racine, Lully and Le Brun, which is the part of his legacy the saying tends to hide.</p>",
     summary: "\"L'État, c'est moi\" is said to have been spoken by Louis XIV before the Parlement of Paris on 13 April 1655. It is not in the registers, his deathbed words say the opposite, and the phrase is traced to Pierre-Édouard Lémontey's essay of 1818.",
     references: [
-
+    "Lucien Bély, Louis XIV: le plus grand roi du monde (Éditions Jean-paul Gisserot, 2005)"
     ]
   },
   "The Library of Alexandria burned in a single fire": {
@@ -22827,7 +22914,10 @@ const EMPIRE_PROFILES = {
     culture: "<p>Musa has become, in the phrase used of him, \"a symbol of fabulous wealth\". Medieval European maps made the image of a gold-holding African king familiar. The Catalan Atlas shows him holding a gold nugget, and the Sicilian mapmaker Jacopo Russo drew a Mansa Musa Map in 1525 in his honour.</p><p>In Mali itself his memory is different. He is less renowned in Mandé oral tradition as performed by the jeliw, who criticise him for being unfaithful to tradition, and some regard him as having wasted Mali's wealth. His reign is regarded as Mali's golden age, but this may result from its being the best recorded by Arabic sources rather than from him being the wealthiest and most powerful mansa. In the twenty-first century the claim spread through online articles and lists, in which the vague reports of the medieval sources were turned into precise-looking sums in modern money.</p>",
     summary: "Mansa Musa of Mali was exceptionally wealthy, and Mali was probably the largest gold producer of its time. Historians hold that his riches cannot be calculated, so the claim that he was the richest person ever remains unproven.",
     references: [
-
+    "Michael A. Gomez, African Dominion: A New History of Empire in Early and Medieval West Africa (Princeton University Press, 2018)",
+    "Nehemia Levtzion, Ancient Ghana and Mali (Methuen, 1973)",
+    "François-Xavier Fauvelle, The Golden Rhinoceros: Histories of the African Middle Ages (Princeton University Press, 2018)",
+    "Hadrien Collet, Le sultanat du Mali. Histoire régressive d'un empire médiéval (XXIe–XIVe siècle) (CNRS Éditions, 2022)"
     ]
   },
   "Marco Polo brought pasta from China": {
@@ -23068,7 +23158,7 @@ const EMPIRE_PROFILES = {
     culture: "<p>The theory drew attention in German popular media. Illig's proposals, including those on prehistory and Egypt, received prominent coverage in German popular media in the 1990s. His 1996 book also received scholarly reviews, but was universally rejected by historians as fundamentally flawed.</p><p>In 1997 the journal Ethik und Sozialwissenschaften offered a platform for critical discussion of the proposal, and a number of historians commented on its various aspects. Among the published critiques were Rudolf Schieffer's article of 1997, whose title asked about a Middle Ages without Charlemagne, and Stephan Matthiesen's piece in the journal Skeptiker in 2002. After 1997 there was little scholarly reception of Illig's ideas, although they continued to be discussed as pseudohistory in German popular media.</p><p>The theory belongs to a family of chronology revisions, among them the New Chronology associated with Fomenko, the revised chronology of Immanuel Velikovsky and the work of Jean Hardouin. Lists of conspiracy theories place it among the alternative history theories that claim the dates of historical events were deliberately distorted.</p>",
     summary: "The phantom time theory, put forward by Heribert Illig in 1991, says that 297 years of the early Middle Ages were invented and that Charlemagne never lived. Eclipse records, tree rings, archaeology and the history of the Gregorian reform contradict it, and historians have rejected it.",
     references: [
-
+    "Heribert Illig, Das erfundene Mittelalter (Ullstein, 2004)"
     ]
   },
   "The Pied Piper led away the children of Hamelin": {
@@ -23121,7 +23211,8 @@ const EMPIRE_PROFILES = {
     culture: "<p>German propaganda used the story during the war to present the Poles as reckless and ignorant of modern weapons. The picture was useful to it because it turned a lost campaign into a contest between horse and machine, and because the bodies and the tanks had been shown to journalists together.</p><p>After the war the scene stayed in circulation as a short way of describing the invasion of Poland. The scene is described as a common myth, and the claim is recorded as one without evidence. Polish writers have contested it: one source cited there is titled The Mythical Polish Cavalry Charge, and the Polish regiment's own history and a detailed account of the battle are listed among external sources.</p><p>The story lasts partly because a real charge lies behind it. Journalists saw dead horses and riders in a field with tanks nearby, the event was reported at once by a respected foreign journalist, and the image of lances against armour suits a familiar story of old methods meeting new ones.</p>",
     summary: "A Polish cavalry charge did take place at Krojanty on 1 September 1939, but against German infantry, and it succeeded before armoured cars fired on the horsemen. Journalists saw the dead horses beside tanks and German propaganda turned the scene into a charge against panzers.",
     references: [
-
+    "Steven J Zaloga, Poland 1939 — The birth of Blitzkrieg (Osprey Publishing, 2002)",
+    "Steven J Zaloga, The Polish Army 1939–45 (Osprey, 1982)"
     ]
   },
   "A woman once reigned as pope": {
@@ -23202,7 +23293,8 @@ const EMPIRE_PROFILES = {
     culture: "<p>Henry Lincoln, an English scriptwriter, read de Sède's book in 1969 and presented three BBC Two Chronicle documentaries between 1972 and 1979 on the mysteries of the Rennes-le-Château area. With Michael Baigent and Richard Leigh he wrote The Holy Blood and the Holy Grail (1982), which used the forged Dossiers Secrets as a major source and presented the Priory's long history as fact. They connected it to a Jesus bloodline, and their sequel The Messianic Legacy followed in 1986. Historians and scholars from related fields do not accept the first book as serious scholarship.</p><p>Dan Brown's 2003 novel The Da Vinci Code and its 2006 film brought a new level of public interest. Brown's version differs from the earlier book: his Priory seeks to restore a feminist theology said to have been suppressed by the Church, and he chose Opus Dei as its enemy, although no author had argued that the two groups were in conflict. He presented the speculation as fact in a non-fiction preface. Further books and the 2008 documentary Bloodline kept the story alive; in 2012 the man known as Ben Hammott admitted that the tomb shown in that film was a hoax, a set in an English warehouse.</p><p>The sources add that some sceptics worry that such works feed unfounded conspiracy theories entering the mainstream, and that others are troubled by how they romanticise the reactionary ideologies of the far right. Revival attempts, such as a 2002 open letter signed by Gino Sandri, have no link with the 1956 association in law.</p>",
     summary: "The Priory of Sion is said to be a secret society founded in 1099 to guard a Merovingian or Jesus bloodline. It was in fact a small association registered in 1956 by Pierre Plantard, whose accomplices and he forged the documents behind its supposed past.",
     references: [
-
+    "Bill Putnam, John Edwin Wood, The Treasure of Rennes-le-Château. A Mystery Solved (Sutton Publishing, 2003)",
+    "Michael Baigent, The Holy Blood and the Holy Grail (Jonathan Cape, 1982)"
     ]
   },
   "The Protocols of the Elders of Zion": {
@@ -23365,7 +23457,10 @@ const EMPIRE_PROFILES = {
     culture: "<p>The Fort Pitt episode is usually described as an early attempt at biological warfare, and it is cited in histories of the subject for that reason. In popular retelling the story tends to grow from one gift of three items into the idea that blankets were the cause of Native depopulation, a general claim that the surviving documents do not carry. The distinction matters because the wider story of the period is not in doubt: British forts stood on Native land despite promises to leave, the Delaware told Ecuyer that they had been cheated out of their country, and Amherst, frustrated by the course of the war, wrote that he wished no Indian prisoners to be taken and proposed hunting them down with dogs. Part of the claim's lasting force may lie in its plain moral clarity, since the one documented act is recorded in the actor's own words, but that is a reading and not a finding of the sources.</p>",
     summary: "In June 1763 a British trader and an officer at Fort Pitt gave two Delaware men blankets and a handkerchief from a smallpox hospital, hoping to spread the disease. Whether it did is unknown, and a general campaign of infected blankets is not documented.",
     references: [
-
+    "Gregory Evans Dowd, War Under Heaven: Pontiac, the Indian Nations, & the British Empire (Johns Hopkins University Press, 2002)",
+    "David Dixon, Never Come to Peace Again: Pontiac's Uprising and the Fate of the British Empire in North America (University of Oklahoma Press, 2005)",
+    "Richard Middleton, Pontiac's War: Its Causes, Course and Consequences (Routledge, 2007)",
+    "Barbara Alice Mann, The Tainted Gift: The Disease Method of Frontier Expansion (Praeger, 2009)"
     ]
   },
   "The Spanish flu began in Spain": {
@@ -23377,7 +23472,7 @@ const EMPIRE_PROFILES = {
     culture: "<p>The name spread through newspapers and advertising in 1918 and became fixed in the following century. Other peoples gave the disease other foreign or hostile names. British soldiers called it the Flanders flu and German soldiers the Flandern-Fieber, in Poland it was the Bolshevik disease, in Japan the sumo flu, and in Spain the French flu or the Naples Soldier, after a song from a zarzuela. The Spanish name remained in use in Spain, where it is controversial.</p><p>Popular belief at the time also looked for causes among enemies. In Ireland some believed that gases rising from the mass graves of Flanders were blown around the world, and it was rumoured that Germans had poisoned aspirin made by Bayer or released poison gas from U-boats. Later the pandemic was thought of as a \"forgotten pandemic\", though the historian Guy Beiner has argued that it was overshadowed by the commemoration of the First World War and kept alive in private and local memory. Katherine Anne Porter's novella Pale Horse, Pale Rider of 1939 is among the best known fictional accounts. Since 2015 the World Health Organization's best practices list \"Spanish flu\" as an example of a name to avoid, and many authors now write of the 1918–1919 or 1918–1920 influenza pandemic.</p>",
     summary: "The 1918–1920 influenza pandemic is called the Spanish flu, but it did not begin in Spain. The name arose because newspapers in neutral Spain reported the outbreak freely while censors elsewhere did not. Its real place of origin is still unknown.",
     references: [
-
+    "Great Britain Ministry of Health, Report on the Pandemic of Influenza, 1918–19 (H.M. Stationery Office, 1920)"
     ]
   },
   "Napoleon's soldiers shot off the Sphinx's nose": {
@@ -23427,7 +23522,7 @@ const EMPIRE_PROFILES = {
     culture: "<p>Since about 2016 the theory has circulated on image-based social media, where it has no single clear narrative. The religious scholar Moritz Maurer links Tartarian imagery to the \"giant trees\" theory, in which flat-topped buttes are seen as the stumps of primordial trees cut down by unknown agents, and he attributes the lack of a clear story in both to meme culture. He compares both to QAnon.</p><p>The architectural critic Zach Mortice, writing for Bloomberg, believes the theory reflects cultural discontent with modernism and the supposition that traditional styles are inherently good and modern ones bad. He calls it \"the QAnon of architecture\". In one form of the claim, world governments have hidden evidence of an advanced worldwide civilisation, partly populated by giants, that was destroyed in the 1800s by a mud flood.</p>",
     summary: "The claim of a hidden Tartarian world empire is a pseudohistorical conspiracy theory. Tartary was a real name for Central Asia and Siberia, but no evidence supports a lost advanced civilisation. The theory began in Russian nationalist writing and spread online from about 2016.",
     references: [
-
+    "Svetlana Gorshenina, L'invention de l'Asie centrale: histoire du concept de la Tartarie à l'Eurasie (Droz, 2014)"
     ]
   },
   "Only three hundred Spartans fought at Thermopylae": {
@@ -23578,7 +23673,7 @@ const EMPIRE_PROFILES = {
     culture: "<p>Veneration grew early. By the early 16th century visitors made excursions to the places of Tell's deeds, and the first recorded Tell play, the Urner Tellspiel, was probably performed in 1512 or 1513 in Altdorf. In the Swiss peasant war of 1653 men dressed as the Three Tells appeared at peasant conferences, and the peasants later voted for a tyrannicide inspired by the legend. In the 18th century Tell became a symbol of resistance to rule by aristocrats: Lemierre's play of 1766 tied him to the French Revolution, and he appeared on the seal of the Helvetic Republic. Schiller's play of 1804, based on Tschudi, was followed by Rossini's opera of 1829, and the Tell Monument at Altdorf was erected in 1895 with 1307 inscribed on its base. The date was a reply to the federal decision of 1891 to make 1 August, tied to the Charter of 1291, the National Day.</p><p>Max Frisch's William Tell for Schools (1971) deconstructed the legend. A survey of 2004 found that a majority of Swiss still believed that Tell had existed.</p>",
     summary: "William Tell, the Swiss marksman said to have shot an apple from his son's head and begun the rebellion that founded the Confederacy, is a legend. The first records date from the 1470s, and the apple tale has older parallels in Danish saga.",
     references: [
-
+    "Jean-François Bergier, Wilhelm Tell: Realität und Mythos (Paul List Verlag, 1990)"
     ]
   },
   "Millions of witches were burned in the Middle Ages": {
@@ -23606,7 +23701,8 @@ const EMPIRE_PROFILES = {
     culture: "<p>1421 was an instant international success. It was translated into dozens of languages, sold over a million copies and appeared on the New York Times best-seller list for several weeks in 2003. It was published in the United States as 1421: The Year China Discovered America. Arrangements were made for Menzies's presentation at the Royal Geographical Society to be shown live to three million Chinese television viewers.</p><p>Menzies went on to write 1434, which claimed that a Chinese fleet reached Italy in 1434 and set off the Renaissance, and The Lost Empire of Atlantis, which identified Atlantis with the Minoan civilisation. Scholars rejected these as well: Martin Kemp of Oxford said that Menzies called one thing a copy of another because they looked similar, and Geoff Wade classed 1434 as historical fiction. His readers also became a following. Ronald H. Fritze described the way Menzies drew support for his hypothesis as almost cult-like. A poll of readers of the History News Network ranked 1421 as the third-least credible history book in print.</p>",
     summary: "The claim that Zheng He's Ming fleets reached the Americas, Australia and Antarctica in 1421 to 1423 comes from Gavin Menzies's 2002 book 1421. Historians reject it: the documented voyages reached East Africa, and nothing supports more.",
     references: [
-
+    "Ronald H. Fritze, Invented Knowledge: False History, Fake Science and Pseudo-religions (Reaktion Books, 2011)",
+    "Roderich Ptak (ed.), Zheng He. Images & Perceptions (Harrassowitz Verlag, 2005)"
     ]
   },
   "Ainu mythology": {
@@ -23618,7 +23714,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Ainu religion has no priests by profession, but includes shamanistic practices, often overseen by the village chief, who performs the necessary ceremonies: libations of sake, prayers and offerings of willow sticks with wooden shavings, called inau. Offerings are made at sacred altars called nusa, and through a sacred window of the house, the chise. The Ainu give thanks to the gods before eating, and pray to Kamuy-huci in sickness.</p><p>The iyomante returns a kamuy to the spiritual realm through the ritual killing of an animal such as an owl, fox or bear. In the bear ritual a cub is raised in the village as a child and ritually killed when grown, guests from neighbouring villages are invited, and the bear kamuy is considered to have returned to kamuy mosir. The ritual was outlawed in 1955 as animal cruelty and became exempt in 2007; it is now an annual festival with a torch parade, a play, music and dancing.</p><p>When a person dies, the soul is thought to travel through the hearth of Kamuy-huci to the afterlife. The dead are dressed in ceremonial clothing and surrounded by treasured possessions, which are broken to release their spirits; graves are marked with carved poles called kuwa. Neglected spirits return to the living world and cause misfortune. Many Ainu religious practices were banned during the colonisation of Hokkaido as part of forced assimilation. Today only a small minority practise traditional Ainu religion; most follow Buddhism, though reports indicate that many Ainu have kept their faith in their traditional deities.</p>",
     summary: "Ainu mythology is the sacred world of the Ainu people, in which everything in nature has a kamuy and humans meet kamuy through offerings, prayers and rituals such as the iyomante. It is carried in sung yukar, and traditional Ainu religion is practised today by a minority.",
     references: [
-
+    "Donald L. Philippi, Songs of gods, songs of humans: the epic tradition of the Ainu (Princeton University Press, 1979)",
+    "John Batchelor, The Ainu and their folk-lore (The Religious Tract Society, 1901)",
+    "Katarina Sjöberg, The Return of the Ainu: Cultural Mobilization and the Practice of Ethnicity in Japan (Harwood Academic Publishers, 1993)",
+    "Brett L. Walker, The Conquest of Ainu Lands: Ecology and Culture in Japanese Expansion, 1590–1800 (University of California Press, 2001)"
     ]
   },
   "Akan mythology": {
@@ -23630,7 +23729,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Many believers pray daily and pour libations to the ancestors buried under the land and to the spirits who are everywhere. The abosom are believed to give health, fertility, prosperity and protection from witches. Priests serve individual abosom and mediate between them and humankind. A wild god enters human society by attaching itself to a matrilineage, coming down upon a person, often driving them into the forest for some weeks; divination then leads the community to recognise that person as the elect of a new god, trained for several years as its okomfo, priest-medium. Shrines are kept in a bosombuw or bosomdan, usually on the margin between town and forest, and centre on a brass pan, the yawa, holding soil, herbs, roots, a stone and a nugget of virgin gold. Once a year a god's shrine is taken in procession to the river for cleansing. Abosom are often associated with antelopes: a gold weight shows a half antelope, half man figure.</p><p>In Jamaica, enslaved Akan, called Coromantee, praised Nyankopong, poured libations to Asase Yaa and honoured Epo. Kumfu, from the word Akom, was documented as Myal and evolved into the syncretic Revival, which has two orders, the 60 order and the 61 order. Jamaican Maroon spirit-possession language is a creolised form of Akan. In Suriname, Winti derives largely from Akom and Vodun, and in Haiti Anansi is one of the Lwa.</p>",
     summary: "Akan religion, Akom, is the traditional faith of the Akan people of Ghana and eastern Ivory Coast. A distant creator, Nyame, and Mother Earth, Asase Yaa, stand over the abosom, gods of rivers, sky and mountains served by priest-mediums, and over the ancestors. It left a mark on Jamaican Revival, Surinamese Winti and Haitian Vodou.",
     references: [
-
+    "Anthony Ephirim-Donkor, African Personality and Spirituality: The Role of Abosom and Human Essence (Lexington Books, 2015)",
+    "Cyril Daryll Forde, African Worlds: Studies in the Cosmological Ideas and Social Values of African Peoples (James Currey Publishers, 1954)",
+    "Patricia Ann Lynch, African Mythology, A to Z (Infobase Publishing, 2010)"
     ]
   },
   "Albanian and Illyrian mythology": {
@@ -23642,7 +23743,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The traditions are still very much alive in the mountains of Albania, Kosovo, Montenegro and western North Macedonia, and among the Arbëreshë in Italy, the Arvanites in Greece and the Arbanasi in Croatia. The Sun's cult is carried in the major festivals. Dita e Verës marks the spring equinox and the first day of the old new year, and Shëngjergji, celebrated on 23 April and 6 May by Christians and Muslims alike, brings pilgrimages up sacred mountains, ritual bonfires, animal sacrifices and water rituals. The summer solstice, Shën Gjini–Shën Gjoni, is a feast of bonfires and sheep shearing, and at the winter solstice Nata e Buzmit, the Yule log's night, is held from 22 December to 6 January, when a piece of wood is burned on the hearth. Fire is deeply respected: it is taboo to spit in it, and oaths are taken by it.</p><p>Christianisation began in late antiquity. Prende was honoured as Shën Prende, identified as Saint Anne, and over one in eight of the Catholic churches of the late 16th and early 17th centuries were named after her. Islam arrived in the 15th century after the Ottoman conquest, and the Bektashi order, spread between the 16th and 18th centuries, let Christian and pre-Christian beliefs go on within it. Lord Byron wrote that the Greeks hardly regard Albanians as Christians, or the Turks as Muslims. Albania has been secular since 1912 and for half a century the Communist regime condemned all beliefs.</p>",
     summary: "Albanian mythology is an oral tradition of Paleo-Balkanic and Illyrian origin, in which the Sun, Sky, Fire and Earth are sacred and the battle of drangue and kulshedra renews the world. It survives in oaths, festivals, the Kanun and the epic Songs of Heroes.",
     references: [
-
+    "Robert Elsie, A Dictionary of Albanian Religion, Mythology and Folk Culture (Hurst & Company, 2001)",
+    "Mark Tirta, Mitologjia ndër shqiptarë (Mësonjëtorja, 2004)",
+    "Robert Elsie, Albanian Folktales and Legends (Naim Frashëri Publishing Company, 1994)",
+    "J. J. Wilkes, The Illyrians (Blackwell Publishing, 1995)",
+    "Aleksandar Stipčević, The Illyrians: history and culture (Noyes Press, 1977)"
     ]
   },
   "Andamanese religion": {
@@ -23666,7 +23771,12 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Judaism has no evidence for the worship of angels, but there is evidence of invocation, and sometimes even conjuration. Late Antique incantation bowls from the region of modern Iraq call on angels for protection, healing and success in business, and many Jews before sleep recite a prayer naming Michael, Gabriel, Uriel and Raphael. The Quran condemns the pre-Islamic practice of worshipping or seeking protection from jinn, and many Muslims wear amulets inscribed with the name of God against them. Exorcism is the Christian answer to demonic possession, and the Gospels give it a central place.</p><p>In art, the earliest known Christian image of an angel is without wings, and the earliest known winged angels are on a sarcophagus from the time of Theodosius I. Islamic angels are shown with multicoloured wings in manuscripts of The Wonders of Creation. The grimoires, among them the Lesser Key of Solomon and the Great Book of Saint Cyprian, give each demon a seal. Most Christians reject them as diabolical or fictitious. The word genie comes from the French génie, used in the 1706 French edition of the Thousand and One Nights, and jinn remain a common figure in Middle Eastern horror films.</p>",
     summary: "Angels, demons and jinn are the intermediary beings of the Jewish, Christian and Islamic traditions. Each tradition tells their origins, ranks and duties in its own way, and the later grimoires add the names and seals of demons.",
     references: [
-
+    "Ellen Muehlberger, Angels in late ancient Christianity (Oxford University Press, 2013)",
+    "Valery Rees, From Gabriel to Lucifer: A Cultural History of Angels (Bloomsbury Publishing, 2012)",
+    "Jeffrey Burton Russell, Lucifer: The Devil in the Middle Ages (Cornell University Press, 1986)",
+    "John H. Walton, Demons and Spirits in Biblical Theology: Reading the Biblical Text in its Cultural and Literary Context (Cascade Books, 2019)",
+    "Ronald H. Isaacs, Ascending Jacob's Ladder: Jewish Views of Angels, Demons, and Evil Spirits (Jason Aronson, 1998)",
+    "Sara Kuehn, The Intermediate Worlds of Angels: Islamic Representations of Celestial Beings in Transcultural Contexts (Ergon Verlag, 2019)"
     ]
   },
   "Armenian and Georgian mythology": {
@@ -23678,7 +23788,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Armenian mythology was strongly shaped by Zoroastrianism and Mazdaism from the 1st millennium BCE, though Armenians and Persians never saw each other as co-religionists. After the adoption of Christianity in the 4th century CE the old myths became increasingly blended with Christian ones: Vahagn's role as a storm god passed to the archangel Gabriel, and Karapet was identified with John the Baptist. Vardavar was originally in honour of Astłik, and the Švot is driven out of houses in a ritual on the last night of February.</p><p>Christianity reached the Georgian lowlands in the fifth century but the highland valleys only about ten centuries later, and only superficially. Pagan survivals on the plains are folkloric. Elia was identified with Elijah, Adgilis Deda with the Virgin Mary and Tevdore with Saint Theodore, and the festival Tedoroba honoured him. The Life of Saint Nino says that Armazi's statue was destroyed by a storm of hailstones raised by her prayers. A Georgian Kadagi, a man or woman possessed by a divinity called a Hat'i, and the Mesultane, who visit the beyond in spirit, were practitioners of a shamanic type. In some places the gods were worshipped until recent times.</p>",
     summary: "Armenian and Georgian mythology are two Caucasian traditions with their own gods, heroes and spirits, shaped by Iranian, Mesopotamian and Greek influence. Aramazd headed the Armenian pantheon and Ghmerti the Georgian one, and both traditions merged with Christian legend, though the mountain Georgians kept their pagan religion into the early twentieth century.",
     references: [
-
+    "Mardiros Harootioon Ananikian, Armenian [mythology] (Archaeological Institute of America: Marshall Jones Company, 1925)",
+    "James R. Russell, ARMENIA AND IRAN iii. Armenian Religion (1986)",
+    "James R. Russell, Zoroastrianism in Armenia (Harvard University, Dept. of Near Eastern Languages and Civilizations, National Association for Armenian Studies and Research, 1987)",
+    "Armen Petrosyan, The Indo-European and Ancient Near Eastern Sources of the Armenian Epic. Washington D.C. 2002 (2002)",
+    "Louis Angelo Boettiger, Armenian Legends and Festivals (University of Minnesota, 1918)"
     ]
   },
   "Australian Aboriginal mythology": {
@@ -23690,7 +23804,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Aboriginal religion is a living tradition. The stories are performed in ceremonies and, as anthropologists observe, give a society its received order, help shape ideas and influence behaviour. Many Aboriginal people hold that the Land and its stories remain while people come and go. Some places are sacred because of their central place in local mythology, and the dead who are part of different lands and sites make those areas sacred.</p><p>The Pintupi of the Gibson Desert tell of the Tingarri, a complex mythology of narratives, songs and ceremonies about three long tracks of named places created by mythic figures. For the Murrinh-Patha, all life is held to be sacred, and the philosophy of the stories is characterised by Stanner as, a joyous thing with maggots at its centre. When someone dies, families hold ceremonies called Sorry Business, and many Aboriginal people believe in a Land of the Dead in the sky-world. Naming the dead and showing their photographs is often taboo. In the 1991 census almost 74 percent of Aboriginal respondents identified with Christianity, and the Australian census does not count traditional Aboriginal beliefs as a religion. The term Rainbow Serpent is now used by museums, galleries and government agencies as shorthand for Aboriginal mythology generally.</p>",
     summary: "Australian Aboriginal mythology is the sacred stories performed by some 900 Aboriginal groups, each for its own country. The stories describe the journeys of ancestral beings in the Dreaming, and some preserve memories of landscapes more than 10,000 years old. It is a living tradition, told in ceremonies today.",
     references: [
-
+    "R. M. Berndt, The Speaking Land: Myth and Story in Aboriginal Australia (Penguin, 1989)",
+    "W. E. H. Stanner, On aboriginal religion (Oceania Publications, 1966)",
+    "L. Hiatt, Australian Aboriginal Mythology: Essays in Honour of W. E. H. Stanner (Australian Institute of Aboriginal Studies, 1975)",
+    "H Morphy, Ancestral Connections (University of Chicago Press, 1992)",
+    "Fred R. Myers, Pintupi Country, Pintubi Self: Sentiment, Place and Politics among Western Desert Aborigines (Australian Institute of Aboriginal Studies & Smithsonian Institution, 1986)"
     ]
   },
   "Aztec mythology": {
@@ -23702,7 +23820,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Religion touched every level of society. The tlatoani headed the cult of Huitzilopochtli and the state religion, with the high priests of Tenochtitlan. A priest was a teopixqui, \"god guard\", trained in the Calmecac if noble and the Telpochcalli if a commoner. Military orders, merchants and city wards each kept a lodge for their patron god. Temples were solid pyramids with a small dark shrine on top, rebuilt over every 52 years. The Great Temple of Tenochtitlan was a double pyramid with a shrine to Huitzilopochtli and one to Tlaloc.</p><p>The religious year followed the 365-day xiuhpohualli, with 18 months of 20 days, each with a festival. At Huey Tozoztli the ruler climbed Mount Tlaloc and drew his own blood to ask for rain. At Ochpaniztli all commoners swept the streets and bathed. Panquetzaliztli belonged to Huitzilopochtli, Toxcatl to Tezcatlipoca and Tlacaxipehualiztli to Xipe Totec.</p><p>Blood was held to feed the gods and keep the sun from falling. Human sacrifice was carried out on a large scale, though the numbers are unknown. Victims were mostly captured warriors, sometimes slaves. Often a person impersonated the god, a teixiptla, and was honoured as its living form. At Toxcatl a youth who had lived a year as Tezcatlipoca climbed the pyramid, broke his flute and gave his body to the priests.</p><p>After the conquest the Spanish ended public worship and destroyed temples. Franciscan monks brought Aztec song and dance into Christian services, and the Virgin of Guadalupe and the Day of the Dead show the mixing.</p>",
     summary: "Aztec mythology is the body of sacred stories of the Mexica of central Mexico, told through post-conquest records such as the Florentine Codex and the Codex Chimalpopoca. It tells of five ages of the world, a large pantheon of gods of rain, sun, fire, maize and death, and a ritual year of festivals in which gods and people gave their blood to keep the world going.",
     references: [
-
+    "Miguel Leon-Portilla, Aztec Thought and Culture (Oklahoma University Press, 1990)",
+    "Miguel León Portilla, Native Mesoamerican Spirituality: Ancient Myths, Discourses, Stories, Hymns, Poems, from the Aztec, Yucatec, Quiche-Maya, and other sacred traditions (Paulist Press, 1980)",
+    "Manuel Aguilar-Moreno, Handbook to Life in the Aztec World (Oxford University Press, 2007)",
+    "Mary Miller, The Gods and Symbols of Ancient Mexico and the Maya (Thames and Hudson, 1993)",
+    "Primo Feliciano Velázquez, Códice Chimalpopoca. Anales de Cuauhtitlán y Leyenda de los Soles (Instituto de Investigaciones Históricas, 1975)"
     ]
   },
   "Baltic mythology": {
@@ -23714,7 +23836,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Holy groves were worshipped, especially beautiful and distinctive places; they were considered holy as homes of the gods, and alka were chosen for sacrifices. Missionaries such as Jerome of Prague felled sacred groves and oaks. Christianisation of Lithuania came between between the end of the 14th century and the beginning of the 15th century, but Lithuanian polytheism survived for another two centuries and its last conceptions lasted until about the beginning of the 19th century. Customs and songs gradually merged with the Christian tradition.</p><p>In Latvia, a form of ancestor worship is kept in the Remembrance day of the dead in late November and in graveyard days held in late summer. The neopagan movement Dievturi, established in the late 1920s, holds that ancient Latvians were monotheistic and that mythological beings are aspects of one God; it is the only officially recognised pagan religion in Latvia and had around 600 followers as of 2001. In the 19th century some authors invented deities modelled on Greek and Roman ones, as in Andrejs Pumpurs's epic poem Lāčplēsis. Modern Lithuanian artists, poets and the composer Bronius Kutavičius draw on the tradition, children are given old names related to nature and mythology, and there are movements seeking to revive the Lithuanian pre-Christian religion.</p>",
     summary: "Baltic mythology is known from brief foreign records and from the folk songs, tales and customs of the Lithuanians, Latvians and Prussians. Its main figures are the sky god Dievas, the thunder god Perkūnas, the sun goddess and the goddess of fate Laima, and it lives on in folklore and modern revival movements.",
     references: [
-
+    "Francis Young, Pre-Christian Baltic Religion and Belief (Arc Humanities Press, 2025)",
+    "Francis Young, Pagans in the Early Modern Baltic: Sixteenth-Century Ethnographic Accounts of Baltic Paganism (Arc Humanities Press, 2022)",
+    "Norbertas Vėlius, Senovės baltų pasaulėžiūra: struktūros bruožai (Mintis, 1983)",
+    "Endre Bojtár, Foreword to The Past: A Cultural History of the Baltic People (Central European University Press, 1999)"
     ]
   },
   "Basque mythology": {
@@ -23726,7 +23851,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Christianity imposed its forms and masked the native cults and deities, which shaped the Basque mythological world. Witch hunts followed: six alleged witches were burned at the auto de fe of Logroño in 1610, and in the French Basque Country the judge Pierre de Lancre ordered the burning of eighty alleged witches. Even so, the Basque Country kept many legends of an ancient mythology. The late Christianisation noted by José Miguel de Barandiarán, especially far from the Roman roads, may explain why the old religion lasted so late: settlements in the Aralar foothills were held to be dwellings of the jentilak even in the 13th century. A mainly agricultural rural life until about the middle of the 20th century helped carry the oral tradition, and Mari has survived, at times demonised and at times syncretised by the Catholic Church.</p><p>Stories of Mari, the jentilak and the Basajaun belong to a wider Basque-Aquitanian complex, with similar beings in Aragon, Catalonia, La Rioja, Cantabria, Asturias and Galicia, where there are mouros, mouras and xentis. These parallels may point to a Neolithic origin earlier than the Indo-European arrival, and the Iberian cultures of the Lusitanians and Celtiberians seem to show Basque influence, such as the Enchanted Mouras, which may be based on the Mairu, and the god Endovelicus, whose name may come from proto-Basque words. Place names preserve the stories, and the artists Néstor Basterretxea, with his Cosmogónica Vasca, and Patxi Xabier Lezama have kept the beliefs alive into the 21st century.</p>",
     summary: "Basque mythology is the body of sacred stories of the Basques, centred on the goddess Mari and her consort Sugaar. Most of the old religion was lost to Christianisation, so it is known from legends, place names and folk collections such as those of José Miguel de Barandiarán.",
     references: [
-
+    "Jose Migel Barandiaran, Mitología Vasca (1996)",
+    "J.I. Hartsuaga, Euskal Mitologia Konparatua (Kriseilu, 1987)",
+    "Julien Vinson, Le Folk-lore du Pays Basque (Maisonneuve, 1883)"
     ]
   },
   "Berber and North African mythology": {
@@ -23738,7 +23865,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The ancient Berber cult of the dead is among its distinguishing features: the dead were thought to influence the fertility of the soil and possibly the future. Pomponius Mela reports that the Augilae swore by their ancestors and slept in their tombs to await answers in dreams, and Herodotus describes the same practice among the Nasamones. The Berbers and their ancestors buried the dead in caves, tumuli, dolmens, bazinas and pyramidal tombs such as the Medracen, and the Guanche, unlike most mainland Berbers, mummified their dead. The crescent was a widespread religious and funerary symbol, and under Roman rule the cult of Saturn and Ops took over from that of Baal Hammon and Tanit.</p><p>After Christianity became the official religion of the Roman Empire, North Africa was one of the most heavily Christianised areas, and by the seventh century paganism had vanished from prominence except among the Berber tribes. Sun worship was still recorded in the seventh century, when the Coptic saint Samuel the Confessor is said to have been harassed by sun-worshipping Berbers. Elements of the old beliefs survive in Berber popular culture and tradition, and the veneration of saints known as Maraboutism may or may not carry traces of earlier customs concerning the dead. The Latin name Africa itself comes from the Afri and the goddess who bore it.</p>",
     summary: "The ancient Berber religion joined worship of the sun and moon, spirits of caves and springs, and a strong cult of ancestors with gods shared with Egypt, Carthage, Greece and Rome. It had no scripture and is known from Greek and Latin writers, inscriptions and tombs, along with creation stories still told in Amazigh storytelling.",
     references: [
-
+    "Oric Bates, The Eastern Libyans (1914) (Routledge, 2013)",
+    "Michael Brett, The Berbers (Blackwell Publishing, 1996)",
+    "G. Camps, Encyclopédie berbère (Éditions Peeters, 2001)",
+    "Gabriel Camps, Gurzil (Edisud, 1999)",
+    "Gabriel Camps, Ammon (Edisud, 1986)"
     ]
   },
   "Buddhist mythology": {
@@ -23762,7 +23893,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Canaanite worship included animal sacrifice, veneration of the dead, and worship at shrines and sacred groves. Figures of deities such as Baal were set in shrines, often on hilltops, or high places surrounded by groves, which probably held the Asherah pole and standing stones or pillars; the Hebrew Bible condemns such places in Hosea. Excavation at Tell es-Safi found donkeys, sheep and goats from Early Bronze Age layers, about 4,900 years old, imported from Egypt to be sacrificed. Funerary rites honoured the dead with incense, libations, music and devotional songs, and sometimes trance rituals, oracles and necromancy; sons were responsible for burying their parents and maintaining their tombs. Wine vessels and other goods found in the graves at Tel Megiddo may point to a funerary feast or offerings to the dead. Some scholars consider it virtually impossible to reconstruct a clear picture of the practices, and K. L. Noll holds that under military crisis human sacrifice was offered to the patron god of a besieged city. Ronald Hendel believes the Israelites disparaged Canaanite religion to distance themselves from their Canaanite ancestors.</p><p>Canaanite religion was strongly influenced by Egypt and Mesopotamia. In the Hyksos period Baal was identified with the Egyptian god Set and shown in an Egyptian stance, and Athirat, Athtart and Anat were portrayed in Hathor-like wigs. Baal was also equated with the Hurrian storm god Teshub and the Hittite storm god Tarhunt. In the Hellenistic period, Canaanite deities were given the names of their Greek equivalents through syncretism. Punic religion continued the Phoenician branch and survived in some places until the 4th century CE. Many scholars classify Yahwism as one of the Canaanite religions, although the Hebrew Bible distinguishes it.</p>",
     summary: "Canaanite religion was the polytheistic religion of the people of Canaan in the southern Levant, with El and Asherah at the head of its pantheon. It is known mainly from the Ugaritic texts, the Hebrew Bible and later Greek writers, and its best-attested story is the Baal Cycle.",
     references: [
-
+    "John C. L. Gibson, Canaanite myths and legends (T and T Clark International, 2004)",
+    "Michael D. Coogan, Stories from Ancient Canaan, Second Edition (Presbyterian Publishing Corp, 2012)",
+    "Mark S. Smith, The Early History of God: Yahweh and the other deities in ancient Israel (Wm. B. Eerdmans Publishing, 2002)",
+    "Lowell K. Handy, Among the Host of Heaven: The Syro-Palestinian pantheon as bureaucracy (Eisenbrauns, 1994)",
+    "Karel van der Toorn, Dictionary of Deities and Demons in the Bible (E.J. Brill, 1995)"
     ]
   },
   "Celtic mythology": {
@@ -23774,7 +23909,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Irish tradition treats the Tuatha Dé Danann by the Middle Ages less as gods than as shape-shifting rulers of an earlier Golden Age, though the texts and the wider Celtic world suggest they were once deities. The Cailleach is still celebrated with offerings and the retelling of her life at Ballycrovane Ogham Stone. The Irish Folklore Commission gathered folk tales from 1935, and Lady Gregory and Herminie Templeton Kavanagh collected them earlier.</p><p>The tales shaped later literature. Yeats and Synge wrote plays on Deirdre, Seamus Heaney translated Buile Shuibhne, and the Welsh romances Owain, Peredur and Geraint are related to Chrétien de Troyes's French romances. The Welsh also contributed the earliest appearances of King Arthur, and Welsh myth fed Arthurian legend. William Morris and John Cowper Powys drew on the Mabinogion.</p>",
     summary: "Celtic mythology gathers the sacred stories of the Gauls, Irish and Welsh, which survive unevenly. Gaulish myth is known from fragments and inscriptions, while the Irish and Welsh stories were written down by Christian scribes. They tell of the Tuatha Dé Danann, the Ulster and Fianna heroes, the Children of Dôn and Llŷr, and an Otherworld close to the living.",
     references: [
-
+    "T. F. O'Rahilly, Early Irish History and Mythology (Dublin: Dublin Institute for Advanced Studies, 1984)",
+    "Proinsias Mac Cana, Celtic Mythology (Hamlyn, 1970)",
+    "James MacKillop, Dictionary of Celtic Mythology (Oxford University Press, 1998)",
+    "John Koch, Celtic Culture: A Historical Encyclopedia (ABC-CLIO, 2006)",
+    "James MacKillop, Myths and Legends of the Celts Penguin guides to world mythology (Penguin, 2006)"
     ]
   },
   "Chinese mythology": {
@@ -23786,7 +23925,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Chinese folk religion honours shen (gods and spirits) and ancestors, and the worship of local gods and immortals forms a loose canon of these stories. It has no required creed or conversion: a person takes part by belonging to a village, association or kin. Worshippers offer incense, oil, candles or money, make vows, join temple festivals, processions and pilgrimages, and consult mediums and diviners. The deity's efficacy (ling) is held to determine how much the god is worshipped. Gods of the cosmos and nature receive uncooked or whole foods, while ancestors receive cooked food before an ancestral tablet. Many shops and restaurants keep shrines to Guan Yu.</p><p>Folk religion was suppressed in the twentieth century, especially in the Cultural Revolution, and revived rapidly from 1978; temple rebuilding peaked from the 1990s to the early 2000s. Mythology has long been used to legitimise dynasties, and in art, literature and popular culture it appears in television, cinema and games. The Chinese space programme is named in the same tradition, including the lunar explorer Chang'e 4 and the relay satellite Queqiao.</p>",
     summary: "Chinese mythology is the body of stories passed down in oral form and in literature across Greater China, and it forms part of Chinese folk religion and religious Taoism. Its gods, immortals and ancestors are still honoured in temples and homes today.",
     references: [
-
+    "Anne Birrell, Chinese Mythology (Johns Hopkins, 1993)",
+    "Lihui Yang, Handbook of Chinese Mythology (Oxford University Press, 2005)",
+    "E.T.C. Werner, Myths and Legends of China (George G. Harrap & Co. Ltd., 1922)",
+    "Richard E. Strassberg (ed.), A Chinese Bestiary: Strange Creatures from the GUIDEWAYS THROUGH MOUNTAINS AND SEAS (University of California Press, 2018)"
     ]
   },
   "Egyptian mythology": {
@@ -23798,7 +23940,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Myth shaped Egyptian ritual and kingship. Temple rites destroyed models of Set or Apophis, spells called on Isis to heal as she healed Horus, and the Khoiak festival of Osiris reenacted his death and resurrection as crops began to sprout. Temple axes were likened to the sun's path, and the pyramid may represent the mound of creation. Amulets such as the Eye of Horus and the scarab carried mythic meaning. Egyptian deities spread to Canaan and Nubia, and Taweret became a goddess in Minoan Crete. Under the Greek Ptolemaic Dynasty and Roman rule, Isis, Osiris, Anubis, Harpocrates and Serapis were adopted into Roman religion, and Thoth became Hermes Trismegistus.</p><p>The last formal cults, at Philae, died out in the fifth or sixth century CE, though some beliefs remained in magical texts into the seventh and eighth centuries. Many festivals of modern Egyptians, both Christian and Muslim, resemble the worship of the old gods, and Kemetism groups reconstruct ancient practice.</p>",
     summary: "Egyptian mythology is the body of sacred stories in which the ancient Egyptians described the actions of their gods. Its great episodes are the creation from watery chaos, the reign and withdrawal of Ra, the Osiris myth and the sun's nightly journey through the Duat. The stories survive in fragments and in many differing versions.",
     references: [
-
+    "Geraldine Pinch, Egyptian Mythology: A Guide to the Gods, Goddesses, and Traditions of Ancient Egypt (Oxford University Press, 2002)",
+    "George Hart, Egyptian Myths (University of Texas Press, 1990)",
+    "Byron E. Shafer (ed.), Religion in Ancient Egypt: Gods, Myths, and Personal Practice (Cornell University Press, 1991)",
+    "Jan Assmann, The Search for God in Ancient Egypt (Cornell University Press, 2001)",
+    "James P. Allen, Genesis in Egypt: The Philosophy of Ancient Egyptian Creation Accounts (Yale Egyptological Seminar, 1988)"
     ]
   },
   "Etruscan mythology": {
@@ -23810,7 +23956,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Etruscans believed they were in close contact with divinity and did nothing without consulting the gods and seeking signs from them. Divination was carried out by priests whom the Romans called haruspices or sacerdotes; Tarquinii had a college of 60. The Etruscans used several words for their priesthood, among them capen, maru, eisnev and hatrencu, which may mean priestess, though scholars debate this. They called the art of haruspicy ziχ neθsrac. Offerings, called fler, were made at a sacred place, a fanu or luth. Votives of bronze and terracotta, including statuettes, textile tools and anatomical models of the womb, show how people worshipped. Women made such offerings freely, and a kylix from Gravisca is inscribed to the goddess Turun or Turan.</p><p>After the Etruscan defeat in the Roman–Etruscan Wars in 264 BCE the culture was gradually assimilated into Roman culture. The Roman Senate adopted key elements of the religion, kept alive by haruspices and by noble families claiming Etruscan descent. Late in the Republic the religion fell out of favour and was satirized by Cicero, and the Julio-Claudians, especially Claudius, kept knowledge of the language and religion for a short time longer.</p>",
     summary: "Etruscan religion is known from sanctuaries, tombs, mirrors and votive inscriptions, since no sacred text survives except the Liber Linteus. Tinia, Uni and Menrva headed a pantheon that mixed native and Greek gods, and seers such as Tages and Vegoia were held to have revealed the rules of divination. The Romans absorbed much of it after 264 BCE.",
     references: [
-
+    "Nancy Thomson De Grummond (ed.), The religion of the Etruscans (University of Texas Press, 2006)",
+    "De Grummond, Etruscan Mythology, Sacred History and Legend: An Introduction (University of Pennsylvania Museum of Archaeology, 2006)",
+    "Jean-René Jannot, Religion in Ancient Etruria (University of Wisconsin Press, 2005)",
+    "Larissa Bonfante and Judith Swaddling, Etruscan Myths (University of Texas Press, 2006)",
+    "Sybille Haynes, Etruscan Civilization: A Cultural History (Getty Publications, 2000)"
     ]
   },
   "Finnish and Finnic mythology": {
@@ -23822,7 +23972,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The bear was the most sacred of animals. It was seen as the embodiment of the forefathers, though not strictly as a god, and for this reason it was called by circumlocutions such as mesikämmen, otso, 'browed one', and kontio, 'dweller of the land'. Its real name was never said aloud, since that was thought unfavourable to the hunt.</p><p>Finnish paganism has a modern revival, practised by a small percentage of the Finnish people. The tradition shares many features with other Finnic mythologies and with the neighbouring Baltic, Slavic and Norse ones; Ukko is related to Thor, and in Estonian Taara. The word lintukoto now means, in Modern Finnish, an imaginary, happy, warm and peaceful paradise-like place. The poems collected in the 19th century, which often deal with pre-Christian pagan themes, gave scholars the means to study Finnish mythology in more detail, and Kullervo passed into Tolkien's Silmarillion.</p>",
     summary: "Finnish mythology is the folklore of Finnish paganism, which lived in sung poems into the 19th century and shares features with other Finnic, Baltic, Slavic and Norse traditions. It tells of a world formed from a bird's egg, a sky god Ukko, the underground Tuonela, and a sacred bear.",
     references: [
-
+    "Laura Stark-Arola, Myth and mentality: studies in folklore and popular thought (Finnish Literature Society, 2002)"
     ]
   },
   "Folk and tribal religions of South Asia": {
@@ -23858,7 +24008,12 @@ const EMPIRE_PROFILES = {
     legacy: "<p><strong>Survival.</strong> Early Church Fathers denounced Gnostic ideas as heresy, though teachers such as Valentinus saw themselves as Christians. Manichaeism spread west into Syria, Egypt and North Africa and east into Central Asia. The Paulicians, Bogomils and Cathars were accused of Gnostic traits, though whether the Cathars had direct influence from ancient Gnosticism is disputed. Gershom Scholem saw Gnostic ideas reappearing in the Kabbalah. The Mandaeans, about 60,000 to 70,000 people in Iraq, Iran and diaspora communities, still baptise repeatedly and are the only surviving Gnostics from antiquity. Modern Gnostic churches arose after Jules Doinel's foundation of 1890 and after Nag Hammadi, and thinkers from Schopenhauer to Carl Jung and Hans Jonas have drawn on Gnostic themes. Jung read the demiurge as a psychological symbol for the ego.</p><p><strong>The debate over the term.</strong> Adolf von Harnack called Gnosticism the \"acute Hellenization of Christianity\", while the Religionsgeschichtliche Schule saw it as pre-Christian. Bentley Layton restricted the term to groups tied to the myth of the Apocryphon of John, the Sethians and Ophites. In 1996 Michael Williams proposed replacing it with \"Biblical demiurgical tradition\", and Karen King argued that the category does injustice to the diversity of early Christianity. Many scholars now favour more precise classifications by text and tradition.</p>",
     summary: "Gnosticism is the modern name for a range of groups, among them the Sethians, Valentinians and Mandaeans, who told of a hidden supreme God, emanated aeons, a flawed demiurge and his archons. Scholars debate whether the term describes one tradition at all.",
     references: [
-
+    "Hans Jonas, The Gnostic Religion (Beacon Press, 1963)",
+    "Kurt Rudolph, Gnosis: The Nature & History of Gnosticism (Harper & Row, 1987)",
+    "Simone Petrement, A Separate God: The Origins and Teachings of Gnosticism (Harper and Row, 1990)",
+    "Michael Williams, Rethinking Gnosticism: An Argument for Dismantling a Dubious Category (Princeton University Press, 1996)",
+    "Bentley Layton, The Gnostic Scriptures (SCM Press, 1987)",
+    "David Brakke, The Gnostics: Myth, Ritual, and Diversity in Early Christianity (Harvard University Press, 2012)"
     ]
   },
   "Greek mythology": {
@@ -23870,7 +24025,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Greeks treated their myths as part of their history, used them to explain natural phenomena, cultural differences and old enmities and friendships, and took pride in tracing the descent of leaders from a god or hero. Homer was called the education of Greece. The twelve gods had shared cults: an altar of the twelve gods stood in the agora of Athens, set up around 522 BCE, and became the point from which distances from Athens were measured. Olympia, Delos and other places also had cults of twelve gods.</p><p>Philosophers questioned the stories from the sixth century BCE: Xenophanes complained that Homer and Hesiod gave the gods every shameful act, and Plato attacked the tales as immoral. Euhemerus began a tradition of seeking a historical basis for mythical beings. Under Rome the myths merged with Roman religion: Zeus and Jupiter are an example, and Apollo was combined with Helios and others in Sol Invictus. Christianity did not end the stories. Medieval writers drew on them in the Matter of Rome, Ovid shaped Renaissance poets and artists such as Leonardo da Vinci, Michelangelo and Raphael, and later writers from Chaucer and Shakespeare to Racine and Goethe reworked them, as did the librettists of Handel's and Mozart's operas.</p>",
     summary: "Greek mythology is the body of stories of the ancient Greeks about the world's origin, the gods and the heroes, known from Homer, Hesiod, the tragedians and later writers, and from vase paintings. It shaped Roman religion and has inspired Western art and literature ever since.",
     references: [
-
+    "Fritz Graf, Greek Mythology: An Introduction (Johns Hopkins University Press, 1993)",
+    "Robin Hard, The Routledge Handbook of Greek Mythology: Based on H. J. Rose's Handbook of Greek Mythology (Routledge, 2004)",
+    "Timothy Gantz, Early Greek Myth: A Guide to Literary and Artistic Sources (Johns Hopkins University Press, 1993)",
+    "Walter Burkert, Greek Religion: Archaic and Classical (Blackwell Publishing, 2002)",
+    "Roger D. Woodward (ed.), The Cambridge Companion to Greek Mythology (Cambridge University Press, 2007)"
     ]
   },
   "Hindu mythology": {
@@ -23882,7 +24041,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Worship is by puja, in temples or the home, structured as welcoming and honouring the deity as a guest. An image, or murti, is not itself the god but a manifestation of its essence, installed by priests in the Prana Pratishtha ceremony. Temple worship, visiting and puja are optional. The myths, rituals and calendar of Holi, Diwali and Durga Puja are in the Puranas, which also shaped dances such as Bharata Natyam and Rasa Lila. Places such as Mathura, held to be Krishna's birthplace, and rivers such as the Ganga, Godavari and Narmada are sacred, and pilgrimage sites called tirthas are where the gods are close.</p><p>The Ramayana and Mahabharata have been adapted in Thailand, Indonesia, Cambodia and the Philippines for over a millennium, and Southeast Asian dynasties claimed descent from Shiva, Vishnu or Brahma. The 1987-1988 television Ramayana drew over 100 million viewers, and comic books such as Amar Chitra Katha retell the Devi Mahatmya.</p>",
     summary: "Hindu mythology is the body of sacred stories found in the Vedas, the epics and the Puranas, told in many versions and tied to places, festivals and worship. Its centre moved from the Vedic gods Indra, Agni and Surya to Vishnu, Shiva and Devi. It remains a living tradition.",
     references: [
-
+    "Cornelia Dimmitt, Classical Hindu Mythology: A Reader in the Sanskrit Puranas (Motilal Banarsidass, 2015)",
+    "Arthur Anthony Macdonell, Vedic Mythology (Motilal Banarsidass, 1978)",
+    "Edward Washburn Hopkins, Epic Mythology (Motilal Banarsidass, 1986)",
+    "George M. Williams, Handbook of Hindu Mythology (Oxford University Press, 2003)",
+    "Anna L. Dallapiccola, Dictionary of Hindu Lore and Legend (2002)"
     ]
   },
   "Hittite and Hurrian mythology": {
@@ -23894,7 +24057,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The king was the liminal figure between gods and mankind, both king and priest. A ritual of the Old Kingdom period has him say that the Sun-God and the Storm-God have entrusted the land and his household to him, so that he should protect them. Once the king died, he was deified. The Hittites did not hold regularly scheduled ceremonies to appease the gods but performed rituals in answer to hard times or to mark occasions, and many rituals were based on myth and involved performing the stories. The city of Arinna, a day's march from Hattusa, was perhaps the major cult centre, and certainly that of the major sun goddess. Local cults kept changing, since there was no national standard for ritual. The gods were often worshipped through Huwasi stones, which represented deities and were treated as sacred objects, and they were often shown standing on the backs of their beasts.</p><p>King Mursili II, whose land was dying, pleaded with the gods that no one prepared the sacrificial loaf or libation for them, since the ploughmen, millers and herdsmen had died. The Hittites adopted gods such as the Mesopotamian Ishtar, who is celebrated at her temple at Ain Dara, and traces of Hittite or Anatolian deities seem to have dispersed westward into Aeolis and Doreis. It is also suggested that the Luwian weather god Pihassassa may be at the origin of the Greek Pegasus. Hybrid animals such as hippogriffs and chimerae are typical of Anatolian art of the period.</p>",
     summary: "Hittite mythology is the religion of the Hittites, who ruled an Anatolian empire from c. 1600 to 1180 BCE, and blends Hattian, Hurrian and Luwian beliefs. Most of its stories are lost, and the surviving records are largely temple texts, rituals and treaty lists. Its best-known tales tell of the vanishing god Telipinu and the slaying of a serpent.",
     references: [
-
+    "Harry Hoffner, Hittite myths (Scholars Press, 1998)",
+    "Volkert Haas, Geschichte der hethitischen Religion (Brill, 2015)",
+    "Piotr Taracha, Religions of Second Millennium Anatolia (Harrassowitz, 2009)",
+    "Gernot Wilhelm, The Hurrians (Aris & Phillips, 1989)"
     ]
   },
   "Iberian and Lusitanian religion": {
@@ -23906,7 +24072,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Lusitanian deities strongly influenced religious practice across western Iberia, including Gallaecia, and their beliefs mingled with those of the Roman gods in the spread of Roman rule over the peninsula. Many local gods were matched with Roman ones, Reve with Jupiter, Ataegina with Proserpina and Bandua with Mars. Epona's worship, unusual for a Celtic deity because it was not tied to one locality, spread across the Roman Empire between the 1st and 3rd centuries CE, and she may have led souls in an after-life ride, as Rhiannon does in the Mabinogion. The sun goddess Kontebria was apparently assimilated into the figure of Nossa Senhora de Antime, so that a trace of her worship passed into the cult of the Virgin Mary.</p>",
     summary: "The Lusitanians and their neighbours in western Iberia honoured sky, water, healing and war gods whom Roman period inscriptions record, above all Reve, Endovellico, Ataegina and Nabia. Their cults blended with Roman ones and left names in rivers and places.",
     references: [
-
+    "Juan Carlos Olivares Pedreño, Los Dioses de la Hispania Céltica (Royal Academy of History, 2002)",
+    "Stephen McKenna, Paganism and Pagan Survivals in Spain up to the Fall of the Visigothic Kingdom (CUA Press, 1938)",
+    "José Cardim Ribeiro (ed.), Religiões da Lusitânia: Loquuntur Saxa (National Archaeology Museum, 2002)"
     ]
   },
   "Inca and Andean mythology": {
@@ -23918,7 +24086,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The most important temple was the Coricancha, the Golden Temple of the sun god in Cusco, from which 41 or 42 ceque lines ran out to 328 huacas. The year began in December with the Qhapaq Raymi, when boys went through puberty rites, and the Inti Raymi at the June solstice honoured the Sun for eight or nine days. The Situa was a ceremony of purification. Rulers were mummified and worshipped, and the mummies of the Inca kings were consulted for advice. In 1559 Polo de Ondegardo, appointed Corregidor of Cuzco, took many of them and sent them to the viceroy in Lima. Divination came before action, and offerings were of maize beer, food, llamas and, occasionally, children.</p><p>After the conquest Andean peoples used the myths to criticize colonial rule, as in the tale of Atoqhuarco and the story of the Priest and Sexton. Inca mythology remains a force in Andean communities. Pachamama is still honoured, and the Peruvian revolutionary government referred to her in justifying its land distribution programmes. The condor is held sacred, and the Yawar Fiesta is still celebrated in some towns, with a condor fighting a bull that stands for the Spaniards. Inti appears on the Argentine flag, and municipally funded observances of Inca rituals are held in and around Cusco.</p>",
     summary: "Inca mythology draws on much older Andean beliefs, with Viracocha as creator, Inti as the sun god and ancestor of the emperors, and sacred places called wak'a throughout the landscape. The Spanish conquest destroyed many records, so it is known from the Huarochirí Manuscript, chroniclers, art and stories that Andean peoples still tell.",
     references: [
-
+    "Paul Richard Steele, Handbook of Inca Mythology (ABC-CLIO, 2004)",
+    "Frank Salomon and George L. Urioste, The Huarochirí Manuscript: A Testament of Ancient and Colonial Andean Religion (University of Texas Press, 1991)",
+    "Cristóbal de Molina, Account of the Fables and Rites of the Incas (University of Texas Press, 2011)",
+    "Margarita Marín-Dale, Decoding Andean Mythology (University of Utah Press, 2016)"
     ]
   },
   "Inuit mythology": {
@@ -23930,7 +24101,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The main ritual specialist is the angakoq (plural angakut), who mediated between humanity and the spirits and performed rituals for healing, to recover lost objects and to assist the hunt. Most were men, though both men and women became angakut. They held helper spirits, and in their rites, often held at night, they entered a trance, on a spirit journey or in a shaking tent rite bound with cords. They were respected and feared, since they were thought able to harm as well as to heal. Amulets and taboos are also an important part of the tradition. In Alaska, the Yupik bladder festival returns the bladders of seals, walruses and caribou to the sea so that the animals offer themselves again the next year.</p><p>Inuit first met Christian Europeans in the 16th century, and by the mid-20th century most had formally converted to Christianity, which brought a substantial decline in the angakut and in other traditions. In 1991 the anthropologist Merkur noted that Inuit religion was variously extinct, obsolescent and persisting, depending on the community. From the 1970s a movement to celebrate Inuit culture and pride grew. A 2002 project with Inuit elders found that some reject shamanism for Christian reasons, while others advocate it, sometimes using Christian concepts, to preserve traditional identity and ways of life, and that angakkuit continue to practise in some communities. As of 2021, 71 percent of Canadian Inuit identified as Christian.</p>",
     summary: "Inuit religion is the traditional religion of circumpolar peoples in Chukotka, Alaska, northern Canada and Greenland. It centres on spirits of the Arctic landscape, on the bond between hunters and animals and on the angakut who mediated with the spirits. Most Inuit are now Christian, and traditional beliefs persist and are celebrated.",
     references: [
-
+    "Daniel Merkur, Powers Which We Do Not Know: The Gods and Spirits of the Inuit (University of Idaho Press, 1991)",
+    "Knud Rasmussen, Intellectual Culture of the Iglulik Eskimos. Report of the Fifth Thule Expedition 1921–24. Vol. 7, Part 1. (Gyldendalske Boghandel, Nordisk Forlag, 1929)",
+    "Franz Boas, The Eskimo of Baffin Land and Hudson Bay: from notes collected by George Comer, James S. Mutch, E.J. Peck (American Museum of Natural History, 1907)",
+    "Neil Christopher (ed.), Unikkaaqtuat: An Introduction to Inuit Myths and Legends (Inhabit Media, 2023)"
     ]
   },
   "Italic religion": {
@@ -23942,7 +24116,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The Umbrian rites are recorded in great detail. The main yearly rite is the purification of the citadel of Iguvium: sacrifices to the major triad outside the gates and the minor triad within, sacrifices to Marte Hodie and Hondos Çerfios in two sacred groves, a review of the people in arms, the execration and ritual expulsion of the town's traditional enemies, and final sacrifices to Çerfios Martios, Praestita Çerfia and the two Tursae. The ritual includes three circumambulations with fire and the victims, libations, kneelings and a dance. The main sacrifices are of oxen, pregnant sows, suckling pigs and ewe lambs. Priestly offices included the arsfertur, who carried out the ceremonial.</p><p>Umbrian sanctuaries usually stood on mountains, often the highest peak of the area, and used open-air spaces with few buildings. Votives, mostly bronze, often show body parts, warriors and animals. The Oscans offered ceramics, weapons and, from the 4th century BCE, terracotta female statuettes; animal sacrifice was likely a prominent part of their worship. The yearly Festival of Ceri in Gubbio, held on 15 May for Bishop Ubaldo, shares features with the rites of the tablets and may be a survival of that old custom. After Rome conquered them the Oscans assimilated quickly to Roman culture, and their legacy survived chiefly in place names and literary references.</p>",
     summary: "The Umbrians, Oscans and Sabines of ancient Italy each had their own religion, known from the Iguvine Tablets, the Tablet of Agnone, votive offerings and Roman writers. The Umbrian rites show a triad of Jupiter, Mars and Vofionos, much like the archaic Roman triad.",
     references: [
-
+    "Mary Beard, Religions of Rome (Cambridge University Press, 1998)",
+    "John Scheid, An Introduction to Roman Religion (Indiana University Press, 2003)",
+    "John North, The Religious History of the Roman Empire: the Republican Centuries (Oxford University Press, 2023)"
     ]
   },
   "Jain mythology": {
@@ -23954,7 +24130,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Jain practice follows from this view of the cosmos. The struggle for enlightenment is one's own, and Jainism does not make one depend on a supreme being for it. Jains hold that to reach liberation from all karmic bonding one must practise the ethical principles in thought, word and action, which is called observing the Mahavrata, or Great Vows. They revere the arihants and siddhas, and they pray not for favours or rewards but to the qualities of those liberated souls, in the phrase vandetadgunalabhdhaye, meaning we pray to the attributes of such gods to acquire such attributes. As the scholar Anne Vallely puts it, in Jainism it is we who must go up.</p><p>Jain thinkers refuted the creationist doctrines of other schools, among them the Vedics, the Samkhyas and the Buddhists, and the writer Carl Sagan quoted Jinasena's refutation in his 1980 book Cosmos. The Jain cosmology also shares ideas with other Indian traditions: the devas are described as similar to those of Buddhism, and the name Bharata varsha for the subcontinent is recorded in both Jain and Hindu texts.</p>",
     summary: "Jain cosmology and legend describe an uncreated universe of three worlds and an eternal wheel of time, in which twenty-four tīrthaṅkaras and sixty-three illustrious beings appear in each half-cycle. Jainism rejects a creator god and honours the liberated souls who show the way. It is a living religion.",
     references: [
-
+    "Padmanabh S. Jaini, The Jaina Path of Purification (Motilal Banarsidass, 1998)",
+    "Paul Dundas, The Jains (Routledge, 2002)",
+    "Helen M. Johnson, Cosmography (Appendix 1.1 of the Trishashti Shalaka Purusha Caritra) (Baroda Oriental Institute, 1931)",
+    "Helmuth von Glasenapp, Jainism: An Indian Religion of Salvation (Motilal Banarsidass (Reprint: 1999), 1925)"
     ]
   },
   "Japanese mythology": {
@@ -23966,7 +24145,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Shinto, which began in Japan and is still practised there, honours kami at shrines, and the Kojiki and Nihon Shoki gave it part of its orthodoxy. Purification rites such as misogi draw on Izanagi's cleansing after Yomi. From the Edo period, kokugaku scholars treated the Kojiki as a repository of a pure Japanese identity, and Motoori Norinaga's Kojiki-den, written from 1764 to 1798, raised it to equal standing with the Nihon Shoki. Under State Shintō the stories were taught as orthodox national history, and scholars who questioned them faced censorship or trial. In 1913 Tsuda Sōkichi argued that the early Kojiki was a document made to legitimise imperial rule. The Meiji period also saw them compared with Greek and Roman myths. The tale of Urashima Tarō grew from a brief passage of the Nihon Shoki and the story of Hoderi and Hoori, and the peach, with which Izanagi drove off the shikome, appears in the tale of Momotarō. Under the present constitution the imperial house is a public symbol of the state and people.</p>",
     summary: "Japanese mythology is the collection of stories about the kami, the making of the islands and the descent of the imperial line from Amaterasu. Its two main sources are the Kojiki of 712 and the Nihon Shoki of 720, and Shinto, the tradition that honours the kami, continues in Japan today.",
     references: [
-
+    "Juliet Piggott, Japanese Mythology (1983)"
     ]
   },
   "Kongo and Bantu mythologies": {
@@ -23978,7 +24157,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Ancestor veneration is central to the Bantu worldview. Ancestors are believed to rank above the living, to bless or sicken their descendants and to expect that their shrines are kept and propitiated. They are held to be in direct communication with the gods, so sacrifices were made to them to plead for the people. The dead speak to the living in dreams and omens, and seers can address them for advice or favours. They may appear as a snake, a bird or a mantis. A spirit that takes offence may cause illness, and a seer can help the person make amends. Famine or war may follow the serious misbehaviour of a whole community. The dead live on only as long as someone remembers them, so kings and heroes celebrated in oral tradition live for centuries while common people's spirits fade after a few generations.</p><p>Christianity and Islam have changed these traditions to various degrees, and the God of Christians and Muslims has often been equated with the Bantu supreme deity. Ancient beliefs are now kept mostly in rural areas, and medicine men are in some countries looked on with scorn. Kongo religion was carried to the Americas through the Atlantic slave trade and is preserved in Hoodoo, Palo Monte, Lumbalú, Kumina, Haitian Vodou, Umbanda, Candomblé Bantu and Venezuelan Yuyu.</p>",
     summary: "Bantu traditions are oral and share a belief in a supreme god, spirits and ancestors, with the Kongo telling of a void filled by the fire Kalûnga and of life's four moments of the sun. Death, the underground world of the dead and talking animals are recurring subjects of their stories.",
     references: [
-
+    "Alice Werner, Myths and Legends of the Bantu (Frank Cass & Co. Ltd, 1968)",
+    "Harold Scheub, A Dictionary of African Mythology: The Mythmaker as Storyteller (Oxford University Press, 2000)",
+    "Robert Farris Thompson, Flash of the Spirit: African and Afro-American Art and Philosophy (Vintage Books, 1983)"
     ]
   },
   "Korean mythology": {
@@ -23990,7 +24171,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Shamanic worship continues. Under the Joseon dynasty, from 1392 to 1910, the Neo-Confucian state tried to remove shamanism from public life, and it came to be tolerated as a private religion of women. As of 2016 the city of Seoul alone had hundreds of ritual places where gut were held on most days of the year, though many worshippers avoid speaking of it in public. The setting is changing: village ceremonies are in decline while rituals commissioned by individuals increase, and performances of the Princess Bari are becoming shorter. The shamanic mythology is regularly revised in performance and has produced new narratives since the 1960s. Village guardian gods are also still worshipped, and their stories are living ones.</p><p>The foundation myths have been adapted for television, including the series Jumong in 2006. Dangun became accepted by the twentieth century as the mythical founder of the Korean nation and plays a part in the ideologies of both North and South Korea. The Princess Bari has appeared in musicals and games, in Hwang Sok-yong's novel Bari-degi of 2007, and the Jeju narratives lie behind the webtoon Along with the Gods.</p>",
     summary: "Korean mythology consists of written foundation myths preserved in histories such as the Samguk yusa and a much larger oral mythology sung by shamans at gut. Its great narratives include the Dangun and Jumong myths, the Jeseok bon-puri and the Princess Bari. The shamanic tradition is still practised.",
     references: [
-
+    "James H. Grayson, Myths and Legends from Korea: An Annotated Compendium of Ancient and Modern Materials (Routledge, 2011)",
+    "Boudewijn Walraven, Songs of the Shaman: The Ritual Chants of the Korean Mudang (Indiana University Press, 1994)",
+    "Robert E. Buswell Jr. (ed.), Religions of Korea in Practice (Princeton University Press, 2007)",
+    "서대석 (Seo Daeseok), Han'guk sinhwa-ui yeon'gu (Jibmundang, 2001)"
     ]
   },
   "Maya mythology": {
@@ -24002,7 +24186,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Traditional Maya religion is today a living practice. It results from centuries of contact with Roman Catholicism and exists alongside pan-Maya syncretism, the re-invention of tradition by the Pan-Maya movement, and Christianity. It is sometimes called costumbre, and the Yucatec village priest is called a jmen. Rituals follow a landscape of mountains, caves and cenotes, calendar rites and pilgrimages, such as those of the Q'eqchi' to their thirteen sacred mountains. Offerings include maize breads, cacao drinks, incense and the blood of turkeys. Prayers are long litanies, and daykeepers, who keep the 260-day calendar, pray before a fire and advise on baby names and wedding dates.</p><p>Many communities hold feasts through religious brotherhoods and cargo systems. Rain-making and maize rituals continue, and hunters keep the bones of their game for their supernatural Owners. In the past the Classic king acted as priest, impersonating deities, and ancestors were worshipped in royal burial temples. Since the Spanish conquest revitalization movements have followed the appearances of supernatural beings, as in the Tzeltal Rebellion of 1712 and the Caste War.</p>",
     summary: "Maya mythology is known from vase scenes, stone inscriptions, a few codices and early colonial books such as the Popol Vuh. Its stories tell how the world and humankind were made and how the Hero Twins and the maize god shaped it. Maya communities keep many of these traditions today.",
     references: [
-
+    "J. Eric S. Thompson, Maya History and Religion (University of Oklahoma Press, 1970)"
     ]
   },
   "Meitei mythology": {
@@ -24014,7 +24198,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Sanamahism is the ethnic religion of the Meitei and has no religious head. A body, the Maru Loishang, oversees its main activities and the conduct of priests and priestesses, and also acts as a court for religious disputes. Many practices centre on food offerings to the deities with hymns, and on oracular rites in which priestesses become possessed by a god or goddess. Rites mark birth (Pokpa), marriage (Luhongba) and death (Korou Nongaba). Practices such as Uyallon, Shafaron, Lanfaron and Ushil Shinba show respect for life-blood through rituals before cutting trees, hunting animals or after battle.</p><p>The festivals include Lai Haraoba, Yaoshang, Panthoibi Iratpa, Imoinu Iratpa, Sajibu Cheiraoba, Heikru Hidongba, Sanamahi Ahong Khong Chingba, Mera Hou Chongba, Mera Chaorel Houba and Kwaak Taanba.</p><p>King Pamheiba had the Meitei baptised into Hinduism in 1729. A revival followed: the Apokpa Marup of 1930, the Meitei Marup of 1945, a mass conversion in 1974 and, in 1992, the Maharaja's declaration of Lainingthouism as the state religion. The 2011 census of India counted 222,422 followers of Sanamahism, 14.6 percent of all Meitei people, and many who profess Hinduism also keep Sanamahi traditions, such as worshipping Sanamahi in the south-west corner of the home.</p>",
     summary: "Meitei mythology is the body of sacred stories of the Meitei people of Manipur, bound to the religion Sanamahism. It tells of life-blood as the origin of living beings and names five main deities. The tradition was revived in the 20th century and is practised today.",
     references: [
-
+    "Sanjenbam Yaiphaba Meitei, The Cultural Heritage of Manipur (Routledge, 2020)"
     ]
   },
   "Melanesian and Micronesian mythology": {
@@ -24026,7 +24210,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The traditions are oral, and no account of present worship is given here. The prominence of wise and foolish brothers sets Melanesia apart from Indonesian mythology while showing links to Polynesian and Micronesian ideas. Dixon found parallels with Indonesia, Polynesia and Micronesia, and thought some themes, such as the origin of the sea, of renewing youth by shedding skins, and of fire gained with the aid of snakes, were primarily Papuan. Etiological myths, which explain the peculiarities of animals, plants and societies, are more common in Melanesia than in the rest of the Austronesian world, and in Australia.</p><p>The swan-maiden story is well developed in Vanuatu, and in Micronesia the bird maiden may be replaced by a fish, porpoise or dolphin, in Yap, or a whale, in Puluwat and Satawal. Among later developments are the cargo cults. Dixon found few flood stories free of missionary influence.</p>",
     summary: "Melanesian mythology is the oral literature and religion of many separate peoples from New Guinea to Fiji. It is known for pairs of wise and foolish culture heroes, such as Qat and the Tagaro brothers, and for stories of the origin of the sea, fire, death and night.",
     references: [
-
+    "Roslyn Poignant, Oceanic Mythology: The Myths of Polynesia, Micronesia, Melanesia, Australia (Hamlyn, 1967)",
+    "Robert Henry Codrington, The Melanesians: Studies in Their Anthropology and Folk-lore (Clarendon Press, 1891)",
+    "Roland Dixon, The Mythology of All Races (Marshall Jones, 1916)",
+    "Jan Knappert, Pacific mythology: An encyclopedia of myth and legend (Aquarian/Thorsons, 1992)"
     ]
   },
   "Mesopotamian mythology": {
@@ -24038,7 +24225,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Each city had its patron god, and temples were built of mud brick, often as a ziggurat. They were thought of as the dwelling places of the gods, whose presence was symbolised by an image in a separate room. Images were consecrated in night rituals in which the mouth was opened (pet pî) and washed (mes pî). The image was dressed and served meals twice a day, and incense was burned before it. The king was in theory the religious leader of the cult, helped by specialists such as the āšipu, who purified against demons, the kalū, who appeased the gods with music, and the bārû, who practised divination. Rituals (me) were thought to be the gods' property. Individuals also honoured a personal god, and used incantations, amulets and omens such as the reading of entrails.</p><p>The Achaemenid Empire conquered Mesopotamia in 539 BCE and did not interfere in its religion. Between the 2nd century BCE and the 4th century CE the Parthian Empire saw a revival of temples in Assyria, but the religion declined as Mesopotamia became Christian between the 1st and 5th centuries CE. In the third century CE Manichaeism drew on local Mesopotamian religion among other sources. Biblical stories such as the creation, the Garden of Eden, the flood and the Tower of Babel, and figures such as Nimrod and Lilith, are possibly based on earlier Mesopotamian myths, and the religion has inspired some modern neo-pagan groups. The early 20th century school of Panbabylonism, founded by Hugo Winckler, held that the religions of the Near East all derived from Babylonian astral science; its tenets were dismissed, though scholars recognise an indirect Babylonian influence.</p>",
     summary: "Mesopotamian mythology is the body of sacred stories and religion of Sumer, Akkad, Assyria and Babylonia, recorded in cuneiform from about 3500 BCE. Its gods created humans to serve them, and its heroes, above all Gilgamesh, seek an immortality they cannot keep. The religion faded as Mesopotamia became Christian.",
     references: [
-
+    "Michael D. Coogan, A Reader of Ancient Near Eastern Texts: Sources for the Study of the Old Testament (Oxford University Press, 2013)"
     ]
   },
   "Mythologies of South America": {
@@ -24050,7 +24237,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Many Guaraní people have been assimilated into modern society, and their beliefs altered or replaced by Christianity, largely through the work of Jesuit missionaries in the 16th century. Several core beliefs remain active in many rural areas of the Guaraní region, and the myths and legends continue to evolve; some of the seven monsters are believed in today in some rural places. Because Brazil is a melting pot of cultures, many elements of Brazilian mythology are shared with the traditions of its South American neighbours and with Portugal. The Bumba-meu-Boi, an ox in a folk tale, is celebrated with dance and music in the north of Brazil, in the states of Maranhão and Amazonas, where it is called Boi-Bumbá.</p>",
     summary: "This page tells two South American traditions apart: Guaraní mythology, an oral religion of the Tupi-Guaraní peoples with Tupã and the seven monsters, and Brazilian mythology, a folklore blending indigenous, Portuguese and African elements. Both are still alive in places today.",
     references: [
-
+    "Javier Ocampo López, Mitos y leyendas indígenas de Colombia - Indigenous myths and legends of Colombia (Plaza & Janes Editores Colombia S.A., 2013)"
     ]
   },
   "Mythologies of Southeast Asia": {
@@ -24062,7 +24249,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>These traditions are living and often practised alongside a world religion. In Myanmar nats are venerated at shrines called nat kun or nat sin, found beside Buddhist shrines and at nearly every pagoda. Festivals, the nat-pwe, are led by a nat-kadaw, a medium who can be possessed by nats. A nat-kadaw may marry a nat in the ceremony called Ley-Bya-Taik. King Mindon Min tried in the 19th century to remove Thagyamin from the pantheon and did not succeed beyond his reign. In the 20th century the prime minister U Nu built a nat shrine as well as a Buddhist one.</p><p>Among the Tai, people make offerings of chicken and rice wine to the spirits and tie cotton strings round the wrists at a baci. Priests called mophi are consulted in time of trouble. About 30 per cent of the Lao are said to follow Tai folk religion, though it is not officially recognised.</p><p>In Java, Kejawèn blends animist, Buddhist, Hindu and Islamic elements, and kebatinan groups such as Subud, Sumarah, Pangestu and Sapta Dharma arose in the 20th century. In Bali, about 86 to 87 per cent of the people are Hindu. Daily offerings called canang sari, holy water, the Tri Sandhya prayer, the festivals of Galungan, Kuningan and Nyepi, and cremation (ngaben) fill the ritual year. Balinese Hindus won state recognition under the name Agama Hindu Dharma in the 1950s.</p>",
     summary: "Southeast Asian sacred traditions, as told in the sources for Myanmar, the Tai peoples, Java and Bali, centre on spirits and ancestors worshipped beside Buddhism, Islam and Hinduism. They include the nats of Myanmar, the phi and khwan of the Tai, and the gods of Hindu origin of Bali. They are living practices more than closed canons.",
     references: [
-
+    "Francisco R. Demetrio (ed.), Encyclopedia of Philippine Folk Beliefs and Customs (Xavier University Press, 1991)",
+    "Maximo D. Ramos, Creatures of Philippine Lower Mythology (Phoenix Publishing, 1990)",
+    "Damiana L. Eugenio, Philippine Folk Literature: An Anthology (University of the Philippines Press, 2007)",
+    "Achim Sibeth, The Batak: Peoples of the Island of Sumatra (W.W. Norton, 1991)"
     ]
   },
   "Native North American mythologies": {
@@ -24074,7 +24264,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The traditions are living. The Green Corn ceremony, also called Busk, is an annual celebration of a successful corn crop in the Southeast: fires are put out and rekindled, grudges are forgiven and old materials are thrown out or broken to be replaced, as a renewal of life and community. In California and the Great Basin, funeral customs and the commemoration of the dead are among the most distinctive ceremonies, and adolescents go through ceremonies at puberty, in which boys are initiated by hearing the tribe's mysteries and myths. In the Southeast, animism is an important practice: all objects, places and creatures have a soul.</p><p>Ancestral Pueblo ritual involved the senses. To evoke a paradisiacal realm, the people of Chaco performed ceremonies using exotic things such as turquoise, shell, cacao, copper bells and macaws.</p>",
     summary: "The Native peoples of the United States and Canada have no single mythology but many canons of traditional narrative, each rooted in its own land. They share themes such as a Great Spirit, creation stories, parallel worlds and the close bond between people and animals. Most were first transcribed in the late 19th and early 20th centuries, and the traditions are still alive.",
     references: [
-
+    "Joel W. Martin, Native American Religion (Oxford University Press, 1999)",
+    "Joel W. Martin, The land looks after us: a history of Native American religion (Oxford University Press, 2001)",
+    "Sarah E. Dees, Native American Religions (Oxford University Press, 2018)",
+    "Alfred A. Cave, Prophets of the Great Spirit: Native American revitalization movements in eastern North America (University of Nebraska Press, 2006)"
     ]
   },
   "Norse and Germanic mythology": {
@@ -24086,7 +24279,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Old Norse religion centred on ritual more than doctrine. Its chief rite was sacrifice, called blót, at which animals were killed and their blood sprinkled on altars and walls, as described in Heimskringla; Adam of Bremen reports a festival at Uppsala every nine years, and the texts also allude to human sacrifice. Kings and chiefs led public rites, and there is no evidence of a professional priesthood; in Iceland the goði joined religious, political and judicial roles. Worship took place at outdoor sites such as groves, lakes and cairns and, perhaps from the 3rd century CE, in cult houses; the Mjölnir pendant, first seen in the 9th century, was the commonest symbol, and a mould from Trengården made Mjölnir and crucifix pendants side by side. The religion was replaced by Christianity: Harald Klak was baptised in 826, Haakon Sigurdsson's reign from 975 to 995 saw a state paganism, Olaf Tryggvason forced conversions, and by the 12th century Christianity was established. Norse gods appear in Swedish folklore into the early 20th century. Interest revived in the 17th century and again with 19th-century Romanticism, which gave Richard Wagner his Der Ring des Nibelungen and J. R. R. Tolkien material for his legendarium; the Nazis later misused the imagery, and Germanic Neopaganism now revives the myths in a religious setting.</p>",
     summary: "Norse mythology is the set of stories of the North Germanic peoples about gods such as Odin, Thor and Freyja, a world of nine realms and a coming end at Ragnarök. It was recorded in Iceland in the 13th century, long after Christianity replaced the old worship, and its sources are the Eddas, sagas, runes and archaeology.",
     references: [
-
+    "E. O. G. Turville-Petre, Myth and Religion of the North: The Religion of Ancient Scandinavia (Holt, Rinehart and Winston, 1964)",
+    "Rudolf Simek, Dictionary of Northern Mythology (D.S. Brewer, 2007)",
+    "John Lindow, Norse Mythology: A Guide to the Gods, Heroes, Rituals, and Beliefs (Oxford University Press, 2001)",
+    "Andy Orchard, Dictionary of Norse Myth and Legend (Cassell, 1997)",
+    "J. Grimm, Teutonic Mythology: Volume 1 (George Bell & Sons, 1882)"
     ]
   },
   "Nuristani religion": {
@@ -24110,7 +24307,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Adherents of traditional religions are found in 43 countries, and the page says they number over 100 million. A Pew survey of 2010 found that many in Sub-Saharan Africa hold tenets of traditional belief beside Islam or Christianity, and many combine the two. Some peoples, such as the Dinka, largely rejected Islamic and Christian teaching. The traditions have also faced persecution: converts were forced, shrines destroyed and adherents demonised. Practices are lived today. The San trance dance, circular with women clapping and singing and men dancing, is used to enter the spirit world, and the eland often serves as the power animal. The Malagasy follow the famadihana, rewrapping the bodies of the dead every 5 to 10 years in fresh lamba cloth, and keep fady, taboos set by the ancestors. At least 6 per cent of Madagascar practise Fomba Gasy, and surveys suggest at least half practise some aspects. The Dinka pray first to Nhialic and then to other deities, and offer a bull or ox in sacrifice. The African diaspora in the Americas carries the Orisha, Loa, Vodun, Nkisi and Alusi.</p>",
     summary: "African traditional religions are many and varied, oral and still practised. This page sets out what they are said to share, then tells the San, Malagasy and Dinka traditions each on their own, each with its own creator, spirits and ancestors.",
     references: [
-
+    "Jacob K. Olupona, African Religions: A Very Short Introduction (Oxford University Press, 2014)",
+    "John S. Mbiti, Introduction to African religion (Heinemann Educational Books, 1991)",
+    "Aloysius Muzzanganda Lugira, African traditional religion (Infobase Publishing, 2009)"
     ]
   },
   "Other Mesoamerican mythologies": {
@@ -24122,7 +24321,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Worship centred on rain, fire, maize and the mountains and caves where the first beings were thought to have taken refuge, and some caves remain places of pilgrimage. Dedication rituals sanctified buildings: a cache in the Cuilapan Temple Pyramid, dated to AD 700, held jade beads and earspools, obsidian blades, shells, a pearl and small bird bones, which stood for power, sacrifice and the link between underworld and sky. Human sacrifice was practised: a tzompantli at Huamelulpan, and gladiatorial sacrifice and ritual arrowing linked to the cult of Xipe Tótec. Important Mixtec religious centres included Achiutla, Chalcatongo, Tilantongo, Yanhuitlán, Yucuita, Apoala and Sosola.</p><p>After the conquest each village's patron deity was replaced by a Catholic patron saint whose image was adorned as before, and pilgrimage places were given to saints such as the Señor de Chalma. The Spaniards read the world tree as a cross and demonised other elements. Aztecs often disguised their gods as saints, while the Maya kept their religion as the core of their beliefs and took in varying degrees of Catholicism. Zapotec and Mixtec languages are still spoken today.</p>",
     summary: "The Zapotec and Mixtec peoples of Oaxaca shared the wider Mesoamerican picture of a cosmos of three levels, repeated creations and rain gods under different names. Mixtec myths such as the Tree of Apoala are read from codices, and Zapotec legends were written down only after the conquest.",
     references: [
-
+    "Roberta H. Markman, The Flayed God: The Mythology of Mesoamerica (HarperSanFrancisco, 1992)"
     ]
   },
   "Other West African mythologies": {
@@ -24134,7 +24333,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Each tradition is practised today, often beside Christianity or Islam. Igbo religion declined in the twentieth century under the influence of Christian missionaries but remains present in rural, village and diaspora communities, in the new yam festival and in masquerades such as mmanwụ and Ekpe. Igbo practices reached the Caribbean and North America: obeah in the British West Indies, and parts of Igbo masquerade in the jonkonnu of the West Indies and North Carolina. Efik mythology met Portuguese, Dutch, British and French traders and, from 1846, Christian missionaries.</p><p>The Dogon are known for mask dances and festivals, among them Bulo, Sigi and Dama, though some Dogon are wary of the commercialising of their sacred art. Among the Serer, the Saltigue priests predict the rains at the Xooy ceremony each year in Fatick, and Serer festival names such as Tobaski, Gamo, Korite and Weri Kor were borrowed by Senegambian Muslims. In the nineteenth century many Serer fought against the jihadists, and the Serer religion survives most strongly in the old Kingdom of Sine.</p>",
     summary: "This page gathers the traditions of the Igbo, Efik, Dogon and Serer, four West African peoples each with its own creator, lesser gods and ancestral spirits. The stories are oral and are still practised, often alongside Christianity or Islam.",
     references: [
-
+    "Timothy R. Landry, Vodún: Secrecy and the Search for Divine Power (University of Pennsylvania Press, 2019)",
+    "Diana Rush, Vodun in Coastal Bénin: Unfinished, Open-Ended, Global (Vanderbilt University Press, 2017)",
+    "Melville J. Herskovits, Dahomean Narrative: A Cross-Cultural Analysis (Northwestern University Press, 1958)",
+    "Birgit Meyer, Translating the Devil: Religion and Modernity among the Ewe in Ghana (Edinburgh University Press, 1999)"
     ]
   },
   "Persian and Zoroastrian mythology": {
@@ -24146,7 +24348,8 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Zoroastrian worship centres on the Yasna, a recitation with a ritual involving Haoma, and on fire, which is held to be the visible presence of Ahura Mazda and is kept in fire temples by priests called mobeds. Believers pray five times a day, wear the sedreh and kushti after the Navjote ceremony, and keep the festivals of the calendar. The faith is practised today, mainly in India, Iran and the diaspora, with about 57,264 Parsis and Zoroastrians counted in India in 2011.</p><p>After the Muslim conquest many Iranian myths about gods and the end of the world fell from favour, but the deeds of the heroes were kept in the Shahnameh. Ahura Mazda's name lives on in the names of days and months, and the fourth month of the Iranian civil calendar is named Tir after Tishtrya. The Romans attributed their Mithraic mysteries to Persian sources about Mithra, though scholarship since the early 1970s sees at most Roman perceptions of Zoroastrian ideas. Scholars also point to Zoroastrian influence on Second Temple Judaism and, through it, on Christianity and Islam.</p>",
     summary: "Persian and Zoroastrian mythology tells of a world made by the wise lord Ahura Mazda and attacked by the destructive Angra Mainyu, in a struggle in which every person chooses a side. It is known from the Avesta, Middle Persian books and Ferdowsi's Shahnameh, and Zoroastrians still keep the faith today.",
     references: [
-
+    "John R. Hinnells, Persian Mythology (Hamlyn, 1985)",
+    "Tony Allan et al, Wise lord of the sky: Persian myth (Duncan Baird, 1999)"
     ]
   },
   "Philippine mythology": {
@@ -24158,7 +24361,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Beliefs in the indigenous religions include shamanism, ancestor worship and totemism, brought, scholars theorise, by the Austronesians in the \"Out-of-Taiwan model\". Hindu influence from 200 to 300 CE added epics such as Ibalong, Siday and Hinilawod and the concept of good and bad demons; the indigenous religions absorbed these traditions rather than being replaced. From about 1300 CE many in the south and west converted to Islam. In the middle of the 16th century the Spanish began a three-century purge against indigenous religions, suppressing and mocking indigenous cultures, and monotheism generally replaced indigenous polytheistic beliefs. Indigenous belief systems nevertheless survived. The Philippine revolution was accompanied by attempts to revitalise indigenous folk religions and establish them as the state religion, but the proposals were sidelined.</p><p>Today the Hudhud and the Darangen are on UNESCO's Intangible Cultural Heritage Lists, four Philippine scripts used by the Hanunoo Mangyan, Buhid Mangyan, Tagbanwa and Palaw'an peoples are in the UNESCO Memory of the World register, and the National Integrated Protected Areas System Law protects certain Anitist sacred grounds. The asteroid 3757 Anagolay is named after the Tagalog goddess of lost things.</p>",
     summary: "Philippine mythology is the many separate traditions of the ethnic groups of the Philippines, carried in oral epics and told by shamans and elders. Each group has its own deities, called diwata or anito, its own creation story and its own heroes, and the traditions have absorbed Hindu, Muslim, Buddhist and Christian influences.",
     references: [
-
+    "Francisco R. Demetrio (ed.), Encyclopedia of Philippine Folk Beliefs and Customs (Xavier University Press, 1991)",
+    "Maximo D. Ramos, Creatures of Philippine Lower Mythology (Phoenix Publishing, 1990)",
+    "Damiana L. Eugenio, Philippine Folk Literature: An Anthology (University of the Philippines Press, 2007)",
+    "Mabel Cook Cole, Philippine Folk Tales (A. C. McClurg & Co., 1916)"
     ]
   },
   "Polynesian mythology": {
@@ -24170,7 +24376,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>In Hawaiʻi, the kapu system was thought to have arrived with Pāʻao around 1200 CE. It was overthrown in 1819, when Kaʻahumanu and Keōpūolani, with the kahuna nui Hewahewa, persuaded Liholiho, Kamehameha II, to break it and to burn the wooden statues and tear down the temples. Some people then abandoned the old gods, and others kept worshipping them, especially their family ʻaumākua. Surviving traditions include the veneration of iwi, bones, the preservation of wahi pana, sacred places, and hula, today performed in both spiritual and secular settings. Some Hawaiians practise the old faith as a co-religion or in forms that blend in Christian practice. The Hawaiian religion saw a resurgence in the 1970s during the Hawaiian Renaissance, and some Hawaiians regard Mauna Kea as the most sacred mountain of their religion and culture. The practice called Huna, begun by Max Freedom Long in the 1930s, is regarded by the scholars Rothstein and Chai as a New Age invention, not as traditional Hawaiian religion.</p><p>Among the Māori, tapu and mana remain part of life. In the 21st century tapu is still observed around sickness, death and burial: at a tangihanga the deceased lies in state, mourners may tell the dead to return to Hawaiki by te rerenga wairua, and the house is cleansed afterwards with karakia. Very few Māori still follow traditional religion, though many elements are observed; Christianity is the largest religion for Māori, and many Māori Christians incorporate Christian prayer into karakia. Religious movements born of Christianity include Pai Mārire, Ringatū and Te Haahi Rātana.</p>",
     summary: "Polynesian mythology is the body of oral traditions of the peoples of Polynesia, each island group holding its own versions of shared tales of Sky and Earth, island-fishing, voyages and the trickster Māui. The Māori and Native Hawaiian traditions are living ones, kept through genealogy, tapu, ʻaumākua and sacred places.",
     references: [
-
+    "Robert D. Craig, Dictionary of Polynesian Mythology (Greenwood Press, 1989)",
+    "Davida Malo, Hawaiian antiquities: (Moolelo Hawaii) (Hawaiian islands, Hawaiian gazette co., ltd., 1903)",
+    "Patrick Vinton Kirch, On the Road of the Winds: An Archaeological History of the Pacific Islands before European Contact (University of California Press, 2017)"
     ]
   },
   "Pre-Islamic Arabian mythology": {
@@ -24182,7 +24390,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Worship was centred on local shrines such as the Kaaba in Mecca and the Temple of Awwam in Yemen, and was carried out through pilgrimage, divination and ritual sacrifice. Cult images were most often an unworked upright stone, called nsb, with a human-shaped statue under Greco-Roman influence. Sacrifices of camels, sheep and cattle were common, and blood was poured on the altar stone. Pilgrimages to Almaqah at Awwam and Ma'rib and to Mecca, with its stations at Mount Arafat, Muzdalifah and Mina, took place in specified months free of violence. From the fourth century, belief in a single God grew, South Arabian inscriptions invoked Rahmanan and northern ones Allah, and Judaism and Christianity spread. The conquest of Mecca around 629 to 630 destroyed the idols and the shrines of Al-Lat, Al-'Uzza and Manat. Some Islamic rituals, such as circling the Kaaba and the call \"we are here, O Allah, we are here\", are believed to be older than Islam.</p>",
     summary: "Arabian polytheism was a range of local and regional cults, from the large pantheons of the South Arabian kingdoms to the shrines of Mecca and Ta'if. It is known from inscriptions, poetry and outside writers, and from later Muslim sources, and its stories are mostly lost. Judaism, Christianity and belief in one God grew from the fourth century, and the conquest of Mecca ended its public worship.",
     references: [
-
+    "Robert G. Hoyland, Arabia and the Arabs: From the Bronze Age to the Coming of Islam (Routledge, 2002)",
+    "Hisham Ibn al-Kalbi, Book of Idols (Princeton University Press, 2015)",
+    "G. R. Hawting, The Idea of Idolatry and the Emergence of Islam: From Polemic to History (Cambridge University Press, 1999)",
+    "John F. Healey, The Religion of the Nabataeans: A Conspectus (Brill, 2001)",
+    "Ahmad Al-Jallad, The Religion and Rituals of the Nomads of Pre-Islamic Arabia: A Reconstruction Based on the Safaitic Inscriptions (Brill, 2022)"
     ]
   },
   "Proto-Indo-European mythology": {
@@ -24194,7 +24406,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Georges Dumézil suggested that the religious function was split between the magico-religious and the sanctioning of contracts. The reconstructed cosmology puts ritual sacrifice of cattle, the cow in particular, at the root of the belief, and the word for \"oath\", *h₁óitos, derives from walking between slaughtered animals. Scholars also hold that horse sacrifice for the renewal of kingship was a Proto-Indo-European rite, reflected in the Roman Equus October, the Indic Aśvamedhá and a medieval Irish king-making. A cult of weapons, especially the dagger, is proposed too, with reflexes in Excalibur and in the Scythian and Alanic worship of swords. The Khvalynsk culture, associated with the archaic language, shows archaeological evidence for the sacrifice of domesticated animals.</p><p>The motifs spread far: the Greek, Old Russian and Jewish versions of the creation story depend on the Iranian, and a Chinese version was introduced from India. Names survive in the days of the week and in Easter, from the Anglo-Saxon goddess Ēostre, and the reconstruction has shaped the study of the Indo-European traditions, whose gods from Zeus to Perun are read as cognates.</p>",
     summary: "Proto-Indo-European mythology is a scholarly reconstruction of the myths of a preliterate people, made by comparing the Vedic, Norse, Roman, Baltic, Greek, Hittite and other traditions. Its securely reconstructed figures are the sky father, the earth mother, the dawn goddess and the Divine Twins, and its main myths a serpent-slaying, a sacrificed twin and a river crossing to the Otherworld.",
     references: [
-
+    "Martin L. West, Indo-European Poetry and Myth (Oxford University Press, 2007)",
+    "Jaan Puhvel, Comparative Mythology (Johns Hopkins University Press, 1987)",
+    "James P. Mallory, The Oxford Introduction to Proto-Indo-European and the Proto-Indo-European World (Oxford University Press, 2006)",
+    "Calvert Watkins, How to Kill a Dragon: Aspects of Indo-European Poetics (Oxford University Press, 1995)",
+    "James P. Mallory, Encyclopedia of Indo-European Culture (Routledge, 1997)"
     ]
   },
   "Roman mythology": {
@@ -24218,7 +24434,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Worship was carried out in wooden temples called continae, 'dwellings', on raised platforms, often on hills or at river confluences. Each held a god's image in an inner cell inside an enclosure, and kin-groups held ritual banquets for their ancestor-gods there. Priests called volkhvs kept the temples and led festivals. The best-described temple was Svetovid's at Cape Arkona, whose four-headed statue held a horn used for divination at the yearly festival. Holy places without buildings, with trees and springs, also existed, and the stone idols of the northeastern Slavs, some shaped like mushrooms, were visited for healing into the twentieth century.</p><p>Christianisation, between the 8th and 13th centuries, was slow and often superficial. Vladimir was baptised in 988, Mieszko I in 966, and the West Slavs of the Baltic resisted until the Northern Crusades. The volkhvs led rebellions for centuries. Saints took on the old gods' roles: Saint Elias overlapped with Perun, Saint Blasius with Veles and Saint George with Yarilo, and Christian festivals were set on pagan dates. The result is called dvoeverie, 'double faith'. Scholars debate how much it shows a surviving paganism. Russian peasants confessed to Mat Syra Zemlya into the twentieth century. Old Russian church architecture and the sunwise procession are also linked to older Slavic practice. Since the early twentieth century the movement of Rodnovery, Slavic Native Faith, has revived Slavic religion.</p>",
     summary: "Slavic mythology is the set of pre-Christian beliefs of the Slavic peoples, centred on gods such as Perun and Veles, nature spirits and ancestors. It is known mainly through chroniclers, archaeology and folk survivals, and it has been revived by the Rodnovery movement.",
     references: [
-
+    "Judith Kalik, Slavic Gods and Heroes (Routledge, 2019)",
+    "Álvarez-Pedrosa, Juan Antonio, ed, Sources of Slavic Pre-Christian Religion (Brill, 2021)",
+    "Patrice Lajoye, Mythologie et religion des Slaves païens (Les Belles lettres, 2022)",
+    "Linda J. Ivanits, Russian Folk Belief (M. E. Sharpe, 1989)",
+    "Marija Gimbutas, The Slavs (Praeger Publishers, 1971)"
     ]
   },
   "Taíno and Caribbean mythology": {
@@ -24230,7 +24450,7 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Cohoba was the centrepiece of the religious ceremony. Its seeds, crushed and mixed with an alkaline substance such as lime or ground burned shells, produce a powder that is sniffed to induce hallucinations, and the Taíno regarded it as a sacred substance that let a person pass into the world of the supernatural. Behikes, kasikes and certain nobles insufflated it, after purification by fasting, river bathing and the use of sacred vomit sticks, and knowledge came from ancestors and zemis. This was the most important religious and political ritual. Caves were important ritual sites and the ball courts, bateyes, served ritual as well as sport.</p><p>Funerary rites follow the myth of Yaya: the Taíno burned the deceased and hung the skull and long bones in a gourd or woven basket from the roof of the house, since bones were the source of life itself, as Yayael's were. Guanin, an alloy that had to be imported because there was no smelting culture, was prized for its lustre and colour and laminated sacred stools, called duhos, and zemi images. The word duho comes from Warao duhu, 'sit, stool', which may point to contact with the Warao of the Orinoco Delta.</p><p>The beliefs live on in new forms. Haitian Vodou and Dominican Vudú, the 21 Divisions, keep a place for zemis and mythic Indigenous heroes in the Indian nation or Indian division, among them Anacaona and the first behike or houngan Loko. The hupia appears as a suspect in a novel, Jurassic Park by Michael Crichton.</p>",
     summary: "The Indigenous peoples of the Caribbean, above all the Taíno, held stories of a supreme god Yaya, four trickster brothers and the origin of the ocean, kept in areítos and recorded in the 16th century by Friar Ramon Pane. Their religion centred on zemis, ancestors and the cohoba ritual.",
     references: [
-
+    "Irving Rouse, The Tainos: Rise and Decline of the People Who Greeted Columbus (Yale University Press, 1993)"
     ]
   },
   "Thracian and Dacian religion": {
@@ -24242,7 +24462,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Worship was held in houses and in sanctuaries, mostly in the open and far from daily life: rock sanctuaries on mountain peaks, such as those at Babyak, Tatul and Perperek, and lowland precincts such as Kabyle. Hearth altars of fired clay were used in purification rites in which hallucinogens or incense were burnt and the smoke brought the worshippers into ecstasy. Offerings were made in pits, with domestic animals the commonest, and the Thracians also practised human sacrifice, as for Pleistoros and for Zalmoxis, whose messenger was chosen by lot every four years and thrown on spear points. Priests held a high rank below the king, and the priests of Zalmoxis were said to heal body and soul together; Strabo records ascetics called ktistai and the vegetarian Mysians. The Bendidia, a harvest festival for Bendis, was held at Athens on 19 Thargelion, with torch races on horseback. Kings were believed to be descended from the Thracian Hermes.</p><p>Burials show belief in the afterlife: large tombs and kurgans, horses buried with their masters, and Hellenistic inhumations laid out as banquets. The religion took in Greek, Scythian and Phrygian elements, and under Roman rule the imperial cults, Jupiter Dolichenus and Mithras came in, while Thracians kept the Horseman and Sabazius. Most sanctuaries ceased with the ban on paganism by Theodosius I in the late 4th century CE.</p>",
     summary: "The Thracian religion is the belief and ritual of the Thracians, Getae, Dacians and Bithynians, who left no writing. It is known from Greek writers, inscriptions and tombs, and centres on Bendis, the Thracian Horseman, and Zalmoxis, who promised immortality to the Getae. It was increasingly Hellenised and Romanised, and its sanctuaries ended with the ban on paganism in the late 4th century CE.",
     references: [
-
+    "Julia Valeva (ed.), A Companion to Ancient Thrace (Wiley-Blackwell, 2015)",
+    "Mircea Eliade, Zalmoxis, the vanishing God: comparative studies in the religions and folklore of Dacia and Eastern Europe (University of Chicago Press, 1986)",
+    "Alexander Fol, Thracians, Celts, Illyrians and Dacians (UNESCO, 1996)",
+    "Jeffrey Spier (ed.), Ancient Thrace and the Classical World: Treasures from Bulgaria, Romania, and Greece (Getty Publications, 2025)"
     ]
   },
   "Tibetan and Bon mythology": {
@@ -24254,7 +24477,10 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Bon is a living religion. Followers, known as Bonpos, hold that it is the original religion of Tibet and Zhangzhung, and about 400,000 Bonpos live on the Tibetan Plateau, according to scholars in 2019, with Bonpo centres around the world. Its symbol, the yungdrung, a left-facing swastika, stands for indestructibility and eternity, as the vajra does in Tibetan Buddhism, and appears on the Bonpo flag with stripes for the five elements. Monks, called trangsong, study scripture, train in debate and perform rituals, and there is also a strong tradition of lay yogis. Menri monastery was built in 1405 in Tsang, and the present spiritual head is Menri Trizin Rinpoché, at Pal Shen-ten Menri Ling in Dolanji, India. Bon rituals include divination, funerary rites that guide a dead person's consciousness to higher realms, and ransom rituals to appease local deities. The Dongba practices of the Nakhi and the Hangui religion of the Pumi are believed to have come from Bon.</p><p>Bon has been marginalised. Buddhist histories often tell derogatory stories of it, and Bon suffered during the Dzungar invasion of 1717 and the Chinese Cultural Revolution, though its monasteries could be rebuilt after 1980. Under the Fifth Dalai Lama Bon was officially recognised as a Tibetan religion. Since 1979 it has had recognition with the same rights as the Buddhist schools, restated in 1987 by the 14th Dalai Lama, who sees Bon as the fifth Tibetan religion.</p>",
     summary: "Bon is the indigenous religion of Tibet, which Bonpos hold came from Zhangzhung and was taught by the Buddha Tonpa Shenrab. It has its own gods, a creation story of two eggs, and a canon of termas, and its relation to Tibetan Buddhism is much debated.",
     references: [
-
+    "Per Kværne, The Bon Religion of Tibet: The Iconography of a Living Tradition (Shambhala, 1995)",
+    "John Vincent Bellezza, Spirit Mediums, Sacred Mountains and Related Bön Textual Traditions in Upper Tibet (Brill, 2005)",
+    "Geoffrey Samuel, Introducing Tibetan Buddhism (Routledge (World Religions), 2012)",
+    "Sam Van Schaik, Tibet: A History (Yale University Press, 2011)"
     ]
   },
   "Turkic and Mongol mythology": {
@@ -24266,7 +24492,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>The horse is a main figure in Turkic mythology, considered an extension of the individual, and horses figure in funeral rites. The deer is the mediator between gods and humans, and the dragon in Eastern Turkic myths is a symbol of blessing. The wolf, falcon, deer and horse are important symbolic animals among the Mongols. Kut is the life force with which rulers and ordinary people are endowed, and a person dies when it narrows. Smaller Turkic groups usually practise a form of shamanism, and in Mongolia Black and White Shamanism survive in the far north.</p><p>The ancient Turks apparently practised Buddhism, Nestorian Christianity, Judaism and Manichaeism before most became Muslims, and these religions were absorbed into the native tradition. The Karahanides and the Seljuks converted in the 10th century. In western Asia Minor and Thrace a cult of the deer seems to have been widespread, and the 13th-century holy man Geyiklü Baba lived with his deer in the forests of Bursa. In the modern Turkish Republic, Ismail Hakki Izmirli argued that many prophets were probably Turks. Korkut Ata heritage, represented by Azerbaijan, Kazakhstan and Turkey, was listed by UNESCO in 2018.</p>",
     summary: "Turkic and Mongol mythology, shared in many ideas, centres on Tengri the Sky God, the underworld god Erlik, the goddess Umay, the grey wolf and the world tree. It is known from the Orkhon inscriptions, the Irk Bitig and later epics, and it took in Buddhist, Manichaean, Christian and Islamic elements.",
     references: [
-
+    "Nora Kershaw Chadwick, Oral Epics of Central Asia (Cambridge University Press, 1969)",
+    "Yves Bonnefoy, Asian Mythologies (University of Chicago Press, 1993)",
+    "David A. Leeming (ed.), A Dictionary of Asian Mythology (Oxford University Press, 2001)"
     ]
   },
   "Vietnamese mythology": {
@@ -24278,7 +24506,9 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Vietnamese folk religion is practised today, and about 86 per cent of Vietnamese are reported as irreligious although many among them practise folk religious traditions. Ancestor veneration is practised by most Vietnamese to varying degrees. The religion fosters Confucian values, as in the Temples of Literature, and elements of Taoist doctrine have been absorbed into it. The linh of the gods is also used in self-cultivation, and in shamanic practices such as lên đồng, a form of spirit mediumship.</p><p>Temples are called miếu; đình are shrines of a place's tutelary deities, and đền are shrines of deified heroes, emperors and other virtuous historical persons. Family shrines in the north and middle are nhà thờ họ. Đạo Mẫu has its own priesthood of shamans and temples, and was revived from the 1970s. Several movements have grown from it and from related traditions: Cao Đài, established in 1926; Bửu Sơn Kỳ Hương and Hòa Hảo; Đạo Tứ Ân Hiếu Nghĩa; the Minh Đạo sects; and Ông Trần on Long Son Island. Since the early 1980s the state has promoted the worship of ancient heroes and long-standing gods and spirits.</p>",
     summary: "Vietnamese mythology is the holy narrative of Vietnamese folk religion, a set of local worship traditions devoted to the thần: nature gods, tutelary deities and deified heroes and ancestors. It is practised today, with Đạo Mẫu, the worship of mother goddesses, as a central feature.",
     references: [
-
+    "Olga Dror, Cult, Culture, and Authority: Princess Liễu Hạnh in Vietnamese History (2007)",
+    "Keith Weller Taylor, The Birth of Vietnam (Berkeley: University of California Press, 1983)",
+    "Ngọc Khánh Vũ, Kho tàng thà̂n thoại Việt Nam (Nhà xuất bản Văn hóa-thông tin, 2006)"
     ]
   },
   "Vodou and Afro-Caribbean religions": {
@@ -24290,7 +24520,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Vodou is practised in temples called ounfò, led by an oungan (priest) or manbo (priestess), and in family groups and secret societies such as the Bizango. Ritual is called travay, work, and its purpose is to heat things up and bring change, such as healing. The most common rite is feeding the lwa, with food and drink, and animal sacrifice is often held at annual feasts. At the central ceremony, the dans, worshippers drum, sing and dance, with Legba saluted first, so that a lwa may mount a dancer, called the chwal or horse, and speak through them. Initiation is lifelong, graded and secret, beginning with the kanzo, and the lwa are shown on drapo flags and in vèvè drawn on the floor. Divination and healing, with baths, herbs and talismans, are also important. On All Saints and All Souls, devotees of the Gede gather in Port-au-Prince cemeteries.</p><p>Vodou formed among enslaved people in the Atlantic slave trade of the 16th to 19th centuries, among them Kongo, Fon and Yoruba, and it absorbed French Catholicism and Freemasonry. Because the Church left Haiti from 1805, Vodou became dominant. It was later opposed by Haitian governments, by Protestant Evangelicals and in the 1941 campaign, and has been called one of the world's most misunderstood religions. Vodou is the majority religion of Haiti, since most Haitians practise both it and Catholicism, and it has spread to Cuba, the United States and other countries. Related traditions are Cuban Santería and Brazilian Candomblé, and it contributed to Louisiana Voodoo. Haitian art, the rasin band Boukman Eksperyans and Maya Deren's film Divine Horsemen of 1954 draw on it, while films such as White Zombie of 1932 have sensationalised it.</p>",
     summary: "Vodou is a religion of Haiti, formed from West and Central African traditions and Catholicism, with one remote creator and many lwa. Practitioners serve the lwa through ritual, possession and offerings. Most Haitians practise it alongside Catholicism, and it has spread abroad and is related to Santería and Candomblé.",
     references: [
-
+    "Maya Deren, Divine Horsemen: The Living Gods of Haiti (Thames and Hudson, 1953)",
+    "Leslie Desmangles, The Faces of the Gods: Vodou and Roman Catholicism in Haiti (University of North Carolina Press, 1992)",
+    "Alfred Métraux, Voodoo in Haiti (Schocken Books, 1972)",
+    "Karen McCarthy Brown, Mama Lola: A Vodou Priestess in Brooklyn (University of California Press, 1991)",
+    "Margarite Fernández Olmos, Creole Religions of the Caribbean: An Introduction from Vodou and Santería to Obeah and Espiritismo (New York University Press, 2011)"
     ]
   },
   "Yoruba mythology": {
@@ -24302,7 +24536,11 @@ const EMPIRE_PROFILES = {
     legacy: "<p>Worship is carried out through offerings, prayers, songs and sacrifices, and the practitioner seeks àṣẹ through iwa pẹlẹ, gentle and good character, and alignment with the Orí. Each orisha may have a preferred colour, food or object. Women are priestesses and keepers of sacred knowledge. The Yoruba homeland lies in the states of Oyo, Ogun, Osun, Ondo, Ekiti, Kwara, Lagos and parts of Kogi in south-western Nigeria, in southern Benin and in central Togo. It is the largest indigenous African religion in the world, with several million adherents.</p><p>Captured Yoruba carried the religion to the Americas during the Atlantic slave trade, and it is the basis of Candomblé, Santería, Trinidad Orisha, Umbanda and other religions. In Cuba, in the Lucumí tradition, the orisha are linked with Catholic saints. In Brazil, Iemanjá, the orisha of the sea, is honoured on 2 February in Bahia by worshippers who wear blue and white and bring offerings. The religion also shares parallels with Vodun, practised by the neighbouring Fon and Ewe. In 1989 more than 70 million people were believed to take part in it in some way.</p>",
     summary: "The Yoruba religion, Ìṣẹ̀ṣe, teaches that Olódùmarè created all that exists and sent the orisha to help humanity, with Obàtálá forming the first land at Ife. Its verses are kept in the oral Odù Ifá, and it is a living tradition that has also shaped Santería, Candomblé and other religions of the Americas.",
     references: [
-
+    "Bolaji Idowu, Olódùmarè: God in Yorùbá Belief (Longman, 1982)",
+    "Jacob K. Olupona and Terry Rey (ed.), Òrìṣà Devotion as World Religion: The Globalization of Yorùbá Religious Culture (Univ of Wisconsin Press, 2008)",
+    "Sandra Barnes, Africa's Ogun: Old World and New (Indiana University Press, 1997)",
+    "Kola Abimbola, Yoruba Culture: A Philosophical Account (Iroko Academics Publishers, 2005)",
+    "Henry John Drewal, Yoruba: nine centuries of African art and thought (Center for African Art, 1989)"
     ]
   }
 };

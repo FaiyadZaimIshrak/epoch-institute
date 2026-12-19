@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -118,6 +118,17 @@
       <div class="ty" data-ty="albanian-and-illyrian-mythology"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Bektashi Order, after the ban on Sufi orders in Turkey, establishes its headquarters in Tirana","o":["1912","1534","1482","1925"],"a":3,"w":"1925: The Bektashi Order, after the ban on Sufi orders in Turkey, establishes its headquarters in Tirana."},{"p":"Which came first?","q":"","o":["The Bektashi Order, after the ban on Sufi orders in Turkey, establishes its headquarters in Tirana","Sebastian Franck describes the Albanians as worshippers of the Sun and the Moon"],"a":1,"w":"1925: The Bektashi Order, after the ban on Sufi orders in Turkey, establishes its headquarters in Tirana · 1534: Sebastian Franck describes the Albanians as worshippers of the Sun and the Moon."},{"p":"In which year?","q":"Sebastian Franck describes the Albanians as worshippers of the Sun and the Moon","o":["726","1054","1534","1925"],"a":2,"w":"1534: Sebastian Franck describes the Albanians as worshippers of the Sun and the Moon."},{"p":"Which came first?","q":"","o":["Albanian practices of ritual fire are first described in written sources","The Great Schism divides Albania between Catholic north and Orthodox south"],"a":1,"w":"1482: Albanian practices of ritual fire are first described in written sources · 1054: The Great Schism divides Albania between Catholic north and Orthodox south."},{"p":"In which year?","q":"The Great Schism divides Albania between Catholic north and Orthodox south","o":["1534","1054","1925","726"],"a":1,"w":"1054: The Great Schism divides Albania between Catholic north and Orthodox south."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Robert Elsie, A Dictionary of Albanian Religion, Mythology and Folk Culture (Hurst &amp; Company, 2001)</li>
+        <li>Mark Tirta, Mitologjia ndër shqiptarë (Mësonjëtorja, 2004)</li>
+        <li>Robert Elsie, Albanian Folktales and Legends (Naim Frashëri Publishing Company, 1994)</li>
+        <li>J. J. Wilkes, The Illyrians (Blackwell Publishing, 1995)</li>
+        <li>Aleksandar Stipčević, The Illyrians: history and culture (Noyes Press, 1977)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,13 @@
       <div class="ty" data-ty="the-coronation-of-napoleon"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"David finishes a full-size replica in exile in Brussels","o":["1822","1889","1801","1804"],"a":0,"w":"1822: David finishes a full-size replica in exile in Brussels."},{"p":"Which came first?","q":"","o":["David begins the painting in the former chapel of the College of Cluny","Ridley Scott's film Napoleon recreates the painting"],"a":0,"w":"1805: David begins the painting in the former chapel of the College of Cluny · 2023: Ridley Scott's film Napoleon recreates the painting."},{"p":"In which year?","q":"Napoleon agrees the Concordat with Pope Pius VII, who recognises his regime","o":["1801","1822","1805","1889"],"a":0,"w":"1801: Napoleon agrees the Concordat with Pope Pius VII, who recognises his regime."},{"p":"Which came first?","q":"","o":["The painting is transferred from Versailles to the Louvre","The painting is exhibited at the Salon of 1808 at the Louvre"],"a":1,"w":"1889: The painting is transferred from Versailles to the Louvre · 1808: The painting is exhibited at the Salon of 1808 at the Louvre."},{"p":"In which year?","q":"David begins the painting in the former chapel of the College of Cluny","o":["1804","1805","1822","1808"],"a":1,"w":"1805: David begins the painting in the former chapel of the College of Cluny."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Philippe Bordes, Jacques-Louis David: Empire to Exile (Yale University Press, 2007)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

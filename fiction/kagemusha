@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,15 @@
       <div class="ty" data-ty="kagemusha"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"A 180-minute version is released on home video in the United States","o":["2005","1573","1980","1575"],"a":0,"w":"2005: A 180-minute version is released on home video in the United States."},{"p":"Which came first?","q":"","o":["Kagemusha is released in Japan on 26 April by Toho","Oda Nobunaga and Tokugawa Ieyasu defeat Katsuyori at the Battle of Nagashino"],"a":1,"w":"1980: Kagemusha is released in Japan on 26 April by Toho · 1575: Oda Nobunaga and Tokugawa Ieyasu defeat Katsuyori at the Battle of Nagashino."},{"p":"In which year?","q":"The film shares the Palme d'Or at the Cannes Film Festival with All That Jazz","o":["1575","1574","2005","1980"],"a":3,"w":"1980: The film shares the Palme d'Or at the Cannes Film Festival with All That Jazz."},{"p":"Which came first?","q":"","o":["The film shares the Palme d'Or at the Cannes Film Festival with All That Jazz","The Takeda clan is destroyed, seven years after Nagashino"],"a":1,"w":"1980: The film shares the Palme d'Or at the Cannes Film Festival with All That Jazz · 1582: The Takeda clan is destroyed, seven years after Nagashino."},{"p":"In which year?","q":"Takeda Katsuyori captures Takatenjin castle, which his father had not managed to take","o":["1574","1575","1573","1582"],"a":0,"w":"1574: Takeda Katsuyori captures Takatenjin castle, which his father had not managed to take."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Donald Ritchie, The Films of Akira Kurosawa (University of California Press, 1998)</li>
+        <li>David A. Conrad, Akira Kurosawa and Modern Japan (McFarland &amp; Co., 2022)</li>
+        <li>Peter Wild, Akira Kurosawa (Reaktion Books, 2014)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

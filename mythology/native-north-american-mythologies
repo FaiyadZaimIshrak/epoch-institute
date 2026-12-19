@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -99,6 +99,7 @@
       </div>
       <div class="profile-section-block" id="heroes">
         <h2 class="profile-section-title">Demigods, Heroes and Other Beings</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/glooscap"><img src="/images/encyclopedia/glooscap.jpg" alt="Glooscap" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/glooscap">Glooscap</a></figcaption></figure>
         <div class="profile-section-body"><p>The two great divine culture heroes of the Northeast and <a class="enc-link" href="/encyclopedia/midwestern-united-states">Midwest</a> are Glooskap and Manabus. On the Great Plains an important supernatural hero is the <a class="enc-link" href="/encyclopedia/blood-clot-boy">Blood Clot Boy</a>, who is transformed from a clot of blood. The trickster Old Man, known as Waziya, is the subject of many humorous stories: he lived beneath the earth with his wife and their daughter, who married the wind and had four sons, North, East, South and West, so that the sun, moon and winds ruled the universe together. On the Plateau the sacred tricksters include Coyote and Fox. In the Subarctic the landscape is imagined as populated by both benign and malevolent giants.</p><p>A characteristic of many stories is the close relationship between human beings and animals, including birds and reptiles. They often feature shape-shifting between animal and human form, marriage between people and other species, particularly bears, and animals who foster human children.</p></div>
       </div>
       <div class="profile-section-block" id="stories">
@@ -111,6 +112,16 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>The Native peoples of the <a class="enc-link" href="/encyclopedia/united-states">United States</a> and <a class="enc-link" href="/encyclopedia/canada">Canada</a> have no single mythology but many canons of traditional narrative, each rooted in its own land. They share themes such as a <a class="enc-link" href="/encyclopedia/great-spirit">Great Spirit</a>, creation stories, parallel worlds and the close bond between people and animals. Most were first transcribed in the late 19th and early 20th centuries, and the traditions are still alive.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Joel W. Martin, Native American Religion (Oxford University Press, 1999)</li>
+        <li>Joel W. Martin, The land looks after us: a history of Native American religion (Oxford University Press, 2001)</li>
+        <li>Sarah E. Dees, Native American Religions (Oxford University Press, 2018)</li>
+        <li>Alfred A. Cave, Prophets of the Great Spirit: Native American revitalization movements in eastern North America (University of Nebraska Press, 2006)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

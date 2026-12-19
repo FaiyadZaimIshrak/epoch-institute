@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,13 @@
       <div class="ty" data-ty="pocahontas-1995-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Pocahontas dies at Gravesend in England at about 21","o":["1614","1992","1995","1617"],"a":3,"w":"1617: Pocahontas dies at Gravesend in England at about 21."},{"p":"Which came first?","q":"","o":["Pocahontas dies at Gravesend in England at about 21","The filmmakers visit the Jamestown Settlement and the Pamunkey Indian Reservation on a research trip"],"a":0,"w":"1617: Pocahontas dies at Gravesend in England at about 21 · 1992: The filmmakers visit the Jamestown Settlement and the Pamunkey Indian Reservation on a research trip."},{"p":"In which year?","q":"The film premieres in Central Park on 10 June and opens in the United States on 23 June","o":["1607","1617","1993","1995"],"a":3,"w":"1995: The film premieres in Central Park on 10 June and opens in the United States on 23 June."},{"p":"Which came first?","q":"","o":["The film premieres in Central Park on 10 June and opens in the United States on 23 June","Pocahontas dies at Gravesend in England at about 21"],"a":1,"w":"1995: The film premieres in Central Park on 10 June and opens in the United States on 23 June · 1617: Pocahontas dies at Gravesend in England at about 21."},{"p":"In which year?","q":"The filmmakers visit the Jamestown Settlement and the Pamunkey Indian Reservation on a research trip","o":["1607","1995","1617","1992"],"a":3,"w":"1992: The filmmakers visit the Jamestown Settlement and the Pamunkey Indian Reservation on a research trip."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Stephen Robello, The Art of Pocahontas (Hyperion, 1995)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

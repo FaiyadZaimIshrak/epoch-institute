@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -111,6 +111,16 @@
       </div>
 
     <p class="profile-summary" id="summary"><em><a class="enc-link" href="/encyclopedia/ainu">Ainu</a> mythology is the sacred world of the Ainu people, in which everything in nature has a kamuy and humans meet kamuy through offerings, prayers and rituals such as the iyomante. It is carried in sung yukar, and traditional Ainu religion is practised today by a minority.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Donald L. Philippi, Songs of gods, songs of humans: the epic tradition of the Ainu (Princeton University Press, 1979)</li>
+        <li>John Batchelor, The Ainu and their folk-lore (The Religious Tract Society, 1901)</li>
+        <li>Katarina Sjöberg, The Return of the Ainu: Cultural Mobilization and the Practice of Ethnicity in Japan (Harwood Academic Publishers, 1993)</li>
+        <li>Brett L. Walker, The Conquest of Ainu Lands: Ecology and Culture in Japanese Expansion, 1590–1800 (University of California Press, 2001)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -87,10 +87,12 @@
 
     <div class="profile-section-block" id="sources">
         <h2 class="profile-section-title">Where the Stories Come From</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/elias-lonnrot"><img src="/images/encyclopedia/elias-lonnrot.jpg" alt="Elias Lönnrot" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/elias-lonnrot">Elias Lönnrot</a></figcaption></figure>
         <div class="profile-section-body"><p>Finnish mythology survived in an oral tradition of mythical poem-singing and folklore well into the 19th century. The first historical mention of Finnish folk religion was by the <a class="enc-link" href="/encyclopedia/bishop">bishop</a> and Lutheran reformer <a class="enc-link" href="/encyclopedia/mikael-agricola">Mikael Agricola</a> (1510–1557), in the preface to his 1551 Finnish translation of the Psalms. He listed the deities of Häme and of <a class="enc-link" href="/encyclopedia/karelia">Karelia</a>, with their functions set out in verse. Later scholars quoted the lists as a source until the late eighteenth century, when they were re-examined and most of the figures proved to be local guardian spirits, figures from folk mythology or explanatory legends, cultural heroes, Christian saints under other names and, in one case, a harvest-time festival.</p><p>Cristfried Ganander's <a class="enc-link" href="/encyclopedia/mythologia-fennica">Mythologia Fennica</a> of 1789 was the first truly scholarly study. In the 19th century <a class="enc-link" href="/encyclopedia/elias-lonnrot">Elias Lönnrot</a>, J.F. Cajan, M.A. Castrén and D.E.D. Europaeus travelled round <a class="enc-link" href="/encyclopedia/finland">Finland</a> writing down poems sung by runo singers, many of them tietäjät, traditional ritual specialists. The collected genres include the synnyt, which give mythical accounts of the origins of natural phenomena. From this material Lönnrot edited the <a class="enc-link" href="/encyclopedia/kalevala">Kalevala</a> and the Kanteletar.</p></div>
       </div>
       <div class="profile-section-block" id="cosmos">
         <h2 class="profile-section-title">Creation and the Cosmos</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/kalevala"><img src="/images/encyclopedia/kalevala.jpg" alt="Kalevala" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/kalevala">Kalevala</a></figcaption></figure>
         <div class="profile-section-body"><p>The world was believed to have formed from a bird's egg or eggs. The kind of bird and the number of eggs vary between traditions: in the <a class="enc-link" href="/encyclopedia/kalevala">Kalevala</a> a pochard lays seven eggs, six of gold and one of iron, while other accounts name a swallow, a loon or a giant eagle, the kokko. The sky was the upper cover of the egg, or alternatively a tent held up by a column at the north pole, below the north star. The stars moved because the sky-dome rotated around the North Star and around itself, and the rotation of the column made a great whirl at the north pole through which souls could leave the world for the land of the dead.</p><p>The earth was believed to be flat. At its edges lay Lintukoto, 'the home of the birds', a warm region where birds spent the winter. The Milky Way is called Linnunrata, 'the path of the birds', because birds were thought to travel along it to Lintukoto and back. Birds also brought a human soul to the body at birth and took it away at death. In some areas a wooden bird figure, the Sielulintu or 'soul-bird', was kept nearby to stop the soul escaping during sleep. Waterfowl are common in tales and in stone paintings and carvings.</p><p><a class="enc-link" href="/encyclopedia/tuonela">Tuonela</a> was the land of the dead, an underground home or city for all the dead without moral judgement, dark and lifeless, where everybody slept for ever. A sufficiently brave shaman could go there in trance to ask the forefathers for guidance, which meant crossing the dark river of Tuonela; if the shaman had a proper reason, a boat would come. Often the shaman's soul had to trick the guards into thinking that the shaman was dead.</p></div>
       </div>
       <div class="profile-section-block" id="pantheon">
@@ -111,6 +113,13 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>Finnish mythology is the folklore of Finnish paganism, which lived in sung poems into the 19th century and shares features with other Finnic, Baltic, Slavic and Norse traditions. It tells of a world formed from a bird's egg, a sky god Ukko, the underground <a class="enc-link" href="/encyclopedia/tuonela">Tuonela</a>, and a sacred bear.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Laura Stark-Arola, Myth and mentality: studies in folklore and popular thought (Finnish Literature Society, 2002)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

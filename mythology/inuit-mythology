@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -118,6 +118,16 @@
       <div class="ty" data-ty="inuit-mythology"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The first Anglican mission post among Canadian Inuit is founded on Blacklead Island","o":["1894","1999","1975","2002"],"a":0,"w":"1894: The first Anglican mission post among Canadian Inuit is founded on Blacklead Island."},{"p":"Which came first?","q":"","o":["The Nunavut government is established, assisting research into traditional Inuit culture","The Inuit Cultural Institute is launched, as interest in traditional culture grows"],"a":1,"w":"1999: The Nunavut government is established, assisting research into traditional Inuit culture · 1975: The Inuit Cultural Institute is launched, as interest in traditional culture grows."},{"p":"In which year?","q":"The Inuit Cultural Institute is launched, as interest in traditional culture grows","o":["1746","1894","1975","1934"],"a":2,"w":"1975: The Inuit Cultural Institute is launched, as interest in traditional culture grows."},{"p":"Which came first?","q":"","o":["The Danish King Christian VI writes to Greenlanders complaining of the continuing activity of the angakut","A project with Inuit elders reports that angakkuit continue to practise in some communities"],"a":0,"w":"1746: The Danish King Christian VI writes to Greenlanders complaining of the continuing activity of the angakut · 2002: A project with Inuit elders reports that angakkuit continue to practise in some communities."},{"p":"In which year?","q":"A project with Inuit elders reports that angakkuit continue to practise in some communities","o":["1746","1975","2002","1934"],"a":2,"w":"2002: A project with Inuit elders reports that angakkuit continue to practise in some communities."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Daniel Merkur, Powers Which We Do Not Know: The Gods and Spirits of the Inuit (University of Idaho Press, 1991)</li>
+        <li>Knud Rasmussen, Intellectual Culture of the Iglulik Eskimos. Report of the Fifth Thule Expedition 1921–24. Vol. 7, Part 1. (Gyldendalske Boghandel, Nordisk Forlag, 1929)</li>
+        <li>Franz Boas, The Eskimo of Baffin Land and Hudson Bay: from notes collected by George Comer, James S. Mutch, E.J. Peck (American Museum of Natural History, 1907)</li>
+        <li>Neil Christopher (ed.), Unikkaaqtuat: An Introduction to Inuit Myths and Legends (Inhabit Media, 2023)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

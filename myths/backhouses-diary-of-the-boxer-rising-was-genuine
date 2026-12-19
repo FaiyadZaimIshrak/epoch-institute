@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -90,6 +90,7 @@
 
     <div class="profile-section-block" id="claim">
         <h2 class="profile-section-title">The Claim</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/empress-dowager-cixi"><img src="/images/encyclopedia/empress-dowager-cixi.jpg" alt="Empress Dowager Cixi" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/empress-dowager-cixi">Empress Dowager Cixi</a></figcaption></figure>
         <div class="profile-section-body"><p>The claim is that the Diary of His Excellency Ching Shan was a genuine private diary by a high court official, Jingshan (景善), who lived in <a class="enc-link" href="/encyclopedia/beijing">Beijing</a> in the last decades of the <a class="enc-link" href="/encyclopedia/qing-empire">Qing dynasty</a>. According to Edmund Backhouse, he found it in the house of its recently deceased author when he occupied the house after the <a class="enc-link" href="/encyclopedia/boxer-rebellion">Boxer Uprising</a> of 1900. The diary was presented as an eyewitness record of the court of the <a class="enc-link" href="/encyclopedia/empress-dowager-cixi">Empress Dowager Cixi</a>, and it supplied much of the material for the book <a class="enc-link" href="/encyclopedia/china">China</a> Under the Empress Dowager, which Backhouse wrote with the British journalist J. O. P. Bland and published in 1910. The book shaped Western views of the last decades of the Qing, and the diary was therefore quoted as a primary source by those who relied on it.</p></div>
       </div>
       <div class="profile-section-block" id="verdict">
@@ -98,6 +99,7 @@
       </div>
       <div class="profile-section-block" id="origins">
         <h2 class="profile-section-title">How It Began</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/boxer-rebellion"><img src="/images/encyclopedia/boxer-rebellion.jpg" alt="Boxer Rebellion" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/boxer-rebellion">Boxer Rebellion</a></figcaption></figure>
         <div class="profile-section-body"><p>Backhouse was born in 1873 into a Quaker family in Darlington, attended Winchester College and Merton College, Oxford, and left Oxford without a degree, fleeing the country because of the debts he had accumulated. In 1899 he arrived in <a class="enc-link" href="/encyclopedia/beijing">Beijing</a>, where he began working with the Times correspondent George Ernest Morrison, translating works from Chinese to English, as Morrison could not read or speak Chinese. Backhouse fed Morrison what he said was insider information about the <a class="enc-link" href="/encyclopedia/manchus">Manchu</a> court, but there is no evidence that he had significant ties with anyone of prominence.</p><p>In 1910 he and Bland published <a class="enc-link" href="/encyclopedia/china">China</a> Under the Empress Dowager, and Backhouse said that much of it rested on the diary of Jingshan, which he claimed to have found in the dead man's house after the <a class="enc-link" href="/encyclopedia/boxer-rebellion">Boxer Uprising</a> of 1900. Joyce Lau of The New York Times wrote that when Backhouse was active there was little information about China available in the West, so readers could not easily check his statements; she added that Backhouse knew Westerners had a preconceived notion of China as an exotic and erotic fantasy world of empresses and opium smoke, and wanted content portraying such a world.</p></div>
       </div>
       <div class="profile-section-block" id="evidence">
@@ -117,6 +119,13 @@
       <div class="ty" data-ty="backhouses-diary-of-the-boxer-rising-was-genuine"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Backhouse arrives in Beijing and begins translating Chinese works for the Times correspondent George Ernest Morrison","o":["1940","1910","1899","1991"],"a":2,"w":"1899: Backhouse arrives in Beijing and begins translating Chinese works for the Times correspondent George Ernest Morrison."},{"p":"Which came first?","q":"","o":["Hugh Trevor-Roper publishes Hermit of Peking, which scholars take as showing that Backhouse fabricated material","Backhouse dies in Beijing"],"a":1,"w":"1976: Hugh Trevor-Roper publishes Hermit of Peking, which scholars take as showing that Backhouse fabricated material · 1944: Backhouse dies in Beijing."},{"p":"In which year?","q":"Lo Hui-min publishes an article that its author argued would prove the diary's forgery beyond doubt","o":["1991","1900","1940","1899"],"a":0,"w":"1991: Lo Hui-min publishes an article that its author argued would prove the diary's forgery beyond doubt."},{"p":"Which came first?","q":"","o":["The sinologist J. J. L. Duyvendak defends the diary's authenticity","Backhouse dies in Beijing"],"a":0,"w":"1924: The sinologist J. J. L. Duyvendak defends the diary's authenticity · 1944: Backhouse dies in Beijing."},{"p":"In which year?","q":"Hugh Trevor-Roper publishes Hermit of Peking, which scholars take as showing that Backhouse fabricated material","o":["1991","1976","1899","1924"],"a":1,"w":"1976: Hugh Trevor-Roper publishes Hermit of Peking, which scholars take as showing that Backhouse fabricated material."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Hugh Trevor-Roper, Hermit of Peking: The Hidden Life of Sir Edmund Backhouse (Eland Books, 1976)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

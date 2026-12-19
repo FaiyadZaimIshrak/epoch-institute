@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,14 @@
       <div class="ty" data-ty="the-death-of-socrates"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Socrates is tried, sentenced to death and drinks hemlock after refusing his friends' offer of escape","o":["399 BCE","404 BCE","1786","1787"],"a":0,"w":"399 BCE: Socrates is tried, sentenced to death and drinks hemlock after refusing his friends' offer of escape."},{"p":"Which came first?","q":"","o":["The painting is sold to the Metropolitan Museum of Art","Charles-Michel Trudaine de la Sablière commissions the painting"],"a":1,"w":"1931: The painting is sold to the Metropolitan Museum of Art · 1786: Charles-Michel Trudaine de la Sablière commissions the painting."},{"p":"In which year?","q":"Charles-Michel Trudaine de la Sablière commissions the painting","o":["1786","1787","404 BCE","1931"],"a":0,"w":"1786: Charles-Michel Trudaine de la Sablière commissions the painting."},{"p":"Which came first?","q":"","o":["Athens surrenders to Sparta, and the Thirty Tyrants rule the city until democrats overthrow them","The painting is sold to the Metropolitan Museum of Art"],"a":0,"w":"404 BCE: Athens surrenders to Sparta, and the Thirty Tyrants rule the city until democrats overthrow them · 1931: The painting is sold to the Metropolitan Museum of Art."},{"p":"In which year?","q":"David shows it again at the Salon during the early Revolution","o":["1786","1794","1787","1791"],"a":3,"w":"1791: David shows it again at the Salon during the early Revolution."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Dorothy Johnson, Jacques-Louis David: Art in Metamorphosis (Princeton University Press, 1993)</li>
+        <li>Warren Roberts, Jacques-Louis David: Revolutionary Artist (The University of North Carolina Press, 1989)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

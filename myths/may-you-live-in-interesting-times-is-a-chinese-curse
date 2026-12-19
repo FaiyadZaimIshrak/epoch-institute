@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,13 @@
       <div class="ty" data-ty="may-you-live-in-interesting-times-is-a-chinese-curse"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Feng Menglong's Stories to Awaken the World is published, containing the saying about being a dog in times of tranquility","o":["1936","1943","1627","1949"],"a":2,"w":"1627: Feng Menglong's Stories to Awaken the World is published, containing the saying about being a dog in times of tranquility."},{"p":"Which came first?","q":"","o":["Feng Menglong's Stories to Awaken the World is published, containing the saying about being a dog in times of tranquility","Hughe Knatchbull-Hugessen is told of a Chinese curse before leaving England to become ambassador to China"],"a":0,"w":"1627: Feng Menglong's Stories to Awaken the World is published, containing the saying about being a dog in times of tranquility · 1936: Hughe Knatchbull-Hugessen is told of a Chinese curse before leaving England to become ambassador to China."},{"p":"In which year?","q":"Knatchbull-Hugessen's memoir, mentioning the curse, is published","o":["1936","1949","1627","1943"],"a":1,"w":"1949: Knatchbull-Hugessen's memoir, mentioning the curse, is published."},{"p":"Which came first?","q":"","o":["Joseph Chamberlain tells an audience that they are living in most interesting times","Hughe Knatchbull-Hugessen is told of a Chinese curse before leaving England to become ambassador to China"],"a":0,"w":"1898: Joseph Chamberlain tells an audience that they are living in most interesting times · 1936: Hughe Knatchbull-Hugessen is told of a Chinese curse before leaving England to become ambassador to China."},{"p":"In which year?","q":"Joseph Chamberlain tells an audience that they are living in most interesting times","o":["1898","1627","1943","1949"],"a":0,"w":"1898: Joseph Chamberlain tells an audience that they are living in most interesting times."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Fred Richard Shapiro (ed.), The Yale Book of Quotations (Yale University Press, 2006)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

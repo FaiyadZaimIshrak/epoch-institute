@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -87,6 +87,7 @@
 
     <div class="profile-section-block" id="sources">
         <h2 class="profile-section-title">Where the Stories Come From</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/iguvine-tablets"><img src="/images/encyclopedia/iguvine-tablets.jpg" alt="Iguvine Tablets" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a></figcaption></figure>
         <div class="profile-section-body"><p>Three peoples are treated here, each with its own religion. The Umbrians are known above all from the <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a>, seven bronze tablets from ancient <a class="enc-link" href="/encyclopedia/gubbio">Iguvium</a>, now Gubbio, written in the Umbrian language. The earliest were probably made in the 3rd century BCE and are in the native alphabet, derived from Etruscan; the latest, from the 1st century BCE, are in the <a class="enc-link" href="/encyclopedia/latin">Latin</a> alphabet. They record the acts and rites of the <a class="enc-link" href="/encyclopedia/atiedian-brethren">Atiedian Brethren</a>, a group of 12 priests of Jupiter with municipal functions at Iguvium. They were found in 1444, and they are the longest document of any of the <a class="enc-link" href="/encyclopedia/osco-umbrian-languages">Osco-Umbrian languages</a>. Tablets V, VI and VII were meant to be shown in public, and the others were kept as an archive. Umbrian religion is also known from sanctuaries on mountains and from votive offerings of bronze.</p><p>The <a class="enc-link" href="/encyclopedia/oscan-language">Oscans</a> are known chiefly from the Tablet of Agnone, in which numerous gods are named, and from votive offerings in their temples. The Sabines are known from Roman writers, above all Varro, who was of Sabine origin and gave a list of Sabine gods. Modern writers stress that his claims are not to be taken at face value.</p></div>
       </div>
       <div class="profile-section-block" id="cosmos">
@@ -103,6 +104,7 @@
       </div>
       <div class="profile-section-block" id="stories">
         <h2 class="profile-section-title">The Great Stories</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/minerva"><img src="/images/encyclopedia/minerva.jpg" alt="Minerva" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/minerva">Minerva</a></figcaption></figure>
         <div class="profile-section-body"><p>The sources give rites rather than stories. For the Sabines there is a Roman legend, told by <a class="enc-link" href="/encyclopedia/livy">Livy</a> among others, that the <a class="enc-link" href="/encyclopedia/roman-empire">Romans</a> abducted Sabine women to populate the new city; the women ended the war that followed by throwing themselves and their children between the armies. In Livy's account the two states then merged and the Sabine king <a class="enc-link" href="/encyclopedia/titus-tatius">Titus Tatius</a> ruled jointly with <a class="enc-link" href="/encyclopedia/romulus">Romulus</a> until his death five years later. The Sabine <a class="enc-link" href="/encyclopedia/numa-pompilius">Numa Pompilius</a>, second king of <a class="enc-link" href="/encyclopedia/rome">Rome</a>, is credited with many of its religious institutions. Modern writers call the claims of Varro and <a class="enc-link" href="/encyclopedia/cicero">Cicero</a> that augury, divination by dreams and the worship of <a class="enc-link" href="/encyclopedia/minerva">Minerva</a> and Mars began with the Sabines disputable, as these were general Italic and <a class="enc-link" href="/encyclopedia/latin">Latin</a> customs.</p></div>
       </div>
       <div class="profile-section-block" id="legacy">
@@ -111,6 +113,15 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>The Umbrians, <a class="enc-link" href="/encyclopedia/oscan-language">Oscans</a> and Sabines of ancient <a class="enc-link" href="/encyclopedia/italy">Italy</a> each had their own religion, known from the <a class="enc-link" href="/encyclopedia/iguvine-tablets">Iguvine Tablets</a>, the Tablet of Agnone, votive offerings and Roman writers. The Umbrian rites show a triad of Jupiter, Mars and Vofionos, much like the archaic Roman triad.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Mary Beard, Religions of Rome (Cambridge University Press, 1998)</li>
+        <li>John Scheid, An Introduction to Roman Religion (Indiana University Press, 2003)</li>
+        <li>John North, The Religious History of the Roman Empire: the Republican Centuries (Oxford University Press, 2023)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

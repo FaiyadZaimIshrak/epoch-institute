@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -93,6 +93,7 @@
       </div>
       <div class="profile-section-block" id="history">
         <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/oskar-schindler"><img src="/images/encyclopedia/oskar-schindler.jpg" alt="Oskar Schindler" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/oskar-schindler">Oskar Schindler</a></figcaption></figure>
         <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/oskar-schindler">Oskar Schindler</a> was born on 28 April 1908 in Zwittau, <a class="enc-link" href="/encyclopedia/moravia">Moravia</a>, into a Sudeten German family. He became a spy for the Abwehr, the military intelligence service of Nazi <a class="enc-link" href="/encyclopedia/germany">Germany</a>, in 1936, applied to join the <a class="enc-link" href="/encyclopedia/nazi-party">Nazi Party</a> in 1938 and was accepted the following year. He first arrived in <a class="enc-link" href="/encyclopedia/krakow">Kraków</a> in October 1939 on Abwehr business. In November 1939 he signed an informal lease on an enamelware factory, Rekord Ltd, formalised on 15 January 1940, and renamed it Deutsche Emailwarenfabrik; it became known as Emalia. At its peak in 1944 it employed around 1,750 workers, a thousand of them <a class="enc-link" href="/encyclopedia/jews">Jews</a>. Itzhak Stern, an accountant, advised him, and Abraham Bankier, one of the former owners, helped him manage it.</p><p>The Nazis moved Kraków's Jews into a walled ghetto in the Podgórze district by March 1941. The ghetto was liquidated on 13 March 1943; those still fit for work were sent to the new Płaszów <a class="enc-link" href="/encyclopedia/concentration-camp">concentration camp</a>, commanded by the SS officer <a class="enc-link" href="/encyclopedia/amon-goth">Amon Göth</a>, and several thousand others were sent to extermination camps and murdered. Schindler persuaded Göth to let him build a subcamp at the factory. In 1944, as the <a class="enc-link" href="/encyclopedia/red-army">Red Army</a> advanced, he won permission to move the factory to Brünnlitz, and Göth's secretary Mietek Pemper typed the list of 1,200 Jews who travelled there in October 1944. Schindler spent his entire fortune on bribes and black market goods for his workers. He was named Righteous Among the Nations with his wife Emilie on 24 June 1993, and he is buried in <a class="enc-link" href="/encyclopedia/jerusalem">Jerusalem</a>. <a class="enc-link" href="/encyclopedia/holocaust">The Holocaust</a> murdered about six million Jews.</p></div>
       </div>
       <div class="profile-section-block" id="facts">
@@ -120,6 +121,15 @@
       <div class="ty" data-ty="schindlers-list"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Thomas Keneally publishes Schindler's Ark, written after meeting the survivor Poldek Pfefferberg","o":["1982","1993","2010","1939"],"a":0,"w":"1982: Thomas Keneally publishes Schindler's Ark, written after meeting the survivor Poldek Pfefferberg."},{"p":"Which came first?","q":"","o":["The city of Kraków opens a museum in Schindler's former enamel factory","Thomas Keneally publishes Schindler's Ark, written after meeting the survivor Poldek Pfefferberg"],"a":1,"w":"2010: The city of Kraków opens a museum in Schindler's former enamel factory · 1982: Thomas Keneally publishes Schindler's Ark, written after meeting the survivor Poldek Pfefferberg."},{"p":"In which year?","q":"The Kraków Ghetto is liquidated on 13 March, and the Płaszów camp under Amon Göth takes the Jews fit for work","o":["1943","1939","1944","2010"],"a":0,"w":"1943: The Kraków Ghetto is liquidated on 13 March, and the Płaszów camp under Amon Göth takes the Jews fit for work."},{"p":"Which came first?","q":"","o":["A list of 1,200 Jews is typed for transfer to Schindler's new factory at Brünnlitz","The city of Kraków opens a museum in Schindler's former enamel factory"],"a":0,"w":"1944: A list of 1,200 Jews is typed for transfer to Schindler's new factory at Brünnlitz · 2010: The city of Kraków opens a museum in Schindler's former enamel factory."},{"p":"In which year?","q":"Schindler leases an enamelware factory in Kraków with Jewish investors, and it becomes known as Emalia","o":["1944","1945","1943","1939"],"a":3,"w":"1939: Schindler leases an enamelware factory in Kraków with Jewish investors, and it becomes known as Emalia."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Yosefa Loshitzky (ed.), Spielberg's Holocaust: Critical Perspectives on Schindler's List (Indiana University Press, 1997)</li>
+        <li>David M. Crowe, Oskar Schindler: The Untold Account of His Life, Wartime Activities, and the True Story Behind the List (Westview Press, 2004)</li>
+        <li>Franciszek Palowski, The Making of Schindler's List: Behind the Scenes of an Epic Film (Carol Publishing Group, 1998)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

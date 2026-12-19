@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -90,6 +90,7 @@
 
     <div class="profile-section-block" id="claim">
         <h2 class="profile-section-title">The Claim</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/genghis-khan"><img src="/images/encyclopedia/genghis-khan.jpg" alt="Genghis Khan" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/genghis-khan">Genghis Khan</a></figcaption></figure>
         <div class="profile-section-body"><p>The claim is usually put as a figure: about one man in two hundred alive today is descended from <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a>, or sixteen million men carry his Y chromosome. It is often added that the Mongol conquests spread his line across <a class="enc-link" href="/encyclopedia/eurasia">Eurasia</a>, and that genetics has shown it. The wording varies, but the figure of 0.5%, one in two hundred, comes from a finding about the share of the world's population that carries a particular Y-chromosome lineage. The claim is heard in conversation, in popular accounts of the <a class="enc-link" href="/encyclopedia/mongols">Mongols</a> and in discussions of how conquerors leave their mark on a population, and it is usually told as a settled fact about one man's family.</p></div>
       </div>
       <div class="profile-section-block" id="verdict">
@@ -102,6 +103,7 @@
       </div>
       <div class="profile-section-block" id="evidence">
         <h2 class="profile-section-title">What the Evidence Shows</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/dayan-khan"><img src="/images/encyclopedia/dayan-khan.jpg" alt="Dayan Khan" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/dayan-khan">Dayan Khan</a></figcaption></figure>
         <div class="profile-section-body"><p>Two later studies bear on the question. Geneticists Sabitov and Batbayar used verified historical pedigrees, such as the Altan Tobchi and the Erdeniin Tobchi, to find modern Mongolian men who held paperwork claiming unbroken male-line descent from <a class="enc-link" href="/encyclopedia/dayan-khan">Dayan Khan</a> (1474–1517), a direct descendant of <a class="enc-link" href="/encyclopedia/genghis-khan">Genghis Khan</a>. They tested seven male-line families descended from completely different branches of Dayan Khan's sons. All seven matched, sharing the same downstream mutations, and Dayan Khan was found to have the haplogroup C2c1a1a1-M407, which the study treated as one candidate for the lineage of Genghis Khan.</p><p>A second study used molecular genealogy on the Lu clan of north-western <a class="enc-link" href="/encyclopedia/china">China</a>, who claim descent from Genghis Khan's sixth son, Toghan. Most of them belong to haplogroup C2b1a1b1-F1756, which is widely distributed among Altaic-speaking populations and is closely related to the lineage of the Tore clan of <a class="enc-link" href="/encyclopedia/kazakhstan">Kazakhstan</a>, who claim descent from his first son, Jochi. The most recent common ancestor of that cluster lived about 1000 years ago. Members of the Huo and Tuo clans, who by oral tradition were close male relatives of the Lu clan, do not share common Y-chromosome lines with them. The study therefore proposed F1756 as another candidate for his true lineage.</p></div>
       </div>
       <div class="profile-section-block" id="inference">
@@ -121,6 +123,14 @@
       <div class="ty" data-ty="one-in-two-hundred-men-descends-from-genghis-khan"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Navaanneren Setsen Khan, the last ruling Chinggisid and Borjigin aristocrat with princely status, is executed","o":["1937","2003","1206","1930"],"a":0,"w":"1937: Navaanneren Setsen Khan, the last ruling Chinggisid and Borjigin aristocrat with princely status, is executed."},{"p":"Which came first?","q":"","o":["Dayan Khan, a direct descendant of Genghis Khan, is born; he is later Great Khagan of Northern Yuan","Genghis Khan establishes the Mongol Empire"],"a":1,"w":"1474: Dayan Khan, a direct descendant of Genghis Khan, is born; he is later Great Khagan of Northern Yuan · 1206: Genghis Khan establishes the Mongol Empire."},{"p":"In which year?","q":"Geneticists report a Y-chromosome lineage in almost 8% of men within the former Mongolian Empire","o":["1937","2003","1847","1474"],"a":1,"w":"2003: Geneticists report a Y-chromosome lineage in almost 8% of men within the former Mongolian Empire."},{"p":"Which came first?","q":"","o":["Dayan Khan, a direct descendant of Genghis Khan, is born; he is later Great Khagan of Northern Yuan","Maqsud Shah, one of the last ruling Chinggisids, ends his rule as Khan of Kumul"],"a":0,"w":"1474: Dayan Khan, a direct descendant of Genghis Khan, is born; he is later Great Khagan of Northern Yuan · 1930: Maqsud Shah, one of the last ruling Chinggisids, ends his rule as Khan of Kumul."},{"p":"In which year?","q":"The Kazakh Khanate, the last state ruled by Chinggisid monarchs, falls","o":["2003","1937","1847","1930"],"a":2,"w":"1847: The Kazakh Khanate, the last state ruled by Chinggisid monarchs, falls."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Timothy May, The Altan Urugh and the Chinggisid Principle (ABC-CLIO, 2017)</li>
+        <li>Michal Biran (ed.), The Cambridge History of the Mongol Empire (Cambridge University Press, 2023)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

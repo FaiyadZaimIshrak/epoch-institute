@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,16 @@
       <div class="ty" data-ty="water-margin"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The earliest external reference to the novel appears in a discussion among Ming officials","o":["1121","1524","1127","1643"],"a":1,"w":"1524: The earliest external reference to the novel appears in a discussion among Ming officials."},{"p":"Which came first?","q":"","o":["The earliest surviving complete printed edition, of 100 chapters, is published","The Jurchen Jin capture Kaifeng and carry off Huizong and Qinzong"],"a":1,"w":"1589: The earliest surviving complete printed edition, of 100 chapters, is published · 1127: The Jurchen Jin capture Kaifeng and carry off Huizong and Qinzong."},{"p":"In which year?","q":"Zhang Shuye ambushes the band of Song Jiang, who surrenders","o":["1005","1524","1121","1120"],"a":2,"w":"1121: Zhang Shuye ambushes the band of Song Jiang, who surrenders."},{"p":"Which came first?","q":"","o":["The earliest surviving complete printed edition, of 100 chapters, is published","Jin Shengtan publishes his 70-chapter recension, which becomes a standard text"],"a":0,"w":"1589: The earliest surviving complete printed edition, of 100 chapters, is published · 1643: Jin Shengtan publishes his 70-chapter recension, which becomes a standard text."},{"p":"In which year?","q":"The earliest surviving complete printed edition, of 100 chapters, is published","o":["1121","1005","1524","1589"],"a":3,"w":"1589: The earliest surviving complete printed edition, of 100 chapters, is published."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Scott W. Gregory, Bandits in Print: &quot;The Water Margin&quot; and the Transformations of the Chinese Novel (Cornell University Press, 2023)</li>
+        <li>Andrew H. Plaks, The Four Masterworks of the Ming Novel: Ssu ta ch'i-shu (Princeton University Press, 1987)</li>
+        <li>C. T. Hsia, The Classic Chinese Novel: A Critical Introduction (Chinese University of Hong Kong, 2016)</li>
+        <li>Ellen Widmer, The Margins of Utopia: Shui-hu hou-chuan and The Literature of Ming Loyalism (Harvard University Press, 1987)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

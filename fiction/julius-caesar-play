@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,14 @@
       <div class="ty" data-ty="julius-caesar-play"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Orson Welles stages it at the Mercury Theatre with the conspirators in uniforms like those of Fascist Italy and Nazi Germany","o":["2017","1937","1623","44 BCE"],"a":1,"w":"1937: Orson Welles stages it at the Mercury Theatre with the conspirators in uniforms like those of Fascist Italy and Nazi Germany."},{"p":"Which came first?","q":"","o":["A New York Shakespeare in the Park production gives Caesar the likeness of a sitting president and draws protests","The play is first published in the First Folio"],"a":1,"w":"2017: A New York Shakespeare in the Park production gives Caesar the likeness of a sitting president and draws protests · 1623: The play is first published in the First Folio."},{"p":"In which year?","q":"Sir Thomas North publishes his translation of Plutarch's Lives, Shakespeare's main source","o":["1937","1579","2017","49 BCE"],"a":1,"w":"1579: Sir Thomas North publishes his translation of Plutarch's Lives, Shakespeare's main source."},{"p":"Which came first?","q":"","o":["The play is first published in the First Folio","Caesar is stabbed to death at a meeting of the Senate on the Ides of March"],"a":1,"w":"1623: The play is first published in the First Folio · 44 BCE: Caesar is stabbed to death at a meeting of the Senate on the Ides of March."},{"p":"In which year?","q":"A New York Shakespeare in the Park production gives Caesar the likeness of a sitting president and draws protests","o":["44 BCE","2017","1579","42 BCE"],"a":1,"w":"2017: A New York Shakespeare in the Park production gives Caesar the likeness of a sitting president and draws protests."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Marvin Spevack, Julius Caesar (Cambridge University Press, 2004)</li>
+        <li>Maria Wyke, Julius Caesar in western culture (Blackwell, 2006)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

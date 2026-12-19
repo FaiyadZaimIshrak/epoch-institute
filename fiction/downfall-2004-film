@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,15 @@
       <div class="ty" data-ty="downfall-2004-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Fest's Inside Hitler's Bunker and Junge's Until the Final Hour are published","o":["2003","2010","2002","1945"],"a":2,"w":"2002: Fest's Inside Hitler's Bunker and Junge's Until the Final Hour are published."},{"p":"Which came first?","q":"","o":["Fest's Inside Hitler's Bunker and Junge's Until the Final Hour are published","Traudl Junge begins work as one of Hitler's private secretaries"],"a":1,"w":"2002: Fest's Inside Hitler's Bunker and Junge's Until the Final Hour are published · 1942: Traudl Junge begins work as one of Hitler's private secretaries."},{"p":"In which year?","q":"Downfall premieres at the Toronto Film Festival and opens in Germany two days later","o":["1945","2003","2004","2005"],"a":2,"w":"2004: Downfall premieres at the Toronto Film Festival and opens in Germany two days later."},{"p":"Which came first?","q":"","o":["Filming lasts twelve weeks, from September to November","Traudl Junge begins work as one of Hitler's private secretaries"],"a":1,"w":"2003: Filming lasts twelve weeks, from September to November · 1942: Traudl Junge begins work as one of Hitler's private secretaries."},{"p":"In which year?","q":"On 20 April, Hitler's birthday, Soviet artillery begins to shell Berlin","o":["1942","2003","2005","1945"],"a":3,"w":"1945: On 20 April, Hitler's birthday, Soviet artillery begins to shell Berlin."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Joachim Fest, Inside Hitler's Bunker: The Last Days of the Third Reich (Farrar, Straus, and Giroux, 2004)</li>
+        <li>Traudl Junge, Until the Final Hour: Hitler's Last Secretary (Arcade Publishing, 2004)</li>
+        <li>Willi Bischof (ed.), Filmri:ss. Studien über den Film Der Untergang (Unrast Verlag, 2005)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

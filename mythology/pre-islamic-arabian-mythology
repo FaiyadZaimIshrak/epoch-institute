@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -111,6 +111,17 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>Arabian polytheism was a range of local and regional cults, from the large pantheons of the <a class="enc-link" href="/encyclopedia/south-arabia">South Arabian</a> kingdoms to the shrines of <a class="enc-link" href="/encyclopedia/mecca">Mecca</a> and <a class="enc-link" href="/encyclopedia/taif">Ta'if</a>. It is known from inscriptions, poetry and outside writers, and from later Muslim sources, and its stories are mostly lost. <a class="enc-link" href="/encyclopedia/judaism">Judaism</a>, <a class="enc-link" href="/encyclopedia/christianity">Christianity</a> and belief in one God grew from the fourth century, and the <a class="enc-link" href="/encyclopedia/conquest-of-mecca">conquest of Mecca</a> ended its public worship.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Robert G. Hoyland, Arabia and the Arabs: From the Bronze Age to the Coming of Islam (Routledge, 2002)</li>
+        <li>Hisham Ibn al-Kalbi, Book of Idols (Princeton University Press, 2015)</li>
+        <li>G. R. Hawting, The Idea of Idolatry and the Emergence of Islam: From Polemic to History (Cambridge University Press, 1999)</li>
+        <li>John F. Healey, The Religion of the Nabataeans: A Conspectus (Brill, 2001)</li>
+        <li>Ahmad Al-Jallad, The Religion and Rituals of the Nomads of Pre-Islamic Arabia: A Reconstruction Based on the Safaitic Inscriptions (Brill, 2022)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,14 @@
       <div class="ty" data-ty="the-king-of-denmark-wore-the-yellow-star"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"A British report claims the king threatened to wear the star if it were forced on Danish Jews","o":["1940","1942","1943","1947"],"a":1,"w":"1942: A British report claims the king threatened to wear the star if it were forced on Danish Jews."},{"p":"In which year?","q":"The occupation ends on 5 May","o":["1942","1947","1945","1940"],"a":2,"w":"1945: The occupation ends on 5 May."},{"p":"In which year?","q":"Germany imposes martial law in August, ending the government's policy of cooperation","o":["1940","1943","1942","1947"],"a":1,"w":"1943: Germany imposes martial law in August, ending the government's policy of cooperation."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Mette Bastholm Jensen (ed.), Denmark and the Holocaust (Institute for International Studies (Diis), Department for Holocaust and Genocide Studies, 2003)</li>
+        <li>Knud J.V. Jespersen, Rytterkongen. Et portræt af Christian 10. (Gyldendal, 2007)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

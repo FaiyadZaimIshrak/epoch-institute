@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -106,6 +106,7 @@
       </div>
       <div class="profile-section-block" id="inference">
         <h2 class="profile-section-title">What We Can Reasonably Infer</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/nabis"><img src="/images/encyclopedia/nabis.jpg" alt="Nabis" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/nabis">Nabis</a></figcaption></figure>
         <div class="profile-section-body"><p>Because the Regulus and <a class="enc-link" href="/encyclopedia/nabis">Nabis</a> accounts describe spiked boxes and statues, they may well have given a later exhibitor or storyteller the idea of a spiked cabinet, and the wooden Schandmantel may likewise have been misread as part of one. It is likely, though not recorded, that the appeal of such an object to paying visitors encouraged its assembly.</p></div>
       </div>
       <div class="profile-section-block" id="culture">
@@ -121,6 +122,14 @@
       <div class="ty" data-ty="the-iron-maiden-was-a-medieval-torture-device"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Congolese soldiers confiscate a purported iron maiden at an Allied Democratic Forces camp in Madina","o":["2014","200 BCE","1945","1802"],"a":0,"w":"2014: Congolese soldiers confiscate a purported iron maiden at an Allied Democratic Forces camp in Madina."},{"p":"Which came first?","q":"","o":["The copy is displayed at the World's Columbian Exposition in Chicago and then taken on an American tour","The Abbasid vizier Ibn al-Zayyat, said to have made a spiked wooden chest, is imprisoned and executed"],"a":1,"w":"1893: The copy is displayed at the World's Columbian Exposition in Chicago and then taken on an American tour · 847: The Abbasid vizier Ibn al-Zayyat, said to have made a spiked wooden chest, is imprisoned and executed."},{"p":"In which year?","q":"The original Nuremberg iron maiden is lost in the Allied bombing of the city","o":["1945","1893","1890","847"],"a":0,"w":"1945: The original Nuremberg iron maiden is lost in the Allied bombing of the city."},{"p":"Which came first?","q":"","o":["The Abbasid vizier Ibn al-Zayyat, said to have made a spiked wooden chest, is imprisoned and executed","The Spartan tyrant Nabis is reported to have used a similar device for extortion and murder"],"a":1,"w":"847: The Abbasid vizier Ibn al-Zayyat, said to have made a spiked wooden chest, is imprisoned and executed · 200 BCE: The Spartan tyrant Nabis is reported to have used a similar device for extortion and murder."},{"p":"In which year?","q":"The Spartan tyrant Nabis is reported to have used a similar device for extortion and murder","o":["1945","1802","2014","200 BCE"],"a":3,"w":"200 BCE: The Spartan tyrant Nabis is reported to have used a similar device for extortion and murder."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Wolfgang Schild, Die eiserne Jungfrau. Dichtung und Wahrheit (Schriftenreihe des Mittelalterlichen Kriminalmuseums Rothenburg o. d. Tauber Nr. 3) (Mittelalterl. Kriminalmuseum, 2000)</li>
+        <li>Klaus Graf, Mordgeschichten und Hexenerinnerungen – das boshafte Gedächtnis auf dem Dorf (2001)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

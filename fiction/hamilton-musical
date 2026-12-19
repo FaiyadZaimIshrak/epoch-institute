@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -123,6 +123,15 @@
       <div class="ty" data-ty="hamilton-musical"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution","o":["1781","2008","2015","1788"],"a":3,"w":"1788: The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution."},{"p":"Which came first?","q":"","o":["It wins the Pulitzer Prize for Drama, after eleven Tony Awards","The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution"],"a":1,"w":"2016: It wins the Pulitzer Prize for Drama, after eleven Tony Awards · 1788: The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution."},{"p":"In which year?","q":"It wins the Pulitzer Prize for Drama, after eleven Tony Awards","o":["1804","2015","1781","2016"],"a":3,"w":"2016: It wins the Pulitzer Prize for Drama, after eleven Tony Awards."},{"p":"Which came first?","q":"","o":["Hamilton opens off-Broadway on 17 February and on Broadway on 6 August","The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution"],"a":1,"w":"2015: Hamilton opens off-Broadway on 17 February and on Broadway on 6 August · 1788: The Federalist Papers, mostly by Hamilton, appear in two volumes in support of the Constitution."},{"p":"In which year?","q":"A filmed version of the Broadway production is released on Disney+","o":["2016","1788","2020","1781"],"a":2,"w":"2020: A filmed version of the Broadway production is released on Disney+."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Lin-Manuel Miranda, Hamilton: The Revolution (Grand Central Publishing, 2016)</li>
+        <li>Renee C. Romano (ed.), Historians on Hamilton: How a Blockbuster Musical Is Restaging America's Past (Rutgers University Press, 2018)</li>
+        <li>Mary Jo Lodge (ed.), Dueling Grounds: Revolution and Revelation in the Musical Hamilton (Oxford University Press, 2021)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

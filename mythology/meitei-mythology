@@ -75,7 +75,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -117,6 +117,13 @@
       <div class="ty" data-ty="meitei-mythology"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Manipur State Legislative Assembly re-affirms a resolution to record Sanamahism in the census with its own code","o":["1992","1974","1945","2022"],"a":3,"w":"2022: The Manipur State Legislative Assembly re-affirms a resolution to record Sanamahism in the census with its own code."},{"p":"Which came first?","q":"","o":["The Maharaja of Manipur declares Lainingthouism the state religion on 23 April","King Pamheiba has the Meitei baptised into Hinduism, called Nongkhang Iruppa"],"a":1,"w":"1992: The Maharaja of Manipur declares Lainingthouism the state religion on 23 April · 1729: King Pamheiba has the Meitei baptised into Hinduism, called Nongkhang Iruppa."},{"p":"In which year?","q":"The Meitei Marup movement is formed on 14 May","o":["1992","1945","2022","1930"],"a":1,"w":"1945: The Meitei Marup movement is formed on 14 May."},{"p":"Which came first?","q":"","o":["The Manipur State Legislative Assembly re-affirms a resolution to record Sanamahism in the census with its own code","A mass conversion to Sanamahism is held on 16 February, called Nongkhang Parei Hanba"],"a":1,"w":"2022: The Manipur State Legislative Assembly re-affirms a resolution to record Sanamahism in the census with its own code · 1974: A mass conversion to Sanamahism is held on 16 February, called Nongkhang Parei Hanba."},{"p":"In which year?","q":"Laininghal Naoriya Phulo forms the Apokpa Marup at Cachar, the start of the Sanamahi revival","o":["1945","1729","1992","1930"],"a":3,"w":"1930: Laininghal Naoriya Phulo forms the Apokpa Marup at Cachar, the start of the Sanamahi revival."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Sanjenbam Yaiphaba Meitei, The Cultural Heritage of Manipur (Routledge, 2020)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

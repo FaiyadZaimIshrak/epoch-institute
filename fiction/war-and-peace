@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -93,6 +93,7 @@
       </div>
       <div class="profile-section-block" id="history">
         <h2 class="profile-section-title">The History Behind It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/pyotr-bagration"><img src="/images/encyclopedia/pyotr-bagration.jpg" alt="Pyotr Bagration" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/pyotr-bagration">Pyotr Bagration</a></figcaption></figure>
         <div class="profile-section-body"><p><a class="enc-link" href="/encyclopedia/napoleon">Napoleon</a> began the 1812 campaign to force the <a class="enc-link" href="/encyclopedia/russian-empire">Russian Empire</a> to comply with the continental <a class="enc-link" href="/encyclopedia/naval-blockade">blockade</a> of the United Kingdom. <a class="enc-link" href="/encyclopedia/russia">Russia</a> had been beaten with <a class="enc-link" href="/encyclopedia/austria">Austria</a> at Austerlitz on 2 December 1805, where Napoleon feigned weakness, gave up the Pratzen Heights and then broke the Allied centre. The <a class="enc-link" href="/encyclopedia/grande-armee">Grande Armée</a> crossed the <a class="enc-link" href="/encyclopedia/neman">Neman</a> on 24 June 1812; figures of 400,000 to 500,000 men are commonly given, and only about half were French. The Russian armies under Barclay de Tolly and <a class="enc-link" href="/encyclopedia/pyotr-bagration">Pyotr Bagration</a> retreated eastward using scorched earth tactics, and after <a class="enc-link" href="/encyclopedia/smolensk">Smolensk</a> <a class="enc-link" href="/encyclopedia/mikhail-kutuzov">Mikhail Kutuzov</a> became commander-in-chief.</p><p>At Borodino on 7 September more than 250,000 troops fought and tens of thousands were killed or wounded. The French took the main positions but did not destroy the Russian army, and Napoleon did not commit his Imperial Guard. Kutuzov decided at the council at Fili on 13 September to abandon <a class="enc-link" href="/encyclopedia/moscow">Moscow</a>. Napoleon entered it on 14 September to find it deserted and on fire, and the fire destroyed three-quarters of the city. He waited five weeks for a peace offer that never came and left on 19 October. Snow, frost, hunger, <a class="enc-link" href="/encyclopedia/typhus">typhus</a> and attacks by peasants and <a class="enc-link" href="/encyclopedia/cossacks">Cossacks</a> followed. Estimates of the losses differ: Richard K. Riehn gives 685,000 men entering Russia and fewer than 70,000 known survivors, while Adam Zamoyski estimates that as many as 400,000 of the 550,000 to 600,000 who crossed the Neman died.</p></div>
       </div>
       <div class="profile-section-block" id="facts">
@@ -121,6 +122,14 @@
       <div class="ty" data-ty="war-and-peace"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Tolstoy begins writing the novel","o":["1863","1869","1812","1865"],"a":0,"w":"1863: Tolstoy begins writing the novel."},{"p":"Which came first?","q":"","o":["The Grande Armée crosses the Neman on 24 June; the Battle of Borodino is fought on 7 September","The rewritten novel is published in full as War and Peace"],"a":0,"w":"1812: The Grande Armée crosses the Neman on 24 June; the Battle of Borodino is fought on 7 September · 1869: The rewritten novel is published in full as War and Peace."},{"p":"In which year?","q":"The Grande Armée crosses the Neman on 24 June; the Battle of Borodino is fought on 7 September","o":["1966","1812","1865","1863"],"a":1,"w":"1812: The Grande Armée crosses the Neman on 24 June; the Battle of Borodino is fought on 7 September."},{"p":"Which came first?","q":"","o":["Napoleon defeats the Russian and Austrian armies at Austerlitz on 2 December","The Russian Messenger begins to serialise part of the first draft under the title 1805"],"a":0,"w":"1805: Napoleon defeats the Russian and Austrian armies at Austerlitz on 2 December · 1865: The Russian Messenger begins to serialise part of the first draft under the title 1805."},{"p":"In which year?","q":"The rewritten novel is published in full as War and Peace","o":["1812","1865","1966","1869"],"a":3,"w":"1869: The rewritten novel is published in full as War and Peace."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Kathryn B. Feuer, Tolstoy and the Genesis of War and Peace (Cornell University Press, 2008)</li>
+        <li>Edward Baker Greenwood, Tolstoy: The Comprehensive Vision (Taylor &amp; Francis, 1980)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

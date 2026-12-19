@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -99,6 +99,7 @@
       </div>
       <div class="profile-section-block" id="heroes">
         <h2 class="profile-section-title">Demigods, Heroes and Other Beings</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/imhotep"><img src="/images/encyclopedia/imhotep.jpg" alt="Imhotep" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/imhotep">Imhotep</a></figcaption></figure>
         <div class="profile-section-body"><p>Egyptian tradition has few heroes in the Greek sense. Some humans were said to have the favour of the gods and were venerated, usually briefly. The court architects <a class="enc-link" href="/encyclopedia/imhotep">Imhotep</a> and Amenhotep son of Hapu were regarded as gods centuries after their lifetimes. Kings were called gods after their coronation rites, though few were worshipped long after death. The souls of <a class="enc-link" href="/encyclopedia/nekhen">Nekhen</a> and Pe stand for dim memories of the Predynastic rulers who link the divine kings to the historical ones. Modern writers often call the many guardian and wandering beings of the <a class="enc-link" href="/encyclopedia/duat">Duat</a> "demons", a term with no firm definition.</p></div>
       </div>
       <div class="profile-section-block" id="stories">
@@ -111,6 +112,17 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>Egyptian mythology is the body of sacred stories in which the ancient <a class="enc-link" href="/encyclopedia/egyptians">Egyptians</a> described the actions of their gods. Its great episodes are the creation from watery chaos, the reign and withdrawal of Ra, the <a class="enc-link" href="/encyclopedia/osiris-myth">Osiris myth</a> and the sun's nightly journey through the <a class="enc-link" href="/encyclopedia/duat">Duat</a>. The stories survive in fragments and in many differing versions.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Geraldine Pinch, Egyptian Mythology: A Guide to the Gods, Goddesses, and Traditions of Ancient Egypt (Oxford University Press, 2002)</li>
+        <li>George Hart, Egyptian Myths (University of Texas Press, 1990)</li>
+        <li>Byron E. Shafer (ed.), Religion in Ancient Egypt: Gods, Myths, and Personal Practice (Cornell University Press, 1991)</li>
+        <li>Jan Assmann, The Search for God in Ancient Egypt (Cornell University Press, 2001)</li>
+        <li>James P. Allen, Genesis in Egypt: The Philosophy of Ancient Egyptian Creation Accounts (Yale Egyptological Seminar, 1988)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

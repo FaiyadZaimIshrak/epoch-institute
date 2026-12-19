@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,13 @@
       <div class="ty" data-ty="midnights-children"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The novel receives the Booker of Bookers prize for the Booker Prize's 25th anniversary","o":["2012","1993","1977","1984"],"a":1,"w":"1993: The novel receives the Booker of Bookers prize for the Booker Prize's 25th anniversary."},{"p":"Which came first?","q":"","o":["Jonathan Cape publishes Midnight's Children, which wins the Booker Prize and the James Tait Black Memorial Prize","The Royal Shakespeare Company adapts the novel for the stage"],"a":0,"w":"1981: Jonathan Cape publishes Midnight's Children, which wins the Booker Prize and the James Tait Black Memorial Prize · 2003: The Royal Shakespeare Company adapts the novel for the stage."},{"p":"In which year?","q":"Indira Gandhi's Emergency takes effect on 25 June","o":["1975","1981","1984","2012"],"a":0,"w":"1975: Indira Gandhi's Emergency takes effect on 25 June."},{"p":"Which came first?","q":"","o":["Indira Gandhi brings an action in the British courts over one sentence of the novel","Deepa Mehta's film of the novel, written with Rushdie, premieres at the Toronto International Film Festival"],"a":0,"w":"1984: Indira Gandhi brings an action in the British courts over one sentence of the novel · 2012: Deepa Mehta's film of the novel, written with Rushdie, premieres at the Toronto International Film Festival."},{"p":"In which year?","q":"Indira Gandhi brings an action in the British courts over one sentence of the novel","o":["2012","1975","1984","1947"],"a":2,"w":"1984: Indira Gandhi brings an action in the British courts over one sentence of the novel."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Robert Eaglestone, Salman Rushdie (Bloomsbury Publishing, 2013)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

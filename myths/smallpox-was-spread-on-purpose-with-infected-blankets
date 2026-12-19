@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,16 @@
       <div class="ty" data-ty="smallpox-was-spread-on-purpose-with-infected-blankets"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Mississippi Valley Historical Review publishes William Trent's journal","o":["1758","1924","1763","1955"],"a":1,"w":"1924: The Mississippi Valley Historical Review publishes William Trent's journal."},{"p":"Which came first?","q":"","o":["The Mississippi Valley Historical Review publishes William Trent's journal","The British build Fort Pitt on the site of the abandoned French Fort Duquesne"],"a":1,"w":"1924: The Mississippi Valley Historical Review publishes William Trent's journal · 1758: The British build Fort Pitt on the site of the abandoned French Fort Duquesne."},{"p":"In which year?","q":"On 24 June William Trent and Captain Simeon Ecuyer give two Delaware men two blankets and a handkerchief from the smallpox hospital","o":["1763","1924","1758","1955"],"a":0,"w":"1763: On 24 June William Trent and Captain Simeon Ecuyer give two Delaware men two blankets and a handkerchief from the smallpox hospital."},{"p":"Which came first?","q":"","o":["The Mississippi Valley Historical Review publishes William Trent's journal","Pontiac's War begins near Fort Detroit in early May, and the uprising reaches the tribes near Fort Pitt by 27 May"],"a":1,"w":"1924: The Mississippi Valley Historical Review publishes William Trent's journal · 1763: Pontiac's War begins near Fort Detroit in early May, and the uprising reaches the tribes near Fort Pitt by 27 May."},{"p":"In which year?","q":"Colonel Bouquet relieves Fort Pitt on 10 August after the Battle of Bushy Run","o":["1763","1955","1924","1758"],"a":0,"w":"1763: Colonel Bouquet relieves Fort Pitt on 10 August after the Battle of Bushy Run."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Gregory Evans Dowd, War Under Heaven: Pontiac, the Indian Nations, &amp; the British Empire (Johns Hopkins University Press, 2002)</li>
+        <li>David Dixon, Never Come to Peace Again: Pontiac's Uprising and the Fate of the British Empire in North America (University of Oklahoma Press, 2005)</li>
+        <li>Richard Middleton, Pontiac's War: Its Causes, Course and Consequences (Routledge, 2007)</li>
+        <li>Barbara Alice Mann, The Tainted Gift: The Disease Method of Frontier Expansion (Praeger, 2009)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

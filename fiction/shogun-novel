@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,14 @@
       <div class="ty" data-ty="shogun-novel"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"FX's series Shōgun premieres on 27 February and later wins the Primetime Emmy for Outstanding Drama Series","o":["2024","1598","1600","1975"],"a":0,"w":"2024: FX's series Shōgun premieres on 27 February and later wins the Primetime Emmy for Outstanding Drama Series."},{"p":"Which came first?","q":"","o":["Ieyasu's Eastern Army defeats Ishida Mitsunari's Western Army at Sekigahara on 21 October","FX's series Shōgun premieres on 27 February and later wins the Primetime Emmy for Outstanding Drama Series"],"a":0,"w":"1600: Ieyasu's Eastern Army defeats Ishida Mitsunari's Western Army at Sekigahara on 21 October · 2024: FX's series Shōgun premieres on 27 February and later wins the Primetime Emmy for Outstanding Drama Series."},{"p":"In which year?","q":"Ieyasu's Eastern Army defeats Ishida Mitsunari's Western Army at Sekigahara on 21 October","o":["2024","1975","1600","1603"],"a":2,"w":"1600: Ieyasu's Eastern Army defeats Ishida Mitsunari's Western Army at Sekigahara on 21 October."},{"p":"Which came first?","q":"","o":["Toyotomi Hideyoshi dies, leaving his heir Hideyori, aged five, to five regents, of whom Tokugawa Ieyasu is the most powerful","The nine-hour NBC miniseries based on the novel is broadcast"],"a":0,"w":"1598: Toyotomi Hideyoshi dies, leaving his heir Hideyori, aged five, to five regents, of whom Tokugawa Ieyasu is the most powerful · 1980: The nine-hour NBC miniseries based on the novel is broadcast."},{"p":"In which year?","q":"Toyotomi Hideyoshi dies, leaving his heir Hideyori, aged five, to five regents, of whom Tokugawa Ieyasu is the most powerful","o":["1598","2024","1980","1600"],"a":0,"w":"1598: Toyotomi Hideyoshi dies, leaving his heir Hideyori, aged five, to five regents, of whom Tokugawa Ieyasu is the most powerful."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Henry D. II Smith (ed.), Learning from Shōgun: Japanese History and Western Fantasy (University of California, Santa Barbara / The Japan Society, 1980)</li>
+        <li>Gina Macdonald, James Clavell: A Critical Companion (Greenwood Publishing Group, 1996)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

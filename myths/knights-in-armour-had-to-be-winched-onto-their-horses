@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#inference">What We Can Reasonably Infer</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -94,10 +94,12 @@
       </div>
       <div class="profile-section-block" id="verdict">
         <h2 class="profile-section-title">True or False?</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/plate-armour"><img src="/images/encyclopedia/plate-armour.jpg" alt="Plate armour" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/plate-armour">Plate armour</a></figcaption></figure>
         <div class="profile-section-body"><p>The claim is mostly false. A complete suit of <a class="enc-link" href="/encyclopedia/plate-armour">plate armour</a> made from well-tempered <a class="enc-link" href="/encyclopedia/steel">steel</a> weighed around 15–25 kg. The wearer, according to the source on plate armour, remained highly agile and could jump, run and otherwise move freely, because the weight was spread evenly through the body. The armour was articulated: armourers developed skills in joining individual plates, called lames, over the parts of the body that had to bend.</p><p>One part of the claim has a basis. Specialised jousting armour produced in the late 15th to 16th century was heavier and could weigh as much as 50 kg. It was not intended for free combat and did not need to permit free movement. The most extreme type, the Stechzeug, inhibited the movement of the rider completely. The belief about the heaviness of armour in general comes from these sporting suits, not from the armour worn in war.</p></div>
       </div>
       <div class="profile-section-block" id="origins">
         <h2 class="profile-section-title">How It Began</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/mark-twain"><img src="/images/encyclopedia/mark-twain.jpg" alt="Mark Twain" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/mark-twain">Mark Twain</a></figcaption></figure>
         <div class="profile-section-body"><p>The sources do not trace the winch or crane story to a first teller. They do say where the wider idea of clumsy armour comes from. The forms of sporting equipment used in the last phase of the joust in 16th-century <a class="enc-link" href="/encyclopedia/germany">Germany</a> gave rise to modern misconceptions about the heaviness or clumsiness of "medieval armour". These misconceptions were notably popularised by <a class="enc-link" href="/encyclopedia/mark-twain">Mark Twain</a>'s A Connecticut Yankee in <a class="enc-link" href="/encyclopedia/king-arthur">King Arthur</a>'s Court.</p><p>The popular picture of the "medieval knight" in full armour is itself partly an effect of timing. Full <a class="enc-link" href="/encyclopedia/plate-armour">plate armour</a> was not a feature of the early <a class="enc-link" href="/encyclopedia/middle-ages">Middle Ages</a>. It developed in <a class="enc-link" href="/encyclopedia/europe">Europe</a> during the <a class="enc-link" href="/encyclopedia/late-middle-ages">Late Middle Ages</a> and reached its peak in the 15th and 16th centuries, and its popular association with the "medieval knight" is due to the specialised jousting armour developed in the 16th century. A suit of the late Middle Ages and the <a class="enc-link" href="/encyclopedia/renaissance">Renaissance</a> is thus remembered as the armour of the whole period.</p></div>
       </div>
       <div class="profile-section-block" id="evidence">
@@ -110,10 +112,18 @@
       </div>
       <div class="profile-section-block" id="culture">
         <h2 class="profile-section-title">In Culture</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/king-arthur"><img src="/images/encyclopedia/king-arthur.jpg" alt="King Arthur" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/king-arthur">King Arthur</a></figcaption></figure>
         <div class="profile-section-body"><p>The belief about heavy and clumsy armour entered popular culture through fiction. The source on <a class="enc-link" href="/encyclopedia/plate-armour">plate armour</a> names <a class="enc-link" href="/encyclopedia/mark-twain">Mark Twain</a>'s A Connecticut Yankee in <a class="enc-link" href="/encyclopedia/king-arthur">King Arthur</a>'s Court as the book that notably popularised the misconceptions about the heaviness or clumsiness of "medieval armour". The sources give no film, television or game that shows a knight being lifted by a crane, and none is claimed here.</p><p>The belief lasts partly because the heaviest armour is the most striking armour to see. Jousting armour was a showpiece, and parade armour was highly decorated for royalty and the very wealthy. Such suits are often kept and shown, while the ordinary suits of the field were mixtures of pieces and replacement parts that were worn out and not kept in the same way. The Emperor Maximilian I, whose nickname was "The Last Knight", has helped to join the knight, the joust and the late suit of plate in the popular mind.</p></div>
       </div>
 
     <p class="profile-summary" id="summary"><em>The claim that armoured knights had to be hoisted onto their horses by cranes is mostly false. A full suit of <a class="enc-link" href="/encyclopedia/plate-armour">plate armour</a> weighed about 15–25 kg and allowed its wearer to run and jump. Only jousting armour, up to about 50 kg, was heavy enough to restrict movement.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Linda Clark (ed.), The Fifteenth Century XXI: Warfare, Bodies and Souls (Boydell &amp; Brewer Ltd, 2026)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

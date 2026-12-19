@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,13 @@
       <div class="ty" data-ty="things-fall-apart"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Nigerian Broadcasting Corporation broadcasts the radio drama Okonkwo, with Wole Soyinka in a supporting role","o":["1901","2018","1961","1958"],"a":2,"w":"1961: The Nigerian Broadcasting Corporation broadcasts the radio drama Okonkwo, with Wole Soyinka in a supporting role."},{"p":"Which came first?","q":"","o":["Heinemann publishes Things Fall Apart in London on 17 June, in hardback, in around 2000 copies","Christianity is introduced to the Igbo"],"a":1,"w":"1958: Heinemann publishes Things Fall Apart in London on 17 June, in hardback, in around 2000 copies · 1857: Christianity is introduced to the Igbo."},{"p":"In which year?","q":"On the novel's 60th anniversary it is read at the South Bank Centre in London by Ben Okri, Margaret Busby and others","o":["1957","1987","1901","2018"],"a":3,"w":"2018: On the novel's 60th anniversary it is read at the South Bank Centre in London by Ben Okri, Margaret Busby and others."},{"p":"Which came first?","q":"","o":["On the novel's 60th anniversary it is read at the South Bank Centre in London by Ben Okri, Margaret Busby and others","The Nigerian Television Authority broadcasts a television miniseries with Pete Edochie as Okonkwo"],"a":1,"w":"2018: On the novel's 60th anniversary it is read at the South Bank Centre in London by Ben Okri, Margaret Busby and others · 1987: The Nigerian Television Authority broadcasts a television miniseries with Pete Edochie as Okonkwo."},{"p":"In which year?","q":"The Nigerian Television Authority broadcasts a television miniseries with Pete Edochie as Okonkwo","o":["1901","1987","1857","1961"],"a":1,"w":"1987: The Nigerian Television Authority broadcasts a television miniseries with Pete Edochie as Okonkwo."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Ezenwa-Ohaeto, Chinua Achebe: A Biography (Indiana University Press, 1997)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

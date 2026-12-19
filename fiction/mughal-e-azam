@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,14 @@
       <div class="ty" data-ty="mughal-e-azam"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Akbar is enthroned at Kalanaur and proclaimed Shahanshah","o":["2004","1556","1944","1922"],"a":1,"w":"1556: Akbar is enthroned at Kalanaur and proclaimed Shahanshah."},{"p":"Which came first?","q":"","o":["While Akbar is campaigning in the Deccan, Salim declares himself emperor at Allahabad and issues coins in his own name","Prince Salim, the later Emperor Jahangir, is born at Fatehpur Sikri to Akbar and Mariam-uz-Zamani"],"a":1,"w":"1599: While Akbar is campaigning in the Deccan, Salim declares himself emperor at Allahabad and issues coins in his own name · 1569: Prince Salim, the later Emperor Jahangir, is born at Fatehpur Sikri to Akbar and Mariam-uz-Zamani."},{"p":"In which year?","q":"Imtiaz Ali Taj writes his Urdu play Anarkali","o":["1556","1922","1569","1960"],"a":1,"w":"1922: Imtiaz Ali Taj writes his Urdu play Anarkali."},{"p":"Which came first?","q":"","o":["K. Asif begins to develop Mughal-e-Azam after reading the play","A digitally coloured version is released in cinemas on 12 November"],"a":0,"w":"1944: K. Asif begins to develop Mughal-e-Azam after reading the play · 2004: A digitally coloured version is released in cinemas on 12 November."},{"p":"In which year?","q":"While Akbar is campaigning in the Deccan, Salim declares himself emperor at Allahabad and issues coins in his own name","o":["1960","1599","1569","1605"],"a":1,"w":"1599: While Akbar is campaigning in the Deccan, Salim declares himself emperor at Allahabad and issues coins in his own name."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Rajkumar Keswani, Dastan-e-Mughal-e-Azam (Manjul Publishing House, 2020)</li>
+        <li>Shakil Warsi, Mughal-E-Azam (Rupa &amp; Company, 2009)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

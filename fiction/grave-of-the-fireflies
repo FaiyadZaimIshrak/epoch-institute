@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,13 @@
       <div class="ty" data-ty="grave-of-the-fireflies"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize","o":["1988","2018","1945","1967"],"a":3,"w":"1967: Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize."},{"p":"Which came first?","q":"","o":["Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize","On 5 June a second firebombing of Kobe destroys Nosaka's home and kills his adoptive father; his adoptive sister Keiko dies on 21 August"],"a":1,"w":"1967: Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize · 1945: On 5 June a second firebombing of Kobe destroys Nosaka's home and kills his adoptive father; his adoptive sister Keiko dies on 21 August."},{"p":"In which year?","q":"NTV broadcasts a live-action television drama told from the point of view of the aunt's daughter","o":["1988","2005","2018","1945"],"a":1,"w":"2005: NTV broadcasts a live-action television drama told from the point of view of the aunt's daughter."},{"p":"Which came first?","q":"","o":["Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize","On 16 and 17 March, 331 B-29 bombers firebomb Kobe, killing 8,841 residents and destroying 21 per cent of the urban area"],"a":1,"w":"1967: Nosaka writes the short story Hotaru no Haka, which later wins the Naoki Prize · 1945: On 16 and 17 March, 331 B-29 bombers firebomb Kobe, killing 8,841 residents and destroying 21 per cent of the urban area."},{"p":"In which year?","q":"A limited United States release as part of Studio Ghibli Fest begins the film's later international releases","o":["1967","1945","2018","1930"],"a":2,"w":"2018: A limited United States release as part of Studio Ghibli Fest begins the film's later international releases."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Alex Dudok de Wit, Grave of the Fireflies (BFI, 2021)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

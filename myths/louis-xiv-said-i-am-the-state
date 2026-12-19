@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -90,10 +90,12 @@
 
     <div class="profile-section-block" id="claim">
         <h2 class="profile-section-title">The Claim</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/louis-xiv"><img src="/images/encyclopedia/louis-xiv.jpg" alt="Louis XIV" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/louis-xiv">Louis XIV</a></figcaption></figure>
         <div class="profile-section-body"><p>"L'État, c'est moi" ("I am the state", literally "the state, it is I") is attributed to King <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a>. According to the usual story, he said it on 13 April 1655 before the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a>. The setting is a quarrel: the Parlement contested royal edicts that had been taken in a lit de justice on 20 March 1655, and the king is supposed to have answered by asserting the primacy of royal authority in a single sentence.</p><p>The phrase has come to symbolise <a class="enc-link" href="/encyclopedia/absolute-monarchy">absolute monarchy</a> and absolutism. It is repeated as a short form of what such rule meant.</p></div>
       </div>
       <div class="profile-section-block" id="verdict">
         <h2 class="profile-section-title">True or False?</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/parlement-of-paris"><img src="/images/encyclopedia/parlement-of-paris.jpg" alt="Parlement of Paris" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/parlement-of-paris">Parlement of Paris</a></figcaption></figure>
         <div class="profile-section-body"><p>The verdict is false, in the sense that there is no good reason to think <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a> ever said it. Several points hold together. The sentence does not appear in the registers of the parliament, where a statement made before it would be expected to have been recorded. Historians contest whether it was really said by the king at all, and it is described as an apocryphal saying.</p><p>A second point is the king's own recorded words at the end of his life. It is attested that on his deathbed he pronounced a statement that seems to contradict the famous phrase: "I die, but the state will always remain." A man who had declared himself to be the state would hardly have spoken of the state as outliving him.</p><p>What is right in the claim is the setting. A dispute between the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a> and the crown over edicts taken in a lit de justice on 20 March 1655 is part of the story as the sources give it. What fails is the attribution of the words to the king, and the date of 13 April 1655 attached to them.</p></div>
       </div>
       <div class="profile-section-block" id="origins">
@@ -110,6 +112,13 @@
       </div>
 
     <p class="profile-summary" id="summary"><em>&quot;L'État, c'est moi&quot; is said to have been spoken by <a class="enc-link" href="/encyclopedia/louis-xiv">Louis XIV</a> before the <a class="enc-link" href="/encyclopedia/parlement-of-paris">Parlement of Paris</a> on 13 April 1655. It is not in the registers, his deathbed words say the opposite, and the phrase is traced to Pierre-Édouard Lémontey's essay of 1818.</em></p>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Lucien Bély, Louis XIV: le plus grand roi du monde (Éditions Jean-paul Gisserot, 2005)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

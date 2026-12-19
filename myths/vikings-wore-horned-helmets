@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -98,6 +98,7 @@
       </div>
       <div class="profile-section-block" id="origins">
         <h2 class="profile-section-title">How It Began</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/richard-wagner"><img src="/images/encyclopedia/richard-wagner.jpg" alt="Richard Wagner" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/richard-wagner">Richard Wagner</a></figcaption></figure>
         <div class="profile-section-body"><p>The association of <a class="enc-link" href="/encyclopedia/vikings">Vikings</a> with horned helmets is a modern one that starts in the 1800s and was initially popularised by the Norse operas of <a class="enc-link" href="/encyclopedia/richard-wagner">Richard Wagner</a>, which depicted horns and wings on the helmets of the Vikings. The horned helmets of popular imagination belong to the same age, when nineteenth-century Romantics and nationalists made the Vikings heroic ancestors, and the costumes for Wagner's Ring cycle at <a class="enc-link" href="/encyclopedia/bayreuth">Bayreuth</a> in 1876 fixed the image.</p><p>The scholar Roberta Frank wrote an article on the invention of the Viking horned helmet, published in 2000. The sources available here do not give its argument, so this page does not retell it.</p><p>The sources do not say that any single person designed the image. They place its start in the 1800s and in the art and staging of the Romantic and nationalist movements that took up the Vikings.</p></div>
       </div>
       <div class="profile-section-block" id="evidence">
@@ -106,6 +107,7 @@
       </div>
       <div class="profile-section-block" id="culture">
         <h2 class="profile-section-title">In Culture</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/victory-stele-of-naram-sin"><img src="/images/encyclopedia/victory-stele-of-naram-sin.jpg" alt="Victory Stele of Naram-Sin" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/victory-stele-of-naram-sin">Victory Stele of Naram-Sin</a></figcaption></figure>
         <div class="profile-section-body"><p>The image took hold through performance and illustration. Wagner's operas put horns and wings on stage helmets, and the picture of the horned <a class="enc-link" href="/encyclopedia/vikings">Viking</a> spread from there into general use. It persists widely in popular culture because of its strong visual symbolism: a horned helmet reads at once as warlike and northern.</p><p>The belief has also been tied to ideas about the Vikings themselves. Nineteenth-century Romantics and nationalists made the Vikings heroic ancestors, and the horned helmets of popular imagination come from that age. The claim has been debunked repeatedly by historians and archaeologists, yet it remains a common picture in films, costumes and school illustrations.</p><p>Elsewhere, horned helmets carry other meanings. In <a class="enc-link" href="/encyclopedia/mesopotamia">Mesopotamia</a> horned hats signified deities and also kings, as on the <a class="enc-link" href="/encyclopedia/victory-stele-of-naram-sin">Victory Stele of Naram-Sin</a>, and in pre-Meiji <a class="enc-link" href="/encyclopedia/japan">Japan</a> some <a class="enc-link" href="/encyclopedia/samurai">samurai</a> armour had horned helmets that identified commanders on the battlefield. These are different traditions from the one invented for the Vikings.</p></div>
       </div>
 
@@ -117,6 +119,15 @@
       <div class="ty" data-ty="vikings-wore-horned-helmets"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Gjermundbu helmet, the only nearly complete Viking helmet, is found in Norway; it has no horns","o":["1943","1876","2000","793"],"a":0,"w":"1943: The Gjermundbu helmet, the only nearly complete Viking helmet, is found in Norway; it has no horns."},{"p":"Which came first?","q":"","o":["The Gjermundbu helmet, the only nearly complete Viking helmet, is found in Norway; it has no horns","Plates on the Sutton Hoo helmet show dancing figures in horned headgear, a motif known only from depictions"],"a":1,"w":"1943: The Gjermundbu helmet, the only nearly complete Viking helmet, is found in Norway; it has no horns · 600: Plates on the Sutton Hoo helmet show dancing figures in horned headgear, a motif known only from depictions."},{"p":"In which year?","q":"The Viking Age begins, the period in which the claim places the horned helmet","o":["150 BCE","600","793","1100 BCE"],"a":2,"w":"793: The Viking Age begins, the period in which the claim places the horned helmet."},{"p":"Which came first?","q":"","o":["The Celtic Waterloo Helmet, with straight conical horns, is made; it is dredged from the Thames in 1868","The Gjermundbu helmet, the only nearly complete Viking helmet, is found in Norway; it has no horns"],"a":0,"w":"150 BCE: The Celtic Waterloo Helmet, with straight conical horns, is made; it is dredged from the Thames in 1868 · 1943: The Gjermundbu helmet, the only nearly complete Viking helmet, is found in Norway; it has no horns."},{"p":"In which year?","q":"The Veksø helmets, a pair of horned bronze helmets, are made in Denmark in the later Bronze Age","o":["1100 BCE","2000","600","150 BCE"],"a":0,"w":"1100 BCE: The Veksø helmets, a pair of horned bronze helmets, are made in Denmark in the later Bronze Age."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Roberta Frank, International Scandinavian and Medieval Studies in Memory of Gerd Wolfgang Weber (2000)</li>
+        <li>H.R. Ellis Davidson, Pagan Scandinavia (1967)</li>
+        <li>Michael Speidel, Ancient Germanic Warriors: Warrior styles from Trajan's column to Icelandic sagas (Routledge, 2004)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

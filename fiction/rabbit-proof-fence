@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -88,6 +88,7 @@
 
     <div class="profile-section-block" id="story">
         <h2 class="profile-section-title">The Story</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/moore-river-native-settlement"><img src="/images/encyclopedia/moore-river-native-settlement.jpg" alt="Moore River Native Settlement" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/moore-river-native-settlement">Moore River Native Settlement</a></figcaption></figure>
         <div class="profile-section-body"><p>The film opens in 1931 in Jigalong, Western <a class="enc-link" href="/encyclopedia/australia">Australia</a>, a town on the northern part of the No. 1 Fence, part of Australia's rabbit-proof fence. Two sisters, 14-year-old Molly and 8-year-old Daisy, and their 10-year-old cousin Gracie live there with their Aboriginal families. In <a class="enc-link" href="/encyclopedia/perth">Perth</a>, the official Protector of Western Australian Aborigines, A. O. Neville, signs an order to move the three girls to the <a class="enc-link" href="/encyclopedia/moore-river-native-settlement">Moore River Native Settlement</a>, because they have Aboriginal mothers and white fathers. A local constable, Riggs, takes them from their families. At the settlement they sleep in a large dormitory, are forbidden to speak their own language, are made to pray as Christians and face corporal punishment. During a thunderstorm Molly leads the other two out, and they follow the fence north, pursued by the Aboriginal tracker Moodoo. Some people help them on the way. Gracie is drawn away by word that her mother is waiting at Wiluna and is recaptured. Molly and Daisy reach home after nine weeks and hide in the desert with their mother and grandmother. An epilogue with recent footage of Molly and Daisy says that Gracie died before she could return to Jigalong.</p></div>
       </div>
       <div class="profile-section-block" id="history">
@@ -119,6 +120,13 @@
       <div class="ty" data-ty="rabbit-proof-fence"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Moore River Native Settlement opens in Western Australia under the Chief Protector A. O. Neville","o":["1869","1905","2005","1918"],"a":3,"w":"1918: The Moore River Native Settlement opens in Western Australia under the Chief Protector A. O. Neville."},{"p":"Which came first?","q":"","o":["Western Australia's Aborigines Act makes all Aboriginal children legal wards of the state","Doris Pilkington Garimara publishes Follow the Rabbit-Proof Fence"],"a":0,"w":"1905: Western Australia's Aborigines Act makes all Aboriginal children legal wards of the state · 1996: Doris Pilkington Garimara publishes Follow the Rabbit-Proof Fence."},{"p":"In which year?","q":"Doris Pilkington Garimara publishes Follow the Rabbit-Proof Fence","o":["1996","1905","2005","1918"],"a":0,"w":"1996: Doris Pilkington Garimara publishes Follow the Rabbit-Proof Fence."},{"p":"Which came first?","q":"","o":["Phillip Noyce's film Rabbit-Proof Fence is released and wins the Australian Film Institute award for Best Film","Three Aboriginal girls run away from Moore River; the book and film tell the story of their walk home"],"a":1,"w":"2002: Phillip Noyce's film Rabbit-Proof Fence is released and wins the Australian Film Institute award for Best Film · 1931: Three Aboriginal girls run away from Moore River; the book and film tell the story of their walk home."},{"p":"In which year?","q":"Three Aboriginal girls run away from Moore River; the book and film tell the story of their walk home","o":["1996","1918","1931","1869"],"a":2,"w":"1931: Three Aboriginal girls run away from Moore River; the book and film tell the story of their walk home."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Doris (Nugi Garimara) Pilkington, Follow the Rabbit-Proof Fence (University of Queensland Press, 1996)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

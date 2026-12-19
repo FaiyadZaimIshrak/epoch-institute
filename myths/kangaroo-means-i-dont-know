@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -98,6 +98,7 @@
       </div>
       <div class="profile-section-block" id="origins">
         <h2 class="profile-section-title">How It Began</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/james-cook"><img src="/images/encyclopedia/james-cook.jpg" alt="James Cook" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/james-cook">James Cook</a></figcaption></figure>
         <div class="profile-section-body"><p>The sources do not say who first told the story or when. They show that it was already in circulation in the late nineteenth century, because the anthropologist Walter Roth was trying to correct it in 1898.</p><p>The real record of the word begins in 1770. The name was first written down as "kanguru" on 12 July 1770, in an entry in the diary of Sir Joseph Banks, at the site of modern Cooktown on the banks of the Endeavour River. HMS Endeavour, under the command of Lieutenant <a class="enc-link" href="/encyclopedia/james-cook">James Cook</a>, had been beached there for almost seven weeks to repair damage sustained on the Great Barrier Reef. Cook first referred to kangaroos in his diary entry of 4 August.</p><p>The sources give no reason why the legend arose. It resembles other stories of naming confusion, some of them more credible; the <a class="enc-link" href="/encyclopedia/yucatan-peninsula">Yucatán Peninsula</a> is the example given.</p></div>
       </div>
       <div class="profile-section-block" id="evidence">
@@ -117,6 +118,13 @@
       <div class="ty" data-ty="kangaroo-means-i-dont-know"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Phillip Parker King visits the Endeavour River region and maintains that the local word was menuah","o":["1898","1819","1972","1770"],"a":1,"w":"1819: Phillip Parker King visits the Endeavour River region and maintains that the local word was menuah."},{"p":"Which came first?","q":"","o":["The anthropologist Walter Roth tries to correct the legend of the meaning 'I don't know'","Phillip Parker King visits the Endeavour River region and maintains that the local word was menuah"],"a":1,"w":"1898: The anthropologist Walter Roth tries to correct the legend of the meaning 'I don't know' · 1819: Phillip Parker King visits the Endeavour River region and maintains that the local word was menuah."},{"p":"In which year?","q":"HMS Endeavour, under Lieutenant James Cook, is beached for almost seven weeks at the Endeavour River to repair damage from the Great Barrier Reef","o":["1819","1898","1770","1972"],"a":2,"w":"1770: HMS Endeavour, under Lieutenant James Cook, is beached for almost seven weeks at the Endeavour River to repair damage from the Great Barrier Reef."},{"p":"Which came first?","q":"","o":["The anthropologist Walter Roth tries to correct the legend of the meaning 'I don't know'","Cook first refers to kangaroos in his diary on 4 August, and John Gore shoots the first kangaroo exhibited in the Western world"],"a":1,"w":"1898: The anthropologist Walter Roth tries to correct the legend of the meaning 'I don't know' · 1770: Cook first refers to kangaroos in his diary on 4 August, and John Gore shoots the first kangaroo exhibited in the Western world."},{"p":"In which year?","q":"The anthropologist Walter Roth tries to correct the legend of the meaning 'I don't know'","o":["1770","1898","1972","1819"],"a":1,"w":"1898: The anthropologist Walter Roth tries to correct the legend of the meaning 'I don't know'."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Phillip Parker King, Narrative of a Survey of the Intertropical and Western Coasts of Australia Vol. 1 (John Murray, 1827)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

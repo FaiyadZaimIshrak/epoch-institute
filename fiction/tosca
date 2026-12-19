@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,15 @@
       <div class="ty" data-ty="tosca"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The French premiere takes place at the Opéra-Comique, with the 72-year-old Sardou in charge of the action on the stage","o":["1900","1800","1903","1887"],"a":2,"w":"1903: The French premiere takes place at the Opéra-Comique, with the 72-year-old Sardou in charge of the action on the stage."},{"p":"Which came first?","q":"","o":["Tosca is first performed at the Teatro Costanzi in Rome on 14 January, a day later than planned","The French beat the Austrians at Marengo on 14 June after a near defeat"],"a":1,"w":"1900: Tosca is first performed at the Teatro Costanzi in Rome on 14 January, a day later than planned · 1800: The French beat the Austrians at Marengo on 14 June after a near defeat."},{"p":"In which year?","q":"Victorien Sardou's play La Tosca opens in Paris with Sarah Bernhardt in the title role","o":["1800","1895","1887","1899"],"a":2,"w":"1887: Victorien Sardou's play La Tosca opens in Paris with Sarah Bernhardt in the title role."},{"p":"Which came first?","q":"","o":["Tosca is first performed at the Teatro Costanzi in Rome on 14 January, a day later than planned","French troops occupy Rome and proclaim the Roman Republic; Pope Pius VI is taken prisoner and exiled"],"a":1,"w":"1900: Tosca is first performed at the Teatro Costanzi in Rome on 14 January, a day later than planned · 1798: French troops occupy Rome and proclaim the Roman Republic; Pope Pius VI is taken prisoner and exiled."},{"p":"In which year?","q":"Puccini marks the last page of the score as completed on 29 September","o":["1903","1800","1798","1899"],"a":3,"w":"1899: Puccini marks the last page of the score as completed on 29 September."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Susan Vandiver Nicassio, Tosca's Rome: The Play and the Opera in Historical Context (University of Chicago Press, 2002)</li>
+        <li>Deborah Burton (ed.), Tosca's Prism: Three Moments of Western Cultural History (Northeastern University Press, 2004)</li>
+        <li>Julian Budden, Puccini: His Life and Works (Oxford University Press, 2002)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

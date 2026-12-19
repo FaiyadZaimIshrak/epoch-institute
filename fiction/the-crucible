@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -120,6 +120,15 @@
       <div class="ty" data-ty="the-crucible"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Betty Parris and Abigail Williams begin to have fits, and accusations of witchcraft spread through Salem Village","o":["1996","1954","1692","1711"],"a":2,"w":"1692: Betty Parris and Abigail Williams begin to have fits, and accusations of witchcraft spread through Salem Village."},{"p":"Which came first?","q":"","o":["Lion Feuchtwanger writes a play on the Salem trials as an allegory for the persecution of communists","The colonial legislature annuls the convictions"],"a":1,"w":"1947: Lion Feuchtwanger writes a play on the Salem trials as an allegory for the persecution of communists · 1711: The colonial legislature annuls the convictions."},{"p":"In which year?","q":"Lion Feuchtwanger writes a play on the Salem trials as an allegory for the persecution of communists","o":["1954","1711","1947","1692"],"a":2,"w":"1947: Lion Feuchtwanger writes a play on the Salem trials as an allegory for the persecution of communists."},{"p":"Which came first?","q":"","o":["A film with a screenplay by Arthur Miller is released, earning him an Academy Award nomination","A Court of Oyer and Terminer convenes in Salem Town under William Stoughton, and Giles Corey is pressed to death"],"a":1,"w":"1996: A film with a screenplay by Arthur Miller is released, earning him an Academy Award nomination · 1692: A Court of Oyer and Terminer convenes in Salem Town under William Stoughton, and Giles Corey is pressed to death."},{"p":"In which year?","q":"A new production succeeds and the play becomes a classic","o":["1711","1953","1692","1954"],"a":3,"w":"1954: A new production succeeds and the play becomes a classic."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Harold Bloom, Arthur Miller's The Crucible (Chelsea House, 2008)</li>
+        <li>Paul S. Boyer, Salem Possessed: The Social Origins of Witchcraft (Harvard University Press, 1974)</li>
+        <li>Susan C. W. Abbotson, Critical companion to Arthur Miller: a literary reference to his life and work (Infobase, 2007)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

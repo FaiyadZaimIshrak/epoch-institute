@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,13 @@
       <div class="ty" data-ty="musashi-novel"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Fumiko Yoshikawa issues the first fully compiled book edition","o":["1971","1981","1935","1612"],"a":0,"w":"1971: Fumiko Yoshikawa issues the first fully compiled book edition."},{"p":"Which came first?","q":"","o":["Tokugawa Ieyasu defeats Ishida Mitsunari's Western Army at Sekigahara","Eiji Yoshikawa's Musashi begins as a serial in the Asahi Shimbun"],"a":0,"w":"1600: Tokugawa Ieyasu defeats Ishida Mitsunari's Western Army at Sekigahara · 1935: Eiji Yoshikawa's Musashi begins as a serial in the Asahi Shimbun."},{"p":"In which year?","q":"Tokugawa Ieyasu defeats Ishida Mitsunari's Western Army at Sekigahara","o":["1935","1971","1600","1584"],"a":2,"w":"1600: Tokugawa Ieyasu defeats Ishida Mitsunari's Western Army at Sekigahara."},{"p":"Which came first?","q":"","o":["Musashi kills Sasaki Kojirō in a duel on Ganryū Island","Fumiko Yoshikawa issues the first fully compiled book edition"],"a":0,"w":"1612: Musashi kills Sasaki Kojirō in a duel on Ganryū Island · 1971: Fumiko Yoshikawa issues the first fully compiled book edition."},{"p":"In which year?","q":"Musashi kills Sasaki Kojirō in a duel on Ganryū Island","o":["1612","1584","1971","1645"],"a":0,"w":"1612: Musashi kills Sasaki Kojirō in a duel on Ganryū Island."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Eiji Yoshikawa, Musashi (Asahi Shimbun, 1935)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,13 @@
       <div class="ty" data-ty="aguirre-the-wrath-of-god"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Lope de Aguirre leads a mutiny that kills Ursúa, and the search for El Dorado is abandoned","o":["1972","1979","1561","1560"],"a":2,"w":"1561: Lope de Aguirre leads a mutiny that kills Ursúa, and the search for El Dorado is abandoned."},{"p":"Which came first?","q":"","o":["Aguirre is surrounded at Barquisimeto in Venezuela and shot by one of his own soldiers","The film receives a theatrical release in the United States"],"a":0,"w":"1561: Aguirre is surrounded at Barquisimeto in Venezuela and shot by one of his own soldiers · 1977: The film receives a theatrical release in the United States."},{"p":"In which year?","q":"Francis Ford Coppola's Apocalypse Now, which Coppola says Aguirre influenced, is released","o":["1979","1561","1977","1541"],"a":0,"w":"1979: Francis Ford Coppola's Apocalypse Now, which Coppola says Aguirre influenced, is released."},{"p":"Which came first?","q":"","o":["Gonzalo Pizarro leaves Quito to find the golden king's country, with Francisco Orellana as second-in-command","Lope de Aguirre leads a mutiny that kills Ursúa, and the search for El Dorado is abandoned"],"a":0,"w":"1541: Gonzalo Pizarro leaves Quito to find the golden king's country, with Francisco Orellana as second-in-command · 1561: Lope de Aguirre leads a mutiny that kills Ursúa, and the search for El Dorado is abandoned."},{"p":"In which year?","q":"Aguirre is surrounded at Barquisimeto in Venezuela and shot by one of his own soldiers","o":["1972","1560","1561","1979"],"a":2,"w":"1561: Aguirre is surrounded at Barquisimeto in Venezuela and shot by one of his own soldiers."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Werner Herzog, Herzog on Herzog (Faber &amp; Faber, 2003)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

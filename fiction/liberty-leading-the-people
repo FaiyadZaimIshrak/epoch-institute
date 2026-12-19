@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,15 @@
       <div class="ty" data-ty="liberty-leading-the-people"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The Third Republic acquires it for the Louvre","o":["1832","1830","1874","2024"],"a":2,"w":"1874: The Third Republic acquires it for the Louvre."},{"p":"Which came first?","q":"","o":["After the June Rebellion it is returned to the artist","The Third Republic acquires it for the Louvre"],"a":0,"w":"1832: After the June Rebellion it is returned to the artist · 1874: The Third Republic acquires it for the Louvre."},{"p":"In which year?","q":"Charles X issues the July Ordinances, and Parisians rise from 27 July","o":["1874","1832","1830","2024"],"a":2,"w":"1830: Charles X issues the July Ordinances, and Parisians rise from 27 July."},{"p":"Which came first?","q":"","o":["After the June Rebellion it is returned to the artist","It returns to display after a restoration begun in 2023"],"a":0,"w":"1832: After the June Rebellion it is returned to the artist · 2024: It returns to display after a restoration begun in 2023."},{"p":"In which year?","q":"It is shown at the Paris Salon and bought by the French government for 3,000 francs","o":["1832","1831","1830","1874"],"a":1,"w":"1831: It is shown at the Paris Salon and bought by the French government for 3,000 francs."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Hélene Toussaint, La Liberté guidant le peuple de Delacroix (Editions de la Réunion des Musées Nationaux, 1982)</li>
+        <li>Gilles Néret, Eugène Delacroix, 1798–1863: The Prince of Romanticism (Taschen, 2000)</li>
+        <li>Marina Warner, Monuments &amp; Maidens: The Allegory of the Female Form (University of California Press, 2000)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -102,6 +102,7 @@
       </div>
       <div class="profile-section-block" id="making">
         <h2 class="profile-section-title">Making It</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/ivan-the-terrible-and-his-son-ivan"><img src="/images/encyclopedia/ivan-the-terrible-and-his-son-ivan.jpg" alt="Ivan the Terrible and His Son Ivan" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/ivan-the-terrible-and-his-son-ivan">Ivan the Terrible and His Son Ivan</a></figcaption></figure>
         <div class="profile-section-body"><p>Repin began the canvas in 1880 and finished it in 1891. He made his study drawings in the stanitsa of Pashkovskaya, now within <a class="enc-link" href="/encyclopedia/krasnodar">Krasnodar</a>, in Yekaterinoslav, now Dnipro, and at Kachanivka. He belonged to the circle of the patron Savva Mamontov, probably heard the story there, and made his first sketches for the painting in Mamontov's home. Alexander III bought the finished painting for 35,000 rubles.</p><p>In 1889 Repin began a second version, in which he tried to make the scene more historically authentic. It was left unfinished. In 1932 the <a class="enc-link" href="/encyclopedia/tretyakov-gallery">Tretyakov Gallery</a> transferred it to the Sumtsov <a class="enc-link" href="/encyclopedia/kharkiv">Kharkiv</a> Historical Museum, and in 1935 it moved to the Kharkiv Art Museum, where it is now kept. The historian Dmytro Yavornytsky helped Repin portray the scene authentically. Yavornytsky had written the first biography of <a class="enc-link" href="/encyclopedia/ivan-sirko">Ivan Sirko</a> in 1890.</p><p>Repin was born in 1844 at Chuguev. Although some sources called him <a class="enc-link" href="/encyclopedia/cossacks">Cossack</a> or Ukrainian by ancestry, he had neither: his ancestors were Russians who served in the streltsy and were sent to Chuguev to assist the Cossacks. His earlier works include Barge Haulers on the <a class="enc-link" href="/encyclopedia/volga">Volga</a> of 1873 and <a class="enc-link" href="/encyclopedia/ivan-the-terrible-and-his-son-ivan">Ivan the Terrible and His Son Ivan</a> of 1885.</p></div>
       </div>
       <div class="profile-section-block" id="reception">
@@ -121,6 +122,13 @@
       <div class="ty" data-ty="reply-of-the-zaporozhian-cossacks"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Guillaume Apollinaire publishes a French versification of the reply in Alcools","o":["1913","1891","1880","1939"],"a":0,"w":"1913: Guillaume Apollinaire publishes a French versification of the reply in Alcools."},{"p":"Which came first?","q":"","o":["Clement Greenberg's essay Avant-Garde and Kitsch popularises Dwight Macdonald's phrasing on Repin","Repin finishes the canvas; Alexander III buys it for 35,000 rubles"],"a":1,"w":"1939: Clement Greenberg's essay Avant-Garde and Kitsch popularises Dwight Macdonald's phrasing on Repin · 1891: Repin finishes the canvas; Alexander III buys it for 35,000 rubles."},{"p":"In which year?","q":"Clement Greenberg's essay Avant-Garde and Kitsch popularises Dwight Macdonald's phrasing on Repin","o":["1648","1939","1680","1980"],"a":1,"w":"1939: Clement Greenberg's essay Avant-Garde and Kitsch popularises Dwight Macdonald's phrasing on Repin."},{"p":"Which came first?","q":"","o":["The Zaporozhian Cossacks under Ivan Sirko defeat an Ottoman army, and Mehmed IV demands their submission","Mehmed IV becomes Ottoman sultan at the age of six"],"a":1,"w":"1676: The Zaporozhian Cossacks under Ivan Sirko defeat an Ottoman army, and Mehmed IV demands their submission · 1648: Mehmed IV becomes Ottoman sultan at the age of six."},{"p":"In which year?","q":"Mehmed IV becomes Ottoman sultan at the age of six","o":["1680","1939","1648","1891"],"a":2,"w":"1648: Mehmed IV becomes Ottoman sultan at the age of six."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Daniel. C. Waugh, The Great Turkes Defiance: On the History of the Apocryphal Correspondence of Ottoman Sultan in its Muscovite and Russian Variants (1978)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

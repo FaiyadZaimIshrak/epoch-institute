@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,13 @@
       <div class="ty" data-ty="hero-2002-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Jing Ke, sent by Crown Prince Dan of Yan, tries to stab the king of Qin with a dagger hidden in a map and is killed","o":["2004","230 BCE","2002","227 BCE"],"a":3,"w":"227 BCE: Jing Ke, sent by Crown Prince Dan of Yan, tries to stab the king of Qin with a dagger hidden in a map and is killed."},{"p":"Which came first?","q":"","o":["Jing Ke, sent by Crown Prince Dan of Yan, tries to stab the king of Qin with a dagger hidden in a map and is killed","Hero is first released in China on 24 October and becomes the highest-grossing film in the country"],"a":0,"w":"227 BCE: Jing Ke, sent by Crown Prince Dan of Yan, tries to stab the king of Qin with a dagger hidden in a map and is killed · 2002: Hero is first released in China on 24 October and becomes the highest-grossing film in the country."},{"p":"In which year?","q":"After repeated delays Hero opens in American cinemas on 27 August and tops the North American box office","o":["230 BCE","2004","221 BCE","2002"],"a":1,"w":"2004: After repeated delays Hero opens in American cinemas on 27 August and tops the North American box office."},{"p":"Which came first?","q":"","o":["Jing Ke, sent by Crown Prince Dan of Yan, tries to stab the king of Qin with a dagger hidden in a map and is killed","After repeated delays Hero opens in American cinemas on 27 August and tops the North American box office"],"a":0,"w":"227 BCE: Jing Ke, sent by Crown Prince Dan of Yan, tries to stab the king of Qin with a dagger hidden in a map and is killed · 2004: After repeated delays Hero opens in American cinemas on 27 August and tops the North American box office."},{"p":"In which year?","q":"Hero is first released in China on 24 October and becomes the highest-grossing film in the country","o":["230 BCE","2002","227 BCE","221 BCE"],"a":1,"w":"2002: Hero is first released in China on 24 October and becomes the highest-grossing film in the country."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Wendy Larson, Zhang Yimou: Globalization and the Subject of Culture (Cambria Press, 2017)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

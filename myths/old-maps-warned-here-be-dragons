@@ -79,7 +79,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#claim">The Claim</a></li><li><a href="#verdict">True or False?</a></li><li><a href="#origins">How It Began</a></li><li><a href="#evidence">What the Evidence Shows</a></li><li><a href="#culture">In Culture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -117,6 +117,14 @@
       <div class="ty" data-ty="old-maps-warned-here-be-dragons"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus","o":["1539","2002","1516","1508"],"a":2,"w":"1516: Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus."},{"p":"Which came first?","q":"","o":["Olaus Magnus's Carta Marina fills the northern sea with monsters and labels the Moskstraumen whirlpool as Charybdis","Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus"],"a":1,"w":"1539: Olaus Magnus's Carta Marina fills the northern sea with monsters and labels the Moskstraumen whirlpool as Charybdis · 1516: Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus."},{"p":"In which year?","q":"Olaus Magnus's Carta Marina fills the northern sea with monsters and labels the Moskstraumen whirlpool as Charybdis","o":["1508","1539","2002","1516"],"a":1,"w":"1539: Olaus Magnus's Carta Marina fills the northern sea with monsters and labels the Moskstraumen whirlpool as Charybdis."},{"p":"Which came first?","q":"","o":["Michael Livingston's essay on modern medieval map myths treats the dragons on maps as one of them","Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus"],"a":1,"w":"2002: Michael Livingston's essay on modern medieval map myths treats the dragons on maps as one of them · 1516: Martin Waldseemüller's Carta marina navigatoria shows an elephant-like creature in northern Norway, a walrus."},{"p":"In which year?","q":"Michael Livingston's essay on modern medieval map myths treats the dragons on maps as one of them","o":["1516","1539","2002","1508"],"a":2,"w":"2002: Michael Livingston's essay on modern medieval map myths treats the dragons on maps as one of them."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Chet Van Duzer, Sea Monsters on Medieval and Renaissance Maps (British Library Publishing, 2013)</li>
+        <li>Piero Falchetta, Fra Mauro's World Map (Brepols, 2006)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other myths</p>

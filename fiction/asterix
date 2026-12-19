@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,14 @@
       <div class="ty" data-ty="asterix"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Gaul is made formally into Roman provinces under Augustus","o":["1961","52 BCE","58 BCE","27 BCE"],"a":3,"w":"27 BCE: Gaul is made formally into Roman provinces under Augustus."},{"p":"Which came first?","q":"","o":["Jean-Yves Ferri and Didier Conrad take over the series","Asterix first appears in the magazine Pilote on 29 October"],"a":1,"w":"2013: Jean-Yves Ferri and Didier Conrad take over the series · 1959: Asterix first appears in the magazine Pilote on 29 October."},{"p":"In which year?","q":"Vercingetorix surrenders to Caesar at Alesia","o":["27 BCE","2013","1961","52 BCE"],"a":3,"w":"52 BCE: Vercingetorix surrenders to Caesar at Alesia."},{"p":"Which came first?","q":"","o":["Julius Caesar enters Gaul and begins the Gallic Wars","Goscinny dies and Uderzo continues the series"],"a":0,"w":"58 BCE: Julius Caesar enters Gaul and begins the Gallic Wars · 1977: Goscinny dies and Uderzo continues the series."},{"p":"In which year?","q":"Goscinny dies and Uderzo continues the series","o":["58 BCE","1977","2013","1961"],"a":1,"w":"1977: Goscinny dies and Uderzo continues the series."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Peter Kessler, The Complete Guide to Asterix (The Adventures of Asterix and Obelix) (Distribooks Inc, 1997)</li>
+        <li>Daniel Stein (ed.), Transnational Perspectives on Graphic Narratives: Comics at the Crossroads (A&amp;C Black, 2013)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

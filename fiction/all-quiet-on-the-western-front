@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -110,6 +110,7 @@
       </div>
       <div class="profile-section-block" id="legacy">
         <h2 class="profile-section-title">How It Shaped the Picture</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/treaty-of-versailles"><img src="/images/encyclopedia/treaty-of-versailles.jpg" alt="Treaty of Versailles" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/treaty-of-versailles">Treaty of Versailles</a></figcaption></figure>
         <div class="profile-section-body"><p>The book has been billed by some as 'the greatest war novel of all time'. It is credited with creating a new genre of veterans writing about conflict and with inspiring a wide range of war memoirs and dramatic representations of the war in <a class="enc-link" href="/encyclopedia/theatre">theatre</a> and cinema, in <a class="enc-link" href="/encyclopedia/germany">Germany</a> and in the United Kingdom and the <a class="enc-link" href="/encyclopedia/united-states">United States</a>. The phrase 'all quiet on the Western Front' became a colloquial expression meaning stagnation or lack of visible change in any context.</p><p>Remarque followed it in 1931 with The Road Back, about the surviving characters after the <a class="enc-link" href="/encyclopedia/treaty-of-versailles">Treaty of Versailles</a>, and the two are considered part of a trilogy with Three Comrades of 1936. The novel was filmed three times: by Lewis Milestone in 1930, in a television film by Delbert Mann in 1979 and by Edward Berger in 2022. The 1930 film won two Academy Awards, including Best Picture, and the 2022 film four. Other adaptations include a Classics Illustrated comic of 1952, a song by Elton John and Bernie Taupin on the album Jump Up! of 1982, several audiobooks and a BBC Radio 3 adaptation of 2008.</p></div>
       </div>
 
@@ -121,6 +122,14 @@
       <div class="ty" data-ty="all-quiet-on-the-western-front"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Remarque is sent to the Western Front in June and wounded by shell shrapnel on 31 July","o":["1917","1927","1929","2022"],"a":0,"w":"1917: Remarque is sent to the Western Front in June and wounded by shell shrapnel on 31 July."},{"p":"Which came first?","q":"","o":["Edward Berger's German film adaptation wins four Academy Awards","Remarque writes the novel and at first cannot find a publisher"],"a":1,"w":"2022: Edward Berger's German film adaptation wins four Academy Awards · 1927: Remarque writes the novel and at first cannot find a publisher."},{"p":"In which year?","q":"The novel appears in the Vossische Zeitung from 10 November to 9 December","o":["1933","1917","1918","1928"],"a":3,"w":"1928: The novel appears in the Vossische Zeitung from 10 November to 9 December."},{"p":"Which came first?","q":"","o":["Edward Berger's German film adaptation wins four Academy Awards","Remarque is sent to the Western Front in June and wounded by shell shrapnel on 31 July"],"a":1,"w":"2022: Edward Berger's German film adaptation wins four Academy Awards · 1917: Remarque is sent to the Western Front in June and wounded by shell shrapnel on 31 July."},{"p":"In which year?","q":"Remarque writes the novel and at first cannot find a publisher","o":["1933","1928","1927","1918"],"a":2,"w":"1927: Remarque writes the novel and at first cannot find a publisher."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Harold Bloom, Erich Maria Remarque's All Quiet on the Western Front (Infobase, 2009)</li>
+        <li>Hans Wagner, Understanding Erich Maria Remarque (University of South Carolina Press, 1991)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

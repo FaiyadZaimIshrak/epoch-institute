@@ -76,7 +76,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#sources">Where the Stories Come From</a></li><li><a href="#cosmos">Creation and the Cosmos</a></li><li><a href="#pantheon">The Gods</a></li><li><a href="#heroes">Demigods, Heroes and Other Beings</a></li><li><a href="#stories">The Great Stories</a></li><li><a href="#legacy">Worship and Legacy</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -103,6 +103,7 @@
       </div>
       <div class="profile-section-block" id="stories">
         <h2 class="profile-section-title">The Great Stories</h2>
+        <figure class="profile-section-fig"><a href="/encyclopedia/ekpe"><img src="/images/encyclopedia/ekpe.jpg" alt="Ekpe" loading="lazy" width="240"></a><figcaption><a href="/encyclopedia/ekpe">Ekpe</a></figcaption></figure>
         <div class="profile-section-body"><p>In the <a class="enc-link" href="/encyclopedia/efik">Efik</a> creation story, Abasi forbade the first humans to grow their own food or have children, and called them to dine in the heavens whenever a bell rang. The woman planted crops, the couple slept together and the woman bore a son and later a daughter. When the man came alone and lied about his wife, Abasi told Atai the laws were broken. Atai replied that humans would never forget Abasi and sent death into the world.</p><p>The Efik tell several stories of the <a class="enc-link" href="/encyclopedia/ekpe">Ekpe society</a>. In one, recorded by Donald Simmons in 1958, an Efut woman named Ata Iroko found the mbɔkɔ, an instrument that roars like a leopard, and took it home; the town chiefs had her killed so that no woman would know its secret. In another, Asibong Ekondo found Ekpe floating on the river. The Balondo of <a class="enc-link" href="/encyclopedia/cameroon">Cameroon</a> tell that women caught a giant fish whose head growled, and the men then took it from them. In a tale told to Talbot, the python Kukubarakpa bridged a creek to save a defeated army and drowned the pursuers, and the people descended from those saved do not kill or eat pythons.</p><p>The Dogon say that the first ancestor to die did so in the form of a snake, and that the Dogon then carved the first mask as a support for the nyama, the life force released by death. They also say the first blacksmith came down from the heavens to bring fire, iron and seeds. The <a class="enc-link" href="/encyclopedia/igbo-people">Igbo</a> tell that a neglected deity may call for a mbari house to be built.</p></div>
       </div>
       <div class="profile-section-block" id="legacy">
@@ -118,6 +119,16 @@
       <div class="ty" data-ty="other-west-african-mythologies"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Marcel Griaule publishes the Dogon account given by Ogotemmeli, Dieu d'eau","o":["1969","1867","1948","1967"],"a":2,"w":"1948: Marcel Griaule publishes the Dogon account given by Ogotemmeli, Dieu d'eau."},{"p":"Which came first?","q":"","o":["The first Christian missionaries reach the Efik from Jamaica","Marcel Griaule publishes the Dogon account given by Ogotemmeli, Dieu d'eau"],"a":0,"w":"1846: The first Christian missionaries reach the Efik from Jamaica · 1948: Marcel Griaule publishes the Dogon account given by Ogotemmeli, Dieu d'eau."},{"p":"In which year?","q":"The first Christian missionaries reach the Efik from Jamaica","o":["1969","1846","1967","1867"],"a":1,"w":"1846: The first Christian missionaries reach the Efik from Jamaica."},{"p":"Which came first?","q":"","o":["The first Christian missionaries reach the Efik from Jamaica","The Serer king of Sine defeats the Muslim leader Maba Diakhou Bâ at Fandane-Thiouthioune"],"a":0,"w":"1846: The first Christian missionaries reach the Efik from Jamaica · 1867: The Serer king of Sine defeats the Muslim leader Maba Diakhou Bâ at Fandane-Thiouthioune."},{"p":"In which year?","q":"The funeral rites of Maad a Sinig Mahecor Joof, last king of Sine, are held on 8 March","o":["1867","1969","1846","1948"],"a":1,"w":"1969: The funeral rites of Maad a Sinig Mahecor Joof, last king of Sine, are held on 8 March."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Timothy R. Landry, Vodún: Secrecy and the Search for Divine Power (University of Pennsylvania Press, 2019)</li>
+        <li>Diana Rush, Vodun in Coastal Bénin: Unfinished, Open-Ended, Global (Vanderbilt University Press, 2017)</li>
+        <li>Melville J. Herskovits, Dahomean Narrative: A Cross-Cultural Analysis (Northwestern University Press, 1958)</li>
+        <li>Birgit Meyer, Translating the Devil: Religion and Modernity among the Ewe in Ghana (Edinburgh University Press, 1999)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other mythologys</p>

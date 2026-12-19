@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,13 @@
       <div class="ty" data-ty="glory-1989-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Abraham Lincoln issues the Emancipation Proclamation on 1 January, which authorises the recruitment of African Americans for the Union Army","o":["1989","1863","1990","2025"],"a":1,"w":"1863: Abraham Lincoln issues the Emancipation Proclamation on 1 January, which authorises the recruitment of African Americans for the Union Army."},{"p":"Which came first?","q":"","o":["The 54th Massachusetts begins recruiting in February under Colonel Robert Gould Shaw and assaults Fort Wagner on 18 July, where Shaw is killed","The film opens widely on 16 February; Denzel Washington wins the Academy Award for Best Supporting Actor"],"a":0,"w":"1863: The 54th Massachusetts begins recruiting in February under Colonel Robert Gould Shaw and assaults Fort Wagner on 18 July, where Shaw is killed · 1990: The film opens widely on 16 February; Denzel Washington wins the Academy Award for Best Supporting Actor."},{"p":"In which year?","q":"Congress enacts equal pay for the regiment's men on 16 June after a year-long pay dispute","o":["1989","1864","1863","2025"],"a":1,"w":"1864: Congress enacts equal pay for the regiment's men on 16 June after a year-long pay dispute."},{"p":"Which came first?","q":"","o":["Augustus Saint-Gaudens begins the Shaw Memorial on Boston Common, unveiled in 1897","The Library of Congress selects Glory for preservation in the National Film Registry"],"a":0,"w":"1884: Augustus Saint-Gaudens begins the Shaw Memorial on Boston Common, unveiled in 1897 · 2025: The Library of Congress selects Glory for preservation in the National Film Registry."},{"p":"In which year?","q":"The 54th Massachusetts begins recruiting in February under Colonel Robert Gould Shaw and assaults Fort Wagner on 18 July, where Shaw is killed","o":["1864","1989","1863","2025"],"a":2,"w":"1863: The 54th Massachusetts begins recruiting in February under Colonel Robert Gould Shaw and assaults Fort Wagner on 18 July, where Shaw is killed."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Peter Burchard, One Gallant Rush: Robert Gould Shaw and His Brave Black Regiment (St. Martin's Press, 1990)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

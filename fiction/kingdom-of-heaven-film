@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -122,6 +122,15 @@
       <div class="ty" data-ty="kingdom-of-heaven-film"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"Kingdom of Heaven is released on 6 May by 20th Century Fox","o":["1187","1177","2005","2006"],"a":2,"w":"2005: Kingdom of Heaven is released on 6 May by 20th Century Fox."},{"p":"Which came first?","q":"","o":["Saladin destroys the Crusader army at Hattin on 4 July","Kingdom of Heaven is released on 6 May by 20th Century Fox"],"a":0,"w":"1187: Saladin destroys the Crusader army at Hattin on 4 July · 2005: Kingdom of Heaven is released on 6 May by 20th Century Fox."},{"p":"In which year?","q":"Ridley Scott's director's cut is shown on 23 December","o":["2005","1187","1192","1177"],"a":0,"w":"2005: Ridley Scott's director's cut is shown on 23 December."},{"p":"Which came first?","q":"","o":["Kingdom of Heaven is released on 6 May by 20th Century Fox","Baldwin IV of Jerusalem defeats Saladin at the Battle of Montgisard"],"a":1,"w":"2005: Kingdom of Heaven is released on 6 May by 20th Century Fox · 1177: Baldwin IV of Jerusalem defeats Saladin at the Battle of Montgisard."},{"p":"In which year?","q":"Baldwin IV of Jerusalem defeats Saladin at the Battle of Montgisard","o":["1187","2005","1177","1192"],"a":2,"w":"1177: Baldwin IV of Jerusalem defeats Saladin at the Battle of Montgisard."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>J. Lewis Smith, Kingdom of Heaven: The Ridley Scott Film and the History Behind the Story (Newmarket Press, 2005)</li>
+        <li>Ridley Scott, Kingdom of Heaven: The Making of the Ridley Scott Epic (Newmarket Press, 2005)</li>
+        <li>Bernard Hamilton, The Leper King and his Heirs: Baldwin IV and the Crusader Kingdom of Jerusalem (Cambridge University Press, 2005)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>

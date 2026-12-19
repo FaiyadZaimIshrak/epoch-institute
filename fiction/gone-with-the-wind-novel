@@ -77,7 +77,7 @@
 
     <nav class="empire-toc" aria-label="On this page">
       <p class="empire-toc-title">On this page</p>
-      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li></ul>
+      <ul><li><a href="#at-a-glance">At a glance</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#story">The Story</a></li><li><a href="#history">The History Behind It</a></li><li><a href="#facts">Fact &amp; Fiction</a></li><li><a href="#making">Making It</a></li><li><a href="#reception">Reception</a></li><li><a href="#legacy">How It Shaped the Picture</a></li><li><a href="#summary">Summary</a></li><li><a href="#test-yourself">Test yourself</a></li><li><a href="#detail-references">References</a></li></ul>
     </nav>
 
     <section class="rise-fall" id="timeline" aria-labelledby="timeline-title">
@@ -121,6 +121,17 @@
       <div class="ty" data-ty="gone-with-the-wind-novel"><p class="ty-loading">The questions open here once the page has loaded.</p></div>
       <script type="application/json" class="ty-data">[{"p":"In which year?","q":"The book is banned from English classrooms in Anaheim, California","o":["1978","1936","1865","1861"],"a":0,"w":"1978: The book is banned from English classrooms in Anaheim, California."},{"p":"Which came first?","q":"","o":["Lee surrenders to Grant at Appomattox Court House on 9 April","The novel is adapted into a film that wins the Academy Award for Best Picture"],"a":0,"w":"1865: Lee surrenders to Grant at Appomattox Court House on 9 April · 1939: The novel is adapted into a film that wins the Academy Award for Best Picture."},{"p":"In which year?","q":"Lee surrenders to Grant at Appomattox Court House on 9 April","o":["1865","1864","1926","1978"],"a":0,"w":"1865: Lee surrenders to Grant at Appomattox Court House on 9 April."},{"p":"Which came first?","q":"","o":["Lee surrenders to Grant at Appomattox Court House on 9 April","Macmillan publishes Gone with the Wind in June; about a million copies are sold by the end of December"],"a":0,"w":"1865: Lee surrenders to Grant at Appomattox Court House on 9 April · 1936: Macmillan publishes Gone with the Wind in June; about a million copies are sold by the end of December."},{"p":"In which year?","q":"Margaret Mitchell begins writing the novel while recovering from an injury","o":["1926","1861","1865","1937"],"a":0,"w":"1926: Margaret Mitchell begins writing the novel while recovering from an injury."}]</script>
     </section>
+
+    <div id="detail-references" class="profile-references">
+      <p class="profile-references-title">References</p>
+      <ul class="profile-references-list">
+        <li>Anne Edwards, Road to Tara: The Life of Margaret Mitchell (Ticknor &amp; Fields, 1983)</li>
+        <li>Darden Asbury Pyron (ed.), Recasting: gone with the wind in American culture (Univ. Presses of Florida, 1984)</li>
+        <li>Jennifer W. Dickey, A Tough Little Patch of History: Gone with the Wind and the Politics of Memory (University of Arkansas Press, 2014)</li>
+        <li>Molly Haskell, Frankly My Dear: Gone with the Wind Revisited (Yale University Press, 2010)</li>
+        <li>Darden Asbury Pyron, Southern Daughter: The Life of Margaret Mitchell and the Making of Gone with the Wind (Hill Street Press, 1991)</li>
+      </ul>
+    </div>
 
     <section class="related-empires" aria-labelledby="related-title">
       <p class="profile-references-title" id="related-title">Other works</p>
