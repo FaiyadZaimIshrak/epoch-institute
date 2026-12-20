@@ -126,7 +126,7 @@ Kingdom of Ife	foundation	-
 Kingdom of Ife	socioeconomy	-
 Kingdom of Ife	military	-
 Kingdom of Ife	governance	-
-Kingdom of Ife	impact	-
+Kingdom of Ife	impact	oranmiyan
 Kingdom of Ife	decline	-
 Kingdom of Ife	summary	glassmaking
 Derg	foundation	mengistu-haile-mariam
@@ -723,7 +723,7 @@ Clovis culture	beliefs	-
 Clovis culture	arts	-
 Clovis culture	exchange	-
 Clovis culture	legacy	-
-Paracas culture	origins	-
+Paracas culture	origins	chavin-de-huantar
 Paracas culture	society	-
 Paracas culture	beliefs	-
 Paracas culture	arts	-
@@ -747,10 +747,10 @@ Cucuteni–Trypillia culture	beliefs	-
 Cucuteni–Trypillia culture	arts	-
 Cucuteni–Trypillia culture	exchange	kurgan
 Cucuteni–Trypillia culture	legacy	-
-Nuragic civilisation	origins	-
+Nuragic civilisation	origins	nuraghe
 Nuragic civilisation	society	-
 Nuragic civilisation	beliefs	-
-Nuragic civilisation	arts	-
+Nuragic civilisation	arts	nuragic-bronze-statuettes
 Nuragic civilisation	exchange	sea-peoples
 Nuragic civilisation	legacy	mercenary-war
 Iberians	origins	-
@@ -822,9 +822,9 @@ Slavic paganism	community	svantevit
 Slavic paganism	legacy	-
 Mithraism	origins	mount-nemrut
 Mithraism	beliefs	mithra
-Mithraism	texts	-
+Mithraism	texts	helios
 Mithraism	spread	-
-Mithraism	community	-
+Mithraism	community	ostia-antica
 Mithraism	legacy	-
 Tengrism	origins	xiongnu-empire
 Tengrism	beliefs	-
@@ -850,7 +850,7 @@ Druze faith	texts	-
 Druze faith	spread	chouf
 Druze faith	community	-
 Druze faith	legacy	sultan-al-atrash
-Yazidism	origins	-
+Yazidism	origins	sheikh-adi-ibn-musafir
 Yazidism	beliefs	yazidis
 Yazidism	texts	-
 Yazidism	spread	sinjar
@@ -861,7 +861,7 @@ Haitian Vodou	beliefs	-
 Haitian Vodou	texts	-
 Haitian Vodou	spread	haitian-revolution
 Haitian Vodou	community	-
-Haitian Vodou	legacy	-
+Haitian Vodou	legacy	francois-duvalier
 Pali	origins	ashoka
 Pali	structure	mongkut
 Pali	speakers	anuradhapura
@@ -903,10 +903,10 @@ Ottoman Turkish	literature	tanzimat
 Ottoman Turkish	change	mustafa-kemal-ataturk
 Ottoman Turkish	legacy	-
 Middle Persian	origins	kaba-ye-zartosht
-Middle Persian	structure	-
+Middle Persian	structure	mani
 Middle Persian	speakers	shapur-i
 Middle Persian	literature	-
-Middle Persian	change	-
+Middle Persian	change	avesta
 Middle Persian	legacy	-
 Old Church Slavonic	origins	thessaloniki
 Old Church Slavonic	structure	-
@@ -942,7 +942,7 @@ Ge'ez	speakers	kaleb
 Ge'ez	literature	kebra-nagast
 Ge'ez	change	amda-seyon-i
 Ge'ez	legacy	tewodros-ii
-Hawaiian	origins	-
+Hawaiian	origins	james-cook
 Hawaiian	structure	-
 Hawaiian	speakers	native-hawaiians
 Hawaiian	literature	kamehameha-iii
@@ -961,7 +961,7 @@ Counter-Reformation	events	philip-ii-of-spain
 Counter-Reformation	people	ignatius-of-loyola
 Counter-Reformation	outcomes	galileo-galilei
 Counter-Reformation	legacy	gian-lorenzo-bernini
-Chartism	background	-
+Chartism	background	william-lovett
 Chartism	aims	-
 Chartism	events	-
 Chartism	people	robert-owen
@@ -1036,8 +1036,8 @@ Non-Aligned Movement	legacy	-
 Harlem Renaissance	background	-
 Harlem Renaissance	aims	w-e-b-du-bois
 Harlem Renaissance	events	great-depression
-Harlem Renaissance	people	-
-Harlem Renaissance	outcomes	-
+Harlem Renaissance	people	alain-leroy-locke
+Harlem Renaissance	outcomes	george-gershwin
 Harlem Renaissance	legacy	-
 Négritude	background	toussaint-louverture
 Négritude	aims	-
@@ -1529,7 +1529,7 @@ Rumi	rise	-
 Rumi	deeds	masnavi
 Rumi	opponents	-
 Rumi	last	-
-Rumi	legacy	-
+Rumi	legacy	mustafa-kemal-ataturk
 Hannibal	early	hamilcar-barca
 Hannibal	rise	-
 Hannibal	deeds	battle-of-cannae
@@ -1538,7 +1538,7 @@ Hannibal	last	scipio-africanus
 Hannibal	legacy	libyssa
 Haile Selassie	early	menelik-ii
 Haile Selassie	rise	iyasu-v
-Haile Selassie	deeds	-
+Haile Selassie	deeds	1931-constitution-of-ethiopia
 Haile Selassie	opponents	-
 Haile Selassie	last	-
 Haile Selassie	legacy	-
@@ -2229,7 +2229,7 @@ Emirate of Sicily	socioeconomy	ibn-hawqal
 Emirate of Sicily	military	roger-i-of-sicily
 Emirate of Sicily	governance	-
 Emirate of Sicily	impact	-
-Emirate of Sicily	decline	-
+Emirate of Sicily	decline	frederick-ii-holy-roman-emperor
 Free State of Prussia	foundation	friedrich-ebert
 Free State of Prussia	socioeconomy	-
 Free State of Prussia	military	kapp-putsch
@@ -2560,10 +2560,10 @@ Tartessos	exchange	tin
 Tartessos	legacy	hebrew-bible
 Zapotec civilisation	origins	san-jose-mogote
 Zapotec civilisation	society	-
-Zapotec civilisation	beliefs	-
+Zapotec civilisation	beliefs	quetzalcoatl
 Zapotec civilisation	arts	-
 Zapotec civilisation	exchange	guiengola
-Zapotec civilisation	legacy	-
+Zapotec civilisation	legacy	hernan-cortes
 The Tale of Genji	origins	murasaki-shikibu
 The Tale of Genji	content	-
 The Tale of Genji	making	-
@@ -4726,3 +4726,67 @@ Turkic and Mongol mythology	stories	secret-history-of-the-mongols
 Vietnamese mythology	pantheon	lac-long-quan
 Vodou and Afro-Caribbean religions	stories	jean-jacques-dessalines
 Yoruba mythology	pantheon	yemoja
+# Thin sections (20 Dec 2026): profiles with pictures in fewer than three sections; proposed per section (fix1/s5/propose5.js),
+# two rounds on sheets; the rows of sections already pictured are listed too, as a profile's rows replace all its sections.
+Bahá'í Faith	origins	shiraz
+Bahá'í Faith	community	haifa
+Bahá'í Faith	texts	shoghi-effendi
+Bahá'í Faith	spread	universal-house-of-justice
+Ban Chiang culture	origins	ban-chiang
+Battle of Boyacá	aftermath	francisco-de-paula-santander
+Battle of Guandu	course	liu-bei
+Battle of Karbala	aftermath	al-mukhtar-al-thaqafi
+Battle of Kohima	legacy	indian-army
+Battle of Magnesia	course	antiochus-iii-the-great
+Battle of Magnesia	forces	eumenes-ii
+Battle of Manzikert	course	varangian-guard
+Battle of Mohács	course	janissaries
+Battle of Nagashino	forces	tokugawa-ieyasu
+Battle of Oriskany	background	fort-niagara
+Battle of Raphia	course	antiochus-iii-the-great
+Battle of Sedan (1870)	aftermath	bergpark-wilhelmshohe
+Battle of Tarawa	forces	attack-on-pearl-harbor
+Battle of Uhud	course	hamza-ibn-abd-al-muttalib
+Battle of Uhud	aftermath	amr-ibn-al-as
+Battle of the Pyramids	background	mamluk
+Battles of Khalkhin Gol	forces	kwantung-army
+Battles of Lexington and Concord	aftermath	second-continental-congress
+Cahokia	foundation	monks-mound
+Cahokia	decline	mississippi-river
+Cahokia	impact	spiro-mounds
+Candomblé	beliefs	shango
+Dong Son culture	legacy	dong-son-drum
+Dos Pilas	impact	naranjo
+Dresden Codex	content	chaac
+Fall of Singapore	background	attack-on-pearl-harbor
+First Battle of the Marne	legacy	schlieffen-plan
+Hittite religion	beliefs	tarhunt
+Hittite religion	spread	sauska
+Ishtar Gate	content	marduk
+Ishtar Gate	making	inanna
+Journey to the West	content	sun-wukong
+Journey to the West	reception	tang-sanzang
+Juche	ideas	kim-jong-il
+Liberty Leading the People	story	french-revolution
+Liberty Leading the People	reception	june-rebellion
+Liberty Leading the People	legacy	victor-hugo
+Macbeth	legacy	giuseppe-verdi
+Manikarnika (2019 film)	legacy	subhas-chandra-bose
+Maya religion	beliefs	itzamna
+Oxus civilisation	society	altyndepe
+Oxus civilisation	beliefs	gonur-depe
+Santería	beliefs	shango
+South Indian megalithic culture	exchange	ashoka
+The Coronation of Napoleon	facts	notre-dame-de-paris
+The Coronation of Napoleon	reception	palace-of-versailles
+The Coronation of Napoleon	legacy	jacques-louis-david
+The Raft of the Medusa	reception	louis-xviii
+The Raft of the Medusa	legacy	liberty-leading-the-people
+The Third of May 1808	legacy	edouard-manet
+Thule people	legacy	umiak
+Tulunid emirate	foundation	al-mamun
+Water Margin	facts	song-jiang
+Water Margin	reception	chongzhen-emperor
+Yaxchilan	impact	vision-serpent
+Zulu (1964 film)	legacy	john-chard
+Zulu people	society	theophilus-shepstone
