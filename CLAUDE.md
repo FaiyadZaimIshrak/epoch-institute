@@ -5055,6 +5055,73 @@ step and a later card, content by preference and level, a search field in the he
 - **The header's search field:** from 1720 px (never in Kids mode) #nav-search-btn is a field to press, "Search people,
   places, events" with the / key shown; the round button below that width. It opens the same search.
 
+## The torchlit wall (20 Dec 2026; wall.js, wall-data.js)
+After the soft round the owner wrote "did you even change anything in the design?" and then: "I want a cool design and
+interaction gimmick in the background that is relevant to history". Three interactive previews (a torchlit wall of
+inscriptions, a mosaic floor, manuscript vines; work folder %LOCALAPPDATA%\epoch-tools\look3, gallery in
+Documents\epoch-preview\look3) were shown; the owner took the wall: "Yes, I like this idea. But the execution must be
+perfect. And, there should be diversity in what is being shown in the background. And the text should not overlap with
+the website text content."
+- **What it is:** in the empty margins of a page stand carvings: real inscriptions in some forty scripts, and line
+  drawings of monuments, instruments, ships, number systems and geometry (83 in all, eight kinds). They are faint until
+  the pointer, which carries a warm light, comes within 250 px: then they glow (nearer parts brighter), a caption says
+  what each is, and a click opens its page. Before the pointer has moved the light rests on one carving in view; over
+  the page's own column the light dims; a click on bare margin sends a ring of light across the wall; sparks rise in
+  the dark theme. Each page has its own wall (seeded by its address and width); no carving twice on a page, kinds
+  alternate, a script just shown is not shown again at once.
+- **Where:** only with a mouse ((hover: hover) and (pointer: fine)) on a window of 1180 px or more, after load and an
+  idle moment (shared-nav.js wallCan, loadWall, initWall; WALL_SRC). Never in Kids mode, under reduced motion or
+  Save-Data, in the high-contrast look, in print, or on the tool pages (games, quiz, atlas, timeline, write,
+  flashcards, race, inventions, explorer, connections, faiths, compare, governance, journeys, kids): there the files
+  are not even asked for. The Display panel's "Torchlit wall" switches it off (localStorage epoch-wall 'off').
+  Phones have no free margin and get nothing.
+- **The rule, kept four ways** (wall.js): nothing of the wall may stand on or behind anything the page shows.
+  1. scan() reads everything the page shows, in page coordinates: text (a wide block by its lines), pictures,
+     controls, tables, any box with a ground, a shadow or a rule; a sticky element owns the whole column it travels;
+     fixed bars are kept apart.
+  2. place() puts a carving and its caption only where the whole box is clear of all of it by a margin (26 px
+     sideways, 18 px up and down, 36 px from the page's column), inside a band of 430 px beside the column.
+  3. Before a carving is first lit, verify() asks the browser (elementFromPoint at 25 points) what lies under it; if
+     anything of the page's does, the carving is given up until the next layout.
+  4. A ResizeObserver hides the wall at once when the page changes height or width and lays it out again; a
+     MutationObserver lays it out again quietly when something new reaches into a margin without a change of height.
+  The carvings are elements in page coordinates (an absolutely placed, contained .wall at the end of body), so they
+  scroll with the page exactly; only the light (a fixed element moved by transform) follows the pointer. Captions are
+  CSS content (data-l, data-d), so Find in page and screen readers never meet them; the links are aria-hidden with
+  tabindex -1. The styles are in wall.js itself (no rule in shared.css but the switch's). Colours are the look's own
+  gold (--gold-light-rgb), so every look and both themes are served. With consent a press sends wall_click
+  (/privacy names it and the stored switch).
+- **The data:** scripts/wall.tsv (the editor's: id, kind, source, options, label, what it says, the page it opens).
+  - `scribe:<language>:<script>:<n>`: a sample of Write in Ancient Scripts, converted by scribe.js itself in Node,
+    never typed; its caption follows the sample's own.
+  - `cps:<font>:<code points>`: letters by code point; `make-wall.js --names` prints every Unicode name: read them.
+  - `draw:<name>`: a drawing of scripts/tools/wall-draw.js (made in code: the labyrinth from its seed, the triple
+    spiral, the Parthenon's eight columns, El Castillo's nine terraces …).
+  - Every caption rests on the page the carving opens (or on the sample's caption); the tool stops on a missing page.
+- **scripts/tools/make-wall.js** [--names] [--sheet=<file.html>] [--check] bakes the writing into outlines, so no reader
+  needs a font: fontkit and the Noto fonts (SIL OFL) live OUTSIDE the repository in %LOCALAPPDATA%\epoch-tools\wall
+  (EPOCH_WALL: node_modules/fontkit, fonts/*.ttf from github.com/google/fonts). It writes /wall-data.js (WALL_DATA
+  {u, k, i}: 191 KB, 61 KB compressed; paths in whole units of a fifth of a pixel) and stamps WALL_DATA_SRC in wall.js
+  and WALL_SRC in shared-nav.js: run it after any change to wall.js, the list or the drawings.
+  - `--stamps` (needs no fonts; check-site.ps1 runs it, and the test has the same check) fails when either address is
+    not the hash of its file as it stands: both files are kept a year by their ?v=, so a forgotten run would leave
+    readers with the old file. The hash is taken with LF line ends, as the files are committed.
+  - Hieroglyphs are set in groups as the carvers did (two low signs one over the other) and a cartouche is drawn
+    round a name; Chinese and Korean run top to bottom; long texts are broken at their own word dividers.
+  - --sheet writes a contact sheet with every carving beside the same words set by the browser in the same font: read
+    it after any change (shot.js in the work folder photographs it). All 83 matched.
+  - fontkit cannot shape two fonts ("Not a fixed size"): Mongolian was dropped (its letters must join); Coptic
+    capitals are set sign by sign, which is right for them. No Noto Phaistos font exists: the signs are in Symbols 2.
+  - Left out for want of a page to open: Ogham, the Royal Game of Ur, senet, the Nebra disc, hand stencils.
+- **Measured** (the work folder's perf.js, CPU slowed four times): a layout takes 10 to 40 ms in idle time; frames while
+  the pointer sweeps a margin stay at the screen's rate (95th percentile 21 ms or less).
+- **scripts/tests/wall.js** (39 checks): on 30 pages at 1366, 1536 and 1920 px it reads every line of text, picture,
+  control and box by its own means on every screen of the page and finds no carving touching any; the page is no wider
+  or longer; the light, the caption, the click, the ring; CLS 0; a page that grows and shrinks; the switch; Kids mode;
+  reduced motion, phones, narrow windows, the contrast look and the tool pages ask for no file; the other looks.
+- A new carving: a line in wall.tsv with a page that says what the caption says, make-wall.js --names --sheet, read
+  the sheet, run the test. Never a contested symbol, a sacred likeness, or a caption from memory.
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).

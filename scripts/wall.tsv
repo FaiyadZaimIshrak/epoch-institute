@@ -1,0 +1,94 @@
+# The torchlit wall (wall.js): what is carved on it. Read by scripts/tools/make-wall.js, which writes wall-data.js.
+# id	kind	source	options	label	what it says or shows	the page it opens
+#   source  scribe:<language file>:<script id>:<sample number>  a sample of Write in Ancient Scripts, converted by
+#                                                               scribe.js itself (never typed here)
+#           cps:<font>:<hex code points, a space as 20>          letters by their Unicode code points (the tool prints
+#                                                               every name with --names: read them)
+#           text:<font>:<words>                                  Latin letters
+#           draw:<name>                                          a drawing of scripts/tools/wall-draw.js
+#   options em=<size in px>, rows=<lines>, vert (top to bottom), cols=<columns of a vertical text>, caps, cart (a
+#           cartouche round it), w=<natural width of a drawing>
+# Every line's words rest on the page it opens, or on the sample's own caption in data/scribe.
+persian-db1	writing	scribe:persian:oldpersian:0	em=27,rows=4	Old Persian cuneiform	“I am Darius, the great king”: the first words of the Behistun inscription, about 520 BCE	/work/behistun-inscription
+persian-kings	writing	scribe:persian:oldpersian:1	em=21,rows=2	Old Persian cuneiform	“King of kings”, a title of the Achaemenid rulers	/write#persian
+sumer-lugal	writing	scribe:sumerian:cuneiform:0	em=58	Sumerian cuneiform	Lugal: “king”, literally “big man”	/write#sumerian
+sumer-egal	writing	scribe:sumerian:cuneiform:1	em=46	Sumerian cuneiform	Egal: “palace”, literally “big house”	/write#sumerian
+sumer-enlil	writing	scribe:sumerian:cuneiform:3	em=42	Sumerian cuneiform	The name of Enlil, the chief god of Sumer. The sign for a god stands first	/god/enlil
+sumer-dubsar	writing	scribe:sumerian:cuneiform:4	em=46	Sumerian cuneiform	Dubsar: “scribe”, literally “tablet writer”	/write#sumerian
+akkad-law	writing	scribe:akkadian:cuneiform:0	em=40,rows=2	Akkadian cuneiform	“If a man …”: how the laws of Hammurabi begin, about 1754 BCE	/work/code-of-hammurabi
+akkad-marduk	writing	scribe:akkadian:cuneiform:2	em=42	Akkadian cuneiform	The name of Marduk, the god of Babylon	/god/marduk
+egypt-wish	writing	scribe:ancient-egyptian:hieroglyphs:0	em=44	Egyptian hieroglyphs	“Life, prosperity, health”: the wish written after the king’s name	/write#ancient-egyptian
+egypt-cleopatra	writing	scribe:ancient-egyptian:hieroglyphs:1	em=26,cart	Egyptian hieroglyphs	Cleopatra, in her cartouche as carved in the Ptolemaic age	/life/cleopatra
+egypt-god	writing	scribe:ancient-egyptian:hieroglyphs:2	em=50	Egyptian hieroglyphs	“The good god”, a title of the king	/write#ancient-egyptian
+greek-know	writing	scribe:ancient-greek:greek:0	em=25,caps,rows=2	Greek	“Know thyself”: inscribed at the temple of Apollo at Delphi	/write#ancient-greek
+greek-flows	writing	scribe:ancient-greek:greek:1	em=25,caps,rows=2	Greek	“Everything flows”: a saying ascribed to Heraclitus	/write#ancient-greek
+linb-knossos	writing	scribe:ancient-greek:linearb:0	em=42	Linear B	Ko-no-so: Knossos, the palace of Crete	/empire/knossos
+linb-wanax	writing	scribe:ancient-greek:linearb:1	em=42	Linear B	Wa-na-ka: wanax, “the king”	/write#ancient-greek
+linb-athana	writing	scribe:ancient-greek:linearb:2	em=36,rows=2	Linear B	“To the Mistress of Athana”: an offering on a tablet from Knossos	/write#ancient-greek
+arabic-nights	writing	scribe:arabic:arabic:2	em=38,rows=2	Arabic	Alf layla wa-layla: “A Thousand and One Nights”	/work/one-thousand-and-one-nights
+arabic-light	writing	scribe:arabic:arabic:1	em=42	Arabic	“Knowledge is light”: a proverb	/write#arabic
+aramaic-wall	writing	scribe:aramaic:imperial:0	em=32,rows=2	Imperial Aramaic	“Mene, mene, tekel, upharsin”: the writing on the wall at Belshazzar’s feast	/write#aramaic
+syriac-peace	writing	scribe:aramaic:syriac:0	em=44	Syriac	Shlama: “peace”, the Syriac greeting	/write#aramaic
+chinese-learn	writing	scribe:classical-chinese:han:0	em=32,vert	Classical Chinese	“To learn, and in due time to practise it”: the first words of the Analects of Confucius	/work/analects
+chinese-way	writing	scribe:classical-chinese:han:1	em=30,vert	Classical Chinese	“The Way that can be spoken of is not the constant Way”: the first words of the Daodejing	/work/tao-te-ching
+chinese-rule	writing	scribe:classical-chinese:han:2	em=30,vert,cols=2	Classical Chinese	“What you do not wish for yourself, do not do to others”: Analects 15.24	/work/analects
+chinese-tianxia	writing	scribe:classical-chinese:han:3	em=44,vert	Classical Chinese	Tianxia: “all under heaven”, the world	/write#classical-chinese
+hebrew-beginning	writing	scribe:hebrew:square:3	em=42	Hebrew	Bereshit: “in the beginning”, the first word of the Bible	/work/hebrew-bible
+hebrew-siloam	writing	scribe:hebrew:paleo:0	em=30,rows=2	Paleo-Hebrew	“And this was the matter of the tunnel”: the Siloam inscription, cut in Jerusalem around 700 BCE	/write#hebrew
+norse-jelling	writing	scribe:old-norse:long:0	em=27,rows=5	Runes	“King Harald ordered these monuments made in memory of Gorm, his father”: the larger Jelling stone, about 965	/write#old-norse
+norse-thor	writing	scribe:old-norse:long:1	em=30,rows=2	Runes	“Thor, hallow these runes!”: the Glavendrup stone on Funen	/write#old-norse
+turkic-bilge	writing	scribe:old-turkic:orkhon:0	em=27,rows=5	Old Turkic	“I, the heaven-like and heaven-born Turkic Bilge Kagan, took the throne at this time”: the Kül Tigin inscription, 732	/write#old-turkic
+turkic-tengri	writing	scribe:old-turkic:orkhon:2	em=46	Old Turkic	Teŋri: Heaven, the sky god of the Turks	/religion/tengrism
+persian-reed	writing	scribe:persian:perso:0	em=40	Persian	“Listen to the reed”: the first words of Rumi’s Masnavi	/life/rumi
+persian-shahnameh	writing	scribe:persian:perso:1	em=44	Persian	Shāhnāme: the “Book of Kings”, Ferdowsi’s epic of about 1010	/work/shahnameh
+sanskrit-truth	writing	scribe:sanskrit:devanagari:0	em=34,rows=2	Sanskrit in Devanagari	“Truth alone triumphs”: from the Mundaka Upanishad	/work/upanishads
+brahmi-truth	writing	scribe:sanskrit:brahmi:0	em=34,rows=2	Sanskrit in Brahmi	“Truth alone triumphs”, in the letters of Ashoka’s age	/write#sanskrit
+sanskrit-family	writing	scribe:sanskrit:devanagari:1	em=32,rows=2	Sanskrit in Devanagari	“The world is one family”: Maha Upanishad	/write#sanskrit
+phoenician-abc	writing	cps:phoenician:10900 10901 10902 10903	em=44	Phoenician	Alf, bet, gaml, delt: the first letters of the alphabet, read from right to left	/encyclopedia/phoenician-alphabet
+runes-futhark	writing	cps:runic:16A0 16A2 16A6 16A8 16B1 16B2	em=44	Runes	F, u, þ, a, r, k: the first six runes, which give the futhark its name	/encyclopedia/runes
+ugarit-abc	writing	cps:ugaritic:10380 10381 10382 10383 10384 10385 10386 10387 10388 10389 20 1038A 1038B 1038C 1038D 1038E 1038F 10390 10391 10392 10393 20 10394 10395 10396 10397 10398 10399 1039A 1039B 1039C 1039D	em=26,rows=3	The alphabet of Ugarit	Thirty letters pressed into clay, around 1400 BCE	/encyclopedia/ugarit
+cherokee-name	writing	cps:cherokee:13E3 13B3 13A9	em=48	Cherokee	Tsa-la-gi: “Cherokee”, in the syllabary Sequoyah completed in the early 1820s	/encyclopedia/cherokee-syllabary
+hangul-name	writing	cps:kr:D6C8 BBFC C815 C74C	em=36,vert	Korean	Hunminjeongeum, “Correct Sounds for the Instruction of the People”: the alphabet of 1446	/encyclopedia/hunminjeongeum
+geez-name	writing	cps:ethiopic:130D 12D5 12DD	em=48	Ge’ez	The name of Ge’ez, the language of Aksum’s inscriptions, in its own script	/language/geez
+glagolitic-abc	writing	cps:glagolitic:2C00 2C01 2C02 2C03 2C04	em=42	Glagolitic	The first letters of the oldest Slavic alphabet, the work of Cyril and Methodius	/language/old-church-slavonic
+gothic-father	writing	cps:gothic:10330 10344 10344 10330 20 1033F 1033D 10343 10330 10342	em=36,rows=2	Gothic	Atta unsar: “Our Father”, in the letters of Wulfila’s Bible of the fourth century	/language/gothic
+phaistos-signs	writing	cps:phaistos:101D1 101DA 101D5 101E4 101EC 101D6	em=40,rows=2	Signs of the Phaistos Disc	Stamped into clay on Crete. The script has never been deciphered	/encyclopedia/phaistos-disc
+lineara-signs	writing	cps:lineara:10600 10607 1060F 10615 1061A	em=40	Linear A	The script of Minoan Crete, about 1800 to 1450 BCE. It cannot be read	/encyclopedia/linear-a
+tamil-name	writing	cps:tamil:0BA4 0BAE 0BBF 0BB4 0BCD	em=46	Tamil	The name of Tamil, in its own script	/language/tamil
+armenian-abc	writing	cps:armenian:0531 0532 0533 0534	em=46	Armenian	Ayb, ben, gim, da: the first letters of the alphabet Mesrop Mashtots created in 405	/language/armenian
+georgian-name	writing	cps:georgian:10E5 10D0 10E0 10D7 10E3 10DA 10D8	em=38	Georgian	Kartuli: “Georgian”, in the Mkhedruli script	/language/georgian
+coptic-abc	writing	cps:coptic:2C80 2C82 2C84 2C86	em=44	Coptic	Alfa, vida, gamma, dalda: the first letters of the Greek-based alphabet of the last stage of Egyptian	/language/coptic
+latin-spqr	writing	text:cinzel:SENATVS POPVLVSQVE ROMANVS	em=22,rows=3	Latin	“The Senate and People of Rome”	/empire/roman-republic
+latin-veni	writing	text:cinzel:VENI VIDI VICI	em=26,rows=3	Latin	“I came, I saw, I conquered”: Caesar, after his victory at Zela	/life/julius-caesar
+genji-title	writing	cps:tc:6E90 6C0F 7269 8A9E	em=34,vert	Japanese	Genji monogatari: The Tale of Genji	/work/the-tale-of-genji
+maya-numbers	number	cps:maya:1D2E0 20 1D2E7 20 1D2ED 20 1D2F3	em=40	Maya numerals	Zero, seven, thirteen and nineteen: a shell for zero, a dot for one, a bar for five	/encyclopedia/zero
+spiral	pattern	draw:spiral	w=132	A triple spiral	As carved at Newgrange in Ireland, a passage tomb built around 3100 BCE	/encyclopedia/newgrange
+labyrinth	pattern	draw:labyrinth	w=124	The Labyrinth	The maze that Daedalus built for King Minos of Crete, in its classical form of seven rings	/encyclopedia/labyrinth
+quipu	number	draw:quipu	w=150	A quipu	Knotted cords: the Inca stored numbers in the knots	/encyclopedia/quipu
+abacus	number	draw:abacus	w=150	An abacus	Beads on rods for counting	/encyclopedia/abacus
+armillary	sky	draw:armillary	w=124	An armillary sphere	Rings for the circles of the sky, invented in both Greece and China	/encyclopedia/armillary-sphere
+astrolabe	sky	draw:astrolabe	w=120	An astrolabe	A model of the visible sky, used to measure the height of the stars	/encyclopedia/astrolabe
+gears	tool	draw:gears	w=146	Meshing gears	Scans suggest that the Antikythera mechanism of the 2nd century BCE had 35 of them, in bronze	/encyclopedia/antikythera-mechanism
+sundial	sky	draw:sundial	w=132	A sundial	The shadow of the gnomon falls on the hour-lines	/encyclopedia/sundial
+rose	sky	draw:rose	w=128	A compass rose	The magnetic compass was steered by at sea under China’s Song dynasty, among its earliest recorded uses	/encyclopedia/magnetic-compass
+wheel	tool	draw:wheel	w=112	A spoked wheel	First known about 2000 BCE: it made light, swift chariots possible	/encyclopedia/wheel
+ziggurat	building	draw:ziggurat	w=160	A ziggurat	The stepped temple tower of Mesopotamia, with a shrine on its summit	/encyclopedia/ziggurat
+pyramids	building	draw:pyramids	w=170	The pyramids of Giza		/work/great-pyramid-of-giza
+parthenon	building	draw:parthenon	w=160	The Parthenon	The temple of Athena on the Acropolis of Athens	/work/parthenon
+stonehenge	building	draw:stonehenge	w=160	Stonehenge	Trilithons: two standing stones and a lintel	/work/stonehenge
+pontdugard	building	draw:pontdugard	w=164	The Pont du Gard	Three tiers of arches carried water to Nîmes in the 1st century CE	/encyclopedia/pont-du-gard
+castillo	building	draw:castillo	w=160	El Castillo, Chichen Itza	A step pyramid of nine terraces, with a temple on top	/work/chichen-itza
+pharos	building	draw:pharos	w=88	The Lighthouse of Alexandria	Completed around 280 BCE, a wonder of the ancient world	/encyclopedia/lighthouse-of-alexandria
+obelisk	building	draw:obelisk	w=56	An obelisk	A tall tapering monument, often cut from a single stone	/encyclopedia/obelisk
+greatwall	building	draw:greatwall	w=166	The Great Wall of China		/work/great-wall-of-china
+pantheon	building	draw:pantheon	w=160	The Pantheon, Rome		/work/pantheon
+taj	building	draw:taj	w=168	The Taj Mahal		/work/taj-mahal
+ishtar	building	draw:ishtar	w=140	The Ishtar Gate of Babylon		/work/ishtar-gate
+zimbabwe	building	draw:zimbabwe	w=152	Great Zimbabwe	The conical tower inside the Great Enclosure	/work/great-zimbabwe
+borobudur	building	draw:borobudur	w=168	Borobudur		/work/borobudur
+colosseum	building	draw:colosseum	w=168	The Colosseum		/work/colosseum
+longship	ship	draw:longship	w=170	A longship	Oars and a single sail carried the Norse on raid, trade and exploration	/encyclopedia/longship
+trireme	ship	draw:trireme	w=172	A trireme	Three banks of oars: the warship of the ancient Mediterranean	/encyclopedia/trireme
+euclid	geometry	draw:euclid	w=148	Euclid, Elements	Book 1, proposition 1: an equilateral triangle built on a given line	/encyclopedia/euclids-elements
+pythagoras	geometry	draw:pythagoras	w=150	The Pythagorean theorem	The square on the long side equals the two other squares together	/encyclopedia/pythagorean-theorem
+windmill	tool	draw:windmill	w=124	A windmill	In north-western Europe they are first recorded in the 12th century	/encyclopedia/windmill

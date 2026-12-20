@@ -747,6 +747,31 @@ function initEncPreviews() {
 // everywhere. localStorage: epoch-welcome, epoch-prefs, epoch-nl-ask (welcome.js).
 var READING_RE = /^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|mythology|god|encyclopedia|state|speeches|countries|centuries|years|people|today-in-history|paths|essays|articles|societies|songs)\/[^/]+$/;
 var WELCOME_SRC = '/welcome.js?v=1', TOUR_SRC = '/tour.js?v=1', WELCOME_LIB = null;
+// The torchlit wall (Dec 2026; wall.js and wall-data.js, both loaded only where it shows): in the empty margins of a
+// page stand real inscriptions and drawings that glow under the pointer's light; a line says what each is and a click
+// opens its page. Only with a mouse on a screen 1180 px wide or more, after the page is idle; never in Kids mode, under
+// reduced motion or Save-Data, in the high-contrast look, or on the tool pages. The Display panel's "Torchlit wall"
+// switches it off (localStorage epoch-wall 'off'). WALL_SRC's ?v= is stamped by scripts/tools/make-wall.js.
+var WALL_SRC = '/wall.js?v=02538d4d20', WALL_ASKED = false;
+function wallCan() {   // could this page, on this device, show the wall at all?
+  var h = document.documentElement, m = window.matchMedia;
+  return !!m && m('(hover: hover) and (pointer: fine)').matches && !m('(prefers-reduced-motion: reduce)').matches && h.clientWidth >= 1180 &&
+    !(navigator.connection && navigator.connection.saveData) && 'ResizeObserver' in window && !!document.getElementById('site-nav') &&
+    !/^\/(games|quiz|atlas|timeline|write|flashcards|race|inventions|explorer|connections|faiths|compare|governance|journeys|kids|today-card)$/.test(location.pathname.replace(/\/+$/, ''));
+}
+function wallOff() { try { return localStorage.getItem('epoch-wall') === 'off'; } catch (e) { return false; } }
+function loadWall() {
+  var h = document.documentElement;
+  if (window.epochWall) { window.epochWall.sync(); return; }
+  if (WALL_ASKED || !wallCan() || wallOff() || h.getAttribute('data-kids') === '1' || h.getAttribute('data-skin') === 'contrast') return;
+  WALL_ASKED = true; var s = document.createElement('script'); s.src = WALL_SRC; s.onerror = function () { WALL_ASKED = false; }; document.head.appendChild(s);
+}
+function initWall() {
+  function go() { (window.requestIdleCallback || function (f) { setTimeout(f, 700); })(loadWall, { timeout: 3000 }); }
+  if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+  document.addEventListener('epoch:kids', loadWall); document.addEventListener('epoch:skin', loadWall);
+  window.addEventListener('resize', function () { if (!window.epochWall && !WALL_ASKED) loadWall(); });
+}
 function loadWelcome(cb) {
   if (window.epochWelcome) { cb(window.epochWelcome); return; }
   if (!WELCOME_LIB) WELCOME_LIB = new Promise(function (ok, no) { var s = document.createElement('script'); s.src = WELCOME_SRC; s.onload = ok; s.onerror = function () { WELCOME_LIB = null; no(); }; document.head.appendChild(s); });
@@ -789,6 +814,7 @@ function initWelcome() {
   window.addEventListener('scroll', onScroll, { passive: true });
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initWelcome); else initWelcome();
+initWall();
 
 function initNav(activePage) {
 
@@ -1158,6 +1184,7 @@ ${MENUS.map(menuHtml).join('')}
         return '<button type="button" class="look-opt" role="radio" data-skin="' + l[0] + '"><span class="look-sw look-sw-' + l[3] + '" aria-hidden="true"></span><span>' + l[1] + '<small>' + l[2] + '</small></span></button>';
       }).join('') + '</div><label class="look-snow"><input type="checkbox" id="look-snow"> Falling snow</label>' +
       '<label class="look-snow look-fw"><input type="checkbox" id="look-fw"> Fireworks</label>' +
+      '<label class="look-snow look-wall"><input type="checkbox" id="look-wall"> Torchlit wall <small>carvings in the margins that glow under the pointer</small></label>' +
       '<p class="look-note" id="look-kids">Kids mode has its own colours: the look shows again when it is switched off.</p>' +
       '<p class="look-you" id="look-you"><button type="button" data-welcome="prefs">What you like</button><button type="button" data-welcome="tour">Take the tour</button></p>';
     tog.appendChild(panel);
@@ -1174,6 +1201,8 @@ ${MENUS.map(menuHtml).join('')}
       var fwOff = false; try { fwOff = localStorage.getItem('epoch-fireworks') === 'off'; } catch (e) {}
       panel.querySelector('.look-fw').hidden = html.getAttribute('data-skin') !== 'newyear';
       document.getElementById('look-fw').checked = !fwOff;
+      panel.querySelector('.look-wall').hidden = kids || !wallCan() || html.getAttribute('data-skin') === 'contrast';
+      document.getElementById('look-wall').checked = !wallOff();
       document.getElementById('look-kids').hidden = !kids;
       document.getElementById('look-you').hidden = kids;
     }
@@ -1198,6 +1227,10 @@ ${MENUS.map(menuHtml).join('')}
     document.getElementById('look-fw').addEventListener('change', function () {
       try { if (this.checked) localStorage.removeItem('epoch-fireworks'); else localStorage.setItem('epoch-fireworks', 'off'); } catch (e) {}
       fireworks();
+    });
+    document.getElementById('look-wall').addEventListener('change', function () {
+      try { if (this.checked) localStorage.removeItem('epoch-wall'); else localStorage.setItem('epoch-wall', 'off'); } catch (e) {}
+      loadWall();
     });
     document.addEventListener('click', function () { if (!panel.hidden) open(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { open(false); btn.focus(); } });

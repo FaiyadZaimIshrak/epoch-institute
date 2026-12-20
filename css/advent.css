@@ -1583,6 +1583,8 @@ html:not([data-kids="1"]) #nav-search-btn:hover .nav-search-lbl { color: var(--g
 .look-snow { display: flex; align-items: center; gap: 8px; margin: 10px 2px 2px; font-family: var(--font-ui); font-size: 14px; color: var(--text); cursor: pointer; }
 .look-snow[hidden] { display: none; }
 .look-snow input { width: 18px; height: 18px; accent-color: var(--gold); }
+.look-wall { flex-wrap: wrap; row-gap: 0; }
+.look-wall small { flex-basis: 100%; margin-left: 26px; font-size: 12px; line-height: 1.3; color: var(--muted); }
 .look-note { font-family: var(--font-ui); font-size: 12.5px; color: var(--muted); margin: 8px 2px 0; }
 .look-note[hidden] { display: none; }
 .adv-grid { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin: 18px 0 0; padding: 0; }
