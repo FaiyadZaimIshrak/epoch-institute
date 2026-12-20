@@ -1497,7 +1497,7 @@ ${wallSlot()}<footer id="site-footer">
   (function () {
     var READ = /^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|mythology|god|encyclopedia|state|speeches|countries|centuries|years|people|paths|essays|societies|songs)\/[^/?#]+$/;
     var here = location.pathname.replace(/\/+$/, '');
-    if (!READ.test(here) || here === '/encyclopedia/glossary' || /^\/encyclopedia\/(browse|conflicts)\//.test(here)) return;
+    if (!(READ.test(here) || /^\/(today-in-history|worlds)\/[^/?#]+$/.test(here)) || here === '/encyclopedia/glossary' || /^\/encyclopedia\/(browse|conflicts)\//.test(here)) return;
     var main = document.getElementById('main'); if (!main) return;
     (window.requestIdleCallback || function (f) { setTimeout(f, 400); })(function () {
       var seen; try { seen = JSON.parse(localStorage.getItem('epoch-seen') || '[]'); } catch (e) { seen = []; } if (!Array.isArray(seen)) seen = [];
@@ -1565,28 +1565,73 @@ ${wallSlot()}<footer id="site-footer">
     }, { timeout: 3000 });
   })();
 
-  // ── On this page (Nov 2026): on a long page with four or more sections, a row of them slides in under the header once
-  // the reader is past the first one, marks the section in view and jumps to any. Built from the page's own visible h2s
-  // (ids given where a heading has none); fixed, so it moves nothing. Not on the home page, not where a profile's side
-  // list shows (1300 px and up), not on a page whose main has data-no-toc. window.epochPageToc for tests.
+  // ── On this page (Nov 2026; a side list since 20 Dec 2026): a long page's sections, built from its own visible h2s (ids
+  // given where a heading has none), the section in view marked, a press jumps to any.
+  // - Wide screens (1300 px and up, with 205 px free beside the page's column): a list at the left of the column that
+  //   stays in view (div.toc-rail, absolute in page coordinates, the nav sticky inside it, as a profile's own side list),
+  //   there from the top of the page. Under it "Around this page": the first link the page makes to its century, its
+  //   country, its world, its day and its year (also added to a profile's side list).
+  // - Elsewhere: a row that slides in under the header once the reader is past the first heading.
+  // It is placed, never in the flow, so it moves nothing. Not on the home page or a page whose main has data-no-toc.
+  // window.epochPageToc for tests.
   (function () {
     var main = document.getElementById('main') || document.querySelector('main');
     if (!main || main.hasAttribute('data-no-toc') || location.pathname === '/' || !window.requestAnimationFrame) return;
-    var nav = null, heads = [], cur = -1, on = false, ticking = false, built = false;
+    var nav = null, rail = null, railOn = false, heads = [], cur = -1, on = false, ticking = false, built = false, extra = [];
+    var AROUND = /^\/(encyclopedia|state|songs|speeches|societies|empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|mythology|god)\/[^/]+$/;
     function label(h) {
       var c = h.cloneNode(true); [].forEach.call(c.querySelectorAll('.n, button, sup, small'), function (x) { x.parentNode.removeChild(x); });
       var t = c.textContent.replace(/\s+/g, ' ').trim(); return t.length > 30 ? t.slice(0, 29).replace(/\s+\S*$/, '') + '…' : t;
     }
+    // the pages this one belongs with: its first link to a century, a country, a world, a day, a year
+    function around() {
+      var here = location.pathname.replace(/\/+$/, ''), got = {}, out = [];
+      if (!AROUND.test(here) || /^\/encyclopedia\/(browse|conflicts|glossary|wars|dynasties|quotations)/.test(here)) return out;
+      [].some.call(main.querySelectorAll('a[href^="/"]'), function (a) {
+        if (a.closest('.ref-crumbs, .ref-prevnext, .ref-centuries, .next-read, nav, .meanwhile, .enc-seealso, .enc-mentions, .related-empires, .toc-rail, details:not([open])')) return false;
+        var h = a.getAttribute('href').replace(/[?#].*$/, ''), m = /^\/(centuries|countries|worlds|today-in-history|years)\/([a-z0-9-]+)$/.exec(h);
+        if (!m || got[m[1]] || h === here || (/^(years|today-in-history)$/.test(m[1]) && !a.closest('header, .ref-head'))) return false;
+        var t = a.textContent.replace(/\s+/g, ' ').replace(/\s*[→›»]\s*$/, '').trim(); if (!t || t.length > 36) return false;
+        if (m[1] === 'years' && /^\d+( BCE)?$/.test(t)) t = 'The year ' + t;
+        if (m[1] === 'worlds') t = t.replace(/^In /, '');
+        got[m[1]] = 1; out.push([h, t]); return out.length >= 5;
+      });
+      return out.length >= 2 ? out : [];
+    }
+    function aroundHtml() { return extra.length ? '<li class="toc-h">Around this page</li>' + extra.map(function (x) { return '<li class="toc-x"><a href="' + escHtml(x[0]) + '">' + escHtml(x[1]) + '</a></li>'; }).join('') : ''; }
+    // the page's own column: the child of main that holds its title
+    function column() {
+      var c = main.querySelector('h1'); while (c && c.parentNode !== main) c = c.parentNode;
+      return (c || main.firstElementChild || main).getBoundingClientRect();
+    }
+    function place() {
+      if (!railOn || !rail) return;
+      var col = column(), h1 = main.querySelector('h1'), sy = window.pageYOffset, mr = main.getBoundingClientRect();
+      var top = Math.round((h1 ? h1.getBoundingClientRect().top : mr.top) + sy), bottom = Math.round(mr.bottom + sy) - 40;
+      var box = Math.max(12, Math.round(col.left) - 190) + '|' + top + '|' + Math.max(0, bottom - top), was = rail.getAttribute('data-box');
+      if (box === was) return;
+      var b3 = box.split('|'); rail.setAttribute('data-box', box); rail.style.left = b3[0] + 'px'; rail.style.top = b3[1] + 'px'; rail.style.height = b3[2] + 'px';
+      tellWall();
+    }
+    // the torchlit wall keeps clear of the list: it is told when the list comes, goes or moves
+    var wt = 0; function tellWall() { clearTimeout(wt); wt = setTimeout(function () { try { if (window.epochWall && window.epochWall.relayout) window.epochWall.relayout(); } catch (e) {} }, 60); }
     function build() {
       built = true; cur = -1;
-      var side = document.querySelector('.empire-toc'); if (side && window.innerWidth >= 1300) { heads = []; if (nav) nav.hidden = true; return; }
+      var side = document.querySelector('.empire-toc');
+      if (side && window.innerWidth >= 1300) {   // a profile's own side list: only the pages around it are added
+        heads = []; if (nav) nav.hidden = true; if (rail) rail.hidden = true; railOn = false;
+        var ul = side.querySelector('ul'); if (ul && !ul.querySelector('.toc-h')) { extra = around(); if (extra.length) ul.insertAdjacentHTML('beforeend', aroundHtml()); }
+        return;
+      }
+      var wide = window.innerWidth >= 1300 && column().left >= 205;
       heads = [].filter.call(main.querySelectorAll('h2'), function (h) { return h.offsetParent !== null && !(h.closest && h.closest('.next-read, nav, aside, details:not([open]), .gm-game, .ty-sheet')) && label(h); });
-      if (heads.length < 4 || document.documentElement.scrollHeight < window.innerHeight * 3.5) { heads = []; if (nav) nav.hidden = true; return; }
+      var tall = document.documentElement.scrollHeight / window.innerHeight;
+      if (wide ? (heads.length < 3 || tall < 2.2) : (heads.length < 4 || tall < 3.5)) { heads = []; if (nav) nav.hidden = true; if (rail && !rail.hidden) { rail.hidden = true; rail.removeAttribute('data-box'); tellWall(); } railOn = false; return; }
       heads.forEach(function (h, i) { if (!h.id) h.id = 'sec-' + (i + 1); });
       if (!nav) {
-        nav = document.createElement('nav'); nav.className = 'page-toc'; nav.setAttribute('aria-label', 'On this page'); document.body.appendChild(nav);
+        nav = document.createElement('nav'); nav.className = 'page-toc'; nav.setAttribute('aria-label', 'On this page');
         nav.addEventListener('click', function (e) {
-          var a = e.target.closest && e.target.closest('a'); if (!a) return; e.preventDefault(); e.stopPropagation();
+          var a = e.target.closest && e.target.closest('a'); if (!a || a.getAttribute('href').charAt(0) !== '#') return; e.preventDefault(); e.stopPropagation();
           if (a.hasAttribute('data-top')) { window.scrollTo({ top: 0, behavior: 'instant' }); return; }
           var t = document.getElementById(a.getAttribute('href').slice(1)); if (!t) return;
           // at once, not gliding through a long page; and once more when pictures above have taken their room
@@ -1595,31 +1640,45 @@ ${wallSlot()}<footer id="site-footer">
           try { history.replaceState(null, '', '#' + t.id); } catch (err) {}
         });
       }
-      var bar = document.getElementById('site-nav'); nav.style.top = (bar ? Math.round(bar.getBoundingClientRect().bottom) : 64) + 'px';
+      railOn = wide; extra = wide ? around() : [];
+      if (wide) {
+        if (!rail) { rail = document.createElement('div'); rail.className = 'toc-rail'; document.body.appendChild(rail); }
+        if (nav.parentNode !== rail) rail.appendChild(nav);
+        if (rail.hidden) { rail.hidden = false; rail.removeAttribute('data-box'); } nav.style.top = ''; nav.classList.add('is-on'); on = true; place();
+      } else {
+        if (rail && !rail.hidden) { rail.hidden = true; rail.removeAttribute('data-box'); tellWall(); }
+        if (nav.parentNode !== document.body) { document.body.appendChild(nav); nav.classList.remove('is-on'); on = false; }
+        var bar = document.getElementById('site-nav'); nav.style.top = (bar ? Math.round(bar.getBoundingClientRect().bottom) : 64) + 'px';
+      }
       nav.hidden = false;
-      nav.innerHTML = '<ul><li><a href="#main" data-top>&uarr; Top</a></li>' + heads.map(function (h) { return '<li><a href="#' + escHtml(h.id) + '">' + escHtml(label(h)) + '</a></li>'; }).join('') + '</ul>';
+      nav.innerHTML = '<ul><li><a href="#main" data-top>&uarr; Top</a></li>' + heads.map(function (h) { return '<li><a href="#' + escHtml(h.id) + '">' + escHtml(label(h)) + '</a></li>'; }).join('') + aroundHtml() + '</ul>';
     }
     function set() {
       ticking = false; if (!built) build(); if (!heads.length) return;
       // the header's foot is measured again here: at build time the page may still be sliding in (it stood 8 px low on a phone)
-      var bar0 = document.getElementById('site-nav'), tp = bar0 ? Math.round(bar0.getBoundingClientRect().bottom) + 'px' : '';
-      if (tp && nav.style.top !== tp) nav.style.top = tp;
-      var edge = parseInt(nav.style.top, 10) + 70, now = -1;
+      var bar0 = document.getElementById('site-nav'), foot = bar0 ? Math.round(bar0.getBoundingClientRect().bottom) : 64;
+      if (!railOn && nav.style.top !== foot + 'px') nav.style.top = foot + 'px';
+      var edge = foot + 70, now = -1;
       for (var i = 0; i < heads.length; i++) { if (heads[i].getBoundingClientRect().top < edge + 8) now = i; else break; }
-      var show = now >= 0;
-      if (show !== on) { on = show; nav.classList.toggle('is-on', on); document.body.classList.toggle('has-page-toc', on); }
+      var show = railOn || now >= 0;
+      if (show !== on) { on = show; nav.classList.toggle('is-on', on); }
+      document.body.classList.toggle('has-page-toc', on && !railOn);
       if (now !== cur) {
         cur = now; var links = nav.querySelectorAll('a[href^="#"]:not([data-top])');
         [].forEach.call(links, function (a, k) { if (k === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
-        var a = links[cur], ul = nav.firstChild; if (a && ul) { var l = a.offsetLeft - (ul.clientWidth - a.offsetWidth) / 2; ul.scrollLeft = Math.max(0, l); }
+        var a = links[cur], ul = nav.firstChild; if (a && ul && !railOn) { var l = a.offsetLeft - (ul.clientWidth - a.offsetWidth) / 2; ul.scrollLeft = Math.max(0, l); }
       }
     }
     function ask() { if (!ticking) { ticking = true; requestAnimationFrame(set); } }
     window.addEventListener('scroll', ask, { passive: true });
     window.addEventListener('resize', function () { built = false; ask(); });
+    // the side list is there from the start: built once the page has settled, and placed again when the page grows
+    var first = function () { if (!built) ask(); };
+    if (document.readyState === 'complete') setTimeout(first, 300); else window.addEventListener('load', function () { setTimeout(first, 300); });
+    if (window.ResizeObserver) { var rt = 0; new ResizeObserver(function () { if (!railOn) return; clearTimeout(rt); rt = setTimeout(place, 120); }).observe(main); }
     // Kids mode's "Read the whole story" and its switch show or hide sections: read the headings again
     if (window.MutationObserver) new MutationObserver(function () { built = false; ask(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['class', 'data-kids'] });
-    window.epochPageToc = { rebuild: function () { built = false; set(); }, state: function () { return { heads: heads.map(function (h) { return h.id; }), on: on, cur: cur }; } };
+    window.epochPageToc = { rebuild: function () { built = false; set(); }, state: function () { return { heads: heads.map(function (h) { return h.id; }), on: on, cur: cur, rail: railOn, around: extra }; } };
   })();
 
   // ── The phone bar (Nov 2026): Home, Search, Today, Play and Menu at the thumb, on screens of 600 px and below (the

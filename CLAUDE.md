@@ -5177,6 +5177,35 @@ the website text content."
   heading is now the list's own ::before.
 - Still plain, and for a round of its own with previews first: menus as lists of words, cards with few pictures.
 
+## Layout and connections (20 Dec 2026; the owner: "interface includes layout and connections")
+Asked which interface item to build next, the owner answered that interface means the layout of pages and how they
+connect. An audit of 25 kinds of page at 1536 px (the work folder's tall.js: whole-page pictures and each page's edges,
+headings and onward links) found: contents beside the page only on profiles; the lower half of an entry a stack of 13 px
+labels with a map and tiles alone at the left; a profile with three left edges; no "Next to read" on day and world pages.
+- **The contents list stands beside every long page** (shared-nav.js "On this page"; this replaces what N1 says of
+  where the row shows): from 1300 px, where the page's column leaves 205 px free at its left, div.toc-rail (absolute in
+  page coordinates, top at the h1, down to the foot of main; nav.page-toc sticky inside it at 92 px, styled as a
+  profile's side list) lists the page's h2s from the top of the page, three headings and 2.2 screens being enough.
+  Narrower windows and wide columns (centuries, countries, people and years at 1366 px) keep the row under the header.
+  It is placed, never in the flow (CLS 0). The wall gives a sticky element its whole column, so no carving stands
+  under the list.
+- **Around this page** (the same list, and a profile's own side list): the first link the page makes to its century,
+  its country and its world, and from its header only its year and its day; shown when there are two or more; on
+  entries, states, songs, speeches, ladders and profiles. epochPageToc.state() gives rail and around.
+- **An entry's lower half** ("Layout and connections" block of shared.css, before Looks; written by the work folder's
+  p31.js, which replaces its own block): .enc-section-title and .st-sec-title are headings (21 px, the text face,
+  sentence case), as are a state page's Origins, Rule and society, Decline and legacy (.st-text h2, 23 px); from 900 px
+  the quotations of "Across the Institute" run in two columns and a map stands at the right of its text (.enc-where
+  as a grid), not under it.
+- **Profiles:** the trail row is as wide as the text (generator.html's inline rule gave it 900 px), so trail, text,
+  "Was this page useful?" and "Next to read" share one left edge.
+- **Next to read** also at the foot of day, month and world pages. Pictures for its cards were looked at and left: the
+  preview files are 240-440 KB compressed a letter, and asking for a thumbnail that may not exist would log an error.
+- scripts/tests/page-toc.js (27 checks: the list at 1366 px, the pages around, the row on a phone, the map and the
+  columns, Next to read on a day and a world).
+- Still uneven, left for a round with previews: the reading column is 740 to 1000 px wide by kind of page; the index
+  pages (/speeches/, /myths/, /worlds/, /profiles) end without a way on; Sources stand after "Next to read" on entries.
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).

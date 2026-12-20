@@ -7426,6 +7426,50 @@ main.empire-page > .next-read { margin-bottom: 44px; }
   .empire-toc ul::before { content: "On this page"; display: block; margin: 0 0 8px; font: 600 12px/1.5 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
   .empire-toc li { border-left: 1px solid var(--border); }
 }
+/* ── Layout and connections (20 Dec 2026; the owner: "interface includes layout and connections") ───────────────────
+   A page's contents stand beside it, every page has one left edge, and the lower half of an entry is set in columns.
+   - .toc-rail: the contents list at the left of a long page's column on wide screens (shared-nav.js "On this page":
+     absolute in page coordinates, the nav sticky inside it, as a profile's side list), with "Around this page" under it.
+   - Entries: the labels of the lower sections are headings one can read; quotations from other pages in two columns;
+     a map stands beside its text, not under it.
+   - Profiles: the trail, the text, "Was this page useful?" and "Next to read" share one left edge. */
+.toc-rail { position: absolute; z-index: 2; width: 172px; pointer-events: none; }
+.toc-rail[hidden] { display: none; }
+.toc-rail .page-toc { position: sticky; top: 92px; left: auto; right: auto; z-index: auto; max-height: calc(100vh - 120px); overflow-y: auto; scrollbar-width: none; background: none; border: 0; transform: none; visibility: visible; transition: none; pointer-events: auto; }
+.toc-rail .page-toc::-webkit-scrollbar { display: none; }
+.toc-rail .page-toc ul { display: block; max-width: none; margin: 0; padding: 0; overflow: visible; }
+.toc-rail .page-toc ul::before, .page-toc .toc-h, .empire-toc .toc-h { content: "On this page"; display: block; margin: 0 0 8px; font: 600 12px/1.5 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.page-toc .toc-h, .empire-toc .toc-h { margin: 22px 0 8px; border-left: 0; }
+.toc-rail .page-toc li { border-left: 1px solid var(--border); }
+.toc-rail .page-toc li.toc-h { border-left: 0; }
+.toc-rail .page-toc a { display: block; min-height: 0; padding: 5px 0 5px 14px; margin-left: -1px; border-left: 2px solid transparent; border-radius: 0; white-space: normal; font-size: 14px; font-weight: 400; line-height: 1.35; color: var(--text); }
+.toc-rail .page-toc a:hover { color: var(--gold); }
+.toc-rail .page-toc a[aria-current] { background: none; color: var(--gold); border-left-color: var(--gold); }
+.toc-rail .page-toc a[data-top] { font-size: 13px; color: var(--muted); }
+/* the row under the header (narrower screens) does not list the pages around */
+body > .page-toc .toc-h, body > .page-toc .toc-x { display: none; }
+@media print { .toc-rail { display: none; } }
+
+/* an entry's and a state page's lower sections: headings, not labels */
+.enc-section-title, .st-sec-title { font-family: var(--font-text); font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--text); margin: 0 0 12px; }
+.enc-article > section, .enc-article > .enc-quotes { margin-top: 34px; }
+.st-text h2 { font-family: var(--font-text); font-size: 23px; line-height: 1.3; letter-spacing: 0; text-transform: none; color: var(--text); margin: 24px 0 8px; }
+@media (min-width: 900px) {
+  .enc-quotes ul { display: block; columns: 2; column-gap: 34px; }
+  .enc-quotes li { break-inside: avoid; margin: 0 0 16px; }
+  /* a map beside its text */
+  .enc-where { display: grid; grid-template-columns: minmax(0, 1fr) 300px; column-gap: 34px; align-items: start; }
+  .enc-where > * { grid-column: 1; min-width: 0; }
+  .enc-where > .enc-loc { grid-column: 2; grid-row: 1 / span 6; }
+}
+
+/* the links of an entry's line of dates and names stand among words of nearly their colour: underlined (WCAG 1.4.1) */
+.enc-meta a:not(.enc-link) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+/* a profile: one left edge from the trail to the foot */
+main.empire-page > .empire-nav-row { box-sizing: border-box; max-width: 860px; }
+/* ── end of Layout and connections ── */
+
 /* ── Looks (html[data-skin], Nov 2026): a second attribute beside data-theme that only redefines the colour tokens, so
    every look has a dark and a light side and every [data-theme] rule keeps working. Set before first paint by the head
    snippet from localStorage epoch-skin; with nothing stored the look is seasonal: "winter" from 1 December to 6 January
