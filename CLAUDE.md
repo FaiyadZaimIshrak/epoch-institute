@@ -5153,6 +5153,13 @@ the website text content."
     things of their own that no scan could follow. wall.js mode(): 0 nothing, 1 the frieze only, 2 both.
   - **A trap met:** quiet() put every carving in doubt again, and the doubt check found the frieze's own SVG under
     it and hid the carving. The frieze is the wall's own ground: its carvings are never verified.
+  - **The snow kept the wall dark, and this was most of "not in every page":** scan() listed every fixed element as a
+    bar that may cover a carving, and the winter look's snow is a fixed canvas over the whole window. On any page
+    where the snow had begun before the wall was laid out, no carving ever lit, for every reader in the seasonal
+    look (1 December to 6 January, the default). A fixed layer that lets the pointer through (pointer-events none:
+    the snow, the fireworks) or is hidden covers nothing now. The first round's tests ran in the classic look and
+    only checked the other looks for overlap; the test now lights a carving in every look, with the snow falling.
+    Test a feature in the look a reader gets today, not only in classic.
   - scripts/tests/wall.js (43 checks, 36 pages): also that every page has its frieze right above the footer with
     its carvings inside it, the home page's narrow margins, the canvas tools, the phone's scroll light and two taps,
     a short page (CLS 0). Its page reader skips what is not drawn (checkVisibility: a folded details reported lines

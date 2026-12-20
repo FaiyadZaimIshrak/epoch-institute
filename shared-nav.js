@@ -754,7 +754,7 @@ var WELCOME_SRC = '/welcome.js?v=1', TOUR_SRC = '/tour.js?v=1', WELCOME_LIB = nu
 // without a mouse the files are asked for only as the band nears the screen. Never in Kids mode, under reduced motion
 // or Save-Data, or in the high-contrast look. The Display panel's "Torchlit wall" switches it off (localStorage
 // epoch-wall 'off'). WALL_SRC's ?v= is stamped by scripts/tools/make-wall.js.
-var WALL_SRC = '/wall.js?v=132bf6b75c', WALL_ASKED = false;
+var WALL_SRC = '/wall.js?v=7d54208bea', WALL_ASKED = false;
 function wallCan() {   // could this page, on this device, show the wall at all?
   var m = window.matchMedia;
   return !!m && !m('(prefers-reduced-motion: reduce)').matches && !(navigator.connection && navigator.connection.saveData) && 'ResizeObserver' in window &&

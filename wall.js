@@ -107,7 +107,10 @@
       for (var c = el.firstElementChild; c; c = c.nextElementSibling) {
         if (c === root || c === light || c === fz || SKIP[c.tagName] || c.className === 'wall-ring') continue;
         var cs = getComputedStyle(c); if (cs.display === 'none') continue;
-        if (cs.position === 'fixed') { fixedEls.push(c); fixedSet.add(c); continue; }
+        // a fixed bar may cover a carving for a while; a fixed layer that lets the pointer through (the winter look's
+        // snow, the New Year's fireworks: canvases over the whole window) covers nothing. Counted as a cover, the snow
+        // kept every carving dark on any page where it had begun before the wall was laid out (20 Dec 2026).
+        if (cs.position === 'fixed') { if (cs.pointerEvents !== 'none' && cs.visibility !== 'hidden') { fixedEls.push(c); fixedSet.add(c); } continue; }
         var r = c.getBoundingClientRect();
         if (cs.display === 'contents' || (r.width === 0 && r.height === 0)) { walk(c); continue; }
         if (cs.visibility === 'hidden') continue;

@@ -220,7 +220,15 @@ function clashes() {
   for (const skin of ['winter', 'illuminated', 'marble']) {
     const c = await ctxOf({ viewport: { width: 1600, height: 860 } }, { 'epoch-skin': skin }), q = await open(c, '/life/napoleon'); const r = await ready(q);
     const cl = r ? await q.evaluate(clashes) : ['no wall']; const col = r ? await q.evaluate(() => { const a = document.querySelector('.wall-it'); return a ? getComputedStyle(a).color : ''; }) : '';
-    ok('in the ' + skin + ' look it shows in the look\u2019s own gold and touches nothing', r && !cl.length && /rgb/.test(col), [cl.slice(0, 3), col]); await c.close();
+    // the winter look snows: wait for its canvas over the whole window, lay the wall out again as a reader's scrolling would, and the carvings must still light
+    let glow = { lit: true };
+    if (r) {
+      if (skin === 'winter') { await q.waitForSelector('.snow-canvas', { state: 'attached', timeout: 8000 }).catch(() => {}); await q.evaluate(() => epochWall.relayout()); await q.waitForTimeout(300); }
+      const t = await q.evaluate(() => epochWall.items().find(x => !x.frieze && x.y > 140 && x.y + x.h < innerHeight - 20));
+      await q.mouse.move(t.x + t.w / 2 - 120, t.y + 160); await q.mouse.move(t.x + t.w / 2, t.y + 20, { steps: 6 }); await q.waitForTimeout(400);
+      glow = await q.evaluate(id => { const a = epochWall.items().find(x => x.id === id); return { lit: a.lit, cap: a.cap, snow: !!document.querySelector('.snow-canvas') }; }, t.id);
+    }
+    ok('in the ' + skin + ' look it shows in the look\u2019s own gold, touches nothing and lights under the pointer' + (skin === 'winter' ? ', snow or no snow' : ''), r && !cl.length && /rgb/.test(col) && glow.lit && (skin !== 'winter' || glow.snow), [cl.slice(0, 3), col, glow]); await c.close();
   }
 
   ok('no script errors', !errs.length, errs.slice(0, 4));
