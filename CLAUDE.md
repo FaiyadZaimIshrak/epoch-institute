@@ -4963,6 +4963,15 @@ later). Work folder %LOCALAPPDATA%\epoch-tools\fix1.
   read by eye (fix1/refpicks.tsv); slips of names and publishers mended (fix1/tidy-refs.js). Still without: 6 traditions,
   10 myths and 39 fiction works whose articles name no such book.
 - **Approximate seats from border shapes:** geo.json source 5 (see "Atlas and maps").
+- **Thin sections (20 Dec):** of the 224 profiles with pictures in fewer than three sections (battles, cultures, fiction,
+  lives, works, religions, states …), 59 gained 77 section pictures (fix1/s5: propose5.js proposes only for sections
+  without a picture and never a picture the page shows already; two rounds on sheets; addpicks.js appends the rows).
+  A profile's rows in pick.txt replace all its sections, so a new pick for a profile pictured by another tool must list
+  its existing sections too; 19 earlier "-" rows were given a picture (William Lovett on Chartism, the nuraghe, Mani).
+  Most first candidates were logos, flags, maps, modern statues or generic terms: the rest stay as they are. Nine wrong
+  links seen on the sheets excluded (Kenya's National Assembly as Bulgaria's, the Numancia battalions as Numantia, "Arthur
+  Sandes" as the Sande society, "Otter Woman" as the deity Otr, Peru's and the US departments as the French département,
+  "the Rosetta Stone of Burma", Javanese and Chinese gentry).
 - Left: 13 traditions without a home picture (only symbols, maps or modern art), the thin myths' short sections.
 
 ## Connections map and the states register
