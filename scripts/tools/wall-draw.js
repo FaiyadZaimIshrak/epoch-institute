@@ -138,7 +138,7 @@ function gear(s, cx, cy, r, n, ph, spokes) {
 }
 D.gears = function () {
   var s = new Pen();
-  gear(s, 52, 58, 40, 36, 0, 4); gear(s, 108.6, 37, 16, 14, 0.36, 0); gear(s, 117, 82, 24.4, 22, 0.1, 4); gear(s, 87, 107.5, 10, 9, 0.2, 0);
+  gear(s, 52, 58, 40, 36, 0, 4); gear(s, 108.6, 37, 16, 14, 0.36, 0); gear(s, 117, 82, 24.4, 22, 0.1, 4);
   return { s: s, sw: 1.5 };
 };
 
@@ -179,25 +179,26 @@ D.wheel = function () {
 
 // a ziggurat: terraces of brick, three stairways meeting at a gate, a shrine on top
 D.ziggurat = function () {
-  var s = new Pen(), g = 96, i;
+  // three battered terraces, one stair up the middle, a shrine on the top
+  var s = new Pen(), g = 96, i, T = [[10, g, 22, 66, 138, 150], [34, 66, 43, 42, 117, 126], [56, 42, 62, 24, 98, 104]];
   s.line(2, g, 158, g);
-  s.poly([[12, g], [22, 62], [138, 62], [148, g]]); s.poly([[36, 62], [43, 38], [117, 38], [124, 62]]); s.poly([[58, 38], [62, 22], [98, 22], [102, 38]]);
-  s.rect(68, 8, 24, 14); s.rect(77, 13, 6, 9);
-  s.poly([[70, g], [74, 56], [86, 56], [90, g]]); for (i = 1; i < 9; i++) s.line(70.4 + i * 0.44, g - i * 4.4, 89.6 - i * 0.44, g - i * 4.4);
-  s.poly([[20, g], [70, 64]]); s.poly([[29, g], [72, 67.4]]); s.poly([[140, g], [90, 64]]); s.poly([[131, g], [88, 67.4]]);
-  s.line(26, 79, 60, 79).line(100, 79, 134, 79); s.line(48, 50, 112, 50);
-  s.rect(73, 46, 14, 10);
+  T.forEach(function (t) { s.poly([[t[0], t[1]], [t[2], t[3]], [t[4], t[3]], [t[5], t[1]]]); });
+  s.rect(70, 9, 20, 15); s.rect(77, 14, 6, 10);
+  s.line(72, g, 76, 24).line(88, g, 84, 24);
+  for (i = 1; i < 12; i++) { var y = g - i * 6, k = (g - y) / (g - 24); s.line(72 + 4 * k + 0.6, y, 88 - 4 * k - 0.6, y); }
+  [78, 52].forEach(function (y, n) { var t = T[n], k = (t[1] - y) / (t[1] - t[3]), xl = t[0] + (t[2] - t[0]) * k, xr = t[5] - (t[5] - t[4]) * k; s.line(xl + 5, y, 66, y).line(94, y, xr - 5, y); });
   return { s: s, sw: 1.6 };
 };
 
 // the three pyramids of Giza
 D.pyramids = function () {
+  // three pyramids, the nearer before the farther; each shows two faces
   var s = new Pen(), g = 84;
   s.line(2, g, 168, g);
-  s.poly([[8, g], [52, 26], [78, 60]]); s.line(52, 26, 60, g);
-  s.poly([[52, g], [100, 14], [148, g]]); s.line(100, 14, 112, g); s.poly([[93, 23], [100, 14], [107, 23]]); s.line(93, 23, 107, 23);
-  s.poly([[130, 62], [146, 44], [166, g]]); s.line(146, 44, 150, g);
-  s.poly([[20, g], [26, 76], [32, g]]); s.poly([[34, g], [40, 76], [46, g]]);
+  s.poly([[73.9, 62.4], [105, 14], [138.9, 66.6]]); s.line(105, 14, 118, g);            // the great one, behind
+  s.poly([[8, g], [50, 34], [92, g]]); s.line(50, 34, 62, g);                            // the second, before it on the left
+  s.poly([[128, g], [148, 52], [168, g]]); s.line(148, 52, 153, g);                      // the small one, on the right
+  s.line(118, g, 128, g);
   return { s: s, sw: 1.7 };
 };
 

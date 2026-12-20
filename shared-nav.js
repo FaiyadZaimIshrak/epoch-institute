@@ -749,15 +749,26 @@ var READING_RE = /^\/(empire|religion|language|culture|movement|government|ideol
 var WELCOME_SRC = '/welcome.js?v=1', TOUR_SRC = '/tour.js?v=1', WELCOME_LIB = null;
 // The torchlit wall (Dec 2026; wall.js and wall-data.js, both loaded only where it shows): in the empty margins of a
 // page stand real inscriptions and drawings that glow under the pointer's light; a line says what each is and a click
-// opens its page. Only with a mouse on a screen 1180 px wide or more, after the page is idle; never in Kids mode, under
-// reduced motion or Save-Data, in the high-contrast look, or on the tool pages. The Display panel's "Torchlit wall"
-// switches it off (localStorage epoch-wall 'off'). WALL_SRC's ?v= is stamped by scripts/tools/make-wall.js.
-var WALL_SRC = '/wall.js?v=02538d4d20', WALL_ASKED = false;
+// opens its page. The margins need a mouse and a window of 1000 px or more. The frieze, a band of carvings above the
+// footer (div.wall-frieze, its room kept here when the footer is drawn, so nothing moves), is on every page and device;
+// without a mouse the files are asked for only as the band nears the screen. Never in Kids mode, under reduced motion
+// or Save-Data, or in the high-contrast look. The Display panel's "Torchlit wall" switches it off (localStorage
+// epoch-wall 'off'). WALL_SRC's ?v= is stamped by scripts/tools/make-wall.js.
+var WALL_SRC = '/wall.js?v=132bf6b75c', WALL_ASKED = false;
 function wallCan() {   // could this page, on this device, show the wall at all?
-  var h = document.documentElement, m = window.matchMedia;
-  return !!m && m('(hover: hover) and (pointer: fine)').matches && !m('(prefers-reduced-motion: reduce)').matches && h.clientWidth >= 1180 &&
-    !(navigator.connection && navigator.connection.saveData) && 'ResizeObserver' in window && !!document.getElementById('site-nav') &&
-    !/^\/(games|quiz|atlas|timeline|write|flashcards|race|inventions|explorer|connections|faiths|compare|governance|journeys|kids|today-card)$/.test(location.pathname.replace(/\/+$/, ''));
+  var m = window.matchMedia;
+  return !!m && !m('(prefers-reduced-motion: reduce)').matches && !(navigator.connection && navigator.connection.saveData) && 'ResizeObserver' in window &&
+    !/^\/(kids|today-card)$/.test(location.pathname.replace(/\/+$/, ''));
+}
+function wallWide() { var m = window.matchMedia; return !!m && m('(hover: hover) and (pointer: fine)').matches && document.documentElement.clientWidth >= 1000; }
+// the frieze's place above the footer: kept when the footer is drawn, so the page is as long from the start
+function wallSlot() { var h = document.documentElement; return wallCan() && !wallOff() && h.getAttribute('data-kids') !== '1' && h.getAttribute('data-skin') !== 'contrast' ? '<div class="wall-frieze" aria-hidden="true"></div>\n' : ''; }
+// the header's round buttons: their names show at once under the pointer or the keyboard's focus (CSS [data-tip]),
+// in place of the browser's slow title
+var NAV_TIPS = { 'nav-search-btn': 'Search', 'nav-surprise-btn': 'Surprise me', 'nav-shelf-btn': 'My shelf', 'nav-kids-btn': 'Kids mode', 'theme-toggle': 'Display' };
+function navTips() {
+  function tip(e) { var b = e.target.closest && e.target.closest('#site-nav button[id]'); if (!b || !NAV_TIPS[b.id]) return; if (b.title) b.removeAttribute('title'); if (!b.hasAttribute('data-tip')) b.setAttribute('data-tip', NAV_TIPS[b.id]); }
+  document.addEventListener('mouseover', tip); document.addEventListener('focusin', tip);
 }
 function wallOff() { try { return localStorage.getItem('epoch-wall') === 'off'; } catch (e) { return false; } }
 function loadWall() {
@@ -767,10 +778,14 @@ function loadWall() {
   WALL_ASKED = true; var s = document.createElement('script'); s.src = WALL_SRC; s.onerror = function () { WALL_ASKED = false; }; document.head.appendChild(s);
 }
 function initWall() {
-  function go() { (window.requestIdleCallback || function (f) { setTimeout(f, 700); })(loadWall, { timeout: 3000 }); }
+  function go() {
+    if (wallWide()) { (window.requestIdleCallback || function (f) { setTimeout(f, 700); })(loadWall, { timeout: 3000 }); return; }
+    var fz = document.querySelector('.wall-frieze'); if (!fz || !('IntersectionObserver' in window)) return;      // by touch: only when the band is near
+    var io = new IntersectionObserver(function (en) { if (en.some(function (x) { return x.isIntersecting; })) { io.disconnect(); loadWall(); } }, { rootMargin: '900px 0px' }); io.observe(fz);
+  }
   if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
   document.addEventListener('epoch:kids', loadWall); document.addEventListener('epoch:skin', loadWall);
-  window.addEventListener('resize', function () { if (!window.epochWall && !WALL_ASKED) loadWall(); });
+  window.addEventListener('resize', function () { if (!window.epochWall && !WALL_ASKED && wallWide()) loadWall(); });
 }
 function loadWelcome(cb) {
   if (window.epochWelcome) { cb(window.epochWelcome); return; }
@@ -815,6 +830,7 @@ function initWelcome() {
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initWelcome); else initWelcome();
 initWall();
+navTips();
 
 function initNav(activePage) {
 
@@ -896,7 +912,7 @@ function initNav(activePage) {
 ${MENUS.map(menuHtml).join('')}
   </div>
   <div class="nav-toggles">
-    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search the site" title="Search (/)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg><span class="nav-search-lbl" aria-hidden="true">Search people, places, events</span><kbd class="nav-search-key" aria-hidden="true">/</kbd></button>
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search the site" title="Search (/)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg><span class="nav-search-lbl" aria-hidden="true">Search<span class="nav-search-more"> people, places, events</span></span><kbd class="nav-search-key" aria-hidden="true">/</kbd></button>
     <button type="button" class="nav-search-btn" id="nav-surprise-btn" data-surprise aria-label="Surprise me: a random page of history" title="Surprise me"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><circle cx="8.5" cy="8.5" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.4" fill="currentColor" stroke="none"/></svg></button>
     <button class="nav-toggle-btn" id="theme-toggle">&#x2600;</button>
     <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-dropdown">&#x2630;</button>
@@ -929,7 +945,7 @@ ${MENUS.map(menuHtml).join('')}
     return '/credits/'; };
 
   const footerHtml = `
-<footer id="site-footer">
+${wallSlot()}<footer id="site-footer">
   ${fixHtml}
   <div class="footer-inner">
     <div class="footer-links">
@@ -1184,7 +1200,7 @@ ${MENUS.map(menuHtml).join('')}
         return '<button type="button" class="look-opt" role="radio" data-skin="' + l[0] + '"><span class="look-sw look-sw-' + l[3] + '" aria-hidden="true"></span><span>' + l[1] + '<small>' + l[2] + '</small></span></button>';
       }).join('') + '</div><label class="look-snow"><input type="checkbox" id="look-snow"> Falling snow</label>' +
       '<label class="look-snow look-fw"><input type="checkbox" id="look-fw"> Fireworks</label>' +
-      '<label class="look-snow look-wall"><input type="checkbox" id="look-wall"> Torchlit wall <small>carvings in the margins that glow under the pointer</small></label>' +
+      '<label class="look-snow look-wall"><input type="checkbox" id="look-wall"> Torchlit wall <small>carvings beside and below the page that glow under a light</small></label>' +
       '<p class="look-note" id="look-kids">Kids mode has its own colours: the look shows again when it is switched off.</p>' +
       '<p class="look-you" id="look-you"><button type="button" data-welcome="prefs">What you like</button><button type="button" data-welcome="tour">Take the tour</button></p>';
     tog.appendChild(panel);
@@ -1230,7 +1246,10 @@ ${MENUS.map(menuHtml).join('')}
     });
     document.getElementById('look-wall').addEventListener('change', function () {
       try { if (this.checked) localStorage.removeItem('epoch-wall'); else localStorage.setItem('epoch-wall', 'off'); } catch (e) {}
+      var fz = document.querySelector('.wall-frieze'), ft = document.getElementById('site-footer');
+      if (this.checked && !fz && ft) ft.insertAdjacentHTML('beforebegin', wallSlot());
       loadWall();
+      if (!this.checked && fz) fz.remove();
     });
     document.addEventListener('click', function () { if (!panel.hidden) open(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { open(false); btn.focus(); } });

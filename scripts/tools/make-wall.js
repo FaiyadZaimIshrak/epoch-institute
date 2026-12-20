@@ -29,7 +29,7 @@ if (args.includes('--stamps')) {
 const fontkit = require(path.join(HOME, 'node_modules', 'fontkit'));
 const { Pen, draw } = require('./wall-draw.js');
 const Scribe = require(path.join(ROOT, 'scribe.js'));
-const U = 5;                                    // path units to a pixel at natural size
+const U = 4;                                    // path units to a pixel at natural size
 
 const FONTS = {
   oldpersian: 'NotoSansOldPersian-Regular', cuneiform: 'NotoSansCuneiform-Regular', hieroglyphs: 'NotoSansEgyptianHieroglyphs-Regular',
@@ -141,6 +141,98 @@ function textItem(f, str, o, isHiero) {
   return { fill: fill, stroke: stroke, sw: sw };
 }
 
+// ── a drawing cut by hand ─────────────────────────────────────────────────────────────────────────────────────────
+// The pen's lines are ruled; a carver's are not. Each run of a line between two corners becomes one groove: bent a
+// little, a little off its mark, widest in its middle and pointed at its ends, running on a touch past the corner.
+// A ring (a closed line without corners) keeps an even, slightly wavering width. Seeded by the drawing's name.
+function rngOf(seed) { let s = seed >>> 0; return () => { s = (s + 0x6D2B79F5) >>> 0; let x = Math.imul(s ^ (s >>> 15), 1 | s); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; }; }
+function hashOf(str) { let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function flatten(cmds) {          // subpaths of points; a curve is sampled finely enough that no step turns far
+  const subs = []; let cur = null, px = 0, py = 0;
+  const bez = (p0, p1, p2, p3) => {
+    const len = Math.hypot(p1[0] - p0[0], p1[1] - p0[1]) + Math.hypot(p2[0] - p1[0], p2[1] - p1[1]) + Math.hypot(p3[0] - p2[0], p3[1] - p2[1]), n = Math.max(7, Math.ceil(len / 3));
+    for (let i = 1; i <= n; i++) { const t = i / n, u = 1 - t; cur.p.push([u * u * u * p0[0] + 3 * u * u * t * p1[0] + 3 * u * t * t * p2[0] + t * t * t * p3[0], u * u * u * p0[1] + 3 * u * u * t * p1[1] + 3 * u * t * t * p2[1] + t * t * t * p3[1]]); }
+  };
+  cmds.forEach(k => {
+    if (k[0] === 'M') { cur = { p: [[k[1], k[2]]], closed: false }; subs.push(cur); px = k[1]; py = k[2]; }
+    else if (k[0] === 'L') { cur.p.push([k[1], k[2]]); px = k[1]; py = k[2]; }
+    else if (k[0] === 'Q') { bez([px, py], [px + 2 / 3 * (k[1] - px), py + 2 / 3 * (k[2] - py)], [k[3] + 2 / 3 * (k[1] - k[3]), k[4] + 2 / 3 * (k[2] - k[4])], [k[3], k[4]]); px = k[3]; py = k[4]; }
+    else if (k[0] === 'C') { bez([px, py], [k[1], k[2]], [k[3], k[4]], [k[5], k[6]]); px = k[5]; py = k[6]; }
+    else if (k[0] === 'Z' && cur) { const a = cur.p[0], b = cur.p[cur.p.length - 1]; if (Math.hypot(a[0] - b[0], a[1] - b[1]) > 0.05) cur.p.push([a[0], a[1]]); cur.closed = true; px = a[0]; py = a[1]; }
+  });
+  return subs.map(s => { const o = [s.p[0]]; for (let i = 1; i < s.p.length; i++) { const q = o[o.length - 1]; if (Math.hypot(s.p[i][0] - q[0], s.p[i][1] - q[1]) > 0.04) o.push(s.p[i]); } return { p: o, closed: s.closed }; }).filter(s => s.p.length > 1);
+}
+function turnAt(p, i, j, k) { const a = Math.atan2(p[j][1] - p[i][1], p[j][0] - p[i][0]), b = Math.atan2(p[k][1] - p[j][1], p[k][0] - p[j][0]); let d = b - a; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; return d; }
+function runs(sub) {              // cut at the corners
+  const p = sub.p, n = p.length, CORNER = 0.62, cuts = [];
+  for (let i = 1; i < n - 1; i++) if (Math.abs(turnAt(p, i - 1, i, i + 1)) > CORNER) cuts.push(i);
+  let ring = false;
+  if (sub.closed) { if (Math.abs(turnAt(p, n - 2, 0, 1)) > CORNER) cuts.unshift(0); else if (!cuts.length) ring = true; }
+  if (ring) return [{ p: p, ring: true }];
+  if (sub.closed && cuts[0] !== 0) {          // start the walk at a corner, so that no groove is cut in two at the seam
+    const c = cuts[0], q = p.slice(c, n - 1).concat(p.slice(0, c + 1)); return runs({ p: q, closed: false });
+  }
+  const out = []; let a = 0;
+  cuts.forEach(c => { if (c > a) out.push({ p: p.slice(a, c + 1) }); a = c; });
+  if (a < n - 1) out.push({ p: p.slice(a) });
+  return out;
+}
+function lengthOf(p) { let l = 0; for (let i = 1; i < p.length; i++) l += Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]); return l; }
+function along(p, L, m) {         // m + 1 points at even steps, each with the way the line runs there
+  const out = []; let seg = 1, acc = 0, sl = Math.hypot(p[1][0] - p[0][0], p[1][1] - p[0][1]);
+  for (let i = 0; i <= m; i++) {
+    const d = L * i / m;
+    while (seg < p.length - 1 && acc + sl < d - 1e-9) { acc += sl; seg++; sl = Math.hypot(p[seg][0] - p[seg - 1][0], p[seg][1] - p[seg - 1][1]); }
+    const t = sl ? Math.min(1, Math.max(0, (d - acc) / sl)) : 0, a = p[seg - 1], b = p[seg];
+    out.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, (b[0] - a[0]) / (sl || 1), (b[1] - a[1]) / (sl || 1)]);
+  }
+  // the way it runs, taken over the neighbours, so that a sampled curve has no facets
+  return out.map((q, i) => { const a = out[Math.max(0, i - 1)], b = out[Math.min(m, i + 1)], dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy); return l > 1e-6 ? [q[0], q[1], dx / l, dy / l] : q; });
+}
+function carve(cmds, sw, seed, soft) {
+  const rnd = rngOf(seed), out = [], TAU = Math.PI * 2;
+  const smooth = (tip0, ctrl, tip1) => {       // from one point to another through the middles of the points between
+    for (let i = 0; i < ctrl.length; i++) { const c = ctrl[i], e = i === ctrl.length - 1 ? tip1 : [(c[0] + ctrl[i + 1][0]) / 2, (c[1] + ctrl[i + 1][1]) / 2]; out.push(['Q', c[0], c[1], e[0], e[1]]); }
+  };
+  flatten(cmds).forEach(sub => runs(sub).forEach(r => {
+    let p = r.p; const L = lengthOf(p); if (L < 0.6) return;
+    let bend = 0; for (let i = 1; i < p.length - 1; i++) bend += Math.abs(turnAt(p, i - 1, i, i + 1));
+    const straight = bend < 0.12, wob = soft * Math.min(1.05, 0.22 + L * 0.008), f1 = TAU / (70 + rnd() * 80), f2 = TAU / (26 + rnd() * 26), h1 = rnd() * TAU, h2 = rnd() * TAU, f3 = TAU / (30 + rnd() * 50), h3 = rnd() * TAU;
+    if (r.ring) {
+      const m = Math.max(8, Math.round(L / 8.5)), q = along(p, L, m).slice(0, m), oa = [], ib = [], grow = 1 + (rnd() - 0.5) * 0.012 * soft;
+      let cx = 0, cy = 0; q.forEach(v => { cx += v[0] / m; cy += v[1] / m; });
+      q.forEach((v, i) => {
+        const s = L * i / m, k = Math.round(L * f1 / TAU) || 1, w = wob * 0.8 * Math.sin(TAU * k * i / m + h1) + wob * 0.35 * Math.sin(TAU * Math.max(2, Math.round(L * f2 / TAU)) * i / m + h2);
+        const hw = sw / 2 * (1 + 0.2 * soft * Math.sin(TAU * Math.max(1, Math.round(L * f3 / TAU)) * i / m + h3)), nx = -v[3], ny = v[2];
+        const x = cx + (v[0] - cx) * grow + nx * w, y = cy + (v[1] - cy) * grow + ny * w;
+        oa.push([x + nx * hw, y + ny * hw]); ib.push([x - nx * hw, y - ny * hw]);
+      });
+      [oa, ib.reverse()].forEach(c => { const n = c.length, mid = i => [(c[i % n][0] + c[(i + 1) % n][0]) / 2, (c[i % n][1] + c[(i + 1) % n][1]) / 2], s0 = mid(n - 1); out.push(['M', s0[0], s0[1]]); for (let i = 0; i < n; i++) { const e = mid(i); out.push(['Q', c[i][0], c[i][1], e[0], e[1]]); } out.push(['Z']); });
+      return;
+    }
+    // a groove: a touch past each end, a little off its mark
+    const over0 = L > 9 ? (rnd() * 1.5 - 0.2) * soft : 0, over1 = L > 9 ? (rnd() * 1.5 - 0.2) * soft : 0;
+    const k = straight ? (L < 34 ? 1 : Math.min(6, Math.round(L / 30) + 1)) : Math.max(2, Math.round(L / 8));
+    const q = along(p, L, k + 1), ang = straight && L > 6 ? (rnd() - 0.5) * 0.02 * soft * Math.min(1, 40 / L) : 0, mx = (q[0][0] + q[k + 1][0]) / 2, my = (q[0][1] + q[k + 1][1]) / 2, ca = Math.cos(ang), sa = Math.sin(ang);
+    const jx = (rnd() - 0.5) * 0.5 * soft, jy = (rnd() - 0.5) * 0.5 * soft;
+    const at = i => {
+      const v = q[i], s = L * i / (k + 1), t = i / (k + 1), w = (i === 0 || i === k + 1 ? 0.3 : 1) * (wob * 0.75 * Math.sin(s * f1 + h1) + wob * 0.4 * Math.sin(s * f2 + h2));
+      let x = v[0] - v[3] * w, y = v[1] + v[2] * w; const rx = x - mx, ry = y - my; x = mx + rx * ca - ry * sa + jx; y = my + rx * sa + ry * ca + jy;
+      return [x, y, v[2], v[3], t, s];
+    };
+    const pts = []; for (let i = 0; i <= k + 1; i++) pts.push(at(i));
+    const a = pts[0], b = pts[k + 1], tip0 = [a[0] - a[2] * over0, a[1] - a[3] * over0], tip1 = [b[0] + b[2] * over1, b[1] + b[3] * over1];
+    const left = [], right = [], lean = (rnd() - 0.5) * 0.3 * soft;
+    for (let i = 1; i <= k; i++) {
+      const v = pts[i], prof = k === 1 ? 2.25 : (0.7 + 0.62 * Math.pow(Math.sin(Math.PI * v[4]), 0.5)) * (1 + 0.16 * soft * Math.sin(v[5] * f3 + h3)) * (i === 1 || i === k ? 1.12 : 1);
+      const hw = sw / 2 * prof, nx = -v[3], ny = v[2];
+      left.push([v[0] + nx * hw * (1 + lean), v[1] + ny * hw * (1 + lean)]); right.push([v[0] - nx * hw * (1 - lean), v[1] - ny * hw * (1 - lean)]);
+    }
+    out.push(['M', tip0[0], tip0[1]]); smooth(tip0, left, tip1); smooth(tip1, right.reverse(), tip0); out.push(['Z']);
+  }));
+  return out;
+}
+
 // ── packing a shape ───────────────────────────────────────────────────────────────────────────────────────────────
 function pack(cmds) {          // absolute pixels → relative path data in whole units
   let d = '', px = 0, py = 0, sx = 0, sy = 0, last = '';
@@ -158,8 +250,8 @@ function pack(cmds) {          // absolute pixels → relative path data in whol
   });
   return d;
 }
-function finish(fill, stroke, sw, target) {
-  const all = (fill || []).concat(stroke || []), b = box(all), pad = Math.max(2, sw);
+function finish(fill, stroke, sw, target, padBy) {
+  const all = (fill || []).concat(stroke || []), b = box(all), pad = Math.max(2, sw, padBy || 0);
   let s = target ? (target - 2 * pad) / (b[2] - b[0]) : 1;
   const mv = c => c ? scaleBy(shift(c, -b[0], -b[1]), s).map(k => { const o = [k[0]]; for (let i = 1; i < k.length; i++) o.push(k[i] + pad); return o; }) : null;
   return { w: Math.round(((b[2] - b[0]) * s + 2 * pad) * 10) / 10, h: Math.round(((b[3] - b[1]) * s + 2 * pad) * 10) / 10, f: fill && fill.length ? pack(mv(fill)) : '', s: stroke && stroke.length ? pack(mv(stroke)) : '', sw: Math.round(sw * s * U * 10) / 10 };
@@ -186,7 +278,11 @@ fs.readFileSync(path.join(ROOT, 'scripts', 'wall.tsv'), 'utf8').split(/\r?\n/).f
   const file = path.join(ROOT, link.split('#')[0].replace(/^\//, '')); if (link.charAt(0) !== '/' || !fs.existsSync(file) || fs.statSync(file).isDirectory()) die(id + ': no page ' + link);
   let it, str = '', fkey = '';
   const m = src.split(':');
-  if (m[0] === 'draw') { const fn = draw[m[1]]; if (!fn) die(id + ': no drawing ' + m[1]); const dr = fn(); it = finish(dr.f ? dr.f.c : null, dr.s ? dr.s.c : null, dr.sw || 1.6, +o.w || 0); }
+  if (m[0] === 'draw') {
+    const fn = draw[m[1]]; if (!fn) die(id + ': no drawing ' + m[1]); const dr = fn(), sw = dr.sw || 1.6;
+    if (o.ruled) it = finish(dr.f ? dr.f.c : null, dr.s ? dr.s.c : null, sw, +o.w || 0);       // as the pen ruled it (for comparing)
+    else it = finish((dr.f ? dr.f.c : []).concat(dr.s ? carve(dr.s.c, sw * (dr.cut || 1.18), hashOf(id), dr.soft === undefined ? 1 : dr.soft) : []), null, 0, +o.w || 0, sw);
+  }
   else {
     if (m[0] === 'scribe') { const s = scribeSample(m[1], m[2], +m[3], o); str = s.str; fkey = s.font; }
     else if (m[0] === 'cps') { fkey = m[1]; str = m[2].split(' ').map(h => String.fromCodePoint(parseInt(h, 16))).join(''); if (NAMES) console.log(id + ': ' + m[2].split(' ').map(h => UCD[parseInt(h, 16)] || (h === '20' ? '·' : '?? ' + h)).join(' | ')); }

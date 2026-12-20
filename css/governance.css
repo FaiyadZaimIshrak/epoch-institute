@@ -1525,8 +1525,34 @@ html:not([data-kids="1"]) #nav-search-btn .nav-search-lbl { display: inline; fle
 html:not([data-kids="1"]) #nav-search-btn .nav-search-key { display: inline-block; font: 600 11px var(--font-ui); line-height: 1; padding: 4px 6px; border: 1px solid var(--field-border); border-radius: 6px; color: var(--muted); background: none; }
 html:not([data-kids="1"]) #nav-search-btn:hover .nav-search-lbl { color: var(--gold); }
 }
+@media (min-width: 1500px) and (max-width: 1719px) {
+html:not([data-kids="1"]) .nav-links { left: calc(50% - 62px); }
+html:not([data-kids="1"]) #nav-search-btn { width: auto; min-width: 200px; justify-content: flex-start; gap: 9px; padding: 0 10px 0 13px; }
+html:not([data-kids="1"]) #nav-search-btn .nav-search-lbl { display: inline; flex: 1; text-align: left; font: 14px var(--font-ui); color: var(--muted); white-space: nowrap; }
+html:not([data-kids="1"]) #nav-search-btn .nav-search-more { display: none; }
+html:not([data-kids="1"]) #nav-search-btn .nav-search-key { display: inline-block; font: 600 11px var(--font-ui); line-height: 1; padding: 4px 6px; border: 1px solid var(--field-border); border-radius: 6px; color: var(--muted); background: none; }
+html:not([data-kids="1"]) #nav-search-btn:hover .nav-search-lbl { color: var(--gold); }
+}
 @media (hover: none) {
 #nav-search-btn .nav-search-key { display: none !important; }
+}
+@media (hover: hover) {
+.site-nav [data-tip] { position: relative; }
+.site-nav [data-tip]::after { content: attr(data-tip); position: absolute; top: calc(100% + 9px); left: 50%; transform: translate(-50%, -3px); padding: 5px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: 600 12px/1.2 var(--font-ui); letter-spacing: 0; text-transform: none; white-space: nowrap; box-shadow: 0 6px 18px rgba(0,0,0,0.28); opacity: 0; pointer-events: none; transition: opacity 0.12s, transform 0.12s; z-index: 6; }
+.site-nav [data-tip]:hover::after, .site-nav [data-tip]:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
+.site-nav [data-tip][aria-expanded="true"]::after, .site-nav #theme-toggle.is-open::after { display: none; }
+.site-nav #theme-toggle[data-tip]::after { left: auto; right: -6px; transform: translate(0, -3px); }
+.site-nav #theme-toggle[data-tip]:hover::after, .site-nav #theme-toggle[data-tip]:focus-visible::after { transform: none; }
+}
+@media (min-width: 1500px) {
+html:not([data-kids="1"]) #nav-search-btn[data-tip]::after { display: none; }
+}
+main.empire-page > .page-useful, main.empire-page > .next-read { box-sizing: border-box; max-width: 860px; margin-left: auto; margin-right: auto; padding-left: clamp(14px, 4vw, 40px); padding-right: clamp(14px, 4vw, 40px); }
+main.empire-page > .next-read { margin-bottom: 44px; }
+@media (min-width: 1300px) {
+.empire-toc ul { top: 90px; border-left: 0; }
+.empire-toc ul::before { content: "On this page"; display: block; margin: 0 0 8px; font: 600 12px/1.5 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.empire-toc li { border-left: 1px solid var(--border); }
 }
 :root[data-skin="winter"]:not([data-kids="1"]) {
   --bg: #0a1320; --surface: #101c2c; --border: #24384e; --field-border: #5f7a94; --text: #e6edf3; --muted: #94a6b8;
@@ -1672,6 +1698,17 @@ html:not([data-kids="1"]) #nav-search-btn:hover .nav-search-lbl { color: var(--g
 .look-snow input { width: 18px; height: 18px; accent-color: var(--gold); }
 .look-wall { flex-wrap: wrap; row-gap: 0; }
 .look-wall small { flex-basis: 100%; margin-left: 26px; font-size: 12px; line-height: 1.3; color: var(--muted); }
+.wall-frieze { position: relative; height: 150px; overflow: hidden; contain: layout paint; }
+@media (max-width: 600px) {
+.wall-frieze { height: 166px; }
+}
+[data-kids="1"] .wall-frieze, [data-skin="contrast"] .wall-frieze { display: none; }
+@media (prefers-reduced-motion: reduce) {
+.wall-frieze { display: none; }
+}
+@media print {
+.wall-frieze { display: none; }
+}
 .look-note { font-family: var(--font-ui); font-size: 12.5px; color: var(--muted); margin: 8px 2px 0; }
 .look-note[hidden] { display: none; }
 :root[data-kids="1"] {

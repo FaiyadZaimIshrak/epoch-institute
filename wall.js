@@ -1,8 +1,12 @@
 // The torchlit wall (Dec 2026): behind a page, in its empty margins only, stands a wall of real inscriptions and
 // drawings (wall-data.js, written by scripts/tools/make-wall.js from scripts/wall.tsv). They are all but invisible
 // until the pointer, which carries a light, comes near: then they glow, a line says what each is, and a click opens
-// its page. Loaded by shared-nav.js after the page is idle, and only with a mouse on a wide screen; never in Kids
-// mode, under reduced motion or Save-Data, in the high-contrast look or in print.
+// its page. Loaded by shared-nav.js after the page is idle; never in Kids mode, under reduced motion or Save-Data, in
+// the high-contrast look or in print.
+// Two parts. The margins (with a mouse, on a window of 1000 px or more, not on the canvas tools): carvings beside the
+// page's column, small ones where the margin is narrow. The frieze (every page, every device): a band of carvings
+// above the footer, div.wall-frieze, whose room shared-nav.js keeps when it draws the footer; on a touch screen the
+// light crosses it as it is scrolled through, or goes where a finger is put.
 //
 // Nothing here may ever stand behind or over the page's own words:
 //   1. scan() reads where everything the page shows is (text, pictures, controls, boxes with a ground or a rule);
@@ -14,9 +18,11 @@
 (function () {
   'use strict';
   if (window.epochWall) return;
-  var WALL_DATA_SRC = '/wall-data.js?v=bcacec7c4a';
+  var WALL_DATA_SRC = '/wall-data.js?v=e0db480330';
   var doc = document, html = doc.documentElement, body = doc.body;
-  var R = 250, STRIP = 430, PADO = 22, PADI = 36, ZX = 26, ZY = 18, MINS = 0.72, MINW = 104, BAND = 8, SVGNS = 'http://www.w3.org/2000/svg';
+  var R = 250, STRIP = 430, PADO = 22, PADI = 36, ZX = 26, ZY = 18, MINS = 0.72, MINW = 58, BAND = 8, SVGNS = 'http://www.w3.org/2000/svg';
+  var TOOLS = /^\/(atlas|timeline|inventions|explorer|connections|race|journeys|faiths)$/;      // pages that draw and move things of their own: the frieze only
+  var full = false, fz = null, fcap = null, fzBox = null, touchT = 0, moused = false, tapNamed = null;
   var on = false, stale = true, D = null, loading = null, root = null, light = null, style = null, ro = null;
   var W = 0, VH = 0, DH = 0, zones = [], fixedEls = [], fixedSet = null, bareMap = null, items = [], lit = {}, held = {}, capOn = null;
   var tx = -1, ty = -1, seen = false, ground = true, raf = 0, relay = 0, idleT = 0, moveT = 0, gid = 0, mcv = null;
@@ -24,19 +30,24 @@
 
   // ── when it may show ──────────────────────────────────────────────────────────────────────────────────────────────
   function mq(q) { return !!(window.matchMedia && matchMedia(q).matches); }
-  function allowed() {
+  function mode() {                // 0 nothing, 1 the frieze only, 2 the margins and the frieze
     var off = false; try { off = localStorage.getItem('epoch-wall') === 'off'; } catch (e) {}
-    return !off && html.getAttribute('data-kids') !== '1' && html.getAttribute('data-skin') !== 'contrast' &&
-      mq('(hover: hover) and (pointer: fine)') && !mq('(prefers-reduced-motion: reduce)') && !mq('print') &&
-      !(navigator.connection && navigator.connection.saveData) && html.clientWidth >= 1180 && 'ResizeObserver' in window;
+    if (off || html.getAttribute('data-kids') === '1' || html.getAttribute('data-skin') === 'contrast' || mq('(prefers-reduced-motion: reduce)') || mq('print') ||
+      (navigator.connection && navigator.connection.saveData) || !('ResizeObserver' in window)) return 0;
+    if (mq('(hover: hover) and (pointer: fine)') && html.clientWidth >= 1000 && !TOOLS.test(location.pathname.replace(/\/+$/, ''))) return 2;
+    return doc.querySelector('.wall-frieze') ? 1 : 0;
   }
+  function allowed() { return mode() > 0; }
 
   var CSS = '.wall{position:absolute;left:0;top:0;width:100%;height:0;overflow:hidden;contain:strict;pointer-events:none;z-index:1;opacity:1;transition:opacity .45s}' +
     '.wall.is-stale{opacity:0;transition:none}' +
     '.wall-it{position:absolute;display:block;color:rgb(var(--gold-light-rgb));text-decoration:none!important;pointer-events:none;-webkit-user-select:none;user-select:none;cursor:pointer;outline:0}' +
     '.wall-it.is-lit{pointer-events:auto}' +
     '.wall-art{display:block;margin:0 auto;overflow:visible}' +
-    '.wall-b{opacity:.06;fill:currentColor;stroke:currentColor}[data-theme="light"] .wall-b{opacity:.1}' +
+    '.wall-b{opacity:.075;fill:currentColor;stroke:currentColor}[data-theme="light"] .wall-b{opacity:.115}' +
+    '.wall-frieze .wall-it{pointer-events:auto}.wall-frieze .wall-b{opacity:.2}[data-theme="light"] .wall-frieze .wall-b{opacity:.26}' +
+    '.wall-fcap{position:absolute;left:14px;right:14px;bottom:9px;margin:0;font:400 12.5px/1.38 "Source Sans 3","Source Sans 3 Fallback","Segoe UI",Arial,sans-serif;letter-spacing:.01em;text-align:center;color:var(--muted);opacity:0;transition:opacity .5s;pointer-events:none;-webkit-user-select:none;user-select:none}' +
+    '.wall-fcap.is-on{opacity:1;transition:opacity .25s}.wall-fcap::before{content:attr(data-l);font-weight:600;color:rgb(var(--gold-light-rgb));margin-right:.5em}.wall-fcap::after{content:attr(data-d)}' +
     '.wall-l{opacity:0;transition:opacity 1.7s ease-out}.wall-it.is-lit .wall-l{opacity:1;transition:opacity .2s ease-out}' +
     '.wall-pf{stroke:none}.wall-ps{fill:none;stroke-linecap:round;stroke-linejoin:round}' +
     '.wall-s0,.wall-s1,.wall-s2{stop-color:rgb(var(--gold-light-rgb))}.wall-s0{stop-opacity:.98}.wall-s1{stop-opacity:.4}.wall-s2{stop-opacity:.1}' +
@@ -82,7 +93,7 @@
   // an element that shows nothing of its own: the wall may be seen through it
   function bare(el) {
     if (!el || el === html || el === body) return true;
-    if (root && root.contains(el)) return true;
+    if ((root && root.contains(el)) || (fz && fz.contains(el))) return true;
     var v = bareMap.get(el); if (v !== undefined) return v;
     var cs = getComputedStyle(el);
     v = !(grounded(el, cs) || ownText(el) || (!el.firstElementChild && sides(cs).length) || (pseudo(el) && el.getBoundingClientRect().width < W * 0.9));
@@ -94,7 +105,7 @@
     function add(l, t, r, b) { if (r - l < 3 && b - t < 3) return; if (r < 0 || l > W) return; zones.push([l + sx - ZX, t + sy - ZY, r + sx + ZX, b + sy + ZY]); }
     (function walk(el) {
       for (var c = el.firstElementChild; c; c = c.nextElementSibling) {
-        if (c === root || c === light || SKIP[c.tagName] || c.className === 'wall-ring') continue;
+        if (c === root || c === light || c === fz || SKIP[c.tagName] || c.className === 'wall-ring') continue;
         var cs = getComputedStyle(c); if (cs.display === 'none') continue;
         if (cs.position === 'fixed') { fixedEls.push(c); fixedSet.add(c); continue; }
         var r = c.getBoundingClientRect();
@@ -135,14 +146,16 @@
       return n;
     }
     var f = '12.5px "Source Sans 3","Source Sans 3 Fallback","Segoe UI",Arial,sans-serif';
-    return Math.ceil((lines(it[7], '600 ' + f) + lines(it[8], '400 ' + f)) * 17.25) + 2;
+    return Math.ceil((lines(it[7], '600 ' + f) + (cw < 128 ? 0 : lines(it[8], '400 ' + f))) * 17.25) + 2;
   }
-  function place() {
-    var out = [], rnd = rng(hash(location.pathname) + W * 7), I = D.i, deck = [], k, lastKind = -1, recent = [];
-    for (k = 0; k < I.length; k++) deck.push(k);
+  function place(kept) {
+    var out = [], rnd = rng(hash(location.pathname) + W * 7), I = D.i, deck = [], k, lastKind = -1, recent = [], has = {}, lastAt = {};
+    kept.forEach(function (a) { has[a.i] = 1; });
+    for (k = 0; k < I.length; k++) if (!has[k]) deck.push(k);
     for (k = deck.length - 1; k > 0; k--) { var j = Math.floor(rnd() * (k + 1)), t = deck[k]; deck[k] = deck[j]; deck[j] = t; }
     var ft = doc.querySelector('body > footer, footer.site-footer, footer'), lim = DH - 30;
     if (ft) lim = Math.min(lim, ft.getBoundingClientRect().top + (window.scrollY || 0) - 30);
+    if (fz && fz.offsetHeight) lim = Math.min(lim, fz.getBoundingClientRect().top + (window.scrollY || 0) - 26);
     var nb = Math.max(1, Math.ceil(lim / BAND)), fl = new Float32Array(nb), fr = new Float32Array(nb);
     for (k = 0; k < nb; k++) { fl[k] = STRIP + 200; fr[k] = STRIP + 200; }
     zones.forEach(function (z) {
@@ -151,10 +164,10 @@
     });
     FL = fl; FR = fr; NB = nb;
     function free(arr, y0, y1) { if (y1 >= lim || y0 < 0) return 0; var m = 1e9; for (var i = Math.floor(y0 / BAND), e = Math.floor(y1 / BAND); i <= e && i < nb; i++) if (arr[i] < m) m = arr[i]; return m; }
-    function take(usable) {                         // the next carving that fits, of another kind than the last and not a script just shown
+    function take(usable, mins, y) {                   // the next carving that fits, of another kind than the last and not a script just shown
       var pass, i, c;
-      for (pass = 0; pass < 2; pass++) for (i = 0; i < Math.min(deck.length, pass ? 30 : 16); i++) {
-        c = deck[i]; if (I[c][2] * MINS > usable) continue;
+      for (pass = 0; pass < 2; pass++) for (i = 0; i < Math.min(deck.length, pass ? 40 : 16); i++) {
+        c = deck[i]; if (I[c][2] * mins > usable || (lastAt[c] !== undefined && y - lastAt[c] < 2600)) continue;
         if (!pass && (I[c][1] === lastKind && rnd() < 0.8 || recent.indexOf(I[c][7]) >= 0)) continue;
         deck.splice(i, 1); deck.push(c); return c;
       }
@@ -164,39 +177,64 @@
     while ((!done[0] || !done[1]) && out.length < 110 && guard++ < 6000) {
       var side = done[0] ? 1 : done[1] ? 0 : (ys[0] <= ys[1] ? 0 : 1), arr = side ? fr : fl, y = ys[side];
       if (y > lim - 90) { done[side] = true; continue; }
-      var f0 = free(arr, y, y + 70), band = Math.min(f0, STRIP), usable = band - PADI - (band < f0 ? 6 : PADO);
+      // a narrow margin (a window not much wider than the page) takes small carvings, close to the page and to the edge
+      var f0 = free(arr, y, y + 70), band = Math.min(f0, STRIP), slim = band < 200, pi = slim ? 20 : PADI, po = slim ? 9 : PADO, usable = band - pi - (band < f0 ? 6 : po);
       if (usable < MINW) { ys[side] = y + 44; continue; }
-      var pick = take(usable); if (pick < 0) { ys[side] = y + 90; continue; }
+      var pick = take(usable, slim ? 0.5 : MINS, y); if (pick < 0) { ys[side] = y + 90; continue; }
       var it = I[pick], sc = Math.min(1, usable / it[2]); if (sc > 0.86) sc *= 0.9 + rnd() * 0.1;
       var w = it[2] * sc, ah = it[3] * sc, cw = Math.min(usable, Math.max(w, 172)), ch = capHeight(it, cw), bw = Math.max(w, cw), h = ah + 8 + ch;
-      var f1 = free(arr, y - 12, y + h + 12), band1 = Math.min(f1, STRIP), room = band1 - PADI - (band1 < f1 ? 6 : PADO) - bw;
+      var f1 = free(arr, y - 12, y + h + 12), band1 = Math.min(f1, STRIP), room = band1 - pi - (band1 < f1 ? 6 : po) - bw;
       if (room < 0) { ys[side] = y + 36; deck.unshift(deck.pop()); continue; }
-      var x = side ? W - f1 + PADI + room * rnd() * 0.8 : f1 - PADI - bw - room * rnd() * 0.8;
+      var x = side ? W - f1 + pi + room * rnd() * 0.8 : f1 - pi - bw - room * rnd() * 0.8;
       out.push({ i: pick, id: it[0], side: side, x: Math.round(x), y: Math.round(y), bw: Math.round(bw), w: w, ah: ah, h: h, cw: cw, sc: sc, rot: it[1] === 0 || D.k[it[1]] === 'pattern' ? (rnd() - 0.5) * 4.4 : 0, el: null, art: null, grad: null, ok: null });
-      lastKind = it[1]; recent.push(it[7]); if (recent.length > 7) recent.shift();
-      ys[side] = y + h + 96 + rnd() * 200;
+      lastKind = it[1]; lastAt[pick] = y; recent.push(it[7]); if (recent.length > 7) recent.shift();
+      ys[side] = y + h + 58 + rnd() * 130;
     }
     return out;
   }
+  // the frieze: one row of carvings across the band above the footer, of mixed kinds, none that stands in the margins
+  function frieze() {
+    var out = []; fzBox = null; if (!fz || !fz.offsetHeight) return out;
+    var r = fz.getBoundingClientRect(), sx = window.scrollX || 0, sy = window.scrollY || 0, fw = r.width, fh = r.height, capH = fw < 600 ? 58 : 40, artH = fh - capH - 22;
+    fzBox = [r.left + sx, r.top + sy, r.right + sx, r.bottom + sy];
+    var rnd = rng(hash(location.pathname + '|frieze') + Math.round(fw)), I = D.i, deck = [], k, x = 0, row = [], lastKind = -1, labels = {};
+    for (k = 0; k < I.length; k++) deck.push(k);
+    for (k = deck.length - 1; k > 0; k--) { var j = Math.floor(rnd() * (k + 1)), t = deck[k]; deck[k] = deck[j]; deck[j] = t; }
+    var room = fw - 44, maxW = Math.min(210, room * 0.46);
+    for (k = 0; k < deck.length && row.length < 14; k++) {
+      var it = I[deck[k]], sc = Math.min(1, artH / it[3], maxW / it[2]);
+      if (sc < 0.56 || labels[it[7]] || (it[1] === lastKind && rnd() < 0.7)) continue;
+      var w = it[2] * sc, gap = row.length ? 40 + rnd() * 44 : 0; if (x + gap + w > room) { if (row.length && w > 60) continue; if (row.length) break; }
+      x += gap; row.push({ i: deck[k], id: it[0], rx: x, w: w, ah: it[3] * sc, sc: sc }); x += w; lastKind = it[1]; labels[it[7]] = 1;
+    }
+    var off = (fw - x) / 2;
+    row.forEach(function (a) {
+      var lx = Math.round(off + a.rx), ly = Math.round(12 + (artH - a.ah) / 2);
+      out.push({ i: a.i, id: a.id, side: 2, fz: true, lx: lx, ly: ly, x: Math.round(fzBox[0] + lx), y: Math.round(fzBox[1] + ly), bw: Math.round(a.w), w: a.w, ah: a.ah, h: a.ah, cw: 0, sc: a.sc, rot: 0, el: null, art: null, grad: null, ok: true });
+    });
+    return out;
+  }
+  function inBand(px, py) { return !!fzBox && px >= fzBox[0] && px <= fzBox[2] && py >= fzBox[1] && py <= fzBox[3]; }
 
   // ── drawing them ──────────────────────────────────────────────────────────────────────────────────────────────────
   function svg(name, at) { var e = doc.createElementNS(SVGNS, name); for (var k in at) e.setAttribute(k, at[k]); return e; }
   function render(list) {
     var old = {}, k; items.forEach(function (a) { if (a.el) old[a.key] = a; });
     list.forEach(function (a) {
-      a.key = a.id + ':' + a.x + ':' + a.y + ':' + a.bw + ':' + Math.round(a.w);
+      a.key = a.fz ? 'f:' + a.id + ':' + a.lx + ':' + a.ly + ':' + Math.round(a.w) : a.id + ':' + a.x + ':' + a.y + ':' + a.bw + ':' + Math.round(a.w);
       var o = old[a.key];
-      if (o) { a.el = o.el; a.art = o.art; a.grad = o.grad; a.hold = o.hold; a.ok = null; delete old[a.key]; return; }
+      if (o) { a.el = o.el; a.art = o.art; a.grad = o.grad; a.hold = o.hold; a.ok = a.fz ? true : null; delete old[a.key]; return; }
       var it = D.i[a.i], el = doc.createElement('a');
       el.className = 'wall-it'; el.href = it[9]; el.tabIndex = -1; el.setAttribute('aria-hidden', 'true');
       el.setAttribute('data-ga', 'wall_click'); el.setAttribute('data-ga-src', it[0]);
+      var hold = doc.createElement('span'); hold.style.cssText = 'display:block;height:' + a.ah.toFixed(1) + 'px'; el.appendChild(hold); a.el = el; a.hold = hold;
+      if (a.fz) { el.style.cssText = 'left:' + a.lx + 'px;top:' + a.ly + 'px;width:' + a.bw + 'px'; fz.appendChild(el); return; }
       el.style.cssText = 'left:' + a.x + 'px;top:' + a.y + 'px;width:' + a.bw + 'px';
-      var hold = doc.createElement('span'); hold.style.cssText = 'display:block;height:' + a.ah.toFixed(1) + 'px';
-      var cap = doc.createElement('span'); cap.className = 'wall-cap'; cap.style.width = Math.round(a.cw) + 'px'; cap.setAttribute('data-l', it[7]); if (it[8]) cap.setAttribute('data-d', it[8]);
-      el.appendChild(hold); el.appendChild(cap); root.appendChild(el); a.el = el; a.hold = hold;
+      var cap = doc.createElement('span'); cap.className = 'wall-cap'; cap.style.width = Math.round(a.cw) + 'px'; cap.setAttribute('data-l', it[7]); if (it[8] && a.cw >= 128) cap.setAttribute('data-d', it[8]);
+      el.appendChild(cap); root.appendChild(el);
     });
     for (k in old) { if (old[k].el.parentNode) old[k].el.parentNode.removeChild(old[k].el); }
-    items = list; lit = {}; capOn = null;
+    items = list; lit = {}; capOn = null; if (fcap) fcap.classList.remove('is-on');
     items.forEach(function (a) { a.el.classList.remove('is-lit', 'is-cap'); });
   }
   // the carving itself is made when the light first comes near
@@ -248,7 +286,7 @@
     var sx = window.scrollX || 0, sy = window.scrollY || 0, now = {}, best = null, bd = 1e9, i, a;
     // the carvings of this screen and the next stand ready, faint, before any light reaches them
     for (i = 0; i < items.length; i++) { a = items[i]; if (!a.art && a.ok !== false && a.y + a.h > sy - 300 && a.y < sy + VH + 500) ensure(a); }
-    if (!seen) attract(sx, sy);
+    if (!seen) attract(sx, sy); else if (!moused && Date.now() - touchT > 2600 && !bandLight(sx, sy)) { dark(); return; }
     if (tx < 0) return;
     light.style.transform = 'translate3d(' + tx + 'px,' + ty + 'px,0)';
     var px = tx + sx, py = ty + sy;
@@ -265,14 +303,27 @@
     }
     for (var k in lit) if (!now[k] && !held[k] && items[k]) items[k].el.classList.remove('is-lit');
     lit = now;
-    if (best !== capOn) { if (capOn) capOn.el.classList.remove('is-cap'); if (best) best.el.classList.add('is-cap'); capOn = best; }
+    if (best !== capOn) setCap(best);
   }
+  function setCap(best) {
+    if (capOn) capOn.el.classList.remove('is-cap'); if (best) best.el.classList.add('is-cap'); capOn = best;
+    if (!fcap) return;
+    if (best && best.fz) { var it = D.i[best.i]; fcap.setAttribute('data-l', it[7]); fcap.setAttribute('data-d', it[8] || ''); fcap.classList.add('is-on'); } else fcap.classList.remove('is-on');
+  }
+  // without a pointer (a touch screen, or before the mouse has moved): the light crosses the frieze as it is scrolled through
+  function bandLight(sx, sy) {
+    if (!fzBox) return false;
+    var top = fzBox[1] - sy, h = fzBox[3] - fzBox[1]; if (top > VH - 30 || top + h < 40) return false;
+    var p = Math.min(1, Math.max(0, (VH - 30 - top) / Math.max(120, Math.min(VH * 0.62, h + 260)))), w = fzBox[2] - fzBox[0];
+    tx = fzBox[0] - sx + 36 + p * (w - 72); ty = top + (h - 30) * 0.44; light.classList.add('is-on'); light.classList.remove('is-dim'); ground = true; return true;
+  }
+  function dark() { tx = ty = -1; light.classList.remove('is-on'); for (var k in lit) if (items[k]) items[k].el.classList.remove('is-lit'); lit = {}; if (capOn) setCap(null); }
   function ask() { if (!raf) raf = requestAnimationFrame(update); }
   // before the pointer has moved: the light rests on a carving that is in view, so that the wall is found
   function attract(sx, sy) {
     var pick = null;
-    for (var i = 0; i < items.length; i++) { var a = items[i]; if (a.ok !== false && a.y - sy > 96 && a.y + a.h - sy < VH - 40) { pick = a; if (a.y - sy > VH * 0.2) break; } }
-    if (!pick) { tx = ty = -1; light.classList.remove('is-on'); for (var k in lit) if (items[k]) items[k].el.classList.remove('is-lit'); lit = {}; if (capOn) { capOn.el.classList.remove('is-cap'); capOn = null; } return; }
+    for (var i = 0; i < items.length; i++) { var a = items[i]; if (!a.fz && a.ok !== false && a.y - sy > 96 && a.y + a.h - sy < VH - 40) { pick = a; if (a.y - sy > VH * 0.2) break; } }
+    if (!pick) { if (!bandLight(sx, sy)) dark(); return; }
     tx = pick.x + pick.bw / 2 - sx; ty = pick.y + pick.ah / 2 - sy; light.classList.add('is-on');
   }
   function inMargin(px, py) {      // page coordinates: left of everything the page shows on this line, or right of it
@@ -281,8 +332,8 @@
   }
   function onMove(e) {
     if (e.pointerType && e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
-    tx = e.clientX; ty = e.clientY; seen = true;
-    var g = !stale && inMargin(tx + (window.scrollX || 0), ty + (window.scrollY || 0)) && bare(e.target);
+    tx = e.clientX; ty = e.clientY; seen = true; moused = true;
+    var mx = tx + (window.scrollX || 0), my = ty + (window.scrollY || 0), g = !stale && (inBand(mx, my) || (inMargin(mx, my) && bare(e.target)));
     if (g !== ground) { ground = g; light.classList.toggle('is-dim', !g); }
     light.classList.add('is-on'); light.classList.toggle('is-warm', g);
     clearTimeout(idleT); idleT = setTimeout(function () { if (light) light.classList.add('is-dim'); ground = false; }, 7000);
@@ -293,11 +344,27 @@
     if (e.relatedTarget || !seen) return;
     light.classList.remove('is-on'); tx = ty = -1;
     for (var k in lit) if (items[k] && !held[k]) items[k].el.classList.remove('is-lit'); lit = {};
-    if (capOn) { capOn.el.classList.remove('is-cap'); capOn = null; }
+    if (capOn) setCap(null);
+  }
+  function onTouch(e) {            // a finger put on the frieze carries the light
+    var t = e.touches && e.touches[0];
+    if (e.type === 'touchstart') { var te = e.target.closest && e.target.closest('.wall-frieze a.wall-it'); tapNamed = te && capOn && capOn.el === te ? te : null; }
+    if (!t || stale || !inBand(t.clientX + (window.scrollX || 0), t.clientY + (window.scrollY || 0))) return;
+    tx = t.clientX; ty = t.clientY; seen = true; touchT = Date.now(); light.classList.add('is-on'); light.classList.remove('is-dim'); ask();
+  }
+  // by touch: the first tap lights a carving of the frieze and names it, the second opens its page. Heard before the
+  // page's own click handlers (which follow a link at once), so the first tap goes nowhere.
+  function onTap(e) {
+    var fa = e.target.closest && e.target.closest('.wall-frieze a.wall-it'); if (!fa || moused || !on) return;
+    var hit = null; items.forEach(function (a) { if (a.el === fa) hit = a; });
+    if (!hit || tapNamed === fa) return;
+    e.preventDefault(); e.stopPropagation();
+    var r = fa.getBoundingClientRect(); tx = r.left + r.width / 2; ty = r.top + r.height / 2; seen = true; touchT = Date.now(); light.classList.add('is-on'); light.classList.remove('is-dim'); ask();
   }
   // a click on bare ground sends a ring of light across the wall
   function onClick(e) {
-    if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || stale || !bare(e.target) || (root && root.contains(e.target)) || !inMargin(e.clientX + (window.scrollX || 0), e.clientY + (window.scrollY || 0))) return;
+    var cx0 = e.clientX + (window.scrollX || 0), cy0 = e.clientY + (window.scrollY || 0);
+    if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || stale || (e.target.closest && e.target.closest('a.wall-it')) || !(inBand(cx0, cy0) ? (e.target === fz || e.target === fcap) : (bare(e.target) && inMargin(cx0, cy0)))) return;
     var ring = doc.createElement('div'); ring.className = 'wall-ring'; ring.setAttribute('aria-hidden', 'true'); ring.style.left = e.clientX + 'px'; ring.style.top = e.clientY + 'px';
     body.appendChild(ring); setTimeout(function () { if (ring.parentNode) ring.parentNode.removeChild(ring); }, 1400);
     var sx = window.scrollX || 0, sy = window.scrollY || 0, px = e.clientX + sx, py = e.clientY + sy;
@@ -321,20 +388,25 @@
   function layout() {
     relay = 0; if (!on || !D) return;
     if (!allowed()) { stop(); return; }
+    var m = mode(); if ((m === 2) !== full) { stop(); start(); return; }
     W = html.clientWidth; VH = window.innerHeight; DH = height(); root.style.height = DH + 'px';
-    scan(); render(place());
+    var nf = doc.querySelector('.wall-frieze');
+    if (nf !== fz) { fz = nf; fcap = null; }
+    if (fz && !fcap) { fcap = doc.createElement('p'); fcap.className = 'wall-fcap'; fz.appendChild(fcap); }
+    var band = frieze(), list = []; if (full) { scan(); list = place(band); } else { zones = []; fixedEls = []; fixedSet = new WeakSet(); bareMap = new WeakMap(); FL = FR = null; }
+    render(list.concat(band));
     stale = false; lastLay = Date.now(); root.classList.remove('is-stale'); ask();
   }
   function quiet() {               // what is lit is asked about again at once; the layout follows, without hiding the wall
     if (!on || stale) return;
-    items.forEach(function (a) { if (a.ok === true) a.ok = null; });
+    items.forEach(function (a) { if (a.ok === true && !a.fz) a.ok = null; });      // the frieze is the wall's own ground: never in doubt
     clearTimeout(quietT); quietT = setTimeout(function () { idle(function () { if (on && !stale) layout(); }, 600); }, Math.max(380, 2400 - (Date.now() - lastLay)));
   }
   function onMut(list) {
     if (!on || stale || !FL) return;
     for (var i = 0; i < list.length; i++) {
       var m = list[i], el = m.target;
-      if (el === root || el === light || root.contains(el) || el === doc.head) continue;
+      if (el === root || el === light || root.contains(el) || el === doc.head || (fz && fz.contains(el))) continue;
       if (el === body) { var ours = true, j; for (j = 0; j < m.addedNodes.length; j++) if (!/^wall/.test(m.addedNodes[j].className || '')) ours = false; for (j = 0; j < m.removedNodes.length; j++) if (!/^wall/.test(m.removedNodes[j].className || '')) ours = false; if (ours) continue; }
       if (!pend) pend = new Set(); pend.add(el);
     }
@@ -361,8 +433,8 @@
     loading.push(cb);
   }
   function start() {
-    if (on || !allowed()) return;
-    on = true; stale = true; seen = false; tx = ty = -1; ground = true;
+    var m0 = mode(); if (on || !m0) return;
+    on = true; full = m0 === 2; stale = true; seen = false; moused = false; tx = ty = -1; ground = true;
     if (!style) { style = doc.createElement('style'); style.textContent = CSS; doc.head.appendChild(style); }
     root = doc.createElement('div'); root.className = 'wall is-stale'; root.setAttribute('aria-hidden', 'true');
     light = doc.createElement('div'); light.className = 'wall-light'; light.setAttribute('aria-hidden', 'true');
@@ -372,9 +444,10 @@
     body.appendChild(root); body.appendChild(light);
     window.addEventListener('pointermove', onMove, { passive: true });
     window.addEventListener('scroll', ask, { passive: true });
-    doc.addEventListener('mouseout', onOut); doc.addEventListener('click', onClick);
+    window.addEventListener('touchstart', onTouch, { passive: true }); window.addEventListener('touchmove', onTouch, { passive: true });
+    doc.addEventListener('mouseout', onOut); doc.addEventListener('click', onClick); doc.addEventListener('click', onTap, true);
     ro = new ResizeObserver(dirty); ro.observe(body);
-    if ('MutationObserver' in window) { mo = new MutationObserver(onMut); mo.observe(body, { childList: true, subtree: true }); }
+    if (full && 'MutationObserver' in window) { mo = new MutationObserver(onMut); mo.observe(body, { childList: true, subtree: true }); }
     load(function () { if (on) dirty(); });
     if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(function () { if (on && !stale) dirty(); });
   }
@@ -383,20 +456,22 @@
     if (ro) { ro.disconnect(); ro = null; } if (mo) { mo.disconnect(); mo = null; } pend = null; FL = FR = null;
     clearTimeout(relay); clearTimeout(quietT); clearTimeout(idleT); clearTimeout(moveT); if (raf) { cancelAnimationFrame(raf); raf = 0; }
     window.removeEventListener('pointermove', onMove); window.removeEventListener('scroll', ask);
-    doc.removeEventListener('mouseout', onOut); doc.removeEventListener('click', onClick);
+    window.removeEventListener('touchstart', onTouch); window.removeEventListener('touchmove', onTouch);
+    doc.removeEventListener('mouseout', onOut); doc.removeEventListener('click', onClick); doc.removeEventListener('click', onTap, true);
     if (root && root.parentNode) root.parentNode.removeChild(root); if (light && light.parentNode) light.parentNode.removeChild(light);
-    root = light = null; items = []; lit = {}; held = {}; capOn = null;
+    if (fz) { while (fz.firstChild) fz.removeChild(fz.firstChild); }
+    root = light = fz = fcap = fzBox = null; items = []; lit = {}; held = {}; capOn = null;
   }
-  function sync() { if (allowed()) start(); else stop(); }
+  function sync() { var m = mode(); if (!m) stop(); else if (on && (m === 2) !== full) { stop(); start(); } else start(); }
 
   doc.addEventListener('epoch:kids', sync); doc.addEventListener('epoch:skin', sync);
-  window.addEventListener('resize', function () { if (!on) sync(); });
+  window.addEventListener('resize', function () { if (!on || (mode() === 2) !== full) sync(); });
   if (window.matchMedia) ['(prefers-reduced-motion: reduce)', '(hover: hover) and (pointer: fine)'].forEach(function (q) { var m = matchMedia(q); if (m.addEventListener) m.addEventListener('change', sync); });
 
   window.epochWall = {
     sync: sync, relayout: function () { if (on) layout(); },
-    state: function () { return { on: on, stale: stale, data: !!D, seen: seen, zones: zones.length, fixed: fixedEls.length, width: W, height: DH }; },
-    items: function () { return items.map(function (a, i) { return { id: a.id, side: a.side, x: a.x, y: a.y, w: a.bw, h: a.h, ok: a.ok, lit: !!(lit[i] || held[i]), cap: capOn === a, link: D.i[a.i][9] }; }); },
+    state: function () { return { on: on, full: full, stale: stale, data: !!D, seen: seen, zones: zones.length, fixed: fixedEls.length, width: W, height: DH, frieze: fzBox, light: [tx, ty] }; },
+    items: function () { return items.map(function (a, i) { return { id: a.id, side: a.side, frieze: !!a.fz, x: a.x, y: a.y, w: a.bw, h: a.h, ok: a.ok, lit: !!(lit[i] || held[i]), cap: capOn === a, link: D.i[a.i][9] }; }); },
     reach: R
   };
   start();

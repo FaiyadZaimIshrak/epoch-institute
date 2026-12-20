@@ -5121,6 +5121,54 @@ the website text content."
   reduced motion, phones, narrow windows, the contrast look and the tool pages ask for no file; the other looks.
 - A new carving: a line in wall.tsv with a page that says what the caption says, make-wall.js --names --sheet, read
   the sheet, run the test. Never a contested symbol, a sacred likeness, or a caption from memory.
+- **Second round, the same day** (the owner, after seeing it live: "some icons aren't perfect. your design making is too
+  geometric. also, the lighting up and mural effect is not in every page."). This replaces what the paragraphs above
+  say of ruled drawings, of where the wall shows, and of the counts (95 carvings, nine kinds; the file is 292 KB,
+  99 KB compressed; outlines in quarters of a pixel).
+  - **Drawings are cut by hand** (make-wall.js carve): every run of a line between two corners becomes one filled
+    groove, bent a little, a little off its mark, widest in its middle, pointed at its ends and running a touch past
+    the corner; a ring keeps a wavering width. Seeded by the drawing's name. `ruled` in a line's options keeps the
+    pen's lines (for comparing). A drawing that still read as a diagram went (Great Zimbabwe, the windmill, the
+    trireme); the ziggurat and the pyramids were drawn again. Never add a drawing without looking at it large
+    (the work folder's big.js).
+  - **Picture signs (kind `sign`)**: real signs set large, which is where the wall's figures and animals come from:
+    Egyptian hieroglyphs (owl, scarab, falcon, eye of Horus, sedge and bee, lion, man, woman and god …), Linear B
+    ideograms (stallion, chariot, wheel, bull, ram, wheat, wine, spear, helmet) and the Phaistos Disc. What each stands
+    for is the Write tool's own data (scripts/scribe/egyptian.tsv) or the sign's Unicode name; `20` between code
+    points keeps hieroglyphs side by side. Not done, for another round: the oracle-bone forms on Commons (public
+    domain SVGs, one request at a time).
+  - **The frieze, on every page and device:** a band of carvings above the footer (div.wall-frieze; 150 px, 166 on
+    phones; its rule is in shared.css). shared-nav.js wallSlot() writes it with the footer, so the page is as long
+    from the start and nothing moves; not in Kids mode, the contrast look, under reduced motion or Save-Data, or with
+    the wall switched off. Its caption is the band's own line (p.wall-fcap). With a mouse it is lit like the rest.
+    On a touch screen the files are asked for only as the band nears (IntersectionObserver, 900 px), the light
+    crosses the band as it is scrolled through (bandLight), a finger put on it carries the light, the first tap on a
+    carving lights and names it and the second opens its page (onTap, heard in the capture phase, before the page's
+    own link handler). The frieze takes its carvings first; the margins take the others.
+  - **Margins:** from 1000 px (it was 1180); a margin under 200 px takes small carvings close to the page, with the
+    label alone under them (the home page at 1366 px had two carvings and has about twenty); gaps between carvings
+    are about half what they were; a carving shown again on a long page stands 2,600 px or more from its twin.
+    Games, quiz, flashcards, write, compare and governance have margins now. The canvas tools (atlas, timeline,
+    inventions, explorer, connections, race, journeys, faiths: TOOLS in wall.js) keep the frieze only: they move
+    things of their own that no scan could follow. wall.js mode(): 0 nothing, 1 the frieze only, 2 both.
+  - **A trap met:** quiet() put every carving in doubt again, and the doubt check found the frieze's own SVG under
+    it and hid the carving. The frieze is the wall's own ground: its carvings are never verified.
+  - scripts/tests/wall.js (43 checks, 36 pages): also that every page has its frieze right above the footer with
+    its carvings inside it, the home page's narrow margins, the canvas tools, the phone's scroll light and two taps,
+    a short page (CLS 0). Its page reader skips what is not drawn (checkVisibility: a folded details reported lines
+    of text where the frieze stands).
+
+## Interface fixes that came with it (20 Dec 2026; the owner: "What about the interface improvement?")
+- **The header's search is a field from 1500 px** (it was 1720, wider than most laptops, so the owner had never seen
+  it): "Search" and the / key; between 1500 and 1719 px the menu stands 62 px left of centre to make room
+  (.nav-search-more holds the longer words for 1720 and up).
+- **The header's round buttons say what they are** at once under the pointer or the keyboard's focus: shared-nav.js
+  navTips moves each title into data-tip (NAV_TIPS: Search, Surprise me, My shelf, Kids mode, Display).
+- **Profile pages** (every kind, about 7,000 pages): "Was this page useful?" and "Next to read" ran from edge to edge
+  of the window (they are children of main.empire-page, which has no width of its own): now in the page's column.
+  The side list's heading rode over the list at the end of a page (two sticky children of unequal height): the
+  heading is now the list's own ::before.
+- Still plain, and for a round of its own with previews first: menus as lists of words, cards with few pictures.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

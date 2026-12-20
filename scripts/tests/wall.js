@@ -2,13 +2,16 @@
 // The rule this test guards first: no carving and no caption may ever stand on or behind anything the page shows.
 // It reads every line of text, picture, control and box of the page by its own means (not wall.js's) at every
 // screen of the page, and compares them with every carving's box. Then: the light, the caption, the click, the
-// switch, Kids mode, reduced motion, phones, tool pages, a page that changes height, and that nothing moves.
+// switch, Kids mode, reduced motion, a page that changes height, and that nothing moves. And the frieze, the band of
+// carvings above the footer that every page has on every device: its room is there from the start, a phone asks for
+// the files only as it nears, the light crosses it with the scroll, a tap names a carving and a second opens it.
 const fs = require('fs'), path = require('path'), ROOT = process.argv[2];
 const { serve, edge } = require(ROOT + '/scripts/tools/lib.js');
 let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n + (x !== undefined ? '  ' + JSON.stringify(x).slice(0, 420) : '')); if (!c) fails++; };
 const PAGES = ['/', '/encyclopedia/battle-of-hastings', '/encyclopedia/newgrange', '/empire/roman-empire', '/life/napoleon', '/state/duchy-of-bavaria', '/today-in-history/', '/songs/',
   '/discover', '/paths/', '/essays/the-number-in-the-name', '/countries/france', '/centuries/14th-century', '/god/zeus', '/myths/', '/about', '/research', '/profiles', '/encyclopedia/',
-  '/worlds/roman', '/work/parthenon', '/battle/battle-of-hastings', '/people/', '/today', '/method', '/speeches/', '/societies/ancient-rome', '/mythology/greek-mythology', '/new', '/credits/'];
+  '/worlds/roman', '/work/parthenon', '/battle/battle-of-hastings', '/people/', '/today', '/method', '/speeches/', '/societies/ancient-rome', '/mythology/greek-mythology', '/new', '/credits/',
+  '/games', '/quiz', '/governance', '/compare', '/atlas', '/timeline'];
 
 // everything the page shows on the screen just now, read independently of wall.js
 function pageRects() {
@@ -26,9 +29,10 @@ function pageRects() {
   }
   function push(l, t, r, b, what, el) { const c = clipOf(el.parentElement); l = Math.max(l, c[0]); t = Math.max(t, c[1]); r = Math.min(r, c[2]); b = Math.min(b, c[3]); if (r - l > 0.5 && b - t > 0.5) out.push([l, t, r, b, what]); }
   for (const el of document.body.querySelectorAll('*')) {
-    if ((wall && wall.contains(el)) || /wall-(light|ring|glow)/.test(el.className && el.className.baseVal === undefined ? el.className : '') || el.closest('.wall-light')) continue;
+    if ((wall && wall.contains(el)) || el.closest('.wall-frieze') || /wall-(light|ring|glow)/.test(el.className && el.className.baseVal === undefined ? el.className : '') || el.closest('.wall-light')) continue;
     if (/^(SCRIPT|STYLE|TEMPLATE|NOSCRIPT)$/.test(el.tagName)) continue;
     const r = el.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh || r.width < 1 || r.height < 1) continue;
+    if (el.checkVisibility && !el.checkVisibility()) continue;                 // inside a folded details, or otherwise not drawn
     const cs = getComputedStyle(el); if (cs.visibility === 'hidden' || cs.display === 'none' || isFixed(el)) continue;
     const tag = el.tagName.toUpperCase(), what = tag + (el.id ? '#' + el.id : '') + (typeof el.className === 'string' && el.className ? '.' + el.className.split(' ')[0] : '');
     if (/^(IMG|CANVAS|VIDEO|IFRAME|INPUT|BUTTON|SELECT|TEXTAREA|HR|SVG|TABLE)$/.test(tag)) push(r.left, r.top, r.right, r.bottom, what, el);
@@ -71,30 +75,36 @@ function clashes() {
     const ctx = await ctxOf({ viewport: { width: w, height: 860 } }, { 'epoch-theme': theme }); let bad = [], counts = [], extra = [];
     for (const url of PAGES) {
       const p = await open(ctx, url); if (!(await ready(p))) { bad.push(url + ' no wall'); await p.close(); continue; }
-      const info = await p.evaluate(() => ({ n: epochWall.items().length, ids: epochWall.items().map(a => a.id), h: document.documentElement.scrollHeight, bh: Math.ceil(document.body.getBoundingClientRect().bottom + scrollY), sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth }));
+      const info = await p.evaluate(() => ({ n: epochWall.items().length, ids: epochWall.items().map(a => a.id), ys: epochWall.items().map(a => a.y), h: document.documentElement.scrollHeight, bh: Math.ceil(document.body.getBoundingClientRect().bottom + scrollY), sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth }));
       counts.push(info.n); total += info.n; if (info.n) withWall++; info.ids.forEach(i => seenIds.add(i));
+      const fzi = await p.evaluate(() => { const f = document.querySelector('.wall-frieze'), ft = document.getElementById('site-footer'); if (!f || !ft) return 'no band'; const r = f.getBoundingClientRect(), its = epochWall.items().filter(a => a.frieze); if (!its.length) return 'an empty band'; if (Math.abs(r.bottom - ft.getBoundingClientRect().top) > 1) return 'the band is not right above the footer'; const sx = scrollX, sy = scrollY; for (const a of its) if (a.x - sx < r.left + 4 || a.x + a.w - sx > r.right - 4 || a.y - sy < r.top + 4 || a.y + a.h - sy > r.bottom - 30) return a.id + ' leaves the band'; for (let i = 1; i < its.length; i++) if (its[i].x < its[i - 1].x + its[i - 1].w + 20) return its[i].id + ' crowds its neighbour'; return ''; });
+      if (fzi) extra.push(url + ': ' + fzi);
+      if (url === '/' && w === 1366 && (await p.evaluate(() => epochWall.items().filter(a => !a.frieze).length)) < 4) extra.push('the home page has no carvings in its narrow margins at 1366 px');
+      if (/^\/(atlas|timeline)$/.test(url) && (await p.evaluate(() => epochWall.state().full || epochWall.items().some(a => !a.frieze)))) extra.push(url + ' (a canvas tool) has carvings beside its own drawing');
       if (info.sw > info.cw) extra.push(url + ' is wider than the window');
       if (info.h > info.bh + 2) extra.push(url + ' is ' + (info.h - info.bh) + ' px longer than its own content');
-      if (new Set(info.ids).size !== info.ids.length && info.n <= 83) extra.push(url + ' shows a carving twice');
+      { const at = {}; info.ids.forEach((id, i) => { (at[id] = at[id] || []).push(info.ys[i]); }); for (const id in at) { const v = at[id].sort((a, b) => a - b); for (let i = 1; i < v.length; i++) if (v[i] - v[i - 1] < 2000) { extra.push(url + ' shows ' + id + ' twice within ' + Math.round(v[i] - v[i - 1]) + ' px'); break; } } }
       for (let y = 0; y < info.h; y += 760) {
         await p.evaluate(v => scrollTo({ top: v, behavior: 'instant' }), y); await p.waitForTimeout(60);
+        // what the scroll brought in (a box at the foot of the page) is told to the wall within two frames: wait for them, then for the new layout
+        await p.evaluate(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(r, 30)))));
         await p.waitForFunction(() => !epochWall.state().stale, null, { timeout: 5000 }).catch(() => {});
         const c = await p.evaluate(clashes); c.forEach(x => bad.push(url + ' @' + y + ': ' + x));
       }
       await p.close();
     }
     ok('at ' + w + ' px (' + theme + ') no carving touches text, a picture, a control or a box, on any screen of ' + PAGES.length + ' pages', !bad.length, bad.length ? bad.slice(0, 6) : counts);
-    ok('at ' + w + ' px the page is no wider or longer for it, and no carving stands twice', !extra.length, extra.slice(0, 5));
+    ok('at ' + w + ' px the page is no wider or longer for it, no carving stands twice, and every page has its frieze in order', !extra.length, extra.slice(0, 5));
     await ctx.close();
   }
-  ok('what is shown is varied: most of the carvings appear across the pages', seenIds.size >= 70 && withWall >= PAGES.length * 2.4, [seenIds.size, withWall, total]);
+  ok('what is shown is varied, and every page has a wall: most of the carvings appear across the pages', seenIds.size >= 80 && withWall === PAGES.length * 3, [seenIds.size, withWall, total]);
 
   // ── the light, the caption, the click ──
   let ctx = await ctxOf(), p = await open(ctx, '/encyclopedia/battle-of-hastings'); await ready(p);
   const quiet = await p.evaluate(() => ({ lit: epochWall.items().filter(a => a.lit).length, on: document.querySelector('.wall-light').classList.contains('is-on'), hidden: document.querySelector('.wall').getAttribute('aria-hidden'), tab: [].every.call(document.querySelectorAll('.wall-it'), a => a.tabIndex === -1 && a.getAttribute('aria-hidden') === 'true'), text: document.querySelector('.wall').textContent }));
   ok('before the pointer moves the light rests on one carving in view', quiet.on && quiet.lit >= 1, quiet);
   ok('the wall is hidden from screen readers, the keyboard and the page\u2019s text', quiet.hidden === 'true' && quiet.tab && quiet.text === '', quiet);
-  const tgt = await p.evaluate(() => { const a = epochWall.items().find(x => x.y > 140 && x.y + x.h < innerHeight - 20 && x.ok !== false); return a; });
+  const tgt = await p.evaluate(() => { const a = epochWall.items().find(x => !x.frieze && x.y > 140 && x.y + x.h < innerHeight - 20 && x.ok !== false); return a; });
   await p.mouse.move(tgt.x + tgt.w / 2 - 160, tgt.y + 200); await p.mouse.move(tgt.x + tgt.w / 2, tgt.y + 20, { steps: 8 }); await p.waitForTimeout(500);
   const lit = await p.evaluate(id => { const a = epochWall.items().find(x => x.id === id), el = [].find.call(document.querySelectorAll('.wall-it'), e => e.getAttribute('data-ga-src') === id); const cap = el.querySelector('.wall-cap'), l = el.querySelector('.wall-l');
     return { lit: a.lit, cap: a.cap, capOp: +getComputedStyle(cap).opacity, layer: l ? +getComputedStyle(l).opacity : -1, label: getComputedStyle(cap, '::before').content, pe: getComputedStyle(el).pointerEvents, light: document.querySelector('.wall-light').style.transform, under: document.elementFromPoint(a.x + a.w / 2, a.y - scrollY + 20) === el || el.contains(document.elementFromPoint(a.x + a.w / 2, a.y - scrollY + 20)) }; }, tgt.id);
@@ -107,6 +117,18 @@ function clashes() {
   await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 8000 }).catch(() => {}), p.mouse.click(tgt.x + tgt.w / 2, tgt.y + 20)]);
   const went = p.url().replace(base, '');
   ok('a click opens the carving\u2019s page', went === tgt.link || went.split('#')[0] === tgt.link.split('#')[0], [went, tgt.link]);
+  await p.close();
+
+  // ── the frieze under the pointer ──
+  p = await open(ctx, '/encyclopedia/battle-of-hastings'); await ready(p);
+  for (let k = 0; k < 3; k++) { await p.evaluate(() => { const f = document.querySelector('.wall-frieze'); scrollTo({ top: f.getBoundingClientRect().top + scrollY - innerHeight * 0.5, behavior: 'instant' }); }); await p.waitForTimeout(700); await ready(p); }
+  const fa = await p.evaluate(() => { const its = epochWall.items().filter(a => a.frieze), a = its[Math.floor(its.length / 2)]; return { id: a.id, x: a.x - scrollX + a.w / 2, y: a.y - scrollY + a.h / 2, link: a.link, n: its.length }; });
+  await p.mouse.move(fa.x - 200, fa.y - 120); await p.mouse.move(fa.x, fa.y, { steps: 8 }); await p.waitForTimeout(500);
+  const fl = await p.evaluate(id => { const a = epochWall.items().find(x => x.id === id), c = document.querySelector('.wall-fcap'); return { lit: a.lit, cap: a.cap, on: c.classList.contains('is-on'), op: +getComputedStyle(c).opacity, label: getComputedStyle(c, '::before').content, dim: document.querySelector('.wall-light').classList.contains('is-dim'), text: document.querySelector('.wall-frieze').textContent }; }, fa.id);
+  ok('in the frieze the light makes a carving glow, and the band\u2019s own line names it', fa.n >= 4 && fl.lit && fl.cap && fl.on && fl.op > 0.9 && fl.label.length > 4 && !fl.dim && fl.text === '', [fa.n, fl]);
+  await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 8000 }).catch(() => {}), p.mouse.click(fa.x, fa.y)]);
+  const went2 = p.url().replace(base, '');
+  ok('and a click opens its page', went2 === fa.link || went2.split('#')[0] === fa.link.split('#')[0], [went2, fa.link]);
   await p.close();
 
   // ── nothing moves; a click on bare ground sends a ring; a page that grows is laid out again ──
@@ -135,31 +157,64 @@ function clashes() {
   await p.click('#theme-toggle'); await p.waitForTimeout(150);
   const sw = await p.evaluate(() => { const l = document.querySelector('.look-wall'); return { shown: l && !l.hidden, checked: document.getElementById('look-wall').checked }; });
   await p.click('#look-wall'); await p.waitForTimeout(200);
-  const off = await p.evaluate(() => ({ wall: !!document.querySelector('.wall'), light: !!document.querySelector('.wall-light'), key: localStorage.getItem('epoch-wall'), on: epochWall.state().on }));
-  ok('the Display panel has a switch for it, on by default; off takes the wall away and is remembered', sw.shown && sw.checked && !off.wall && !off.light && off.key === 'off' && !off.on, [sw, off]);
+  const off = await p.evaluate(() => ({ wall: !!document.querySelector('.wall'), light: !!document.querySelector('.wall-light'), band: !!document.querySelector('.wall-frieze'), key: localStorage.getItem('epoch-wall'), on: epochWall.state().on }));
+  ok('the Display panel has a switch for it, on by default; off takes the wall and the frieze away and is remembered', sw.shown && sw.checked && !off.wall && !off.light && !off.band && off.key === 'off' && !off.on, [sw, off]);
   await p.click('#look-wall'); await p.waitForTimeout(300); await ready(p);
-  const back = await p.evaluate(() => ({ wall: !!document.querySelector('.wall'), key: localStorage.getItem('epoch-wall'), n: epochWall.items().length }));
-  ok('on brings it back', back.wall && back.key === null && back.n > 0, back);
+  const back = await p.evaluate(() => ({ wall: !!document.querySelector('.wall'), key: localStorage.getItem('epoch-wall'), n: epochWall.items().length, band: epochWall.items().filter(a => a.frieze).length }));
+  ok('on brings both back', back.wall && back.key === null && back.n > 0 && back.band > 0, back);
   await p.evaluate(() => window.setKidsMode && window.setKidsMode(true)); await p.waitForTimeout(300);
-  const kids = await p.evaluate(() => ({ wall: !!document.querySelector('.wall'), light: !!document.querySelector('.wall-light') }));
-  ok('switching Kids mode on removes it', !kids.wall && !kids.light, kids);
+  const kids = await p.evaluate(() => { const f = document.querySelector('.wall-frieze'); return { wall: !!document.querySelector('.wall'), light: !!document.querySelector('.wall-light'), band: f ? getComputedStyle(f).display + ':' + f.children.length : 'none:0' }; });
+  ok('switching Kids mode on removes it, the frieze too', !kids.wall && !kids.light && kids.band === 'none:0', kids);
   await p.close(); await ctx.close();
 
   // ── where it never shows ──
   const never = async (name, o, store, url) => {
     const c = await ctxOf(o, store), q = await open(c, url || '/encyclopedia/battle-of-hastings'); const asked = []; q.on('request', r => { if (/wall(-data)?\.js/.test(r.url())) asked.push(r.url()); });
     await q.waitForTimeout(2600);
-    const r = await q.evaluate(() => ({ wall: !!document.querySelector('.wall'), lib: !!window.epochWall, scripts: [].filter.call(document.scripts, s => /wall/.test(s.src)).length }));
-    ok(name + ': no wall, and its files are not even asked for', !r.wall && !r.lib && !r.scripts && !asked.length, r); await c.close();
+    const r = await q.evaluate(() => { const f = document.querySelector('.wall-frieze'); return { wall: !!document.querySelector('.wall'), lib: !!window.epochWall, scripts: [].filter.call(document.scripts, s => /wall/.test(s.src)).length, band: f ? f.offsetHeight : 0 }; });
+    ok(name + ': no wall, and its files are not even asked for', !r.wall && !r.lib && !r.scripts && !asked.length && (store && store.__band ? r.band > 100 : !r.band), r); await c.close();
   };
   await never('in Kids mode', {}, { 'epoch-kids': '1' });
   await never('under reduced motion', { reducedMotion: 'reduce' });
-  await never('on a phone', { viewport: { width: 390, height: 800 }, hasTouch: true, isMobile: true });
-  await never('on a narrow window', { viewport: { width: 1100, height: 800 } });
+  await never('on a phone, while the foot of the page is far', { viewport: { width: 390, height: 800 }, hasTouch: true, isMobile: true }, { __band: '1' });
+  await never('on a narrow window, while the foot of the page is far', { viewport: { width: 900, height: 800 } }, { __band: '1' });
   await never('in the high-contrast look', {}, { 'epoch-skin': 'contrast' });
   await never('once switched off', {}, { 'epoch-wall': 'off' });
-  await never('on a tool page', {}, {}, '/games');
-  await never('on the atlas', {}, {}, '/atlas');
+
+  // ── a phone: the frieze alone, asked for as it nears, lit by the scroll and by a finger ──
+  {
+    const c = await ctxOf({ viewport: { width: 390, height: 800 }, hasTouch: true, isMobile: true }), q = await open(c, '/encyclopedia/newgrange');
+    await q.evaluate(() => { window.__cls = 0; try { new PerformanceObserver(l => l.getEntries().forEach(e => { if (!e.hadRecentInput) window.__cls += e.value; })).observe({ type: 'layout-shift', buffered: true }); } catch (e) {} });
+    await q.waitForTimeout(800);
+    const h0 = await q.evaluate(() => document.documentElement.scrollHeight);
+    await q.evaluate(() => { const f = document.querySelector('.wall-frieze'); scrollTo({ top: f.getBoundingClientRect().top + scrollY - innerHeight + 60, behavior: 'instant' }); });
+    const came = await ready(q); await q.waitForTimeout(400);
+    await q.evaluate(() => scrollBy({ top: 90, behavior: 'instant' })); await q.waitForTimeout(400);
+    const ph = await q.evaluate(() => { const s = epochWall.state(), its = epochWall.items(), f = document.querySelector('.wall-frieze').getBoundingClientRect(); return { full: s.full, n: its.length, band: its.every(a => a.frieze), lit: its.filter(a => a.lit).length, on: document.querySelector('.wall-light').classList.contains('is-on'), light: s.light, top: Math.round(f.top), cls: window.__cls, h: document.documentElement.scrollHeight, sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth }; });
+    const cl = await q.evaluate(clashes);
+    ok('on a phone the frieze comes as its place nears: carvings in the band only, nothing touched, the page no longer or wider, nothing moved', came && !ph.full && ph.n >= 2 && ph.band && !cl.length && Math.abs(ph.h - h0) <= 2 && ph.sw <= ph.cw && ph.cls < 0.005, [ph, cl.slice(0, 3), h0]);
+    ok('the light crosses the band as it is scrolled through', ph.on && ph.lit >= 1 && ph.light[1] > ph.top, ph);
+    const l1 = ph.light[0]; await q.evaluate(() => scrollBy({ top: 160, behavior: 'instant' })); await q.waitForTimeout(400);
+    const l2 = await q.evaluate(() => epochWall.state().light[0]);
+    ok('and moves along it with the scroll', l2 > l1 + 20, [l1, l2]);
+    const t = await q.evaluate(() => { const a = epochWall.items().find(x => !x.cap); return { id: a.id, x: a.x - scrollX + a.w / 2, y: a.y - scrollY + a.h / 2, link: a.link }; });
+    await q.touchscreen.tap(t.x, t.y); await q.waitForTimeout(500);
+    const t1 = await q.evaluate(id => { const a = epochWall.items().find(x => x.id === id), c = document.querySelector('.wall-fcap'); return { lit: a.lit, cap: a.cap, on: c.classList.contains('is-on'), url: location.pathname }; }, t.id);
+    ok('a first tap lights a carving and names it without leaving the page', t1.lit && t1.cap && t1.on && t1.url === '/encyclopedia/newgrange', t1);
+    await Promise.all([q.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 8000 }).catch(() => {}), q.touchscreen.tap(t.x, t.y)]);
+    const went3 = q.url().replace(base, '');
+    ok('a second tap opens its page', went3 === t.link || went3.split('#')[0] === t.link.split('#')[0], [went3, t.link]);
+    await c.close();
+  }
+  // ── the reader is already at the foot of a page when the frieze is filled: nothing moves ──
+  {
+    const c = await ctxOf({ viewport: { width: 1536, height: 900 } }), q = await open(c, '/support');
+    await q.evaluate(() => scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));
+    await q.evaluate(() => { window.__cls = 0; try { new PerformanceObserver(l => l.getEntries().forEach(e => { if (!e.hadRecentInput) window.__cls += e.value; })).observe({ type: 'layout-shift', buffered: true }); } catch (e) {} });
+    const r = await ready(q); await q.waitForTimeout(500);
+    const s = await q.evaluate(() => ({ cls: window.__cls, n: epochWall.items().filter(a => a.frieze).length, seen: document.querySelector('.wall-frieze').getBoundingClientRect().top < innerHeight }));
+    ok('with the foot of the page on screen the frieze is filled and nothing moves', r && s.n >= 4 && s.seen && s.cls < 0.005, s); await c.close();
+  }
 
   // ── the other looks: lit, and still clear ──
   for (const skin of ['winter', 'illuminated', 'marble']) {
