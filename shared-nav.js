@@ -739,6 +739,57 @@ function initEncPreviews() {
 }
 
 // ── initNav(activePage) ───────────────────────────────────────────────────────
+// The welcome (Dec 2026; welcome.js and tour.js, both loaded only when needed). A first-time visitor on a reading page
+// gets a small card in a lower corner once they have read a quarter of the page or stayed twenty seconds: a tour, two
+// questions about what they like, or skip (the home page has the same three in its "New here?" place). A reader who
+// has been before and has not signed up is asked about the weekly letter by the same kind of card, twice at most and a
+// fortnight apart. Never in Kids mode. Any [data-welcome="tour|prefs|skip"] control and any link to /start#tour work
+// everywhere. localStorage: epoch-welcome, epoch-prefs, epoch-nl-ask (welcome.js).
+var READING_RE = /^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|mythology|god|encyclopedia|state|speeches|countries|centuries|years|people|today-in-history|paths|essays|articles|societies|songs)\/[^/]+$/;
+var WELCOME_SRC = '/welcome.js?v=1', TOUR_SRC = '/tour.js?v=1', WELCOME_LIB = null;
+function loadWelcome(cb) {
+  if (window.epochWelcome) { cb(window.epochWelcome); return; }
+  if (!WELCOME_LIB) WELCOME_LIB = new Promise(function (ok, no) { var s = document.createElement('script'); s.src = WELCOME_SRC; s.onload = ok; s.onerror = function () { WELCOME_LIB = null; no(); }; document.head.appendChild(s); });
+  WELCOME_LIB.then(function () { cb(window.epochWelcome); }, function () {});
+}
+function initWelcome() {
+  var html = document.documentElement, p = location.pathname.replace(/\/+$/, '') || '/', today = Math.floor(Date.now() / 864e5);
+  function raw(k) { try { return localStorage.getItem(k); } catch (e) { return 'x'; } }
+  function val(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-welcome], a[href$="/start#tour"]'); if (!b) return;
+    e.preventDefault();
+    var lm = document.getElementById('look-menu'), tg = document.getElementById('theme-toggle'); if (lm && !lm.hidden && lm.contains(b) && tg) tg.click();
+    var what = b.getAttribute('data-welcome') || 'tour';
+    if (what === 'skip' && !window.epochWelcome) {   // skipping needs no more than this: the file is not fetched for it
+      try { localStorage.setItem('epoch-welcome', JSON.stringify({ c: 'skip', d: today })); localStorage.setItem('epoch-start-seen', '1'); } catch (e2) {}
+      var hb = document.getElementById('home-start-banner'); if (hb) hb.hidden = true;
+      gaEvent('welcome_choice', { choice: 'skip' }); return;
+    }
+    loadWelcome(function (W) { W.go(what, b); });
+  });
+  if (html.getAttribute('data-kids') === '1') return;   // (the header is drawn later, by initNav: fire() looks for it)
+  if (p === '/start' && location.hash === '#tour') { loadWelcome(function (W) { W.tour(); }); return; }
+  if (!READING_RE.test(p)) return;
+  var seen = val('epoch-seen', []), days = val('epoch-visits', []), w = val('epoch-welcome', null), ask = val('epoch-nl-ask', null);
+  seen = Array.isArray(seen) ? seen.length : 0; days = Array.isArray(days) ? days.length : 0;
+  var fresh = !raw('epoch-welcome') && !raw('epoch-start-seen') && !raw('epoch-reader-type') && seen <= 3 && days <= 2;
+  var letter = !fresh && !raw('epoch-nl') && seen >= 2 && !(w && w.d === today) && !(ask && (ask.n >= 2 || (ask.d && today - ask.d < 14)));
+  if (!fresh && !letter) return;
+  var done = false, tm = setTimeout(fire, fresh ? 20000 : 40000), part = fresh ? 0.25 : 0.5;
+  function onScroll() { var h = document.documentElement.scrollHeight - window.innerHeight; if (h > 200 && window.scrollY / h >= part) fire(); }
+  function fire() {
+    if (done) return;
+    // not over an open panel, and on a phone not on top of the cookie question: it waits its turn
+    if (document.hidden || document.querySelector('.site-search:not([hidden]), .shr-back, .tr-root, .wl-back') || (window.innerWidth < 700 && document.getElementById('consent-bar'))) { clearTimeout(tm); tm = setTimeout(fire, 4000); return; }
+    done = true; clearTimeout(tm); window.removeEventListener('scroll', onScroll);
+    if (html.getAttribute('data-kids') === '1' || !document.getElementById('site-nav')) return;
+    loadWelcome(function (W) { if (fresh) W.card(); else W.nlCard(); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initWelcome); else initWelcome();
+
 function initNav(activePage) {
 
   // The current page's links carry aria-current="page" (styled gold in shared.css).
@@ -839,7 +890,7 @@ ${MENUS.map(menuHtml).join('')}
   // the footer follows the menus: a column for each subject, then what to read and the Institute; pages that are in no
   // menu (the games' week and archive, the birthday picker, article submissions) stand at the foot of their column
   const FOOT_MORE = { places: [['/connections', 'Connections']], ideas: [['/movement/', 'Movements'], ['/religions', 'Faiths Side by Side'], ['/faiths', 'Faith Maps']], events: [['/today-in-history/#birthday', 'Your Birthday in History']], play: [['/race', 'Rise and Fall Race'], ['/advent', 'Advent Calendar'], ['/weekly', 'My Week of Games'], ['/past-games', 'Past Games']],
-    Read: [['/findings', 'What the Data Shows']], 'The Institute': [['/community#submit', 'Submit an Article']] };
+    Read: [['/findings', 'What the Data Shows']], 'The Institute': [['/community#submit', 'Submit an Article'], ['/start#tour', 'Take the Tour']] };
   const footCol = (title, links, key) => { const seen = {}; return `<div class="footer-col"><span class="footer-col-title">${title}</span>${links.concat(FOOT_MORE[key] || []).filter(x => x[0].charAt(0) !== '/' || x[0].charAt(1) !== '#').filter(x => seen[x[0]] ? 0 : (seen[x[0]] = 1))
     .map(x => `<a class="footer-link" href="${x[0]}"${x[0] === '/support' ? ' data-ga="support_click" data-ga-src="footer"' : ''}>${x[1]}</a>`).join('')}</div>`; };
   const footCols = MENUS.map(m => m[0] === 'more'
@@ -1107,7 +1158,8 @@ ${MENUS.map(menuHtml).join('')}
         return '<button type="button" class="look-opt" role="radio" data-skin="' + l[0] + '"><span class="look-sw look-sw-' + l[3] + '" aria-hidden="true"></span><span>' + l[1] + '<small>' + l[2] + '</small></span></button>';
       }).join('') + '</div><label class="look-snow"><input type="checkbox" id="look-snow"> Falling snow</label>' +
       '<label class="look-snow look-fw"><input type="checkbox" id="look-fw"> Fireworks</label>' +
-      '<p class="look-note" id="look-kids">Kids mode has its own colours: the look shows again when it is switched off.</p>';
+      '<p class="look-note" id="look-kids">Kids mode has its own colours: the look shows again when it is switched off.</p>' +
+      '<p class="look-you" id="look-you"><button type="button" data-welcome="prefs">What you like</button><button type="button" data-welcome="tour">Take the tour</button></p>';
     tog.appendChild(panel);
     function paint() {
       var dark = isDark(), s = stored(), kids = html.getAttribute('data-kids') === '1';
@@ -1123,6 +1175,7 @@ ${MENUS.map(menuHtml).join('')}
       panel.querySelector('.look-fw').hidden = html.getAttribute('data-skin') !== 'newyear';
       document.getElementById('look-fw').checked = !fwOff;
       document.getElementById('look-kids').hidden = !kids;
+      document.getElementById('look-you').hidden = kids;
     }
     function open(on) {
       panel.hidden = !on; btn.setAttribute('aria-expanded', String(on));
@@ -1135,6 +1188,8 @@ ${MENUS.map(menuHtml).join('')}
       var b = e.target.closest && e.target.closest('button'); if (!b) return;
       if (b.hasAttribute('data-th')) setTheme(b.getAttribute('data-th') === 'dark');
       else if (b.hasAttribute('data-skin')) setSkin(b.getAttribute('data-skin'));
+      // the panel keeps its clicks to itself, so the welcome's two buttons are answered here
+      else if (b.hasAttribute('data-welcome')) { open(false); loadWelcome(function (W) { W.go(b.getAttribute('data-welcome'), btn); }); }
     });
     document.getElementById('look-snow').addEventListener('change', function () {
       try { if (this.checked) localStorage.removeItem('epoch-snow'); else localStorage.setItem('epoch-snow', 'off'); } catch (e) {}
@@ -1337,7 +1392,7 @@ ${MENUS.map(menuHtml).join('')}
     var here = location.pathname.replace(/\/+$/, '') || '/', seen = get('epoch-seen', []);
     if (!Array.isArray(seen)) seen = [];
     // every reading page counts (the passport at /passport reads epoch-seen); epoch-visits: the UTC days with a visit
-    if (/^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|mythology|god|encyclopedia|state|speeches|countries|centuries|years|people|today-in-history|paths|essays|articles|societies|songs)\/[^/]+$/.test(here) && here !== '/encyclopedia/glossary' && seen.indexOf(here) < 0) { seen.push(here); if (seen.length > 3000) seen = seen.slice(-3000); put('epoch-seen', seen); }
+    if (READING_RE.test(here) && here !== '/encyclopedia/glossary' && seen.indexOf(here) < 0) { seen.push(here); if (seen.length > 3000) seen = seen.slice(-3000); put('epoch-seen', seen); }
     var vday = Math.floor(Date.now() / 864e5), visits = get('epoch-visits', []);
     if (Array.isArray(visits) && visits[visits.length - 1] !== vday) { visits.push(vday); put('epoch-visits', visits.slice(-400)); }
     function isSeen(h) { return seen.indexOf(String(h || '').replace(/\/+$/, '')) >= 0; }

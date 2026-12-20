@@ -40,7 +40,7 @@
   <header class="ref-head">
     <span class="hero-ornament"></span>
     <h1 class="research-title">Find your way in</h1>
-    <p class="ref-lede">Five thousand years is a lot of history. Answer four quick questions and we will suggest the reader you are, the reading paths that fit, and the tools worth opening first. Nothing leaves your browser.</p>
+    <p class="ref-lede">Five thousand years is a lot of history. Answer four quick questions and we will suggest the reader you are, the reading paths that fit, and the tools worth opening first. Nothing leaves your browser. New to the site? <button type="button" class="fp-tour" data-welcome="tour">Take the one-minute tour</button> first.</p>
   </header>
 
   <form id="fp-form" novalidate>

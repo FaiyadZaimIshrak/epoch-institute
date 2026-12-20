@@ -105,11 +105,12 @@
 </aside>
 </section>
 
-<!-- First visit: the questionnaire invitation. Returning readers: continue where you left off. (Both client-side.) -->
+<!-- First visit: the welcome (a tour, two questions, or skip: welcome.js through shared-nav.js's [data-welcome]).
+     Returning readers: continue where you left off. (Both client-side.) -->
 <div class="home-start-banner" id="home-start-banner" hidden>
-  <p><b>New here?</b> Look through the pictures first, or answer four quick questions to find the right way in.</p>
-  <a class="hero-cta" href="/discover">Look around &rarr;</a> <a class="hero-cta" href="/start">Find your way in &rarr;</a>
-  <button type="button" class="home-banner-x" id="home-start-x" aria-label="Dismiss">&#10005;</button>
+  <p><b>Welcome to the Epoch Institute.</b> New here? Take a one-minute tour, or tell us what you like and we will pick pages for you.</p>
+  <button type="button" class="hero-cta wl-go" data-welcome="tour">Take the tour</button> <button type="button" class="hero-cta" data-welcome="prefs">Tell us what you like</button>
+  <button type="button" class="home-banner-x" id="home-start-x" data-welcome="skip" aria-label="Skip the welcome">&#10005;</button>
 </div>
 <section class="home-section" id="home-continue" aria-labelledby="continue-title" hidden>
   <div class="home-section-hd">
@@ -511,8 +512,8 @@ initNav('home');
     });
   } else {
     var seen = null, typed = null;
-    try { seen = localStorage.getItem('epoch-start-seen'); typed = localStorage.getItem('epoch-reader-type'); } catch (e) {}
-    if (!seen && !typed) {
+    try { seen = localStorage.getItem('epoch-start-seen') || localStorage.getItem('epoch-welcome'); typed = localStorage.getItem('epoch-reader-type'); } catch (e) {}
+    if (!seen && !typed && document.documentElement.getAttribute('data-kids') !== '1') {
       var b = document.getElementById('home-start-banner');
       b.hidden = false;
       document.getElementById('home-start-x').addEventListener('click', function () {

@@ -5003,10 +5003,37 @@ step and a later card, content by preference and level, a search field in the he
 - The "All games" button shared the class gm-back with the Emblem Pairs card back and wore its pattern: #gm-back clears it.
 - scripts/tests/subject-pages.js now leaves out the mythology and deity kinds (their index pages are
   make-mythology-indexes.js's; it had failed since the Mythology release).
-- **Still to come, in the plan's order:** the welcome card (home: in the "New here?" banner's place; other pages: a
-  small corner card after a quarter of the page or 20 s), preferences (epoch-prefs {i, lv, ts}), the tour (tour.js),
-  the newsletter step and the later card (epoch-nl-ask), "For you" on the home page and /discover, Next to read and the
-  games' first level by the reader's level, a search field in the header on wide screens.
+- **The welcome (20 Dec 2026; welcome.js, tour.js, both loaded only when needed: WELCOME_SRC and TOUR_SRC in
+  shared-nav.js, bump their ?v= when the files change):**
+  - **Who is asked:** a first-time browser (no epoch-welcome, epoch-start-seen or reader type; at most three pages in
+    epoch-seen and two days in epoch-visits), never in Kids mode. On a reading page (READING_RE in shared-nav.js) a
+    small card in the lower right corner (.wl-card.wl-welcome) after a quarter of the page or 20 s; on the home page
+    the #home-start-banner in its own markup (so nothing moves). On a phone the card waits until the cookie question is
+    answered, and stands above the phone bar (welcome.js footRoom). No card on index, game or tool pages.
+  - **Three choices** (any element with data-welcome="tour|prefs|skip"; shared-nav.js initWelcome delegates the click,
+    and the Display panel answers its own two buttons since it keeps its clicks): the choice is kept in epoch-welcome
+    {c, d} and never asked again. Skip is handled without fetching welcome.js.
+  - **The tour** (tour.js, window.epochTour): a ring round a real control of the header and a caption beside it: search,
+    the menus, Discover, Today, Play, the shelf and Display; six steps on a wide screen, five on a phone (the phone
+    bar's buttons). A step whose control is not on screen is left out. Back, Next, Skip, arrow keys, Escape; focus held.
+    Finished, it opens the questions when none are answered yet. Replay: Display panel ("Take the tour"), the footer's
+    Institute column (/start#tour, which starts it on any page), /start's lede.
+  - **The questions** (welcome.js questions, .wl-back > .wl-dlg): What do you like? (eight subjects: p people, s
+    empires and states, w wars and battles, f faiths and ideas, m myths and legends, a songs, art and fiction, i
+    inventions and everyday life, g maps and places), How much history do you know? (1 new, 2 outlines, 3 reads a lot),
+    then the weekly letter (left out for a subscriber), then links to begin with. Kept in epoch-prefs {i, lv, ts};
+    'epoch:prefs' is fired on window. Changed any time from the Display panel ("What you like").
+  - **The letter:** the questions' step posts subscribeNewsletter(email, 'welcome|<subject letters>|lv<n>'), so
+    subscribers.csv records what each reader chose (send.php's source field holds 60 characters). Later, a reader who
+    is not subscribed and has read two pages gets one small card (.wl-card.wl-nl, source 'card') half way down a
+    reading page or after 40 s: twice at most, 14 days apart (epoch-nl-ask {n, d}), never on the day the welcome was
+    answered. The letter is one letter for everyone.
+  - **Events (with consent; /privacy lists them and the stored answers):** welcome_shown, welcome_choice, tour_done,
+    prefs_saved, newsletter_prompt.
+  - scripts/tests/welcome.js (33 checks). Pictures of every screen: look2\welcome-shots.js.
+- **Still to come, in the plan's order:** "For you" on the home page and /discover (make-discover.js tags by subject
+  and level), Next to read and the games' first level by the reader's level, the prefs in the passport's backup code,
+  a search field in the header on wide screens.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
