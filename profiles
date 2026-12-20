@@ -43,7 +43,7 @@
 .profile-filter span { font-family: var(--font-ui); font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
 .profile-filter select {
   font-family: var(--font-ui); font-size: 15px; color: var(--text); background: var(--surface);
-  border: 1px solid var(--border); border-radius: 3px; padding: 9px 10px; min-width: 150px; cursor: pointer;
+  border: 1px solid var(--border); border-radius: 12px; padding: 9px 10px; min-width: 150px; cursor: pointer;
 }
 .profile-filter select:focus { border-color: var(--gold); }
 .profile-count { font-family: var(--font-ui); font-size: 14px; color: var(--muted); margin: 0 0 10px auto; }
@@ -51,7 +51,7 @@
 .profile-reset { font: inherit; color: var(--gold); background: none; border: 0; text-decoration: underline; cursor: pointer; }
 .profile-search-input {
   flex: 1; background: var(--surface); border: 1px solid var(--border);
-  border-radius: 3px; padding: 10px 14px;
+  border-radius: 12px; padding: 10px 14px;
   font-family: var(--font-ui); font-size: 15px;
   color: var(--text); outline: none; transition: border-color 0.2s;
 }
@@ -83,7 +83,7 @@
 #profiles .profile-thumb-grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
 #profiles .empire-thumb {
   flex-direction: row; align-items: flex-start; text-align: left; gap: 14px; padding: 16px;
-  border-radius: 3px; background: var(--surface);
+  border-radius: 16px; background: var(--surface);
 }
 #profiles .thumb-logo, #profiles .thumb-logo-fallback { width: 56px; height: 56px; flex: 0 0 56px; }
 .thumb-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }

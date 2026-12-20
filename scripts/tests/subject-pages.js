@@ -6,7 +6,8 @@ const fs = require('fs'), path = require('path'), cp = require('child_process'),
 let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n + (x !== undefined ? '  ' + JSON.stringify(x).slice(0, 300) : '')); if (!c) fails++; };
 const read = f => fs.readFileSync(path.join(R, f), 'utf8');
 const SD = new Function(read('shared-data.js').replace(/^\s*const /gm, 'var ').replace(/\nif \(typeof module[\s\S]*$/, '') + '\n;return {EMPIRES, PROFILE_KINDS, profileUrl, profileSpan}')();
-const kinds = Object.keys(SD.PROFILE_KINDS), bad = [], order = [], heads = [], maps = {};
+// mythology and its gods have index pages of their own make (make-mythology-indexes.js, scripts/tests/mythology.js)
+const kinds = Object.keys(SD.PROFILE_KINDS).filter(k => k !== 'mythology' && k !== 'deity'), bad = [], order = [], heads = [], maps = {};
 for (const k of kinds) { const K = SD.PROFILE_KINDS[k], f = K.path + '/index'; if (!fs.existsSync(path.join(R, f))) { bad.push('no ' + f); continue; }
   const p = read(f), list = SD.EMPIRES.filter(e => (e.kind || 'polity') === k), links = [...p.slice(p.indexOf('<main'), p.indexOf('</main>')).matchAll(/<li[^>]*><a href="(\/[a-z]+\/[a-z0-9-]+)">/g)].map(m => m[1]);
   if (links.length !== list.length || new Set(links).size !== links.length || !list.every(e => links.includes(SD.profileUrl(e)))) bad.push(k + ': ' + links.length + ' listed, ' + list.length + ' profiles');

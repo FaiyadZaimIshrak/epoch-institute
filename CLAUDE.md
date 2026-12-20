@@ -4974,6 +4974,40 @@ later). Work folder %LOCALAPPDATA%\epoch-tools\fix1.
   "the Rosetta Stone of Burma", Javanese and Chinese gentry).
 - Left: 13 traditions without a home picture (only symbols, maps or modern art), the thin myths' short sections.
 
+## Soft round, and the welcome round it opens (20 Dec 2026; plan file as for Mythology)
+The owner: "Don't you think the design and interface is too plain? Check the background of the homepage of this site
+https://golaam.com … more soothing to the eye, fun, and make it easy to navigate. Also … making new visitors subscribe
+to newsletter. Then give them a guided tour, which is skippable … cater or offer content to them based on their preference
+and knowledge level." Plan, in this order: previews, the look, a welcome card with preferences and a tour, the newsletter
+step and a later card, content by preference and level, a search field in the header.
+- **Previews first** (work folder %LOCALAPPDATA%\epoch-tools\look2: soft.css, field.js, snap.js, record.js, gallery.js;
+  the gallery in Documents\epoch-preview\look2\index.html, outside the repository): the real pages of the local build
+  as they were, beside three moving backgrounds (a dot field after golaam.com, a star chart, the wind-rose lines of an
+  old sea chart) with softer shapes, as pictures and screen recordings. **The owner took none of the backgrounds** and
+  kept the softer shapes as shown. Do not add a moving background unasked; field.js keeps the three if it is asked for.
+- **The "Soft round" block of shared.css** (just before Looks; written from look2\soft-prod.css by look2\insert.js, which
+  replaces its own block): --radius 12px, --border-radius-lg 16px (Kids mode keeps its own), --soft-shadow; pill buttons
+  and round header controls; the menus, buttons and home section titles in ordinary case (the bar's words are 14 px up
+  to 1365 px so it stays clear of the name: scripts/tests/menus.js); fields 12 px (a zero-specificity :where rule for
+  every input, select and textarea that had no corner rule); cards and panels 16 px, thumbnails and link tiles 10 px;
+  the home globe floats without its box; each of the four home doors has a sign (a mask over var(--gold-light), so the
+  looks colour it); the Surprise die turns under the pointer; the high-contrast look keeps its outlines.
+  **Left square on purpose:** crossword and puzzle cells, chart swatches, bars, kbd, highlighted words, the worksheets'
+  answer boxes.
+- **Inline styles:** profiles and community carry corner radii in their own style blocks (look2\pages-inline.js set
+  them); a hand page's own <style> beats shared.css, so look there when a control resists.
+- **How it was checked:** look2\census.js lists every visible control and bordered box with corners under 6 px over
+  lib.js KINDS (run it after adding a component); full-size pictures of thirty pages in both themes, phones, Kids mode
+  and every look, read by eye; a11y-audit.js (only the old map-node finding); the layout tests. Share posters are not
+  affected (poster.html has its own shapes): a redraw differs only by rendering noise.
+- The "All games" button shared the class gm-back with the Emblem Pairs card back and wore its pattern: #gm-back clears it.
+- scripts/tests/subject-pages.js now leaves out the mythology and deity kinds (their index pages are
+  make-mythology-indexes.js's; it had failed since the Mythology release).
+- **Still to come, in the plan's order:** the welcome card (home: in the "New here?" banner's place; other pages: a
+  small corner card after a quarter of the page or 20 s), preferences (epoch-prefs {i, lv, ts}), the tour (tour.js),
+  the newsletter step and the later card (epoch-nl-ask), "For you" on the home page and /discover, Next to read and the
+  games' first level by the reader's level, a search field in the header on wide screens.
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).
