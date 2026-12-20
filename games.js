@@ -35,9 +35,12 @@ initNav('games');
   }
   function kids() { return document.documentElement.getAttribute('data-kids') === '1'; }
   // a segmented switch (difficulty and the like), remembered per game; in Kids mode an unchosen one starts easy
-  function seg(name, def, onChange, kidsDef) {
-    var box = document.querySelector('.gm-seg[data-for="' + name + '"]'), saved = best('lvl-' + name);
-    var val = String(saved != null ? saved : (kidsDef != null && kids() ? kidsDef : def));
+  // byLevel [easy, hard]: where a level was never chosen, a reader who told the welcome they are new to history (epoch-prefs
+  // lv 1) starts on the easy one and one who reads a lot of it (lv 3) on the hard one; a level they pick always wins
+  function readerLevel() { try { var p = JSON.parse(localStorage.getItem('epoch-prefs')); return p && +p.lv || 0; } catch (e) { return 0; } }
+  function seg(name, def, onChange, kidsDef, byLevel) {
+    var box = document.querySelector('.gm-seg[data-for="' + name + '"]'), saved = best('lvl-' + name), rl = byLevel ? readerLevel() : 0;
+    var val = String(saved != null ? saved : (kidsDef != null && kids() ? kidsDef : rl === 1 ? byLevel[0] : rl === 3 ? byLevel[1] : def));
     if (box.querySelectorAll('button[data-v]').length && !box.querySelector('button[data-v="' + val + '"]')) val = box.querySelector('button[data-v]').getAttribute('data-v');
     function paint() { Array.prototype.forEach.call(box.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-v') === val)); }); }
     box.addEventListener('click', function (e) { var b = e.target.closest('button[data-v]'); if (!b || b.getAttribute('data-v') === val) return; val = b.getAttribute('data-v'); setBest('lvl-' + name, val); paint(); onChange(val); });
@@ -271,7 +274,7 @@ initNav('games');
   }
   // P.id is the round: a timer left over from an earlier round (a new round started mid-flip) does nothing
   var P = { id: 0, flips: 0, open: [], lock: false, left: 0, t0: 0, timer: null, n: 8 };
-  var pairsLevel = seg('pairs', 8, function () { newPairs(); }, 6);
+  var pairsLevel = seg('pairs', 8, function () { newPairs(); }, 6, [6, 10]);
   function newPairs() {
     P.id++; P.n = +pairsLevel(); P.flips = 0; P.open = []; P.lock = false; P.left = P.n; P.t0 = 0; clearInterval(P.timer); P.timer = null;
     $('pairs-flips').textContent = '0'; $('pairs-flips-l').textContent = 'flips'; $('pairs-time').textContent = '0:00'; $('pairs-done').hidden = true; $('pairs-live').textContent = '';
@@ -428,7 +431,7 @@ initNav('games');
   // birth); the cards of a round lie far enough apart to tell (more cards: closer together)
   function yearOf(e) { return e.lo; }
   var O = orderBoard({ pre: 'order', key: function (e) { return e.slug; }, label: function (e) { return e.name; }, img: function (e) { return e.img; }, reveal: function (e) { return e.dates; }, rank: yearOf, onWin: orderWin });
-  var orderLevel = seg('order', 5, function () { newOrder(); }, 4);
+  var orderLevel = seg('order', 5, function () { newOrder(); }, 4, [4, 6]);
   function newOrder() {
     var n = +orderLevel(), gap = n <= 4 ? 150 : n === 5 ? 80 : 40, pool = shuffle(DATED.filter(function (c) { return !kids() || c.kid; })), pick = [];
     for (var i = 0; i < pool.length && pick.length < n; i++) { if (pick.every(function (p) { return Math.abs(p.lo - pool[i].lo) >= gap; })) pick.push(pool[i]); }
@@ -456,7 +459,7 @@ initNav('games');
   // ladders written for children, and each rank's line for young readers when solved.
   var RK = { all: null, loading: false, last: null, soc: null };
   var R = orderBoard({ pre: 'ranks', key: function (t) { return String(t[6]); }, label: function (t) { return t[0]; }, img: function (t) { return t[5]; }, reveal: function (t) { return t[1]; }, rank: function (t) { return t[2]; }, onWin: ranksWin });
-  var ranksLevel = seg('ranks', 5, function () { newRanks(); }, 4);
+  var ranksLevel = seg('ranks', 5, function () { newRanks(); }, 4, [4, 6]);
   function ranksLoad(then) {
     if (RK.all) return then();
     if (RK.loading) return;
@@ -993,7 +996,7 @@ initNav('games');
     }).filter(function (s) { return s.items.length; });
     var Z = { id: 0, n: 3, card: null, order: [], sel: null, moves: 0, t0: 0, timer: null, done: false, url: '', drag: null };
     document.querySelector('.gm-seg[data-for="pzset"]').innerHTML = SETS.map(function (s, i) { return '<button type="button" data-v="' + i + '">' + escHtml(s.set) + '</button>'; }).join('');
-    var size = seg('puzzle', 3, function () { load(Z.card); }, 3);
+    var size = seg('puzzle', 3, function () { load(Z.card); }, 3, [3, 4]);
     var setLv = seg('pzset', 0, function () { load(firstUnsolved()); });
     function solved() { var s = store()['pz-solved']; return Array.isArray(s) ? s : []; }
     function curSet() { return SETS[+setLv()] || SETS[0]; }
@@ -1124,7 +1127,7 @@ initNav('games');
     var ALL8 = [[0, 1], [1, 0], [1, 1], [-1, 1], [0, -1], [-1, 0], [-1, -1], [1, -1]];
     var LV = { easy: { n: 8, max: 8, count: 6, dirs: [[0, 1], [1, 0]] }, medium: { n: 10, max: 10, count: 8, dirs: [[0, 1], [1, 0], [1, 1], [-1, 1]] }, hard: { n: 12, max: 12, count: 10, dirs: ALL8 } };
     var W = { id: 0, theme: null, list: [], grid: [], place: {}, n: 8, found: {}, nf: 0, t0: 0, timer: null, sel: null, drag: null, done: false };
-    var level = seg('words', 'easy', function () { build(); }, 'easy');
+    var level = seg('words', 'easy', function () { build(); }, 'easy', ['easy', 'hard']);
     var themeBox = $('words-themes');
     themeBox.innerHTML = THEMES.map(function (t) { return '<button type="button" class="gm-wt" data-k="' + escHtml(t.k) + '" aria-pressed="false">' + (t.img ? '<img src="' + escHtml(t.img) + '" alt="" loading="lazy">' : '') + '<span>' + escHtml(t.t) + '</span></button>'; }).join('');
     themeBox.addEventListener('click', function (e) { var b = e.target.closest('.gm-wt'); if (b) choose(b.getAttribute('data-k')); });

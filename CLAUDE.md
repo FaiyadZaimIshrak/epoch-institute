@@ -5031,9 +5031,29 @@ step and a later card, content by preference and level, a search field in the he
   - **Events (with consent; /privacy lists them and the stored answers):** welcome_shown, welcome_choice, tour_done,
     prefs_saved, newsletter_prompt.
   - scripts/tests/welcome.js (33 checks). Pictures of every screen: look2\welcome-shots.js.
-- **Still to come, in the plan's order:** "For you" on the home page and /discover (make-discover.js tags by subject
-  and level), Next to read and the games' first level by the reader's level, the prefs in the passport's backup code,
-  a search field in the header on wide screens.
+- **Content by what the reader told us (20 Dec 2026; scripts/tests/for-you.js, 22 checks).** The level changes what is
+  offered first, never what a page says; nothing of it applies in Kids mode; without answers every page is as before.
+  - **Tags:** scripts/tools/make-discover.js gives every card of data/discover.json two more fields: [9] its subjects
+    (the welcome's letters, from the profile's kind or the entry's type: KSUBJ, entrySubj; an entry on the inventions
+    tree also takes i, a deity m, a conflict w) and [10] its level: 1 well known, 2 between, 3 less often told, by the
+    Wikipedia editions of the subject's own entry (entry-wikidata.tsv: 110 and more, 55 to 109, fewer; 2 where no
+    article is confirmed).
+  - **The home page's row:** the pool in index is the 84 cards as before and then up to nine more for every subject
+    and level (216 cards; a reader who chose wars and battles gets battles, which the gentle rule keeps off the row
+    everyone sees, never a massacre). The inline script deals "For You" for a reader with answers: twelve cards of
+    their subjects in turn, their level first, in an order of the day, with the line p#hdc-you ("Picked for what you
+    like: … Change", the button data-welcome="prefs"); it deals again on 'epoch:prefs'. Labels say City, Battle,
+    Culture, Myth and legend, Invention where the card is one.
+  - **/discover:** a first chip "For you" (discover.js youChip; st.k 'you'), on when the address names no kind: only
+    the reader's subjects, their level first. ?k=all is Everything for such a reader.
+  - **Next to read** (shared-nav.js): a page of a kind the reader chose gets 0.9 more (SUBJ: address kind to subjects).
+  - **Games:** seg(name, default, onChange, Kids default, [easy, hard]): a level never chosen starts easy for a reader
+    new to history and hard for one who reads a lot (Emblem Pairs, Order the Ages, Order the Ranks, Picture Puzzle,
+    Word Hunt). A level the reader picks, and Kids mode's easy start, win. games.js?v=29.
+  - **My Passport:** p#pass-you under the numbers says what the reader told us, with Change (or "Answer two
+    questions"); epoch-prefs is in the backup code (restored only where the browser has none). passport.js?v=19.
+- **The header's search field:** from 1720 px (never in Kids mode) #nav-search-btn is a field to press, "Search people,
+  places, events" with the / key shown; the round button below that width. It opens the same search.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

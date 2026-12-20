@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
-  var KEYS = ['epoch-seen', 'epoch-visits', 'epoch-shelf', 'epoch-recent', 'epoch-paths', 'epoch-games', 'epoch-quiz-streak', 'epoch-quiz-best', 'epoch-badges', 'epoch-reader-type', 'epoch-tests', 'epoch-advent'];
+  var KEYS = ['epoch-seen', 'epoch-visits', 'epoch-shelf', 'epoch-recent', 'epoch-paths', 'epoch-games', 'epoch-quiz-streak', 'epoch-quiz-best', 'epoch-badges', 'epoch-reader-type', 'epoch-tests', 'epoch-advent', 'epoch-prefs'];
   function get(k, d) { try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
   function put(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -90,7 +90,21 @@
   }
   window.epochPassportLevel = { levels: LEVELS, level: level };
 
+  // what the reader told the welcome (epoch-prefs), with a way to change it; never in Kids mode
+  function you() {
+    var sum = $('pass-summary'), el = $('pass-you'); if (!sum) return;
+    if (!el) { el = document.createElement('p'); el.className = 'pass-note pass-you'; el.id = 'pass-you'; sum.parentNode.insertBefore(el, sum.nextSibling); }
+    if (document.documentElement.getAttribute('data-kids') === '1') { el.hidden = true; return; }
+    var p = get('epoch-prefs', null), SUB = { p: 'people', s: 'empires and states', w: 'wars and battles', f: 'faiths and ideas', m: 'myths and legends', a: 'songs, art and fiction', i: 'inventions and everyday life', g: 'maps and places' },
+      LV = { 1: 'new to history', 2: 'you know the outlines', 3: 'you read a lot of history' };
+    var i = p && Array.isArray(p.i) ? p.i.filter(function (k) { return SUB[k]; }).map(function (k) { return SUB[k]; }) : [], lv = p && LV[p.lv];
+    el.hidden = false;
+    el.innerHTML = (i.length || lv ? 'What you told us: ' + [i.length ? 'you like ' + i.join(', ') : '', lv || ''].filter(Boolean).join('; ') + '. ' : 'Tell us what you like and the home page will pick pages for you. ') +
+      '<button type="button" class="pass-you-btn" data-welcome="prefs">' + (i.length || lv ? 'Change' : 'Answer two questions') + '</button>';
+  }
+  window.addEventListener('epoch:prefs', you); window.addEventListener('epoch:kids', you);
   function render() {
+    you();
     var S = stats(), ST = stamps(S), kept = get('epoch-badges', {}) || {}, changed = false;
     ST.forEach(function (b) { if (b[3] >= b[4] && !kept[b[0]]) { kept[b[0]] = TODAY; changed = true; } });
     if (changed) put('epoch-badges', kept);
@@ -314,7 +328,7 @@
     var tv = from('epoch-tests'), th = get('epoch-tests', {}) || {};   // each page keeps its best score and all its tries
     if (tv && typeof tv === 'object') { Object.keys(tv).forEach(function (x) { var a = th[x], b = tv[x]; if (!b) return; if (!a) th[x] = b; else { a.b = Math.max(a.b || 0, b.b || 0); a.n = (a.n || 0) + (b.n || 0); a.t = Math.max(a.t || 0, b.t || 0); a.d = a.d > b.d ? a.d : b.d; } }); put('epoch-tests', th); }
     var q = from('epoch-quiz-streak'), qh = get('epoch-quiz-streak', null); if (q) { if (!qh) put('epoch-quiz-streak', q); else { qh.b = Math.max(qh.b || 0, q.b || 0, q.n || 0); put('epoch-quiz-streak', qh); } }
-    ['epoch-quiz-best', 'epoch-reader-type'].forEach(function (k) { if (o[k] && localStorage.getItem(k) == null) { try { localStorage.setItem(k, o[k]); } catch (e) {} } });
+    ['epoch-quiz-best', 'epoch-reader-type', 'epoch-prefs'].forEach(function (k) { if (o[k] && localStorage.getItem(k) == null) { try { localStorage.setItem(k, o[k]); } catch (e) {} } });
     $('pass-in').value = ''; poster = null; cur = render(); if (tlOn) timeline();
     msg.textContent = 'Restored: your passport now holds ' + num(cur.S.pages) + ' pages and ' + cur.earned.length + ' stamps.';
   });

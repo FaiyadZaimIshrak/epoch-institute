@@ -870,7 +870,7 @@ function initNav(activePage) {
 ${MENUS.map(menuHtml).join('')}
   </div>
   <div class="nav-toggles">
-    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search the site" title="Search (/)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></button>
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search the site" title="Search (/)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg><span class="nav-search-lbl" aria-hidden="true">Search people, places, events</span><kbd class="nav-search-key" aria-hidden="true">/</kbd></button>
     <button type="button" class="nav-search-btn" id="nav-surprise-btn" data-surprise aria-label="Surprise me: a random page of history" title="Surprise me"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><circle cx="8.5" cy="8.5" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.4" fill="currentColor" stroke="none"/></svg></button>
     <button class="nav-toggle-btn" id="theme-toggle">&#x2600;</button>
     <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-dropdown">&#x2630;</button>
@@ -1465,8 +1465,12 @@ ${MENUS.map(menuHtml).join('')}
       });
       // pages shown as cards in the See-also or related lists just above come last (until 9 Nov 2026 they came first,
       // so the box repeated three of the cards over it); a page of another kind than this one gets a little weight
+      // a reader who told the welcome what they like (epoch-prefs) gets pages of those subjects a little sooner
+      var SUBJ = { empire: 's', state: 's', countries: 'g', city: 'g', life: 'p', people: 'p', speeches: 'p', battle: 'w', religion: 'f', language: 'f', movement: 'f', ideology: 'f', government: 'f', culture: 'si', societies: 'i', work: 'a', fiction: 'a', songs: 'a', myths: 'm', mythology: 'm', god: 'm' };
+      var like = []; try { var pf = JSON.parse(localStorage.getItem('epoch-prefs')); if (pf && Array.isArray(pf.i) && document.documentElement.getAttribute('data-kids') !== '1') like = pf.i; } catch (e) {}
+      var liked = function (kind) { var s = SUBJ[kind] || ''; return like.some(function (k) { return s.indexOf(k) >= 0; }) ? 0.9 : 0; };
       var hereKind = here.split('/')[1];
-      var list = Object.keys(cand).map(function (k) { var c = cand[k], kind = k.split('/')[1]; c.score = (c.rel ? 0 : 3) + Math.min(c.n, 3) * 0.5 + 2 * (kindN[kind] || 0) / total + (c.img ? 0.5 : 0) + (kind !== hereKind ? 0.5 : 0); return c; })
+      var list = Object.keys(cand).map(function (k) { var c = cand[k], kind = k.split('/')[1]; c.score = (c.rel ? 0 : 3) + Math.min(c.n, 3) * 0.5 + 2 * (kindN[kind] || 0) / total + (c.img ? 0.5 : 0) + (kind !== hereKind ? 0.5 : 0) + liked(kind); return c; })
         .sort(function (a, b) { return b.score - a.score || a.name.localeCompare(b.name); }).slice(0, 3);
       if (list.length < 2) return;
       var KIND = { empire: 'Profile', religion: 'Religion', language: 'Language', culture: 'Culture', movement: 'Movement', government: 'Form of government', ideology: 'Ideology', work: 'Great work', life: 'Life', city: 'City', battle: 'Battle', fiction: 'Fiction and art', encyclopedia: 'Encyclopedia', state: 'State', speeches: 'Speech', countries: 'Country history', centuries: 'Century', years: 'Year', people: 'People', paths: 'Reading path', essays: 'Essay', societies: 'Social ladder', songs: 'Song' };

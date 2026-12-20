@@ -7378,6 +7378,25 @@ body.wl-open { overflow: hidden; }
 :root[data-kids="1"] .wl-card, :root[data-kids="1"] .wl-back, :root[data-kids="1"] .tr-root { display: none; }
 @media print { .wl-card, .wl-back, .tr-root { display: none !important; } }
 
+
+/* what the reader told the welcome, where it shows: the home row "For you", Discover's chip, the passport's line */
+.hdc-you { margin: -8px 0 14px; font-family: var(--font-ui); font-size: 14px; color: var(--muted); }
+.hdc-you[hidden] { display: none; }
+.hdc-you button, .pass-you-btn { font: inherit; color: var(--gold); background: none; border: 0; padding: 0 2px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.hdc-you button:hover, .pass-you-btn:hover { color: var(--gold-light); }
+.dc-chip-you { border-color: var(--gold); }
+.pass-you { font-size: 14px; }
+html[data-kids="1"] .hdc-you, html[data-kids="1"] .pass-you, html[data-kids="1"] .dc-chip-you { display: none; }
+
+/* the header's search: a field to press on wide screens, the round button elsewhere */
+.nav-search-lbl, .nav-search-key { display: none; }
+@media (min-width: 1720px) {
+  html:not([data-kids="1"]) #nav-search-btn { width: auto; min-width: 250px; justify-content: flex-start; gap: 9px; padding: 0 10px 0 13px; }
+  html:not([data-kids="1"]) #nav-search-btn .nav-search-lbl { display: inline; flex: 1; text-align: left; font: 14px var(--font-ui); color: var(--muted); white-space: nowrap; }
+  html:not([data-kids="1"]) #nav-search-btn .nav-search-key { display: inline-block; font: 600 11px var(--font-ui); line-height: 1; padding: 4px 6px; border: 1px solid var(--field-border); border-radius: 6px; color: var(--muted); background: none; }
+  html:not([data-kids="1"]) #nav-search-btn:hover .nav-search-lbl { color: var(--gold); }
+}
+@media (hover: none) { #nav-search-btn .nav-search-key { display: none !important; } }
 /* ── Looks (html[data-skin], Nov 2026): a second attribute beside data-theme that only redefines the colour tokens, so
    every look has a dark and a light side and every [data-theme] rule keeps working. Set before first paint by the head
    snippet from localStorage epoch-skin; with nothing stored the look is seasonal: "winter" from 1 December to 6 January
