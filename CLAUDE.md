@@ -5207,6 +5207,9 @@ labels with a map and tiles alone at the left; a profile with three left edges; 
   preview files are 240-440 KB compressed a letter, and asking for a thumbnail that may not exist would log an error.
 - scripts/tests/page-toc.js (27 checks: the list at 1366 px, the pages around, the row on a phone, the map and the
   columns, Next to read on a day and a world).
+- **The row stands under the header** (21 Dec 2026, the owner's screenshot of /profiles): .page-toc had z-index 880 and the
+  header 200, so the row covered the top of an open menu (its first item was hidden). It is 190 now: menus, the search
+  and the header buttons' labels draw over it. Nothing fixed at the top of a page may stack above the header.
 - Still uneven, left for a round with previews: the reading column is 740 to 1000 px wide by kind of page; the index
   pages (/speeches/, /myths/, /worlds/, /profiles) end without a way on; Sources stand after "Next to read" on entries.
 

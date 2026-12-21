@@ -53,6 +53,13 @@ let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n
     const opened = await p.evaluate(() => { const bt = document.querySelector('.kd-story button, button.kd-story, .kd-story'); if (bt) bt.click(); return !!bt; }); await p.waitForTimeout(700); await p.evaluate(() => window.scrollTo(0, 3000)); await p.waitForTimeout(600); const k1 = await st(p);
     ok(W + 'Kids mode: no errors, and the row follows the opened story', k1.wide <= 0 && (!opened || k1.heads >= k0.heads), [opened, k0.heads, k1.heads, k1.on]); await p.context().close();
   }
+  // an open menu draws over the row (21 Dec 2026: the row stood above the header's panels and covered the top of a menu)
+  { const ctx = await b.newContext({ viewport: { width: 1280, height: 700 } }); await ctx.addInitScript("try{localStorage.setItem('epoch-consent','no');localStorage.setItem('epoch-welcome','{\"c\":\"skip\"}')}catch(e){}");
+    const p = await ctx.newPage(); await p.goto(base + '/profiles?kind=myth', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(2200); await p.evaluate(() => scrollTo({ top: 900, behavior: 'instant' })); await p.waitForTimeout(900);
+    await (await p.$$('#site-nav .nav-parent-btn'))[3].hover(); await p.waitForTimeout(600);
+    const m = await p.evaluate(() => { const row = document.querySelector('.page-toc.is-on'), first = document.querySelector('.nav-group-wrap.open .nav-mega a'); if (!row || !first) return { row: !!row, first: !!first };
+      const r = first.getBoundingClientRect(), rb = row.getBoundingClientRect(), top = document.elementFromPoint(r.left + 20, r.top + 10); return { row: getComputedStyle(row).visibility, rowBox: [Math.round(rb.top), Math.round(rb.bottom)], itemTop: Math.round(r.top), menuOnTop: !!(top && top.closest('.nav-mega')) }; });
+    ok('an open menu draws over the row, its first item in full', m.row === 'visible' && m.itemTop < m.rowBox[1] && m.menuOnTop, m); await ctx.close(); }
   ok('no script errors', errs.length === 0, errs.slice(0, 3));
   await b.close(); srv.close(); console.log(fails ? fails + ' FAILED' : 'all passed'); process.exit(fails ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(2); });

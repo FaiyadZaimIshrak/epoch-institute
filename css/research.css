@@ -1319,7 +1319,7 @@ body.has-tab-bar .consent-bar { bottom: calc(68px + env(safe-area-inset-bottom, 
 @media print {
 .tab-bar { display: none; }
 }
-.page-toc { position: fixed; left: 0; right: 0; top: 64px; z-index: 880; background: var(--bg); border-bottom: 1px solid var(--border); transform: translateY(-120%); visibility: hidden; transition: transform 0.2s ease, visibility 0s linear 0.2s; }
+.page-toc { position: fixed; left: 0; right: 0; top: 64px; z-index: 190; background: var(--bg); border-bottom: 1px solid var(--border); transform: translateY(-120%); visibility: hidden; transition: transform 0.2s ease, visibility 0s linear 0.2s; }
 .page-toc.is-on { transform: none; visibility: visible; transition: transform 0.2s ease; }
 .page-toc[hidden] { display: none; }
 .page-toc ul { list-style: none; display: flex; gap: 4px; max-width: 1180px; margin: 0 auto; padding: 6px max(12px, env(safe-area-inset-left, 0px)); overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
