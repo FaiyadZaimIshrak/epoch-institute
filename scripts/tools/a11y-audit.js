@@ -22,6 +22,8 @@ const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
     for (const p of pages) {
       try {
         await pg.goto('http://localhost:8765' + p, { waitUntil: 'load', timeout: 60000 }); await pg.waitForTimeout(700);
+        // the home page's sections fade in as they near the screen: a section caught half way was read as low contrast (21 Dec 2026)
+        if (await pg.evaluate(() => { const r = document.querySelectorAll('.home-reveal:not(.is-in)'); r.forEach(e => e.classList.add('is-in')); return document.querySelectorAll('.home-reveal').length; })) await pg.waitForTimeout(900);
         await pg.addScriptTag({ content: src });
         const res = await pg.evaluate(async t => { const r = await axe.run(document, { runOnly: { type: 'tag', values: t }, resultTypes: ['violations'] }); return r.violations.map(v => ({ id: v.id, impact: v.impact, help: v.help, tags: v.tags.filter(x => /^wcag\d/.test(x)), nodes: v.nodes.map(n => ({ t: n.target.join(' '), s: (n.failureSummary || '').split('\n').slice(1, 2).join('') })) })); }, TAGS);
         for (const v of res) {

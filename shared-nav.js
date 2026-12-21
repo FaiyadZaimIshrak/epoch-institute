@@ -531,7 +531,7 @@ function searchThumb(r) {
   return '';
 }
 var SEARCH_INDEX_SRC = '/search-index.js?v=ee337c6e6d';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
-var SEARCH_PAGES_SRC = '/search-pages.js?v=1bb66ece42';
+var SEARCH_PAGES_SRC = '/search-pages.js?v=7b88c9f1b3';
 var SEARCH_PROFILES_SRC = '/search-profiles.js?v=2';   // the profiles of every kind, for pages without shared-data.js
 // everything the search needs, loaded once; then cb()
 var searchLoading = null, searchReady = false;
@@ -746,7 +746,7 @@ function initEncPreviews() {
 // fortnight apart. Never in Kids mode. Any [data-welcome="tour|prefs|skip"] control and any link to /start#tour work
 // everywhere. localStorage: epoch-welcome, epoch-prefs, epoch-nl-ask (welcome.js).
 var READING_RE = /^\/(empire|religion|language|culture|movement|government|ideology|work|life|city|battle|fiction|myths|mythology|god|encyclopedia|state|speeches|countries|centuries|years|people|today-in-history|paths|essays|articles|societies|songs)\/[^/]+$/;
-var WELCOME_SRC = '/welcome.js?v=1', TOUR_SRC = '/tour.js?v=1', WELCOME_LIB = null;
+var WELCOME_SRC = '/welcome.js?v=1', TOUR_SRC = '/tour.js?v=2', WELCOME_LIB = null;
 // The torchlit wall (Dec 2026; wall.js and wall-data.js, both loaded only where it shows): in the empty margins of a
 // page stand real inscriptions and drawings that glow under the pointer's light; a line says what each is and a click
 // opens its page. The margins need a mouse and a window of 1000 px or more. The frieze, a band of carvings above the
@@ -847,7 +847,15 @@ function initNav(activePage) {
   // The menus, by subject (23 Nov 2026): a column never holds more than eight items, so no panel can run off the screen.
   // An item: [page key, address, name, the line under it, 1 = "Start here"]. A new page goes into the subject it belongs to.
   const ADVENT_ON = (d => d.getUTCMonth() === 11 || (d.getUTCMonth() === 0 && d.getUTCDate() <= 6))(new Date());   // the calendar takes the Race's place in its season
+  // The front-door round (21 Dec 2026): the bar is Discover and seven menus. Read holds the main reading (it took the
+  // bar place of the plain Encyclopedia link); Ideas opens in two columns, Beliefs and Ideas and arts, so religions,
+  // languages and movements have a place; About is the Institute. A column never holds more than eight items.
   const MENUS = [
+    ['read', 'Read', [
+      ['', [['encyclopedia', '/encyclopedia/', 'Encyclopedia', 'People, places, events and ideas, A to Z', 1], ['profiles', '/profiles', 'All Profiles', 'Every profile, by kind, region and age'],
+        ['paths', '/paths/', 'Reading Paths', 'Themed routes through history'], ['series', '/research-series', 'Essays', 'The Research Series'],
+        ['', '/findings', 'What the Data Shows', 'The register in charts'], ['compare', '/compare', 'Compare Two Profiles', 'Two cultures, states or faiths side by side'],
+        ['glossary', '/encyclopedia/glossary', 'Glossary', 'Historical terms explained'], ['new', '/new', 'What&#8217;s New', 'The latest additions']]]]],
     ['people', 'People', [
       ['', [['', '/life/', 'Great Lives', 'Rulers, thinkers and prophets in full', 1], ['people', '/people/', 'People by Century', 'Who lived when'],
         ['dynasties', '/encyclopedia/dynasties', 'Ruling Houses', 'Dynasties and their family trees'], ['', '/culture/', 'Cultures and Peoples', 'From the first farmers to living peoples'],
@@ -864,40 +872,45 @@ function initNav(activePage) {
         ['centuries', '/centuries/', 'Centuries', 'One century at a time'], ['years', '/years/', 'Year by Year', 'What happened in any year'],
         ['', MONTH_URL, 'This Month in History', 'Its events, festivals and people'], ['', '/now', 'History Now', 'In the news, coming anniversaries']]]]],
     ['ideas', 'Ideas', [
-      ['', [['governance', '/governance', 'Forms of Government', 'Who should rule, and how', 1], ['', '/ideology/', 'Ideologies', 'From liberalism to Legalism'],
-        ['', '/work/', 'Great Works', 'Texts and monuments in full'],
-        ['inventions', '/inventions', 'Inventions Tree', 'What led to what, and who made it first'], ['songs', '/songs/', 'Songs in History', 'Hymns, anthems and folk songs handed down'], ['', '/fiction/', 'Fiction and Art', 'Novels, films and paintings beside the real history'],
-        ['', '/mythology/', 'Mythology', 'Every tradition, its gods and their family trees'], ['', '/myths/', 'Myths and Conspiracies', 'True or false? Where famous claims began']]]]],
+      ['Beliefs', [['', '/religion/', 'Religions', 'Faiths living and vanished, in full', 1], ['religions', '/religions', 'Faiths Side by Side', 'Every faith in one table'],
+        ['faiths', '/faiths', 'Faith Maps', 'How each faith spread, century by century'], ['', '/mythology/', 'Mythology', 'Every tradition, its gods and their family trees'],
+        ['', '/god/', 'Gods A to Z', 'Gods, heroes and spirits, each with a page'], ['', '/myths/', 'Myths and Conspiracies', 'True or false? Where famous claims began']]],
+      ['Ideas and arts', [['governance', '/governance', 'Forms of Government', 'Who should rule, and how', 1], ['', '/ideology/', 'Ideologies', 'From liberalism to Legalism'],
+        ['', '/movement/', 'Movements', 'From the Renaissance to civil rights'], ['', '/language/', 'Languages', 'From Sumerian to Swahili'],
+        ['', '/work/', 'Great Works', 'Texts and monuments in full'], ['inventions', '/inventions', 'Inventions Tree', 'What led to what, and who made it first'],
+        ['songs', '/songs/', 'Songs in History', 'Hymns, anthems and folk songs handed down'], ['', '/fiction/', 'Fiction and Art', 'Novels, films and paintings beside the real history']]]]],
     ['play', 'Play', [
       ['', [['games', '/games', 'History Games', 'Puzzles, word hunts and the globe', 1], ['quiz', '/quiz', 'History Quiz', 'A new puzzle every day'],
-        ['', '/today', 'Today at the Institute', 'The day and its games in one place'], ['flashcards', '/flashcards', 'Flashcards', 'Learn a few cards a day'],
+        ['', '/today', 'Today&#8217;s Page', 'The day, its song and its games in one place'], ['flashcards', '/flashcards', 'Flashcards', 'Learn a few cards a day'],
         ['write', '/write', 'Write in Ancient Scripts', 'Cuneiform, hieroglyphs, runes'],
         ADVENT_ON ? ['advent', '/advent', 'Advent Calendar', 'A door of history for each day of December'] : ['race', '/race', 'Rise and Fall Race', 'Empires racing through the years'],
         ['kids', '/kids', 'Kids Corner', 'History for young explorers'], ['passport', '/passport', 'My Passport', 'Your reading, stamps and streaks']]]]],
-    ['more', 'More', [
-      ['Read', [['paths', '/paths/', 'Reading Paths', 'Themed routes through history', 1], ['series', '/research-series', 'Research Series', 'Essays from the Institute'],
-        ['profiles', '/profiles', 'All Profiles', 'Every profile, by kind, region and age'], ['compare', '/compare', 'Compare Two Profiles', 'Two cultures, states or faiths side by side'],
-        ['glossary', '/encyclopedia/glossary', 'Glossary', 'Historical terms explained'], ['start', '/start', 'Find Your Way In', 'Four questions, your reading paths'],
-        ['research', '/research', 'Explore Everything', 'Every section on one page'], ['new', '/new', 'What&#8217;s New', 'The latest additions']]],
-      ['The Institute', [['about', '/about', 'About the Institute', 'Who we are and how we work'], ['dataset', '/dataset', 'Open Data', 'The register and the curves to download'],
+    ['about', 'About', [
+      ['', [['about', '/about', 'About the Institute', 'Who we are and how we work'], ['dataset', '/dataset', 'Open Data', 'The register and the curves to download'],
         ['teachers', '/teachers/', 'Teachers&#8217; Corner', 'Worksheets and classroom ideas'], ['community', '/community', 'Community', 'Readers&#8217; articles and opinions'],
         ['contributors', '/contributors', 'Write for Us', 'Take part in the Institute'], ['', '/#newsletter-section', 'Newsletter', 'A weekly letter of history'],
         ['support', '/support', 'Support the Institute', 'Keep the Institute free'], ['contact', '/contact', 'Contact', 'Corrections, ideas and questions']]]]]];
   // New tags in the menus (Nov 2026): address -> the day the tag comes off. A release adds a line here.
   const NEW_UNTIL = { '/mythology/': '2027-01-15', '/myths/': '2027-01-11', '/fiction/': '2027-01-10', '/worlds/': '2027-01-07', '/inventions': '2026-12-17', '/city/': '2026-12-23', '/battle/': '2026-12-23', '/journeys': '2026-12-23', '/religions': '2026-12-22', '/discover': '2026-12-21', '/past-games': '2026-12-16', '/life/': '2026-12-23', '/work/': '2026-12-23', '/encyclopedia/quotations': '2026-12-12', '/today': '2026-12-12', '/now': '2026-12-10', '/advent': '2026-12-08', '/today-in-history/#birthday': '2026-12-01' };
-  const newTag = h => NEW_UNTIL[h] && Date.now() < Date.parse(NEW_UNTIL[h]) ? '<i class="new-tag">New</i>' : '';
+  // one tag a column at most, the newest (21 Dec 2026: four of eight items said New, so the tag said nothing)
+  const isNew = h => NEW_UNTIL[h] && Date.now() < Date.parse(NEW_UNTIL[h]), NEWEST = {}, IN_MENU = {};
+  MENUS.forEach(m => m[2].forEach(c => { let best = ''; c[1].forEach(x => { IN_MENU[x[1]] = 1; if (isNew(x[1]) && (!best || NEW_UNTIL[x[1]] > NEW_UNTIL[best])) best = x[1]; }); if (best) NEWEST[best] = 1; }));
+  const newTag = h => isNew(h) && (NEWEST[h] || !IN_MENU[h]) ? '<i class="new-tag">New</i>' : '';
   // a tag stays on the line of its title's last word, never alone on a line of its own
   const glue = (t, tags) => { if (!tags) return t; const i = t.lastIndexOf(' '); return t.slice(0, i + 1) + '<em class="nav-glue">' + t.slice(i + 1) + tags + '</em>'; };
   const inMenu = m => m[2].some(c => c[1].some(x => x[0] === activePage));
   const navItem = (x, cls) => `<a href="${x[1]}"${cls ? ` class="${cls}"` : ''}${x[0] ? activeStyle(x[0]) : ''}>${x[2]}${newTag(x[1])}</a>`;
   const surprise = '<a href="#" id="nav-surprise" class="nav-surprise"><b>Surprise me</b><span>A random leap into history</span></a>';
+  const HUBS = { people: 1, places: 1, events: 1, ideas: 1, play: 1 };
+  const menuFoot = m => HUBS[m[0]] ? `<a class="nav-all" href="/explore/${m[0]}">Everything in ${m[1]} &rarr;</a>` : '<a class="nav-all" href="/research">Explore everything &rarr;</a>';
   const menuHtml = m => `
     <div class="nav-group-wrap" id="nav-${m[0]}-wrap">
       <button class="nav-parent-btn${inMenu(m) ? ' active-group' : ''}" id="nav-${m[0]}-btn" aria-haspopup="true" aria-expanded="false">${m[1]} ▾</button>
       <div class="nav-group-menu nav-mega" id="nav-${m[0]}-menu">
-        ${m[2].map(c => `<div class="nav-col">${c[0] ? `<span class="nav-col-h">${c[0]}</span>` : ''}${c[1].map(x => `<a href="${x[1]}"${activeStyle(x[0])}><b>${glue(x[2], newTag(x[1]))}${x[4] ? '<i class="start-tag">Start here</i>' : ''}</b><span>${x[3]}</span></a>`).join('')}${m[0] === 'play' ? surprise : ''}${m[0] === 'more' ? '' : `<a class="nav-all" href="/explore/${m[0]}">Everything in ${m[1]} &rarr;</a>`}</div>`).join('\n        ')}
+        ${m[2].map((c, ci) => `<div class="nav-col">${c[0] ? `<span class="nav-col-h">${c[0]}</span>` : ''}${c[1].map(x => `<a href="${x[1]}"${activeStyle(x[0])}><b>${glue(x[2], newTag(x[1]))}${x[4] ? '<i class="start-tag">Start here</i>' : ''}</b><span>${x[3]}</span></a>`).join('')}${m[0] === 'play' ? surprise : ''}${ci ? '' : menuFoot(m)}</div>`).join('\n        ')}
       </div>
     </div>`;
+  const ddHead = t => t ? `<span class="nav-dd-h">${t}</span>` : '';
   const ddSec = (label, open, links) => `<details class="nav-dd-sec"${open ? ' open' : ''}><summary class="nav-dd-sum">${label}</summary><div class="nav-dd-list">${links}</div></details>`;
 
   const navHtml = `
@@ -908,7 +921,6 @@ function initNav(activePage) {
   </a>
   <div class="nav-links">
     <a href="/discover" class="nav-link"${activeStyle('discover')}>Discover${newTag('/discover')}</a>
-    <a href="/encyclopedia/" class="nav-link"${activeStyle('encyclopedia')}>Encyclopedia</a>
 ${MENUS.map(menuHtml).join('')}
   </div>
   <div class="nav-toggles">
@@ -919,8 +931,8 @@ ${MENUS.map(menuHtml).join('')}
   </div>
   <div id="nav-dropdown" class="nav-dropdown">
     <div class="nav-dd-display" role="group" aria-label="Display"><button type="button" class="nav-dd-btn" id="nav-dd-theme"></button><button type="button" class="nav-dd-btn" id="nav-dd-kids"></button></div>
-    ${[['discover', '/discover', 'Discover'], ['encyclopedia', '/encyclopedia/', 'Encyclopedia'], ['profiles', '/profiles', 'Profiles'], ['today', '/today-in-history/', 'Today in History']].map(x => navItem(x, 'nav-dropdown-link')).join('\n    ')}
-    ${MENUS.map(m => ddSec(m[1], inMenu(m), m[2].map(c => c[1].map(x => navItem(x, 'nav-dropdown-link nav-dd-sub')).join('')).join('') +
+    ${[['discover', '/discover', 'Discover'], ['encyclopedia', '/encyclopedia/', 'Encyclopedia'], ['today', '/today-in-history/', 'Today in History']].map(x => navItem(x, 'nav-dropdown-link')).join('\n    ')}
+    ${MENUS.map(m => ddSec(m[1], inMenu(m), m[2].map(c => ddHead(c[0]) + c[1].map(x => navItem(x, 'nav-dropdown-link nav-dd-sub')).join('')).join('') +
       (m[0] === 'play' ? '<a href="#" class="nav-dropdown-link nav-dd-sub" data-surprise>Surprise me</a>' : ''))).join('\n    ')}
   </div>
 </nav>`;
@@ -931,13 +943,12 @@ ${MENUS.map(menuHtml).join('')}
 
   // the footer follows the menus: a column for each subject, then what to read and the Institute; pages that are in no
   // menu (the games' week and archive, the birthday picker, article submissions) stand at the foot of their column
-  const FOOT_MORE = { places: [['/connections', 'Connections']], ideas: [['/movement/', 'Movements'], ['/religions', 'Faiths Side by Side'], ['/faiths', 'Faith Maps']], events: [['/today-in-history/#birthday', 'Your Birthday in History']], play: [['/race', 'Rise and Fall Race'], ['/advent', 'Advent Calendar'], ['/weekly', 'My Week of Games'], ['/past-games', 'Past Games']],
-    Read: [['/findings', 'What the Data Shows']], 'The Institute': [['/community#submit', 'Submit an Article'], ['/start#tour', 'Take the Tour']] };
+  const FOOT_MORE = { places: [['/connections', 'Connections']], events: [['/today-in-history/#birthday', 'Your Birthday in History']], play: [['/race', 'Rise and Fall Race'], ['/advent', 'Advent Calendar'], ['/weekly', 'My Week of Games'], ['/past-games', 'Past Games']],
+    read: [['/start', 'Find Your Way In'], ['/research', 'Explore Everything']], about: [['/community#submit', 'Submit an Article'], ['/start#tour', 'Take the Tour']] };
   const footCol = (title, links, key) => { const seen = {}; return `<div class="footer-col"><span class="footer-col-title">${title}</span>${links.concat(FOOT_MORE[key] || []).filter(x => x[0].charAt(0) !== '/' || x[0].charAt(1) !== '#').filter(x => seen[x[0]] ? 0 : (seen[x[0]] = 1))
     .map(x => `<a class="footer-link" href="${x[0]}"${x[0] === '/support' ? ' data-ga="support_click" data-ga-src="footer"' : ''}>${x[1]}</a>`).join('')}</div>`; };
-  const footCols = MENUS.map(m => m[0] === 'more'
-    ? m[2].map(c => footCol(c[0], (c[0] === 'Read' ? [['/discover', 'Discover'], ['/encyclopedia/', 'Encyclopedia']] : []).concat(c[1].map(x => [x[1], x[2]])), c[0])).join('\n      ')
-    : footCol(m[1], m[2].reduce((l, c) => l.concat(c[1].map(x => [x[1], x[2]])), []), m[0])).join('\n      ');
+  const footOf = m => m[2].map(c => footCol(c[0] || m[1], (m[0] === 'read' ? [['/discover', 'Discover']] : []).concat(c[1].map(x => [x[1], x[2]])), c[0] ? c[0] : m[0])).join('\n      ');
+  const footCols = MENUS.filter(m => m[0] !== 'read' && m[0] !== 'about').concat(MENUS.filter(m => m[0] === 'read' || m[0] === 'about')).map(footOf).join('\n      ');
 
   // "Picture credits": the credits page of this page's own picture on an entry or state page (6 Dec 2026), else the index
   const creditsHref = () => { try { const m = location.pathname.match(/^\/(encyclopedia|state)\/([a-z0-9][^\/]*)$/);
@@ -1009,6 +1020,18 @@ ${wallSlot()}<footer id="site-footer">
   // Inject nav, footer, search
   document.body.insertAdjacentHTML('afterbegin', navHtml);
   document.body.insertAdjacentHTML('beforeend', footerHtml + searchHtml);
+
+  // ── More in this subject (front-door round, 21 Dec 2026): the index page of a section ends with the other pages of its
+  // menu column, each with its line, so a long list is not a dead end. Only on a page that is a menu item's own address;
+  // not on the tools, the home page or the Institute's pages. Put in with the footer, before the first paint of the foot. ──
+  (function () {
+    const here = location.pathname.replace(/\/index$/, '/'), main = document.querySelector('main');
+    if (!main || main.hasAttribute('data-no-more') || /^\/(games|quiz|atlas|timeline|write|flashcards|race|advent|inventions|explorer|governance|journeys|faiths|compare|kids|passport|today|new|findings)?$/.test(here)) return;
+    let hit = null; MENUS.forEach(m => { if (m[0] !== 'about') m[2].forEach(c => c[1].forEach(x => { if (x[1] === here) hit = [m, c]; })); });
+    if (!hit) return;
+    const m = hit[0], c = hit[1], name = c[0] || m[1], others = c[1].filter(x => x[1] !== here && x[1].charAt(0) === '/' && x[1].charAt(1) !== '#');
+    main.insertAdjacentHTML('beforeend', `<nav class="more-in" aria-label="More in ${name}"><p class="more-in-h">More in ${name}</p><ul>${others.map(x => `<li><a href="${x[1]}"><b>${x[2]}</b><span>${x[3]}</span></a></li>`).join('')}</ul>${HUBS[m[0]] ? `<a class="more-in-all" href="/explore/${m[0]}">Everything in ${m[1]} &rarr;</a>` : '<a class="more-in-all" href="/research">Explore everything &rarr;</a>'}</nav>`);
+  })();
   initSiteSearch();
   initEncPreviews();
   initCharts();
@@ -1607,7 +1630,8 @@ ${wallSlot()}<footer id="site-footer">
     function place() {
       if (!railOn || !rail) return;
       var col = column(), h1 = main.querySelector('h1'), sy = window.pageYOffset, mr = main.getBoundingClientRect();
-      var top = Math.round((h1 ? h1.getBoundingClientRect().top : mr.top) + sy), bottom = Math.round(mr.bottom + sy) - 40;
+      var wide = main.querySelector('.more-in');   // the row "More in <subject>" is wider than the column: the list ends above it
+      var top = Math.round((h1 ? h1.getBoundingClientRect().top : mr.top) + sy), bottom = Math.round((wide ? wide.getBoundingClientRect().top : mr.bottom) + sy) - 40;
       var box = Math.max(12, Math.round(col.left) - 190) + '|' + top + '|' + Math.max(0, bottom - top), was = rail.getAttribute('data-box');
       if (box === was) return;
       var b3 = box.split('|'); rail.setAttribute('data-box', box); rail.style.left = b3[0] + 'px'; rail.style.top = b3[1] + 'px'; rail.style.height = b3[2] + 'px';

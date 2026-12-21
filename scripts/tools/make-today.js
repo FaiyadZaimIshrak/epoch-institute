@@ -15,7 +15,7 @@ const MQ = new Function(read('scripts/myth-links.js') + ';return typeof MYTH_Q =
 const MYTHS = SD.EMPIRES.filter(e => e.kind === 'myth').map(e => [MQ[e.name] || e.name, '/myths/' + SD.toSlug(e.name), e.kids ? 1 : 0]);
 if (!MYTHS.length) throw new Error('make-today.js: no myths in EMPIRES');
 if (!DAYS || !NOWV || !NOWJS) throw new Error('make-today.js: index has no DAYS_V or /now no versions (run make-now.js first)');
-const T = 'Today at the Institute', D = 'The day in one place: what happened on this day, who was born, the song of the day, the daily quiz and games with your results, and history in the news.';
+const T = 'Today\u2019s Page', D = 'The day in one place: what happened on this day, who was born, the song of the day, the daily quiz and games with your results, and history in the news.';
 const h = head
   .replace(/<title>[^<]*<\/title>/, '<title>' + T + ' — The Epoch Institute</title>')
   .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + D + '">')
@@ -37,7 +37,7 @@ const body = `</head>
 <nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Today</li></ol></nav>
 <header class="ref-head">
   <span class="hero-ornament"></span>
-  <h1 class="research-title">Today at the Institute</h1>
+  <h1 class="research-title">Today&rsquo;s Page</h1>
   <p class="ref-lede" id="td-date">The day in one place.</p>
 </header>
 

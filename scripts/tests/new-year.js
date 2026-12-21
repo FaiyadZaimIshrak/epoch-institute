@@ -11,7 +11,7 @@ const clock = d => "Date = class extends Date { constructor(...a) { if (a.length
   const errs = [];
   async function page(init, opts) {
     const ctx = await b.newContext(Object.assign({ viewport: { width: 1280, height: 900 } }, opts || {}));
-    await ctx.addInitScript("try{localStorage.setItem('epoch-consent','no')}catch(e){}");
+    await ctx.addInitScript("try{localStorage.setItem('epoch-consent','no');localStorage.setItem('epoch-welcome','{\"c\":\"skip\"}')}catch(e){}");
     if (init) await ctx.addInitScript(init);
     const p = await ctx.newPage(); p.on('pageerror', e => errs.push(String(e))); return p;
   }

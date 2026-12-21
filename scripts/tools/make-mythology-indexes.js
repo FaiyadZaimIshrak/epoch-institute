@@ -61,7 +61,12 @@ if (MY.DEITIES.length) {
       g.map(d => '<li data-r="' + SD.toSlug(d.form) + '"' + (d.kids ? '' : ' data-kids="0"') + '><a href="' + SD.profileUrl(d) + '">' + esc(d.name) + '</a> <span>' + esc(d.form) + '</span></li>').join('') + '</ul></section>'; });
   const JS = '<script>(function(){var bs=document.querySelectorAll(".kx-forms button");for(var i=0;i<bs.length;i++)bs[i].addEventListener("click",function(){var f=this.getAttribute("data-f");' +
     'for(var j=0;j<bs.length;j++)bs[j].setAttribute("aria-pressed",bs[j]===this?"true":"false");var li=document.querySelectorAll("main .kx-fic li");for(var k=0;k<li.length;k++)li[k].hidden=!!f&&li[k].getAttribute("data-r")!==f;' +
-    'var g=document.querySelectorAll("main .kx-fic");for(var m=0;m<g.length;m++)g[m].hidden=!g[m].querySelector("li:not([hidden])")})})();</script>\n';
+    'var g=document.querySelectorAll("main .kx-fic");for(var m=0;m<g.length;m++)g[m].hidden=!g[m].querySelector("li:not([hidden])");whole()});' +
+    // front-door round (21 Dec 2026): the page was seventy screens long. A tradition with more than 48 figures shows its
+    // first 36 until "Show all"; a rank button shows every list whole. Without scripts everything is listed.
+    'function whole(){var c=document.querySelectorAll("main .gd-list.is-cut");for(var i=0;i<c.length;i++)c[i].classList.remove("is-cut");var r=document.querySelectorAll("main .gd-more");for(var j=0;j<r.length;j++)r[j].parentNode.removeChild(r[j])}' +
+    'var u=document.querySelectorAll("main .kx-fic .gd-list");for(var q=0;q<u.length;q++)(function(ul){var n=ul.children.length;if(n<=48)return;ul.classList.add("is-cut");var p=document.createElement("p");p.className="profile-more-row gd-more";' +
+    'var b=document.createElement("button");b.type="button";b.className="profile-more";b.textContent="Show all "+n;b.addEventListener("click",function(){ul.classList.remove("is-cut");p.parentNode.removeChild(p)});p.appendChild(b);ul.parentNode.appendChild(p)})(u[q])})();</script>\n';
   const main = '<main id="main" class="enc-page ref-page">\n<div class="enc-wrap">\n' +
     '<nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/mythology/">Mythology</a></li><li aria-current="page">Gods and divine beings</li></ol></nav>\n' +
     '<header class="ref-head"><span class="hero-ornament"></span><h1 class="research-title">Gods and Divine Beings</h1><p class="ref-lede">' + n.toLocaleString('en-GB') + ' figures of ' + used.length + ' traditions, tradition by tradition and A to Z. Each page tells who the figure is, their family with its relation tree, their stories, their worship and how they were shown.</p></header>\n' +

@@ -64,6 +64,10 @@ maps/ — the atlas's data and outlines (generated, see "Atlas and maps").
 Plus 404.html and generator.html (generator is NOT deployed — see scripts/deploy.sh).
 
 ## Menu (shared-nav.js initNav: MENUS)
+**Since the front-door round (21 Dec 2026)** the bar is Discover · Read ▾ · People ▾ · Places ▾ · Events ▾ · Ideas ▾ ·
+Play ▾ · About ▾, and Ideas opens in two columns: see "The front door" near the end of this file. What follows in this
+section describes the menus before it (the eight-item rule, the footer following the menus and the tests still hold).
+
 **By subject since 23 Nov 2026** (the user: the Themes menu ran off the screen; "what about the menu and page
 structuring issue?"): Discover · Encyclopedia · People ▾ · Places ▾ · Events ▾ · Ideas ▾ · Play ▾ · More ▾.
 - **The rule:** a column never holds more than eight items, so no panel can run off the screen; a new page goes into
@@ -5205,6 +5209,107 @@ labels with a map and tiles alone at the left; a profile with three left edges; 
   columns, Next to read on a day and a world).
 - Still uneven, left for a round with previews: the reading column is 740 to 1000 px wide by kind of page; the index
   pages (/speeches/, /myths/, /worlds/, /profiles) end without a way on; Sources stand after "Next to read" on entries.
+
+## The front door (21 Dec 2026; plan file as for Mythology)
+Asked whether the home page, the categories and the linking were all right, the answer after a look at the page as a
+new visitor gets it was no; the owner: "there sure are many other observations. These need to be worked on." Their four
+choices: the menus as below; the sections as picture tiles right after a short top; the Discord card under the globe on
+wide screens and lower on phones; the headline "Five thousand years of human history".
+- **The look, "The world rising":** the first pass changed structure only, and the owner wrote: "I want changes, the
+  home page pretty much looks the same, the buttons mostly look the same." Three bold looks were shown side by side
+  (Documents\epoch-preview\look6: A the world rising, B the broadsheet, C the cabinet); they chose A, home page first,
+  and added: "that doesn't mean the background art in different pages go away. The world needs to be more lively and
+  engaging." So: the torchlit wall stays on every page, this one too; the other pages do not have the look yet; and a
+  structure-only pass is never reported as a redesign.
+- **What the look had found:** seven asks before any history at the top of the home page (search, four doors with
+  eight small links, a researchers' row, Discord, the welcome, the season box, the cookie bar); on a phone the first
+  picture two and a half screens down; no link from the home page to Mythology, Myths, Fiction, Worlds, Cities,
+  Battles, Journeys, Religions, Languages; Religions and Languages in no menu; All Profiles and Reading Paths under
+  "More"; four of eight Ideas items tagged New.
+- **Menus (shared-nav.js MENUS; this replaces the lists of the Menu section):**
+  - **Read** (the bar place of the plain Encyclopedia link): Encyclopedia, All Profiles, Reading Paths, Essays (the
+    Research Series), What the Data Shows, Compare Two Profiles, Glossary, What's New.
+  - **People, Places, Events, Play:** as they were ("Today at the Institute" is "Today's Page", also its h1, the hub
+    card and the search row; the address /today stays).
+  - **Ideas**, two columns: Beliefs (Religions /religion/, Faiths Side by Side, Faith Maps, Mythology, Gods A to Z
+    /god/, Myths and Conspiracies) and Ideas and arts (Forms of Government, Ideologies, Movements, Languages, Great
+    Works, Inventions Tree, Songs in History, Fiction and Art).
+  - **About** (it was More's second column). "Find Your Way In" and "Explore Everything" left the lists: the footer's
+    Read column has them (FOOT_MORE.read).
+  - **One foot link a panel** (menuFoot, in the first column): the subject's page for People, Places, Events, Ideas
+    and Play (HUBS), "Explore everything" for Read and About.
+  - **One New tag a column at most**, the newest (NEWEST, IN_MENU; a link outside the menus keeps its own tag).
+  - **Footer:** a column for each menu column, the subjects first: People, Places, Events, Beliefs, Ideas and arts,
+    Play, Read, About (footOf; eight across from 1240 px).
+  - **Phone menu:** Discover, Encyclopedia, Today in History, then a folding group for each menu; Ideas has its two
+    headings (span.nav-dd-h).
+  - build-pages.ps1: `$SECTIONS` gained empires, relprofiles (Religions), languages, mythology and gods; `$HUBGROUPS`
+    Places has empires, Ideas runs in the columns' order (fourteen cards). tour.js?v=2 names Read.
+- **Home page (`index`, top to bottom):**
+  1. the top (940 px high from 901 px; in the flow on phones): kicker, h1, a line naming the breadth, search and three
+     ways in (p.hero-go: Look around, Follow a story, Play today's games; one line on phones), centred over the globe;
+  2. Continue where you left off (returning readers);
+  3. **Explore the Institute** (#home-sections, build:home-sections written by build-pages.ps1 `$homeTiles`): twelve
+     tiles, a picture, the section's name and its count, as a bento (ul.hs-grid, six columns: the first tile three
+     wide and two rows high, two beside it, then three across; on phones the first spans the screen, the rest two
+     across); a third field of a row names the picture where the section card's own is a map or was used;
+  4. On This Day, Born on This Day, Song of the Day; 5. the Daily Quiz and Today's Puzzles; 6. Look Around / For You;
+  7. **one box at a time** (#home-ask; the inline script right after it chooses before the first paint): a first-time
+     visitor gets the welcome (#home-start-banner); a returning reader the New Year greeting on its three days, else
+     in season the season's box. The ids are the old ones, so welcome.js and the tests find them;
+  8. the Discord card, once (aside.home-dsc.home-dsc-low; the globe fills the top, so the hero's copy is gone; the
+     owner had first chosen "under the globe on wide screens", and look A as shown and chosen has it here);
+  9. the letter ("A weekly letter of history"); 10. the researchers' row (p.home-research; /about must stay linked
+     from this page's own markup).
+  The page's titles are one face (the text face, sentence case), centred under a short gold rule. Buttons on this page
+  are gold plaques (dark letters, a pressed edge; not in Kids mode). The page's own title and description were left.
+- **The globe that runs through the ages** (home-globe.js?v=3, its address in index's driver; this replaces what
+  "Homepage and site search" says of the globe's box, its turn at 1000 CE and its caption):
+  - **What it shows:** a disc of about 1,200 px (680 on phones) whose upper part rises from the foot of the top. It
+    turns (a round in 90 s) and the years run from 1000 CE to today and then again from 3000 BCE (SEG in the script:
+    150 years a second before 1000 BCE, 75, 50, 28, then 12 from 1900; 4.5 s of rest at the present; about 80 s a run).
+    Every state with a firm place is a dot from its first to its last year: a ring opens where one is founded, the dot
+    fades where one ends; profiled states are gold, the 94 great empires larger with a halo and their names beside
+    them (nine at most, four on phones, nearest the middle first, never over one another or under the caption).
+  - **The caption on the globe** (figcaption.hg-cap, written by the builder's home-map block): the year (#hg-year; tens
+    before 1500), "N states on record" (#hg-n: every recorded state alive, the ones without a firm place counted
+    too), a pause button and a slider along the run (#hg-play, #hg-range in .hg-ctl, shown once the years have
+    arrived), "See this year in the atlas" (#hg-atlas; the globe itself, a#hg-link, opens the same address) and a
+    one-line hint. A mouse drags the globe both ways, a finger sideways (touch-action pan-y); a flick coasts; the tilt
+    eases back after five seconds; a drag opens nothing.
+  - **The data:** maps/home-years.js (HOME_YEARS {s: [lng100, lat100, first year, last year (9999 alive), kind 0|1|2]
+    for each placed state, n: {index: name} for the great empires, x: [first, last] of the states without a firm
+    place}; 104 KB, 41 KB compressed), written by build-pages.ps1 beside the home-map block and named there as
+    HOME_YEARS_SRC with its hash. The worker imports it after it has drawn (twice more if it fails); without it the
+    globe goes on turning at 1000 CE with the dots of HOME_GLOBE, and the slider never shows.
+  - **Geometry:** the link (a#hg-link) is the lower part of the top and the canvas fills it; the still SVG globe is
+    the disc, positioned by CSS, and the driver takes the sphere's radius and middle from ITS box (so it is hidden with
+    visibility, never display: none) and sends them with the size: size(w, h, dpr, r, cx, cy, quiet). The tilt puts the
+    lands of about 22 N in the middle of what shows (about -11 on a laptop); the still picture maps/globes/home.svg is
+    drawn at 20 E, 10 S to match. A large box is drawn with fewer pixels to a point (at most 1.7 million).
+  - **Still under reduced motion or Save-Data:** the still globe of 1000 CE, its count and the atlas link; no slider,
+    no hint, and neither script nor years are asked for.
+  - **Cost:** a frame is 13-17 ms on the page thread of a desktop (it runs in the worker; 30 frames a second, 15 on
+    touch screens, 60 while it is dragged).
+  - Tests: scripts/tests/home-globe.js (files that fail, the years that never come), front-door.js (the years run,
+    slider, pause, drag, reduced motion).
+- **More in <subject>** (shared-nav.js, nav.more-in, put in with the footer): a page that is a menu item's own
+  address ends with the other pages of its menu column, each with its line, and the subject's page. Not on the tools,
+  the home page or About's pages; main[data-no-more] opts out. Its heading is a p, so no contents list gains a line;
+  the side contents list ends above it (it is wider than the column).
+- **The gods' index** was seventy screens long: a tradition with more than 48 figures shows its first 36 until "Show
+  all N" (make-mythology-indexes.js's inline script, .gd-list.is-cut); a rank button shows every list whole.
+- **Styles:** the "Front door" block of shared.css (before Looks), written by the work folder's p49.js from
+  front-door.css beside it (it replaces its own block; @PL@ stands for the plaque buttons' selector list). The look is
+  scoped to main.home. Work folder %LOCALAPPDATA%\epoch-tools\wall (look5.js photographs the whole front door, shot7.js
+  one screen as it runs with the wall on, frames7.js exercises the globe and times a frame; p40-p54 are the patches;
+  look6\ holds the three looks' preview styles).
+- **Tests:** scripts/tests/front-door.js (the order, the bento, what the page links, one box at a time by visitor and
+  date, the Discord card's one place, Kids mode, a phone, CLS, the globe's run); menus.js rewritten (12 checks);
+  discord-entry.js, home-globe.js and new-year.js follow.
+- **Measured and left for a round of their own** (phone screens): the glossary 197, /god/ 60 after the fold,
+  quotations 54, wars 53, /empire/ 52, speeches 34, songs 31, worlds 31, reading paths 26, years 23. A first-time
+  visitor on 31 December to 2 January sees the welcome, not the New Year greeting (the look still marks the days).
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
