@@ -10,10 +10,13 @@
 const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..', '..');
 const ALL = process.argv.includes('--all');
 const SITE = 'https://the-epoch-institute.org';
-const HAND = ['index', 'research', 'research-series', 'about', 'contributors', 'dataset', 'explorer', 'profiles', 'community', 'connections', 'atlas', 'quiz',
-  'contact', 'start', 'games', 'kids', 'search', 'timeline', 'passport', 'write', 'faiths', 'flashcards', 'race', 'inventions', 'governance'];
-const FOLDERS = ['encyclopedia', 'state', 'today-in-history', 'countries', 'centuries', 'paths', 'speeches', 'years', 'people', 'essays', 'articles', 'teachers',
-  'societies', 'songs', 'empire', 'religion', 'language', 'culture', 'movement', 'government', 'ideology', 'work', 'life', 'city', 'battle', 'fiction', 'myths', 'mythology', 'god'];
+// the pages and folders are the deploy's own lists (scripts/deploy.sh PAGES, GENERATED and the profile folders of PROFILES),
+// so a new section is audited from its first deploy (until 21 Dec 2026 this tool had a list of its own, which had
+// fallen behind: no /worlds/, /journeys, /religions, /discover or kind indexes)
+const DEP = fs.readFileSync(path.join(R, 'scripts', 'deploy.sh'), 'utf8');
+const list = (k) => { const m = DEP.match(new RegExp('^' + k + '=\\(([\\s\\S]*?)\\)', 'm')); if (!m) throw new Error('deploy.sh: no ' + k); return m[1].replace(/#[^\n]*/g, ' ').split(/\s+/).filter(Boolean); };
+const HAND = list('PAGES').filter(f => fs.existsSync(path.join(R, f)));
+const FOLDERS = list('GENERATED').concat(list('PROFILES').filter(f => !['logos', 'images', 'maps'].includes(f)), ['explore']).filter((f, i, a) => a.indexOf(f) === i);
 const files = HAND.map(f => [f, f === 'index' ? '/' : '/' + f]);
 const walk = (dir, url) => { for (const e of fs.readdirSync(path.join(R, dir), { withFileTypes: true })) {
   if (e.isDirectory()) walk(dir + '/' + e.name, url + '/' + e.name);

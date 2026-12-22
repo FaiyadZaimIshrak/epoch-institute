@@ -17,7 +17,7 @@ let fails = 0; const ok = (n, c, x) => { console.log((c ? 'ok   ' : 'FAIL ') + n
   ok('each battle page holds its phases as a list, and its data file exists', !noList.length, noList.slice(0, 5));
   const data = drawn.map(p => JSON.parse(fs.readFileSync(path.join(R, 'data', 'battles', p.slug + '.json'), 'utf8')));
   ok('the data files carry no quotations, and no portrait of a person never depicted', data.every(d => !JSON.stringify(d).includes('"quote"')) && data.every(d => d.units.every(u => !u.pic || !/\/(muhammad|ali|ali-ibn-abi-talib)\.jpg$/.test(u.pic))));
-  ok('wired: the cache rule, the deploy list and the stylesheet know the player', /battle-map\\\.js/.test(fs.readFileSync(path.join(R, '.htaccess'), 'utf8')) && /data\/battles/.test(fs.readFileSync(path.join(R, 'scripts', 'deploy.sh'), 'utf8')) && fs.readFileSync(path.join(R, 'css', 'pages.css'), 'utf8').includes('.bf-m ') && fs.readFileSync(path.join(R, 'css', 'pages.css'), 'utf8').includes('.bf-t-ct'));
+  ok('wired: the cache rule, the deploy list and the stylesheet know the player', /battle-map\\\.js/.test(fs.readFileSync(path.join(R, '.htaccess'), 'utf8')) && /data\/battles/.test(fs.readFileSync(path.join(R, 'scripts', 'deploy.sh'), 'utf8')) && /\.bf-m[ {,]/.test(fs.readFileSync(path.join(R, 'css', 'pages.css'), 'utf8')) && fs.readFileSync(path.join(R, 'css', 'pages.css'), 'utf8').includes('.bf-t-ct'));
 
   const srv = await serve(8793), b = await edge(), base = 'http://localhost:8793';
   try {

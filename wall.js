@@ -414,14 +414,17 @@
       if (!pend) pend = new Set(); pend.add(el);
     }
     if (pend && pend.size && !pendRaf) pendRaf = requestAnimationFrame(function () {
-      pendRaf = 0; var p = pend, need = false, sx = window.scrollX || 0, sy = window.scrollY || 0; pend = null;
+      pendRaf = 0; var p = pend, need = false, hit = false, sx = window.scrollX || 0, sy = window.scrollY || 0; pend = null;
       if (!on || stale || !FL) return;
       p.forEach(function (el) {
-        if (need || !el.isConnected) return;
+        if (hit || !el.isConnected) return;
         var r = el.getBoundingClientRect(); if (!r.width && !r.height) return;
+        // it stands on a carving of the margins: the wall goes at once (nothing of the wall may stand on the page)
+        var cs = getComputedStyle(el); if (cs.pointerEvents !== 'none' || cs.position !== 'fixed') items.forEach(function (a) { if (!hit && !a.fz && r.left + sx < a.x + Math.max(a.bw, a.w) && r.right + sx > a.x && r.top + sy < a.y + a.h && r.bottom + sy > a.y) hit = true; });
+        if (hit || need) return;
         for (var i = Math.max(0, Math.floor((r.top + sy) / BAND)), e = Math.min(NB - 1, Math.floor((r.bottom + sy) / BAND)); i <= e; i++) if (r.left + sx < FL[i] - 0.5 || W - (r.right + sx) < FR[i] - 0.5) { need = true; return; }
       });
-      if (need) quiet();
+      if (hit) dirty(); else if (need) quiet();
     });
   }
   function dirty() {
@@ -450,7 +453,7 @@
     window.addEventListener('touchstart', onTouch, { passive: true }); window.addEventListener('touchmove', onTouch, { passive: true });
     doc.addEventListener('mouseout', onOut); doc.addEventListener('click', onClick); doc.addEventListener('click', onTap, true);
     ro = new ResizeObserver(dirty); ro.observe(body);
-    if (full && 'MutationObserver' in window) { mo = new MutationObserver(onMut); mo.observe(body, { childList: true, subtree: true }); }
+    if (full && 'MutationObserver' in window) { mo = new MutationObserver(onMut); mo.observe(body, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] }); }
     load(function () { if (on) dirty(); });
     if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(function () { if (on && !stale) dirty(); });
   }

@@ -252,8 +252,9 @@ it cost a phone 250-310 ms of main thread). Pages are hashed with the old snippe
   pages do NOT load shared-data.js. The theme toggle also rewrites the theme-color metas. The page-transition click handler reads a link's address as
   text: an SVG `<a>`'s .href is an SVGAnimatedString (it once sent the country bubbles to /countries/[object …]).
 - /shared-data.js — core data: EMPIRES (769: 94 empires, 413 state profiles with an `id`, 30 religions, 32 languages, 65 cultures, 35 movements, 20 forms of government, 20 ideologies, 20 great works and 40 great lives with a `kind`), EMPIRE_INFO, REGIONS, ERAS, EVENTS, TRANSLATIONS, toSlug().
-  Loaded by the profiles and the hand pages that use it (index, profiles, explorer, quiz, faiths, passport, search,
-  404). Since Oct 2026 NOT by about, atlas, connections, dataset, research, research-series, timeline, write, community,
+  Loaded by the hand pages that use it (profiles, explorer, quiz, faiths, passport, search, compare, race; the home
+  page asks for it after it has loaded, for the quiz). The profile pages loaded it until 21 Dec 2026 and used nothing in it:
+  see "Speed, smoothness and SEO". Since Oct 2026 NOT by about, atlas, connections, dataset, research, research-series, timeline, write, community,
   contact, contributors (these three used it only for the Formspree address until 29 Oct) and the encyclopedia/,
   state/ and today-in-history/ indexes (they used nothing in it; 59 KB compressed each): a page that starts to need it
   must load it again.
@@ -5313,6 +5314,99 @@ wide screens and lower on phones; the headline "Five thousand years of human his
 - **Measured and left for a round of their own** (phone screens): the glossary 197, /god/ 60 after the fold,
   quotations 54, wars 53, /empire/ 52, speeches 34, songs 31, worlds 31, reading paths 26, years 23. A first-time
   visitor on 31 December to 2 January sees the welcome, not the New Year greeting (the look still marks the days).
+
+## Speed, smoothness and SEO (21 Dec 2026; plan file as for Mythology)
+The owner: "Decorations okay more or less. Now improve speed and smoothness and optimize for seo."
+- **What was measured first** (live, a phone on 4G with the CPU slowed four times): first paint 1.2-1.8 s, 0.9-1.4 s of
+  blocked main thread on a first visit, 0.3-0.7 s on a repeat one; 543 KB sent for an entry, 763 KB for an empire
+  profile, 1,222 KB for the home page. Scrolling was already smooth (frames 7 ms at the 95th percentile), layout shift 0
+  on a fast machine. So the work was at page start and between pages.
+- **Between pages:** every click on a link had been held 180 ms by shared-nav.js to fade the page out, and the next
+  page faded in when the script ran (on pages that load it deferred: after they had been drawn, a blink). Both are
+  gone. The change of page is the browser's own cross-fade (`@view-transition { navigation: auto; }` in shared.css,
+  0.12 s out and 0.18 s in, only without reduced motion): Chrome, Edge and Safari 18.2 and later; other browsers change
+  page at once. Never bring a script-held click back. Back and Forward restore pages from the browser's own cache (checked).
+  Prerendering is not on: pages record visits, stamps and Analytics at load, and each would need a
+  `document.prerendering` guard first.
+- **Profile pages load no shared-data.js** (generator.html; all 7,829 pages of every kind): it was 192 KB compressed
+  and 708 KB to parse, and no profile page used anything in it (the header search and Surprise me read
+  /search-profiles.js when first used). An empire profile sends 1,174 KB raw where it sent 1,916, a god's page 951 where
+  it sent 1,694. This replaces what "Shared files" says of the profiles loading shared-data.js. The reading-progress
+  line measures after the first paint (requestAnimationFrame).
+- **Applied without a regeneration:** regenerating every profile through headless Edge takes about five hours (40
+  pages in a minute and a half), so the changes were made by exact text replacement in the built pages
+  (%LOCALAPPDATA%\epoch-tools\speed1\patch-profiles.js, which carries generator.html's own code for the gods'
+  description), and checked against the generator: the 336 pages it had regenerated and six further slices of 40
+  (states, other kinds, gods at three places) came out byte for byte the same ("written (changed): 0"). A change to
+  generator.html that is a plain replacement can go this way; always check slices with regen-profiles.ps1 -From -To.
+- **The home page's first screen without the quiz's data:** shared-data.js, home-data.js and quiz.js (370 KB
+  compressed, 1.3 MB to parse) are no longer script tags of index. The loader at the foot of the page's script asks
+  for them, in order and with three tries each, when the page has loaded and is idle, or as #quiz comes within
+  1,500 px, or after 9 s; `homeQuiz()` then mounts the quiz. `.quiz-compact:empty` keeps 186 px. Before the load
+  event the home page now takes 1,009 KB raw where it took 2,308. The addresses stay in index as text
+  ('/home-data.js?v=N', '/quiz.js?v=N'), so the tools that bump them still find them. Without the three files only the
+  quiz is missing (scripts/tests/home-recovers.js).
+- **One layout less at start:** the looks' start-up work (the browser bar's colour, the snow, the fireworks) read the
+  window's size and a computed style in the middle of initNav, which forced a whole layout there (579 and 127 ms on an
+  entry at 4x): it now runs after the first paint (afterPaint in shared-nav.js).
+- **The Listen button's row no longer pushes the page down.** The row was put in when the voices came, which on a slow
+  phone is after the page has been drawn: everything under the title moved 44-58 px (a layout shift of 0.03 on every
+  entry at 4x CPU; not seen on a fast machine, so the earlier "CLS 0" was true only there). Now shared-nav.js puts the
+  row in at once with the button hidden, and shared.css keeps its height on the line it follows until the script has
+  run (`…:not(:has(+ .listen-row))::after`, 44 px after .enc-meta or a lone .enc-title, 48 after .st-meta, .empire-meta
+  and .sp-by, 58 after a day or year page's .ref-lede: measured, the same in Kids mode). Where no English voice ever
+  comes the row stays, empty. Test start-up shifts with the CPU slowed (scripts/tests/speed.js does).
+- **Compact stylesheets:** scripts/split-css.js compact() writes css/ without comments inside rules or needless
+  whitespace (css/pages.css 338 to 297 KB raw, 53.5 to 50.9 KB compressed); selectors, values and order untouched,
+  commas left as written (a custom property's value is kept verbatim by the browser). `--plain --out=<folder>` writes
+  the rules as shared.css has them; scripts/tests/css-compact.js has the browser read all 42 files both ways and
+  compares every rule (48,833).
+- **Tried and left:** `content-visibility: auto` on the sections below the fold saved nothing measurable (the wall and
+  the contents list read their boxes anyway). The font swap costs one more full layout on a cold visit and is inherent.
+  Analytics is 181 KB and 310-430 ms of main thread at 4x on every page, after load and idle: left as it is, since
+  moving it later changes what it counts; it is about a third of the blocked time that remains. Lab timings on this
+  machine vary by a third from run to run: compare before and after in turn in one session
+  (speed1\ab.js serves the committed copy of the page, shared-nav.js and css/ as "before"), never one run against a
+  number from another day. speed1\prof.js (script, layout and style time, the costliest functions) and trace.js (every
+  layout with the line that forced it) are the tools.
+- **SEO:**
+  - **A god's page says what it offers:** "Zeus in Greek mythology: family tree, stories, worship, depiction and
+    legacy. Zeus is the supreme god of the Greek pantheon." (the sections the page has, then the opening sentence as
+    far as it fits 160 characters). Until then each of 5,886 god pages shared its description word for word with its
+    encyclopedia entry; the entry keeps the sentence.
+  - **A god's share picture** (og:image, twitter:image, the JSON-LD image) is its own entry's picture where it has one:
+    scripts/tools/make-deity-pics.js [--check] writes scripts/deity-pics.js (DEITY_PICS {name: [address, width,
+    height]}; 2,209 of 6,189), read by generator.html. Run it after pictures are added to gods' entries, then
+    regenerate (or patch) the god pages. The others keep default.jpg. The picture is not shown on the god's page itself.
+  - **scripts/tools/seo-audit.js** takes its pages and folders from scripts/deploy.sh (PAGES, GENERATED, the profile
+    folders), so a new section is audited from its first deploy: 61,218 pages; no orphan, nothing missing from the
+    sitemaps. Left: 36 titles over 70 characters (names that long), 8 duplicate titles (a myth figure and a namesake
+    entry: "Monad", "Ogdoad", "Erytheia" …), 13 one-sentence descriptions under 70 characters; no two pages
+    share a description.
+  - **Nothing pruned.** Whether a god's short entry should name the god page as canonical is decided from the next
+    export (which of the pair Google shows), not before.
+  - The two pilots (72 state pages told in more detail, the main-page box on entries) went out on 12 Dec; the export
+    of 18 Dec ends on 16 Dec, so it cannot measure them. Next: a 28-day export a week after Google's core update ends.
+- **The wall and what is shown late (wall.js):** with the home page loading sooner, the wall was often laid out before
+  the turning globe's canvas was shown, and two carvings beside the still globe then stayed on the canvas for good
+  (the wall watched only added nodes and changes of size; the canvas is in the page from the start, hidden). The wall's
+  MutationObserver now also sees a `hidden` attribute change, and when the thing shown stands on a carving of the
+  margins the wall goes at once and is laid out again (dirty(), not quiet()). Whatever a page shows late should come
+  by taking `hidden` off or by adding a node: a class that turns display on is seen only if the page's size changes.
+  The wall test loads the home page with the globe's script held back 3.5 s. Its click check had failed in one run of
+  four after this round: the page grows a moment after loading (Next to read, Was this page useful?), the wall hides
+  and is laid out again, and the test clicked in that moment (the click landed on the page, not the carving); it now
+  goes to the carving where it stands once the wall is at rest and the carving is lit, and says what it saw. A failing
+  check that passes on a rerun still needs its cause found: this one hid a real fault in the same run.
+- **Tests:** scripts/tests/speed.js (profile pages ask for no shared-data.js and their search, scores panel, reading
+  line and Surprise me work; the home page asks for the quiz's files only after it has loaded, the quiz mounts, nothing
+  moves; a click is not held; the cross-fade rule; snow and the bar's colour; no shift at start on a slowed phone),
+  css-compact.js, home-recovers.js (rewritten last check).
+- **Still open, for a full build:** the entry pages' "On the map" globe picture (69 KB raw, far below the fold; an SVG
+  `<image>` cannot be lazy: enc-page.js would set its address as the section nears); a stylesheet of their own for
+  entry and state pages if Chrome's coverage shows under half of css/pages.css used there. Offered and not done:
+  raising Cloudflare's four-hour edge life of pages (every deploy purges anyway), which would spare more first
+  visitors the trip to Singapore.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

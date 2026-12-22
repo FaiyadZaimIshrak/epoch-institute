@@ -16,6 +16,9 @@
 //   node scripts/split-css.js --check    only report files out of date (check-site.ps1; exit code 1)
 const fs = require('fs'), path = require('path'), zlib = require('zlib');
 const R = path.resolve(__dirname, '..'), CHECK = process.argv.includes('--check');
+// --plain writes the rules as shared.css has them, --out=<folder> writes there: the two together give the files the
+// compact ones are compared with (scripts/tests/css-compact.js)
+const PLAIN = process.argv.includes('--plain'), OUT = (process.argv.find(a => a.startsWith('--out=')) || '').slice(6);
 const HAND = ['index', 'research', 'research-series', 'about', 'contributors', 'dataset', 'explorer', 'profiles', 'community', 'connections', 'atlas', 'quiz',
   'contact', 'start', 'games', 'kids', 'search', 'timeline', 'passport', 'weekly', 'past-games', 'discover', 'advent', 'now', 'today', 'write', 'faiths', 'flashcards', 'race', 'inventions', 'governance', 'religions', 'journeys', 'compare', 'privacy', 'terms', 'method', 'corrections', 'findings', 'support', '404.html'];
 const GENERATED = ['encyclopedia', 'state', 'today-in-history', 'countries', 'centuries', 'paths', 'speeches', 'years', 'people', 'essays', 'articles', 'teachers', 'societies', 'songs', 'credits', 'worlds'];
@@ -120,10 +123,29 @@ function present(name, u, stems) {
   return false;
 }
 
+// ── compact ──
+// A rule as the files of css/ carry it (21 Dec 2026: css/pages.css was 331 KB to read and parse on every page):
+// comments inside the rule dropped, runs of whitespace made one space, and no space where CSS needs none (round
+// braces and semicolons, after a declaration's colon). Strings and url(...) are kept as written;
+// a selector, a value and the order of the rules are never touched. scripts/tests/css-compact.js has the browser read
+// each rule both ways and compares what it understood.
+function compact(t) {
+  const keep = []; let out = '';
+  for (let i = 0; i < t.length;) {
+    const c = t[i];
+    if (c === '/' && t[i + 1] === '*') { const e = t.indexOf('*/', i + 2); i = e < 0 ? t.length : e + 2; out += ' '; continue; }
+    if (c === '"' || c === "'") { let j = i + 1; for (; j < t.length; j++) { if (t[j] === '\\') j++; else if (t[j] === c) break; } keep.push(t.slice(i, j + 1)); out += '\u0001' + (keep.length - 1) + '\u0002'; i = j + 1; continue; }
+    if (/^url\(/i.test(t.slice(i, i + 4))) { let j = i + 4, q = null; for (; j < t.length; j++) { const d = t[j]; if (q) { if (d === '\\') j++; else if (d === q) q = null; } else if (d === '"' || d === "'") q = d; else if (d === ')') break; } keep.push(t.slice(i, j + 1)); out += '\u0001' + (keep.length - 1) + '\u0002'; i = j + 1; continue; }
+    out += c; i++;
+  }
+  out = out.replace(/\s+/g, ' ').replace(/ ?([{};]) ?/g, '$1').replace(/;}/g, '}').replace(/([{;])([a-zA-Z-]+): /g, '$1$2:').trim();
+  return out.replace(/\u0001(\d+)\u0002/g, (m, k) => keep[+k]);
+}
+
 // ── write ──
 const css = fs.readFileSync(path.join(R, 'shared.css'), 'utf8'), items = parse(css);
 if (!items.length) throw new Error('shared.css: nothing parsed');
-const out = path.join(R, 'css'); if (!CHECK) fs.mkdirSync(out, { recursive: true });
+const out = OUT ? path.resolve(OUT) : path.join(R, 'css'); if (!CHECK) fs.mkdirSync(out, { recursive: true });
 const stale = [], report = [];
 for (const g of groups) {
   const stems = new Set([...g.u].filter(w => w.endsWith('-')));
@@ -132,8 +154,8 @@ for (const g of groups) {
   let open = [];
   for (const it of keep) {   // consecutive rules in the same @media blocks share them, as in shared.css
     let k = 0; while (k < open.length && k < it.ctx.length && open[k] === it.ctx[k]) k++;
-    text += '}\n'.repeat(open.length - k); for (let j = k; j < it.ctx.length; j++) text += it.ctx[j] + ' {\n';
-    open = it.ctx; text += it.text + '\n';
+    text += '}\n'.repeat(open.length - k); for (let j = k; j < it.ctx.length; j++) text += PLAIN ? it.ctx[j] + ' {\n' : compact(it.ctx[j]) + '{\n';
+    open = it.ctx; text += (PLAIN ? it.text : compact(it.text)) + '\n';
   }
   text += '}\n'.repeat(open.length);
   const file = path.join(out, g.name + '.css'), now = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;

@@ -114,9 +114,23 @@ function clashes() {
   const away = await p.evaluate(id => { const a = epochWall.items().find(x => x.id === id); return { lit: a.lit, dim: document.querySelector('.wall-light').classList.contains('is-dim') }; }, tgt.id);
   ok('away from it the carving goes dark again, and over the text the light is dimmed', !away.lit && away.dim, away);
   await p.mouse.move(tgt.x + tgt.w / 2, tgt.y + 20, { steps: 6 }); await p.waitForTimeout(300);
-  await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 8000 }).catch(() => {}), p.mouse.click(tgt.x + tgt.w / 2, tgt.y + 20)]);
+  // The page grows a moment after it has loaded (Next to read, Was this page useful?): the wall then hides and is laid
+  // out again, and a carving may stand elsewhere than where it was first found. So the click goes to the carving where
+  // it stands once the wall is at rest and the carving is lit under the pointer (a click in the moment between met
+  // the page, not the carving: one run in four, 21 Dec 2026).
+  let hit = null; const tried = [];
+  for (let k = 0; k < 6 && !hit; k++) {
+    await p.waitForFunction(() => !epochWall.state().stale, null, { timeout: 8000 }).catch(() => {});
+    const c = await p.evaluate(id => epochWall.items().find(x => x.id === id && !x.frieze && x.y > 140 && x.y + x.h < innerHeight - 20) || epochWall.items().find(x => !x.frieze && x.y > 140 && x.y + x.h < innerHeight - 20 && x.ok !== false), tgt.id);
+    if (!c) { tried.push('no carving in view'); await p.waitForTimeout(500); continue; }
+    await p.mouse.move(c.x + c.w / 2 - 40, c.y + 80); await p.mouse.move(c.x + c.w / 2, c.y + 20, { steps: 5 });
+    const lit = await p.waitForFunction(t => { const a = epochWall.items().find(x => x.id === t.id); return a && a.lit && !epochWall.state().stale && a.x === t.x && a.y === t.y; }, c, { timeout: 2500 }).then(() => true, () => false);
+    tried.push(c.id + '@' + c.x + ',' + c.y + (lit ? ' lit' : ' not lit')); if (lit) hit = c;
+  }
+  const aim = hit || tgt;
+  await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 8000 }).catch(() => {}), p.mouse.click(aim.x + aim.w / 2, aim.y + 20)]);
   const went = p.url().replace(base, '');
-  ok('a click opens the carving\u2019s page', went === tgt.link || went.split('#')[0] === tgt.link.split('#')[0], [went, tgt.link]);
+  ok('a click opens the carving\u2019s page', !!hit && (went === aim.link || went.split('#')[0] === aim.link.split('#')[0]), [went, aim.link, tried]);
   await p.close();
 
   // ── the frieze under the pointer ──
@@ -229,6 +243,22 @@ function clashes() {
       glow = await q.evaluate(id => { const a = epochWall.items().find(x => x.id === id); return { lit: a.lit, cap: a.cap, snow: !!document.querySelector('.snow-canvas') }; }, t.id);
     }
     ok('in the ' + skin + ' look it shows in the look\u2019s own gold, touches nothing and lights under the pointer' + (skin === 'winter' ? ', snow or no snow' : ''), r && !cl.length && /rgb/.test(col) && glow.lit && (skin !== 'winter' || glow.snow), [cl.slice(0, 3), col, glow]); await c.close();
+  }
+
+  // ── something shown after the wall was laid out ──
+  // The home page's turning globe is a canvas that is in the page hidden and shown when it has drawn. When the wall
+  // came first (the globe's script late), the carvings beside the still globe stayed on the canvas (21 Dec 2026): the
+  // wall now sees a hidden attribute taken off, and goes and is laid out again when the thing stands on a carving.
+  {
+    const c2 = await ctxOf(), q = await c2.newPage(); q.on('pageerror', e => errs.push('/ late globe ' + e));
+    await q.route('**/home-globe.js*', r => setTimeout(() => r.continue().catch(() => {}), 3500));
+    await q.goto(base + '/', { waitUntil: 'load' }); await ready(q); await q.waitForTimeout(1500);
+    const read = () => q.evaluate(() => { const cv = document.getElementById('home-globe'), c = cv.getBoundingClientRect(), sx = scrollX, sy = scrollY, it = epochWall.items();
+      return { globe: !cv.hidden, n: it.length, hero: it.filter(a => !a.frieze && a.y < 940).length, on: cv.hidden ? [] : it.filter(a => !a.frieze && a.x < c.right + sx && a.x + a.w > c.left + sx && a.y < c.bottom + sy && a.y + a.h > c.top + sy).map(a => a.id) }; });
+    const first = await read(); await q.waitForFunction(() => !document.getElementById('home-globe').hidden, null, { timeout: 12000 }).catch(() => {}); await q.waitForTimeout(2500); await ready(q);
+    const then = await read();
+    ok('the home page with a late globe: the wall is there first, and gives way where the globe then stands', !first.globe && first.n > 10 && then.globe && !then.on.length && then.n > 10, { first, then });
+    await c2.close();
   }
 
   ok('no script errors', !errs.length, errs.slice(0, 4));

@@ -754,7 +754,7 @@ var WELCOME_SRC = '/welcome.js?v=1', TOUR_SRC = '/tour.js?v=2', WELCOME_LIB = nu
 // without a mouse the files are asked for only as the band nears the screen. Never in Kids mode, under reduced motion
 // or Save-Data, or in the high-contrast look. The Display panel's "Torchlit wall" switches it off (localStorage
 // epoch-wall 'off'). WALL_SRC's ?v= is stamped by scripts/tools/make-wall.js.
-var WALL_SRC = '/wall.js?v=7d54208bea', WALL_ASKED = false;
+var WALL_SRC = '/wall.js?v=c7a9ca3452', WALL_ASKED = false;
 function wallCan() {   // could this page, on this device, show the wall at all?
   var m = window.matchMedia;
   return !!m && !m('(prefers-reduced-motion: reduce)').matches && !(navigator.connection && navigator.connection.saveData) && 'ResizeObserver' in window &&
@@ -1101,6 +1101,8 @@ ${wallSlot()}<footer id="site-footer">
     function seasonal() { var d = new Date(), m = d.getUTCMonth(), lm = d.getMonth(), ld = d.getDate(); if ((lm === 11 && ld === 31) || (lm === 0 && ld < 3)) return 'newyear'; return m === 11 || (m === 0 && d.getUTCDate() < 7) ? 'winter' : ''; }
     function active() { var s = stored() || seasonal(); return s === 'classic' ? '' : s; }
     function isDark() { return html.getAttribute('data-theme') !== 'light'; }
+    // after the page's first paint: reading layout before it forces the whole page to be laid out there and then
+    function afterPaint(f) { requestAnimationFrame(function () { setTimeout(f, 0); }); }
     function chrome() {   // the browser chrome's colour follows the page (the metas' media rules knew only the system theme)
       var bg = getComputedStyle(html).getPropertyValue('--bg').trim() || (isDark() ? '#0b0c10' : '#f4efe4');
       document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.setAttribute('content', bg); m.removeAttribute('media'); });
@@ -1289,7 +1291,7 @@ ${wallSlot()}<footer id="site-footer">
     });
     window.epochLook = { looks: LOOKS.map(function (l) { return l[0]; }), stored: stored, active: active, set: setSkin, theme: setTheme, snow: function () { return !!SN; }, fireworks: function () { return !!FW; } };
     // a page kept from before the looks (the service worker's copy) has no data-skin yet
-    if ((html.getAttribute('data-skin') || '') !== active()) applySkin(); else { chrome(); paint(); snow(); fireworks(); }
+    if ((html.getAttribute('data-skin') || '') !== active()) applySkin(); else { paint(); afterPaint(function () { chrome(); snow(); fireworks(); }); }
   })();
 
   // ── My shelf: pages saved for later and recently viewed (kept in this browser only) ──
@@ -1945,10 +1947,19 @@ ${wallSlot()}<footer id="site-footer">
       host.parentNode.insertBefore(row, host.nextSibling); label(); return true;
     }
     // only where an English voice exists (the list of voices can arrive late)
-    var placed = false, tries = 0;
+    // The row is put in at once, its button hidden, so the page keeps its place when the voices come: they often come
+    // after the first paint (always on a slow phone), and the row then pushed everything under the title down by
+    // 44 px. Where no English voice ever comes the row stays, empty.
+    var placed = false, tries = 0, held = place();
+    if (held) btn.style.visibility = 'hidden';
     function check() {
       if (placed) return;
-      if (voiceFor('en')) { placed = parts().length > 0 && place(); return; }   // a page with nothing to read gets no button
+      if (voiceFor('en')) {
+        placed = true;
+        if (parts().length > 0) { if (held) btn.style.visibility = ''; else place(); }
+        else if (held && btn.parentNode) btn.parentNode.remove();   // a page with nothing to read gets no button
+        return;
+      }
       if (++tries < 8) setTimeout(check, 400);
     }
     if (typeof synth.addEventListener === 'function') synth.addEventListener('voiceschanged', check); else synth.onvoiceschanged = check;
@@ -1961,7 +1972,7 @@ ${wallSlot()}<footer id="site-footer">
     var MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
     var DMAX = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
     function ordinal(n) { return n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'); }
-    function go(u) { document.body.classList.add('page-leaving'); setTimeout(function () { location.href = u; }, 180); }
+    function go(u) { location.href = u; }
     function surprise() {
       var r = Math.random();
       if (r < 0.55) {
@@ -2000,23 +2011,9 @@ ${wallSlot()}<footer id="site-footer">
   })();
 
   // ── Page transitions ────────────────────────────────────────────────────────
-  document.body.classList.add('page-entering');
-  document.addEventListener('click', e => {
-    if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-    const a = e.target.closest('a[href]');
-    if (!a || a.getAttribute('target') === '_blank' || a.hasAttribute('download')) return;
-    try {
-      // an SVG link's .href is an object (SVGAnimatedString), not a string: read the attribute's text instead
-      const raw = typeof a.href === 'string' ? a.href : (a.href && a.href.baseVal) || a.getAttribute('href');
-      const dest = new URL(raw, location.href);
-      if (dest.origin !== location.origin) return;
-      if (dest.pathname === location.pathname && dest.hash) return;
-      e.preventDefault();
-      document.body.classList.add('page-leaving');
-      setTimeout(() => { window.location.href = dest.href; }, 180);
-    } catch(e) {}
-  });
-
+  // A link opens at once. Until 21 Dec 2026 every click was held for 180 ms while the page faded out, and the next
+  // page faded in when this script ran (on pages that load it deferred: after they had already been drawn). The
+  // change of page is now the browser's own cross-fade (@view-transition in shared.css) where it has one.
   window.addEventListener('pageshow', function() {
     document.body.classList.remove('page-leaving');
     document.body.style.overflow = '';

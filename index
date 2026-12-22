@@ -261,10 +261,7 @@ else if(um===11||(um===0&&d.getUTCDate()<7))id('home-season').hidden=false})()</
 
 </main>
 
-<script src="/shared-data.js"></script>
 <script src="/shared-nav.js"></script>
-<script src="/home-data.js?v=52"></script>
-<script src="/quiz.js?v=6"></script>
 <script>
 function homeMain() {
 initNav('home');
@@ -274,11 +271,15 @@ initNav('home');
   var day = Math.floor(Date.now() / 86400000);
   function seeded(n) { var x = Math.sin(day * 9301 + n * 49297) * 233280; return x - Math.floor(x); }
 
-  // Daily quiz (quiz.js; the same puzzle as on /quiz)
-  if (typeof EpochQuiz !== 'undefined') {
+  // Daily quiz (quiz.js; the same puzzle as on /quiz). Its files come after the page (the loader at the foot of this
+  // script), so it is mounted when they have arrived
+  var quizOn = false;
+  window.homeQuiz = function () {
+    if (quizOn || typeof EpochQuiz === 'undefined') return; quizOn = true;
     EpochQuiz.mount(document.getElementById('quiz'), EpochQuiz.daily(EpochQuiz.today()),
       { daily: true, titleEl: document.getElementById('quiz-title'), titlePrefix: 'Daily Quiz: ', streakEl: document.getElementById('quiz-streak'), moreHref: '/quiz' });
-  }
+  };
+  homeQuiz();
 
   // Hero search opens the site search with what was typed
   var hs = document.getElementById('home-search'), hi = document.getElementById('home-search-input');
@@ -723,9 +724,11 @@ initNav('home');
   else { window.addEventListener('load', once, { once: true }); setTimeout(once, 6000); }
 })();
 }
-// A file that did not arrive (the host drops a connection now and then, and shared-data.js comes from it on every
-// visit) is asked for again, in order, up to three times: without it the page showed no quiz, no globe and empty
-// tiles (12 Nov 2026). The files and their versions are read from the script tags above.
+// A file that did not arrive (the host drops a connection now and then) is asked for again, in order, up to three
+// times: without shared-nav.js the page showed no menu, no globe and empty tiles (12 Nov 2026).
+// The Daily Quiz's three files are not in the page's way (21 Dec 2026: 370 KB compressed and 1.3 MB to parse stood
+// before everything, for a card five sections down): they are asked for, in order and with the same three tries,
+// when the page has loaded and is idle, or as the quiz nears the screen, whichever comes first.
 (function () {
   var TEST = { 'shared-data.js': function () { return typeof EMPIRES !== 'undefined'; }, 'shared-nav.js': function () { return typeof initNav === 'function'; },
     'home-data.js': function () { return typeof HOME_QUIZ !== 'undefined'; },
@@ -743,6 +746,23 @@ initNav('home');
     });
   }
   go();
+  var QUIZ = [['/shared-data.js', TEST['shared-data.js']], ['/home-data.js?v=52', TEST['home-data.js']], ['/quiz.js?v=6', TEST['quiz.js']]], asked = false;
+  function quizFiles() {
+    if (asked) return; asked = true; var i = 0, t = 0;
+    (function next() {
+      while (i < QUIZ.length && QUIZ[i][1]()) { i++; t = 0; }
+      if (i >= QUIZ.length) { if (window.homeQuiz) homeQuiz(); return; }
+      if (t > 3) return;   // it never came: the quiz stays empty and the rest of the page works
+      var s = document.createElement('script'); s.src = QUIZ[i][0] + (t ? (QUIZ[i][0].indexOf('?') < 0 ? '?' : '&') + 'again=' + t : '');
+      s.onload = s.onerror = function () { if (QUIZ[i][1]()) next(); else { t++; setTimeout(next, t * 500); } }; document.head.appendChild(s);
+    })();
+  }
+  window.homeQuizFiles = quizFiles;
+  var qEl = document.getElementById('quiz');
+  if (qEl && 'IntersectionObserver' in window) { var qIo = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { qIo.disconnect(); quizFiles(); } }, { rootMargin: '1500px 0px' }); qIo.observe(qEl); }
+  function whenIdle() { (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(quizFiles, { timeout: 5000 }); }
+  if (document.readyState === 'complete') whenIdle(); else window.addEventListener('load', whenIdle, { once: true });
+  setTimeout(quizFiles, 9000);   // a load event that never comes (a hanging picture)
 })();
 </script>
 

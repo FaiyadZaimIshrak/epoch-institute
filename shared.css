@@ -1535,20 +1535,14 @@
   .blog-card    { animation: cardFadeIn 0.35s cubic-bezier(0.22,1,0.36,1) both; }
 
   /* ── Page transitions ── */
-  @keyframes pageFadeIn {
-    from { opacity: 0; transform: translateY(8px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-  /* "backwards", not "forwards": a transform left on <body> (even translateY(0)) makes it the box of every fixed
-     element, so the header, the search, the share panel and Back to top scrolled away with the page */
-  body.page-entering {
-    animation: pageFadeIn 0.38s cubic-bezier(0.22,1,0.36,1) backwards;
-  }
-  body.page-leaving {
-    opacity: 0;
-    transform: translateY(-5px);
-    transition: opacity 0.18s ease, transform 0.18s ease;
-    pointer-events: none;
+  /* A change of page is the browser's own cross-fade, where it has one (Chrome, Edge, Safari 18.2 and later): the old
+     page stays until the new one is ready to be drawn, then gives way in a sixth of a second. Other browsers change
+     page at once. Until 21 Dec 2026 a script held every click for 180 ms to fade the page out, and faded the next
+     one in after it had already been drawn. Never under reduced motion. */
+  @media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root) { animation-duration: 0.12s; }
+    ::view-transition-new(root) { animation-duration: 0.18s; }
   }
 
   /* ── Discord CTA section ── */
@@ -2859,6 +2853,8 @@ input[type=checkbox], input[type=radio] { accent-color: var(--gold); }
 .continue-pct { grid-column: 1 / -1; font-family: var(--font-ui); font-size: 13px; color: var(--gold); text-align: right; }
 /* ── Daily quiz ── */
 .quiz { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 24px; }
+/* the home page mounts the quiz when its files have come (after the page): the card keeps the height of a first clue */
+.quiz-compact:empty { min-height: 186px; }
 .quiz-streak { font-family: var(--font-ui); font-size: 14px; font-weight: 600; color: var(--gold); }
 /* the home page: the Daily Ten under the daily quiz */
 .home-daily-ten { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; align-items: center; margin-top: 14px; padding: 14px 18px; border: 1px solid rgba(var(--gold-rgb), 0.5); border-radius: var(--radius); background: linear-gradient(120deg, rgba(var(--gold-rgb), 0.1), transparent 70%), var(--surface); text-decoration: none; transition: border-color 0.2s, transform 0.2s; }
@@ -2928,6 +2924,15 @@ body.has-journey .to-top { bottom: 92px; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 /* Listen: the button under a page's title, the player at the foot of the screen, the passage being read */
 .listen-row { margin: 10px 0 4px; }
+/* Room for the Listen button from the first paint (21 Dec 2026). shared-nav.js puts the row in after the line named
+   here, and on a slow phone the page has been drawn by then: everything under the title moved down by the row's
+   height (a layout shift of 0.03 on every entry at 4x CPU). Until the row is there the line carries its height (44,
+   48 or 58 px: measured, with the margins as they collapse on each kind of page); with the row it carries nothing.
+   A browser without :has() ignores the rule and behaves as before. */
+article.enc-article .enc-meta:not(:has(+ .listen-row))::after, article.enc-article .enc-title:not(:has(~ .enc-meta)):not(:has(+ .listen-row))::after { content: ""; display: block; height: 44px; }
+article.st-article .st-meta:not(:has(+ .listen-row))::after, main.empire-page .empire-meta:not(:has(+ .listen-row))::after, article.sp-view .sp-by:not(:has(+ .listen-row))::after { content: ""; display: block; height: 48px; }
+main.day-page .ref-lede:not(:has(+ .listen-row))::after, main.yr-year .ref-lede:not(:has(+ .listen-row))::after { content: ""; display: block; height: 58px; }
+@media print { article.enc-article .enc-meta:not(:has(+ .listen-row))::after, article.enc-article .enc-title:not(:has(~ .enc-meta)):not(:has(+ .listen-row))::after, article.st-article .st-meta:not(:has(+ .listen-row))::after, main.empire-page .empire-meta:not(:has(+ .listen-row))::after, article.sp-view .sp-by:not(:has(+ .listen-row))::after, main.day-page .ref-lede:not(:has(+ .listen-row))::after, main.yr-year .ref-lede:not(:has(+ .listen-row))::after { display: none; } }
 .listen-btn { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border: 1px solid var(--border); border-radius: 22px; background: none; font-family: var(--font-ui); font-size: 13px; font-weight: 600; color: var(--muted); cursor: pointer; transition: color 0.2s, border-color 0.2s; }
 .listen-btn:hover, .listen-btn:focus-visible, .listen-btn[aria-pressed="true"] { color: var(--gold); border-color: var(--gold); }
 .listen-bar { position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 960; display: flex; align-items: center; gap: 8px; padding: 8px 10px 8px 12px; background: var(--surface); border: 1px solid var(--gold); border-radius: 30px; box-shadow: 0 10px 30px var(--shadow); font-family: var(--font-ui); font-size: 13px; font-weight: 600; max-width: calc(100vw - 24px); }
