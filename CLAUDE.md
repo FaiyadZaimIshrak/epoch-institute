@@ -5408,6 +5408,26 @@ The owner: "Decorations okay more or less. Now improve speed and smoothness and 
   raising Cloudflare's four-hour edge life of pages (every deploy purges anyway), which would spare more first
   visitors the trip to Singapore.
 
+## Refused runs, and the click fall of 16 December (30 Dec 2026)
+- **Every workflow was refused from 22 to 30 Dec** (a job with no runner and no steps; the annotation: "recent account
+  payments have failed or your spending limit needs to be increased"). The speed release a8d9a08afce, pushed on 22 Dec,
+  was therefore never deployed, and /feeds/today.xml and /feeds/news.json were not written for eight days. The owner made
+  the repository public again on 30 Dec. **A push is not a deploy:** after every push read the run once
+  (`https://api.github.com/repos/FaiyadZaimIshrak/epoch-institute/actions/runs?per_page=5`, readable without sign-in
+  while the repository is public; a job's reason is under `/check-runs/<job id>/annotations`) and say so if it failed.
+- **The export of 30 Dec (three months to 28 Dec)** beside the four before it: clicks a day 303 (30 Oct to 23 Nov),
+  551 (24 Nov to 15 Dec), 286 on 16 Dec, 493 (17 to 28 Dec); impressions a day from 350,000-990,000 to 34,000-42,000
+  from 17 Dec. Of the 258 pages with real readers in the four weeks to 16 Dec (5+ clicks, click rate 1%+), 153 fell to
+  about zero impressions overnight, in every section, with nothing about the pages telling the lost from the kept
+  (length, the longer text, position before; one was last changed on 12 Dec). Pages first seen on 13 Dec or later (the
+  Mythology release) bring about a third of the clicks since. Google's core update began on 16 Dec at 10:00 Pacific.
+  Live robots.txt, sitemaps, status, canonical and robots tags were checked and are right. The export cannot say whether
+  the lost pages rank lower or left the index: that is read in Search Console's Pages (indexing) report, URL Inspection
+  and Crawl stats, which only the owner can open.
+- **A god's entry and its god page both stay as they are.** Google shows the short entry (17 such entries, 323 clicks at
+  positions 1.2 to 1.8: Apophis, Mnemosyne, Cernunnos, Kukulkan) and almost never the god page (4 pages, 51 clicks).
+  No canonical from one to the other, nothing noindexed. This settles the question the speed round left open.
+
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
 - `connections` page + `connections-map.js` (no D3; radial layout, timeline, year slider, outliers). Empire pages include a lazy-loaded mini map (section #connections).
