@@ -13,7 +13,7 @@ const flat = [], missing = new Set(), named = new Set(); let worlds = 0, locs = 
 for (const f of pages) {
   let t; try { t = read(f); } catch (e) { continue; }
   if (/\/maps\/world\.svg|viewBox="0 0 10000 4393"[^>]*role="(img|group)"/.test(t)) flat.push(f);
-  for (const m of t.matchAll(/href="\/maps\/globes\/([a-z0-9]+)\.svg"/g)) { named.add(m[1]); if (!fs.existsSync(path.join(R, 'maps', 'globes', m[1] + '.svg'))) missing.add(m[1]); }
+  for (const m of t.matchAll(/(?:href|src)="\/maps\/globes\/([a-z0-9]+)\.svg"/g)) { named.add(m[1]); if (!fs.existsSync(path.join(R, 'maps', 'globes', m[1] + '.svg'))) missing.add(m[1]); }
   for (const m of t.matchAll(/<svg class="map map-world map-globes[^"]*"[^>]*? viewBox="0 0 20400 10000"[\s\S]*?<\/svg>/g)) {
     worlds++;
     if (!/west\.svg" x="0"/.test(m[0]) || !/east\.svg" x="10400"/.test(m[0])) offDisc.push(f + ': hemispheres');
@@ -38,10 +38,12 @@ ok('a locator\'s dot lies near the middle of its globe', locs > 300 && !offMid.l
 let nears = 0; const badNear = [];
 for (const f of sample(ls('encyclopedia'), 1500)) {
   let t; try { t = read(f); } catch (e) { continue; }
-  for (const m of t.matchAll(/<span class="loc-pair"><svg class="map map-globe map-near" viewBox="(-?\d+) (-?\d+) 3334 3334"[^>]*><image href="\/maps\/globes\/([a-z0-9]+)\.svg"[^>]*\/>([\s\S]*?)<\/svg><svg class="map map-globe map-loc" viewBox="0 0 10000 10000"[^>]*><image href="\/maps\/globes\/([a-z0-9]+)\.svg"/g)) {
-    nears++; const d = /class="map-dot-me" d="M(-?\d+) (-?\d+)h0"/.exec(m[4]);
-    if (!d || m[3] !== m[5] || Math.abs(+d[1] - (+m[1] + 1667)) > 1 || Math.abs(+d[2] - (+m[2] + 1667)) > 1 || Math.hypot(+d[1] - 5000, +d[2] - 5000) + 1667 > 4900) badNear.push(f);
+  // the picture is a lazy <img> under each view's dots (30 Dec 2026); the closer view's is moved by the window's corner
+  for (const m of t.matchAll(/<span class="loc-pair"><span class="loc-near"><img class="loc-img" src="\/maps\/globes\/([a-z0-9]+)\.svg" alt="" loading="lazy"[^>]* style="left:(-?[\d.]+)%;top:(-?[\d.]+)%"><svg class="map map-globe map-near" viewBox="(-?\d+) (-?\d+) 3334 3334"[^>]*>([\s\S]*?)<\/svg><\/span><span class="loc-far"><img class="loc-img" src="\/maps\/globes\/([a-z0-9]+)\.svg" alt="" loading="lazy"[^>]*><svg class="map map-globe map-loc" viewBox="0 0 10000 10000"/g)) {
+    nears++; const d = /class="map-dot-me" d="M(-?\d+) (-?\d+)h0"/.exec(m[6]);
+    if (!d || m[1] !== m[7] || Math.abs(+d[1] - (+m[4] + 1667)) > 1 || Math.abs(+d[2] - (+m[5] + 1667)) > 1 || Math.hypot(+d[1] - 5000, +d[2] - 5000) + 1667 > 4900 || Math.abs(+m[2] + +m[4] / 33.34) > 0.02 || Math.abs(+m[3] + +m[5] / 33.34) > 0.02) badNear.push(f);
   }
+  if (/<svg class="map map-globe map-(?:near|loc)"[^>]*><image/.test(t) && /loc-pair/.test(t)) badNear.push(f + ': the picture is fetched with the page');
   if (/map-loc/.test(t) && !/loc-pair/.test(t)) badNear.push(f + ': no pair');
 }
 ok('an entry\'s locator is a closer view and the whole globe, of one picture, the dot at the lens\'s middle', nears > 200 && !badNear.length, [nears, badNear.slice(0, 5)]);

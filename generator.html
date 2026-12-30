@@ -582,8 +582,20 @@ function buildPage(emp) {
     Object.keys(dHas).forEach(function (k) { if (profile && profile[k]) dParts.push(dHas[k]); });
     var dHead = name + ' in ' + mythTradName(emp.tradition) + (dParts.length ? ': ' + (dParts.length > 1 ? dParts.slice(0, -1).join(', ') + ' and ' + dParts[dParts.length - 1] : dParts[0]) + '. ' : ': ');
     var dS = String(info || '').replace(/\s+/g, ' ').trim(), dRoom = 160 - dHead.length;
-    dS = (dS.split(/(?<=[.!?])\s+(?=[A-Z"“(])/)[0] || '');
-    if (dS.length > dRoom) { var dCut = Math.max(dS.lastIndexOf('; ', dRoom - 1), dS.lastIndexOf(', ', dRoom - 1)); dS = dCut > 40 ? dS.slice(0, dCut).replace(/[,;]$/, '') + '.' : dRoom > 50 ? dS.slice(0, dS.lastIndexOf(' ', dRoom - 2)).replace(/[,;:( ]+$/, '') + '…' : ''; }
+    // the first sentence: no stop after an abbreviation ("Nomos (lit. \"custom, law\") was …", "Mt. Pierus"; 30 Dec 2026)
+    dS = (dS.split(/(?<![\s(](?:lit|cf|ca|c|fl|St|Mt|Dr|vs|viz|e\.g|i\.e))(?<=[.!?])\s+(?=[A-Z"“(])/)[0] || '');
+    // a sentence too long is cut at a comma, but only where a verb has been reached ("In Roman mythology, according to
+    // Arnobius." was no sentence); failing that the aside after the name is left out ("Abhinandananatha, also called
+    // Abhinandana Swami, is venerated by Jains as …" reads "Abhinandananatha is venerated by Jains as …"); failing that it
+    // is cut at a word (30 Dec 2026)
+    var dFit = function (t) {
+      if (t.length <= dRoom) return t;
+      var c = Math.max(t.lastIndexOf('; ', dRoom - 1), t.lastIndexOf(', ', dRoom - 1));
+      return c > 40 && /\b(?:is|was|are|were)\b/.test(t.slice(0, c)) ? t.slice(0, c).replace(/[,;]$/, '') + '.' : '';
+    };
+    var dAll = dS; dS = dFit(dAll);
+    if (!dS) { var dAs = dAll.match(/^([^,]{2,70}), [^,]{2,90}, ((?:is|was|are|were|has|had|[a-z]+ed)\b.*)$/); if (dAs && !/\b(?:is|was|are|were|who|which|that)\b/.test(dAs[1])) dS = dFit(dAs[1] + ' ' + dAs[2]); }
+    if (!dS) dS = dRoom > 50 ? dAll.slice(0, dAll.lastIndexOf(' ', dRoom - 2)).replace(/[,;:( ]+$/, '') + '…' : '';
     if (dHead.length <= 150) { metaDesc = (dHead + dS).trim().replace(/:$/, '.'); offer = ''; }
   }
   if (offer && metaDesc.length + 1 + offer.length <= 160 && !/…$/.test(metaDesc)) metaDesc += ' ' + offer;

@@ -5,7 +5,9 @@
 // Prints and writes: impressions, clicks, CTR and average position per kind of page (the first folder of the address:
 // encyclopedia, empire, today-in-history, songs …; the root pages by name); the queries with the most impressions whose
 // CTR is under 2% (their pages' titles and descriptions come first in the rewrites); the pages with most impressions;
-// the indexing reasons with their counts and the kinds of the example URLs under each.
+// the indexing reasons with their counts and the kinds of the example URLs under each; and (30 Dec 2026) the searches
+// that ask a question or for a fact ("who were the giants in the odyssey", "tallest mountain in the world"): those
+// answered at the top, and those shown lower, whose entries are read for whether their opening states the fact.
 const fs = require('fs'), path = require('path');
 const dir = process.argv[2]; if (!dir) { console.error('usage: gsc-report.js <export folder> [--out=file.md]'); process.exit(1); }
 const OUT = (process.argv.find(a => a.startsWith('--out=')) || '').slice(6);
@@ -58,6 +60,14 @@ if (pages.length) {
 if (queries.length) {
   say('\n## Queries shown often but rarely clicked (CTR under 2%): rewrite these pages\' titles first\n\n| Query | Impressions | Clicks | CTR | Position |\n|---|---|---|---|---|');
   for (const q of queries.filter(q => q.i >= 10 && q.c / q.i < 0.02).sort((a, b) => b.i - a.i).slice(0, 50)) say('| ' + q.q + ' | ' + q.i + ' | ' + q.c + ' | ' + pct(q.c, q.i) + ' | ' + q.p.toFixed(1) + ' |');
+  // a question, or a search for one fact of a subject
+  const isQ = q => /^(who|what|when|where|why|how|which|did|was|were|is|are|does|do|can)\b/.test(q) || /\b(tallest|highest|biggest|largest|smallest|oldest|longest|shortest|deepest|richest|dirtiest|first|last|most|meaning|definition|capital|religion|language|founder|invented|invent|born|died|death)\b/.test(q);
+  const qs = queries.filter(q => isQ(q.q)), qc = qs.reduce((a, q) => a + q.c, 0), tc = queries.reduce((a, q) => a + q.c, 0);
+  say('\n## Searches that ask a question or for a fact: ' + qs.length + ' of ' + queries.length + ' listed, ' + qc + ' of ' + tc + ' listed clicks (' + pct(qc, tc) + ')\n');
+  say('### Answered at the top (position under 2)\n\n| Query | Clicks | Impressions | Position |\n|---|---|---|---|');
+  for (const q of qs.filter(q => q.p < 2).sort((a, b) => b.c - a.c).slice(0, 40)) say('| ' + q.q + ' | ' + q.c + ' | ' + q.i + ' | ' + q.p.toFixed(1) + ' |');
+  say('\n### Shown lower (position 2 and beyond, 20 impressions or more): read whether the entry\'s opening states the fact\n\n| Query | Impressions | Clicks | Position |\n|---|---|---|---|');
+  for (const q of qs.filter(q => q.p >= 2 && q.i >= 20).sort((a, b) => b.i - a.i).slice(0, 80)) say('| ' + q.q + ' | ' + q.i + ' | ' + q.c + ' | ' + q.p.toFixed(1) + ' |');
   say('\n## Queries with most clicks\n\n| Query | Clicks | Impressions | Position |\n|---|---|---|---|');
   for (const q of queries.slice().sort((a, b) => b.c - a.c).slice(0, 20)) say('| ' + q.q + ' | ' + q.c + ' | ' + q.i + ' | ' + q.p.toFixed(1) + ' |');
 }
@@ -69,4 +79,4 @@ if (idx.length) {
   for (const [r, ks] of Object.entries(byR)) say('\n**' + r + '** (example URLs by kind): ' + Object.entries(ks).sort((a, b) => b[1] - a[1]).map(([k, n]) => k + ' ' + n).join(', '));
 }
 const md = L.join('\n') + '\n'; console.log(md);
-if (OUT) { fs.writeFileSync(OUT, md); console.error('written ' + OUT); }
+if (OUT) { if (path.resolve(OUT).startsWith(path.resolve(__dirname, '..', '..') + path.sep)) { console.error('not written: the repository is public'); process.exit(1); } fs.writeFileSync(OUT, md); console.error('written ' + OUT); }

@@ -88,6 +88,14 @@ foreach ($d in $FOLDERS) {
 }
 # a page marked noindex (the thin entries and year pages, Nov 2026) is offered in no sitemap
 foreach ($smf in Get-ChildItem "$Repo\sitemaps" -Filter *.xml) { foreach ($m in [regex]::Matches([IO.File]::ReadAllText($smf.FullName), "<loc>" + [regex]::Escape($SITE) + "([^<]*)</loc>")) { $lp = [Web.HttpUtility]::HtmlDecode($m.Groups[1].Value); if ($NOIX.ContainsKey($lp)) { $bad.Add("$lp : noindex but in sitemaps/$($smf.Name)") } } }
+# a sitemap over 50,000 addresses is refused whole: the builder writes parts of 20,000 (30 Dec 2026), each named in the index
+$smIdx = [IO.File]::ReadAllText("$Repo\sitemap.xml")
+foreach ($smf in Get-ChildItem "$Repo\sitemaps" -Filter *.xml) {
+  $smCount = [regex]::Matches([IO.File]::ReadAllText($smf.FullName), '<url>').Count
+  if ($smCount -gt 45000) { $bad.Add("/sitemaps/$($smf.Name) : $smCount addresses (the limit is 50,000)") }
+  if ($smIdx.IndexOf("/sitemaps/$($smf.Name)<") -lt 0) { $bad.Add("/sitemaps/$($smf.Name) : not named in sitemap.xml") }
+}
+foreach ($m in [regex]::Matches($smIdx, '/sitemaps/([^<]+)<')) { if (-not (Test-Path "$Repo\sitemaps\$($m.Groups[1].Value)")) { $bad.Add("/sitemap.xml : names sitemaps/$($m.Groups[1].Value), which is not there") } }
 # the stylesheets in css/ must be what scripts/split-css.js cuts from shared.css and the pages as they are now
 $NODE = (Get-Command node -ErrorAction SilentlyContinue).Source; if (-not $NODE) { $NODE = "$env:LOCALAPPDATA\epoch-tools\node\node.exe" }
 if (Test-Path $NODE) { $cssOut = & $NODE --max-old-space-size=6000 "$Repo\scripts\split-css.js" --check; if ($LASTEXITCODE) { $bad.Add("css/ : $cssOut") } }

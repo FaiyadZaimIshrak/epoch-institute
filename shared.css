@@ -3430,8 +3430,16 @@ svg.map-here { cursor: crosshair; }
 .st-locator .map-globe { max-width: 320px; margin: 0 auto; }
 /* a locator pair (28 Nov 2026): the closer view as a lens, the whole globe small in its lower left corner */
 .loc-pair { position: relative; display: block; max-width: 320px; margin: 0 auto; }
-.loc-pair .map-near { border-radius: 50%; border: 1px solid rgba(var(--gold-rgb), 0.5); background: rgba(var(--gold-rgb), 0.05); box-sizing: border-box; }
-.loc-pair .map-loc { position: absolute; left: 0; bottom: 0; width: 31%; border-radius: 50%; background: var(--surface); box-shadow: 0 0 0 3px var(--surface); }
+.loc-pair > .map-near { border-radius: 50%; border: 1px solid rgba(var(--gold-rgb), 0.5); background: rgba(var(--gold-rgb), 0.05); box-sizing: border-box; }
+.loc-pair > .map-loc { position: absolute; left: 0; bottom: 0; width: 31%; border-radius: 50%; background: var(--surface); box-shadow: 0 0 0 3px var(--surface); }
+/* since 30 Dec 2026 each view is a box: the globe picture as a lazy <img> (.loc-img) under the SVG of its dots; the two
+   rules above serve pages kept from before */
+.loc-near, .loc-far { display: block; position: relative; overflow: hidden; border-radius: 50%; aspect-ratio: 1 / 1; }
+.loc-near { border: 1px solid rgba(var(--gold-rgb), 0.5); background: rgba(var(--gold-rgb), 0.05); box-sizing: border-box; }
+.loc-far { position: absolute; left: 0; bottom: 0; width: 31%; background: var(--surface); box-shadow: 0 0 0 3px var(--surface); }
+.loc-pair .loc-img { position: absolute; left: 0; top: 0; width: 100%; height: auto; max-width: none; border-radius: 0; }
+.loc-pair .loc-near .loc-img { width: 299.94%; }
+.loc-near > svg, .loc-far > svg { position: relative; display: block; width: 100%; height: 100%; max-width: none; margin: 0; border-radius: 0; }
 .loc-pair .map-loc .map-dot-halo { stroke-width: 14px; }
 .loc-pair .map-loc .map-dot-me { stroke-width: 6px; }
 /* a world map of two hemispheres that turns into one globe (enc-page.js, world-turn.js) */

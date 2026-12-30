@@ -827,9 +827,16 @@ function MapGlobe($g, [string]$inner, [string]$label, [string]$cls) {   # one gl
 }
 # a locator is a pair (28 Nov 2026): the same shared globe three times as close round the point, cut to a disc (a lens:
 # where in the country), and the whole globe small in its corner (where in the world). No further picture is fetched.
+# Since 30 Dec 2026 the globe picture is an <img loading="lazy"> under each view's dots, not an SVG <image>: an SVG image
+# is fetched with the page (35 KB compressed) though the map stands far below the fold; the browser's own lazy loading
+# needs no script. The closer view is the same picture three times as wide, moved so the window shows (left and top in
+# per cent of the lens: the viewBox's corner over its width).
 function LocPair($g, $pxy, [string]$inner, [string]$label, [string]$near) {
   $nx = [long][Math]::Round([double]$pxy[0] * 10) - 1667; $ny = [long][Math]::Round([double]$pxy[1] * 10) - 1667
-  return '<span class="loc-pair"><svg class="map map-globe map-near" viewBox="' + $nx + ' ' + $ny + ' 3334 3334" role="img" aria-label="' + (Hx $near) + '"><image href="/maps/globes/' + $g[0] + '.svg" x="0" y="0" width="10000" height="10000"/>' + $inner + '</svg>' + (MapGlobe $g $inner $label 'map-loc') + '</span>'
+  $lpImg = '<img class="loc-img" src="/maps/globes/' + $g[0] + '.svg" alt="" loading="lazy" decoding="async" width="320" height="320"'
+  $lpPc = { param([long]$v) (-$v / 33.34).ToString('0.##', [Globalization.CultureInfo]::InvariantCulture) }
+  return '<span class="loc-pair"><span class="loc-near">' + $lpImg + ' style="left:' + (& $lpPc $nx) + '%;top:' + (& $lpPc $ny) + '%"><svg class="map map-globe map-near" viewBox="' + $nx + ' ' + $ny + ' 3334 3334" role="img" aria-label="' + (Hx $near) + '">' + $inner + '</svg></span>' +
+    '<span class="loc-far">' + $lpImg + '><svg class="map map-globe map-loc" viewBox="0 0 10000 10000" role="' + (SvgRole $inner) + '" aria-label="' + (Hx $label) + '">' + $inner + '</svg></span></span>'
 }
 function MapWorld([string]$inner, [string]$label, [string]$cls, [string]$attr) {   # the world as two hemispheres ($attr: more attributes, with a leading space)
   return '<svg class="map map-world map-globes' + $(if ($cls) { ' ' + $cls } else { '' }) + '"' + $attr + ' viewBox="0 0 20400 10000" role="' + (SvgRole $inner) + '" aria-label="' + (Hx $label) + '"><image href="/maps/globes/west.svg" x="0" y="0" width="10000" height="10000"/><image href="/maps/globes/east.svg" x="10400" y="0" width="10000" height="10000"/>' + $inner + '</svg>'
@@ -1427,7 +1434,7 @@ function WdLabel([string]$key) {
   return $wl.Substring(0, 1).ToUpperInvariant() + $wl.Substring(1)
 }
 function WordsIn([string]$html) { ([regex]::Matches(([regex]::Replace($html, '<[^>]+>', ' ')), '[A-Za-z][^\s]*')).Count }
-$nThin = 0
+$nThin = 0; $ETSEEN = @{}
 foreach ($e in $ENT) {
   $path = '/encyclopedia/' + $e.slug; $url = $SITE + $path
   if ($SkipEntries) {
@@ -1584,6 +1591,13 @@ foreach ($e in $ENT) {
   if (-not $eLab -or ($eNY + ": " + $eLab).Length -gt 70) { $eLab = $ELAB2[[string]$e.slug] }
   if ($eLab) { $eLab = ($eLab -replace '\s*\([^)]*$', '') -replace '[\s;,:]+$', '' }   # a label cut inside a bracket, or ending in the source's own semicolon (title-audit.js)
   $eTitle = if ($eLab -and ($eNY + ": " + $eLab).Length -le 70) { "${eNY}: $eLab — The Epoch Institute" } else { "$eNY — Encyclopedia — The Epoch Institute" }
+  # two entries of one name and one label (a myth figure and its namesake: "Monad", "Ogdoad"; 30 Dec 2026): the later one
+  # says in brackets what its address says ("monad-philosophy": "Monad (philosophy)"), else its type
+  if ($ETSEEN.ContainsKey($eTitle)) {
+    $etO = [string]$ETSEEN[$eTitle]; $etQ = if (([string]$e.slug).StartsWith($etO + '-')) { ([string]$e.slug).Substring($etO.Length + 1) -replace '-', ' ' } else { [string]$e.type }
+    if ($etQ) { $eNY = "$eNY ($etQ)"; $eTitle = if ($eLab -and ($eNY + ": " + $eLab).Length -le 70) { "${eNY}: $eLab — The Epoch Institute" } else { "$eNY — Encyclopedia — The Epoch Institute" } }
+  }
+  $ETSEEN[$eTitle] = [string]$e.slug
   Emit $path (Page @{ title = $eTitle; desc = $desc; path = $path; type = 'article'; img = $e.img; imgW = $(if ($sz) { $sz[0] }); imgH = $(if ($sz) { $sz[1] }); ld = $ld; nav = 'encyclopedia'; noindex = $thin; body = $body.ToString() })
   if (($e.i % 2000) -eq 1999) { Say "  $($e.i + 1) entries" }
 }
@@ -5456,9 +5470,21 @@ foreach ($p in ($SMNEW.Keys | Sort-Object)) {
   $grp = SitemapOf $p; $SMG[$grp].Add((UrlXml $p $IMGOF[$p]))
   if (-not $LATEST.ContainsKey($grp) -or [string]::CompareOrdinal($SMNEW[$p][1], $LATEST[$grp]) -gt 0) { $LATEST[$grp] = $SMNEW[$p][1] }
 }
-foreach ($grp in $SMG.Keys) { WriteSitemap "$grp.xml" $SMG[$grp] }
+# A sitemap may hold 50,000 addresses, and a file over the limit is refused whole (30 Dec 2026: the encyclopedia's stood
+# at 44,769). A group is written in parts of at most $SMPART: <group>.xml, <group>-2.xml, <group>-3.xml ... The first
+# part keeps the group's old name, so no file Google already reads goes stale; a part no longer needed is deleted.
+$SMPART = 20000; $SMFILES = New-Object System.Collections.Generic.List[string]
+foreach ($grp in $SMG.Keys) {
+  $smUrls = $SMG[$grp]; $smN = [Math]::Max(1, [int][Math]::Ceiling($smUrls.Count / $SMPART))
+  for ($smI = 0; $smI -lt $smN; $smI++) {
+    $smName = if ($smI) { "$grp-$($smI + 1)" } else { $grp }
+    WriteSitemap "$smName.xml" $smUrls.GetRange($smI * $SMPART, [Math]::Min($SMPART, $smUrls.Count - $smI * $SMPART))
+    $SMFILES.Add($smName); $LATEST[$smName] = $LATEST[$grp]
+  }
+}
+foreach ($smOld in Get-ChildItem "$Repo\sitemaps" -Filter *.xml) { if (-not $SMFILES.Contains($smOld.BaseName)) { Remove-Item $smOld.FullName; Say "sitemaps: removed $($smOld.Name), no longer a part" } }
 $idx = '<?xml version="1.0" encoding="UTF-8"?>' + "`n" + '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "`n" +
-  ((@($SMG.Keys) | ForEach-Object { '<sitemap><loc>' + $SITE + '/sitemaps/' + $_ + '.xml</loc><lastmod>' + $LATEST[$_] + '</lastmod></sitemap>' }) -join "`n") + "`n</sitemapindex>`n"
+  (($SMFILES | ForEach-Object { '<sitemap><loc>' + $SITE + '/sitemaps/' + $_ + '.xml</loc><lastmod>' + $LATEST[$_] + '</lastmod></sitemap>' }) -join "`n") + "`n</sitemapindex>`n"
 if ([EpochBuild.W]::WriteIfChanged("$Repo\sitemap.xml", $idx)) { $NWRITE++ }
 [IO.File]::WriteAllLines($stateFile, [string[]]@($SMNEW.Keys | Sort-Object | ForEach-Object { $_ + "`t" + $SMNEW[$_][0] + "`t" + $SMNEW[$_][1] }), $U8)
 # pages whose content changed in this build, for scripts/ping-indexnow.ps1 (run it after deploying)

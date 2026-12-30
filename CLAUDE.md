@@ -22,9 +22,9 @@
     ageing mechanism is not what the register shows; a state is not a dynasty; the curve describes the crowd, never
     one state. Never write that history "follows" e or that the curve forecasts anything.
   - 16, Young Conquerors, and 17, Three Generations (figures: scripts/tools/essay-numbers-5.js 16|17). 16: at the
-    register's 2,159 usable conquests the conqueror is the younger state in 62.6 per cent (median ages 70 and 177),
-    and 62.4 per cent are made in the conqueror's first 120 years; but the share of states conquered in each fifty
-    years does not rise with age, and among the 677 conquests with firm years on both sides the age gap disappears
+    register's 2,160 usable conquests the conqueror is the younger state in 62.6 per cent (median ages 70 and 177),
+    and 62.5 per cent are made in the conqueror's first 120 years; but the share of states conquered in each fifty
+    years does not rise with age, and among the 678 conquests with firm years on both sides the age gap disappears
     (the essay says so). 17: father-to-child birth gaps average 32.9 years (median 31), reigns 24.5; the houses with
     three or more dated members span a median 246 years (a biased sample, said in the essay); the 94 ended empires
     take a median 118 years to their peak and 42 from the peak to half strength, which is where Khaldun's three
@@ -5427,6 +5427,71 @@ The owner: "Decorations okay more or less. Now improve speed and smoothness and 
 - **A god's entry and its god page both stay as they are.** Google shows the short entry (17 such entries, 323 clicks at
   positions 1.2 to 1.8: Apophis, Mnemosyne, Cernunnos, Kukulkan) and almost never the god page (4 pages, 51 clicks).
   No canonical from one to the other, nothing noindexed. This settles the question the speed round left open.
+- **Tools of this round (their reports never go in the repository):**
+  - scripts/tools/gsc-lost.js <before export> <after export> [--base=<export>] [--out=]: which pages with real readers
+    stopped being shown, which held and which rose, by section, with what each has (longer text, sources, a god page of
+    the same name), clicks by the age of the page and the days round the break. Two exports back to back are exact; a
+    longer export that contains the before period needs --base and gives estimates. Run it on every new export.
+  - scripts/tools/gsc-report.js: a table of the searches that ask a question or for one fact (a quarter of the listed
+    query clicks on 30 Dec: "who were the giants in the odyssey", "tallest mountain in the world", "aztec language"),
+    those answered at the top and those shown lower; it now refuses to write inside the repository.
+  - scripts/tools/coming-up.js [--days=75] [--top=] [--places] [--tsv=] [--wave=]: the subjects the site ties to the
+    coming days (day events, births and deaths, the month's festivals), best known first, with what each entry lacks.
+    Its first run found the dated subjects already told in full (of the 400 best known, none lacked a longer text that
+    could be written): what they lacked was a title that says what they are. So no wave followed it.
+- **Entry titles (scripts/tools/entry-labels.js, the third rule and the years):**
+  - 11,503 entry pages said only "Name — Encyclopedia"; 5,874 of them carry a label after the build of 30 Dec (every
+    title compared with the committed page), 5,632 still have none. Of the titles that had a label, 25 changed and 3
+    lost theirs, all of them a label left hanging on "said", "thought" or an adverb ("Wawel Dragon: Dragon of Polish
+    legend said", "Elixir of life: Potion said").
+  - **The years were not counted.** The builder adds an entry's years to its name (NameYears, $tDates) and drops a label
+    that no longer fits 70 characters; the tool had measured against the bare name, so Nelson Mandela, Adam Smith,
+    Elizabeth II and some 2,000 more dated entries had a label on file and none on the page. `fits` now measures the
+    name with its years (keep `tDates` and `nameYears` in step with the builder). The wider rule is first run as before
+    (`WITHY` off) and its label kept where it also fits with the years, so shown titles stay word for word.
+  - **The third rule (`more`)**, only where the others give nothing: a setting at the head of the sentence goes after
+    the phrase ("In Greek mythology the Laestrygonians were a tribe of man-eating giants": "Tribe of man-eating giants
+    in Greek mythology"); an office without an article ("was Duke of Swabia from 1015", "was Roman emperor from 161");
+    a possessive ("is Leonardo da Vinci's half-length oil portrait"); cuts before "of", "as" and a guarded "and";
+    a list of three kept whole or dropped to its first member; a battle whose sentence gives the date before the
+    place. `whole()` keeps a cut from hanging (a participle clause cut in the middle, a second phrase without its end,
+    a stray adverb or adjective); VAGUE and EMPTY refuse labels that say nothing ("Name of the armed forces", "Large
+    archive", "Most celebrated ruler"); a conflict's label must name something its name does not.
+  - Read `--third=N --seed=N` (the third rule's labels beside their sentences) and `--none=N` after any change; about
+    600 were read in this round. The entries still without a label have sentences told with a verb ("ruled", "flows",
+    "took place"), adjective lists, or names too long for any label. Some labels are true and say little ("Dalit: Name
+    of the people", "Arnavāz: One of the two daughters"): a later pass could carry such a phrase to its "of …".
+  - Twenty labels that ended on an adverb ("Zagreus: Greek god sometimes") were mended after the build: the tool run
+    again and the titles of those pages replaced by hand (speed1\patch-labels.js), as the builder would write them.
+  - Two entries of one name and one label ("Monad", "Ogdoad": a myth figure and its namesake) are told apart in the
+    title by what the later one's address adds ("Monad (philosophy)"), else its type (build-pages.ps1 $ETSEEN).
+- **Sitemaps in parts:** sitemaps/encyclopedia.xml held 44,769 of the 50,000 addresses a sitemap may hold. The builder
+  writes every group in parts of 20,000 (<group>.xml, <group>-2.xml, <group>-3.xml; the first keeps the old name, a part
+  no longer needed is deleted) and names each in sitemap.xml; check-site.ps1 fails on a part over 45,000, on a file the
+  index does not name and on a named file that is missing.
+- **The entries' locator map is fetched when it is reached:** LocPair writes the globe picture as an
+  `<img class="loc-img" loading="lazy">` under each view's SVG of dots (span.loc-near, span.loc-far), no longer as an SVG
+  `<image>`, which the browser fetched with the page (35 KB compressed, far below the fold). No script is involved; the
+  closer view is the same picture at 299.94% moved by the window's corner. The old `.loc-pair > .map-near` rules stay
+  for pages kept in readers' browsers. State pages' single globe (MapGlobe) is unchanged: it stands near the top.
+- **A god page's description is a sentence** (generator.html, the code after `dOff`): the opening sentence was cut at
+  its first comma to fit 160 characters, which left 660 of 6,189 descriptions without a verb ("In Islamic eschatology
+  al-Masih ad-Dajjal, the Dajjal.") and seven cut at an abbreviation ("(lit."). Now the sentence is not split after
+  lit., cf., c., St. and the like; a cut at a comma is taken only once the verb has been reached (`dFit`); failing
+  that an aside right after the bare name goes ("Abundantia, also called Copia, was …" reads "Abundantia was …");
+  failing that the sentence is cut at a word with "…". Applied to the built pages by exact replacement
+  (%LOCALAPPDATA%\epoch-tools\speed1\patch-god-desc.js) and checked against the generator on three slices
+  (regen-profiles.ps1 -From -To: "written (changed): 0").
+- **Live again:** the owner let the push through on 30 Dec; the Deploy run of 17:28 UTC went green (the first job GitHub
+  started since 22 Dec), so the speed release is live.
+- **The data essays after a register change (found by scripts/tests/findings.js, which had been red since 18 Dec):** wave
+  ms3 added two states and one conquest, and neither the charts nor the essays' figures were brought up. make-charts.js
+  redraws the charts of 16 and 18 and /findings, but the PROSE of essays 15, 16 and 18 quotes the same figures and
+  no tool rewrites it. To find what moved: run essay-numbers-4.js, -5.js 16, -5.js 17 and -6.js on a copy of the
+  tools beside the register as it was (`git show <commit>~1:data/polities.json`) and on today's, and diff the two
+  outputs; then change each quoted figure in its own words (the session's speed1\essay-figs.js: 35 figures, each by
+  one state or a tenth of a per cent; the table rows of City-states and Republics in 18). Do this in the same release
+  as any change to data/polities.json, and run `node scripts/tests/run.js findings` before the push.
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).
