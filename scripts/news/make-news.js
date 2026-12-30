@@ -16,6 +16,7 @@
 // thumbnail did not arrive, shows the picture of the Institute page it links: the entry's thumbnail or the profile's
 // emblem (a country history has none).
 // Needs search-index.js, search-profiles.js, search-pages.js and encyclopedia-data.js beside the scripts folder.
+// GitHub starts the scheduled runs when it has room, often hours late (30 Dec 2026: the 05:20 run began at 12:51 UTC).
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..'), arg = k => { const a = process.argv.find(x => x.startsWith('--' + k + '=')); return a ? a.slice(k.length + 3) : ''; };

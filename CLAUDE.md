@@ -5492,6 +5492,26 @@ The owner: "Decorations okay more or less. Now improve speed and smoothness and 
   outputs; then change each quoted figure in its own words (the session's speed1\essay-figs.js: 35 figures, each by
   one state or a tenth of a per cent; the table rows of City-states and Republics in 18). Do this in the same release
   as any change to data/polities.json, and run `node scripts/tests/run.js findings` before the push.
+- **What the owner's Search Console checks of 30 Dec said (the indexing export is in Documents\search-export\
+  "2026-12-30 Indexing"):**
+  - **Not dropped from the index, not unreachable.** Indexed pages rose from 20,883 (14 Dec) to 26,795 (15 Dec) and
+    27,852 (28 Dec); the two lost pages inspected (/state/kagal-senior, /encyclopedia/pound-lock) are on Google; crawl
+    requests rose from about 2,000 a day to 5,000-18,000 a day after 12 Dec at 346 ms a response. So the fall of
+    16 Dec is ranking, at the start of Google's core update: impressions fell 94% overnight while clicks a day fell
+    about a tenth, so most of what was lost had never brought readers. No fault of ours to mend; pages return, if
+    they do, when Google scores the site again.
+  - **Half the site is not yet fetched:** "Discovered - currently not indexed" 33,254 (the sitemaps hold 61,182
+    addresses, 27,852 are indexed), "Crawled - currently not indexed" 372, "Alternate page with proper canonical tag"
+    5,421, "Page with redirect" 1,038. The alternates are one page under many addresses: the built pages link 23,282
+    different /atlas?at=…&year=… addresses ("What was here in <year>?"), and every page's footer a /contact?topic=
+    correction&page=<path> of its own. robots.txt now disallows /atlas?, /contact?, /race? and /inventions? (each
+    page names its plain address as canonical), so Google's visits go to pages. Never link a tool with a new
+    parameter from tens of thousands of pages without adding it there. A release that changes every entry page
+    (as today's did: 20,946 lastmods) also sends Google back to pages it has, ahead of the ones it has not: batch
+    such changes.
+- **Scheduled workflows start late:** GitHub ran the 00:05 feed at 05:59 UTC and the 05:20 news at 12:51 UTC on 30 Dec.
+  Without the `gh` tool or a token, a workflow is started by a push that touches its `paths` (scripts/make-feed.ps1,
+  scripts/news/**).
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

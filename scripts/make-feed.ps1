@@ -3,6 +3,7 @@
 # Run every morning by .github/workflows/daily-feed.yml (pwsh on Linux), which writes it to public_html/feeds/today.xml
 # through cPanel; it also runs in Windows PowerShell 5.1:  powershell -File scripts\make-feed.ps1 -Out feed.xml
 # -Date yyyy-MM-dd: the feed as it would be on that day (for testing)
+# GitHub starts a scheduled run when it has room, often hours late (30 Dec 2026: the 00:05 run began at 05:59 UTC).
 param([string]$Repo = (Split-Path $PSScriptRoot), [string]$Out = 'today.xml', [int]$Days = 14, [string]$Date = '')
 $ErrorActionPreference = 'Stop'
 $SITE = 'https://the-epoch-institute.org'

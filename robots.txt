@@ -24,5 +24,12 @@ User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /send.php
+# One page under many addresses: a place and year on the atlas, a correction form opened for a page, a race, a focus on
+# the inventions tree. Each names its plain page as canonical; crawling them only takes visits from the pages themselves
+# (30 Dec 2026: 33,254 pages known to Google and not yet fetched, 5,421 such duplicates fetched).
+Disallow: /atlas?
+Disallow: /contact?
+Disallow: /race?
+Disallow: /inventions?
 
 Sitemap: https://the-epoch-institute.org/sitemap.xml
