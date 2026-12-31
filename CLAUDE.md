@@ -52,7 +52,7 @@ histories, centuries, glossary, reading paths) are pre-built from the data by sc
 
 ## Pages
 Root pages are **extensionless** files served as HTML by `.htaccess` (`ForceType`):
-index · research · research-series · about · contributors · dataset · explorer · profiles · community · connections · atlas · quiz · contact · start · games · kids · search · timeline · passport · weekly · write · faiths · flashcards · race · inventions · governance · religions · journeys · compare · new (generated) · today-card · privacy · terms · support · advent · now · prize
+index · research · research-series · about · contributors · dataset · explorer · profiles · community · connections · atlas · quiz · contact · start · games · kids · search · timeline · passport · weekly · write · faiths · flashcards · race · inventions · governance · religions · journeys · compare · new (generated) · today-card · privacy · terms · support · advent · now · language-research-prize
 A new root page goes into the FilesMatch list at the top of the root .htaccess as well as deploy.sh's PAGES: left out,
 it goes out with no Content-Type under nosniff and browsers will not show it (/governance, 31 Oct 2026, for a few
 hours). check-site.ps1 fails on a root page missing from either list, and on a folder page no .htaccess serves as HTML.
@@ -5268,7 +5268,7 @@ wide screens and lower on phones; the headline "Five thousand years of human his
   The page's titles are one face (the text face, sentence case), centred under a short gold rule. Buttons on this page
   are flat gold (background var(--gold), letters var(--bg), a lighter gold on hover; not in Kids mode): until 31 Dec 2026
   they were "plaques" with a three-stop gradient, an inner highlight and a pressed edge, which the owner found
-  "AI ish". No gradient on a button again. And no arrow in a button (the owner, 31 Dec 2026, of "Look around →": "too AI ish"): the home page's and /prize's
+  "AI ish". No gradient on a button again. And no arrow in a button (the owner, 31 Dec 2026, of "Look around →": "too AI ish"): the home page's and /language-research-prize's
   buttons carry their words alone (the rule .hero-go a::after is gone, also from the work folder's front-door.css);
   the same day the owner wrote of "All sections →": "the arrow looks so ugly and plain", so the home page has no arrow
   at all: its text links (.home-section-more, .born-yours a) carry a thin gold underline instead, and the builder's
@@ -5519,7 +5519,12 @@ The owner: "Decorations okay more or less. Now improve speed and smoothness and 
   Without the `gh` tool or a token, a workflow is started by a push that touches its `paths` (scripts/make-feed.ps1,
   scripts/news/**).
 
-## Language Research Prize 2027 (/prize; 31 Dec 2026; plan file as for Mythology)
+## Language Research Prize 2027 (/language-research-prize; 31 Dec 2026; plan file as for Mythology)
+**The address:** the page went live as /prize; the same day the owner wrote "it says /prize … Looks weird" and chose
+/language-research-prize. The page file and css/ file bear that name; /prize and /prize-rules answer 301 (root
+.htaccess). Unchanged names: the nav key `prize`, prize.js, scripts/prize/, images/prize/, images/og/page-prize.jpg,
+the `?prizeday=` preview, the tests prize.js and prize-mail.js, the form kinds prize-register and prize-paper, the
+private prize/ folder. The work folder's rename.js did it.
 The owner runs a free international research competition for International Mother Language Day and asked for its public
 notice and two submission forms. The brief: the approved text word for word, the poster, forms that open and close on
 their own, a home notice until 21 February, the usual links, and "Do not push or deploy until I have seen the result
@@ -5529,7 +5534,7 @@ locally and said yes." **The paper deadline shown anywhere is 10 February 2027; 
   registration; one entry per email address; an automatic email to the entrant only, nothing to the guardian; the paper
   form opens 21 January and needs a registration; ID copies deleted by 28 February 2027, everything unpublished by
   31 May 2027; 300 to 1,500 entries expected; the home notice for returning readers (first-time visitors keep the
-  welcome; never Kids mode); Newsletter gave its place in the About menu; the rules are a web page, /prize-rules, whose
+  welcome; never Kids mode); Newsletter gave its place in the About menu; the rules are a web page, /language-research-prize-rules, whose
   text the owner pastes (not received on 31 Dec: the page does not exist and nothing links it).
 - **The text:** scripts/prize/prize-2027.html, the owner's words only marked up ("== id | Heading" starts a section).
   Never reword it; a change comes from the owner. The "Website:" line and the hashtags of the social post are left out.
@@ -5543,10 +5548,10 @@ locally and said yes." **The paper deadline shown anywhere is 10 February 2027; 
   `make-prize.js --wording=<file>` writes them all as one list for the owner (with the handler's messages, the
   confirmation email, the home notice and /privacy's paragraphs; it stops if a listed handler message is no longer
   in send.php). The list went to Documents\epoch-preview\prize\wording-to-approve.md, outside the repository.
-- **scripts/tools/make-prize.js** [--check] [--wording=] (run by build-pages.ps1 before Today's Page) writes /prize from
-  /privacy's head and foot (nav key prize; prize.js?v= its hash) and /prize-rules once scripts/prize/rules-2027.html
-  exists. When the rules arrive: add prize-rules to deploy.sh PAGES, split-css HAND, the sitemap list and a search row
-  (the .htaccess FilesMatch already names it), and link it from /prize.
+- **scripts/tools/make-prize.js** [--check] [--wording=] (run by build-pages.ps1 before Today's Page) writes /language-research-prize from
+  /privacy's head and foot (nav key prize; prize.js?v= its hash) and /language-research-prize-rules once scripts/prize/rules-2027.html
+  exists. When the rules arrive: add language-research-prize-rules to deploy.sh PAGES, split-css HAND, the sitemap list and a search row
+  (the .htaccess FilesMatch already names it), and link it from /language-research-prize.
   - Sections in the brief's order: the opening (section id `what`: an id "about" took the About page's hero rules),
     21 February 1952, Submissions, Prizes, Two categories, the eight tracks, Schedule, then #register and #paper, then
     Judging, For universities and sponsors, Write to us. main has data-no-more.
@@ -5581,7 +5586,7 @@ locally and said yes." **The paper deadline shown anywhere is 10 February 2027; 
 - **The days stand in three places that must agree:** send.php PRIZE, make-prize.js DAYS, and the home page's inline
   script. scripts/tests/prize-mail.js checks it.
 - **Home page:** #home-event (a div.home-ask.home-event right under the top, before "Continue where you left off")
-  holds #home-prize: the event's poster (a.hp-poster to /prize; the 960 px copy, lazy, its size given), the notice with
+  holds #home-prize: the event's poster (a.hp-poster to /language-research-prize; the 960 px copy, lazy, its size given), the notice with
   a second line by the day (#hp-when), "Read the notice" and "The event on Facebook" (a.hp-fb,
   https://fb.me/e/iFJtcgHMh, a new tab). Its own inline script stands right after the box, so it is shown before the
   first paint and nothing moves (a box near the top must never be shown by a script further down the page). It shows

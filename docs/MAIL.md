@@ -60,7 +60,7 @@ Manager** it is in your home folder, beside `public_html`. It holds:
 
 ## The Language Research Prize 2027
 
-The prize's page, /prize, has two forms. Both arrive in **research@the-epoch-institute.org**.
+The prize's page, /language-research-prize, has two forms. Both arrive in **research@the-epoch-institute.org**.
 
 | Form | Open (UTC) | Subject | Attached |
 |---|---|---|---|

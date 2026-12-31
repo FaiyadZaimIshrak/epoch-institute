@@ -4,7 +4,7 @@
 // the recipient never comes from the request. Answers JSON to the pages' scripts (Accept: application/json), else a
 // small page (the /contact form without JavaScript). A copy of every message is kept for 30 days in a private folder
 // outside the website, and newsletter sign-ups are listed there too: see docs/MAIL.md. PHP 7.4 or later.
-// The two forms of the Language Research Prize 2027 (/prize) are kinds of their own (prize-register, prize-paper): open
+// The two forms of the Language Research Prize 2027 (/language-research-prize) are kinds of their own (prize-register, prize-paper): open
 // only in their days, one entry to an email address, a proof of age that exists only in the mail, a fixed note to the
 // entrant, and limits counted apart from the other forms'. scripts/tests/prize-mail.js runs them under local PHP.
 declare(strict_types=1);
@@ -39,7 +39,7 @@ const FIELDS = [
                     'region' => ['Country or region', true, 200, false], 'interests' => ['Research interests', true, 2000, true],
                     'message' => ['Why they would like to contribute', false, 5000, true]],
   'newsletter'  => ['email' => ['Email', true, 254, false], 'source' => ['Signed up on', false, 60, false]],
-  // the Language Research Prize 2027 (/prize): the declaration and the guardian's fields are checked further down
+  // the Language Research Prize 2027 (/language-research-prize): the declaration and the guardian's fields are checked further down
   'prize-register' => ['name' => ['Full name', true, 100, false], 'email' => ['Email', true, 254, false], 'country' => ['Country', true, 100, false],
                     'category' => ['Category', true, 20, false], 'track' => ['Track', true, 20, false], 'title' => ['Paper title', true, 300, false],
                     'school' => ['School or university', false, 200, false], 'declaration' => ['Declaration that the work is their own', false, 5, false],
@@ -62,7 +62,7 @@ const PRIZE_TRACKS = ['change' => 'How languages change', 'bangla' => 'Bangla an
 const PRIZE_LIMITS = [[600, 20], [86400, 60]];   // one sender (a school shares one address): 20 in 10 minutes, 60 in a day
 const PRIZE_DAY_TOTAL = 2000;                    // every prize message together, in a day (UTC); the other forms keep DAY_TOTAL
 const PRIZE_KEEP_UNTIL = '2027-05-31';           // the private list of registrations is deleted after this day
-const PRIZE_PAGE = SITE . '/prize';
+const PRIZE_PAGE = SITE . '/language-research-prize';
 const MAX_ID = 5 * 1024 * 1024;                  // the proof of age (a photograph is made smaller in the browser first)
 const ID_TYPES = ['jpg' => ['image/jpeg', "\xFF\xD8\xFF"], 'jpeg' => ['image/jpeg', "\xFF\xD8\xFF"], 'png' => ['image/png', "\x89PNG"], 'pdf' => ['application/pdf', '%PDF']];
 const PAPER_TYPES = ['docx' => ['application/vnd.openxmlformats-officedocument.wordprocessingml.document', "PK\x03\x04"], 'pdf' => ['application/pdf', '%PDF']];

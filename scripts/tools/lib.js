@@ -53,7 +53,7 @@ const KINDS = ['/', '/profiles', '/empire/roman-empire', '/culture/nok-culture',
   '/atlas', '/timeline', '/explorer', '/connections', '/quiz', '/games', '/flashcards', '/race', '/inventions', '/governance', '/faiths',
   '/write', '/kids', '/passport', '/start', '/search?q=rome', '/about', '/research', '/dataset', '/community', '/contributors', '/contact',
   '/life/akbar', '/city/baghdad', '/battle/battle-of-hastings', '/fiction/', '/fiction/gladiator-2000-film', '/fiction/liberty-leading-the-people', '/myths/', '/myths/vikings-wore-horned-helmets', '/myths/the-protocols-of-the-elders-of-zion', '/work/angkor-wat', '/ideology/anarchism', '/language/akkadian', '/movement/abolitionism', '/today', '/now', '/advent',
-  '/weekly', '/new', '/compare', '/method', '/corrections', '/findings', '/support', '/privacy', '/prize', '/prize?prizeday=2027-01-10', '/prize?prizeday=2027-01-25', '/encyclopedia/wars', '/encyclopedia/quotations',
+  '/weekly', '/new', '/compare', '/method', '/corrections', '/findings', '/support', '/privacy', '/language-research-prize', '/language-research-prize?prizeday=2027-01-10', '/language-research-prize?prizeday=2027-01-25', '/encyclopedia/wars', '/encyclopedia/quotations',
   '/encyclopedia/dynasties', '/today-in-history/november', '/people/europe', '/teachers/century-10th-century', '/worlds/', '/worlds/frankish', '/worlds/korean',
   '/mythology/', '/mythology/greek-mythology', '/mythology/yoruba-mythology', '/god/', '/god/zeus', '/god/ganesha', '/god/rearea',
   '/myths/atlantis-was-a-real-lost-civilisation', '/journeys', '/religions', '/credits/', '/credits/a'];

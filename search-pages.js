@@ -34,7 +34,7 @@ var SEARCH_PAGES = [
 ["Faiths Side by Side","/religions","page","religions compared|compare religions|world religions|faiths side by side|founders of religions|scriptures|holy books|sacred texts"],
 ["How the Institute Works","/method","page","method|methodology|sources|editorial policy|how we work|fact checking|reliability|ai"],
 ["Corrections","/corrections","page","corrections|errata|mistakes|errors|fact check"],
-["Language Research Prize 2027","/prize","page","prize|language research prize|research prize|competition|research competition|paper competition|essay competition|mother language day|international mother language day|21 february|ekushey|language movement|linguistics competition|young scholars"],
+["Language Research Prize 2027","/language-research-prize","page","prize|language research prize|research prize|competition|research competition|paper competition|essay competition|mother language day|international mother language day|21 february|ekushey|language movement|linguistics competition|young scholars"],
 ["What the Data Shows","/findings","page","findings|data findings|statistics|how long do states last|lifespan of states|how long empires last|ibn khaldun data|charts"],
 ["Social Ladders","/societies/","page","social ladders|social hierarchy|social hierarchies|social classes|social class|social structure|class system|caste system|feudal system|feudal pyramid|born into history|order the ranks"],
 ["Flashcards","/flashcards","page","flashcards|flash cards|cards|memorise|memorize|revision|revise|spaced repetition"],

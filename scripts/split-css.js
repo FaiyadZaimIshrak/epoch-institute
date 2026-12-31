@@ -20,7 +20,7 @@ const R = path.resolve(__dirname, '..'), CHECK = process.argv.includes('--check'
 // compact ones are compared with (scripts/tests/css-compact.js)
 const PLAIN = process.argv.includes('--plain'), OUT = (process.argv.find(a => a.startsWith('--out=')) || '').slice(6);
 const HAND = ['index', 'research', 'research-series', 'about', 'contributors', 'dataset', 'explorer', 'profiles', 'community', 'connections', 'atlas', 'quiz',
-  'contact', 'start', 'games', 'kids', 'search', 'timeline', 'passport', 'weekly', 'past-games', 'discover', 'advent', 'now', 'today', 'write', 'faiths', 'flashcards', 'race', 'inventions', 'governance', 'religions', 'journeys', 'compare', 'privacy', 'terms', 'method', 'corrections', 'findings', 'support', 'prize', '404.html'];
+  'contact', 'start', 'games', 'kids', 'search', 'timeline', 'passport', 'weekly', 'past-games', 'discover', 'advent', 'now', 'today', 'write', 'faiths', 'flashcards', 'race', 'inventions', 'governance', 'religions', 'journeys', 'compare', 'privacy', 'terms', 'method', 'corrections', 'findings', 'support', 'language-research-prize', '404.html'];
 const GENERATED = ['encyclopedia', 'state', 'today-in-history', 'countries', 'centuries', 'paths', 'speeches', 'years', 'people', 'essays', 'articles', 'teachers', 'societies', 'songs', 'credits', 'worlds'];
 // generated pages at the root (build-pages.ps1 writes them like the folders' pages; they link css/pages.css)
 const GENERATED_ROOT = ['new'];

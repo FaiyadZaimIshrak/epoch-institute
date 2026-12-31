@@ -15,7 +15,7 @@
 <meta property="og:title" content="Language Research Prize 2027 — The Epoch Institute">
 <meta property="og:description" content="A free international research competition for International Mother Language Day, 21 February 2027. Two categories, eight tracks; registration 5 to 20 January.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://the-epoch-institute.org/prize">
+<meta property="og:url" content="https://the-epoch-institute.org/language-research-prize">
 <meta property="og:site_name" content="The Epoch Institute">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://the-epoch-institute.org/images/og/page-prize.jpg">
@@ -24,11 +24,11 @@
 <meta property="og:image:alt" content="Poster of the Language Research Prize 2027 by The Epoch Institute: the Shaheed Minar, the Martyrs’ Monument in Dhaka, before a red globe that carries the word for “language” in many languages and scripts, with the Bangla words “Amar Ekushey”.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://the-epoch-institute.org/images/og/page-prize.jpg">
-<link rel="canonical" href="https://the-epoch-institute.org/prize">
-<link rel="stylesheet" href="/css/prize.css">
+<link rel="canonical" href="https://the-epoch-institute.org/language-research-prize">
+<link rel="stylesheet" href="/css/language-research-prize.css">
 <link rel="preload" href="/fonts/crimson-pro-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/cinzel-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Language Research Prize 2027"}]},{"@type":"Event","name":"Language Research Prize 2027","url":"https://the-epoch-institute.org/prize","description":"A free international research competition for International Mother Language Day, 21 February 2027. Two categories, eight tracks; registration 5 to 20 January.","startDate":"2027-01-05","endDate":"2027-02-21","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"VirtualLocation","url":"https://the-epoch-institute.org/prize"},"image":"https://the-epoch-institute.org/images/og/page-prize.jpg","isAccessibleForFree":true,"inLanguage":"en","organizer":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://the-epoch-institute.org/"},{"@type":"ListItem","position":2,"name":"Language Research Prize 2027"}]},{"@type":"Event","name":"Language Research Prize 2027","url":"https://the-epoch-institute.org/language-research-prize","description":"A free international research competition for International Mother Language Day, 21 February 2027. Two categories, eight tracks; registration 5 to 20 January.","startDate":"2027-01-05","endDate":"2027-02-21","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"VirtualLocation","url":"https://the-epoch-institute.org/language-research-prize"},"image":"https://the-epoch-institute.org/images/og/page-prize.jpg","isAccessibleForFree":true,"inLanguage":"en","organizer":{"@type":"Organization","name":"The Epoch Institute","url":"https://the-epoch-institute.org/"}}]}</script>
 <!-- Google tag (gtag.js) -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{if(localStorage.getItem('epoch-consent')==='yes'&&document.documentElement.getAttribute('data-kids')!=='1')g='granted'}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})})();gtag('js',new Date());gtag('config','G-B163TLDMP4');addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-B163TLDMP4';document.head.appendChild(s)},{timeout:4000})})</script>
 </head>
@@ -84,7 +84,7 @@
 </main>
 
 <script src="/shared-nav.js"></script>
-<script src="/prize.js?v=36e8509f" defer></script>
+<script src="/prize.js?v=11aa17d4" defer></script>
 <script>
 initNav('prize');
 </script>

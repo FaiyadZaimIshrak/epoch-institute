@@ -1,5 +1,5 @@
-// The Language Research Prize 2027 (31 Dec 2026): the hand page /prize, with the notice, the dates and the two forms,
-// and /prize-rules once its text exists. Head and foot come from /privacy (as make-method.js), so the snippets are the
+// The Language Research Prize 2027 (31 Dec 2026): the hand page /language-research-prize, with the notice, the dates and the two forms,
+// and /language-research-prize-rules once its text exists. Head and foot come from /privacy (as make-method.js), so the snippets are the
 // site's own.
 //   node scripts/tools/make-prize.js [--check] [--wording=<file>]
 // THE TEXT is the owner's, word for word: scripts/prize/prize-2027.html (and scripts/prize/rules-2027.html, same form,
@@ -208,7 +208,7 @@ function prizePage() {
       '<div class="pz-open"><p class="pz-form-intro">' + W.reg.intro + '</p>' + regForm + keep + '</div>', 'pz-enter pz-reg'),
     sec('paper', W.paper.h, '<p class="pz-closed pz-closed-before">' + W.paper.before + '</p><p class="pz-closed pz-closed-after">' + W.paper.after + '</p>' +
       '<div class="pz-open"><p class="pz-form-intro">' + W.paper.intro + '</p><p class="pz-form-intro">' + W.paper.limits + '</p><p class="pz-blind"><b>' + W.paper.blind + '</b></p>' + paperForm + keep.replace('class="pz-keep"', 'class="pz-keep pz-keep-2"') + '</div>', 'pz-enter pz-pap'),
-    sec('judging', t('judging').h, t('judging').body + (hasRules ? '<p><a href="/prize-rules">The rules in full \u2192</a></p>' : '')),
+    sec('judging', t('judging').h, t('judging').body + (hasRules ? '<p><a href="/language-research-prize-rules">The rules in full \u2192</a></p>' : '')),
     sec('partners', t('partners').h, t('partners').body),
     sec('write', t('write').h, t('write').body),
   ];
@@ -217,10 +217,10 @@ function prizePage() {
     '<figure class="pz-poster"><img src="/images/prize/lrp-2027.jpg" srcset="/images/prize/lrp-2027-960.jpg 960w, /images/prize/lrp-2027.jpg 1920w" sizes="(max-width: 900px) 100vw, 820px" width="1920" height="1005" alt="' + esc(W.alt) + '" fetchpriority="high" decoding="async"></figure>\n' +
     '<header class="ref-head"><h1 class="research-title">' + W.title + '</h1><p class="ref-lede">' + esc(part('lede').body) + '</p></header>\n' + body.join('\n') + '\n</div>\n' +
     '<script type="application/json" id="pz-words">' + JSON.stringify({ reg: { count: W.reg.count, doneTitle: W.reg.doneTitle, doneText: W.reg.doneText, submit: W.reg.submit }, paper: { doneTitle: W.paper.doneTitle, doneText: W.paper.doneText, submit: W.paper.submit }, sending: W.sending, err: W.err }).replace(/</g, '\\u003c') + '</script>';
-  const ld = [crumb(W.title), { '@type': 'Event', name: W.title, url: SITE + '/prize', description: W.desc, startDate: DAYS.regFrom, endDate: DAYS.results,
-    eventAttendanceMode: 'https://schema.org/OnlineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled', location: { '@type': 'VirtualLocation', url: SITE + '/prize' },
+  const ld = [crumb(W.title), { '@type': 'Event', name: W.title, url: SITE + '/language-research-prize', description: W.desc, startDate: DAYS.regFrom, endDate: DAYS.results,
+    eventAttendanceMode: 'https://schema.org/OnlineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled', location: { '@type': 'VirtualLocation', url: SITE + '/language-research-prize' },
     image: SITE + '/images/og/page-prize.jpg', isAccessibleForFree: true, inLanguage: 'en', organizer: { '@type': 'Organization', name: 'The Epoch Institute', url: SITE + '/' } }];
-  return head('prize', W.title, W.desc, ld, ['/images/og/page-prize.jpg', 628]) + '</head>\n<body data-nav="prize">\n' + main + '\n' + foot('\n<script src="/prize.js?v=' + hash('prize.js') + '" defer></script>');
+  return head('language-research-prize', W.title, W.desc, ld, ['/images/og/page-prize.jpg', 628]) + '</head>\n<body data-nav="prize">\n' + main + '\n' + foot('\n<script src="/prize.js?v=' + hash('prize.js') + '" defer></script>');
 }
 
 function rulesPage() {
@@ -228,10 +228,10 @@ function rulesPage() {
   const desc = lede ? lede.body.replace(/<[^>]+>/g, '') : 'The rules of the Language Research Prize 2027.';
   if (desc.length > 160) throw new Error('rules-2027.html: the lede is the page\'s description and must fit 160 characters (' + desc.length + ')');
   const main = '<main id="main" class="ws-page ref-page legal-page pz-page" data-no-more>\n<div class="ws-wrap ws-guide">\n' +
-    '<nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/prize">' + W.title + '</a></li><li aria-current="page">Rules</li></ol></nav>\n' +
+    '<nav class="ref-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/language-research-prize">' + W.title + '</a></li><li aria-current="page">Rules</li></ol></nav>\n' +
     '<header class="ref-head"><h1 class="research-title">' + title + '</h1>' + (lede ? '<p class="ref-lede">' + lede.body + '</p>' : '') + '</header>\n' +
     RT.filter(x => x.id !== 'lede').map(x => sec(x.id, x.h, x.body)).join('\n') + '\n</div>';
-  return head('prize-rules', title, desc, [crumb('Rules'), { '@type': 'WebPage', name: title, url: SITE + '/prize-rules', description: desc }], null) + '</head>\n<body data-nav="prize">\n' + main + '\n' + foot('');
+  return head('language-research-prize-rules', title, desc, [crumb('Rules'), { '@type': 'WebPage', name: title, url: SITE + '/language-research-prize-rules', description: desc }], null) + '</head>\n<body data-nav="prize">\n' + main + '\n' + foot('');
 }
 
 // ── the list of drafted wording, for the owner ──────────────────────────────────────────────────────────────────────
@@ -268,18 +268,18 @@ function wording() {
   const MAILS = [
     ['Subject: Language Research Prize 2027: you are registered (LRP27-ABC123)', 'you are registered ('],
     ['Your registration for the Language Research Prize 2027 has reached The Epoch Institute. / Reference: LRP27-ABC123 / Category: Open / Track: Languages in contact', 'Your registration for the Language Research Prize 2027 has reached The Epoch Institute.'],
-    ['What happens next / From 21 January 2027 the paper form is open at https://the-epoch-institute.org/prize#paper. Send your paper there, with this email address. / Full paper due: 10 February 2027 / Finalist interviews, held online: 16 to 17 February 2027 / Finalists announced: 18 February 2027 / Results: 21 February 2027', 'Send your paper there, with this email address.'],
+    ['What happens next / From 21 January 2027 the paper form is open at https://the-epoch-institute.org/language-research-prize#paper. Send your paper there, with this email address. / Full paper due: 10 February 2027 / Finalist interviews, held online: 16 to 17 February 2027 / Finalists announced: 18 February 2027 / Results: 21 February 2027', 'Send your paper there, with this email address.'],
     ['Judging is blind: the file you send must not contain your name.', 'Judging is blind: the file you send must not contain your name.'],
-    ['If this was not you, or you wish to withdraw, write to research@the-epoch-institute.org. / The Epoch Institute / https://the-epoch-institute.org/prize', 'If this was not you, or you wish to withdraw, write to research@'],
+    ['If this was not you, or you wish to withdraw, write to research@the-epoch-institute.org. / The Epoch Institute / https://the-epoch-institute.org/language-research-prize', 'If this was not you, or you wish to withdraw, write to research@'],
     ['Subject: Language Research Prize 2027: your paper has arrived (LRP27-ABC123)', 'your paper has arrived ('],
     ['Your paper for the Language Research Prize 2027 has reached The Epoch Institute. / Reference, category and track as above.', 'Your paper for the Language Research Prize 2027 has reached The Epoch Institute.'],
     ['Sending another file while the form is open, until the end of 10 February 2027 (UTC), replaces this one. / What happens next: the three dates from the interviews on, and the same closing lines.', 'Sending another file while the form is open, until the end of 10 February 2027 (UTC), replaces this one.'],
   ];
   for (const [, needle] of MAILS) if (!php.includes(needle)) throw new Error('the wording list names a line of the confirmation email that send.php no longer has: ' + needle);
   const home = read('index'), hp = /<div class="home-start-banner home-season home-prize"[\s\S]*?<\/div>\n<\/div>/.exec(home), whens = [...home.matchAll(/'((?:Registration|Full papers|Results)[^']*\.)'/g)].map(m => m[1]);
-  const nav = /\['prize', '\/prize', '([^']+)', '([^']+)'\]/.exec(read('shared-nav.js')), priv = read('privacy');
+  const nav = /\['prize', '\/language-research-prize', '([^']+)', '([^']+)'\]/.exec(read('shared-nav.js')), priv = read('privacy');
   const pf = /<p id="prize-forms">[\s\S]*?<\/ul>/.exec(priv), kids = /<h2 class="ref-sec-title">Children<\/h2>([\s\S]*?)<\/section>/.exec(priv);
-  const note = read('scripts/whats-new.tsv').split('\n').find(l => /\|\/prize\t/.test(l));
+  const note = read('scripts/whats-new.tsv').split('\n').find(l => /\|\/language-research-prize\t/.test(l));
   add('Search results and sharing', ['Title: ' + W.title, 'Description: ' + W.desc, 'The poster\u2019s description for readers who cannot see it: ' + W.alt]);
   add('The line under the schedule, by the day', Object.keys(W.stage).map(k => '(' + k + ') ' + W.stage[k]).concat(['Button: ' + W.stageGo.register, 'Button: ' + W.stageGo.paper, W.utc]));
   add('Registration form', [W.reg.h, W.reg.intro, 'Before it opens: ' + W.reg.before, 'After it closes: ' + W.reg.after, 'Labels: ' + [W.reg.name, W.reg.email, W.reg.country, W.reg.school + ' (' + W.reg.optional + ')', W.reg.category, W.reg.open, W.reg.young, W.reg.track, W.reg.paperTitle, W.reg.abstract, W.reg.id, W.reg.guardian, W.reg.gName, W.reg.gEmail].join(' / '),
@@ -298,7 +298,7 @@ function wording() {
 
 // ── write ───────────────────────────────────────────────────────────────────────────────────────────────────────────
 if (arg('wording')) { fs.writeFileSync(arg('wording'), wording()); console.log('wording: ' + arg('wording')); }
-const pages = [['prize', prizePage()]]; if (hasRules) pages.push(['prize-rules', rulesPage()]);
+const pages = [['language-research-prize', prizePage()]]; if (hasRules) pages.push(['language-research-prize-rules', rulesPage()]);
 let stale = 0;
 for (const [slug, html] of pages) {
   const f = path.join(R, slug), had = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '';
@@ -306,5 +306,5 @@ for (const [slug, html] of pages) {
   if (had !== html) fs.writeFileSync(f, html);
   console.log('/' + slug + ': ' + Math.round(html.length / 1024) + ' KB' + (had === html ? ' (unchanged)' : ''));
 }
-if (!hasRules) console.log('/prize-rules: not written (scripts/prize/rules-2027.html does not exist yet)');
+if (!hasRules) console.log('/language-research-prize-rules: not written (scripts/prize/rules-2027.html does not exist yet)');
 process.exit(stale ? 1 : 0);

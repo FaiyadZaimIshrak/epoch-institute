@@ -1,4 +1,4 @@
-// /prize, the Language Research Prize 2027 (scripts/tools/make-prize.js, prize.js): the approved text word for word and
+// /language-research-prize, the Language Research Prize 2027 (scripts/tools/make-prize.js, prize.js): the approved text word for word and
 // in its order; the stage by the day (UTC; ?prizeday= previews one), the form that is open and no other; the live count,
 // the guardian's fields, the checks before sending, the thank-you and the failure; the About menu and the footer; a phone;
 // nothing moves while the page loads. With EPOCH_PHP set, the forms are sent to the real handler under local PHP (with
@@ -34,7 +34,7 @@ const norm = s => s.replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, ' ').replace
   const shown = (p, sel) => p.evaluate(s => { const n = document.querySelector(s); if (!n) return null; const r = n.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(n).visibility !== 'hidden'; }, sel);
 
   // ── the page as written ──
-  let p = await open('/prize?prizeday=2027-01-10');
+  let p = await open('/language-research-prize?prizeday=2027-01-10');
   const page = await p.evaluate(() => {
     const q = s => document.querySelector(s), secs = [].map.call(document.querySelectorAll('main section'), s => ({ id: s.id, h: (s.querySelector('h2') || {}).textContent || '', text: s.innerText }));
     const img = q('.pz-poster img'), meta = n => (q('meta[property="' + n + '"],meta[name="' + n + '"]') || {}).content || '';
@@ -57,17 +57,17 @@ const norm = s => s.replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, ' ').replace
   ok('every sentence of the approved text is on the page, word for word, under its own heading', !missing.length, missing.slice(0, 4));
   ok('the facts: free, English, both word limits, eight tracks, the rubric, both addresses', /Entry is free/.test(page.text) && /3000 to 6000 words/.test(page.text) && /1500 to 3000 words/.test(page.text) && (page.secs.find(s => s.id === 'tracks').text.match(/:/g) || []).length >= 8 &&
     /originality: 25%/.test(page.text) && /sources: 25%/.test(page.text) && /reasoning: 20%/.test(page.text) && /structure: 15%/.test(page.text) && /Significance: 15%/.test(page.text) && /research@the-epoch-institute\.org/.test(page.text) && /outreach@the-epoch-institute\.org/.test(page.text));
-  const whole = fs.readFileSync(path.join(R, 'prize'), 'utf8') + fs.readFileSync(path.join(R, 'prize.js'), 'utf8');
+  const whole = fs.readFileSync(path.join(R, 'language-research-prize'), 'utf8') + fs.readFileSync(path.join(R, 'prize.js'), 'utf8');
   ok('the paper deadline is 10 February wherever it is shown, and no extension is spoken of', /10 February 2027/.test(page.text) && !/exten(d|sion)/i.test(whole.replace(/ext\(|extension of the file/g, '')) && !/1[1-9] February 2027[^.]*\bdue\b/.test(page.text), null);
   ok('the poster heads the page with real alt text, and is the share picture', page.above && /lrp-2027/.test(page.src) && page.nat >= 300 && page.alt.length > 60 && /Shaheed Minar/.test(page.alt) && /\/images\/og\/page-prize\.jpg$/.test(page.og) && page.og === page.tw && page.ogAlt.length > 60 &&
     fs.existsSync(path.join(R, 'images', 'og', 'page-prize.jpg')) && fs.existsSync(path.join(R, 'images', 'prize', 'lrp-2027.jpg')), [page.above, page.nat, page.src, page.og, page.alt]);
-  ok('head: title, description, canonical, indexable, breadcrumb and event data', /^Language Research Prize 2027/.test(page.title) && page.desc.length >= 70 && page.desc.length <= 160 && page.canon === 'https://the-epoch-institute.org/prize' && /index, follow/.test(page.robots) && page.ld.join().includes('BreadcrumbList') && page.ld.join().includes('Event') && page.nav === 'prize', [page.title, page.desc.length, page.canon, page.ld]);
+  ok('head: title, description, canonical, indexable, breadcrumb and event data', /^Language Research Prize 2027/.test(page.title) && page.desc.length >= 70 && page.desc.length <= 160 && page.canon === 'https://the-epoch-institute.org/language-research-prize' && /index, follow/.test(page.robots) && page.ld.join().includes('BreadcrumbList') && page.ld.join().includes('Event') && page.nav === 'prize', [page.title, page.desc.length, page.canon, page.ld]);
   ok('nothing moved while it loaded, and it is no wider than the window', page.cls < 0.01 && page.wide <= 0, [page.cls, page.wide]);
   await p.screenshot({ path: path.join(out, 'prize-register-1366.png'), fullPage: true });
 
   // ── the About menu and the footer ──
-  const nav = await p.evaluate(() => { const a = [].map.call(document.querySelectorAll('#site-nav a[href="/prize"]'), x => x.textContent.trim()), f = document.querySelector('footer');
-    return { menu: a, menuNews: [].some.call(document.querySelectorAll('#site-nav .nav-mega a'), x => /Newsletter/.test(x.textContent)), foot: !!f.querySelector('.footer-links a[href="/prize"]'), footNews: !!f.querySelector('form[data-nl], .footer-newsletter form, form.footer-nl, input[type=email]'),
+  const nav = await p.evaluate(() => { const a = [].map.call(document.querySelectorAll('#site-nav a[href="/language-research-prize"]'), x => x.textContent.trim()), f = document.querySelector('footer');
+    return { menu: a, menuNews: [].some.call(document.querySelectorAll('#site-nav .nav-mega a'), x => /Newsletter/.test(x.textContent)), foot: !!f.querySelector('.footer-links a[href="/language-research-prize"]'), footNews: !!f.querySelector('form[data-nl], .footer-newsletter form, form.footer-nl, input[type=email]'),
       active: !!document.querySelector('#site-nav [aria-current], #site-nav .active') }; });
   ok('the About menu has the prize where Newsletter stood; the footer links the prize and keeps its newsletter form', nav.menu.some(t => /^Language Research Prize/.test(t)) && !nav.menuNews && nav.foot && nav.footNews, nav);
   await p.context().close();
@@ -75,9 +75,9 @@ const norm = s => s.replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, ' ').replace
   // ── the stage by the day ──
   const want = [['2027-01-04', 'pre', 0, 0], ['2027-01-05', 'register', 1, 0], ['2027-01-20', 'register', 1, 0], ['2027-01-21', 'paper', 0, 1], ['2027-02-10', 'paper', 0, 1], ['2027-02-11', 'judging', 0, 0],
     ['2027-02-16', 'interviews', 0, 0], ['2027-02-17', 'interviews', 0, 0], ['2027-02-18', 'finalists', 0, 0], ['2027-02-20', 'finalists', 0, 0], ['2027-02-21', 'results', 0, 0], ['2027-02-22', 'over', 0, 0]], got = [];
-  p = await open('/prize?prizeday=2027-01-04');
+  p = await open('/language-research-prize?prizeday=2027-01-04');
   for (const [d, stage, reg, pap] of want) {
-    await p.goto(base + '/prize?prizeday=' + d, { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(250);
+    await p.goto(base + '/language-research-prize?prizeday=' + d, { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(250);
     const s = await p.evaluate(() => { const vis = n => !!n && n.getBoundingClientRect().height > 0, m = document.getElementById('main');
       return { stage: m.getAttribute('data-stage'), lines: [].filter.call(document.querySelectorAll('[class*="pz-st-"]'), vis).map(n => n.textContent.trim()), reg: vis(document.getElementById('pz-reg')), pap: vis(document.getElementById('pz-pap')),
         notes: [].filter.call(document.querySelectorAll('.pz-closed'), vis).map(n => n.textContent.trim()), marked: [].filter.call(document.querySelectorAll('.pz-dates li'), li => getComputedStyle(li).borderLeftColor !== getComputedStyle(document.querySelector('.pz-dates li:nth-child(5)')).borderLeftColor || false).length }; });
@@ -88,11 +88,11 @@ const norm = s => s.replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, ' ').replace
   }
   ok('each day shows its own stage and only the form that is open', got.every(g => !/WRONG/.test(g)), got.filter(g => /WRONG/.test(g)).slice(0, 2).concat(got.length));
   await p.context().close();
-  p = await open('/prize'); const today = await p.evaluate(() => ({ day: document.getElementById('main').getAttribute('data-day'), utc: new Date().toISOString().slice(0, 10) }));
+  p = await open('/language-research-prize'); const today = await p.evaluate(() => ({ day: document.getElementById('main').getAttribute('data-day'), utc: new Date().toISOString().slice(0, 10) }));
   ok('without a preview the day is today\u2019s, in UTC', today.day === today.utc, today); await p.context().close();
 
   // ── registration ──
-  p = await open('/prize?prizeday=2027-01-10#register');
+  p = await open('/language-research-prize?prizeday=2027-01-10#register');
   const start = await p.evaluate(() => ({ count: document.getElementById('pzr-count').textContent, guardian: document.getElementById('pzr-guardian').getBoundingClientRect().height, tracks: document.querySelectorAll('#pzr-track option').length - 1,
     fields: [].map.call(document.querySelectorAll('#pz-reg [name]'), n => n.name).filter((n, i, a) => a.indexOf(n) === i).sort().join(), action: document.getElementById('pz-reg').getAttribute('action'), enc: document.getElementById('pz-reg').enctype,
     keep: document.querySelector('.pz-keep').textContent, btnBg: getComputedStyle(document.getElementById('pzr-go')).backgroundImage, hint: document.querySelector('#pz-reg').textContent }));
@@ -143,7 +143,7 @@ const norm = s => s.replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, ' ').replace
   await p.context().close();
 
   // an Open entry sends no guardian fields, even if they were typed before the category was changed
-  p = await open('/prize?prizeday=2027-01-12#register');
+  p = await open('/language-research-prize?prizeday=2027-01-12#register');
   await p.check('#pz-reg input[name="category"][value="young"]'); await p.fill('#pzr-gname', 'Typed Then Left'); await p.fill('#pzr-gemail', 'left@example.org');
   await fillReg('open.entrant@example.org', 'open'); await p.click('#pzr-go'); await p.waitForTimeout(php ? 1800 : 700);
   const sentOpen = posts[posts.length - 1], dOpen = await p.evaluate(() => !document.getElementById('pzr-done').hidden);
@@ -151,7 +151,7 @@ const norm = s => s.replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, ' ').replace
   await p.context().close();
 
   // ── the paper ──
-  p = await open('/prize?prizeday=2027-01-25#paper');
+  p = await open('/language-research-prize?prizeday=2027-01-25#paper');
   const pf = await p.evaluate(() => ({ fields: [].map.call(document.querySelectorAll('#pz-pap [name]'), n => n.name).filter((n, i, a) => a.indexOf(n) === i).sort().join(), blind: (document.querySelector('.pz-blind') || {}).textContent || '', accept: document.getElementById('pzp-file').accept, sec: document.getElementById('paper').textContent, reg: document.getElementById('pz-reg').getBoundingClientRect().height }));
   ok('the paper form asks for the listed fields, says the file must not hold the name, and takes .docx or .pdf', pf.fields === ['kind', '_gotcha', 'email', 'title', 'category', 'track', 'file', 'declaration'].sort().join() && /must not contain your name/.test(pf.blind) && /\.docx/.test(pf.accept) && /\.pdf/.test(pf.accept) && !/\.doc(,|$)/.test(pf.accept) && /3000 to 6000 words/.test(pf.sec) && /1500 to 3000 words/.test(pf.sec) && pf.reg === 0, pf.fields + ' ' + pf.accept);
   const m0 = posts.length; await p.click('#pzp-go'); await p.waitForTimeout(300);
@@ -163,7 +163,7 @@ const norm = s => s.replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, ' ').replace
   const d2 = await p.evaluate(() => { const b = document.getElementById('pzp-done'); return { shown: !b.hidden, title: b.querySelector('.ct-done-title').textContent, text: b.querySelector('.ct-done-text').textContent }; });
   ok('a paper is sent and thanked, under the registration\u2019s reference', posts.length === m0 + 1 && d2.shown && d2.title === 'Your paper has arrived' && (php ? d2.text.includes(ref) : /LRP27-/.test(d2.text)) && /18 February 2027/.test(d2.text), d2);
   if (php) {
-    const stranger = await open('/prize?prizeday=2027-01-25#paper');
+    const stranger = await open('/language-research-prize?prizeday=2027-01-25#paper');
     await stranger.fill('#pzp-email', 'nobody@example.org'); await stranger.fill('#pzp-title', 'T'); await stranger.check('#pz-pap input[name="category"][value="open"]'); await stranger.selectOption('#pzp-track', 'oral'); await stranger.check('#pzp-declare');
     await stranger.setInputFiles('#pzp-file', { name: 'p.docx', mimeType: 'application/octet-stream', buffer: DOCX }); await stranger.click('#pzp-go'); await stranger.waitForTimeout(1500);
     const se = await stranger.textContent('#pzp-err'); ok('under PHP: a paper from an address that never registered is refused in words', /no registration under this email address/.test(se) && /research@/.test(se), se); await stranger.context().close();
@@ -172,24 +172,24 @@ const norm = s => s.replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, ' ').replace
 
   // ── a phone, the dark theme, Kids mode ──
   for (const [d, name] of [['2027-01-10', 'register'], ['2027-01-25', 'paper'], ['2027-02-19', 'finalists']]) {
-    p = await open('/prize?prizeday=' + d, { vp: { width: 390, height: 844 }, phone: true, init: "localStorage.setItem('epoch-theme','dark');" });
+    p = await open('/language-research-prize?prizeday=' + d, { vp: { width: 390, height: 844 }, phone: true, init: "localStorage.setItem('epoch-theme','dark');" });
     const ph = await p.evaluate(() => ({ wide: document.documentElement.scrollWidth - innerWidth, cls: window.__cls, over: [].filter.call(document.querySelectorAll('main *'), n => n.getBoundingClientRect().right > innerWidth + 1 && n.getBoundingClientRect().width > 0).length, small: [].filter.call(document.querySelectorAll('main input:not([type=checkbox]):not([type=radio]):not([type=file]), main select, main textarea'), n => n.getBoundingClientRect().height > 0 && parseFloat(getComputedStyle(n).fontSize) < 16).length }));
     ok('phone, ' + name + ': nothing wider than 390 px, nothing moves, fields are 16 px', ph.wide <= 0 && ph.over === 0 && ph.cls < 0.01 && ph.small === 0, ph);
     await p.screenshot({ path: path.join(out, 'prize-' + name + '-390-dark.png'), fullPage: true }); await p.context().close();
   }
-  p = await open('/prize?prizeday=2027-01-10', { init: "localStorage.setItem('epoch-kids','1');" });
+  p = await open('/language-research-prize?prizeday=2027-01-10', { init: "localStorage.setItem('epoch-kids','1');" });
   const kid = await p.evaluate(() => ({ kids: document.documentElement.getAttribute('data-kids'), text: document.getElementById('main').textContent, wide: document.documentElement.scrollWidth - innerWidth }));
   ok('Kids mode: the page reads as any page, with no prompt to pay and no Discord', kid.kids === '1' && !/Discord|Ko-fi|Support the Institute/i.test(kid.text) && kid.wide <= 0, kid.wide); await p.context().close();
 
   // ── without scripts: both forms stand and post to the handler ──
-  const ctx = await b.newContext({ javaScriptEnabled: false, viewport: { width: 1366, height: 860 } }), q = await ctx.newPage(); await q.goto(base + '/prize', { waitUntil: 'load' });
+  const ctx = await b.newContext({ javaScriptEnabled: false, viewport: { width: 1366, height: 860 } }), q = await ctx.newPage(); await q.goto(base + '/language-research-prize', { waitUntil: 'load' });
   const nojs = await q.evaluate(() => ({ reg: document.getElementById('pz-reg').getBoundingClientRect().height, pap: document.getElementById('pz-pap').getBoundingClientRect().height, guardian: document.getElementById('pzr-guardian').getBoundingClientRect().height, method: document.getElementById('pz-pap').method, action: document.getElementById('pz-pap').getAttribute('action') }));
   ok('without scripts both forms and the guardian\u2019s fields are there, posting to /send.php', nojs.reg > 200 && nojs.pap > 100 && nojs.guardian > 0 && nojs.method === 'post' && nojs.action === '/send.php', nojs); await ctx.close();
 
   // ── the page is registered where a root page must be ──
   const has = (f, re) => re.test(fs.readFileSync(path.join(R, f), 'utf8'));
-  ok('registered: .htaccess, deploy.sh, split-css, the sitemap, the search, llms.txt, the release note', has('.htaccess', /FilesMatch[^\n]*\|prize\|/) && has('scripts/deploy.sh', /\bprize\b/) && has('scripts/split-css.js', /'prize'/) && fs.existsSync(path.join(R, 'css', 'prize.css')) &&
-    has('scripts/build-pages.ps1', /'\/prize'/) && has('llms.txt', /\/prize\b/) && has('scripts/whats-new.tsv', /Language Research Prize 2027 added\t\tLanguage Research Prize 2027\|\/prize\tfeature/) && has('privacy', /id="forms"/) && has('privacy', /28 February 2027/) && has('privacy', /31 May 2027/));
+  ok('registered: .htaccess, deploy.sh, split-css, the sitemap, the search, llms.txt, the release note', has('.htaccess', /FilesMatch[^\n]*\|language-research-prize\|/) && has('scripts/deploy.sh', / language-research-prize\b/) && has('scripts/split-css.js', /'language-research-prize'/) && fs.existsSync(path.join(R, 'css', 'language-research-prize.css')) && has('.htaccess', /RewriteRule \^prize\(-rules\)\?\$ \/language-research-prize\$1 \[R=301,L\]/) && !fs.existsSync(path.join(R, 'prize')) &&
+    has('scripts/build-pages.ps1', /'\/language-research-prize'/) && has('llms.txt', /\/language-research-prize\b/) && has('scripts/whats-new.tsv', /Language Research Prize 2027 added\t\tLanguage Research Prize 2027\|\/language-research-prize\tfeature/) && has('privacy', /id="forms"/) && has('privacy', /28 February 2027/) && has('privacy', /31 May 2027/));
   ok('no script errors', !errs.length, errs.slice(0, 3));
   if (php) { php.kill(); await new Promise(r => setTimeout(r, 300)); }
   await b.close(); srv.close(); console.log(fails ? fails + ' FAILED' : 'all passed'); process.exit(fails ? 1 : 0);

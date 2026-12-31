@@ -1,4 +1,4 @@
-// /prize: the two forms of the Language Research Prize 2027 (the page is written by scripts/tools/make-prize.js, which
+// /language-research-prize: the two forms of the Language Research Prize 2027 (the page is written by scripts/tools/make-prize.js, which
 // stamps this file's ?v=). The page's own inline script has already put today's stage on <main> (pz-s-<stage>), and the
 // stylesheet shows the form that is open; without scripts both forms post straight to /send.php, which decides.
 // Here: the live count of the abstract, the guardian's fields for Young Scholars, the checks before sending, a photo of

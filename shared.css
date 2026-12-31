@@ -7629,7 +7629,7 @@ main.home .tih-year { opacity: 1; }   /* drawn whole: at 0.8 it fell to 3.9:1 on
 .gd-list.is-cut > li:nth-child(n+37) { display: none; }
 @media print { .gd-list.is-cut > li:nth-child(n+37) { display: revert; } }
 /* ── end of Front door ── */
-/* ── Language Research Prize 2027 (/prize: scripts/tools/make-prize.js, prize.js; 31 Dec 2026). The page's inline script
+/* ── Language Research Prize 2027 (/language-research-prize: scripts/tools/make-prize.js, prize.js; 31 Dec 2026). The page's inline script
    puts today's stage on <main> (pz-js pz-s-<stage>) before the first paint, and these rules show the line, the dates'
    marks and the form of that stage; without scripts (no pz-js) both forms show and /send.php decides. The buttons are
    flat: the look's gold with the page's ground for letters, no gradient or shadow (the owner, 31 Dec 2026). ── */

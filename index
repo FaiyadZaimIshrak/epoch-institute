@@ -96,10 +96,10 @@
      every visitor but Kids mode, until the end of 28 February 2027 (UTC). Take this block out after that day. -->
 <div class="home-ask home-event" id="home-event">
 <div class="home-start-banner home-season home-prize" id="home-prize" hidden>
-  <a class="hp-poster" href="/prize"><img src="/images/prize/lrp-2027-960.jpg" width="960" height="503" alt="Poster of the Language Research Prize 2027 by The Epoch Institute: the Shaheed Minar, the Martyrs’ Monument in Dhaka, before a red globe that carries the word for “language” in many languages and scripts, with the Bangla words “Amar Ekushey”." loading="lazy" decoding="async"></a>
+  <a class="hp-poster" href="/language-research-prize"><img src="/images/prize/lrp-2027-960.jpg" width="960" height="503" alt="Poster of the Language Research Prize 2027 by The Epoch Institute: the Shaheed Minar, the Martyrs’ Monument in Dhaka, before a red globe that carries the word for “language” in many languages and scripts, with the Bangla words “Amar Ekushey”." loading="lazy" decoding="async"></a>
   <div class="hp-body">
   <p><b>Language Research Prize 2027.</b> A free international research competition for International Mother Language Day, 21 February 2027.<span class="hp-when" id="hp-when"></span></p>
-  <span class="home-season-links"><a class="hero-cta" href="/prize">Read the notice</a> <a class="hp-fb" href="https://fb.me/e/iFJtcgHMh" target="_blank" rel="noopener">The event on Facebook</a></span>
+  <span class="home-season-links"><a class="hero-cta" href="/language-research-prize">Read the notice</a> <a class="hp-fb" href="https://fb.me/e/iFJtcgHMh" target="_blank" rel="noopener">The event on Facebook</a></span>
   </div>
 </div>
 <script>(function(){var ud=new Date().toISOString().slice(0,10);if(document.documentElement.getAttribute('data-kids')==='1'||ud>'2027-02-28')return;document.getElementById('hp-when').textContent=ud<'2027-01-05'?'Registration opens on 5 January.':ud<='2027-01-20'?'Registration is open until 20 January.':ud<='2027-02-10'?'Full papers are due on 10 February.':ud<='2027-02-21'?'Results on 21 February.':'Results were announced on 21 February.';document.getElementById('home-prize').hidden=false})()</script>

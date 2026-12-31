@@ -5144,7 +5144,7 @@ $HANDP = @(@('World Atlas', '/atlas', 'atlas|map|maps|world map|globe|historical
   @('Faiths Side by Side', '/religions', 'religions compared|compare religions|world religions|faiths side by side|founders of religions|scriptures|holy books|sacred texts'),
   @('How the Institute Works', '/method', 'method|methodology|sources|editorial policy|how we work|fact checking|reliability|ai'),
   @('Corrections', '/corrections', 'corrections|errata|mistakes|errors|fact check'),
-  @('Language Research Prize 2027', '/prize', 'prize|language research prize|research prize|competition|research competition|paper competition|essay competition|mother language day|international mother language day|21 february|ekushey|language movement|linguistics competition|young scholars'),
+  @('Language Research Prize 2027', '/language-research-prize', 'prize|language research prize|research prize|competition|research competition|paper competition|essay competition|mother language day|international mother language day|21 february|ekushey|language movement|linguistics competition|young scholars'),
   @('What the Data Shows', '/findings', 'findings|data findings|statistics|how long do states last|lifespan of states|how long empires last|ibn khaldun data|charts'),
   @('Social Ladders', '/societies/', 'social ladders|social hierarchy|social hierarchies|social classes|social class|social structure|class system|caste system|feudal system|feudal pyramid|born into history|order the ranks'),
   @('Flashcards', '/flashcards', 'flashcards|flash cards|cards|memorise|memorize|revision|revise|spaced repetition'),
@@ -5403,7 +5403,7 @@ if ($LASTEXITCODE) { throw 'Discover: scripts/tools/make-discover.js failed (abo
 foreach ($rlL in (& $songExe "$PSScriptRoot\tools\make-religions.js")) { Say $rlL }
 if ($LASTEXITCODE) { throw 'Faiths Side by Side: scripts/tools/make-religions.js failed (above)' }
 
-# The Language Research Prize 2027 (/prize, and /prize-rules once its text exists): scripts/tools/make-prize.js, from the
+# The Language Research Prize 2027 (/language-research-prize, and /language-research-prize-rules once its text exists): scripts/tools/make-prize.js, from the
 # owner's text in scripts/prize/ and /privacy's head
 foreach ($pzL in (& $songExe "$PSScriptRoot\tools\make-prize.js")) { Say $pzL }
 if ($LASTEXITCODE) { throw 'Language Research Prize: scripts/tools/make-prize.js failed (above)' }
@@ -5430,7 +5430,7 @@ foreach ($kiL in (& $songExe "$PSScriptRoot\tools\make-worlds.js")) { Say $kiL }
 if ($LASTEXITCODE) { throw 'Worlds of History: scripts/tools/make-worlds.js failed (above)' }
 
 # sitemaps: hand-written pages and profiles too (lastmod from their content)
-foreach ($p in @('/', '/discover', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/worlds/', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/', '/myths/', '/mythology/', '/god/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/prize', '/encyclopedia/', '/state/', '/today-in-history/')) {
+foreach ($p in @('/', '/discover', '/about', '/research', '/explore/people', '/explore/places', '/explore/events', '/explore/ideas', '/explore/play', '/worlds/', '/empire/', '/religion/', '/language/', '/culture/', '/movement/', '/government/', '/ideology/', '/work/', '/life/', '/city/', '/battle/', '/fiction/', '/myths/', '/mythology/', '/god/', '/research-series', '/profiles', '/community', '/contributors', '/dataset', '/explorer', '/connections', '/atlas', '/quiz', '/contact', '/start', '/games', '/kids', '/timeline', '/write', '/faiths', '/flashcards', '/race', '/inventions', '/governance', '/compare', '/religions', '/journeys', '/privacy', '/terms', '/method', '/corrections', '/findings', '/support', '/advent', '/now', '/language-research-prize', '/encyclopedia/', '/state/', '/today-in-history/')) {
   $file = if ($p -eq '/') { "$Repo\index" } elseif ($p.EndsWith('/')) { Join-Path $Repo ($p.Trim('/') + '\index') } else { Join-Path $Repo $p.TrimStart('/') }
   [void](Stamp $p ([IO.File]::ReadAllText($file, $U8)))
 }
@@ -5459,7 +5459,7 @@ foreach ($p in $PROF) { $og = '/images/og/' + $p.Substring($p.LastIndexOf('/') +
 foreach ($ey in $ESSAYS) { if ($ey.pic) { $IMGOF['/essays/' + $ey.slug] = $ey.pic } }
 foreach ($so in $SOCS) { $og = Poster ('society-' + $so.slug); if ($og) { $IMGOF['/societies/' + $so.slug] = $og } elseif ($so.pic -and $so.pic.img) { $IMGOF['/societies/' + $so.slug] = $so.pic.img } }
 foreach ($sg in $SONGS) { $og = Poster ('song-' + [string]$sg['slug']); if ($og) { $IMGOF['/songs/' + [string]$sg['slug']] = $og } }
-if (Test-Path "$Repo\images\og\page-prize.jpg") { $IMGOF['/prize'] = '/images/og/page-prize.jpg' }
+if (Test-Path "$Repo\images\og\page-prize.jpg") { $IMGOF['/language-research-prize'] = '/images/og/page-prize.jpg' }
 # the posters of the country, century, day, path and speech pages (1200 px, with their maps and pictures) in the image
 # sitemap too (Nov 2026: Google Images had no image of these pages)
 foreach ($p in @($SMNEW.Keys)) {
