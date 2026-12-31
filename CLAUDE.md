@@ -5270,7 +5270,9 @@ wide screens and lower on phones; the headline "Five thousand years of human his
   they were "plaques" with a three-stop gradient, an inner highlight and a pressed edge, which the owner found
   "AI ish". No gradient on a button again. And no arrow in a button (the owner, 31 Dec 2026, of "Look around →": "too AI ish"): the home page's and /prize's
   buttons carry their words alone (the rule .hero-go a::after is gone, also from the work folder's front-door.css);
-  text links such as "All sections →" keep theirs. The page's own title and description were left.
+  the same day the owner wrote of "All sections →": "the arrow looks so ugly and plain", so the home page has no arrow
+  at all: its text links (.home-section-more, .born-yours a) carry a thin gold underline instead, and the builder's
+  home-map block writes "See this year in the atlas" without one. Other pages keep their arrows until asked. The page's own title and description were left.
 - **The globe that runs through the ages** (home-globe.js?v=3, its address in index's driver; this replaces what
   "Homepage and site search" says of the globe's box, its turn at 1000 CE and its caption):
   - **What it shows:** a disc of about 1,200 px (680 on phones) whose upper part rises from the foot of the top. It

@@ -7495,6 +7495,8 @@ main.empire-page > .empire-nav-row { box-sizing: border-box; max-width: 860px; }
 /* the top */
 .hero-go { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 14px; margin: 22px 0 0; pointer-events: none; }
 .hero-go a { pointer-events: auto; display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border: 1px solid rgba(var(--gold-rgb), 0.5); border-radius: 999px; background: var(--surface); color: var(--gold-light); font-family: var(--font-ui); font-size: 16px; font-weight: 600; text-decoration: none; }
+main.home .home-section-more, main.home .born-yours a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; text-decoration-color: rgba(var(--gold-rgb), 0.5); }
+main.home .home-section-more:hover, main.home .born-yours a:hover { text-decoration-color: currentColor; }
 main.home .home-hero { display: block; position: relative; max-width: none; height: 940px; margin: 0; padding: 104px 24px 0; box-sizing: border-box; text-align: center; overflow: hidden; }
 main.home .home-hero::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 120px; background: linear-gradient(transparent, var(--bg)); z-index: 3; pointer-events: none; }
 main.home .home-hero > .home-hero-text { position: relative; z-index: 4; max-width: 1040px; margin: 0 auto; padding: 0; }
