@@ -7495,8 +7495,6 @@ main.empire-page > .empire-nav-row { box-sizing: border-box; max-width: 860px; }
 /* the top */
 .hero-go { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 14px; margin: 22px 0 0; pointer-events: none; }
 .hero-go a { pointer-events: auto; display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border: 1px solid rgba(var(--gold-rgb), 0.5); border-radius: 999px; background: var(--surface); color: var(--gold-light); font-family: var(--font-ui); font-size: 16px; font-weight: 600; text-decoration: none; }
-.hero-go a::after { content: '\2192'; margin-left: 8px; transition: transform 0.2s; }
-.hero-go a:hover::after { transform: translateX(3px); }
 main.home .home-hero { display: block; position: relative; max-width: none; height: 940px; margin: 0; padding: 104px 24px 0; box-sizing: border-box; text-align: center; overflow: hidden; }
 main.home .home-hero::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 120px; background: linear-gradient(transparent, var(--bg)); z-index: 3; pointer-events: none; }
 main.home .home-hero > .home-hero-text { position: relative; z-index: 4; max-width: 1040px; margin: 0 auto; padding: 0; }
@@ -7552,7 +7550,6 @@ main.home .home-map .hg-cap, html.home-globe-on main.home .home-map .hg-cap { po
 @media (max-width: 480px) {   /* the three ways in on one line */
   .hero-go { flex-wrap: nowrap; gap: 7px; }
   .hero-go a { flex: 0 1 auto; min-width: 0; padding: 0 11px; font-size: 14px; white-space: nowrap; }
-  .hero-go a::after { display: none; }
 }
 /* buttons on this page: flat, the look's gold with the page's ground for letters. Until 31 Dec 2026 they were "plaques": a
    three-stop gold gradient with an inner highlight and a pressed edge, which the owner found "AI ish". No gradient, no

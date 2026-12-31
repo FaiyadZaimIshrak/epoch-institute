@@ -193,7 +193,7 @@ function prizePage() {
     "s=d<'" + DAYS.regFrom + "'?'pre':d<='" + DAYS.regTo + "'?'register':d<='" + DAYS.paperTo + "'?'paper':d<'" + DAYS.talksFrom + "'?'judging':d<='" + DAYS.talksTo + "'?'interviews':d<'" + DAYS.results + "'?'finalists':d==='" + DAYS.results + "'?'results':'over';" +
     "m.className+=' pz-js pz-s-'+s;m.setAttribute('data-stage',s);m.setAttribute('data-day',d)})()</script>";
   const stage = '<div class="pz-now" id="pz-now"><p class="pz-stage" aria-live="polite">' + Object.keys(W.stage).map(k => '<span class="pz-st pz-st-' + k + '">' + W.stage[k] +
-    (W.stageGo[k] ? ' <a class="pz-btn pz-btn-sm" href="#' + (k === 'register' ? 'register' : 'paper') + '">' + W.stageGo[k] + ' <span aria-hidden="true">\u2193</span></a>' : '') + '</span>').join('') + '</p></div>';
+    (W.stageGo[k] ? ' <a class="pz-btn pz-btn-sm" href="#' + (k === 'register' ? 'register' : 'paper') + '">' + W.stageGo[k] + '</a>' : '') + '</span>').join('') + '</p></div>';
   const keep = '<details class="pz-keep"><summary>' + W.keepH + '</summary>' + W.keep.map(p => '<p>' + p + '</p>').join('') + '</details>';
   const t = id => part(id);
   const body = [
@@ -241,9 +241,9 @@ function wording() {
   const php = read('send.php'), plain = h => h.replace(/<[^>]+>/g, '').replace(/&#8217;/g, '\u2019').replace(/&rarr;/g, '\u2192').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
   const HANDLER = [
     ['Registration opens on 5 January 2027.', 'Registration opens on 5 January 2027.'],
-    ['Registration closed on 20 January 2027. Questions: research@the-epoch-institute.org.', 'Registration closed on 20 January 2027.'],
+    ['Registration closed on 20 January 2027. Questions: info@the-epoch-institute.org.', 'Registration closed on 20 January 2027.'],
     ['The paper form opens on 21 January 2027.', 'The paper form opens on 21 January 2027.'],
-    ['Papers were due on 10 February 2027; the form has closed. Questions: research@the-epoch-institute.org.', 'Papers were due on 10 February 2027; the form has closed.'],
+    ['Papers were due on 10 February 2027; the form has closed. Questions: info@the-epoch-institute.org.', 'Papers were due on 10 February 2027; the form has closed.'],
     ['Please fill in: Full name, Email, Country … (the fields that are empty).', "'Please fill in: '"],
     ['Please choose a category.', 'Please choose a category.'], ['Please choose a track.', 'Please choose a track.'],
     ['Please tick the declaration that the work is your own.', 'Please tick the declaration that the work is your own.'],

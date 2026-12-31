@@ -99,7 +99,7 @@
   <a class="hp-poster" href="/prize"><img src="/images/prize/lrp-2027-960.jpg" width="960" height="503" alt="Poster of the Language Research Prize 2027 by The Epoch Institute: the Shaheed Minar, the Martyrs’ Monument in Dhaka, before a red globe that carries the word for “language” in many languages and scripts, with the Bangla words “Amar Ekushey”." loading="lazy" decoding="async"></a>
   <div class="hp-body">
   <p><b>Language Research Prize 2027.</b> A free international research competition for International Mother Language Day, 21 February 2027.<span class="hp-when" id="hp-when"></span></p>
-  <span class="home-season-links"><a class="hero-cta" href="/prize">Read the notice &rarr;</a> <a class="hp-fb" href="https://fb.me/e/iFJtcgHMh" target="_blank" rel="noopener">The event on Facebook</a></span>
+  <span class="home-season-links"><a class="hero-cta" href="/prize">Read the notice</a> <a class="hp-fb" href="https://fb.me/e/iFJtcgHMh" target="_blank" rel="noopener">The event on Facebook</a></span>
   </div>
 </div>
 <script>(function(){var ud=new Date().toISOString().slice(0,10);if(document.documentElement.getAttribute('data-kids')==='1'||ud>'2027-02-28')return;document.getElementById('hp-when').textContent=ud<'2027-01-05'?'Registration opens on 5 January.':ud<='2027-01-20'?'Registration is open until 20 January.':ud<='2027-02-10'?'Full papers are due on 10 February.':ud<='2027-02-21'?'Results on 21 February.':'Results were announced on 21 February.';document.getElementById('home-prize').hidden=false})()</script>
@@ -173,10 +173,10 @@
         <a class="home-section-more" href="/games">All games &rarr;</a>
       </div>
       <div class="home-challenges-row">
-        <a class="home-daily-ten" id="home-daily-ten" href="/games#first-daily"><b>The Daily Ten</b><span class="hdt-d">Ten pairs, the same for everyone today: which came first?</span><span class="hdt-go">Play &rarr;</span></a>
-        <a class="home-daily-ten home-conn" id="home-conn" href="/games#conn"><b>History Connections</b><span class="hdt-d">Sixteen names from history, four groups of four.</span><span class="hdt-go">Play &rarr;</span></a>
-        <a class="home-daily-ten home-conn" id="home-truth" href="/games#truth"><b>True or False?</b><span class="hdt-d">Five claims about the past: which are true and which are myths?</span><span class="hdt-go">Play &rarr;</span></a>
-        <a class="home-daily-ten home-conn" id="home-said" href="/games#said"><b>Who Said It?</b><span class="hdt-d">Five quotations from history: who said each one?</span><span class="hdt-go">Play &rarr;</span></a>
+        <a class="home-daily-ten" id="home-daily-ten" href="/games#first-daily"><b>The Daily Ten</b><span class="hdt-d">Ten pairs, the same for everyone today: which came first?</span><span class="hdt-go">Play</span></a>
+        <a class="home-daily-ten home-conn" id="home-conn" href="/games#conn"><b>History Connections</b><span class="hdt-d">Sixteen names from history, four groups of four.</span><span class="hdt-go">Play</span></a>
+        <a class="home-daily-ten home-conn" id="home-truth" href="/games#truth"><b>True or False?</b><span class="hdt-d">Five claims about the past: which are true and which are myths?</span><span class="hdt-go">Play</span></a>
+        <a class="home-daily-ten home-conn" id="home-said" href="/games#said"><b>Who Said It?</b><span class="hdt-d">Five quotations from history: who said each one?</span><span class="hdt-go">Play</span></a>
       </div>
       <p class="home-note"><a href="/past-games">Missed a day? Earlier puzzles &rarr;</a></p>
     </div>
@@ -220,7 +220,7 @@
   deal(); window.addEventListener('epoch:prefs', deal); window.addEventListener('epoch:kids', deal);
 })();</script>
 <!-- /build:home-discover -->
-  <a class="home-dc-go" href="/discover">Browse the whole picture wall &rarr;</a>
+  <a class="home-dc-go" href="/discover">Browse the whole picture wall</a>
 </section>
 
 <!-- One box at a time (front-door round, 21 Dec 2026). A first-time visitor gets the welcome (a tour, two questions, or
@@ -236,11 +236,11 @@
 <div class="home-start-banner home-season home-newyear" id="home-newyear" hidden>
   <p class="ny-h">Happy New Year<span id="ny-year"></span></p>
   <p>How the year has turned in history: Hogmanay and Auld Lang Syne in Scotland, Ōmisoka in Japan, and the calendars that count the days.</p>
-  <span class="home-season-links"><a class="hero-cta" href="/today-in-history/january-1">1 January in history &rarr;</a><a href="/today-in-history/december-31">31 December</a><a href="/encyclopedia/hogmanay">Hogmanay</a><a href="/songs/auld-lang-syne">Auld Lang Syne</a><a href="/encyclopedia/omisoka">Ōmisoka</a><a href="/encyclopedia/gregorian-calendar">The Gregorian calendar</a></span>
+  <span class="home-season-links"><a class="hero-cta" href="/today-in-history/january-1">1 January in history</a><a href="/today-in-history/december-31">31 December</a><a href="/encyclopedia/hogmanay">Hogmanay</a><a href="/songs/auld-lang-syne">Auld Lang Syne</a><a href="/encyclopedia/omisoka">Ōmisoka</a><a href="/encyclopedia/gregorian-calendar">The Gregorian calendar</a></span>
 </div>
 <div class="home-start-banner home-season" id="home-season" hidden>
   <p><b>The season in history.</b> How the world has marked the darkest days, from Saturnalia and Yule to Dongzhi and Yalda Night; what was done on Christmas Day through the centuries; and thirty carols with their stories.</p>
-  <span class="home-season-links"><a class="hero-cta" href="/today-in-history/december">December in history &rarr;</a><a href="/essays/midwinter">Midwinter</a><a href="/essays/christmas-day-in-history">Christmas Day in history</a><a href="/paths/the-story-of-christmas">The story of Christmas</a><a href="/advent">Advent calendar</a><a href="/kids#t-winter">For children</a></span>
+  <span class="home-season-links"><a class="hero-cta" href="/today-in-history/december">December in history</a><a href="/essays/midwinter">Midwinter</a><a href="/essays/christmas-day-in-history">Christmas Day in history</a><a href="/paths/the-story-of-christmas">The story of Christmas</a><a href="/advent">Advent calendar</a><a href="/kids#t-winter">For children</a></span>
 </div>
 </div>
 <script>(function(){var g=function(k){try{return localStorage.getItem(k)}catch(e){return null}},id=function(i){return document.getElementById(i)},d=new Date(),m=d.getMonth(),n=d.getDate(),um=d.getUTCMonth(),rec=[];try{rec=JSON.parse(g('epoch-recent')||'[]')||[]}catch(e){}
@@ -485,8 +485,8 @@ initNav('home');
   var day = Math.floor(Date.now() / 864e5), t = g['daily-' + day], sk = g['daily-streak'];
   if (t && t.m && t.m.length >= 10) {
     a.querySelector('.hdt-d').textContent = 'You scored ' + (t.m.match(/1/g) || []).length + ' of 10 today' + (sk && sk.n > 1 && sk.last === day ? ', ' + sk.n + ' days in a row' : '') + '. A new ten tomorrow.';
-    a.querySelector('.hdt-go').innerHTML = 'Your squares &rarr;';
-  } else if (t && t.m) a.querySelector('.hdt-go').innerHTML = 'Carry on: ' + t.m.length + ' of 10 &rarr;';
+    a.querySelector('.hdt-go').innerHTML = 'Your squares';
+  } else if (t && t.m) a.querySelector('.hdt-go').innerHTML = 'Carry on: ' + t.m.length + ' of 10';
 })();
 
 // ── History Connections' card: today's puzzle number, and the result once played (games.js: conn-<number>, conn-streak) ──
@@ -498,8 +498,8 @@ initNav('home');
   if (t && t.done) {
     var won = t.s && t.s.length === 4;
     a.querySelector('.hdt-d').textContent = (won ? 'Solved today' + (t.m ? ' with ' + t.m + (t.m === 1 ? ' mistake' : ' mistakes') : ' without a mistake') : 'Out of guesses today, ' + (t.s ? t.s.length : 0) + ' of 4 groups') + (sk && sk.n > 1 && sk.last === day ? ', ' + sk.n + ' days in a row' : '') + '. A new puzzle tomorrow.';
-    a.querySelector('.hdt-go').innerHTML = 'See the groups &rarr;';
-  } else if (t && t.s && t.s.length) a.querySelector('.hdt-go').innerHTML = 'Carry on: ' + t.s.length + ' of 4 groups &rarr;';
+    a.querySelector('.hdt-go').innerHTML = 'See the groups';
+  } else if (t && t.s && t.s.length) a.querySelector('.hdt-go').innerHTML = 'Carry on: ' + t.s.length + ' of 4 groups';
 })();
 
 // ── True or False?'s card: today's number, and the score once played (games.js: truth-<number>, truth-k<number> in Kids mode) ──
@@ -508,7 +508,7 @@ initNav('home');
   var g = {}; try { g = JSON.parse(localStorage.getItem('epoch-games') || '{}') || {}; } catch (e) {}
   var kids = document.documentElement.getAttribute('data-kids') === '1', num = Math.max(1, Math.floor(Date.now() / 864e5) - Math.floor(Date.UTC(2026, 11, 12) / 864e5) + 1), t = g['truth-' + (kids ? 'k' : '') + num];
   a.querySelector('b').textContent = 'True or False? #' + num;
-  if (t && t.m && t.m.length >= 5) { var n = (t.m.match(/1/g) || []).length; a.querySelector('.hdt-d').textContent = 'Today: ' + n + ' of 5 right.'; a.querySelector('.hdt-go').textContent = 'Review →'; a.classList.add('is-done'); }
+  if (t && t.m && t.m.length >= 5) { var n = (t.m.match(/1/g) || []).length; a.querySelector('.hdt-d').textContent = 'Today: ' + n + ' of 5 right.'; a.querySelector('.hdt-go').textContent = 'Review'; a.classList.add('is-done'); }
 })();
 
 // ── The History Crossword's card: today's number, and the result once finished (games.js: cw-<number>, cw-streak) ──
@@ -521,8 +521,8 @@ initNav('home');
   if (t && t.done) {
     var help = t.r ? t.r + (t.r === 1 ? ' reveal' : ' reveals') : t.c ? t.c + (t.c === 1 ? ' check' : ' checks') : 'no help';
     a.querySelector('.hdt-d').textContent = (t.gave ? 'You showed the answers today' : 'Solved today' + (kids ? '' : ' in ' + Math.floor((t.t || 0) / 60) + ':' + ('0' + (t.t || 0) % 60).slice(-2)) + ', ' + help + (sk && sk.n > 1 && sk.last === day ? ', ' + sk.n + ' days in a row' : '')) + '. A new crossword tomorrow.';
-    a.querySelector('.hdt-go').innerHTML = 'See the answers &rarr;';
-  } else if (t && t.g && /[A-Z]/.test(t.g)) a.querySelector('.hdt-go').innerHTML = 'Carry on &rarr;';
+    a.querySelector('.hdt-go').innerHTML = 'See the answers';
+  } else if (t && t.g && /[A-Z]/.test(t.g)) a.querySelector('.hdt-go').innerHTML = 'Carry on';
 })();
 
 // ── Who Said It?'s card: today's number, and the score once played (games.js: said-<number>, said-streak) ──
@@ -533,8 +533,8 @@ initNav('home');
   a.querySelector('b').textContent = 'Who Said It? #' + num;
   if (t && t.done) {
     a.querySelector('.hdt-d').textContent = 'You knew ' + (String(t.m).match(/1/g) || []).length + ' of 5 today' + (sk && sk.n > 1 && sk.last === day ? ', ' + sk.n + ' days in a row' : '') + '. Five new quotations tomorrow.';
-    a.querySelector('.hdt-go').innerHTML = 'See who said them &rarr;';
-  } else if (t && t.m) a.querySelector('.hdt-go').innerHTML = 'Carry on: ' + String(t.m).length + ' of 5 &rarr;';
+    a.querySelector('.hdt-go').innerHTML = 'See who said them';
+  } else if (t && t.m) a.querySelector('.hdt-go').innerHTML = 'Carry on: ' + String(t.m).length + ' of 5';
 })();
 
 // ── First visit and returning readers: the /start invitation, and "continue where you left off" ──

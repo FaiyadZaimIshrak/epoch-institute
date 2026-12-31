@@ -5268,7 +5268,9 @@ wide screens and lower on phones; the headline "Five thousand years of human his
   The page's titles are one face (the text face, sentence case), centred under a short gold rule. Buttons on this page
   are flat gold (background var(--gold), letters var(--bg), a lighter gold on hover; not in Kids mode): until 31 Dec 2026
   they were "plaques" with a three-stop gradient, an inner highlight and a pressed edge, which the owner found
-  "AI ish". No gradient on a button again. The page's own title and description were left.
+  "AI ish". No gradient on a button again. And no arrow in a button (the owner, 31 Dec 2026, of "Look around →": "too AI ish"): the home page's and /prize's
+  buttons carry their words alone (the rule .hero-go a::after is gone, also from the work folder's front-door.css);
+  text links such as "All sections →" keep theirs. The page's own title and description were left.
 - **The globe that runs through the ages** (home-globe.js?v=3, its address in index's driver; this replaces what
   "Homepage and site search" says of the globe's box, its turn at 1000 CE and its caption):
   - **What it shows:** a disc of about 1,200 px (680 on phones) whose upper part rises from the foot of the top. It
@@ -5529,6 +5531,9 @@ locally and said yes." **The paper deadline shown anywhere is 10 February 2027; 
   text the owner pastes (not received on 31 Dec: the page does not exist and nothing links it).
 - **The text:** scripts/prize/prize-2027.html, the owner's words only marked up ("== id | Heading" starts a section).
   Never reword it; a change comes from the owner. The "Website:" line and the hashtags of the social post are left out.
+  "Write to us" opens with the owner's later line (31 Dec: "Participants can mail info@the-epoch-institute.org for
+  questions and further info"): "Questions and further information: info@…"; a closed form's refusal names info@ too.
+  Entries, changes and withdrawals stay with research@.
   On seeing the preview the owner added one line, "prizes to be announced on 5 January": it stands under the Prizes
   list as "Prizes to be announced on 5 January 2027." (the year is the page's own style). The cash amounts come then.
   Every line the editor wrote around it (labels, hints, the declaration, the guardian's consent, stage lines, messages,

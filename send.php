@@ -368,7 +368,7 @@ $isPrize = isset(PRIZE[$kind]);
 if ($isPrize) {
   [$opens, $closes, $early, $late] = PRIZE[$kind]; $today = prize_day();
   if ($today < $opens) { $logLine('refused: not open'); done(403, $early); }
-  if ($today > $closes) { $logLine('refused: closed'); done(403, $late . ' Questions: research@' . DOMAIN . '.'); }
+  if ($today > $closes) { $logLine('refused: closed'); done(403, $late . ' Questions: info@' . DOMAIN . '.'); }
 }
 $v = []; $missing = []; $errors = [];
 foreach (FIELDS[$kind] as $f => [$name, $required, $max, $lines]) {
