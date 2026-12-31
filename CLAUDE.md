@@ -5573,15 +5573,16 @@ locally and said yes." **The paper deadline shown anywhere is 10 February 2027; 
   - Under EPOCH_MAIL_TEST only, the day may be named by the field `_prizeday` or EPOCH_PRIZE_DAY.
 - **The days stand in three places that must agree:** send.php PRIZE, make-prize.js DAYS, and the home page's inline
   script. scripts/tests/prize-mail.js checks it.
-- **Home page:** a fourth box of #home-ask, #home-prize (static markup; the same inline script, `pz`): the event's
-  poster (a.hp-poster to /prize; the 960 px copy, lazy, its size given), the notice with a second line by the day
-  (#hp-when), "Read the notice" and "The event on Facebook" (a.hp-fb, https://fb.me/e/iFJtcgHMh, a new tab). It shows
-  to EVERY visitor but Kids mode until the end of 21 February 2027 (UTC); a first-time visitor gets the welcome above
-  it as well; the New Year greeting and the season box wait until it is gone (so the greeting of 1 January 2027 is
-  not shown this once; the look and the fireworks are). The first version showed it to returning readers only, as the
-  owner had chosen; on seeing the preview they wrote "keep an event poster and link on the homepage" with the event's
-  link: a first-time browser, as theirs was at the preview, had seen no notice at all. After 21 February take the
-  box and `pz` out of index.
+- **Home page:** #home-event (a div.home-ask.home-event right under the top, before "Continue where you left off")
+  holds #home-prize: the event's poster (a.hp-poster to /prize; the 960 px copy, lazy, its size given), the notice with
+  a second line by the day (#hp-when), "Read the notice" and "The event on Facebook" (a.hp-fb,
+  https://fb.me/e/iFJtcgHMh, a new tab). Its own inline script stands right after the box, so it is shown before the
+  first paint and nothing moves (a box near the top must never be shown by a script further down the page). It shows
+  to EVERY visitor but Kids mode until the end of 21 February 2027 (UTC). The slot lower down (#home-ask: welcome, New
+  Year, season, one at a time) is exactly as it was before the prize. How it got there: first a fourth box of the
+  slot for returning readers only (the owner's choice); on seeing the preview they wrote "keep an event poster and
+  link on the homepage" (a first-time browser had seen no notice at all), and after the deploy "bring the event a bit
+  more above.. so that people notice". After 21 February take #home-event and its script out of index.
 - **Menu and links:** About: "Language Research Prize" where Newsletter stood (NEW_UNTIL to 22 Feb 2027); the sign-up
   form stays in every page's footer and on the home page. A menu or FOOT_MORE address starting "/#" is never drawn in
   the footer's columns (footCol filters it), and naming '#newsletter-section' in shared-nav.js had kept that id's rules
@@ -5593,8 +5594,8 @@ locally and said yes." **The paper deadline shown anywhere is 10 February 2027; 
   hourly mail limit.
 - **Tests:** scripts/tests/prize.js (the text word for word against the source, every stage, both forms, refusals,
   the menu, a phone, no shift; with EPOCH_PHP the forms go to the real handler), prize-mail.js (the handler under PHP
-  7.4 and 8.3: 32 checks; needs EPOCH_PHP like mail), front-door.js (the notice by visitor and day), new-year.js (its
-  greeting checks moved to the winter of 2027-28). findings.js had expected "findings" to be the LAST name of the
+  7.4 and 8.3: 32 checks; needs EPOCH_PHP like mail), front-door.js (the notice's place, its line by the day, visitor, Kids
+  mode and a phone). findings.js had expected "findings" to be the LAST name of the
   .htaccess and deploy.sh lists and failed when prize joined them: a test of a register never assumes its place.
 - **Not done, and the owner's:** the rules page (their text); approval of the drafted wording and of the limits; the
   DOIs the text promises (none arranged); cash amounts (the text gives none); deleting the ID copies from research@ by

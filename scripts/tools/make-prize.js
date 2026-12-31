@@ -276,7 +276,7 @@ function wording() {
     ['Sending another file while the form is open, until the end of 10 February 2027 (UTC), replaces this one. / What happens next: the three dates from the interviews on, and the same closing lines.', 'Sending another file while the form is open, until the end of 10 February 2027 (UTC), replaces this one.'],
   ];
   for (const [, needle] of MAILS) if (!php.includes(needle)) throw new Error('the wording list names a line of the confirmation email that send.php no longer has: ' + needle);
-  const home = read('index'), hp = /<div class="home-start-banner home-season home-prize"[\s\S]*?(?=<div class="home-start-banner home-season home-newyear")/.exec(home), whens = [...home.matchAll(/'((?:Registration|Full papers|Results)[^']*\.)'/g)].map(m => m[1]);
+  const home = read('index'), hp = /<div class="home-start-banner home-season home-prize"[\s\S]*?<\/div>\n<\/div>/.exec(home), whens = [...home.matchAll(/'((?:Registration|Full papers|Results)[^']*\.)'/g)].map(m => m[1]);
   const nav = /\['prize', '\/prize', '([^']+)', '([^']+)'\]/.exec(read('shared-nav.js')), priv = read('privacy');
   const pf = /<p id="prize-forms">[\s\S]*?<\/ul>/.exec(priv), kids = /<h2 class="ref-sec-title">Children<\/h2>([\s\S]*?)<\/section>/.exec(priv);
   const note = read('scripts/whats-new.tsv').split('\n').find(l => /\|\/prize\t/.test(l));
@@ -289,7 +289,7 @@ function wording() {
   add('Messages when a field is wrong (shown by the page)', Object.values(W.err).concat([W.sending]));
   add('Messages from the mail handler (send.php), when it sends a form back', HANDLER.map(h => h[0]));
   add('The automatic email to the entrant (from research@; fixed words, with a made-up reference here)', MAILS.map(m => m[0]));
-  add('Home page notice, with the poster (every visitor but Kids mode, until the end of 21 February 2027)', hp ? [plain(hp[0].replace(/<span class="hp-when"[^>]*><\/span>/, '').replace(/<span class="home-season-links">[\s\S]*$/, '')), 'Second line, by the day: ' + whens.join(' / '), 'Button: ' + plain((/<a class="hero-cta"[^>]*>([\s\S]*?)<\/a>/.exec(hp[0]) || [])[1] || ''), 'Link (to ' + ((/<a class="hp-fb" href="([^"]+)"/.exec(hp[0]) || [])[1] || '?') + '): ' + plain((/<a class="hp-fb"[^>]*>([\s\S]*?)<\/a>/.exec(hp[0]) || [])[1] || '')] : ['(not in index yet)']);
+  add('Home page notice, with the poster, right under the top of the page (every visitor but Kids mode, until the end of 21 February 2027)', hp ? [plain(hp[0].replace(/<span class="hp-when"[^>]*><\/span>/, '').replace(/<span class="home-season-links">[\s\S]*$/, '')), 'Second line, by the day: ' + whens.join(' / '), 'Button: ' + plain((/<a class="hero-cta"[^>]*>([\s\S]*?)<\/a>/.exec(hp[0]) || [])[1] || ''), 'Link (to ' + ((/<a class="hp-fb" href="([^"]+)"/.exec(hp[0]) || [])[1] || '?') + '): ' + plain((/<a class="hp-fb"[^>]*>([\s\S]*?)<\/a>/.exec(hp[0]) || [])[1] || '')] : ['(not in index yet)']);
   add('Menu (About), site search and What\u2019s New', [nav ? nav[1] + ': ' + nav[2] : '(not in the menu yet)', 'Search row: ' + W.title, note ? 'Release note: ' + note.split('\t')[1] : '(no release note yet)']);
   add('Privacy page: under \u201cWhat you send us\u201d', pf ? pf[0].split(/<\/p>|<\/li>/).map(plain).filter(Boolean) : ['(not in /privacy yet)']);
   add('Privacy page: \u201cChildren\u201d', kids ? [plain(kids[1])] : ['(not found)']);

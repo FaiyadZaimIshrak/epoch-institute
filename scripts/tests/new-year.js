@@ -21,12 +21,12 @@ const clock = d => "Date = class extends Date { constructor(...a) { if (a.length
     year: (document.getElementById('ny-year') || {}).textContent }));
 
   // 31 December, late evening, nothing stored: the New Year look, fireworks, and the home page's line for the coming year
-  let p = await page(clock('2027-12-31T22:30:00') + "localStorage.setItem('epoch-theme','dark')");
+  let p = await page(clock('2026-12-31T22:30:00') + "localStorage.setItem('epoch-theme','dark')");
   await p.goto(base + '/', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(2500);
   let s = await get(p);
   ok('31 December: the New Year look', s.skin === 'newyear' && s.bg === '#0a0915', s);
   ok('fireworks run', s.fw, s);
-  ok('the home page wishes a happy 2028', s.ny === false && s.year === ' 2028', s);
+  ok('the home page wishes a happy 2027', s.ny === false && s.year === ' 2027', s);
   await p.screenshot({ path: path.join(out, 'newyear-home-dark.png') });
   await p.click('#theme-toggle');
   ok('the panel offers the fireworks switch', await p.isVisible('#look-fw'));
@@ -42,28 +42,24 @@ const clock = d => "Date = class extends Date { constructor(...a) { if (a.length
   await p.waitForTimeout(1200); await p.screenshot({ path: path.join(out, 'newyear-entry-light.png') });
   await p.context().close();
 
-  // this winter (to 21 February 2027) the Language Research Prize's notice stands in the greeting's place; the look is still the New Year's
-  p = await page(clock('2026-12-31T22:30:00')); await p.goto(base + '/', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(800); s = await get(p);
-  ok('31 December 2026: the New Year look, and the prize notice in the greeting\'s place', s.skin === 'newyear' && s.ny === true && await p.evaluate(() => document.getElementById('home-prize').hidden === false), s); await p.context().close();
-
   // 2 January: still New Year (the coming year is this year now); 3 January: winter again; 30 December: winter
-  for (const [d, want, line] of [['2028-01-02T09:00:00', 'newyear', ' 2028'], ['2028-01-03T09:00:00', 'winter', null], ['2027-12-30T23:30:00', 'winter', null]]) {
+  for (const [d, want, line] of [['2027-01-02T09:00:00', 'newyear', ' 2027'], ['2027-01-03T09:00:00', 'winter', null], ['2026-12-30T23:30:00', 'winter', null]]) {
     p = await page(clock(d)); await p.goto(base + '/', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(800); s = await get(p);
     ok(d.slice(0, 10) + ': ' + want, s.skin === want && (line ? s.ny === false && s.year === line : s.ny === true) && !(want !== 'newyear' && s.fw), s);
     await p.context().close();
   }
   // a stored look wins over the season
-  p = await page(clock('2028-01-01T12:00:00') + "localStorage.setItem('epoch-skin','marble')");
+  p = await page(clock('2027-01-01T12:00:00') + "localStorage.setItem('epoch-skin','marble')");
   await p.goto(base + '/encyclopedia/hogmanay', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(700); s = await get(p);
   ok('a stored look wins on 1 January', s.skin === 'marble' && !s.fw, s);
   await p.context().close();
   // reduced motion: the look, no fireworks
-  p = await page(clock('2028-01-01T12:00:00'), { reducedMotion: 'reduce' });
+  p = await page(clock('2027-01-01T12:00:00'), { reducedMotion: 'reduce' });
   await p.goto(base + '/encyclopedia/hogmanay', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(700); s = await get(p);
   ok('reduced motion: the look without fireworks', s.skin === 'newyear' && !s.fw, s);
   await p.context().close();
   // a phone
-  p = await page(clock('2027-12-31T23:50:00'), { viewport: { width: 390, height: 800 }, isMobile: true, hasTouch: true });
+  p = await page(clock('2026-12-31T23:50:00'), { viewport: { width: 390, height: 800 }, isMobile: true, hasTouch: true });
   await p.goto(base + '/', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(1500);
   ok('phone: nothing wider than the screen', await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   await p.screenshot({ path: path.join(out, 'newyear-home-phone.png') });
