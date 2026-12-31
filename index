@@ -220,8 +220,11 @@
   <button type="button" class="home-banner-x" id="home-start-x" data-welcome="skip" aria-label="Skip the welcome">&#10005;</button>
 </div>
 <div class="home-start-banner home-season home-prize" id="home-prize" hidden>
+  <a class="hp-poster" href="/prize"><img src="/images/prize/lrp-2027-960.jpg" width="960" height="503" alt="Poster of the Language Research Prize 2027 by The Epoch Institute: the Shaheed Minar, the Martyrs’ Monument in Dhaka, before a red globe that carries the word for “language” in many languages and scripts, with the Bangla words “Amar Ekushey”." loading="lazy" decoding="async"></a>
+  <div class="hp-body">
   <p><b>Language Research Prize 2027.</b> A free international research competition for International Mother Language Day, 21 February 2027.<span class="hp-when" id="hp-when"></span></p>
-  <span class="home-season-links"><a class="hero-cta" href="/prize">Read the notice &rarr;</a></span>
+  <span class="home-season-links"><a class="hero-cta" href="/prize">Read the notice &rarr;</a> <a class="hp-fb" href="https://fb.me/e/iFJtcgHMh" target="_blank" rel="noopener">The event on Facebook</a></span>
+  </div>
 </div>
 <div class="home-start-banner home-season home-newyear" id="home-newyear" hidden>
   <p class="ny-h">Happy New Year<span id="ny-year"></span></p>
@@ -234,8 +237,9 @@
 </div>
 </div>
 <script>(function(){var g=function(k){try{return localStorage.getItem(k)}catch(e){return null}},id=function(i){return document.getElementById(i)},d=new Date(),m=d.getMonth(),n=d.getDate(),um=d.getUTCMonth(),ud=d.toISOString().slice(0,10),kid=document.documentElement.getAttribute('data-kids')==='1',rec=[];try{rec=JSON.parse(g('epoch-recent')||'[]')||[]}catch(e){}
+var pz=!kid&&ud<='2027-02-21';if(pz){id('hp-when').textContent=ud<'2027-01-05'?'Registration opens on 5 January.':ud<='2027-01-20'?'Registration is open until 20 January.':ud<='2027-02-10'?'Full papers are due on 10 February.':'Results on 21 February.';id('home-prize').hidden=false}
 if(document.documentElement.getAttribute('data-kids')!=='1'&&!g('epoch-start-seen')&&!g('epoch-welcome')&&!g('epoch-reader-type')&&!(rec.length>=2)&&!g('epoch-path')){id('home-start-banner').hidden=false;id('home-start-x').addEventListener('click',function(){try{localStorage.setItem('epoch-start-seen','1')}catch(e){}id('home-start-banner').hidden=true})}
-else if(!kid&&ud<='2027-02-21'){id('hp-when').textContent=ud<'2027-01-05'?'Registration opens on 5 January.':ud<='2027-01-20'?'Registration is open until 20 January.':ud<='2027-02-10'?'Full papers are due on 10 February.':'Results on 21 February.';id('home-prize').hidden=false}
+else if(pz){}
 else if((m===11&&n===31)||(m===0&&n<3)){id('ny-year').textContent=' '+(m===11?d.getFullYear()+1:d.getFullYear());id('home-newyear').hidden=false}
 else if(um===11||(um===0&&d.getUTCDate()<7))id('home-season').hidden=false})()</script>
 <!-- The Institute on Discord (12 Dec 2026): one invite card, below the day's content and the pictures (the globe fills the

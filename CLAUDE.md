@@ -5573,10 +5573,15 @@ locally and said yes." **The paper deadline shown anywhere is 10 February 2027; 
   - Under EPOCH_MAIL_TEST only, the day may be named by the field `_prizeday` or EPOCH_PRIZE_DAY.
 - **The days stand in three places that must agree:** send.php PRIZE, make-prize.js DAYS, and the home page's inline
   script. scripts/tests/prize-mail.js checks it.
-- **Home page:** a fourth box of #home-ask, #home-prize (static markup; the same inline script): first-time visitors
-  get the welcome; everyone else, not in Kids mode, the notice until the end of 21 February 2027 (UTC), with a second
-  line by the day (#hp-when); after that the New Year greeting and the season box as before. So the greeting of
-  1 January 2027 is not shown to returning readers this once (the look and the fireworks are).
+- **Home page:** a fourth box of #home-ask, #home-prize (static markup; the same inline script, `pz`): the event's
+  poster (a.hp-poster to /prize; the 960 px copy, lazy, its size given), the notice with a second line by the day
+  (#hp-when), "Read the notice" and "The event on Facebook" (a.hp-fb, https://fb.me/e/iFJtcgHMh, a new tab). It shows
+  to EVERY visitor but Kids mode until the end of 21 February 2027 (UTC); a first-time visitor gets the welcome above
+  it as well; the New Year greeting and the season box wait until it is gone (so the greeting of 1 January 2027 is
+  not shown this once; the look and the fireworks are). The first version showed it to returning readers only, as the
+  owner had chosen; on seeing the preview they wrote "keep an event poster and link on the homepage" with the event's
+  link: a first-time browser, as theirs was at the preview, had seen no notice at all. After 21 February take the
+  box and `pz` out of index.
 - **Menu and links:** About: "Language Research Prize" where Newsletter stood (NEW_UNTIL to 22 Feb 2027); the sign-up
   form stays in every page's footer and on the home page. A menu or FOOT_MORE address starting "/#" is never drawn in
   the footer's columns (footCol filters it), and naming '#newsletter-section' in shared-nav.js had kept that id's rules

@@ -7708,8 +7708,15 @@ main.home .tih-year { opacity: 1; }   /* drawn whole: at 0.8 it fell to 3.9:1 on
   .pz-btn-sm { display: flex; width: max-content; margin: 10px 0 0; }
 }
 @media print { .pz-enter, .pz-now { display: none; } }
-/* the home page's notice of it (index #home-prize: the fourth of the boxes of which one shows) */
-.home-prize { align-items: center; }
+/* the home page's notice of it (index #home-prize, in the place of the boxes of which one shows: the poster, the notice and the Facebook event) */
+.home-prize { align-items: center; gap: 18px 30px; padding: 18px; }
+.home-prize .hp-poster { flex: 0 1 440px; min-width: 0; display: block; border-radius: 12px; overflow: hidden; line-height: 0; }
+.home-prize .hp-poster img { display: block; width: 100%; height: auto; }
+.home-prize .hp-body { flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.home-prize .hp-body p { flex: 0 0 auto; font-size: 18.5px; line-height: 1.5; }
+.home-prize .home-season-links { flex: 0 0 auto; }
+.home-ask > .home-start-banner:not([hidden]) + .home-prize { margin-top: 22px; }
+@media (max-width: 760px) { .home-prize .hp-poster { flex-basis: 100%; } }
 .home-prize .hp-when { display: block; font-family: var(--font-ui); font-size: 14.5px; color: var(--muted); margin-top: 3px; }
 /* ── end of Language Research Prize ── */
 
