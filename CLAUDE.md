@@ -5578,11 +5578,12 @@ locally and said yes." **The paper deadline shown anywhere is 10 February 2027; 
   a second line by the day (#hp-when), "Read the notice" and "The event on Facebook" (a.hp-fb,
   https://fb.me/e/iFJtcgHMh, a new tab). Its own inline script stands right after the box, so it is shown before the
   first paint and nothing moves (a box near the top must never be shown by a script further down the page). It shows
-  to EVERY visitor but Kids mode until the end of 21 February 2027 (UTC). The slot lower down (#home-ask: welcome, New
+  to EVERY visitor but Kids mode until the end of 28 February 2027 (UTC; the owner, 31 Dec: "The event block will hide
+  itself after 28 Feb"; from 22 February its line reads "Results were announced on 21 February."). The slot lower down (#home-ask: welcome, New
   Year, season, one at a time) is exactly as it was before the prize. How it got there: first a fourth box of the
   slot for returning readers only (the owner's choice); on seeing the preview they wrote "keep an event poster and
   link on the homepage" (a first-time browser had seen no notice at all), and after the deploy "bring the event a bit
-  more above.. so that people notice". After 21 February take #home-event and its script out of index.
+  more above.. so that people notice". After 28 February take #home-event and its script out of index.
 - **Menu and links:** About: "Language Research Prize" where Newsletter stood (NEW_UNTIL to 22 Feb 2027); the sign-up
   form stays in every page's footer and on the home page. A menu or FOOT_MORE address starting "/#" is never drawn in
   the footer's columns (footCol filters it), and naming '#newsletter-section' in shared-nav.js had kept that id's rules

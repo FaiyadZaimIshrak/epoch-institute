@@ -131,6 +131,6 @@ const src = fs.readFileSync(path.join(R, 'send.php'), 'utf8');
   // the days are the same in the three places that hold them
   const tool = fs.readFileSync(path.join(R, 'scripts', 'tools', 'make-prize.js'), 'utf8'), home = fs.readFileSync(path.join(R, 'index'), 'utf8');
   const days = ['2027-01-05', '2027-01-20', '2027-01-21', '2027-02-10', '2027-02-21'];
-  ok('send.php, make-prize.js and the home page hold the same days', days.slice(0, 4).every(d => src.includes("'" + d + "'") && tool.includes("'" + d + "'")) && tool.includes("'2027-02-21'") && ['2027-01-05', '2027-01-20', '2027-02-10', '2027-02-21'].every(d => home.includes("'" + d + "'")), days);
+  ok('send.php, make-prize.js and the home page hold the same days', days.slice(0, 4).every(d => src.includes("'" + d + "'") && tool.includes("'" + d + "'")) && tool.includes("'2027-02-21'") && ['2027-01-05', '2027-01-20', '2027-02-10', '2027-02-21', '2027-02-28'].every(d => home.includes("'" + d + "'")), days);
   console.log(fails ? fails + ' FAILED' : 'all passed'); process.exit(fails ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(2); });
