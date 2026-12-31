@@ -531,7 +531,7 @@ function searchThumb(r) {
   return '';
 }
 var SEARCH_INDEX_SRC = '/search-index.js?v=ee337c6e6d';   // also loaded by quiz.js for answer suggestions (the builder stamps both versions)
-var SEARCH_PAGES_SRC = '/search-pages.js?v=7b88c9f1b3';
+var SEARCH_PAGES_SRC = '/search-pages.js?v=8dbea9be4a';
 var SEARCH_PROFILES_SRC = '/search-profiles.js?v=2';   // the profiles of every kind, for pages without shared-data.js
 // everything the search needs, loaded once; then cb()
 var searchLoading = null, searchReady = false;
@@ -888,10 +888,10 @@ function initNav(activePage) {
     ['about', 'About', [
       ['', [['about', '/about', 'About the Institute', 'Who we are and how we work'], ['dataset', '/dataset', 'Open Data', 'The register and the curves to download'],
         ['teachers', '/teachers/', 'Teachers&#8217; Corner', 'Worksheets and classroom ideas'], ['community', '/community', 'Community', 'Readers&#8217; articles and opinions'],
-        ['contributors', '/contributors', 'Write for Us', 'Take part in the Institute'], ['', '/#newsletter-section', 'Newsletter', 'A weekly letter of history'],
+        ['contributors', '/contributors', 'Write for Us', 'Take part in the Institute'], ['prize', '/prize', 'Language Research Prize', 'A free research competition, 2027'],
         ['support', '/support', 'Support the Institute', 'Keep the Institute free'], ['contact', '/contact', 'Contact', 'Corrections, ideas and questions']]]]]];
   // New tags in the menus (Nov 2026): address -> the day the tag comes off. A release adds a line here.
-  const NEW_UNTIL = { '/mythology/': '2027-01-15', '/myths/': '2027-01-11', '/fiction/': '2027-01-10', '/worlds/': '2027-01-07', '/inventions': '2026-12-17', '/city/': '2026-12-23', '/battle/': '2026-12-23', '/journeys': '2026-12-23', '/religions': '2026-12-22', '/discover': '2026-12-21', '/past-games': '2026-12-16', '/life/': '2026-12-23', '/work/': '2026-12-23', '/encyclopedia/quotations': '2026-12-12', '/today': '2026-12-12', '/now': '2026-12-10', '/advent': '2026-12-08', '/today-in-history/#birthday': '2026-12-01' };
+  const NEW_UNTIL = { '/prize': '2027-02-22', '/mythology/': '2027-01-15', '/myths/': '2027-01-11', '/fiction/': '2027-01-10', '/worlds/': '2027-01-07', '/inventions': '2026-12-17', '/city/': '2026-12-23', '/battle/': '2026-12-23', '/journeys': '2026-12-23', '/religions': '2026-12-22', '/discover': '2026-12-21', '/past-games': '2026-12-16', '/life/': '2026-12-23', '/work/': '2026-12-23', '/encyclopedia/quotations': '2026-12-12', '/today': '2026-12-12', '/now': '2026-12-10', '/advent': '2026-12-08', '/today-in-history/#birthday': '2026-12-01' };
   // one tag a column at most, the newest (21 Dec 2026: four of eight items said New, so the tag said nothing)
   const isNew = h => NEW_UNTIL[h] && Date.now() < Date.parse(NEW_UNTIL[h]), NEWEST = {}, IN_MENU = {};
   MENUS.forEach(m => m[2].forEach(c => { let best = ''; c[1].forEach(x => { IN_MENU[x[1]] = 1; if (isNew(x[1]) && (!best || NEW_UNTIL[x[1]] > NEW_UNTIL[best])) best = x[1]; }); if (best) NEWEST[best] = 1; }));

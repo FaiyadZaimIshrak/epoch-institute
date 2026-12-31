@@ -297,7 +297,6 @@ section{scroll-margin-top:54px}
 .nav-parent-btn{font-family:var(--font-ui);font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);background:none;border:none;cursor:pointer;padding:0;transition:color 0.2s;font-weight:600}
 .nav-parent-btn:hover, .nav-group-wrap.open .nav-parent-btn{color:var(--gold)}
 .nav-parent-btn.active-group{color:var(--gold)}
-#newsletter-section{max-width:600px;margin:0 auto;padding:60px 40px;text-align:center;border-top:0.5px solid var(--border)}
 .footer-newsletter{margin-top:0}
 .footer-nl-label{display:block;font-family:var(--font-ui);font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:var(--gold);opacity:0.7;margin-bottom:8px;font-weight:600}
 .footer-nl-form{display:flex;gap:4px}
@@ -517,7 +516,6 @@ body.shr-open{overflow:hidden}
 .empire-page .info-share-btn{justify-content:center;white-space:nowrap;min-height:44px;padding:8px 10px}
 }
 .featured-region{font-family:var(--font-ui);font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--gold)}
-#newsletter-section{margin-top:32px}
 #site-search-input::-webkit-search-cancel-button, #home-search-input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
 html, body{overflow-x:clip}
 #research, #about, #contributors{min-height:auto;justify-content:flex-start;padding-top:120px}
@@ -3018,8 +3016,8 @@ main.home .home-map::before{background:radial-gradient(circle 420px at 50% 360px
 main.home .home-map .map-globe, html.home-globe-on main.home .home-map .map-globe{top:30px;width:680px}
 main.home .home-map .hg-cap, html.home-globe-on main.home .home-map .hg-cap{top:92px}
 }
-html:not([data-kids="1"]) main.home .hero-go a, html:not([data-kids="1"]) main.home .home-search button, html:not([data-kids="1"]) main.home .hdt-go, html:not([data-kids="1"]) main.home .home-dc-go, html:not([data-kids="1"]) main.home .hero-cta, html:not([data-kids="1"]) main.home .quiz-form button, html:not([data-kids="1"]) main.home .newsletter-main-form button, html:not([data-kids="1"]) main.home .profile-more{background:linear-gradient(#f3da93, #cfa74c 60%, #b98f38);color:#1b1404;border:0;border-radius:10px;font-weight:700;letter-spacing:0.01em;text-transform:none;box-shadow:inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 3px 0 #7f6120, 0 12px 24px rgba(0, 0, 0, 0.3);transition:transform 0.12s, box-shadow 0.12s}
-html:not([data-kids="1"]) main.home .hero-go a:hover, html:not([data-kids="1"]) main.home .home-search button:hover, html:not([data-kids="1"]) main.home .hdt-go:hover, html:not([data-kids="1"]) main.home .home-dc-go:hover, html:not([data-kids="1"]) main.home .hero-cta:hover, html:not([data-kids="1"]) main.home .quiz-form button:hover, html:not([data-kids="1"]) main.home .newsletter-main-form button:hover, html:not([data-kids="1"]) main.home .profile-more:hover, html:not([data-kids="1"]) main.home .hero-go a:focus-visible, html:not([data-kids="1"]) main.home .home-search button:focus-visible, html:not([data-kids="1"]) main.home .hdt-go:focus-visible, html:not([data-kids="1"]) main.home .home-dc-go:focus-visible, html:not([data-kids="1"]) main.home .hero-cta:focus-visible, html:not([data-kids="1"]) main.home .quiz-form button:focus-visible, html:not([data-kids="1"]) main.home .newsletter-main-form button:focus-visible, html:not([data-kids="1"]) main.home .profile-more:focus-visible{transform:translateY(2px);color:#1b1404;background:linear-gradient(#f7e2a6, #d6b055 60%, #c0963c);box-shadow:inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 1px 0 #7f6120, 0 6px 14px rgba(0, 0, 0, 0.28)}
+html:not([data-kids="1"]) main.home .hero-go a, html:not([data-kids="1"]) main.home .home-search button, html:not([data-kids="1"]) main.home .hdt-go, html:not([data-kids="1"]) main.home .home-dc-go, html:not([data-kids="1"]) main.home .hero-cta, html:not([data-kids="1"]) main.home .quiz-form button, html:not([data-kids="1"]) main.home .newsletter-main-form button, html:not([data-kids="1"]) main.home .profile-more{background:var(--gold);color:var(--bg);border:0;border-radius:10px;font-weight:700;letter-spacing:0.01em;text-transform:none;box-shadow:none;transition:background-color 0.15s}
+html:not([data-kids="1"]) main.home .hero-go a:hover, html:not([data-kids="1"]) main.home .home-search button:hover, html:not([data-kids="1"]) main.home .hdt-go:hover, html:not([data-kids="1"]) main.home .home-dc-go:hover, html:not([data-kids="1"]) main.home .hero-cta:hover, html:not([data-kids="1"]) main.home .quiz-form button:hover, html:not([data-kids="1"]) main.home .newsletter-main-form button:hover, html:not([data-kids="1"]) main.home .profile-more:hover, html:not([data-kids="1"]) main.home .hero-go a:focus-visible, html:not([data-kids="1"]) main.home .home-search button:focus-visible, html:not([data-kids="1"]) main.home .hdt-go:focus-visible, html:not([data-kids="1"]) main.home .home-dc-go:focus-visible, html:not([data-kids="1"]) main.home .hero-cta:focus-visible, html:not([data-kids="1"]) main.home .quiz-form button:focus-visible, html:not([data-kids="1"]) main.home .newsletter-main-form button:focus-visible, html:not([data-kids="1"]) main.home .profile-more:focus-visible{color:var(--bg);background:var(--gold-light);box-shadow:none}
 .hs-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6, minmax(0, 1fr));grid-auto-rows:168px;gap:14px}
 .hs-grid li{min-width:0;grid-column:span 2}
 .hs-grid li:nth-child(1){grid-column:span 3;grid-row:span 2}
@@ -3050,7 +3048,6 @@ html:not([data-kids="1"]) main.home .hero-go a:hover, html:not([data-kids="1"]) 
 .hs-tile:hover .hs-pic img{transform:none}
 html:not([data-kids="1"]) main.home .hero-go a, html:not([data-kids="1"]) main.home .home-search button, html:not([data-kids="1"]) main.home .hdt-go, html:not([data-kids="1"]) main.home .home-dc-go, html:not([data-kids="1"]) main.home .hero-cta, html:not([data-kids="1"]) main.home .quiz-form button, html:not([data-kids="1"]) main.home .newsletter-main-form button, html:not([data-kids="1"]) main.home .profile-more{transition:none}
 }
-#newsletter-section{margin-top:72px;border-top:0}
 @media print{
 .hero-go, #home-sections, .home-ask, .home-dsc-low, .home-research, .hg-ctl{display:none}
 }

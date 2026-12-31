@@ -52,7 +52,7 @@ histories, centuries, glossary, reading paths) are pre-built from the data by sc
 
 ## Pages
 Root pages are **extensionless** files served as HTML by `.htaccess` (`ForceType`):
-index · research · research-series · about · contributors · dataset · explorer · profiles · community · connections · atlas · quiz · contact · start · games · kids · search · timeline · passport · weekly · write · faiths · flashcards · race · inventions · governance · religions · journeys · compare · new (generated) · today-card · privacy · terms · support · advent · now
+index · research · research-series · about · contributors · dataset · explorer · profiles · community · connections · atlas · quiz · contact · start · games · kids · search · timeline · passport · weekly · write · faiths · flashcards · race · inventions · governance · religions · journeys · compare · new (generated) · today-card · privacy · terms · support · advent · now · prize
 A new root page goes into the FilesMatch list at the top of the root .htaccess as well as deploy.sh's PAGES: left out,
 it goes out with no Content-Type under nosniff and browsers will not show it (/governance, 31 Oct 2026, for a few
 hours). check-site.ps1 fails on a root page missing from either list, and on a folder page no .htaccess serves as HTML.
@@ -5266,7 +5266,9 @@ wide screens and lower on phones; the headline "Five thousand years of human his
   9. the letter ("A weekly letter of history"); 10. the researchers' row (p.home-research; /about must stay linked
      from this page's own markup).
   The page's titles are one face (the text face, sentence case), centred under a short gold rule. Buttons on this page
-  are gold plaques (dark letters, a pressed edge; not in Kids mode). The page's own title and description were left.
+  are flat gold (background var(--gold), letters var(--bg), a lighter gold on hover; not in Kids mode): until 31 Dec 2026
+  they were "plaques" with a three-stop gradient, an inner highlight and a pressed edge, which the owner found
+  "AI ish". No gradient on a button again. The page's own title and description were left.
 - **The globe that runs through the ages** (home-globe.js?v=3, its address in index's driver; this replaces what
   "Homepage and site search" says of the globe's box, its turn at 1000 CE and its caption):
   - **What it shows:** a disc of about 1,200 px (680 on phones) whose upper part rises from the foot of the top. It
@@ -5512,6 +5514,90 @@ The owner: "Decorations okay more or less. Now improve speed and smoothness and 
 - **Scheduled workflows start late:** GitHub ran the 00:05 feed at 05:59 UTC and the 05:20 news at 12:51 UTC on 30 Dec.
   Without the `gh` tool or a token, a workflow is started by a push that touches its `paths` (scripts/make-feed.ps1,
   scripts/news/**).
+
+## Language Research Prize 2027 (/prize; 31 Dec 2026; plan file as for Mythology)
+The owner runs a free international research competition for International Mother Language Day and asked for its public
+notice and two submission forms. The brief: the approved text word for word, the poster, forms that open and close on
+their own, a home notice until 21 February, the usual links, and "Do not push or deploy until I have seen the result
+locally and said yes." **The paper deadline shown anywhere is 10 February 2027; never write of an extension.**
+- **The owner's decisions** (asked before any work): an 18-year-old chooses (Young Scholars if still at secondary
+  school, else Open; the text unchanged); EVERYONE uploads a student ID or other document showing the date of birth at
+  registration; one entry per email address; an automatic email to the entrant only, nothing to the guardian; the paper
+  form opens 21 January and needs a registration; ID copies deleted by 28 February 2027, everything unpublished by
+  31 May 2027; 300 to 1,500 entries expected; the home notice for returning readers (first-time visitors keep the
+  welcome; never Kids mode); Newsletter gave its place in the About menu; the rules are a web page, /prize-rules, whose
+  text the owner pastes (not received on 31 Dec: the page does not exist and nothing links it).
+- **The text:** scripts/prize/prize-2027.html, the owner's words only marked up ("== id | Heading" starts a section).
+  Never reword it; a change comes from the owner. The "Website:" line and the hashtags of the social post are left out.
+  On seeing the preview the owner added one line, "prizes to be announced on 5 January": it stands under the Prizes
+  list as "Prizes to be announced on 5 January 2027." (the year is the page's own style). The cash amounts come then.
+  Every line the editor wrote around it (labels, hints, the declaration, the guardian's consent, stage lines, messages,
+  the alt text, the description) is the `W` table of scripts/tools/make-prize.js;
+  `make-prize.js --wording=<file>` writes them all as one list for the owner (with the handler's messages, the
+  confirmation email, the home notice and /privacy's paragraphs; it stops if a listed handler message is no longer
+  in send.php). The list went to Documents\epoch-preview\prize\wording-to-approve.md, outside the repository.
+- **scripts/tools/make-prize.js** [--check] [--wording=] (run by build-pages.ps1 before Today's Page) writes /prize from
+  /privacy's head and foot (nav key prize; prize.js?v= its hash) and /prize-rules once scripts/prize/rules-2027.html
+  exists. When the rules arrive: add prize-rules to deploy.sh PAGES, split-css HAND, the sitemap list and a search row
+  (the .htaccess FilesMatch already names it), and link it from /prize.
+  - Sections in the brief's order: the opening (section id `what`: an id "about" took the About page's hero rules),
+    21 February 1952, Submissions, Prizes, Two categories, the eight tracks, Schedule, then #register and #paper, then
+    Judging, For universities and sponsors, Write to us. main has data-no-more.
+  - The poster: images/prize/lrp-2027.jpg (1920 x 1005, with a 960 px copy) and images/og/page-prize.jpg (og:image
+    and twitter:image); JSON-LD BreadcrumbList and Event.
+  - **The stage:** an inline script before the first paint puts pz-js and pz-s-<stage> on main (pre, register, paper,
+    judging, interviews, finalists, results, over; UTC days; `?prizeday=yyyy-mm-dd` previews one) and the "Language
+    Research Prize 2027" block of shared.css (pz-*, before Looks; the work folder's prize.css through css-insert.js)
+    shows that stage's line, marks the date list and shows only the form that is open; a closed form's place says when
+    it opens or that it closed. Without scripts both forms stand and the handler decides.
+- **prize.js:** every word comes from the page's #pz-words JSON; the live word count (300), the guardian's fields for
+  Young Scholars (not sent for Open), checks before sending, an ID photo reduced to 1,600 px JPEG in the browser,
+  the thank-you with the reference, a failure with the handler's reason and research@. The preview day is passed on
+  (`_prizeday`) only from localhost.
+- **send.php:** kinds `prize-register` and `prize-paper`, both to research@ (ROUTES, FIELDS; PRIZE holds each form's
+  first and last day and what is said outside them).
+  - Registration: the listed fields, the abstract counted again (300 words), a Young Scholar's guardian name, own
+    email and consent, the declaration, and the proof of age (JPG, PNG or PDF by first bytes, 5 MB), attached to the
+    mail as <reference>-proof-of-age.<ext> and NEVER written to the 30-day inbox copies. A registration that cannot be
+    mailed is refused (500), so none exists without its ID.
+  - The private list prize/registrations.tsv (reference LRP27-XXXXXX, email, category, track, time) refuses a second
+    registration (409) and a paper from an unregistered address (404); prize/papers.tsv records arrivals. prune()
+    deletes both after 31 May 2027 (PRIZE_KEEP_UNTIL).
+  - Paper: .docx or .pdf by first bytes, 10 MB, renamed to <reference>.<ext> (judging is blind); a second one
+    replaces the first and the mail says so; a category or track that differs from the registration is flagged.
+  - The subject is the reference and category, never the name. prize_confirm() sends the entrant a fixed note, at most
+    two a day to one address. `upload(field, types, max, kinds, fallback)` serves the article, the paper and the ID.
+  - **Limits, counted apart from the other forms** (rate_ok with a tag): 2,000 prize messages a day in all, one sender
+    20 in 10 minutes and 60 a day (PRIZE_LIMITS, PRIZE_DAY_TOTAL); the other forms keep 300, 5 and 30. Proposed to the
+    owner with the preview; change them only on their word.
+  - Under EPOCH_MAIL_TEST only, the day may be named by the field `_prizeday` or EPOCH_PRIZE_DAY.
+- **The days stand in three places that must agree:** send.php PRIZE, make-prize.js DAYS, and the home page's inline
+  script. scripts/tests/prize-mail.js checks it.
+- **Home page:** a fourth box of #home-ask, #home-prize (static markup; the same inline script): first-time visitors
+  get the welcome; everyone else, not in Kids mode, the notice until the end of 21 February 2027 (UTC), with a second
+  line by the day (#hp-when); after that the New Year greeting and the season box as before. So the greeting of
+  1 January 2027 is not shown to returning readers this once (the look and the fireworks are).
+- **Menu and links:** About: "Language Research Prize" where Newsletter stood (NEW_UNTIL to 22 Feb 2027); the sign-up
+  form stays in every page's footer and on the home page. A menu or FOOT_MORE address starting "/#" is never drawn in
+  the footer's columns (footCol filters it), and naming '#newsletter-section' in shared-nav.js had kept that id's rules
+  in every css file: gone with the menu item. Registered: .htaccess FilesMatch (prize, prize-rules), deploy.sh PAGES,
+  split-css HAND, robots-meta, lib.js KINDS, the sitemap list, $HANDP, $IMGOF, llms.txt, one line of whats-new.tsv.
+- **/privacy:** "What you send us" (now id forms) names the prize forms, the proof of age and both dates; "Children"
+  no longer says every form is for adults. docs/MAIL.md has the owner's section: what arrives, removing names before
+  judges read, the two deletions by hand (the mailbox is not cleared by the server), room in the mailbox, the host's
+  hourly mail limit.
+- **Tests:** scripts/tests/prize.js (the text word for word against the source, every stage, both forms, refusals,
+  the menu, a phone, no shift; with EPOCH_PHP the forms go to the real handler), prize-mail.js (the handler under PHP
+  7.4 and 8.3: 32 checks; needs EPOCH_PHP like mail), front-door.js (the notice by visitor and day), new-year.js (its
+  greeting checks moved to the winter of 2027-28). findings.js had expected "findings" to be the LAST name of the
+  .htaccess and deploy.sh lists and failed when prize joined them: a test of a register never assumes its place.
+- **Not done, and the owner's:** the rules page (their text); approval of the drafted wording and of the limits; the
+  DOIs the text promises (none arranged); cash amounts (the text gives none); deleting the ID copies from research@ by
+  28 February and the rest by 31 May; checking the mailbox's room and the host's hourly mail limit before 5 January.
+  Copies of identity documents, some of 15 to 17 year olds, sit in a mailbox on shared hosting until then: the owner's
+  choice, told plainly.
+- Work folder E:\EpochInstitute\epoch-tools\prize1 (the patch scripts, each re-runnable: registers.js, nav.js, home.js,
+  privacy.js, maildoc.js, wording.js, css-insert.js with prize.css; shot.js for the preview pictures).
 
 ## Connections map and the states register
 - `data/polities.json` — register of every state (incl. the modern Levant: Israel, the State of Palestine, Jordan, Lebanon, Syria — added by hand Oct 2026, successor links to the mandates): nodes {id, n name, t type, b broad region, s/e years, a aka, m mode, c capital, mo modern countries, p profile url} and links {s, t, r relation, f/u years}. Successions stored one way (successor-of). Built from regional research files by the scratchpad states/merge.ps1 (dedupe, relation resolution, validation report).

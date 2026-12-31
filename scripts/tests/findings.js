@@ -10,7 +10,7 @@ const read = f => fs.readFileSync(path.join(R, f), 'utf8');
   ok('the charts are up to date with the data', chk.status === 0, (chk.stdout + chk.stderr).trim().split('\n').pop());
   const page = read('findings');
   ok('six charts on /findings, each with its table', (page.match(/<figure class="dchart"/g) || []).length === 6 && (page.match(/<details class="dchart-data">/g) || []).length === 6);
-  ok('served, deployed, styled, searchable, in the Read menu (and so the footer)', /\|findings\)/.test(read('.htaccess')) && /\bfindings\)/.test(read('scripts/deploy.sh')) && fs.existsSync(path.join(R, 'css/findings.css')) &&
+  ok('served, deployed, styled, searchable, in the Read menu (and so the footer)', /\|findings[|)]/.test(read('.htaccess')) && /\bfindings\b[^\n]*\)  # line 10/.test(read('scripts/deploy.sh')) && fs.existsSync(path.join(R, 'css/findings.css')) &&
     read('search-pages.js').includes('/findings') && read('shared-nav.js').includes("'/findings', 'What the Data Shows'"));
   const e15 = read('essays/the-number-in-the-name'), e16 = read('essays/young-conquerors'), e17 = read('essays/three-generations'), e18 = read('essays/how-states-end');
   ok('each essay carries its charts', /id="dc-survival"/.test(e15) && /id="dc-thirds"/.test(e16) && /id="dc-hazard"/.test(e16) && /id="dc-gaps"/.test(e17) && /id="dc-endings"/.test(e18));

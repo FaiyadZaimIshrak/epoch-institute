@@ -12,7 +12,7 @@ const BACK = "localStorage.setItem('epoch-welcome','{\"c\":\"skip\"}');";
   const look = p => p.evaluate(() => { const vis = e => !!e && e.offsetParent !== null, y = e => Math.round(e.getBoundingClientRect().top + scrollY), q = s => document.querySelector(s);
     const order = ['#hero', '#home-sections', '#tih-title', '#quiz-title', '#home-discover', '#home-ask', '#newsletter-section', '.home-research'].map(s => q(s) ? y(q(s)) : -1);
     const tiles = [...document.querySelectorAll('.hs-tile')].map(a => ({ h: a.getAttribute('href'), img: (a.querySelector('img') || {}).getAttribute ? a.querySelector('img').getAttribute('src') : '', t: a.querySelector('b').textContent, k: a.querySelector('i').textContent, w: Math.round(a.getBoundingClientRect().width), r: +(a.getBoundingClientRect().width / a.getBoundingClientRect().height).toFixed(2) }));
-    const firstPic = q('.hs-pic img'), asks = ['home-start-banner', 'home-newyear', 'home-season'].filter(i => vis(document.getElementById(i)));
+    const firstPic = q('.hs-pic img'), asks = ['home-start-banner', 'home-prize', 'home-newyear', 'home-season'].filter(i => vis(document.getElementById(i)));
     const links = [...document.querySelectorAll('main a[href]')].filter(vis).map(a => a.getAttribute('href').split(/[?#]/)[0]);
     const fams = {}; ['.home-section-title', '.home-section-sub', '.newsletter-heading'].forEach(s => document.querySelectorAll(s).forEach(e => { if (vis(e)) { const c = getComputedStyle(e); fams[c.fontFamily.split(',')[0].replace(/["']/g, '') + '|' + c.textTransform] = 1; } }));
     return { order, tiles, firstPic: firstPic ? y(firstPic) : -1, vh: innerHeight, asks, go: [...document.querySelectorAll('.hero-go a')].map(a => a.getAttribute('href')), h1: q('h1').textContent,
@@ -38,9 +38,17 @@ const BACK = "localStorage.setItem('epoch-welcome','{\"c\":\"skip\"}');";
   ok('nothing moved while the page loaded (CLS under 0.02)', cls < 0.02, cls); await p.context().close();
 
   // a returning reader: in December the season's box; on 1 January the New Year; in March nothing
-  p = await open({ width: 1366, height: 700 }, clock('2026-12-21T10:00:00Z') + BACK); v = await look(p); ok('returning, in December: the season\'s box alone', v.asks.join() === 'home-season', v.asks); await p.context().close();
-  p = await open({ width: 1366, height: 700 }, clock('2027-01-01T12:00:00') + BACK); v = await look(p); ok('returning, on 1 January: the New Year alone', v.asks.join() === 'home-newyear', v.asks); await p.context().close();
+  p = await open({ width: 1366, height: 700 }, clock('2027-12-21T10:00:00Z') + BACK); v = await look(p); ok('returning, in December: the season\'s box alone', v.asks.join() === 'home-season', v.asks); await p.context().close();
+  p = await open({ width: 1366, height: 700 }, clock('2028-01-01T12:00:00') + BACK); v = await look(p); ok('returning, on 1 January: the New Year alone', v.asks.join() === 'home-newyear', v.asks); await p.context().close();
   p = await open({ width: 1366, height: 700 }, clock('2027-03-10T12:00:00Z') + BACK); v = await look(p); ok('returning, in March: no box, and the page still runs in order', !v.asks.length && v.order.every((t, i) => t >= 0 && (!i || t >= v.order[i - 1])), v.asks); await p.context().close();
+  // until the end of 21 February 2027 (UTC) the Language Research Prize's notice takes that place for a returning reader
+  for (const [d, line] of [['2026-12-31T12:00:00Z', 'Registration opens on 5 January.'], ['2027-01-01T12:00:00', 'Registration opens on 5 January.'], ['2027-01-05T00:30:00Z', 'Registration is open until 20 January.'], ['2027-01-20T23:30:00Z', 'Registration is open until 20 January.'], ['2027-01-21T00:30:00Z', 'Full papers are due on 10 February.'], ['2027-02-10T23:30:00Z', 'Full papers are due on 10 February.'], ['2027-02-11T00:30:00Z', 'Results on 21 February.'], ['2027-02-21T23:30:00Z', 'Results on 21 February.']]) {
+    p = await open({ width: 1366, height: 700 }, clock(d) + BACK); v = await look(p); const w = await p.evaluate(() => { const n = document.getElementById('home-prize'), a = n.querySelector('a'); return { when: document.getElementById('hp-when').textContent, href: a.getAttribute('href'), bg: getComputedStyle(a).backgroundImage }; });
+    ok('returning, ' + d.slice(0, 10) + ': the prize notice alone, "' + line + '"', v.asks.join() === 'home-prize' && w.when === line && w.href === '/prize' && w.bg === 'none', [v.asks, w]); await p.context().close();
+  }
+  p = await open({ width: 1366, height: 700 }, clock('2027-02-22T00:30:00Z') + BACK); v = await look(p); ok('from 22 February 2027 the notice is gone', !v.asks.length, v.asks); await p.context().close();
+  p = await open({ width: 1366, height: 700 }, clock('2027-01-10T10:00:00Z')); v = await look(p); ok('a first-time visitor in January still gets the welcome, not the notice', v.asks.join() === 'home-start-banner', v.asks); await p.context().close();
+  p = await open({ width: 1366, height: 700 }, clock('2027-01-10T10:00:00Z') + BACK + "localStorage.setItem('epoch-kids','1');"); v = await look(p); ok('Kids mode never shows the notice', !v.asks.includes('home-prize'), v.asks); await p.context().close();
   // Kids mode: no welcome, no Discord
   p = await open({ width: 1366, height: 700 }, clock('2026-12-21T10:00:00Z') + "localStorage.setItem('epoch-kids','1');"); v = await look(p);
   ok('Kids mode: no welcome and no Discord card; the season\'s box may stand', !v.asks.includes('home-start-banner') && !v.dscTop && !v.dscLow, [v.asks, v.dscTop, v.dscLow]); await p.context().close();
